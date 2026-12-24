@@ -1,0 +1,9 @@
+l_english:
+ BOOKMARK_YEAR_AD: "$YEAR$ SCN"
+ BOOKMARK_CONTINUE: "Tiếp tục"
+
+ bookmark_1337_name: "Chiến tranh Trăm Năm"
+ bookmark_1337_desc: "Châu Âu bị chia rẽ bởi những mối thù vương triều, trong khi Cái Chết Đen đang cận kề. Từ thảo nguyên Hãn quốc Kim Trướng đến các nước cộng hòa Ý mới trỗi dậy, mọi quốc gia đều đứng trước bước ngoặt."
+
+ bookmark_1658_name: "Thời kỳ Cường quốc (Thử nghiệm)"
+ bookmark_1658_desc: "Mốc khởi đầu thử nghiệm này nhằm kiểm chứng cơ chế include và override. Hầu hết các tệp thiết lập tái sử dụng dữ liệu của năm 1337 thông qua include; dữ liệu SWE được ghi đè bằng đường biên giới năm 1658 (Skåne, Halland, Estonia, Livonia). Dự kiến sẽ có ERRORLOG trong nhật ký về các địa điểm đã có chủ sở hữu, như mô tả trong agent_docs/bookmark_overrides.md."

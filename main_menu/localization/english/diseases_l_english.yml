@@ -1,0 +1,29 @@
+l_english:
+ bubonic_plague: "Cái Chết Đen"
+ bubonic_plague_desc: "Một đại dịch hoành hành trên các tuyến thương mại sầm uất, không tha người thấp hèn hay cao sang. Người nhiễm bệnh sẽ nổi cục sưng ở háng và nách, sốt cao kinh khủng rồi tử vong. Có người tin dịch bệnh do loài gặm nhấm bò khắp đường phố và đồng ruộng mang đến, truyền mầm bệnh giữa những kiếp người nghèo khổ."
+
+ malaria: "Sốt rét"
+ malaria_desc: "Đóa tai họa cổ xưa của nhân loại. Sốt rét là bệnh truyền nhiễm lây từ người này sang người khác qua vết cắn của muỗi mang mầm bệnh. Bệnh gây ớn lạnh, đau đầu, đổ mồ hôi và cơn sốt dữ dội tái phát mỗi ba đến bốn ngày."
+
+ typhus: "Thương hàn"
+ typhus_desc: "Dịch bệnh chết người này gây sốt dữ dội, ban đỏ lan rộng khắp cơ thể và khiến người bệnh rối loạn thần kinh, thậm chí đi vào cơn mê sảng. Những người sống sót đến giai đoạn ấy có thể bị hoại tử da và phần lớn sẽ tử vong."
+ local_typhus_impact_modifier: "Hiệu ứng điều chỉnh địa điểm do thương hàn"
+
+ influenza: "Cúm"
+ influenza_desc: "Người thường gọi đơn giản là cúm. Đây là bệnh lan rộng, thường chỉ gây triệu chứng nhẹ như chảy nước mũi hay sốt ở người khỏe mạnh, nhưng có thể cực kỳ nguy hiểm với trẻ nhỏ, người già hoặc những người đã suy yếu do thương tật hoặc bệnh tật khác."
+ influenza_location_modifier: "Hiệu ứng điều chỉnh địa điểm do cúm"
+
+ measles: "Sởi"
+ measles_desc: "Sởi còn gọi là morbili, rubeola hay ban đo đỏ. Đây là dịch bệnh lây lan cực nhanh giữa người với người, gây sốt, ho, hắt hơi và ban đỏ lớn dần lan khắp cơ thể. Trẻ em là đối tượng dễ bị tổn thương nhất, với nguy cơ tử vong rất cao."
+ measles_location_modifier: "Hiệu ứng điều chỉnh địa điểm do sởi"
+
+ smallpox: "Đậu mùa"
+ smallpox_desc: "Đậu mùa là bệnh kinh khủng gây sốt, nôn mửa rồi một số lượng lớn mụn chứa dịch lan khắp cơ thể nạn nhân. Các đợt bùng phát thường rất chết người; người sống sót thường bị mù suốt đời."
+ smallpox_location_modifier: "Hiệu ứng điều chỉnh địa điểm do đậu mùa"
+
+ great_pestilence_location_modifier: "Hiệu ứng điều chỉnh địa điểm do đại dịch"
+
+ egyptian_plague: "Dịch Ai Cập"
+ egyptian_plague_desc: "Một đại dịch địa phương cứ quay trở lại thành thị và làng mạc ven sông Nile. Ngay cả những người sống sót sau đại dịch 1348 cũng không được yên bình, vì bệnh dịch vẫn âm thầm trong các khu phố hẹp Cairo và những cánh đồng tưới tiêu bên ngoài, tấn công kẻ thiếu chuẩn bị trong mỗi thế hệ mới. Cả khu phố bị bỏ hoang, kênh rạch không được sửa chữa, và phú quý của xứ Mamluk cũng suy sụp qua từng đợt dịch."
+ egyptian_plague_location_modifier: "Dịch Ai Cập tại [location|e]"
+ DISEASE_CHARACTER_TRAIT: "Gây ảnh hưởng lên nhân vật: [Trait.GetName]"

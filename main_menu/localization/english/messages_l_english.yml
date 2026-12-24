@@ -28,7 +28,7 @@ l_english:
  COMBAT_FLEE: "đang tháo chạy"
  MESSAGE_LOG_TOOLTIP: "#T Mục thông báo#!\n$ENTRY$"
  MESSAGE_HEAD_DIP: "Tể tướng báo cáo"
- MESSAGE_HEAD_ADM: "Quan quản lý báo cáo"
+ MESSAGE_HEAD_ADM: "Quan nội chính báo cáo"
  MESSAGE_HEAD_MIL: "Nguyên soái báo cáo"
  MESSAGE_HEAD_HEALTH: "Ngự y báo cáo"
  MESSAGE_SETTINGS_POPUP: "Thay đổi cài đặt cửa sổ bật lên cho thông báo này"

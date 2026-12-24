@@ -1,0 +1,34 @@
+l_english:
+ BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính sẽ được mua chuộc để đầu quân cho $COUNTRY$ với tư cách [mercenaries|e], đổi lấy khoản phí $COST$."
+ THIRD_BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính sẽ được mua chuộc để đầu quân cho $COUNTRY$ với tư cách [mercenaries|e], đổi lấy khoản phí $COST$."
+ PAST_BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính đã được mua chuộc để đầu quân cho $COUNTRY$ với tư cách [mercenaries|e], đổi lấy khoản phí $COST$."
+ PAST_THIRD_BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính đã được mua chuộc để đầu quân cho $COUNTRY$ với tư cách [mercenaries|e], đổi lấy khoản phí $COST$."
+
+ RANSOM_PRISONER_EFFECT: "$NUM$ binh lính sẽ được chuộc lại và trao trả cho chủ sở hữu với giá $COST$."
+ THIRD_RANSOM_PRISONER_EFFECT: "$NUM$ binh lính sẽ được chuộc lại và trao trả cho chủ sở hữu với giá $COST$."
+ PAST_RANSOM_PRISONER_EFFECT: "$NUM$ binh lính đã được chuộc lại và trao trả cho chủ sở hữu với giá $COST$."
+ PAST_THIRD_RANSOM_PRISONER_EFFECT: "$NUM$ binh lính đã được chuộc lại và trao trả cho chủ sở hữu với giá $COST$."
+
+ REQUEST_RANSOM_PRISONER_EFFECT: "Sẽ gửi yêu cầu chuộc lại $NUM$ binh lính và trao trả họ cho chủ sở hữu."
+ THIRD_REQUEST_RANSOM_PRISONER_EFFECT: "Sẽ gửi yêu cầu chuộc lại $NUM$ binh lính và trao trả họ cho chủ sở hữu."
+ PAST_REQUEST_RANSOM_PRISONER_EFFECT: "Đã gửi yêu cầu chuộc lại $NUM$ binh lính và trao trả họ cho chủ sở hữu."
+ PAST_THIRD_REQUEST_RANSOM_PRISONER_EFFECT: "Đã gửi yêu cầu chuộc lại $NUM$ binh lính và trao trả họ cho chủ sở hữu."
+
+ MOVE_PRISONER_EFFECT: "Tù binh sẽ được chuyển tới $LOCATION$ và bị giam giữ tại đó cho đến khi có lệnh mới."
+ THIRD_MOVE_PRISONER_EFFECT: "Tù binh sẽ được chuyển tới $LOCATION$ và bị giam giữ tại đó cho đến khi có lệnh mới."
+ PAST_MOVE_PRISONER_EFFECT: "Tù binh đã được chuyển tới $LOCATION$."
+ PAST_THIRD_MOVE_PRISONER_EFFECT: "Tù binh đã được chuyển tới $LOCATION$."
+
+ ROUT_ALL_UNITS_EFFECT: "Toàn bộ đơn vị địch sẽ bị hành quyết."
+ THIRD_ROUT_ALL_UNITS_EFFECT: "Toàn bộ đơn vị địch sẽ bị hành quyết."
+ PAST_ROUT_ALL_UNITS_EFFECT: "Toàn bộ đơn vị địch đã bị hành quyết."
+ PAST_THIRD_ROUT_ALL_UNITS_EFFECT: "Toàn bộ đơn vị địch đã bị hành quyết."
+
+ SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Toàn bộ đơn vị địch sẽ bị bán làm nô lệ."
+ THIRD_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Toàn bộ đơn vị địch sẽ bị bán làm nô lệ."
+ PAST_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Toàn bộ đơn vị địch đã bị bán làm nô lệ."
+ PAST_THIRD_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Toàn bộ đơn vị địch đã bị bán làm nô lệ."
+
+ army_losses_in_war: "Tổn thất lục quân trong [war|e]"
+ enemy_army_losses_in_war: "Tổn thất lục quân địch trong [war|e]"
+ losses_to_disease: "Tổn thất do [disease|e]"

@@ -1,0 +1,35 @@
+l_english:
+ HAS_PROP_FORTS_IN_LOC: "Có $NUM|Y$ cấp công sự, tạo [zone_of_control|e] bao phủ các [locations|e] lân cận."
+ HAS_FORTS_IN_LOC: "Có $NUM|Y$ cấp công sự cơ bản."
+ HAS_CITY_WALLS_IN_LOC: "Có [BUILDING_TYPE.GetName] (cấp [fort|e] tối thiểu: $NUM|Y$). Tường thành không cộng dồn với một [fort|e] thực thụ."
+ INFLUENCE_FORT_ENTRY: "Nằm trong [zone_of_control|e] của [LOCATION.GetName]."
+ FORT_FLIPPING: "#T Thay đổi quyền kiểm soát#!\nQuyền [controller] của @location!$PROV|Y$ đang chuyển sang $FLIPPER|Y$ do [fort|e] tại $FLIPPINGLOCATION|Y$.\nTiến độ: $PERCENT|Y2%$."
+ CAPITAL_FLIPPING: "#T Thay đổi quyền kiểm soát#!\nQuyền [controller] của @location!$PROV|Y$ đang chuyển sang $FLIPPER|Y$ do họ kiểm soát [province_capital|e] tại @location! $FLIPPINGLOCATION|Y$.\nTiến độ: $PERCENT|Y2%$."
+ FORT_FLIPPING_SLIPPING: "@location!$PROV$ lại đang dần tuột khỏi quyền kiểm soát của $FLIPPER$. Tiến độ: $PERCENT|Y%$."
+ HAS_NO_FORTS: "Không có [forts|e] và không nằm trong [zone_of_control|e]."
+
+ APPLY_MILITARY_STANCE_TO_ALL: "Chọn lập trường quân sự cho tất cả các nước phụ thuộc của chúng ta"
+
+ normal_military_stance: "Bình thường"
+ normal_military_stance_desc: "[subject|e] sẽ áp dụng lối tác chiến cân bằng."
+ normal_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ áp dụng lối tác chiến cân bằng."
+
+ aggressive_military_stance: "Hiếu chiến"
+ aggressive_military_stance_desc: "[subject|e] sẽ chủ động tác chiến, ưu tiên mở các cuộc vây hãm và truy đuổi quân địch trên lãnh thổ của họ."
+ aggressive_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ chủ động tác chiến, ưu tiên mở các cuộc vây hãm và truy đuổi quân địch trên lãnh thổ của họ."
+
+ supportive_military_stance: "Hỗ trợ"
+ supportive_military_stance_desc: "[subject|e] sẽ thiên về hỗ trợ trong tác chiến, giúp đỡ các đơn vị của chúng ta."
+ supportive_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ thiên về hỗ trợ trong tác chiến, giúp đỡ các đơn vị của chúng ta."
+
+ passive_military_stance: "Thụ động"
+ passive_military_stance_desc: "[subject|e] sẽ hành động thận trọng, ưu tiên các hoạt động ít rủi ro như phong tỏa và bảo vệ lãnh thổ đồng minh."
+ passive_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ hành động thận trọng, ưu tiên các hoạt động ít rủi ro như phong tỏa và bảo vệ lãnh thổ đồng minh."
+
+ defensive_military_stance: "Phòng thủ"
+ defensive_military_stance_desc: "[subject|e] sẽ tập trung phòng thủ, chỉ ngăn chặn đối phương hoạt động trong lãnh thổ đồng minh."
+ defensive_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ tập trung phòng thủ, chỉ ngăn chặn đối phương hoạt động trong lãnh thổ đồng minh."
+
+ siege_raider_military_stance: "Chuyên vây thành"
+ siege_raider_military_stance_desc: "[subject|e] sẽ chỉ tập trung vây hãm công sự địch và hỗ trợ các cuộc vây hãm của chúng ta, tránh giao chiến ngoài thực địa khi có thể."
+ siege_raider_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ chỉ tập trung vây hãm công sự địch và hỗ trợ các cuộc vây hãm của chúng ta, tránh giao chiến ngoài thực địa khi có thể."

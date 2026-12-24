@@ -282,7 +282,7 @@ l_english:
  ERROR_CLICK_CTRL: "Xóa các lỗi hiện tại"
  ERROR_CLICK_RIGHT: "Mở trình xem nhật ký"
  CONFIRM: "Xác nhận"
- NO_MODIFIERS: "Không có yếu tố điều chỉnh."
+ NO_MODIFIERS: "Không có hiệu ứng điều chỉnh nào."
  LOCATION_SPECIFIC_LOBBY_DESCRIPTION: "[COUNTRY.GetName] cũng nhận được các Công trình và Lực lượng trưng tập độc quyền sau:\n$BONUSES$"
  COUNTRY_SUMMARY_SPECIFIC_LOBBY_DESCRIPTION_TT: "Tóm tắt quốc gia"
  COUNTRY_EVENTS_SPECIFIC_LOBBY_DESCRIPTION_TT: "Sự kiện quốc gia"
