@@ -629,7 +629,7 @@ l_english:
  MARKET_UPGRADEABLE_BUILDING_TYPE_LEVELS_BREAKDOWN_ENTRY: "[LOCATION.GetRank.GetIcon] [LOCATION.GetName]: $NUM|L$"
  MARKET_UPGRADEABLE_BUILDING_TYPE_LEVELS_BREAKDOWN_TITLE: "Cấp độ [UpgradeableBuildingTypeLevels.GetBuildingType.GetName] có thể nâng cấp theo [location]"
  MARKET_UPGRADEABLE_BUILDING_LEVELS_COLUMN: "Cấp [building]"
- BUILD_GOODS_BUILDINGS: "Xây [game_concept_buildings] có thể sản xuất [GoodItem.GetGoods.GetName]"
+ BUILD_GOODS_BUILDINGS: "Xây $game_concept_buildings$ có thể sản xuất [GoodItem.GetGoods.GetName]"
  NO_GOODS_BUILDINGS: "@trigger_no! Không có $game_concept_buildings$ nào có thể sản xuất [GoodItem.GetGoods.GetName]"
  BUILD_GOODS_BUILDINGS_ACTION: "Xây $game_concept_buildings$ sản xuất [GoodItem.GetGoods.GetName]"
  NO_GOODS_BUILDINGS_ACTION: "@trigger_no! Không có $game_concept_buildings$ sản xuất [GoodItem.GetGoods.GetName]"
