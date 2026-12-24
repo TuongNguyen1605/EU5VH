@@ -415,3 +415,8 @@ l_english:
  CUR_POP_DEMANDS: "Nhu cầu hiện tại"
  INFLATION_GOODS_DEMAND: "Thêm các [demands|e] sau vào [MARKET.GetName]"
  INFLATION_GOODS_DEMAND_ENTRY: "$NAME$: $VAL|V2$"
+ GOODS_ON_MARKET_NAME: "[GOODS.GetIconNoKey][GOODS.GetNameWithNoTooltip]"
+ GOODS_ON_MARKET_NAME_ICON: "[GOODS.GetIconNoKey]"
+ GOODS_PRODUCED_INFLATION: "$SIZE|2$[GOODS.GetIcon][GOODS.GetName] được sản xuất: $VAL|-=%2$"
+ GOODS_PRODUCED_INFLATION_P: "$SIZE|2$[GOODS.GetIcon][GOODS.GetName] được sản xuất: $VAL|+=%2$"
+ RELIGION_COUNTRY_LIST_DET: "Chúng ta biết có $NUM|V$ [countries] theo đức tin [RELIGION.GetAdjectiveWithNoTooltip]."
