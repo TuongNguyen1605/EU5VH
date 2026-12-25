@@ -2,3 +2,5 @@
  flavor_bri.1.title: "Catholicon Armoricum"
  flavor_bri.1.desc: "Năm 1464, Jehan Lagadeuc biên soạn cuốn từ điển tam ngữ đầu tiên, gồm các từ bằng tiếng Latinh, Breton và Pháp. Công trình phi thường này là cuốn từ điển đầu tiên được biên soạn bằng tiếng Breton hoặc tiếng Pháp. Bằng cách phổ biến các bản sao của Catholicon, chúng ta có thể chứng minh rằng tiếng Breton cũng xứng đáng được coi là một ngôn ngữ lớn như tiếng Pháp."
  flavor_bri.1.a: "Brittany muôn năm!"
+
+ flavor_bri.1.entry: "$flavor_bri.1.title$"
