@@ -1,0 +1,160 @@
+l_english:
+ #Continents
+ africa: "Châu Phi"
+ america: "Châu Mỹ"
+ asia: "Châu Á"
+ europe: "Châu Âu"
+ oceania: "Châu Đại Dương"
+ ocean_continent: "Các Đại Dương Thế Giới"
+
+ #Subcontinents
+  #Africa
+ central_africa: "Trung Phi"
+ east_africa: "Đông Phi"
+ north_africa: "Bắc Phi"
+ southern_africa: "Nam Phi"
+ west_africa: "Tây Phi"
+ central_africa_region: "Trung Phi"
+  #America
+ north_america: "Bắc Mỹ"
+ south_america: "Nam Mỹ"
+  #Asia
+ central_asia: "Trung Á"
+ china: "Trung Hoa"
+ east_asia: "Đông Á"
+ middle_east: "Trung Đông"
+ north_asia: "Bắc Á"
+ india: "Ấn Độ"
+ south_asia: "Nam Á"
+ hindustan_region: "Hindustan"
+ south_east_asia: "Đông Nam Á"
+  #Europe
+ eastern_europe: "Đông Âu"
+ western_europe: "Tây Âu"
+  #Oceania
+ pacific_islands: "Quần đảo Thái Bình Dương"
+ australia: "Úc"
+ polynesia_region: "Polynesia"
+ australasia: "Úc - Á"
+  #Ocean Continent
+ ocean_sub_continent: "Đại dương"
+ north_atlantic_ocean_sub_continent: "Bắc Đại Tây Dương"
+ south_atlantic_sub_continent: "Nam Đại Tây Dương"
+ indian_ocean_sub_continent: "Ấn Độ Dương"
+ north_pacific_ocean_sub_continent: "Bắc Thái Bình Dương"
+ south_pacific_ocean_sub_continent: "Nam Thái Bình Dương"
+ antarctic_ocean_sub_continent: "Nam Đại Dương"
+ atlantic_ocean_continent: "Đại Tây Dương"
+ indian_ocean_continent: "Ấn Độ Dương"
+ pacific_ocean_continent: "Thái Bình Dương"
+ antarctic_ocean_continent: "Nam Đại Dương"
+ north_atlantic_islands_region: "Quần đảo Bắc Đại Tây Dương"
+ macaronesia_region: "Macaronesia"
+ central_india_region: "Trung Ấn"
+
+#Regions
+  #Africa
+    #Central Africa
+ kongo_region: "Kongo"
+    #East Africa
+ great_lakes_region: "Ngũ Đại Hồ Phi"
+ ethiopia_region: "Ethiopia"
+ nubia_region: "Nubia"
+ somalia_region: "Somalia"
+ madagascar_region: "Madagascar"
+ swahili_coast_region: "Bờ biển Swahili"
+    #North Africa
+ egypt_region: "Ai Cập"
+ maghreb_region: "Maghreb"
+ maghreb_region_ADJ: "Maghreb"
+    #South Africa
+ southern_africa_region: "Nam Phi"
+ zimbabwe_region: "Zimbabwe"
+ southern_africa_islands_region: "Quần đảo Nam Phi"
+    #West Africa
+ sahel_region: "Sahel"
+ guinea_region: "Guinea"
+  #America
+    #North America
+ canada_region: "Canada"
+ east_coast_region: "Bờ Đông"
+ great_plains_region: "Đại Bình Nguyên"
+ caribbean_region: "Caribê"
+ central_america_region: "Trung Mỹ"
+ mesoamerica_region: "Trung Mỹ cổ"
+ aridoamerica_region: "Aridoamerica"
+ west_coast_region: "Bờ Tây"
+ alaska_region: "Alaska"
+    #South America
+ brazil_region: "Brazil"
+ colombia_region: "Colombia"
+ la_plata_region: "La Plata"
+ andes_region: "Andes"
+ chaco_region: "Chaco"
+  #Asia
+    #Central Asia
+ khorasan_region: "Khorasan"
+    #East Asia
+ east_china_region: "Đông Trung Hoa"
+ japan_region: "Nhật Bản"
+ korea_region: "Triều Tiên"
+ manchuria_region: "Mãn Châu"
+ mongolia_region: "Mông Cổ"
+ north_china_region: "Bắc Trung Hoa"
+ south_china_region: "Nam Trung Hoa"
+ tibet_region: "Tây Tạng"
+ west_china_region: "Tây Trung Hoa"
+ xinjiang_region: "Tân Cương"
+    #Middle East
+ anatolia_region: "Anatolia"
+ arabia_region: "Ả Rập"
+ crescent_region: "Lưỡi Liềm Màu Mỡ"
+ persia_region: "Ba Tư"
+    #North Asia
+ east_siberia_region: "Đông Siberia"
+ west_siberia_region: "Tây Siberia"
+    #South Asia
+ bengal_region: "Bengal"
+ deccan_region: "Deccan"
+ western_india_region: "Tây Ấn"
+    #Southeast Asia
+ indochina_region: "Đông Dương"
+ indonesia_region: "Indonesia"
+  #Europe
+    #Eastern Europe
+ balkan_region: "Balkan"
+ carpathia_region: "Carpathia"
+ caucasus_region: "Kavkaz"
+ poland: "Ba Lan"
+ baltic_region: "Baltic"
+ ruthenia_region: "Ruthenia"
+ russian_region: "Nga"
+ steppes_region: "Thảo nguyên Pontic"
+ ural_region: "Ural"
+
+    #Western Europe
+ france_region: "Pháp"
+ great_britain_region: "Anh Quốc"
+ iberia_region: "Iberia"
+ iberia_region_ADJ: "Iberia"
+ ireland_region: "Ireland"
+ italy_region: "Ý"
+ north_german_region: "Bắc Đức"
+ scandinavian_region: "Scandinavia"
+ south_german_region: "Nam Đức"
+  #Oceania
+    #Australia
+ australia_region: "Úc"
+    #Polynesia
+ new_zealand_region: "New Zealand"
+ micronesia_region: "Micronesia"
+ melanesia_region: "Melanesia"
+  #Ocean Continent
+    #Ocean Subcontinent
+ ocean_region: "Đại dương"
+ north_atlantic_ocean_region: "Bắc Đại Tây Dương"
+ south_atlantic_region: "Nam Đại Tây Dương"
+ indian_ocean_region: "Ấn Độ Dương"
+ north_pacific_ocean_region: "Bắc Thái Bình Dương"
+ south_pacific_ocean_region: "Nam Thái Bình Dương"
+ antarctic_ocean_region: "Nam Đại Dương"
