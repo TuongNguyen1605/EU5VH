@@ -2969,6 +2969,16 @@
 "flavor_bri.1.desc": "c726c0adc4",
 "flavor_bri.1.title": "0d4028d351"
 },
+"events/DHE/flavor_dah_l_english.yml": {
+"flavor_dah.1.a": "5e6881101d",
+"flavor_dah.1.a.entry": "3874ad6e03",
+"flavor_dah.1.b": "51123bef15",
+"flavor_dah.1.c": "91e73e092b",
+"flavor_dah.2.a": "f4f9da491c",
+"flavor_dah_released_desc_common": "ca3835c4d6",
+"flavor_dah_released_title_common": "d16e5a6fc8",
+"flavor_dah_variable_tt": "c9f929c8bc"
+},
 "events/DHE/flavor_dit_l_english.yml": {
 "flavor_dit.1.a": "996cfa88bf",
 "flavor_dit.1.b": "631443744d",
@@ -2999,6 +3009,18 @@
 "flavor_oyo.1.a": "6de7c9db4c",
 "flavor_oyo.1.b": "d63eaa64b9",
 "flavor_oyo.1.desc": "d7f7bc4da3"
+},
+"events/DHE/flavor_sav_l_english.yml": {
+"flavor_sav.1.a": "412a22ddae",
+"flavor_sav.1.desc": "447acd2851",
+"flavor_sav.1.title": "d20180bd15"
+},
+"events/DHE/flavor_tri_l_english.yml": {
+"flavor_tri.1.a": "165d1f2872",
+"flavor_tri.1.a.entry": "d738feefc7",
+"flavor_tri.1.b": "5ecfe253de",
+"flavor_tri.1.b.entry": "c9eb587a1c",
+"flavor_tri.1.desc": "fda938f37c"
 },
 "events/DHE/flavor_wal_l_english.yml": {
 "flavor_wal.1.a": "bf9ef46de3",
@@ -3032,6 +3054,12 @@
 "exploration_success.1.b": "988c755c52",
 "exploration_success.1.desc": "07fef6dcab",
 "exploration_success.1.title": "3786eb3a57"
+},
+"events/government/government_conversion_l_english.yml": {
+"government_conversion_events.conversion_complete.a": "6a7cab9e0a",
+"government_conversion_events.conversion_complete.desc": "6bd09cb7b6",
+"government_conversion_events.conversion_complete.title": "34d1d8b8a1",
+"government_conversion_events.conversion_complete.title_fallback": "f23d1ea4ee"
 },
 "events/government/kritarchy_events_l_english.yml": {
 "kritarchy_events.1.a": "8fd53fd02a",

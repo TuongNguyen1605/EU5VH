@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  flavor_dah_released_desc_common: "Dân tộc [ShowCultureName('fon')] tại [ShowAreaName('gold_coast_area')] đã tập hợp thành [GetCountry('DAH').GetName], dưới quyền cai trị của [target_character.GetName]. Họ nuôi chí hướng quân sự, sẵn sàng tiếp tục bành trướng khắp [ShowRegionName('guinea_region')]."
  flavor_dah_released_title_common: "Thành lập [GetCountry('DAH').GetNameWithNoTooltip]"
  flavor_dah_variable_tt: "[ShowProvinceDefinitionName('fon_province')] chưa được thực dân hóa"

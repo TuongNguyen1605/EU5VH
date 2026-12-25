@@ -19,6 +19,7 @@ Không tạo locale `l_vietnamese` ở giai đoạn này.
 3. Commit cả bản dịch lẫn đầu ra.
 
 Không thêm hay sửa file trong `main_menu/`. Script sẽ dừng nếu phát hiện, để khỏi xóa mất bản dịch.
+Nếu đã lỡ ghi vào đó, chạy `python3 tools/absorb.py` để chuyển sang `translation/`.
 
 Khi game cập nhật: thay `source/`, chạy build và rà các mục "English đã đổi" và "Key không còn trong nguồn".
 Sau khi rà xong, chạy `python3 tools/build.py --update-lock` để chốt mốc mới.

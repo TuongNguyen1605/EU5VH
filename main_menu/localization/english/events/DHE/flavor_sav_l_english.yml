@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  flavor_sav.1.title: "Cung điện Venaria"
  flavor_sav.1.entry: "$flavor_sav.1.title$"
  flavor_sav.1.desc: "Là minh chứng cho sự huy hoàng và giá trị lịch sử, dinh thự hoàng gia xa hoa này tại [ShowLocationNameWithNoTooltip('turin')] được bao quanh bởi những khu vườn rộng lớn, cùng các chi tiết kiến trúc Baroque tinh xảo và dấu ấn của [ShowInstitutionName('renaissance')]. Các triều thần trong cung điện được chiêm ngưỡng những căn phòng trang hoàng lộng lẫy, mỗi nơi đều kể lại một câu chuyện về quá khứ vương giả và hứa hẹn một tương lai huy hoàng.\n\nNhững khu vườn bát ngát, điểm tô bởi đài phun nước và tượng điêu khắc tráng lệ, đem đến chốn nghỉ ngơi thanh bình. Cung điện Venaria không chỉ là báu vật văn hóa mà còn là nơi tổ chức nhiều sự kiện và triển lãm, đón tiếp các sứ thần ngoại quốc đến thưởng lãm di sản phong phú nơi đây. Dưới sự chăm nom tận tụy và am tường văn hóa của chúng ta, cung điện là biểu tượng rực rỡ cho di sản kiến trúc và văn hóa của [ROOT.GetCountry.GetName]."
