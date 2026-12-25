@@ -33,7 +33,7 @@
  wokou_events.100.desc: "Đời sống tồi tệ và cảnh khốn cùng là những điều mô tả rõ nhất về các hòn đảo phía tây [ShowRegionName('japan_region')]. Bất chấp những nỗ lực cao quý của chúng ta, mức độ kiểm soát tại đó vẫn yếu ớt, và các thị tộc địa phương không phải lúc nào cũng ngăn được dân chúng phạm pháp. Hậu quả là nạn hải tặc hoành hành, không chỉ ảnh hưởng đến nội hải của chúng ta tại [ShowProvinceDefinitionName('seto_sea')] mà còn cả vùng biển quốc tế quanh [ShowRegionName('korea_region')] và $china$.\n\nVấn nạn vốn tồn tại từ trước nay càng nghiêm trọng hơn, khi một lãnh chúa đã tập trung được quyền lực và liên kết các thế lực để thành lập [target_country.GetLongName], đặt căn cứ tại [target_location.GetName]."
  wokou_events.100.a: "Mong rằng chúng ta sẽ không trở thành mục tiêu." 
  wokou_events.100.b: "Ước gì chúng ta cũng có thể sống một cuộc đời như thế."
- wokou_warning_tt: "Các quốc gia [ROOT.GetCountry.Custom('GetWokouName')] sở hữu [government_reform|e] [ShowGovernmentReformName('pirate_brethren_reform')], và sự hiện diện của họ gần lãnh thổ chúng ta sẽ gây ra những [events|e] bất lợi."
+ wokou_warning_tt: "Các quốc gia [ROOT.GetCountry.Custom('GetWokouName')] sở hữu [ShowGovernmentReformName('pirate_brethren_reform')] [government_reform|e], và sự hiện diện của họ gần lãnh thổ chúng ta sẽ gây ra những [events|e] bất lợi."
 
  wokou_events.101.title: "Thi hành [ShowPolicyNameWithNoTooltip('haijin_policy')]"
  wokou_events.101.entry: "Thi hành Chính sách Hải cấm"
@@ -47,7 +47,7 @@
  wokou_events.102.b: "$wokou_events.100.b$"
  
  wokou_events.200.title: "Những cuộc tập kích [ROOT.GetCountry.Custom('GetWokouName')|U] không ngừng"
- wokou_events.200.desc: "Lũ hải tặc đê tiện của [pirate_country.GetName] đã liên tục cướp phá bờ biển chúng ta trong vài năm qua. Dù hoạt động của [ROOT.GetCountry.Custom('GetWokouName')|l] vốn chẳng xa lạ, lần này tình hình đã khác: lũ khốn ấy được một thế lực bảo trợ là [target_country.GetName] chống lưng. Chúng ta phải hành động và gây sức ép lên vị [target_country.GetGovernment.GetRulerTitle] [target_country.GetAdjectiveWithNoTooltip], để nạn hải tặc không bao giờ còn hoành hành trên vùng biển [ROOT.GetCountry.GetNameWithNoTooltip]."
+ wokou_events.200.desc: "Lũ hải tặc đê tiện của [pirate_country.GetName] đã liên tục cướp phá bờ biển chúng ta trong vài năm qua. Dù hoạt động của [ROOT.GetCountry.Custom('GetWokouName')|l] vốn chẳng xa lạ, lần này tình hình đã khác: lũ khốn ấy được một thế lực bảo trợ là [target_country.GetName] chống lưng. Chúng ta phải hành động và gây sức ép lên [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetRulerTitle], để nạn hải tặc không bao giờ còn hoành hành trên vùng biển [ROOT.GetCountry.GetNameWithNoTooltip]."
  wokou_events.200.a: "Đe dọa [target_country.GetLongNameWithNoTooltip] bằng sự trừng phạt."
  wokou_events.200.b: "Chúng ta không có vị thế để đưa ra yêu sách như vậy."
  
