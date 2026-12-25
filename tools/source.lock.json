@@ -4379,6 +4379,17 @@
 "civil_war.1.title": "ee8b6470d6",
 "civil_war_game_over": "874693f60d"
 },
+"events/colonial_federation_events_l_english.yml": {
+"colonial_federation_break_away_tt": "037c65fd20",
+"colonial_federation_events.1000.a": "7f779e45cf",
+"colonial_federation_events.1000.desc": "01faff1ff0",
+"colonial_federation_events.1000.title": "3bddb558d6",
+"colonial_federation_events.1001.a": "2877b1bbb9",
+"colonial_federation_events.1001.b": "4ba78baf8f",
+"colonial_federation_events.1001.desc": "0313fd95af",
+"colonial_federation_events.1001.title": "5342284b44",
+"colonial_federation_unify_the_io_tt": "7accdd4588"
+},
 "events/colonization/conquistador_l_english.yml": {
 "conquistador.1.a": "5cb9cba4a5",
 "conquistador.1.desc": "f03ddb300f",
