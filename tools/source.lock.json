@@ -2768,6 +2768,19 @@
 "verb_conceived": "b07588c91a",
 "verb_sired": "cb911b0ed7"
 },
+"decisions/aragon_decisions_l_english.yml": {
+"ara_coronate_ruler.b": "a007908073",
+"ara_coronate_ruler.desc": "4685ddb926",
+"ara_coronate_ruler.desc.entry": "f26f38cdbf"
+},
+"decisions/flavor_decisions_jap_l_english.yml": {
+"jap_adopt_japan_identity_decision.a": "2e4b57c7e2",
+"jap_adopt_japan_identity_decision.color_tt": "911b516116",
+"jap_adopt_japan_identity_decision.desc": "fed08812e2",
+"jap_adopt_japan_identity_decision.historical_info": "53cfaad8cc",
+"jap_adopt_japan_identity_decision.not_yamato_tt": "476cba417a",
+"jap_adopt_japan_identity_decision.title": "c2c424bbee"
+},
 "decisions/granada_decisions_l_english.yml": {
 "gra_expand_seda_de_granada.a": "eff9ace21f",
 "gra_expand_seda_de_granada.desc": "ef6200d040",
@@ -2985,6 +2998,21 @@
 "flavor_dit.1.desc": "ed60560d5a",
 "flavor_dit.1.title": "ffa67f88ba"
 },
+"events/DHE/flavor_grm_l_english.yml": {
+"flavor_grm.1.b": "e7a88ce483",
+"flavor_grm.1.desc": "baed4df313",
+"flavor_grm.1.historical_info": "e91a663b46",
+"flavor_grm.1.title": "0a6eb12719"
+},
+"events/DHE/flavor_jol_l_english.yml": {
+"flavor_jol.1.a": "e36d45e3e2",
+"flavor_jol.1.a.entry": "8ff2ab16ef",
+"flavor_jol.1.b": "76bbb34475",
+"flavor_jol.1.b.entry": "de5bf54187",
+"flavor_jol.1.desc": "58d5fa7462",
+"flavor_jol.1.title": "4d7101cdd3",
+"jol_convert_nobility_tt": "cb1488824b"
+},
 "events/DHE/flavor_kol_l_english.yml": {
 "flavor_kol.1.a": "0310fed072",
 "flavor_kol.1.b": "064c701e5c",
@@ -3005,6 +3033,14 @@
 "flavor_nur.1.entry": "45e31ab5eb",
 "target_character_vanishes_tt": "647fe621a7"
 },
+"events/DHE/flavor_orm_oma_l_english.yml": {
+"flavor_orm_oma.1.a": "7a03159b4b",
+"flavor_orm_oma.1.b": "844d67f3f7",
+"flavor_orm_oma.1.desc": "ec3cff29df",
+"flavor_orm_oma.1.title": "5e172ed668",
+"flavor_orm_oma.2.a": "129992cdec",
+"flavor_orm_oma.2.desc": "1b7f9d9a71"
+},
 "events/DHE/flavor_oyo_l_english.yml": {
 "flavor_oyo.1.a": "6de7c9db4c",
 "flavor_oyo.1.b": "d63eaa64b9",
@@ -3014,6 +3050,13 @@
 "flavor_sav.1.a": "412a22ddae",
 "flavor_sav.1.desc": "447acd2851",
 "flavor_sav.1.title": "d20180bd15"
+},
+"events/DHE/flavor_sca_l_english.yml": {
+"flavor_sca.1.a": "a22c81e561",
+"flavor_sca.1.desc": "1027f60fa9",
+"flavor_sca.1.entry": "1a718eef38",
+"flavor_sca.1.historical_info": "1de7754ac8",
+"flavor_sca.1.title": "cf851c2ce7"
 },
 "events/DHE/flavor_tri_l_english.yml": {
 "flavor_tri.1.a": "165d1f2872",
@@ -3040,6 +3083,19 @@
 "civil_war.1.desc": "a3ed69e02e",
 "civil_war.1.title": "ee8b6470d6",
 "civil_war_game_over": "874693f60d"
+},
+"events/colonization/conquistador_l_english.yml": {
+"conquistador.1.a": "5cb9cba4a5",
+"conquistador.1.desc": "f03ddb300f",
+"conquistador.1.title": "63adc72fa1",
+"conquistador.10.a": "bbcf17b18b",
+"conquistador.10.b": "745fa7b692",
+"conquistador.10.desc": "1e887f1c5f",
+"conquistador.10.title": "b3e93248f3",
+"conquistador.11.a": "64fb2a6953",
+"conquistador.11.b": "6ab9ebc8b6",
+"conquistador.11.desc": "38d40af14a",
+"conquistador.11.title": "a3bb827ba4"
 },
 "events/economy/market_decline_l_english.yml": {
 "market_decline.1.a": "0f1433c657",
@@ -3077,6 +3133,14 @@
 "events/situations/diseases_events_l_english.yml": {
 "diseases.1.desc": "f1695f8989",
 "diseases.1.title": "ad9116e5f8"
+},
+"events/thalassocracy_events_l_english.yml": {
+"thalassocracy_events.1.a": "ebbf773899",
+"thalassocracy_events.1.b": "6c2ac4d194",
+"thalassocracy_events.1.desc_failure": "6ea123bca2",
+"thalassocracy_events.1.desc_success": "1e694350d5",
+"thalassocracy_events.1.title": "f34dc77d6a",
+"unlock_thalassocracy_reform_tt": "acd29191bb"
 },
 "game_concepts_l_english.yml": {
 "game_concept_advance": "67e70c3c1a",

@@ -1,13 +1,11 @@
-l_english:
+﻿l_english:
  conquistador.1.title: "Chinh Phục [SCOPE.sLocation('target_location').GetNameWithNoTooltip]"
  conquistador.1.desc: "Nhà chinh phục của chúng ta đã đến [SCOPE.sLocation('target_location').GetName], sẵn sàng mở rộng ảnh hưởng của quốc gia."
  conquistador.1.a: "Hãy xem chúng ta có thể tìm thấy điều gì!"
-
  conquistador.10.title: "Chinh Phục [ROOT.GetLocation.GetNameWithNoTooltip]"
  conquistador.10.desc: "Chúng ta đã chiếm thêm lãnh thổ, làm giàu cho bản thân, đem lại uy danh lớn lao cho [ROOT.GetLocation.GetOwner.GetDiplomacy.GetOverlord.GetLongName] và vinh quang cho [former_overlord.GetReligion.GetGodName]!"
  conquistador.10.a: "Vẫn còn nhiều của cải đang chờ chúng ta!"
  conquistador.10.b: "Chúng ta cần viện trợ để cai quản vùng đất này!"
-
  conquistador.11.title: "Thuộc Địa của [conquistador_country.GetGovernment.GetRuler.GetNameWithNoTooltip]"
  conquistador.11.desc: "[conquistador_country.GetLongName] đang yêu cầu chúng ta trợ giúp để chính thức trở thành một quốc gia phụ thuộc của ta, qua đó lập nên một Quốc gia Thuộc địa!"
  conquistador.11.a: "Đây quả là một giải pháp tuyệt diệu!"
