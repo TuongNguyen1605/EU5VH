@@ -452,3 +452,6 @@
  random_event.112.a: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] muốn mua thì mua, không thì thôi!"
  random_event.112.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] mới là bên có lỗi."
  random_event.112.c: "Toàn chuyện tranh cãi vặt vãnh..."
+ following_happens_because_of_peasants_free_peasantry_tt: "#Y Những điều sau đây sẽ xảy ra vì chúng ta đã ban cho [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] của mình [ShowEstatePrivilegeName('peasants_free_peasantry')] [estate_privilege|e]:#!"
+ merchants_not_supported: "Thương nhân không được hỗ trợ"
+ opinion_united_in_faith: "Đồng đạo tín ngưỡng"
