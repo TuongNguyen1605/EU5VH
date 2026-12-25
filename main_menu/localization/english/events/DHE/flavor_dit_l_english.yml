@@ -1,6 +1,0 @@
-﻿l_english:
- flavor_dit.1.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
- flavor_dit.1.entry: "$flavor_dit.1.title$"
- flavor_dit.1.desc: "Những vùng đất do [ShowPopTypeName('peasants')] của chúng ta canh tác ít được thế giới bên ngoài chú ý, khiến các cộng đồng tự quản dần hình thành, cách xa ảnh hưởng của bất kỳ tầng lớp [ShowPopTypeName('nobles')] nào. Có lẽ đã đến lúc cởi bỏ những ràng buộc cuối cùng với trật tự phong kiến tại [ShowContinentName('europe')] và đón nhận cơ cấu của [ShowGovernmentReformName('peasant_republic_reform')], thể chế đã dẫn dắt chúng ta suốt nhiều thế kỷ."
- flavor_dit.1.a: "Hòa bình cho những túp lều! Chiến tranh với những cung điện!"
- flavor_dit.1.b: "Điều này có vẻ quá cấp tiến."
