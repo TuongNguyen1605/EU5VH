@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  HIDE_OUTDATED_SAVES_IS_OFF: "#T Chỉ hiển thị bản lưu tương thích #!\nẨn các bản lưu không tương thích với phiên bản trò chơi hiện tại."
  HIDE_OUTDATED_SAVES_IS_ON: "#T Hiển thị mọi bản lưu #!\nHiển thị cả các bản lưu không tương thích với phiên bản trò chơi hiện tại."
  SAVE_BUTTON_DISABLED: "@trigger_no! Chỉ có thể tự động lưu trò chơi ở chế độ Ironman."
@@ -15,11 +15,13 @@ l_english:
  PAUSE_MENU_ACHIEVEMENTS_TOOLTIP: "Mở danh sách thành tựu"
  PAUSE_MENU_EXIT_TOOLTIP: "Rời trò chơi hiện tại, thoát ra màn hình nền hoặc quay về menu chính"
  PAUSE_MENU_SWITCH_COUNTRY: "Bản đồ thế giới"
+
+ #Multiplayer Lobby
  FRONTEND_GOTO_LOBBY: "Màn hình chọn quốc gia nhiều người chơi"
  BACK_LOBBY: "Quay lại màn hình chọn quốc gia"
+ LOBBY_UNAVAILABLE_IRONMAN: "@trigger_no! Bản đồ thế giới không khả dụng trong Ironman."
  LOBBY_UNAVAILABLE_LOGIN: "@trigger_no! Hãy đăng nhập tài khoản Paradox để chơi ở chế độ nhiều người chơi."
  LOBBY_UNAVAILABLE_USERNAME: "@trigger_no! Bạn cần đặt tên người dùng để chơi ở chế độ nhiều người chơi. Có thể đặt tên trong cửa sổ Tài khoản."
- LOBBY_UNAVAILABLE_IRONMAN: "@trigger_no! Bản đồ thế giới không khả dụng trong Ironman."
  PAUSE_MENU_INVITE: "Mời thêm người chơi bằng cách gửi ID máy chủ:\n[GetServerInfo.GetServerID]"
  COPY_CLIPBUFFER_TT: "#T Sao chép ID máy chủ vào bảng tạm #!\nNgười chơi khác có thể dùng ID này để tham gia trực tiếp vào trò chơi nhiều người chơi."
  COPY_CLIPBUFFER_TT_TILTE: "Sao chép ID máy chủ vào bảng tạm"

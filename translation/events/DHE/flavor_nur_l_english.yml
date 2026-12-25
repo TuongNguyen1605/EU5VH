@@ -1,0 +1,7 @@
+﻿l_english:
+ flavor_nur.1.entry: "Ulman Stromer, thương nhân Nürnberg"
+ flavor_nur.1.desc: "Hiếm có ai đạt được thành tựu trong đời như [target_character.GetName]. Xuất thân từ một gia đình thương nhân, [target_character.GetShortNameWithNoTooltip] đã gặt hái thành công vang dội trong các hoạt động kinh doanh khắp [ShowRegionName('italy_region')]. Toàn bộ mạng lưới thương mại do gia tộc ông gây dựng đóng góp phần lớn vào khối tài sản lưu chuyển trên bán đảo trù phú ấy. Tuy nhiên, theo năm tháng, vị thương nhân lừng danh mong muốn trở về quê nhà và bắt đầu đầu tư vào các thị trường của chúng ta, thậm chí còn mang theo nhiều cải tiến từ [ShowRegionNameWithNoTooltip('italy_region')]..."
+ flavor_nur.1.a: "Chào mừng ông trở về!"
+ flavor_nur.1.b: "Chúng ta không đủ khả năng cho những điều xa xỉ ấy!"
+ flavor_nur.1.c: "Chúng ta đành phải kính cẩn từ chối..."
+ target_character_vanishes_tt: "[target_character.GetShortNameWithNoTooltip] sẽ biến mất"

@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  RICH_PRESENCE_MAIN_MENU: "Đang ở menu chính"
  RICH_PRESENCE_IN_LOBBY: "Đang ở sảnh"
  RICH_PRESENCE_PLAYING: "$STATUS$ với tư cách $COUNTRY$, năm $YEAR$"

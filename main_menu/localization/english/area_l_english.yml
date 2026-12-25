@@ -1,34 +1,50 @@
-l_english:
+﻿l_english:
+  #Africa
+    #Central Africa
+      #Kongo Region
  ngono_area: "Ngono"
+
+    #East Africa
+      #Great Lakes Region
  egaso_ngiro_area: "Ewaso Ng'iro"
  igombe_area: "Igombe"
  malawi_area: "Malawi Rift"
  rift_valley_area: "Rift Valley"
  victoria_area: "Hồ Victoria"
+      #Ethiopia Region
  central_ethiopia_area: "Trung Ethiopia"
  northern_ethiopia_area: "Bắc Ethiopia"
  southern_ethiopia_area: "Nam Ethiopia"
+      #Nubia Region
  butana_area: "Butana"
  darfur_area: "Kordofan"
  equatoria_area: "Equatoria"
  nubia_proper_area: "Nubia"
+      #Somalia Region
  inner_somalia_area: "Inner Somalia"
  northern_somalia_area: "Bắc Somalia"
  southern_somalia_area: "Nam Somalia"
+      #Madagascar Region
  east_african_island_area: "Quần đảo Đông Phi"
  east_madagascar_area: "Đông Madagascar"
  malagasy_highlands_area: "Vùng cao Malagasy"
  north_madagascar_area: "Bắc Madagascar"
  west_madagascar_area: "Tây Madagascar"
+      #Swahili Coast Region 
  mozambique_area: "Mozambique"
  rufiji_area: "Rufiji"
  ruvuma_lurio_area: "Ruvuma-Lurio"
  tana_area: "Tana"
  wami_area: "Wami"
+ 
+
+    #North Africa
+      #Egypt Region
  lower_egypt_area: "Hạ Egypt"
  upper_egypt_area: "Thượng Egypt"
  sinai_area: "Sinai"
  cyrenaica_area: "Cyrenaica"
+      #Maghreb Region
  algiers_area: "Al-Maġrib al-Awsat"
  atlas_high_plateau: "Cao nguyên cao Atlas"
  desert_area: "Sahara Oases"
@@ -38,6 +54,9 @@ l_english:
  sus_area: "$sus_province$"
  tripolitania_area: "Tripoli"
  tunis_area: "Al-Maġrib al-Adna"
+
+    #South Africa
+      #South Africa Region
  southern_africa_islands_area: "Quần đảo Nam Phi"
  goringhaikona_area: "Goringhaikona"
  umgungundlovu_area: "Umgungundlovu"
@@ -48,9 +67,13 @@ l_english:
  okavango_area: "Okavango"
  namib_area: "Namib"
  cape_area: "Cape"
+      #Zimbabwe Region
  limpopo_area: "Limpopo"
  zambezi_area: "Zambezi"
  save_area: "Save"
+
+    #West Africa
+      #Sahel Region
  adamawa_area: "Adamawa"
  air_area: "Air"
  bornu_area: "Bornu"
@@ -67,6 +90,7 @@ l_english:
  west_mossi_area: "Tây Mossi"
  western_sahara_area: "Tây Sahara"
  zarma_area: "Zarma"
+      #West Africa Region
  akan_area: "Akan"
  benin_area: "Benin"
  cameroon_highlands_area: "Vùng cao Cameroon"
@@ -84,6 +108,7 @@ l_english:
  upper_guinea_area: "Thượng Guinea"
  west_africa_coastline: "Duyên hải Tây Phi"
  yoruba_area: "Yoruba"
+        #Central Africa Region
  north_gabun_area: "Bắc Gabun"
  south_gabun_area: "Nam Gabun"
  west_kongo_area: "Tây Kongo"
@@ -97,6 +122,10 @@ l_english:
  kasongo_area: "Kasongo"
  east_kongo_area: "Đông Kongo"
  central_africa_area: "Trung Phi"
+
+  #America
+    #North America
+      #Canada Region
  greenland_area: "Greenland"
  greenland_sea_area: "Greenland Biển"
  icelandic_coast_area: "Icelandic Bờ biển"
@@ -127,10 +156,14 @@ l_english:
  hudson_bay_sea_zones_area: "Hudson Vịnh"
  lousiana_sea_zones_area: "Lousiana Biển"
  great_lakes_sea_zones_area: "Đại Các hồ"
+
+      #Caribbean Region
  cuba_area: "Cuba"
- hispaniola_area: "Hispaniola"
+ hispaniola_area: "Hispaniola" #Quisqueya
  lesser_antilles_area: "Lesser Antilles"
+      #Central America Region
  panama_area: "Panama"
+      #East Coast Region
  massachusetts_area: "Massachusetts"
  southern_new_england_area: "Nam Tân England"
  vermont_area: "Vermont"
@@ -157,6 +190,7 @@ l_english:
  wisconsin_area: "Wisconsin"
  alabama_area: "Alabama"
  mississippi_area: "Mississippi"
+  #Louisiana Region
  louisiana_area: "Louisiana"
  arkansas_area: "Arkansas"
  missouri_area: "Missouri"
@@ -171,10 +205,11 @@ l_english:
  badlands_area: "Wyoming"
  upper_missouri_area: "Thượng Missouri"
  athabasca_area: "Athabasca"
- saskatchewan_area: "Saskatchewan"
+ saskatchewan_area: "Saskatchewan" 
  keewatin_n_area: "Bắc Keewatin"
  red_river_area: "Red Sông"
  mascarene_islands_area: "Mascarene Quần đảo"
+      #Mesoamerica
  mexihko_area: "Mexihko"
  tlaxcala_area: "Tlaxcala"
  puebla_area: "Puebla"
@@ -198,6 +233,7 @@ l_english:
  kuskatan_area: "Kuskatan"
  imabite_area: "Imabite"
  nekokiaw_area: "Nekokiaw"
+       #Arido America
  zacatecas_area: "Tlacuitlapan"
  baja_area: "Hạ California"
  tahejoc_area: "Ge Kaachk Baasho"
@@ -206,6 +242,7 @@ l_english:
  guachichil_area: "Guachichil"
  texas_area: "Texas"
  shiewhibak_area: "Ali Shon"
+      #West Coast Region
  northwest_coast_area: "Tây Bắc Bờ biển"
  western_arctic_area: "Tây Bắc Băng Dương"
  alaxsxaq_area: "Alaxsxaq"
@@ -219,6 +256,8 @@ l_english:
  hawaii_sea_area: "Hawaii Biển"
  cascadia_area: "Cascadia"
  cascadia_sea_zones_area: "American Tây Bờ biển"
+    #South America
+      #Brazil Region
  amazon_area: "Amazon"
  tocantins_area: "Tocantins"
  mearim_area: "Mearim"
@@ -231,7 +270,10 @@ l_english:
  guapore_area: "Guapore"
  uruguay_area: "Uruguay"
  mato_grosso_area: "Mato Grosso"
+
+      #Colombia Region
  bogota_area: "Bogota"
+      #Andes Region
  quitu_area: "Quitu"
  chala_area: "Chala"
  atacama_area: "Atacama"
@@ -244,6 +286,7 @@ l_english:
  rupa_rupa_area: "Rupa Rupa"
  galapagos_area: "Galapagos"
  andes_sea_zones_area: "Andes Biển"
+      #Chaco Region
  chaco_area: "Chaco"
  la_plata_area: "La Plata"
  ngulumapu_area: "Ngulumapu"
@@ -258,6 +301,10 @@ l_english:
  falklands_area: "Falklands"
  south_georgia_area: "Nam Georgia"
  rapa_nui_area: "Rapa Nui"
+
+  #Asia
+    #Central Asia
+      #Khorasan Region
  badakhshan_area: "Badakhšān"
  desht_kipchak_area: "Desht-i Kipchak"
  eastern_khorasan_area: "Đông Ḫorāsān"
@@ -266,32 +313,36 @@ l_english:
  western_khorasan_area: "Tây Ḫorāsān"
  zhetysu_area: "Zhetysu"
  caspian_sea_area: "Caspian Biển"
- fujian_area: "Fújiàn"
- hunan_area: "Húnán"
- wuling_area: "Wǔlíng"
- hubei_area: "Húběi"
- jiangxi_area: "Jiāngxī"
- jiangnan_area: "Jiāngnán"
- huaidong_area: "Huáidōng"
- huaixi_area: "Huáixī"
- taiwan_area: "Táiwān"
- zhejiang_area: "Zhèjiāng"
+    #East Asia
+      #East China Region
+ fujian_area: "Fújiàn" #福建
+ hunan_area: "Húnán" #湖南
+ wuling_area: "Wǔlíng" #武陵
+ hubei_area: "Húběi" #湖北
+ jiangxi_area: "Jiāngxī" #江西
+ jiangnan_area: "Jiāngnán" #江南
+ huaidong_area: "Huáidōng" #淮东
+ huaixi_area: "Huáixī" #淮西
+ taiwan_area: "Táiwān" #台灣
+ zhejiang_area: "Zhèjiāng" #浙江
  east_china_coastline: "Đông China Duyên hải"
- ezo_area: "Ezo"
- hokurikudou_area: "Hokurikudō"
- kinai_area: "Kinai"
- nankaidou_area: "Nankaidō"
- saikaidou_area: "Saikaidō"
- sanindou_area: "San'indō"
- sanyoudou_area: "San'yōdō"
- ou_area: "Ōu"
- toukaidou_area: "Tōkaidō"
- tousandou_area: "Tōsandō"
- ryuukyuu_area: "Ryūkyū"
+      #Japan Region 
+ ezo_area: "Ezo" #蝦夷
+ hokurikudou_area: "Hokurikudō" #北陸道
+ kinai_area: "Kinai" #畿内
+ nankaidou_area: "Nankaidō" #南海道
+ saikaidou_area: "Saikaidō" #西海道
+ sanindou_area: "San'indō" #山陰道
+ sanyoudou_area: "San'yōdō" #山陽道
+ ou_area: "Ōu" #奥羽
+ toukaidou_area: "Tōkaidō" #東海道
+ tousandou_area: "Tōsandō" #東山道
+ ryuukyuu_area: "Ryūkyū" #琉球
  japan_coastline: "Japan Duyên hải"
  sea_of_japan_area: "Biển của Japan"
  ryuukyuu_sea_area: "Ryūkyū Biển"
  ezo_sea: "Ezo Biển"
+      #Korea Region
  gwanseo_area: "Gwanseo"
  gwandong_area: "Gwandong"
  yeongnam_area: "Yeongnam"
@@ -302,13 +353,15 @@ l_english:
  gwanbuk_area: "Gwanbuk"
  korea_western_coastline: "Korea Tây Duyên hải"
  korea_eastern_coastline: "Korea Đông Duyên hải"
- liaodong_area: "Liáodōng"
+      #Manchuria Region
+ liaodong_area: "Liáodōng" #遼東
  lower_amur_area: "Hạ Amur"
  middle_amur_area: "Trung Amur"
  songhua_area: "Songhua"
  songnen_area: "Songnen"
  ussuri_area: "Ussuri"
  manchuria_coastline: "Manchuria Duyên hải"
+      #Mongolia Region
  argun_area: "Argun"
  eastern_gobi_area: "Đông Gobi"
  lower_selenga_area: "Hạ Selenga"
@@ -318,39 +371,46 @@ l_english:
  tuva_area: "Tuva"
  upper_selenga_area: "Thượng Selenga"
  western_gobi_area: "Tây Gobi"
- beiping_area: "Běipíng"
- yannan_area: "Yānnán"
- yanbei_area: "Yānběi"
- hebei_area: "Héběi"
- henan_area: "Hénán"
- haiyou_area: "Hǎiyòu"
- shandong_area: "Shāndōng"
+      #North China Region
+ beiping_area: "Běipíng" #北平
+ yannan_area: "Yānnán" #燕南
+ yanbei_area: "Yānběi" #燕北
+ hebei_area: "Héběi" #河北
+ henan_area: "Hénán" #河南
+ haiyou_area: "Hǎiyòu" #海右
+ shandong_area: "Shāndōng" #山東
  datong_area: "Dàtóng"
- shanxi_area: "Shānxī"
+ shanxi_area: "Shānxī" #山西
  north_china_coastline: "Bắc China Duyên hải"
- haibei_hainan_area: "Hǎiběi Hǎinán"
- guangdong_area: "Guǎngdōng"
- liangjiang_area: "Liǎngjiāng"
- guangxi_area: "Guǎngxī"
- guizhou_area: "Guìzhōu"
- dali_area: "Dàlǐ"
- yunnan_area: "Yúnnán"
+      #South China Region
+ haibei_hainan_area: "Hǎiběi Hǎinán" #海北海南
+ guangdong_area: "Guǎngdōng" #廣東
+ liangjiang_area: "Liǎngjiāng" #两江
+ guangxi_area: "Guǎngxī" #廣西
+ guizhou_area: "Guìzhōu" #貴州
+ dali_area: "Dàlǐ" #大理
+ yunnan_area: "Yúnnán" #雲南
  south_china_coastline: "Nam China Duyên hải"
+      #Tibet Region
  amdo_area: "Amdo"
  changtang_area: "Changtang"
  kham_area: "Kham"
  ngari_area: "Ngari"
  tsang_area: "Tsang"
  u_area: "Ü"
- gansu_area: "Gānsù"
- hexi_area: "Héxī"
- longyou_area: "Lǒngyòu"
- shaanxi_area: "Shǎnxī"
- chuandong_area: "Chuāndōng"
- chuannan_area: "Chuānnán"
- chuanxi_area: "Chuānxī"
+      #West China Region
+ gansu_area: "Gānsù" #甘肃/甘肅
+ hexi_area: "Héxī" #河西
+ longyou_area: "Lǒngyòu" #陇右
+ shaanxi_area: "Shǎnxī" #陕西/陝西
+ chuandong_area: "Chuāndōng" #川东
+ chuannan_area: "Chuānnán" #川南
+ chuanxi_area: "Chuānxī" #川西
+      #xinjiang Region
  dzungaria_area: "Dzungaria"
  tarim_area: "Tarim"
+    #Middle East
+      #Anatolia Region
  armenian_highlands_area: "Armenian Vùng cao"
  cappadocia_area: "Cappadocia"
  central_anatolia_area: "Trung Anatolia"
@@ -358,6 +418,7 @@ l_english:
  marmara_area: "Marmara Area"
  pontus_area: "Pontus"
  west_anatolia_area: "Tây Anatolia"
+      #Arabia Region
  bahrein_area: "Bahrein"
  hedjaz_area: "Hejaz"
  najd_area: "Najd"
@@ -367,9 +428,11 @@ l_english:
  south_yemen_area: "Nam Yemen"
  arabian_area: "Arabian Biển"
  red_sea_area: "Red Biển"
+      #Crescent Region
  iraq_arabi_area: "Irâk al-'Arabi"
  jazira_area: "Jazira"
  levant_area: "Levant"
+      #Persia Region
  azerbaijan_area: "Āzarbāijān"
  baluchistan_area: "Baluchistan"
  fars_area: "Fârs"
@@ -384,6 +447,8 @@ l_english:
  bengal_sea_zones_area: "Bengal Biển"
  western_india_sea_zones_area: "Tây India Biển"
  deccan_sea_zones_area: "Deccan Biển"
+    #North Asia
+      #West Siberia Region
  chimgi_tura_area: "Chimgi Tura"
  qashliq_area: "Qashliq"
  irkutsk_area: "Irkutsk"
@@ -400,6 +465,7 @@ l_english:
  vitim_area: "Vitim"
  anabyr_area: "Anabyr"
  yenisei_area: "Yenisei"
+      #East Siberia Region
  chukchee_area: "Chukchee"
  anadyr_area: "Anadyr"
  kamchatka_area: "Kamchatka"
@@ -419,6 +485,9 @@ l_english:
  laptev_coast_area: "Laptev Bờ biển"
  siberian_lakes_area: "Các hồ Siberia"
  yakutsk_sea_area: "Yakutsk Biển"
+ #West Siberia Region
+    #South Asia
+      #Bengal Region
  assam_area: "Assam"
  bengal_area: "Bengal"
  hill_area: "Zo Hills"
@@ -426,8 +495,10 @@ l_english:
  mithila_area: "Mithila và Magadh"
  monyul_area: "Monyul"
  nepal_area: "Nepal"
+
  chota_nagpur_area: "Chota Nagpur"
  orissa_area: "Orissa"
+      #Deccan Region
  andhra_area: "Andhra"
  awadh_area: "Awadh"
  bhojpur_area: "Bhojpur"
@@ -442,16 +513,20 @@ l_english:
  telingana_area: "Telingana"
  vidarbha_area: "Vidarbha"
  maldives_area: "Maldives"
+      #Western India Region
  gujarat_area: "Gujarat"
  malwa_area: "Malwa"
  rajputana_area: "Rajputana"
  saurashtra_area: "Saurashtra"
+    #Hindustan Region
  upper_indus_area: "Thượng Indus"
  sindh_area: "Sindh"
  doab_area: "Doab"
  punjab_area: "Punjab"
+    #Southeast Asia
+      #Indochina Region
  arakhan_area: "Arakhan"
- champa_area: "Champa"
+ champa_area: "Champa" 
  chao_phraya_area: "Chao Phraya"
  irrawady_area: "Irrawady"
  irrawady_delta_area: "Irrawady Châu thổ"
@@ -463,6 +538,7 @@ l_english:
  red_river_delta_area: "Châu thổ Sông Hồng"
  shan_highland_area: "Vùng cao Shan"
  southeast_asian_coasts_area: "Duyên hải Đông Nam Á"
+      #Indonesia Region
  north_borneo_area: "Bắc Borneo"
  south_borneo_area: "Nam Borneo"
  celebes_area: "Celebes"
@@ -475,6 +551,10 @@ l_english:
  north_sumatra_area: "Bắc Sumatra"
  south_sumatra_area: "Nam Sumatra"
  indonesia_coasts_area: "Indonesia Bờ biển"
+
+  #Europe
+    #Eastern Europe
+      #Balkan Region 
  aegean_archipelago_area: "Aegean Archipelago"
  bosnia_area: "Bosnia"
  bulgaria_area: "Bulgaria"
@@ -487,6 +567,7 @@ l_english:
  slavonia_area: "Slavonia"
  slovenia_area: "Carniola"
  thrace_area: "Thrace"
+      #Carpathia Region
  north_alfold_area: "Bắc Alföld"
  south_alfold_area: "Nam Alföld"
  transdanubia_area: "Transdanubia"
@@ -494,10 +575,12 @@ l_english:
  slovakia_area: "Slovakia"
  transylvania_area: "Transylvania"
  wallachia_area: "Wallachia"
+      #Caucasus Region
  armenia_area: "Armenia"
  georgia_area: "Georgia"
  northern_caucasus_area: "Bắc Caucasus"
  shirvan_area: "Shirvan"
+      #Poland Region
  central_poland_area: "Trung Poland"
  greater_poland_area: "Greater Poland"
  lesser_poland_area: "Lesser Poland"
@@ -505,6 +588,7 @@ l_english:
  mazovia_area: "Mazovia"
  prussia_area: "Prussia"
  samogitia_area: "Samogitia"
+      #Russia Region
  moscow_area: "Moscow"
  smolensk_area: "Smolensk"
  oka_area: "Oka"
@@ -521,6 +605,7 @@ l_english:
  yaroslavl_area: "Yaroslavl"
  beloozero_area: "Beloozero"
  totma_area: "Totma"
+      #Ruthenia Region
  black_ruthenia_area: "Black Ruthenia"
  left_bank_ukraine_area: "Left Bank Ukraine"
  podolia_area: "Podolia"
@@ -530,6 +615,7 @@ l_english:
  severia_area: "Severia"
  volhynia_area: "Volhynia"
  white_ruthenia_area: "White Ruthenia"
+      #Steppes Region
  crimea_area: "Crimea"
  matrega_area: "Matrega"
  yedisan_area: "Yedisan"
@@ -542,6 +628,7 @@ l_english:
  lower_yik_area: "Hạ Yaik"
  samar_area: "Samar"
  kursk_area: "Kursk"
+      #Ural Region
  kazan_area: "Kazan"
  vyatka_area: "Vyatka"
  bolghar_area: "Bolghar"
@@ -551,11 +638,14 @@ l_english:
  ust_sysola_area: "Ust-Sysola"
  vorkuta_area: "Vorkuta"
  ural_area: "Ural"
+      #White Sea Region
  pomorye_area: "Pomorye"
  arkhangelsk_area: "Arkhangelsk"
  karelia_area: "Karelia"
  kola_area: "Kola"
  russian_coastline: "Russian Duyên hải"
+    #Western Europe
+      #France Region
  alsace_area: "Alsace"
  alsace_area_ADJ: "Alsatian"
  anjou_area: "Anjou"
@@ -592,6 +682,7 @@ l_english:
  savoy_area_ADJ: "Savoyard"
  languedoc_area: "Languedoc"
  languedoc_area_ADJ: "Languedocien"
+      #Great Britain Region
  east_anglia_area: "Đông Anglia"
  home_counties_area: "Home Counties"
  midlands_area: "Mercia"
@@ -603,10 +694,11 @@ l_english:
  wales_area: "Wales"
  northern_isles_area: "Bắc Quần đảo"
  west_country_area: "Tây Country"
+      #Iberia Region
  andalusia_area: "Andalusia"
  andalusia_area_ADJ: "Andalusi"
  aragon_area: "Aragon"
- aragon_area_ADJ: "Aragonese"
+ aragon_area_ADJ: "Aragonese" 
  balearics_area: "Balearics"
  balearics_area_ADJ: "Balearic"
  castile_area: "Castile"
@@ -632,10 +724,12 @@ l_english:
  toledo_area_ADJ: "Toledan"
  valencia_area: "$valencia_province$"
  valencia_area_ADJ: "Valencian"
+      #Ireland Region
  connaught_area: "Connaught"
  leinster_area: "Leinster"
  munster_area: "Munster"
  ulster_area: "Ulster"
+      #Italy Region
  abruzzo_area: "Abruzzi"
  apulia_area: "Apulia"
  basilicata_area: "Basilicata và Calabria"
@@ -650,6 +744,7 @@ l_english:
  sicily_area: "Sicily"
  tuscany_area: "Tuscany"
  veneto_area: "Veneto và Friuli"
+      #Scandinavia Region
  denmark_area: "Danmark"
  gotaland_area: "Götaland"
  iceland_area: "Iceland"
@@ -658,6 +753,7 @@ l_english:
  svealand_area: "Svealand"
  syd_norge_area: "Syd-Norge"
  scandinavian_sea_zones_area: "Scandinavian Duyên hải"
+      #North Germany Region
  brabant_area: "Brabant"
  flanders_area: "Flanders"
  friesland_area: "Friesland"
@@ -665,6 +761,7 @@ l_english:
  wallonia_area: "Wallonia"
  brandenburg_area: "Brandenburg"
  mecklenburg_area: "Mecklenburg"
+      #South Germany Region
  austria_area: "Hạ Austria"
  rhineland_area: "Rhineland"
  hesse_area: "Hesse"
@@ -688,7 +785,12 @@ l_english:
  bavaria_area: "Bavaria"
  franconia_area: "Franconia"
  tirol_area: "Tyrol và Trentino"
+
+   #Oceania
+    #Australia
+      #Australia Region
  eastern_australia_area: "Đông Australia"
+     #Papua
  eastern_australia_sea_zones_area: "Đông Australia Biển"
  micronesia_area: "Micronesia"
  melanesia_area: "Melanesia"
@@ -703,6 +805,8 @@ l_english:
  anim_ha_area: "Anim Ha"
  papua_sea_zones_area: "Papua Biển"
  polynesia_area: "Polynesia"
+    #Polynesia
+      #New Zealand Region
  rekohu_area: "Rēkohu"
  lord_howe_area: "Lord Howe"
  norfolk_nz_area: "Norfolk"
@@ -767,6 +871,9 @@ l_english:
  kanaky_sea_zones_area: "Kanaky Biển"
  nauru_area: "Nauru"
  nauru_sea_zones_area: "Nauru Biển"
+   #Ocean Continent
+    #Ocean Subcontinent
+      #Ocean Region
  atlantic_canada_area: "Đại Tây Dương Canada"
  black_sea_area: "Biển Đen"
  caribbean_sea_area: "Biển Caribe"
@@ -822,6 +929,8 @@ l_english:
  tristan_da_cunha_area: "Tristan da Cunha"
  tristan_da_cunha_sea_zones_area: "Tristan da Cunha Biển"
  bouvet_area: "Bouvet"
+ 
+ #Australians
  western_australia_high_sea_zones_area: "Tây Australia Biển"
  northern_australia_high_sea_zones_area: "Bắc Australia Biển"
  eastern_australia_high_sea_zones_area: "Đông Australia Biển"
@@ -832,11 +941,20 @@ l_english:
  australian_yalanji_area: "Yalanji"
  southeastern_australia_area: "Đông Nam Australia"
  south_australia_area: "Nam Australia"
+ 
+ 
+ 
+ 
+ # unsorted
+ 
  bermuda_province: "$bermuda$"
  bermuda_area: "$bermuda$"
+ 
  gulf_of_mexico_area: "Vịnh Mexico"
+ 
  west_greenland_sea_area: "Bờ biển Tây Greenland"
  east_greenland_sea_area: "Bờ biển Đông Greenland"
+ 
  coast_of_portugal_province: "Bờ biển Bồ Đào Nha"
  azores_province: "Quần đảo Azores"
  madeira_province: "Madeira"
@@ -849,4 +967,5 @@ l_english:
  azores_area: "Quần đảo Azores"
  canary_islands_area: "Quần đảo Canaria"
  south_macaronesia_area: "Nam Macaronesia"
+ # temporary ones
  nw_africa_coast_area: "Tây Bắc châu Phi Bờ biển"

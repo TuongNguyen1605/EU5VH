@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  # Topography
  flatland: "Đồng bằng"
  mountains: "Núi cao"
@@ -54,10 +54,11 @@ l_english:
  TERRAIN_BLOCKS_IN_WINTER: "[armies|e] không thể tiến vào trong $STATIC_MODIFIER_NAME_winter_normal$ hoặc $STATIC_MODIFIER_NAME_winter_severe$."
  TERRAIN_COLONIAL_MIGRATION: "[colonial_migration|e]: $VALUE|+=%$"
 
+
  COLO_CLIMATE_IMP: "$NUM|V$ [locations|e] khí hậu [CLIMATE.GetName]: $VAL|+=%$"
  COLO_VEGETATION_IMP: "$NUM|V$ [locations|e] thảm thực vật [VEGETATION.GetName]: $VAL|+=%$"
  COLO_TOPOGRAPHY_IMP: "$NUM|V$ [locations|e] địa hình [TOPOGRAPHY.GetName]: $VAL|+=%$"
-
+ 
  flatland_desc: "Đồng bằng là địa hình không có biến động lớn về độ cao, nên không gây cản trở cho việc di chuyển [army|e] hay phát triển [building|e]."
  mountains_desc: "Địa hình núi có độ cao lớn và sườn dốc hiểm trở với rất ít khoảng bằng phẳng hẹp, khiến [armies|e] khó băng qua, khó giao chiến và cũng khó phát triển."
  hills_desc: "Địa hình đồi có sự thay đổi về độ cao nhưng sườn dốc không quá cao hay hiểm trở như núi, nên mức phạt cũng nhẹ hơn."
@@ -80,7 +81,7 @@ l_english:
  flatland_wasteland_desc: "$flatland_desc$"
  mesa_wasteland_desc: "$desert_desc$"
  ocean_wasteland_desc: "Đây là vùng biển nằm ngoài các hải lưu chính, không thuận tiện cho tàu thuyền đi qua vì rất dễ bị mắc kẹt giữa đại dương."
-
+ 
  tropical_desc: "$tropical$ chỉ những khu vực có nhiệt độ trung bình cao và không có mùa đông."
  arid_desc: "$arid$ chỉ khu vực thiếu hụt nước nghiêm trọng."
  mediterranean_desc: "$mediterranean$ chỉ những vùng có khí hậu lý tưởng mà ai cũng muốn sinh sống."
@@ -92,7 +93,7 @@ l_english:
  hot_semi_arid_desc: "$hot_semi_arid$ chỉ những đồng cỏ và thảo nguyên nóng nhận được ít mưa cho canh tác ổn định, nhưng vẫn nhiều hơn sa mạc thực thụ."
  cold_semi_arid_desc: "$cold_semi_arid$ chỉ những đồng cỏ và thảo nguyên lạnh có mùa hè khô và mùa đông lạnh, nhận được nhiều mưa hơn sa mạc lạnh."
  subpolar_desc: "$subpolar$ chỉ những vùng có mùa đông dài khắc nghiệt và mùa hè ngắn, như các khu rừng phương bắc."
-
+ 
  desert_desc: "Sa mạc là vùng đất cằn cỗi ít mưa, hầu như không có tiềm năng cho thực vật hay động vật sinh sống."
  sparse_desc: "Thưa thớt là những vùng đất bằng rộng lớn có rất ít hoặc không có cây cối."
  grasslands_desc: "Đồng cỏ là địa hình chủ yếu phủ cỏ, rất ít hoặc không có cây bụi hay cây cao."

@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
 
  revoke_town_rights: "Thu hồi quyền đô thị"
  revoke_town_rights_desc: ""
@@ -41,6 +41,7 @@ l_english:
  studium_privileges_desc: "[location|e] này được công nhận là trung tâm học thuật, có quyền duy trì trường học và thu hút học giả. Điều này thúc đẩy [literacy|e] và lan tỏa [institution|e], dù hiếm khi làm giàu trực tiếp cho ngân khố."
  studium_privileges_rank_tt: "Địa điểm phải là [ShowLocationRankName('city')] hoặc [ShowLocationRankName('megalopolis')]"
 
+ 
 #######################################
 #   Production Rights    ##############
 #######################################
@@ -56,20 +57,20 @@ l_english:
 
  royal_book_rights: "Quyền in ấn"
  royal_book_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('paper')], [ShowGoodsName('books')] và [ShowGoodsName('dyes')], mang lại lợi thế cạnh tranh lớn."
-
+ 
  royal_artisan_rights: "Quyền thủ công mỹ nghệ"
  royal_artisan_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('leather')], [ShowGoodsName('pottery')] và [ShowGoodsName('furniture')], mang lại lợi thế cạnh tranh lớn."
 
  royal_brewing_rights: "Quyền ủ nấu đồ uống"
  royal_brewing_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('liquor')], [ShowGoodsName('beer')] và [ShowGoodsName('wine')], mang lại lợi thế cạnh tranh lớn."
-
+ 
  royal_textile_rights: "Quyền dệt may"
  royal_textile_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('cloth')] và [ShowGoodsName('fine_cloth')], mang lại lợi thế cạnh tranh lớn."
-
+ 
  royal_naval_rights: "Quyền vật tư hải quân"
  royal_naval_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('naval_supplies')] và [ShowGoodsName('tar')], mang lại lợi thế cạnh tranh lớn."
  not_forcefully_revoked_last_10_years_tt: "Quyền đô thị chưa bị cưỡng chế thu hồi trong 10 năm qua."
-
+ 
  royal_masonry_rights: "Quyền xây nề & kính"
  royal_masonry_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('masonry')] và [ShowGoodsName('glass')], mang lại lợi thế cạnh tranh lớn."
 
@@ -106,22 +107,25 @@ l_english:
  masonry_charter: "Hiến chương xây nề"
  masonry_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('masonry')] và [ShowGoodsName('glass')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
+
+ 
+ 
  #######################################
  #   Historic Rights    ################
  #######################################
-
+ 
  magdeburg_rights_town_rights: "$magdeburg_rights$"
  magdeburg_rights_town_rights_desc: "$magdeburg_rights_desc$"
  unlock_mageburg_town_rights_tt: "Mở khóa [town_rights] [ShowTownRightsName('magdeburg_rights_town_rights')] và [ShowTownRightsName('nuremberg_rights_town_rights')]"
-
+ 
  lubeck_town_rights: "Quyền [ShowLocationNameWithNoTooltip('lubeck')]"
  lubeck_town_rights_desc: "Điều chỉnh luật lệ và đặc quyền tại các đô thị của ta theo [ShowLocationName('lubeck')] sẽ trao thêm quyền lực cho thương nhân. Tuy nhiên, các phường hội trong thành phố sẽ bất mãn với sự ưu đãi này và tìm cách cản trở ta."
 
  town_rights_marketplace: "Quyền đô thị chợ"
-
+ 
  nuremberg_rights_town_rights: "Quyền [ShowLocationNameWithNoTooltip('nuremberg')]"
  nuremberg_rights_town_rights_desc: "$magdeburg_rights_town_rights_desc$"
-
+ 
  upper_bergregal: "Thượng Bergregal"
  upper_bergregal_desc: "Nhượng quyền khai mỏ cho chính quyền thị trấn sẽ tăng nguồn vốn thăm dò khoáng sản và thu hút thêm người định cư mới. Đổi lại, thường dân địa phương sẽ bị hạn chế gắt gao hơn trong việc hưởng lợi từ các mỏ."
  upper_bergregal_raw_material_tt: "Sản xuất [ShowGoodsName('silver')], [ShowGoodsName('goods_gold')], [ShowGoodsName('gems')] hoặc [ShowGoodsName('salt')] nội địa"
@@ -130,51 +134,51 @@ l_english:
  lower_bergregal: "Hạ Bergregal"
  lower_bergregal_desc: "$upper_bergregal_desc$"
  lower_bergregal_raw_material_tt: "Sản xuất [ShowGoodsName('iron')], [ShowGoodsName('copper')], [ShowGoodsName('lead')], [ShowGoodsName('tin')], [ShowGoodsName('alum')], [ShowGoodsName('marble')], [ShowGoodsName('mercury')], [ShowGoodsName('coal')], [ShowGoodsName('stone')] hoặc [ShowGoodsName('saltpeter')]"
-
+ 
  stapelrecht_town_rights: "Quyền độc quyền bến bãi [ShowSpecialStatusNameWithNoTooltip('free_city')]"
  stapelrecht_town_rights_desc: "Tước vị [ShowSpecialStatusName('free_city')] do [ShowSpecialStatusName('emperor')] ban tặng cho phép ta thi hành một số đặc quyền trong thành phố, mang lại lợi ích cho thương nhân địa phương và buộc thương nhân nước ngoài giao thương qua lãnh thổ của ta."
-
+ 
  kulm_town_rights: "Quyền Kulm"
  kulm_town_rights_desc: "$kulm_law_desc$"
  unlock_kulm_town_rights_tt: "Mở khóa [town_rights] [ShowTownRightsName('kulm_town_rights')]"
-
+ 
  novi_fori_town_rights: "Quyền $novi_fori$"
  novi_fori_town_rights_desc: "$novi_fori_desc$"
  unlock_novi_fori_rights_tt: "Mở khóa [town_rights] [ShowTownRightsName('novi_fori_town_rights')]"
-
+ 
  royal_free_cities_town_rights: "Quyền Thành phố Tự do Hoàng gia"
  royal_free_cities_town_rights_desc: "Bằng cách tuyên bố các trung tâm đô thị là Thành phố Tự do và Hoàng gia, ta có thể ngăn [ShowEstateTypeName('nobles_estate')] tích tụ quyền lực bên trong đó."
-
+ 
  bohemian_royal_cities_town_rights: "Quyền Thành phố Hoàng gia"
  bohemian_royal_cities_town_rights_desc: "Trao đặc quyền để thành phố trực thuộc trực tiếp nhà cai trị sẽ làm suy yếu [ShowEstateTypeName('nobles_estate')] và giúp nhà nước trực tiếp thu được nhiều giá trị hơn."
-
+ 
  swedish_city_rights: "Stadsrättigheter"
  swedish_city_rights_desc: "Thương nhân tại địa điểm này được hưởng thêm đặc quyền buôn bán không phải chịu cạnh tranh từ nước ngoài."
-
+ 
  norwegian_city_rights: "Quyền Kjøpstad"
  norwegian_city_rights_desc: "Trao đặc quyền và ưu đãi cho thương nhân địa phương giúp củng cố các tuyến thương mại của ta, đồng thời gây bất lợi cho thương nhân ngoại quốc."
-
+ 
  borough_customals: "Tập quán thị xã"
  borough_customals_desc: "Các địa điểm được ban quyền này có thể tự quản lý sự phát triển của mình và trở thành nơi trú ẩn tự do khỏi sự áp bức của quý tộc."
 
  manorial_customals: "Tập quán trang viên"
  manorial_customals_desc: "Trao thêm quyền hành pháp cho chủ trang viên tại đây sẽ tăng mức khai thác đất đai và kìm hãm tầng lớp nông dân bất kham."
-
+ 
  foros_extensos_town_rights: "Foros Extensos"
  foros_extensos_town_rights_desc: "Từ thuở lập quốc, $POR$ vốn là vùng biên cương của những con người quả cảm như Geraldo sem Pavor. Các nhà cai trị khuyến khích tinh thần ấy bằng cách ban rộng rãi những đặc quyền mang tên $foros_extensos_town_rights$."
-
+ 
  fuero_juzgo_town_rights: "Fuero Juzgo"
  fuero_juzgo_town_rights_desc: "$fuero_juzgo_town_rights$ dựa trên bộ luật Visigoth cổ đại #italic Liber Iudiciorum#!. Bộ luật điều chỉnh nhiều mặt đời sống thường nhật, đặc biệt phù hợp cho các vùng đất mới khai khẩn."
-
+ 
  fuero_real_town_rights: "Fuero Real"
  fuero_real_town_rights_desc: "$fuero_real_town_rights$ là bộ luật do Vua Alfonso X của Castile soạn ra nhằm mở rộng vương quyền ra khắp các đô thị của $CAS$."
-
+ 
  fuero_general_town_rights: "Fuero General"
  fuero_general_town_rights_desc: "$fuero_general_town_rights$ của $NAV$ là tập hợp các tập quán và luật lệ điều chỉnh các đẳng cấp khác nhau trong lãnh thổ, dựa trên sự đồng thuận với nhà cai trị."
-
+ 
  fuero_de_aragon_town_rights: "Fueros de Aragón"
  fuero_de_aragon_town_rights_desc: "$fuero_de_aragon_town_rights$ tập hợp các quyền đô thị lan rộng khắp $aragon_area$ trong quá trình mở rộng. Do đó, cả $nobles_estate$ lẫn $peasants_estate$ đều kiên quyết bảo vệ nó."
-
+ 
  usatges_de_barcelona_town_rights: "Usatges de Barcelona"
  usatges_de_barcelona_town_rights_desc: "$usatges_de_barcelona_town_rights$ là những tập quán và truyền thống điều chỉnh các vùng đất $catalan$, vốn được các Bá tước $barcelona$ ban hành."
 

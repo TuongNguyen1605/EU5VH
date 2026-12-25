@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  #Continents
  africa: "Châu Phi"
  america: "Châu Mỹ"
@@ -72,7 +72,7 @@ l_english:
  zimbabwe_region: "Zimbabwe"
  southern_africa_islands_region: "Quần đảo Nam Phi"
     #West Africa
- sahel_region: "Sahel"
+ sahel_region: "Sahel" 
  guinea_region: "Guinea"
   #America
     #North America
@@ -131,7 +131,7 @@ l_english:
  russian_region: "Nga"
  steppes_region: "Thảo nguyên Pontic"
  ural_region: "Ural"
-
+ 
     #Western Europe
  france_region: "Pháp"
  great_britain_region: "Anh Quốc"

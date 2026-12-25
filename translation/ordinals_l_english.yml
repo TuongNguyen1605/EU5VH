@@ -1,0 +1,5 @@
+﻿l_english:
+ ordinal_numeral: "$NUM$"
+ ordinal_numeral.vietnamese_language: "thứ $NUM$"
+ ordinal_numeral.regnal.male.vietnamese_language: "thứ $ROMAN$"
+ ordinal_numeral.regnal.female.vietnamese_language: "thứ $ROMAN$"

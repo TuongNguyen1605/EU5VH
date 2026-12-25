@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  #
  colonial_nation: "Thuộc địa tự trị"
  colonial_nation_desc: "$colonial_nation$ là một [subject|e] chuyên quản lý các [colonies|e] [overseas|e] thay mặt [overlord|e]. Quốc gia này được tăng [ShowModifierTypeName('global_population_capacity_modifier')] và có thể dùng [ShowPopTypeName('slaves')] làm việc trong [rgo|e], đồng thời mang lại cho [overlord|e] sự gia tăng [merchant_power|e] cùng khoản cống nạp bằng [manpower|e], [sailors|e] và [gold|e]."
@@ -15,7 +15,7 @@ l_english:
  familial_governor: "Tổng đốc hoàng tộc"
  familial_governor_desc: "Một tổng đốc xuất thân từ triều đại hùng mạnh của nước bá chủ. Các tổng đốc có mức độ tự chủ khác nhau và thậm chí có thể tuyên bố độc lập."
  secessionists: "Phe ly khai"
- secessionists_desc: "Nước [subject|e] này có rất nhiều điểm tương đồng với [overlord|e] trong hầu hết khía cạnh hành chính và mong muốn hợp nhất chính trị với họ. Vì vậy, họ có thể bị [annexed|e] tương đối dễ dàng. Họ được tăng [ShowModifierTypeName('loyalty_to_overlord')] và [ShowModifierTypeName('annexation_speed_modifier')]."
+ secessionists_desc: "Nước [subject|e] này có rất nhiều điểm tương đồng với [overlord|e] trong hầu hết khía cạnh hành chính và mong muốn hợp nhất chính trị với họ. Vì vậy, họ có thể bị [annexed|e] tương đối dễ dàng. Họ được tăng [ShowModifierTypeName('loyalty_to_overlord')] và [ShowModifierTypeName('annexation_speed_modifier')]." 
  trade_company: "Công ty thương mại"
  trade_company_desc: "$trade_company$ là một tập đoàn đầu tư nhằm tạo ra lợi ích tài chính cho chính mình và [overlord|e]. Họ luôn theo thể chế [ShowGovernmentTypeName('republic')], được tăng [ShowModifierTypeName('export_efficiency')] và có nghĩa vụ cống nạp cao hơn cho nước bá chủ so với [ShowSubjectTypeName('vassal')] thường."
  vassal: "Chư hầu"
@@ -45,7 +45,7 @@ l_english:
  BUILDING_COUNTRY_NAME: "$ADJ$ $REGION$"
  PLAY_AS_RELEASED_SUBJECT: "Chơi với tư cách nước phụ thuộc vừa thả"
  SELECT_SUBJECT_TYPE_CLICK: "Chọn [subject_type|e] này"
-
+ 
  SUBJECT_TYPE_JOIN_OFFENSIVE_WARS_ALWAYS_IF: "[COUNTRY.GetName] sẽ tham gia chiến tranh tấn công của [TARGET_COUNTRY.GetName] nếu:"
  SUBJECT_TYPE_JOIN_OFFENSIVE_WARS_AUTOCALL_IF: "[COUNTRY.GetName] sẽ tự động được kêu gọi tham gia chiến tranh tấn công của [TARGET_COUNTRY.GetName] nếu:"
  SUBJECT_TYPE_JOIN_OFFENSIVE_WARS_CANCALL_IF: "[COUNTRY.GetName] có thể được kêu gọi tham gia chiến tranh tấn công của [TARGET_COUNTRY.GetName] nếu:"
@@ -63,7 +63,7 @@ l_english:
  SUBJECT_TYPE_JOIN_DEFENSIVE_WARS_NO_COUNTRY_AUTOCALL_IF: "[subject|e] sẽ tự động được kêu gọi tham gia chiến tranh phòng thủ của [overlord|e] nếu:"
  SUBJECT_TYPE_JOIN_DEFENSIVE_WARS_NO_COUNTRY_CANCALL_IF: "[subject|e] có thể được kêu gọi tham gia chiến tranh phòng thủ của [overlord|e] nếu:"
  SUBJECT_TYPE_JOIN_DEFENSIVE_WARS_NO_COUNTRY_NEVER_IF: "[subject|e] sẽ KHÔNG tham gia chiến tranh phòng thủ của [overlord|e]."
-
+ 
  SUBJECT_TYPE_CANNOT_ATTACK: "[ATTACKER.GetName] không thể tấn công [DEFENDER.GetName] vì quan hệ [SUBJECT_TYPE.GetName] với [COUNTRY.GetName]:"
  SUBJECT_TYPE_CANNOT_RIVAL: "[ATTACKER.GetName] không thể coi [DEFENDER.GetName] là đối thủ vì quan hệ [SUBJECT_TYPE.GetName] với [COUNTRY.GetName]:"
  SUBJECT_TYPE_CANNOT_MARRY: "[ATTACKER.GetName] không thể kết hôn với [DEFENDER.GetName] vì quan hệ [SUBJECT_TYPE.GetName] với [COUNTRY.GetName]:"

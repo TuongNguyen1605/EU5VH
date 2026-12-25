@@ -1,4 +1,6 @@
-l_english:
+﻿l_english:
+
+ # Conquest preferences (generic and historical)
  generic_conquer_home_region: "Củng cố vùng quê hương"
  aragon_conquer_mediterranean_islands: "Chiếm các đảo Địa Trung Hải"
  france_english_holdings: "Đuổi người Anh khỏi đất Pháp"
@@ -83,6 +85,7 @@ l_english:
  ethiopia_colonization: "Định cư Sừng Châu Phi"
  treaty_of_tordesillas_colonize: "Tuân theo Hiệp ước Tordesillas"
 
+ # Exploration and colonization preferences
  new_world_institution_areas_explore: "Khám phá các khu vực yêu cầu của Tân Thế giới"
  england_explore_usa: "Khám phá miền đông châu Mỹ"
  england_explore_india: "Vươn tới của cải ở Ấn Độ"
@@ -106,6 +109,7 @@ l_english:
  dutch_explore_gold_coast: "Mở thương mại với Bờ Biển Vàng"
  explore_african_coast: "Khám phá duyên hải châu Phi"
 
+ # Avoidance preferences (negative weighting)
  avoid_siberia_colonization: "Tránh dành sức cho việc thuộc địa hóa Siberia"
  avoid_south_east_asica_colonization: "Tránh dành sức cho Đông Nam Á"
  avoid_american_colonization: "Tránh dành sức cho việc thuộc địa hóa châu Mỹ"

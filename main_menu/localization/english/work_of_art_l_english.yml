@@ -1,5 +1,7 @@
-l_english:
+﻿l_english:
+ #
  # adjectives
+ #
  beautiful: "xinh đẹp"
  bountiful: "phong phú"
  able: "tài giỏi"
@@ -61,8 +63,10 @@ l_english:
  banal: "nhạt nhẽo"
  unimaginative: "thiếu tưởng tượng"
  amateurish: "tay nghề nghiệp dư"
-
+ 
+ #
  # nouns
+ # 
  love: "tình yêu"
  glory: "vinh quang"
  god: "thần"
@@ -78,7 +82,7 @@ l_english:
  wave: "sóng"
  sea: "biển"
  view: "cảnh"
- monolith: "bia monolith"
+ monolith: "bia monolith" 
  titan: "người khổng lồ"
  grace: "ân sủng"
  summer: "mùa hè"

@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  REGENCY_NO_REGENT: "@trigger_no! Hiện không có nhiếp chính nào đang nắm quyền!"
  REGENT_IMPACT: "$TITLE$ $NAME$"
  cabinet_head_regency: "Nhiếp chính đứng đầu nội các"

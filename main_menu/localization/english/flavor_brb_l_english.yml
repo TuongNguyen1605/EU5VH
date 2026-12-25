@@ -1,7 +1,0 @@
-l_english:
- flavor_brb.1.title: "Sự trỗi dậy của [target_location.GetNameWithNoTooltip]"
- flavor_brb.1.entry: "Sự trỗi dậy của Antwerp"
- flavor_brb.1.desc: "[target_location.GetName] từ lâu đã là một hải cảng trọng yếu của [ROOT.GetCountry.GetName], giúp chúng ta củng cố hơn nữa vị thế của giới thương nhân tại [target_market.GetName]. Tuy nhiên, gần đây, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] tại [target_location.GetRank.GetName] đã đạt được nhiều tiến triển, đưa nơi này lên một tầm cao mới. Giờ đây, họ đang lập kế hoạch củng cố bến cảng của thành phố."
- flavor_brb.1.a: "[target_location.GetNameWithNoTooltip] xứng đáng được chúng ta hậu thuẫn."
- flavor_brb.1.a.entry: "[ShowLocationNameWithNoTooltip('antwerp')] xứng đáng được chúng ta hậu thuẫn."
- flavor_brb.1.b: "Chúng ta không đủ nguồn lực để xây dựng thêm một hải cảng."

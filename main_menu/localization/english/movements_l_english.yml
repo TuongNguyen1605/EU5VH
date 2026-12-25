@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  lutheranism_movement: "Giáo phái Luther"
  lutheranism_movement_desc: "Cuộc Cải cách Kháng nghị đang càn quét khắp thế giới Kitô giáo. Giáo lý của Martin Luther đã châm ngòi cho một biến động tôn giáo thách thức quyền uy của Giáo hội Công giáo và lan nhanh trong những cộng đồng bất mãn."
  lutheranism_movement_location_modifier: "Hiệu ứng $lutheranism_movement$"
@@ -62,3 +62,4 @@ l_english:
  SPREADABLE_TOOLTIP_LOCAL_CONTROL_NEG: "[control|e]: #R Tiêu cực#!"
  SPREADABLE_TOOLTIP_POP_SATISFACTION_POS: "[pop_satisfaction|e]: #G Tích cực#!"
  SPREADABLE_TOOLTIP_POP_SATISFACTION_NEG: "[pop_satisfaction|e]: #R Tiêu cực#!"
+  

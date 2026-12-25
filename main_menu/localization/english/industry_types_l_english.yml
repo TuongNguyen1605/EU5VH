@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  textiles: "Dệt may"
  textiles_desc: "Nghề dệt và làm vải, từ len thô thông thường tới vải xa xỉ tinh xảo. Thúc đẩy ngành dệt may sẽ làm tăng nhu cầu vải vóc trên toàn quốc và đẩy nhanh việc thành lập các xưởng dệt trong khu vực được chọn."
  crafts: "Thủ công nghiệp"
@@ -29,6 +29,7 @@ l_english:
  BROWSE_INDUSTRIES_DESC: "Xem xét từng ngành bạn có thể thúc đẩy, sau đó chọn [area|e] để công nghiệp hóa."
  INDUSTRY_STAT_AREA_TT_TITLE: "Ngành này tại [Area.GetNameWithNoTooltip]"
  INDUSTRY_STAT_BUILDINGS_TT_TEXT: "[GetAreaIndustryLevels(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|W0] [buildings_with_icon|e] tại @area! [Area.GetName] hiện sản xuất [GetAreaIndustryTaxBase(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|+=2] [tax_base_with_icon|e] và [GetAreaIndustryIncome(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|+=2] [income_with_icon|e]."
+
 
  INDUSTRY_SLOT_STATS_TT_TEXT: "Sản lượng tại [IndustryPromotionSlot.GetAreaName] từ [goods|e] của ngành này:"
  BEST_CANDIDATE: "Khu vực sản xuất cao nhất là [Area.GetNameWithNoTooltip]"

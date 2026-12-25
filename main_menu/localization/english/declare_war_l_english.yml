@@ -1,8 +1,8 @@
-l_english:
+﻿l_english:
  PRICE_ON_WAR_IMPACT_ENTRY: "@trigger_yes!$NAME$ : $PRICE$"
  PRICE_ON_WAR_ANTAGONISM: "Việc tuyên chiến cũng khiến các [countries|e] khác sinh [antagonism|e] với chúng ta; mức độ cụ thể tùy thuộc vào tầm quan trọng của cuộc chiến đối với họ:"
  PRICE_ON_WAR_ANTAGONISM_ENTRY: "$NAME$: Đối kháng cơ bản: $VAL|Y$[antagonism_i]"
- PRICE_ON_WAR_ANTAGONISM_ENTRY_LOCATION: "$NAME$ ([LOCATION.GetRank.GetIcon] [LOCATION.GetName]): Đối kháng cơ bản: $VAL|Y$[antagonism_i]"
+ PRICE_ON_WAR_ANTAGONISM_ENTRY_LOCATION: "$NAME$ ([LOCATION.GetRank.GetIcon] [LOCATION.GetName]): Đối kháng cơ bản: $VAL|Y$[antagonism_i]" 
  PRICE_ON_WAR_KICKED_OUT_OF_IO: "Một số [international_organizations|e] không hài lòng khi ta tuyên chiến với thành viên khác:"
  PRICE_ON_WAR_KICKED_OUT_OF_IO_ENTRY: "@trigger_yes!Chúng ta sẽ bị khai trừ khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
  DECLARE_WAR_ENEMY_ALLY_ALREADY_AT_WAR: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] không thể tham gia [war|e] này vì đang trong một [war|e] với [DEFENDER.GetFlagIconWithNoTooltip] [DEFENDER.GetName|Y]"

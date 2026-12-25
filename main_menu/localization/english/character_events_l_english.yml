@@ -1,5 +1,0 @@
-l_english:
- character_events.1.title: "Tâm trạng thất thường của [target_character.GetNameWithNoTooltip]"
- character_events.1.title.no_event_target: "Những cơn biến đổi tâm trạng"
- character_events.1.desc: "Dẫu là người mang trọng trách lớn lao và đứng đầu [ROOT.GetCountry.GetName], [target_character.GetName] đáng tiếc lại nổi tiếng bởi tính khí thất thường cùng những biến đổi tâm trạng khó lường. Một lần nữa, thái độ của [target_character.GetHeSheFormal] trước quốc sự lại vượt quá sức thấu hiểu của thần dân [target_character.GetHerHis]..."
- character_events.1.a: "Mong rằng [target_character.GetSheHe] sẽ không trở thành gánh nặng cho quốc gia..."

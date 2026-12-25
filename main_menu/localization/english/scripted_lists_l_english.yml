@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  ANY_HISTORICAL_RIVAL: "Bất kỳ Đối thủ lịch sử"
  FIRST_ANY_HISTORICAL_RIVAL: "Bất kỳ trong số đối tượng của ta Đối thủ lịch sử"
  THIRD_ANY_HISTORICAL_RIVAL: "Bất kỳ trong số [COUNTRY.GetName]'s Đối thủ lịch sử"
@@ -11,6 +11,7 @@ l_english:
  ANY_HISTORICAL_RIVAL_ALL: "Tất cả Đối thủ lịch sử"
  FIRST_ANY_HISTORICAL_RIVAL_ALL: "Tất cả của ta Đối thủ lịch sử"
  THIRD_ANY_HISTORICAL_RIVAL_ALL: "Tất cả [COUNTRY.GetName]'s Đối thủ lịch sử"
+
  ANY_HISTORICAL_ENEMY: "Bất kỳ Kẻ thù lịch sử"
  FIRST_ANY_HISTORICAL_ENEMY: "Bất kỳ trong số đối tượng của ta Kẻ thù lịch sử"
  THIRD_ANY_HISTORICAL_ENEMY: "Bất kỳ trong số [COUNTRY.GetName]'s Kẻ thù lịch sử"
@@ -23,6 +24,7 @@ l_english:
  ANY_HISTORICAL_ENEMY_ALL: "Tất cả Kẻ thù lịch sử"
  FIRST_ANY_HISTORICAL_ENEMY_ALL: "Tất cả của ta Kẻ thù lịch sử"
  THIRD_ANY_HISTORICAL_ENEMY_ALL: "Tất cả [COUNTRY.GetName]'s Kẻ thù lịch sử"
+
  ANY_JUNIOR_PARTNER: "Bất kỳ [junior_partner|e]"
  FIRST_ANY_JUNIOR_PARTNER: "Bất kỳ trong số đối tượng của ta [junior_partners|e]"
  THIRD_ANY_JUNIOR_PARTNER: "Bất kỳ trong số [COUNTRY.GetName]'s [junior_partners|e]"
@@ -35,6 +37,7 @@ l_english:
  ANY_JUNIOR_PARTNER_ALL: "Tất cả [junior_partners|e]"
  FIRST_ANY_JUNIOR_PARTNER_ALL: "Tất cả của ta [junior_partners|e]"
  THIRD_ANY_JUNIOR_PARTNER_ALL: "Tất cả [COUNTRY.GetName]'s [junior_partners|e]"
+
  ANY_COURTIER: "Bất kỳ [courtier|e]"
  FIRST_ANY_COURTIER: "Bất kỳ trong số đối tượng của ta [courtiers|e]"
  THIRD_ANY_COURTIER: "Bất kỳ trong số [COUNTRY.GetName]'s [courtiers|e]"
@@ -47,6 +50,7 @@ l_english:
  ANY_COURTIER_ALL: "Tất cả [courtiers|e]"
  FIRST_ANY_COURTIER_ALL: "Tất cả của ta [courtiers|e]"
  THIRD_ANY_COURTIER_ALL: "Tất cả [COUNTRY.GetName]'s [courtiers|e]"
+
  ANY_GENERAL: "Bất kỳ [general|e]"
  FIRST_ANY_GENERAL: "Bất kỳ trong số đối tượng của ta [generals|e]"
  THIRD_ANY_GENERAL: "Bất kỳ trong số [COUNTRY.GetName]'s [generals|e]"
@@ -59,6 +63,7 @@ l_english:
  ANY_GENERAL_ALL: "Tất cả [generals|e]"
  FIRST_ANY_GENERAL_ALL: "Tất cả của ta [generals|e]"
  THIRD_ANY_GENERAL_ALL: "Tất cả [COUNTRY.GetName]'s [generals|e]"
+
  ANY_ADMIRAL: "Bất kỳ [admiral|e]"
  FIRST_ANY_ADMIRAL: "Bất kỳ trong số đối tượng của ta [admirals|e]"
  THIRD_ANY_ADMIRAL: "Bất kỳ trong số [COUNTRY.GetName]'s [admirals|e]"
@@ -71,6 +76,7 @@ l_english:
  ANY_ADMIRAL_ALL: "Tất cả [admirals|e]"
  FIRST_ANY_ADMIRAL_ALL: "Tất cả của ta [admirals|e]"
  THIRD_ANY_ADMIRAL_ALL: "Tất cả [COUNTRY.GetName]'s [admirals|e]"
+
  ANY_EXPLORER: "Bất kỳ [explorer|e]"
  FIRST_ANY_EXPLORER: "Bất kỳ trong số đối tượng của ta [explorers|e]"
  THIRD_ANY_EXPLORER: "Bất kỳ trong số [COUNTRY.GetName]'s [explorers|e]"
@@ -83,6 +89,7 @@ l_english:
  ANY_EXPLORER_ALL: "Tất cả [explorers|e]"
  FIRST_ANY_EXPLORER_ALL: "Tất cả của ta [explorers|e]"
  THIRD_ANY_EXPLORER_ALL: "Tất cả [COUNTRY.GetName]'s [explorers|e]"
+
  ANY_PROTESTANT_RELIGION: "Bất kỳ [religion|e] thuộc the [reformation|e]"
  FIRST_ANY_PROTESTANT_RELIGION: "Bất kỳ [religion|e] thuộc the [reformation|e]"
  THIRD_ANY_PROTESTANT_RELIGION: "Bất kỳ [religion|e] thuộc the [reformation|e]"
@@ -107,5 +114,6 @@ l_english:
  ANY_AMERICAN_COLONIAL_COUNTRY_ALL: "Tất cả Thuộc địa [subjects|e] in châu Mỹ"
  FIRST_ANY_AMERICAN_COLONIAL_COUNTRY_ALL: "Tất cả của ta Thuộc địa [subjects|e] in châu Mỹ"
  THIRD_ANY_AMERICAN_COLONIAL_COUNTRY_ALL: "Tất cả [COUNTRY.GetName]'s Thuộc địa [subjects|e] in châu Mỹ"
+
  rival_sons_list: "Số lượng Con trai đối thủ"
  adult_rival_sons_list: "Số lượng Adult Con trai đối thủ"

@@ -1,4 +1,9 @@
-l_english:
+﻿l_english:
+
+ ####################################################
+ # M1 Forecast Row
+ ####################################################
+
  COLONY_FORECAST_ETA_LINE: "#T Đang chờ#! Còn khoảng $MONTHS|v0$ tháng nữa trước khi có khu định cư tiếp theo.\nƯớc tính dựa trên dòng [migration|e] hiện tại vào thuộc địa này và sẽ thay đổi khi dòng đó tăng hoặc giảm."
  COLONY_FORECAST_ETA_LINE_SHORT: "~$MONTHS|v0$ tháng"
  COLONY_FORECAST_ETA_UNKNOWN: "#T Đang chờ#!\nThuộc địa này chưa có nguồn [migration|e]. Ước tính sẽ xuất hiện khi người định cư bắt đầu đến."
@@ -6,12 +11,19 @@ l_english:
 
  BOTTLENECK_SOURCE_DEPLETED: "@warning_icon! @peasants!Nguồn đã cạn"
  BOTTLENECK_SOURCE_DEPLETED_TT: "#T Chậm lại: Nguồn đã cạn#!\nNguồn người định cư đã cạn kiệt. Địa điểm đang gửi [ShowPopTypeName('peasants')] tới thuộc địa không còn người để tiếp viện, nên [migration|e] vẫn chậm cho đến khi tìm được nguồn mới."
+
  BOTTLENECK_GOODS: "@warning_icon! @goods! Thiếu hàng hóa"
  BOTTLENECK_GOODS_TT: "#T Chậm lại: Thiếu hàng hóa#!\nThuộc địa đang thiếu vật tư. Nó nhận dưới 75% [goods|e] cần thiết nên không thể hỗ trợ nhiều người định cư mới."
+
  BOTTLENECK_MARITIME: "@warning_icon! @maritime_presence! Hiện diện hải quân hạn chế"
  BOTTLENECK_MARITIME_TT: "#T Chậm lại: Hiện diện hải quân hạn chế#!\nNgười định cư phải vượt biển tới thuộc địa, và [maritime_presence|e] của ta trong khu vực quá yếu để vận chuyển họ với tốc độ tối đa."
+
  BOTTLENECK_LOW_MIGRATION: "@warning_icon! @migration! Di cư thấp"
  BOTTLENECK_LOW_MIGRATION_TT: "#T Chậm lại: Di cư thấp#!\nÍt người trong nước sẵn sàng chuyển tới thuộc địa. [migration|e] quá thấp để người định cư đến đều đặn."
+
+ ####################################################
+ # M2 Milestone Messages
+ ####################################################
 
  COLONIAL_CHARTER_FIRST_FLIP_SETUP: "Khi địa điểm đầu tiên trong tỉnh thuộc địa được dân thuộc địa của ta định cư."
  COLONIAL_CHARTER_FIRST_FLIP_HEADER: "$MESSENGER$"
@@ -68,6 +80,10 @@ l_english:
  COLONIAL_CHARTER_HALFWAY_OTHER_BTN3: "$common_string_go_to$"
  COLONIAL_CHARTER_HALFWAY_OTHER_MAP: ""
 
+ ####################################################
+ # M3 Self-Sustaining Pill
+ ####################################################
+
  COLONY_PILL_SELF_SUSTAINING: "#G Tự cung cấp#!"
  COLONY_PILL_OPERATING_AT_LOSS: "#R Đang lỗ#!"
  COLONY_SELF_SUSTAINING_HEADER: "Tự cung cấp"
@@ -78,6 +94,10 @@ l_english:
  COLONY_SELF_SUSTAINING_RESULT: "#italic Thuộc địa tự cung cấp vì số dư hàng tháng $BALANCE|+=2$@gold! đạt ngưỡng yêu cầu #TOOLTIP:$BREAKDOWN_TAG$ $THRESHOLD|2L$@gold!#!.#!"
  COLONY_OPERATING_AT_LOSS_RESULT: "#italic Thuộc địa đang lỗ vì số dư hàng tháng $BALANCE|+=2$@gold! thấp hơn ngưỡng yêu cầu #TOOLTIP:$BREAKDOWN_TAG$ $THRESHOLD|2L$@gold!#!.#!"
  COLONY_SELF_SUSTAINING_THRESHOLD_BREAKDOWN: "Chi phí hàng tháng × hệ số dự phòng: $EXPENSE|2$@gold! × $BUFFER|%$ = $THRESHOLD|2$@gold!"
+
+ ####################################################
+ # M4/M5/M6 Helpful Actions Hints
+ ####################################################
 
  COLONY_HELPFUL_ACTIONS_TITLE: "[cabinet_actions|e] hữu ích"
  COLONY_HELPFUL_ACTIONS_CHARTER_DESC: "Ba [cabinet_actions|e] thường đẩy nhanh điều lệ thuộc địa:\n - Khuyến khích di cư\n - Gửi dân tới điều lệ thuộc địa\n - Khai phá biên giới\n\n#weak Nhấn để mở thẳng các hành động này.#!"

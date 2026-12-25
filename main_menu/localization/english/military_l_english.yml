@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  HAS_PROP_FORTS_IN_LOC: "Có $NUM|Y$ cấp công sự, tạo [zone_of_control|e] bao phủ các [locations|e] lân cận."
  HAS_FORTS_IN_LOC: "Có $NUM|Y$ cấp công sự cơ bản."
  HAS_CITY_WALLS_IN_LOC: "Có [BUILDING_TYPE.GetName] (cấp [fort|e] tối thiểu: $NUM|Y$). Tường thành không cộng dồn với một [fort|e] thực thụ."

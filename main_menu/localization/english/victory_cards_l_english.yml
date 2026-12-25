@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  adm_score: "Hành chính"
  dip_score: "Ngoại giao"
  mil_score: "Quân sự"
@@ -23,9 +23,9 @@ l_english:
  HOSTILE_VICTORY_CARD_DESC_FAIL: "[COUNTRY.GetAdjectiveWithFlag] kiểm soát [AREA.GetName]: $SCORE|-=0$$MAX$"
  VICTORY_CARDS_IN_LOC: "Thẻ chiến thắng tại [Location.GetArea.GetNameWithNoTooltip]"
  SCORE_PEACE_OFFER: "$NAME$: $VAL|+=2$"
-
+ 
  NO_VC_HERE: "Không có [victory_cards|e] nào trong [area|e] này."
-
+ 
  #
  SCORE_GREATPOWER: "[great_power|e]: $VAL|+=2$"
  ADM_SCORE_TAX_BASE: "[tax_base|e]: $VAL|+=2$"
@@ -49,10 +49,10 @@ l_english:
  MIL_SCORE_DISCIPLINE: "[discipline|e]: $VAL|+=2$"
  MIL_SCORE_MIL_TACTICS: "[military_tactics|e]: $VAL|+=2$"
  MIL_SCORE_EXHAUSTION: "[war_exhaustion|e]: $VAL|+=2$"
-
+ 
  ENDGAME_SCORE: "[score|e] cuối cùng của ta là [Player.GetScore.GetScore|0]"
  #
-
+ 
  SORT_BY_RANK_TT: "Sắp xếp theo thứ hạng [score|e]"
  SORT_SCORE_RANK: "Hạng"
  SORT_SCORE_NAME: "Quốc gia"

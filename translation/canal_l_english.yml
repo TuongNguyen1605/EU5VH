@@ -1,0 +1,13 @@
+﻿l_english:
+ DECISION_CATEGORY_INFRASTRUCTURE: "Cơ sở hạ tầng"
+ CANAL_CONSTRUCTING: "Đang xây dựng kênh đào tại [LOCATION.GetNameWithNoTooltip]"
+ CANAL_CONST_DETAILS_TIP: "Một tuyến kênh đào cho tàu thuyền lưu thông sẽ được đào xuyên qua [LOCATION.GetNameWithNoTooltip], mở lối đi giữa những vùng biển mà nó nối liền."
+ suez_canal_advance: "Dự án kênh đào Suez"
+ suez_canal_advance_desc: "Khảo sát và bắt đầu xây dựng một tuyến kênh đào xuyên qua eo đất Suez, mở tuyến đường trực tiếp giữa Địa Trung Hải và Biển Đỏ.\n\nMở khóa #Y $build_suez_canal.title$#!, một [decision|e] đòi hỏi chúng ta kiểm soát cả Suez và Tinnis."
+ panama_canal_advance: "Dự án kênh đào Panama"
+ panama_canal_advance_desc: "Khảo sát và bắt đầu xây dựng một tuyến kênh đào xuyên qua eo đất Panama, nối liền Đại Tây Dương và Thái Bình Dương.\n\nMở khóa #Y $build_panama_canal.title$#!, một [decision|e] đòi hỏi chúng ta kiểm soát Panama."
+ CANAL_LOCATION: "Kênh đào"
+ CANAL_LOCATION_DESC: "Một tuyến kênh đào cho tàu thuyền lưu thông xuyên qua địa điểm này, mở lối đi giữa những vùng biển mà nó nối liền."
+ CANAL_LOCATION_RESTRICTED: "Hiện chỉ đồng minh và các nước phụ thuộc của chủ sở hữu kênh đào mới được đi qua."
+ CANAL_LOCATION_RESTRICTED_FOR_US: "Chúng ta không đủ điều kiện nên hiện chưa thể đi qua kênh đào này."
+ CANAL_LOCATION_NOT_RESTRICTED: "Hiện chúng ta có thể đi qua kênh đào này."
