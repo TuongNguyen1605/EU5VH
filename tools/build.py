@@ -20,6 +20,7 @@ SRC, TRA = ROOT / "source", ROOT / "translation"
 OUT = ROOT / "main_menu" / "localization" / "english"
 LOCK = ROOT / "tools" / "source.lock.json"
 MANIFEST = ROOT / "tools" / "output.manifest.json"
+GLOSSARY = ROOT / "glossary" / "glossary.tsv"
 BOM = b"\xef\xbb\xbf"
 ENTRY = re.compile(r'^(\s*)([^\s:#][^:\s]*):(\d*)(\s*)"(.*)"(\s*(?:#[^"]*)?)$')
 TOKEN = re.compile(r'\[[^\]]*\]|\$[^$\s]*\$|#!|#(?=[A-Za-z])[^\s!#\[\]$"]+|@\w+!|\\n')
@@ -64,6 +65,18 @@ def hand_edited():
     ]
 
 
+def load_glossary():
+    """Các cặp (mẫu tiếng Anh, từ chuẩn, từ cần tránh) để cảnh báo lệch thuật ngữ."""
+    if not GLOSSARY.exists():
+        return []
+    rules = []
+    for row in GLOSSARY.read_text("utf-8").splitlines()[1:]:
+        english, vietnamese, avoid = (row.split("\t") + ["", ""])[:3]
+        pattern = re.compile(rf"(?<![A-Za-z]){re.escape(english)}(?:s|es)?(?![A-Za-z])", re.I)
+        rules += [(pattern, vietnamese, word) for word in avoid.split(",") if word]
+    return rules
+
+
 def compare(english, vietnamese):
     """Trả về 'ok', 'warn' (khác chữ trong nháy đơn bên trong [...] hoặc khác số đại từ) hoặc 'error'."""
     a, b = (collections.Counter(TOKEN.findall(s)) for s in (english, vietnamese))
@@ -83,6 +96,7 @@ def main():
     lock = json.loads(LOCK.read_text("utf-8")) if LOCK.exists() else {}
     new_lock, report, outputs = {}, collections.defaultdict(list), {}
     total = done = 0
+    glossary = load_glossary()
     for src in sorted(SRC.rglob("*.yml")):
         total += len(entries(src))
     for tra in sorted(TRA.rglob("*.yml")):
@@ -103,6 +117,9 @@ def main():
                 status = compare(match[5], value)
                 if status != "ok":
                     report[status].append(f"{rel}: {key}")
+                for pattern, term, avoid in glossary:
+                    if avoid in value.lower() and pattern.search(match[5]):
+                        report["term"].append(f"{rel}: {key} dùng '{avoid}', chuẩn là '{term}'")
                 old = lock.get(rel, {}).get(key)
                 current = digest(match[5])
                 if old and old != current and not update:
@@ -135,6 +152,7 @@ def main():
     titles = {
         "error": "LỖI cú pháp (giữ tiếng Anh)",
         "warn": "Cảnh báo: chữ hoặc đại từ trong [...] khác bản gốc",
+        "term": "Lệch thuật ngữ, cần rà",
         "stale": "English đã đổi, cần rà lại",
         "orphan": "Key không còn trong nguồn",
         "extra": "Key riêng của bản dịch",
