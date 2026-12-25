@@ -5797,6 +5797,24 @@
 "russian_principality_events.9.desc": "e41a012a92",
 "russian_principality_events.9.title": "8eac74300e"
 },
+"events/sailor_event_l_english.yml": {
+"sailor_event.1.a": "08ddbd05e2",
+"sailor_event.1.desc": "37589342d7",
+"sailor_event.1.title": "426ea84758",
+"sailor_event.2.a": "989fe1a477",
+"sailor_event.2.desc": "d5bd5ea430",
+"sailor_event.2.title": "a7765e2f4e",
+"sailor_event.3.a": "01611e0413",
+"sailor_event.3.desc": "e9ba072d21",
+"sailor_event.3.title": "80ce2148a7",
+"sailor_event.4.a": "01611e0413",
+"sailor_event.4.desc": "5e8a1cd831",
+"sailor_event.4.title": "b90cceaf22",
+"sailor_event.5.a": "9ce3897a80",
+"sailor_event.5.b": "df26f9d267",
+"sailor_event.5.desc": "b81136dd3f",
+"sailor_event.5.title": "4affacda09"
+},
 "events/situations/diseases_events_l_english.yml": {
 "diseases.1.a": "b4380fc82c",
 "diseases.1.desc": "f1695f8989",
