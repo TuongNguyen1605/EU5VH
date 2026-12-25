@@ -3,5 +3,5 @@
  thalassocracy_events.1.desc_success: "Việc mở rộng hải quân thần tốc đã thành công rực rỡ! Những chiến thuyền mới được đóng và hiện đại hóa, với thủy thủ đoàn dày dạn kinh nghiệm, ắt sẽ gieo nỗi khiếp sợ vào lòng các đối thủ và kẻ thù. Từ nay, hải tặc hung tợn hay hạm đội mang cờ hiệu thù địch cũng không còn có thể cản trở quyền bá chủ của chúng ta trên biển cả. Khi các tuyến hàng hải đã được bảo đảm, việc cai quản những bờ cõi xa xôi và phô trương uy lực vượt đại dương sẽ trở nên dễ dàng hơn."
  thalassocracy_events.1.desc_failure: "Sau nhiều năm tranh luận cam go để thu xếp ngân khoản cho hải quân, giờ đây chúng ta buộc phải từ bỏ giấc mộng thống trị bằng đường biển. Không có hạm đội hùng mạnh hậu thuẫn cho tham vọng xây dựng nền bá quyền hàng hải, chúng ta chẳng thể bảo vệ vùng biển của mình trước các đối thủ lẫn tư nhân vũ trang."
  thalassocracy_events.1.a: "Đế quốc hàng hải của chúng ta sẽ hưng thịnh!"
- unlock_thalassocracy_reform_tt: "Mở khóa [government_reform|e] [ShowGovernmentReformName('thalassocracy_reform')]"
+ unlock_thalassocracy_reform_tt: "Mở khóa [ShowGovernmentReformName('thalassocracy_reform')] [government_reform|e]"
  thalassocracy_events.1.b: "Chúng ta đành chấp nhận thất bại của chính mình."
