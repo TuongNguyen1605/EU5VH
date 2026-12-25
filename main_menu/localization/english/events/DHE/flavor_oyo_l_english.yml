@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  flavor_oyo.1.title: "[ShowUnitDefinitionNameWithNoTooltip('a_esho_cavalry_oyo')]"
  flavor_oyo.1.entry: "$a_esho_cavalry_oyo$"
  flavor_oyo.1.desc: "Kỵ binh giữ vai trò lực lượng chủ đạo trong [ROOT.GetCountry.GetName], nên [target_character.GetName] đã quyết định thành lập một đội quân tinh nhuệ mang tên [ShowUnitDefinitionName('a_esho_cavalry_oyo')]. Chúng ta có thể tổ chức họ thành những trung đoàn chuyên biệt, hoặc sáp nhập họ vào phần còn lại của quân đội."

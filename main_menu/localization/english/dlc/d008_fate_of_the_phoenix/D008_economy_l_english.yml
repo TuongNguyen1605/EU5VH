@@ -1,4 +1,5 @@
-l_english:
+﻿l_english:
+ 
  subject_pays_pronoia: "$pronoia$ nộp khoản thu cho quốc chủ"
  select_orthodox_education: "Chọn hình thức $orthodox_education$"
  deselect_orthodox_education: "Chấm dứt hình thức $orthodox_education$"

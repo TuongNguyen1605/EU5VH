@@ -3,6 +3,7 @@
 
   python3 tools/build.py                 kiểm tra và sinh lại mod
   python3 tools/build.py --update-lock   chốt bản English hiện tại làm mốc cho mọi key đã dịch
+  python3 tools/build.py --force         cho phép bỏ file trong main_menu/ không do script sinh ra
 
 Chuỗi lỗi cú pháp được giữ tiếng Anh và script trả mã thoát 1.
 """
@@ -18,10 +19,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, TRA = ROOT / "source", ROOT / "translation"
 OUT = ROOT / "main_menu" / "localization" / "english"
 LOCK = ROOT / "tools" / "source.lock.json"
+MANIFEST = ROOT / "tools" / "output.manifest.json"
 BOM = b"\xef\xbb\xbf"
 ENTRY = re.compile(r'^(\s*)([^\s:#][^:\s]*):(\d*)(\s*)"(.*)"(\s*(?:#[^"]*)?)$')
 TOKEN = re.compile(r'\[[^\]]*\]|\$[^$\s]*\$|#!|#(?=[A-Za-z])[^\s!#\[\]$"]+|@\w+!|\\n')
 QUOTED = re.compile(r"'[^']*'")
+# Đại từ tiếng Anh: tiếng Việt được phép lược bớt hoặc lặp lại.
+PRONOUN = re.compile(r"\[[^\]]*\.Get(?:HerHis|HisHer|HeShe|SheHe|HimHer|HerHim|HersHis|HisHers)\w*[^\]]*\]")
 # Key chỉ tồn tại trong bản dịch, được chép thêm vào cuối file.
 EXTRA_OK = re.compile(r"vietnamese_language$")
 
@@ -46,17 +50,36 @@ def digest(text):
     return hashlib.sha1(text.encode()).hexdigest()[:10]
 
 
+def fingerprint(data):
+    return hashlib.sha1(data.replace(b"\r\n", b"\n")).hexdigest()
+
+
+def hand_edited():
+    """File trong đầu ra bị sửa hoặc thêm bằng tay, sẽ mất nếu build."""
+    known = json.loads(MANIFEST.read_text("utf-8")) if MANIFEST.exists() else {}
+    return [
+        rel
+        for path in sorted(OUT.rglob("*.yml"))
+        if known.get(rel := path.relative_to(OUT).as_posix()) != fingerprint(path.read_bytes())
+    ]
+
+
 def compare(english, vietnamese):
-    """Trả về 'ok', 'warn' (chỉ khác chữ trong nháy đơn bên trong [...]) hoặc 'error'."""
+    """Trả về 'ok', 'warn' (khác chữ trong nháy đơn bên trong [...] hoặc khác số đại từ) hoặc 'error'."""
     a, b = (collections.Counter(TOKEN.findall(s)) for s in (english, vietnamese))
     if a == b:
         return "ok"
     norm = lambda c: collections.Counter(QUOTED.sub("''", t) for t in c.elements())
-    return "warn" if norm(a) == norm(b) else "error"
+    strip = lambda c: collections.Counter(t for t in norm(c).elements() if not PRONOUN.fullmatch(t))
+    return "warn" if strip(a) == strip(b) else "error"
 
 
 def main():
     update = "--update-lock" in sys.argv
+    if "--force" not in sys.argv and (edited := hand_edited()):
+        print("DỪNG: các file sau được sửa hoặc thêm thẳng vào main_menu/. Hãy chuyển nội dung vào translation/:")
+        print("\n".join("  " + rel for rel in edited))
+        return 2
     lock = json.loads(LOCK.read_text("utf-8")) if LOCK.exists() else {}
     new_lock, report, outputs = {}, collections.defaultdict(list), {}
     total = done = 0
@@ -89,7 +112,7 @@ def main():
                     done += 1
                     line = f'{match[1]}{key}:{match[3]}{match[4]}"{value}"{match[6]}{end}'
             result.append(line)
-        for key in vietnamese.keys() - used:
+        for key in [k for k in vietnamese if k not in used]:
             if EXTRA_OK.search(key):
                 if result and not result[-1].endswith("\n"):
                     result[-1] += "\n"
@@ -104,12 +127,14 @@ def main():
         path = OUT / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
+    manifest = {rel: fingerprint(data) for rel, data in outputs.items()}
+    MANIFEST.write_text(json.dumps(manifest, indent=0, sort_keys=True) + "\n", "utf-8")
     LOCK.write_text(json.dumps(new_lock, ensure_ascii=False, indent=0, sort_keys=True) + "\n", "utf-8")
 
     print(f"Đã sinh {len(outputs)} file. Đã dịch {done}/{total} chuỗi.")
     titles = {
         "error": "LỖI cú pháp (giữ tiếng Anh)",
-        "warn": "Cảnh báo: chữ trong [...] đã được dịch",
+        "warn": "Cảnh báo: chữ hoặc đại từ trong [...] khác bản gốc",
         "stale": "English đã đổi, cần rà lại",
         "orphan": "Key không còn trong nguồn",
         "extra": "Key riêng của bản dịch",

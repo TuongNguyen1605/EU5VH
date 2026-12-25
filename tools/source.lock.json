@@ -2773,6 +2773,12 @@
 "gra_expand_seda_de_granada.desc": "ef6200d040",
 "gra_expand_seda_de_granada.title": "b3c6f96dae"
 },
+"decisions/manila_galleon_charter_l_english.yml": {
+"charter_manila_galleon.a": "3a5f2c7356",
+"charter_manila_galleon.desc": "505bd619c4",
+"charter_manila_galleon.title": "4371042ddf",
+"manila_galleon_charter_cooldown_tt": "a6914dd88e"
+},
 "declare_war_l_english.yml": {
 "BREAKING_COBELLIGERENT_TRUCE": "4ae58ccba7",
 "CANNOT_DECLARE_WAR_NO_CASSUS_BELLI": "cfdaeb1178",
@@ -2832,6 +2838,33 @@
 "dlc/d008_fate_of_the_phoenix/D008_character_l_english.yml": {
 "orthodox_education": "260d08a98d",
 "orthodox_education_desc": "aae863aadd"
+},
+"dlc/d008_fate_of_the_phoenix/D008_economy_l_english.yml": {
+"assign_despot_price": "291e20e432",
+"blind_character_price": "e768d33a8f",
+"castrate_character_price": "14087a72fe",
+"compose_strategikon_price": "86f9597faa",
+"deselect_orthodox_education": "4ebab526f2",
+"loan_icon_price": "ea2a1e4893",
+"mend_schism_price": "ea1f46f939",
+"reestablish_hellenism_price": "ce55ae2e3e",
+"restore_rome_primacy_price": "5d602b0d1d",
+"select_orthodox_education": "63b36ea880",
+"subject_pays_pronoia": "f23c23b06e"
+},
+"dlc/d008_fate_of_the_phoenix/D008_opinions_l_english.yml": {
+"opinion_dignitaries_of_hermes": "a4411d0999",
+"opinion_lent_icon": "f6574de27b",
+"opinion_refused_icon": "90aeacff76",
+"opinion_refused_icon_return": "a6b20d054f",
+"opinion_returned_icon": "336906178d",
+"trust_lent_icon": "f6574de27b",
+"trust_refused_icon_return": "a6b20d054f",
+"trust_returned_icon": "336906178d"
+},
+"dlc/d008_fate_of_the_phoenix/D008_subject_interactions_l_english.yml": {
+"pronoia": "796e78fe9f",
+"pronoia_desc": "81712b9d3b"
 },
 "editor_l_english.yml": {
 "STATE_NAME": "c5966c772c"
@@ -2923,12 +2956,76 @@
 "AUTO_MODIFIER_NAME_tribes_heathen_ruler_discontent": "ca24feda5b",
 "AUTO_MODIFIER_NAME_tribes_heretic_ruler_discontent": "07cbfd817d"
 },
+"events/DHE/flavor_brb_l_english.yml": {
+"flavor_brb.1.a": "fbb6ff50b9",
+"flavor_brb.1.a.entry": "674af8f2d9",
+"flavor_brb.1.b": "610221c600",
+"flavor_brb.1.desc": "9fc4181173",
+"flavor_brb.1.entry": "40238e2801",
+"flavor_brb.1.title": "823571aec1"
+},
+"events/DHE/flavor_bri_l_english.yml": {
+"flavor_bri.1.a": "bdaa2fe775",
+"flavor_bri.1.desc": "c726c0adc4",
+"flavor_bri.1.title": "0d4028d351"
+},
+"events/DHE/flavor_dit_l_english.yml": {
+"flavor_dit.1.a": "996cfa88bf",
+"flavor_dit.1.b": "631443744d",
+"flavor_dit.1.desc": "ed60560d5a",
+"flavor_dit.1.title": "ffa67f88ba"
+},
+"events/DHE/flavor_kol_l_english.yml": {
+"flavor_kol.1.a": "0310fed072",
+"flavor_kol.1.b": "064c701e5c",
+"flavor_kol.1.desc": "3ea2ef54c7",
+"flavor_kol.1.title": "c187125a8c",
+"kol_bavarian_archbishop": "1cbeba7fdd",
+"kol_bavarian_archbishop_replaced": "30fa326f76"
+},
+"events/DHE/flavor_mai_l_english.yml": {
+"flavor_mai.1.a": "de511727d4",
+"flavor_mai.1.title": "292e485049"
+},
+"events/DHE/flavor_nur_l_english.yml": {
+"flavor_nur.1.a": "e294f3fcf6",
+"flavor_nur.1.b": "1e74a8ebe8",
+"flavor_nur.1.c": "4d9c003d87",
+"flavor_nur.1.desc": "fb975fb5c4",
+"flavor_nur.1.entry": "45e31ab5eb",
+"target_character_vanishes_tt": "647fe621a7"
+},
+"events/DHE/flavor_oyo_l_english.yml": {
+"flavor_oyo.1.a": "6de7c9db4c",
+"flavor_oyo.1.b": "d63eaa64b9",
+"flavor_oyo.1.desc": "d7f7bc4da3"
+},
+"events/DHE/flavor_wal_l_english.yml": {
+"flavor_wal.1.a": "bf9ef46de3",
+"flavor_wal.1.b": "7d065ccc53",
+"flavor_wal.1.desc": "3eb417ac24",
+"flavor_wal.1.title": "0fde0ea764"
+},
+"events/character/character_events_l_english.yml": {
+"character_events.1.a": "435fcf1eb3",
+"character_events.1.desc": "53063440e1",
+"character_events.1.title": "403dfb4d03",
+"character_events.1.title.no_event_target": "a46a8b72c9"
+},
 "events/civil_war_events_l_english.yml": {
 "civil_war.1.a": "e10103143f",
 "civil_war.1.b": "fb0762c2c8",
 "civil_war.1.desc": "a3ed69e02e",
 "civil_war.1.title": "ee8b6470d6",
 "civil_war_game_over": "874693f60d"
+},
+"events/economy/market_decline_l_english.yml": {
+"market_decline.1.a": "0f1433c657",
+"market_decline.1.b": "d749d3c681",
+"market_decline.1.b.tt": "8bcf43174f",
+"market_decline.1.c": "9cbedd3503",
+"market_decline.1.desc": "aaf48e7b6f",
+"market_decline.1.title": "d391a6d2c1"
 },
 "events/exploration/exploration_success_l_english.yml": {
 "exploration_success.1.a": "80efab3f9a",
@@ -2940,6 +3037,14 @@
 "kritarchy_events.1.a": "8fd53fd02a",
 "kritarchy_events.1.desc": "ccc15590e1",
 "kritarchy_events.1.title": "da185c575a"
+},
+"events/religion/mayan_events_l_english.yml": {
+"mayan_events.1.a": "a5ed47e52b",
+"mayan_events.1.b": "566c4e0aba",
+"mayan_events.1.c": "cdf414528a",
+"mayan_events.1.d": "cc1f3c8025",
+"mayan_events.1.desc": "e7d532d865",
+"mayan_events.1.title": "6cf11817ae"
 },
 "events/situations/diseases_events_l_english.yml": {
 "diseases.1.desc": "f1695f8989",
