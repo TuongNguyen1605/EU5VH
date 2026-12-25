@@ -113,7 +113,7 @@
  ACHIEVEMENT_DESC_crusader_kings: "Thắng một cuộc thập tự chinh hoặc thánh chiến."
  crusader_kings_tt: "Chúng ta đã thắng [war|e] với [ShowCasusBelliName('cb_crusade')] hoặc [ShowCasusBelliName('cb_jihad')] [casus_belli|e]"
  ACHIEVEMENT_respected: "Được Kính Trọng"
- ACHIEVEMENT_DESC_respected: "Đạt 100 Uy tín, 100 Tính hợp pháp và 100 Ổn định."
+ ACHIEVEMENT_DESC_respected: "Đạt 100 Uy vọng, 100 Tính chính danh và 100 Ổn định."
  ACHIEVEMENT_letat_cest_moi: "Quốc Gia Là Ta"
  ACHIEVEMENT_DESC_letat_cest_moi: "Đạt 100 giá trị cho cả Tập trung hóa và Tuyệt đối chủ nghĩa."
  ACHIEVEMENT_manchurian_candidate: "Ứng Viên Mãn Châu"

@@ -166,7 +166,7 @@
  ALERT_NEARLY_MAXED_OUT_STORED_RESEARCH_PROGRESS: "Hiện chúng ta có $AMOUNT|2Y$ [stored_research|e] trên mức tối đa $MAX|2Y$. Mọi tiến độ nghiên cứu vượt giới hạn sẽ bị mất; hãy cân nhắc dùng nghiên cứu tích lũy để nghiên cứu một [advance|e]."
  ALERT_MAXED_OUT_STORED_RESEARCH_PROGRESS_TITLE: "Đã đạt giới hạn nghiên cứu"
  ALERT_MAXED_OUT_STORED_RESEARCH_PROGRESS: "Hiện chúng ta có $AMOUNT|2Y$ [stored_research|e] và không thể tích trữ thêm. Mọi tiến độ nghiên cứu mới sẽ bị mất; hãy cân nhắc dùng nghiên cứu tích lũy để nghiên cứu một [advance|e]."
- ALERT_EMBRACE_INST_TITLE: "Có thể tiếp nhận thể chế"
+ ALERT_EMBRACE_INST_TITLE: "Có thể tiếp nhận định chế"
  ALERT_EMBRACE_INST: "Chúng ta có thể [embrace|e] các [institutions|e] sau:"
  ALERT_INSTITUTION_ENTRY: "$BULLET_WITH_TAB$[INSTITUTION.GetName]: $PRICE$ (độ lan tỏa $VAL|2%$)"
  ALERT_PARLIAMENT_IN_SESSION_TITLE: "Nghị viện đang họp"

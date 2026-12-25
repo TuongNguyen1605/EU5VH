@@ -65,6 +65,18 @@ def hand_edited():
     ]
 
 
+def term_pattern(english):
+    return re.compile(rf"(?<![A-Za-z]){re.escape(english)}(?:s|es)?(?![A-Za-z])", re.I)
+
+
+def load_terms():
+    """Mọi cặp (mẫu tiếng Anh, từ chuẩn) trong glossary."""
+    if not GLOSSARY.exists():
+        return []
+    rows = (row.split("\t") for row in GLOSSARY.read_text("utf-8").splitlines()[1:])
+    return [(term_pattern(row[0]), row[1]) for row in rows if len(row) > 1]
+
+
 def load_glossary():
     """Các cặp (mẫu tiếng Anh, từ chuẩn, từ cần tránh) để cảnh báo lệch thuật ngữ."""
     if not GLOSSARY.exists():
@@ -72,7 +84,7 @@ def load_glossary():
     rules = []
     for row in GLOSSARY.read_text("utf-8").splitlines()[1:]:
         english, vietnamese, avoid = (row.split("\t") + ["", ""])[:3]
-        pattern = re.compile(rf"(?<![A-Za-z]){re.escape(english)}(?:s|es)?(?![A-Za-z])", re.I)
+        pattern = term_pattern(english)
         rules += [(pattern, vietnamese, word) for word in avoid.split(",") if word]
     return rules
 
@@ -97,6 +109,7 @@ def main():
     new_lock, report, outputs = {}, collections.defaultdict(list), {}
     total = done = 0
     glossary = load_glossary()
+    terms = load_terms()
     for src in sorted(SRC.rglob("*.yml")):
         total += len(entries(src))
     for tra in sorted(TRA.rglob("*.yml")):
@@ -118,7 +131,9 @@ def main():
                 if status != "ok":
                     report[status].append(f"{rel}: {key}")
                 for pattern, term, avoid in glossary:
-                    if avoid in value.lower() and pattern.search(match[5]):
+                    # Bỏ qua nếu từ đó là chuẩn của một khái niệm khác cũng có trong câu (Vassal = chư hầu).
+                    owned = any(t.lower() == avoid and p.search(match[5]) for p, t in terms)
+                    if not owned and avoid in value.lower() and pattern.search(match[5]):
                         report["term"].append(f"{rel}: {key} dùng '{avoid}', chuẩn là '{term}'")
                 old = lock.get(rel, {}).get(key)
                 current = digest(match[5])
