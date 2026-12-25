@@ -3,3 +3,5 @@
  flavor_wal.1.desc: "Nhận thấy triều chính Wallachia suy yếu, một người tranh ngôi Công quốc đã trở về cùng đạo quân sau nhiều năm bị giam cầm tại đất Thổ Nhĩ Kỳ. Vlad Drăculești, người con của Rồng, là kẻ có tính khí khát máu và tàn bạo. Sự trở về của hắn được đánh dấu bằng việc đóng cọc xiên những sứ giả được phái đến thương nghị, qua đó cho thấy rõ hắn sẽ dùng bạo lực khủng khiếp với bất cứ ai chống lại quyền cai trị của mình."
  flavor_wal.1.a: "Chúng ta chẳng nợ người Thổ Nhĩ Kỳ điều gì! Cứ để chúng giãy giụa trên cọc!"
  flavor_wal.1.b: "Hãy tạ lỗi với Quốc vương."
+
+ flavor_wal.1.entry: "$flavor_wal.1.title$"

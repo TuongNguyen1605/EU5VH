@@ -5,3 +5,5 @@
  flavor_kol.1.b: "Chúng ta sẽ đi con đường riêng."
  kol_bavarian_archbishop_replaced: "Tổng giám mục Bayern bị thay thế"
  kol_bavarian_archbishop: "Tổng giám mục Bayern tại Köln"
+
+ flavor_kol.1.entry: "$flavor_kol.1.title$"

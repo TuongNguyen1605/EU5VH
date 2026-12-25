@@ -4,3 +4,6 @@
  flavor_tri.1.a.entry: "Hãy dùng nó trang hoàng triều đình tại kinh đô."
  flavor_tri.1.b: "Hãy dâng tặng tác phẩm cho [GetInternationalOrganization('hre').GetLeaderTitle]."
  flavor_tri.1.b.entry: "Hãy dâng tặng tác phẩm cho Hoàng đế."
+
+ flavor_tri.1.title: "#italic Codex Balduini Trevirensis#!"
+ flavor_tri.1.entry: "$flavor_tri.1.title$"

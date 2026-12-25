@@ -7,3 +7,8 @@
  flavor_dah.1.b: "Có lẽ đã đến lúc một vương quốc mới trỗi dậy."
  flavor_dah.1.c: "Thật đáng mừng cho họ."
  flavor_dah.2.a: "Láng giềng mới ư?"
+
+ flavor_dah.1.title: "$flavor_dah_released_title_common$"
+ flavor_dah.1.desc: "$flavor_dah_released_desc_common$"
+ flavor_dah.2.title: "$flavor_dah_released_title_common$"
+ flavor_dah.2.desc: "$flavor_dah_released_desc_common$"
