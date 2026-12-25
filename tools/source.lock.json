@@ -5271,6 +5271,26 @@
 "primasgermaniae.6.desc": "1f42379745",
 "primasgermaniae.6.title": "e81366b392"
 },
+"events/privilege_events_l_english.yml": {
+"enough_migrants_tt": "f0bc83809a",
+"not_enough_migrants_tt": "ac8b0243d1",
+"privilege_events.100.a": "b892b6dc17",
+"privilege_events.100.b": "027549996a",
+"privilege_events.100.c": "1aab12a74d",
+"privilege_events.100.d": "436812eef1",
+"privilege_events.100.desc": "253e9d4219",
+"privilege_events.100.desc.kulm_law": "b309560f16",
+"privilege_events.100.title": "b3ee533544",
+"privilege_events.101.a": "41a7c4cbd4",
+"privilege_events.101.desc": "28d7311bbc",
+"privilege_events.101.migrants_tt": "806e6ad3c6",
+"privilege_events.101.title": "745b1d34fe",
+"privilege_events.101.tt": "4919d1808e",
+"privilege_events.110.a": "7a94b63fd3",
+"privilege_events.110.b": "8fb405465a",
+"privilege_events.110.desc": "4398ce022f",
+"privilege_events.110.title": "392f7baaf1"
+},
 "events/random_events_l_english.yml": {
 "following_happens_because_of_peasants_free_peasantry_tt": "5a63cae6bd",
 "merchants_not_supported": "3f247ac188",
