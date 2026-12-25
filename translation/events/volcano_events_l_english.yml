@@ -1,0 +1,22 @@
+﻿l_english:
+ STATIC_MODIFIER_NAME_volcanic_soil: "Đất núi lửa"
+
+ volcano_events_weak.title: "Khói trên đỉnh núi"
+ volcano_events_weak.desc: "Ngọn núi nổi bật ở rìa [ROOT.GetLocation.GetName] đã phun khói thành một cột dài suốt nhiều ngày, nhưng hôm nay nó bất ngờ phun trào, tung tro bụi và dung nham thiêu rụi, phá hủy mọi thứ trên đường đi. Sự tàn phá ấy không khuất phục được ý chí của cư dân [ROOT.GetLocation.GetNameWithNoTooltip], song nếu không được trợ giúp, họ sẽ khó lòng khôi phục được sức lực như trước."
+ volcano_events_weak.a: "Chúng ta chẳng thể làm gì hơn."
+ volcano_events_weak.b: "Mau chóng đến cứu trợ họ."
+
+ volcano_events_minor.title: "Khởi đầu của biển lửa"
+ volcano_events_minor.desc: "Núi lửa tại [ROOT.GetLocation.GetName] đã phun trào dữ dội, phóng ra những dòng dung nham dài cùng một đám mây tro bụi khổng lồ, để lại cảnh hoang tàn trên đường lan tới.\n\nCư dân [ROOT.GetLocation.GetNameWithNoTooltip] đang liều mình bảo vệ tính mạng và làng mạc; đã đến lúc gửi đến họ mọi sự trợ giúp mà chúng ta có thể dành dụm."
+ volcano_events_minor.a: "Thiên nhiên đã giáng tai họa xuống chúng ta."
+ volcano_events_minor.b: "Chúng ta sẽ không khuất phục."
+
+ volcano_events_major.title: "Lửa dữ và cuồng nộ"
+ volcano_events_major.desc: "Giữa màn đêm đen đặc, những dòng lửa tuôn trào ào ạt xuống sườn ngọn núi lớn như máu chảy từ vết thương hở, sắc đỏ dữ dội của chúng không thể nào làm ngơ. Một trận tuyết lở tro núi lửa rực sáng nối gót phía sau như kẻ săn mồi nóng lòng, há miệng chực nuốt chửng mọi thứ trên đường đi cho đến khi cơn đói được thỏa mãn.\n\nCư dân bất hạnh tại [ROOT.GetLocation.GetName] chẳng còn hy vọng; phần lớn vùng thôn dã cùng nhiều ngôi làng đã biến mất dưới dòng dung nham. Cơn thịnh nộ của ngọn núi không hề suy giảm, và chỉ triều đình này mới có thể chấm dứt cảnh tàn phá."
+ volcano_events_major.a: "Ngay cả đất trời cũng chống lại chúng ta."
+ volcano_events_major.b: "Chúng ta sẽ tái thiết."
+
+ volcano_events_catastrophic.title: "Cơn thịnh nộ của ngọn núi"
+ volcano_events_catastrophic.desc: "Những cư dân nhỏ bé tại [ROOT.GetLocation.GetName] hoàn toàn bất lực trước cơn cuồng nộ của thiên nhiên. Không một dấu hiệu báo trước, vô số ngôi làng rải rác khắp vùng đất đã bị xóa sổ hoàn toàn trong vụ phun trào thảm khốc của ngọn núi sừng sững phía trên.\n\nCơn thịnh nộ của núi giáng xuống không ngừng nghỉ, tạo thành một trận tuyết lở tro núi lửa sẵn sàng nhấn chìm mọi thứ trên đường đi. Từ lòng núi, vô số dòng dung nham rực sáng phun trào, thiêu đốt và phá hủy tất cả.\n\nKhi cảnh quan biến đổi ngay trước mắt, cư dân [ROOT.GetLocation-.GetNameWithNoTooltip] đau đớn nhận ra rằng họ gần như chẳng thể làm gì trước cảnh hoang tàn này."
+ volcano_events_catastrophic.a: "Tất cả đã mất."
+ volcano_events_catastrophic.b: "Vẫn còn hy vọng."
