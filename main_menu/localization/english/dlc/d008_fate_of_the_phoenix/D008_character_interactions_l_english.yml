@@ -1,0 +1,38 @@
+﻿l_english:
+
+#Fate of the Phoenix DLC
+ assign_despot: "Bổ nhiệm làm $STATIC_MODIFIER_NAME_despot_modifier$"
+ assign_despot_concept: "[character|e]"
+ assign_despot_act: "$assign_despot$"
+ assign_despot_desc: "Bổ nhiệm một [character|e] vào chức vụ $STATIC_MODIFIER_NAME_despot_modifier$, với các hiệu ứng sau:\n[ShowModifierEffect('despot_modifier')]"
+ assign_despot_desc_specific: "Bổ nhiệm một [character|e] vào chức vụ $STATIC_MODIFIER_NAME_despot_modifier$, ban cho người đó [ShowModifier('despot_modifier')] [modifier|e]."
+ assign_despot_past: "[SCOPE.sCharacter('recipient').GetName] đã được bổ nhiệm làm [ShowModifier('despot_modifier')]"
+ assign_despot_act_past: "[SCOPE.sCharacter('recipient').GetName] đã được bổ nhiệm làm [ShowModifier('despot_modifier')]"
+
+ compose_strategikon: "Biên soạn Stratēgikòn"
+ compose_strategikon_concept: "[character|e]"
+ compose_strategikon_act: "$compose_strategikon$"
+ compose_strategikon_desc: "[ruler|e] của chúng ta sẽ dồn tâm huyết và kinh nghiệm quân sự của bản thân vào một chủ đề chiến tranh tùy chọn. Kiến thức ấy hẳn sẽ giúp nâng cao tài năng và làm rạng danh võ công lẫy lừng của chúng ta."
+ compose_strategikon_desc_specific: "[ruler|e] của chúng ta sẽ nhận được một [character_modifier|e] thích hợp tùy theo nội dung biên soạn."
+ compose_strategikon_past: "Đã biên soạn một bộ Stratēgikòn"
+ compose_strategikon_act_past: "[SCOPE.sCharacter('recipient').GetName] đã biên soạn một bộ Stratēgikòn, nhờ đó nhận được [modifier|e] mạnh mẽ trong thời gian trị vì của [SCOPE.sCharacter('recipient').GetHerHis]."
+ has_not_composed_strategikon_tt: "[ruler|e] của chúng ta chưa từng biên soạn Stratēgikòn trong đời"
+ actor_ruler_total_abilities: "[actor.GetGovernment.GetRulerOrRegent.GetName] [total_ability|e]"
+
+ castrate_character: "Thiến"
+ castrate_character_concept: "[character|e]"
+ castrate_character_act: "$castrate_character$"
+ castrate_character_desc: "Ra lệnh thiến một [character|e] trong triều đình. Hình phạt này để lại dấu ấn vĩnh viễn trên người bị phạt và tước đi khả năng sinh con nối dõi."
+ castrate_character_desc_specific: "Ra lệnh thiến một [character|e], khiến người đó mang tình trạng [ShowTraitName('castrated')]."
+ castrate_character_past: "[SCOPE.sCharacter('recipient').GetName] đã bị thiến theo chiếu chỉ hoàng đế"
+ castrate_character_act_past: "[SCOPE.sCharacter('recipient').GetName] đã bị thiến theo chiếu chỉ hoàng đế"
+
+ blind_character: "Làm mù"
+ blind_character_concept: "[character|e]"
+ blind_character_act: "$blind_character$"
+ blind_character_desc: "Ra lệnh làm mù một [character|e] trong triều đình. Hình phạt cổ xưa này khiến người bị phạt không thể chỉ huy đạo quân và làm suy giảm địa vị chính trị của họ."
+ blind_character_desc_specific: "Ra lệnh làm mù một [character|e], khiến người đó mang tình trạng [ShowTraitName('blind')]."
+ blind_character_past: "[SCOPE.sCharacter('recipient').GetName] đã bị làm mù theo chiếu chỉ hoàng đế"
+ blind_character_act_past: "[SCOPE.sCharacter('recipient').GetName] đã bị làm mù theo chiếu chỉ hoàng đế"
+ blind_pretender_removed_tt: "[SCOPE.sCharacter('recipient').GetName] từ bỏ yêu sách ngai vàng của [SCOPE.sCharacter('recipient').GetHerHis], bởi một người thừa kế đã bị làm mù không thể trị vì"
+ blind_new_pretender_emerges_tt: "Phe âm mưu tập hợp quanh một người đòi ngôi mới: [SCOPE.sCharacter('new_pretender_scope').GetName]"
