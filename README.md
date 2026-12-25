@@ -10,6 +10,7 @@ Không tạo locale `l_vietnamese` ở giai đoạn này.
 | `source/` | Bản English gốc, chép từ `game/main_menu/localization/english/` | Chỉ thay khi game cập nhật |
 | `translation/` | Chỉ chứa key đã dịch, cùng đường dẫn với `source/` | Có |
 | `main_menu/localization/english/` | Đầu ra của script, ghi đè nguyên file | Không |
+| `glossary/` | Thuật ngữ đã duyệt; build cảnh báo chỗ dùng lệch | Có |
 | `.metadata/` | Khai báo mod | Có |
 
 ## Quy trình
