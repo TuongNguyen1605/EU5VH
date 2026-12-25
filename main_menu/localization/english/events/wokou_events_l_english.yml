@@ -1,0 +1,65 @@
+﻿l_english:
+ wokou_name_wako: "Wakō"
+ wokou_name_waegu: "Waegu"
+ wokou_name_wokou: "Wōkòu"
+
+ wokou_events.1.title: "Cuộc tập kích của [ROOT.GetCountry.Custom('GetWokouName')|U]!"
+ wokou_events.1.desc: "Những toán [ROOT.GetCountry.Custom('GetWokouName')] đáng sợ vừa mở cuộc tấn công vào tỉnh [target_province.GetName] của chúng ta, đặc biệt là hải cảng [target_location.GetName]. Giá như chúng ta có thể tuyên bố đã đẩy lui quân xâm lược, nhưng sự thật còn tồi tệ hơn nhiều. Đáng tiếc, quân đồn trú địa phương không thể kịp thời ứng phó, khiến [target_province.GetNameWithNoTooltip] chịu cảnh tàn phá nặng nề. Nhà cửa bị thiêu rụi, gia đình bị bắt làm nô lệ, hàng hóa bị cướp đoạt; mọi nỗi khốn cùng ấy đều giáng xuống đầu [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đáng thương. Chúng ta phải bắt lũ hải tặc trả giá."
+ wokou_events.1.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ wokou_events.2.title: "Cuộc tập kích của chúng ta vào [target_province.GetNameWithNoTooltip]"
+ wokou_events.2.desc: "Cuộc đột kích bất ngờ vào [target_province.GetName] đã thành công vang dội! Trong suốt nhiều ngày, chúng ta đã chiếm đoạt được vô số của cải từ các khu định cư ven biển, đồng thời bắt giữ nhiều nô lệ. Hơn thế nữa, chúng ta còn thu giữ lượng hàng hóa khổng lồ, đặc biệt là [ShowGoodsName('silk')], thứ chắc chắn sẽ đem lại một khoản tiền hậu hĩnh khi bán đi."
+ wokou_events.2.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ wokou_amount_of_slaves_gained: "Tổng cộng [SCOPE.GetLocalVariable('slaves_amount').GetValue|0] [ShowPopTypeName('slaves')] đã được đưa về [ROOT.GetCountry.GetCapital.GetName]."
+
+ wokou_events.3.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] chạy trốn đến [target_country.GetNameWithNoTooltip]"
+ wokou_events.3.desc: "Không phải thần dân [ROOT.GetCountry.GetAdjective] nào cũng may mắn như các cận thần hay [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], những người đều có cuộc sống vô cùng sung túc. Nhiều người, đặc biệt là [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] tại [target_location.GetName], phải sống trong cảnh khốn cùng, thậm chí thảm hại. Bởi vậy, chẳng có gì đáng ngạc nhiên khi nhiều người tìm đến con đường phạm pháp để thoát khỏi cảnh nghèo đói. Chẳng hạn, dường như nhiều người thuộc [target_pop.GetName] đã bỏ nhà cửa để gia nhập [target_country.GetLongName]."
+ wokou_events.3.a: "Cuộc sống của chúng đã đủ tốt rồi! Bỏ trốn chỉ là hành động hèn nhát."
+
+ wokou_events.4.title: "Cảnh khốn cùng tại [target_location.GetNameWithNoTooltip]"
+ wokou_events.4.desc: "Trong vài tháng qua, từng đoàn [target_pop.GetName] đã đổ về [ROOT.GetCountry.GetCapital.GetName]. Họ chạy trốn khỏi [target_location.GetName], nơi họ phải chịu cảnh nghèo đói và khốn khổ tột cùng. Vì thế, họ đã đưa ra quyết định vô cùng khó khăn: từ bỏ cuộc sống cũ và đưa gia đình đến [ROOT.GetCountry.GetName], nơi họ sẽ bắt đầu cuộc đời phạm pháp mới, nhưng là một con đường phạm pháp chính đáng."
+ wokou_events.4.a: "Họ đã quyết định đúng."
+
+ wokou_events.5.title: "Tập kích hạm đội [target_country.GetAdjectiveWithNoTooltip]"
+ wokou_events.5.desc: "Hiện tại, một hạm đội nhỏ gồm các tàu [target_country.GetAdjective] đang trên đường trở về sau một nhiệm vụ hải ngoại, mang theo nhiều hàng hóa và của cải mà chúng ta hẳn có thể tận dụng tốt hơn. Khác với phần lớn tàu buôn, chúng không hề được phòng vệ sơ sài, và chúng ta chắc chắn sẽ chịu một số tổn thất. Tuy nhiên, chiến lợi phẩm tiềm năng hoàn toàn xứng đáng với rủi ro."
+ wokou_events.5.a: "Phát động tấn công."
+ wokou_events.5.b: "Chúng ta không thể mạo hiểm chọc giận [target_country.GetNameWithNoTooltip]."
+
+ wokou_events.6.title: "Hạm đội của chúng ta bị tập kích!"
+ wokou_events.6.desc: "Lũ khốn [ROOT.GetCountry.Custom('GetWokouName')] từ [prev_country.GetName] đã tấn công hạm đội của chúng ta khi hạm đội đang trên đường trở về sau một nhiệm vụ của chính quyền. Dù chúng ta đã khiến chúng phải trả giá đắt, chúng vẫn bắt giữ và cướp phá được vài con tàu, khiến chúng ta mất đi một phần đáng kể trọng tải quý giá."
+ wokou_events.6.a: "Lũ khốn kiếp!"
+
+ wokou_events.100.title: "Một toán hải tặc"
+ wokou_events.100.desc: "Đời sống tồi tệ và cảnh khốn cùng là những điều mô tả rõ nhất về các hòn đảo phía tây [ShowRegionName('japan_region')]. Bất chấp những nỗ lực cao quý của chúng ta, mức độ kiểm soát tại đó vẫn yếu ớt, và các thị tộc địa phương không phải lúc nào cũng ngăn được dân chúng phạm pháp. Hậu quả là nạn hải tặc hoành hành, không chỉ ảnh hưởng đến nội hải của chúng ta tại [ShowProvinceDefinitionName('seto_sea')] mà còn cả vùng biển quốc tế quanh [ShowRegionName('korea_region')] và $china$.\n\nVấn nạn vốn tồn tại từ trước nay càng nghiêm trọng hơn, khi một lãnh chúa đã tập trung được quyền lực và liên kết các thế lực để thành lập [target_country.GetLongName], đặt căn cứ tại [target_location.GetName]."
+ wokou_events.100.a: "Mong rằng chúng ta sẽ không trở thành mục tiêu." 
+ wokou_events.100.b: "Ước gì chúng ta cũng có thể sống một cuộc đời như thế."
+ wokou_warning_tt: "Các quốc gia [ROOT.GetCountry.Custom('GetWokouName')] sở hữu [government_reform|e] [ShowGovernmentReformName('pirate_brethren_reform')], và sự hiện diện của họ gần lãnh thổ chúng ta sẽ gây ra những [events|e] bất lợi."
+
+ wokou_events.101.title: "Thi hành [ShowPolicyNameWithNoTooltip('haijin_policy')]"
+ wokou_events.101.entry: "Thi hành Chính sách Hải cấm"
+ wokou_events.101.desc: "Dù chính sách [ShowPolicyName('haijin_policy')] đã được áp dụng trong nhiều năm, chỉ gần đây, dưới triều [target_character.GetShortName], việc thi hành mới trở nên nghiêm khắc. Sau một sắc lệnh vừa ban hành, chúng ta đã bắt đầu tuần tra nghiêm ngặt vùng duyên hải [ROOT.GetCountry.GetName], đồng thời xử tử nhiều kẻ buôn lậu và phần tử chống đối. Hy vọng điều đó sẽ là lời cảnh cáo để không ai dám thách thức chính sách của [ROOT.GetCountry.GetAdjective]."
+ wokou_events.101.a: "Hy vọng việc này sẽ không gây ra hậu quả bất lợi."
+ later_era_of_wokou_tt: "Các quốc gia [ROOT.GetCountry.Custom('GetWokouName')] mới sẽ bắt đầu xuất hiện tại và quanh [ShowAreaName('taiwan_area')], phía bắc [ShowAreaName('luzon_area')] và [ShowAreaName('ryuukyuu_area')]."
+
+ wokou_events.102.title: "Một gia tộc sa vào nghề hải tặc"
+ wokou_events.102.desc: "Sau khi chúng ta siết chặt việc thi hành Hải cấm, một gia tộc từng tham gia buôn lậu nay đã chuyển sang con đường hải tặc suốt đời, bởi họ không còn thấy triển vọng sinh sống lương thiện. Họ mang theo tàu thuyền cùng đồng bọn ra khơi xa, dựng nên một [ShowBuildingTypeName('pirate_stronghold')] tại [target_location.GetName] dưới ngọn cờ của [target_country.GetLongName]."
+ wokou_events.102.a: "Chúng ta sẽ trừng trị chúng thật nghiêm khắc."
+ wokou_events.102.b: "$wokou_events.100.b$"
+ 
+ wokou_events.200.title: "Những cuộc tập kích [ROOT.GetCountry.Custom('GetWokouName')|U] không ngừng"
+ wokou_events.200.desc: "Lũ hải tặc đê tiện của [pirate_country.GetName] đã liên tục cướp phá bờ biển chúng ta trong vài năm qua. Dù hoạt động của [ROOT.GetCountry.Custom('GetWokouName')|l] vốn chẳng xa lạ, lần này tình hình đã khác: lũ khốn ấy được một thế lực bảo trợ là [target_country.GetName] chống lưng. Chúng ta phải hành động và gây sức ép lên vị [target_country.GetGovernment.GetRulerTitle] [target_country.GetAdjectiveWithNoTooltip], để nạn hải tặc không bao giờ còn hoành hành trên vùng biển [ROOT.GetCountry.GetNameWithNoTooltip]."
+ wokou_events.200.a: "Đe dọa [target_country.GetLongNameWithNoTooltip] bằng sự trừng phạt."
+ wokou_events.200.b: "Chúng ta không có vị thế để đưa ra yêu sách như vậy."
+ 
+ wokou_events.201.title: "Yêu sách từ [prev_country.GetNameWithNoTooltip]"
+ wokou_events.201.desc: "Phẫn nộ trước việc chúng ta ngầm chấp thuận những cuộc tập kích của [pirate_country.GetAdjective], [prev_country.GetLongName] yêu cầu chúng ta chấm dứt bảo trợ [ROOT.GetCountry.Custom('GetWokouName')|l]. Theo yêu sách ấy, chúng ta phải dẫn độ các thủ lĩnh [pirate_country.GetAdjectiveWithNoTooltip] đến [prev_country.GetNameWithNoTooltip], qua đó triệt hạ hoạt động của chúng. Nếu không thực hiện, [prev_country.GetNameWithNoTooltip] sẽ xem đây là cái cớ khai chiến; mục tiêu có thể không chỉ là [pirate_country.GetNameWithNoTooltip] mà còn cả [ROOT.GetCountry.GetName]."
+ wokou_events.201.a: "Tạm thời chấp thuận, ít nhất là lúc này."
+ wokou_events.201.b: "[ROOT.GetCountry.Custom('GetWokouName')|l] không phải vấn đề của chúng ta."
+ 
+ wokou_events.202.title: "Hải tặc bị trừng trị"
+ wokou_events.202.desc: "[target_country.GetName] đã tích cực đáp ứng yêu sách của chúng ta: không chỉ chấm dứt bảo trợ [pirate_country.GetName], họ còn gửi đến một thủ lĩnh hải tặc để xét xử tại [ROOT.GetCountry.GetName]. Thực vậy, tên hải tặc đê tiện [target_character.GetName] đã bị tuyên án tử hình và bị luộc sống tại [target_location.GetName], đúng với tội ác hắn gây ra."
+ wokou_events.202.a: "Hy vọng điều này sẽ răn đe những kẻ khác."
+ 
+ wokou_events.203.title: "[target_country.GetNameWithNoTooltip] ngoan cố chống đối"
+ wokou_events.203.desc: "[target_country.GetName] đã từ chối đáp ứng yêu cầu dẫn độ các thủ lĩnh [ROOT.GetCountry.Custom('GetWokouName')|l] của chúng ta. Chẳng lẽ họ không hiểu rằng điều này đồng nghĩa với chiến tranh cùng [pirate_country.GetName], thậm chí có thể cả [target_country.GetFlavorRank] của họ hay sao?"
+ wokou_events.203.a: "Chúng ta sẽ phải tự mình quét sạch vùng biển."
