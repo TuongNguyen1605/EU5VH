@@ -5151,6 +5151,21 @@
 "opinion_king_in_prussia": "89f59f60e5",
 "opinion_prussia_not_recognized": "214350e988"
 },
+"events/legatusnatus_l_english.yml": {
+"legatusnatus.1.a": "1ed22e20f4",
+"legatusnatus.1.desc": "a84a7a9497",
+"legatusnatus.1.entry": "ea33f4e92c",
+"legatusnatus.1.title": "e6b4747336",
+"legatusnatus.2.a": "eaebb1812c",
+"legatusnatus.2.desc": "6020466d31",
+"legatusnatus.2.title": "3a43fbd604",
+"legatusnatus.3.a": "707acca4c9",
+"legatusnatus.3.desc": "e9ac4ea124",
+"legatusnatus.3.title": "9bb45204d7",
+"legatusnatus.4.a": "6a7d61aad3",
+"legatusnatus.4.desc": "bb718d393e",
+"legatusnatus.4.title": "2c6d108b9a"
+},
 "events/religion/mayan_events_l_english.yml": {
 "mayan_events.1.a": "a5ed47e52b",
 "mayan_events.1.b": "566c4e0aba",
