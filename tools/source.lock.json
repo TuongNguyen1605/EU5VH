@@ -5749,6 +5749,14 @@
 "random_event.99.desc": "201a5a246e",
 "random_event.99.title": "66dd809c6c"
 },
+"events/rebel_l_english.yml": {
+"cola_rebels": "16c35a5349",
+"rebel.1.a": "b0488222ab",
+"rebel.1.b": "8999140e0f",
+"rebel.1.c": "8426db17f8",
+"rebel.1.desc": "9ef6fc1ef4",
+"rebel.1.title": "9062f00e4c"
+},
 "events/religion/mayan_events_l_english.yml": {
 "mayan_events.1.a": "a5ed47e52b",
 "mayan_events.1.b": "566c4e0aba",
