@@ -5,3 +5,5 @@
  flavor_nur.1.b: "Chúng ta không đủ khả năng cho những điều xa xỉ ấy!"
  flavor_nur.1.c: "Chúng ta đành phải kính cẩn từ chối..."
  target_character_vanishes_tt: "[target_character.GetShortNameWithNoTooltip] sẽ biến mất"
+
+flavor_nur.1.title: "[target_character.GetNameWithNoTooltip]"
