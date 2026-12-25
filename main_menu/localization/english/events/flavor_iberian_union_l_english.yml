@@ -1,0 +1,39 @@
+﻿l_english:
+
+ flavor_iberian_union.1.title: "Hôn lễ Iberia"
+ flavor_iberian_union.1.desc: "Cuộc hôn nhân kết hợp vương miện của [iu_member_a.GetName] và [iu_member_b.GetName] là cơ hội thiết lập mối ràng buộc lâu dài giữa các vương quốc. Dẫu liên minh khởi nguồn từ nhu cầu chính trị, đôi phu phụ [ROOT.GetCountry.GetGovernment.GetAdjective] dường như rất hòa thuận, cùng nhau củng cố liên minh và xây dựng một thể chế chính trị bền vững, có thể trở thành cường quốc tại [ShowContinentName('europe')]."
+ flavor_iberian_union.1.historical_info: "Nổi tiếng nhất trong các cuộc liên minh vương triều tại bán đảo Iberia được thiết lập năm 1469, khi Isabella I xứ Castile kết hôn với Ferdinand II xứ Aragon, hai vị Quân vương Công giáo. Cuộc hôn nhân kết hợp hai vương triều hùng mạnh nhất bán đảo nhưng vẫn duy trì các định chế riêng biệt của mỗi bên; cháu ngoại của họ, Charles, về sau sẽ thừa kế cả hai như một lãnh thổ thống nhất. Một thế kỷ sau, năm 1580, Felipe II của Tây Ban Nha đưa ra yêu sách đối với ngai vàng Bồ Đào Nha đang bỏ trống, hợp nhất Castile, Aragon và Bồ Đào Nha dưới quyền dòng Habsburg Tây Ban Nha cho đến cuộc Phục hưng Bồ Đào Nha năm 1640."
+ flavor_iberian_union.1.a: "Hãy bảo đảm di sản của liên minh sẽ trường tồn."
+
+ flavor_iberian_union.2.title: "Liên minh Iberia"
+ flavor_iberian_union.2.desc: "Các vương miện của [ShowRegionName('iberia_region')] nay đã quy về một vị quân chủ. Điều khởi đầu bằng cuộc hôn nhân giữa hai vương tộc đã trở thành một liên minh cá nhân; ngai vàng các vương quốc của chúng ta giờ đây cùng đặt dưới một vương miện. Mỗi vương quốc vẫn giữ luật lệ, triều đình và niềm kiêu hãnh riêng, nhưng trong những vấn đề về tính chính danh và vương triều, tất cả đều cất chung một tiếng nói. Liên minh Iberia đã ra đời, mang theo lời hứa về một thế lực có thể sánh ngang bất kỳ cường quốc nào trong thế giới Kitô giáo."
+ flavor_iberian_union.2.historical_info: "Khi người thừa kế của hai vương miện kế vị cả hai ngai vàng, kết quả không phải là một vương quốc duy nhất mà là một nền quân chủ hợp thành: những lãnh thổ riêng biệt cùng chia sẻ một vị quân chủ. Đó là thực tế hiến chế của Quân chủ Tây Ban Nha, nơi Castile, Aragon và về sau là Bồ Đào Nha vẫn duy trì #italic Cortes#!, luật pháp và bộ máy hành chính riêng dưới quyền một vị vua chung. Những liên minh như vậy chỉ tồn tại chừng nào vương triều chung còn tiếp nối; việc không có người thừa kế có thể chia cắt những gì hôn nhân đã kết hợp."
+ flavor_iberian_union.2.a: "Nguyện cho các vương quốc của chúng ta cùng thịnh vượng."
+
+ flavor_iberian_union.3.title: "Hôn lễ Iberia"
+ flavor_iberian_union.3.desc: "Vấn đề kế vị đang đè nặng lên [ROOT.GetCountry.GetName] khi [initiator_candidate.GetName] vẫn chưa thành hôn. [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang thúc giục [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] tìm kiếm một cuộc hôn nhân để bảo đảm việc kế vị; người ta đề xuất kết duyên với một trong những vương triều [ShowReligionGroupAdjective('christian')] khác tại [ShowRegionName('iberia_region')]. Nếu không có người kế vị đủ mạnh, [ROOT.GetCountry.GetFlavorRank] có thể phải đối mặt với biến loạn, những kẻ tranh ngôi hoặc sự can thiệp từ ngoại bang."
+ flavor_iberian_union.3.historical_info: "Sự kiện được gọi là Hôn lễ Iberia phản ánh cuộc khủng hoảng kế vị của Henry IV xứ Castile. Sau khi ông qua đời, hai người tranh ngôi: Isabella xứ Castile, được chồng là Ferdinand xứ Aragon hậu thuẫn, và người cháu gái Joana, được Bồ Đào Nha ủng hộ. Cuộc xung đột kết thúc với chiến thắng của Isabella và Ferdinand, bảo đảm quyền cai trị của Isabella và mở đầu triều đại lừng danh của hai Quân vương Công giáo. Liên minh giữa Castile và Aragon về sau sẽ dẫn đến sự hình thành một nước Tây Ban Nha thống nhất."
+ flavor_iberian_union.3.a: "Gửi lời cầu hôn đến [iu_partner_a.GetNameWithNoTooltip]."
+ flavor_iberian_union.3.b: "Thay vào đó, hãy hướng đến [iu_partner_b.GetNameWithNoTooltip]."
+ flavor_iberian_union.3.c: "Chúng ta sẽ tìm một phương cách khác."
+
+ flavor_iberian_union.4.title: "Hôn lễ Iberia"
+ flavor_iberian_union.4.desc: "Một sứ thần từ [iu_initiator.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Họ đề nghị hôn nhân vương triều giữa [initiator_candidate.GetName] và [iu_chosen_candidate.GetName] thuộc vương tộc chúng ta, nhằm hợp nhất hai vương quốc. Lời cầu hôn hứa hẹn thịnh vượng và ổn định cho cả đôi bên, song một số cố vấn tỏ ý hoài nghi. Cuộc hôn nhân có thể bảo đảm liên minh chống kẻ thù chung và thậm chí mở đường cho việc hợp nhất các vương miện; tuy nhiên, những người khác cảnh báo rằng về lâu dài, nó có thể đe dọa nền độc lập của chúng ta."
+ flavor_iberian_union.4.a: "Chúng ta chẳng có gì để mất."
+ flavor_iberian_union.4.b: "Khước từ lời cầu hôn sẽ khôn ngoan hơn."
+
+ flavor_iberian_union.5.title: "Hôn nhân vương thất được chấp thuận"
+ flavor_iberian_union.5.desc: "Chuông ngân vang khắp [ROOT.GetCountry.GetFlavorRank] của chúng ta và lãnh thổ của [iu_chosen.GetName], khi [initiator_candidate.GetName] và [iu_chosen_candidate.GetName] kết hôn, hợp nhất hai người vào cùng một vương tộc [ROOT.GetCountry.GetGovernment.GetAdjective]. Dân chúng đứng kín hai bên đường phố, còn hai triều đình nâng chén chúc mừng mối ràng buộc mà các đại sứ và giám mục đã dày công thu xếp. Điều từng là toan tính quốc gia lạnh lùng nay đã được đóng ấn bằng lời thề nguyền và lễ mừng.\n\nCuộc hôn phối này bảo đảm nhiều hơn một mùa lễ hội. Hai vương triều đã kết hợp, hai gia tộc được ràng buộc bằng huyết thống; nếu cuộc hôn nhân được ban phước với một người con kế thừa cả hai vương miện, ngày hai vương quốc cùng nằm dưới một quyền cai trị có thể sẽ đến. Trước mắt, việc kế vị đã vững chắc hơn, và vị thế của chúng ta giữa các triều đình Kitô giáo cũng được nâng cao bởi sự huy hoàng của dịp trọng đại này."
+ flavor_iberian_union.5.a: "Thật là một dịp vui mừng!"
+
+ flavor_iberian_union.6.title: "Hôn nhân vương thất bị khước từ"
+ flavor_iberian_union.6.desc: "Lời cầu hôn của chúng ta đã bị [iu_chosen.GetName] khước từ. Quyết định này chắc chắn sẽ làm tổn hại mối bang giao trong nhiều năm tới; quan trọng hơn cả, vấn đề kế vị vẫn chưa được giải quyết."
+ flavor_iberian_union.6.a: "Chúng ta sẽ tìm một giải pháp khác."
+
+ flavor_iberian_union.7.title: "Bị gạt sang bên"
+ flavor_iberian_union.7.desc: "[iu_initiator.GetName] đã chọn kết thân vương tộc với [iu_chosen.GetName] thay vì chúng ta, dù chúng ta cũng là một lựa chọn xứng đáng không kém. Sự khinh suất ấy khiến chúng ta phẫn nộ, nhưng cũng mở ra cơ hội: sự sỉ nhục như thế đủ để biện minh cho việc dùng vũ lực đoạt lấy điều lẽ ra thuộc về chúng ta qua hôn nhân."
+ flavor_iberian_union.7.a: "Sự khinh miệt ấy sẽ không thể không được đáp trả."
+
+ iu_marriage_may_form_union_tt: "Điều này có thể dẫn đến việc hình thành một [union|e]"
+ iu_spurned_will_be_displeased_tt: "[iu_spurned.GetName] có thể sẽ bất bình vì bị gạt khỏi cuộc hôn phối này"
+ iu_wedding_declined_cooldown_tt: "Chúng ta sẽ không tìm kiếm một cuộc hôn nhân tương tự trong một thời gian"
