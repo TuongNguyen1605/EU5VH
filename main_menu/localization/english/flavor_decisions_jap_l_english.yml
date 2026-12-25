@@ -1,0 +1,7 @@
+l_english:
+ jap_adopt_japan_identity_decision.title: "Mang Danh $JAP$"
+ jap_adopt_japan_identity_decision.desc: "Các gia tộc đã giao tranh đến hồi bất phân thắng bại, và một nhà đã vươn lên trên tất cả. Thế nhưng, thiên hạ vẫn biết đến chúng ta bằng danh xưng của gia tộc ấy, chứ chưa phải vùng đất mà nay chúng ta cai trị.\n\nHãy nhận lấy danh xưng $JAP$, để mọi triều đình và mọi tỉnh thành đều hiểu rằng lãnh thổ này là một thể thống nhất, và thuộc về chúng ta."
+ jap_adopt_japan_identity_decision.a: "Chúng ta là $JAP$."
+ jap_adopt_japan_identity_decision.not_yamato_tt: "Quốc gia chúng ta không được thành lập thông qua [GetCountry('YMT').GetName]"
+ jap_adopt_japan_identity_decision.color_tt: "Chúng ta chọn #Y màu Đỏ#! làm màu sắc quốc gia"
+ jap_adopt_japan_identity_decision.historical_info: "Đến năm 1603, Tokugawa Ieyasu đã chấm dứt hơn một thế kỷ nội chiến và tiếp nhận tước hiệu Shōgun, cai trị một nước Nhật thống nhất từ Edo. Trước ông, Oda Nobunaga và Toyotomi Hideyoshi đã phá vỡ thế lực của các lãnh chúa đối địch. Các thương nhân và sứ thần châu Âu thời kỳ ấy nhìn chung đều xem Shōgun là người cai trị toàn cõi Nhật Bản."
