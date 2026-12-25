@@ -3054,6 +3054,17 @@
 "prospect_for_coal.title": "9d7a89b6f7",
 "prospect_for_coal_effect_tt": "f7e1bb8f72"
 },
+"decisions/flavor_decisions_byz_l_english.yml": {
+"BYZ_ALL_THEMATA_PROVINCES_GAIN_NOBLE_LOYALTY": "0ffc8ba201",
+"byz_army_reform_decision.a": "eff1e8cbd4",
+"byz_army_reform_decision.a.entry": "7bf530078c",
+"byz_army_reform_decision.b": "184c8de42f",
+"byz_army_reform_decision.b.entry": "e5bc67ad8a",
+"byz_army_reform_decision.desc": "61ba33de9b",
+"byz_army_reform_decision.desc.entry": "3fb34b5c39",
+"byz_army_reform_decision.title": "caf5a9e60b",
+"byz_army_reform_decision.title.entry": "f7899f6d2e"
+},
 "decisions/flavor_decisions_jap_l_english.yml": {
 "jap_adopt_japan_identity_decision.a": "2e4b57c7e2",
 "jap_adopt_japan_identity_decision.color_tt": "911b516116",
