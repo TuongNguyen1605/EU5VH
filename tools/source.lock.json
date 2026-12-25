@@ -3009,6 +3009,7 @@
 "flavor_dit.1.title": "ffa67f88ba"
 },
 "events/DHE/flavor_grm_l_english.yml": {
+"flavor_grm.1.a": "78ccb4092e",
 "flavor_grm.1.b": "e7a88ce483",
 "flavor_grm.1.desc": "baed4df313",
 "flavor_grm.1.historical_info": "e91a663b46",
@@ -3020,6 +3021,7 @@
 "flavor_jol.1.b": "76bbb34475",
 "flavor_jol.1.b.entry": "de5bf54187",
 "flavor_jol.1.desc": "58d5fa7462",
+"flavor_jol.1.entry": "7d3e7639b5",
 "flavor_jol.1.title": "4d7101cdd3",
 "jol_convert_nobility_tt": "cb1488824b"
 },
@@ -3051,9 +3053,11 @@
 "flavor_orm_oma.1.a": "7a03159b4b",
 "flavor_orm_oma.1.b": "844d67f3f7",
 "flavor_orm_oma.1.desc": "ec3cff29df",
+"flavor_orm_oma.1.entry": "1f5dd0b752",
 "flavor_orm_oma.1.title": "5e172ed668",
 "flavor_orm_oma.2.a": "129992cdec",
-"flavor_orm_oma.2.desc": "1b7f9d9a71"
+"flavor_orm_oma.2.desc": "1b7f9d9a71",
+"flavor_orm_oma.2.title": "1f5dd0b752"
 },
 "events/DHE/flavor_oyo_l_english.yml": {
 "flavor_oyo.1.a": "6de7c9db4c",
