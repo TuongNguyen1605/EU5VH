@@ -1,0 +1,6 @@
+l_english:
+ flavor_grm.1.title: "Cái Chết của [target_character.GetNameWithNoTooltip]"
+ flavor_grm.1.desc: "Một trong những nhân vật lừng danh nhất và là người sáng lập [target_country.GetFlavorRank] của chúng ta đã qua đời. Triều đại của [target_character.GetHerHis|U] cho đến nay đánh dấu thời kỳ cực thịnh của ảnh hưởng chúng ta trên khắp [ShowRegionName('anatolia_region')], khi nhiều nước láng giềng đã bị khuất phục. Than ôi, sự ra đi của [target_character.GetHerHis] đã gieo mầm bất mãn và nổi loạn, khi các chư hầu nhòm ngó của cải của thần dân chúng ta."
+ flavor_grm.1.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+ flavor_grm.1.b: "Chúng ta sẽ không khuất phục nếu chưa chiến đấu!"
+ flavor_grm.1.historical_info: "Là một trong những tiểu quốc Beylik trỗi dậy mạnh mẽ nhất đầu thế kỷ XIV, nhà Germiyan được Yakub I sáng lập; những cuộc chinh phạt của ông đã đưa nhiều vùng đất vào quyền cai quản của mình. Bốn mươi năm trị vì khiến ông xung đột với nhiều nước láng giềng, khuất phục các nhà Aydın, Saruhan và Karasi ở phía tây, đồng thời giao tranh công khai với người Ottoman. Sau khi ông qua đời, nhiều chư hầu đã chớp lấy cơ hội và tuyên bố độc lập."
