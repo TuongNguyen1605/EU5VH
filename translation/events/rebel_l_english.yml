@@ -1,0 +1,7 @@
+﻿l_english:
+ rebel.1.title: "Cola di Rienzo"
+ rebel.1.desc: "Thành phố [target_location.GetName] từng một thời hiển hách nay đã suy đồi và tiêu điều. Nhiều năm bị giới quý tộc địa phương cai trị yếu kém đã biến nơi đây thành cái bóng thảm hại của chính mình thuở trước; ăn mày nhan nhản khắp nơi, còn các ngõ hẻm đầy rẫy kẻ cướp.\n\nBởi vậy, chẳng có gì đáng ngạc nhiên khi cuối cùng một cuộc nổi loạn đã bùng phát. Trong trường hợp này, quân nổi dậy do một người tên [target_character.GetName] lãnh đạo. Ông nổi tiếng là một công chứng viên, có người anh em bị một quý tộc trong thành sát hại. Sau đó, ông được phái đến yết kiến [GetCountry('PAP').GetGovernment.GetRulerTitle] và gây ấn tượng đủ lớn để được bổ nhiệm vào một chức vụ chính thức trong triều đình của vị này trong một thời gian ngắn.\n\nTheo các nguồn tin của ta, người này đã tập hợp những người ủng hộ và hiệu triệu dân chúng [target_location.GetNameWithNoTooltip]. Họ cùng nhau chiếm lấy thủ phủ mà không phải đổ một giọt máu nào, bởi giới quý tộc cầm quyền đã hèn nhát bỏ chạy ngay khi trông thấy đám đông và giao nộp thành phố."
+ rebel.1.a: "Cho phép ông ta giữ thành phố khỏi tay giới quý tộc."
+ rebel.1.b: "Trao cho ông ta quyền lực đặc biệt và quyền lãnh đạo thành phố."
+ rebel.1.c: "Ta sẽ không dung thứ tình trạng vô chính phủ này; hãy tái chiếm thành phố!"
+ cola_rebels: "Những người ủng hộ Cola di Rienzo"
