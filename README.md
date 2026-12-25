@@ -28,6 +28,6 @@ Chép `.metadata/` và `main_menu/` vào
 
 ## Chưa xác minh
 
-- Chưa chạy thử trong game.
-- Phiên bản game của `source/` chưa được ghi lại (`supported_game_version` đang để `1.*`).
+- Đã chạy thử trên 1.4.10 (đủ DLC): hiện tiếng Việt, không lỗi font. Chưa kiểm `error.log` và chưa rà toàn bộ giao diện.
+- `source/` chưa được đối chiếu với file của bản 1.4.10.
 - `source/dlc/` được giả định khớp đường dẫn `english/dlc/` của game.

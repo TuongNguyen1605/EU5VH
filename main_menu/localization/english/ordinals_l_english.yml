@@ -220,5 +220,5 @@
  ordinal_numeral.regnal.male.icelandic_dialect: "$NUM$."
  ordinal_numeral.regnal.female.icelandic_dialect: "$NUM$."
  ordinal_numeral.regnal.female.vietnamese_language: "thứ $ROMAN$"
- ordinal_numeral.vietnamese_language: "thứ $NUM$"
  ordinal_numeral.regnal.male.vietnamese_language: "thứ $ROMAN$"
+ ordinal_numeral.vietnamese_language: "thứ $NUM$"
