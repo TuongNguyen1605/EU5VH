@@ -4686,6 +4686,25 @@
 "hre_the_emperor_is_dead_tt": "19e87d4229",
 "hre_unify_the_empire_tt": "00b78c5512"
 },
+"events/imperial_examination_events_l_english.yml": {
+"chi_while_han_yong_cabinet_tengwang_pavilion_tt": "68a1449c1c",
+"imperial_examination_events.1.a": "b7dd76fdd2",
+"imperial_examination_events.1.desc": "14180a23e8",
+"imperial_examination_events.1.title": "0d2ff3d286",
+"imperial_examination_events.2.historical_info": "b917c25863",
+"imperial_examination_events.3.historical_info": "38369d9614",
+"imperial_examination_events.4.historical_info": "0ec266f7b4",
+"imperial_examination_events.5.historical_info": "39eb30b548",
+"imperial_examination_events.6.historical_info": "e9b2bcf1da",
+"imperial_examination_events.7.a": "28b8f0ec54",
+"imperial_examination_events.7.a.tt": "fc0297ee67",
+"imperial_examination_events.7.b": "f59d24a46a",
+"imperial_examination_events.7.b.tt": "27a9665dda",
+"imperial_examination_events.7.c": "a5b2c6cddc",
+"imperial_examination_events.7.c.tt": "15b21507ca",
+"imperial_examination_events.7.desc": "917fbd27aa",
+"imperial_examination_events.7.title": "8a1ebd4a78"
+},
 "events/religion/mayan_events_l_english.yml": {
 "mayan_events.1.a": "a5ed47e52b",
 "mayan_events.1.b": "566c4e0aba",
