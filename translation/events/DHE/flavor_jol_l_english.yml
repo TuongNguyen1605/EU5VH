@@ -6,3 +6,5 @@
  flavor_jol.1.b: "Không cần đối kháng với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  flavor_jol.1.b.entry: "Không cần đối kháng với $nobles_estate$."
  jol_convert_nobility_tt: "#Y 15%#! [pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta sẽ cải sang [ROOT.GetCountry.GetCulture.GetName] và [ROOT.GetCountry.GetReligion.GetName]"
+
+ flavor_jol.1.entry: "$flavor_jol.1.title$"
