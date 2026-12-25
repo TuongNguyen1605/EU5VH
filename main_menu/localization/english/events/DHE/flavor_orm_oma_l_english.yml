@@ -1,0 +1,10 @@
+﻿l_english:
+ flavor_orm_oma.1.title: "Người Nabhani Kiểm Soát Oman"
+ flavor_orm_oma.1.entry: "$flavor_orm_oma.1.title$"
+ flavor_orm_oma.1.desc: "Dải duyên hải Oman mà tổ tiên chúng ta từng mở rộng quyền cai trị nay bất phục tùng và nghèo khó; [control|e] của chúng ta tại đây rất thấp, khiến vùng đất này trở thành nguồn cơn của rắc rối và nổi loạn.\n\nTình thế vốn đã phức tạp càng thêm căng thẳng khi [ShowDynastyName('nabhani_dynasty')] bày tỏ ý muốn chiếm giữ vùng đất ấy, làm gia tăng bất hòa dọc đường biên vốn đã mong manh. May thay, các nhà ngoại giao tin rằng họ có thể thu xếp một hiệp ước nhằm ngăn chặn xung đột biên giới và tiết kiệm ngân khố về lâu dài."
+ flavor_orm_oma.1.a: "Nhượng vùng đất ấy cho nhà Nabhani."
+ flavor_orm_oma.1.b: "Đó là đất đai của chúng ta!"
+
+ flavor_orm_oma.2.title: "$flavor_orm_oma.1.title$"
+ flavor_orm_oma.2.desc: "Các nhà ngoại giao từ [GetCountry('ORM').GetLongName] đã đến triều đình chúng ta với một đề nghị. Để tránh mọi xung đột biên giới giữa hai dân tộc, họ sẵn lòng từ bỏ quyền kiểm soát toàn bộ những vùng đất [ShowCultureName('omani_culture')] hiện nằm dưới quyền cai quản của họ. Đổi lại, họ chỉ mong hai quốc gia duy trì tình hữu nghị và tiếp tục chung sống hòa bình."
+ flavor_orm_oma.2.a: "Chúng ta hoan hỉ chấp thuận."

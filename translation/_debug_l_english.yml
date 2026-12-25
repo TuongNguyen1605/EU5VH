@@ -94,5 +94,5 @@
  show_event_target_vegetation: "Mục tiêu sự kiện: [VEGETATION.GetName] [vegetation|e]"
  show_event_target_topography: "Mục tiêu sự kiện: [TOPOGRAPHY.GetName] [topography|e]"
  angry.peasants.test.title: "Nông dân của ta đang giận"
- angry.peasants.test.a: "Ôi không, và uy tín"
- angry.peasants.test.b: "Tính hợp pháp"
+ angry.peasants.test.a: "Ôi không, và uy vọng"
+ angry.peasants.test.b: "Tính chính danh"

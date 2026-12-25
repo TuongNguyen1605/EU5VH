@@ -1,0 +1,49 @@
+name: Build mod
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build.py
+
+  build:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Build, commit đầu ra và thử lại nếu main đã đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            status=0
+            python3 tools/build.py || status=$?
+            # 2: có file sửa tay trong main_menu/, không tự ghi đè.
+            if [ "$status" -gt 1 ]; then exit "$status"; fi
+            git add -A main_menu tools/output.manifest.json tools/source.lock.json
+            if git diff --cached --quiet; then exit "$status"; fi
+            git commit -m "Tự động build mod"
+            # 1: có chuỗi lỗi cú pháp; vẫn lưu đầu ra (giữ tiếng Anh) rồi báo đỏ.
+            if git push origin HEAD:main; then exit "$status"; fi
+          done
+          exit 1

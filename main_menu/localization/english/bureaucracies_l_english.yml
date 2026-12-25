@@ -30,7 +30,7 @@
  # ADM
 
  board_of_revenue_bureaucracy: "Cục Thu ngân"
- board_of_revenue_bureaucracy_desc: "Một cơ quan tập trung phụ trách thu, đánh giá và quản lý thu nhập quốc gia. Những thể chế như Cục Ngân khố Anh hoặc #italic Contrôle général des finances#! Pháp cho thấy một Cục Thu ngân được tài trợ tốt có thể làm tăng mạnh thu nhập của vương miện — nhưng nếu bị lãng quên, đầy quan chức thế chức và tham nhũng, nó sẽ trở thành gánh nặng cho chính các khoản thu nó được tạo ra để bảo vệ."
+ board_of_revenue_bureaucracy_desc: "Một cơ quan tập trung phụ trách thu, đánh giá và quản lý thu nhập quốc gia. Những cơ quan như Cục Ngân khố Anh hoặc #italic Contrôle général des finances#! Pháp cho thấy một Cục Thu ngân được tài trợ tốt có thể làm tăng mạnh thu nhập của vương miện — nhưng nếu bị lãng quên, đầy quan chức thế chức và tham nhũng, nó sẽ trở thành gánh nặng cho chính các khoản thu nó được tạo ra để bảo vệ."
 
  privy_council_bureaucracy: "Cơ mật viện"
  privy_council_bureaucracy_desc: "Một hội đồng nội cận gồm các cố vấn tin cậy, giữ vai trò là công cụ chính của chính quyền hoàng gia. Cơ mật viện Anh hay #italic Consejo Real#! Tây Ban Nha cho phép quân chủ cai trị hiệu quả bằng cách hợp nhất các đại quan nhà nước trong một cơ chế phối hợp duy nhất. Tuy nhiên, nếu thiếu sự hỗ trợ, cơ mật viện có thể biến thành diễn đàn của bè phái, làm xa lánh chính các đẳng cấp mà vương miện phụ thuộc."
@@ -47,10 +47,10 @@
  admiralty_board_bureaucracy_desc: "Một hội đồng ủy viên phụ trách quản lý, cung ứng và định hướng chiến lược hải quân. Cơ quan Đô đốc Anh và nhánh hải quân #italic Consejo de Guerra#! Tây Ban Nha chứng minh rằng quản trị hải quân chuyên nghiệp quan trọng không kém bản thân con tàu. Khi được duy trì tốt, Hội đồng Đô đốc có thể nuôi dưỡng nhiều thủy thủ giàu kinh nghiệm — nhưng khi nguồn kinh phí gián đoạn, tuyển binh vẫn tiếp diễn trong khi huấn luyện không còn, truyền thống hải quân tàn lụi dù hạm đội vẫn mở rộng."
 
  foreign_ministry_bureaucracy: "Bộ Ngoại giao"
- foreign_ministry_bureaucracy_desc: "Một cơ quan thường trực phụ trách quan hệ đối ngoại, duy trì đoàn đại sứ thường trú và phối hợp tình báo từ nước ngoài. #italic Ministère des Affaires Étrangères#! của Pháp đã tiên phong dịch vụ ngoại giao chuyên nghiệp mà sau này các cường quốc khác bắt chước. Khi có đủ nguồn lực, Bộ Ngoại giao xây dựng uy tín bằng đàm phán thành công — nhưng nếu thiếu kinh phí, nó tạo ra những vụ bê bối: sứ thần không đủ tiền nuôi nhà cửa, thư từ không được đáp lại và danh tiếng suy giảm."
+ foreign_ministry_bureaucracy_desc: "Một cơ quan thường trực phụ trách quan hệ đối ngoại, duy trì đoàn đại sứ thường trú và phối hợp tình báo từ nước ngoài. #italic Ministère des Affaires Étrangères#! của Pháp đã tiên phong dịch vụ ngoại giao chuyên nghiệp mà sau này các cường quốc khác bắt chước. Khi có đủ nguồn lực, Bộ Ngoại giao xây dựng uy vọng bằng đàm phán thành công — nhưng nếu thiếu kinh phí, nó tạo ra những vụ bê bối: sứ thần không đủ tiền nuôi nhà cửa, thư từ không được đáp lại và danh tiếng suy giảm."
 
  trade_commission_bureaucracy: "Ủy ban Thương mại"
- trade_commission_bureaucracy_desc: "Một cơ quan quản lý phụ trách cấp phép thương nhân, xét xử tranh chấp thương mại, đặt thuế quan và chống buôn lậu. Các thể chế như Hội đồng Thương mại Anh hay các hội đồng giám sát của #italic Vereenigde Oost-Indische Compagnie#! Hà Lan cho thấy sự can thiệp có tổ chức của nhà nước vào thương mại có thể thay đổi phú thịnh quốc gia. Nhưng nếu thiếu sức thi hành, Ủy ban Thương mại trở nên vô hiệu — độc quyền bị né tránh, thuế quan thất thoát và nền kinh tế thương mại chung trở nên tồi tệ hơn."
+ trade_commission_bureaucracy_desc: "Một cơ quan quản lý phụ trách cấp phép thương nhân, xét xử tranh chấp thương mại, đặt thuế quan và chống buôn lậu. Các cơ quan như Hội đồng Thương mại Anh hay các hội đồng giám sát của #italic Vereenigde Oost-Indische Compagnie#! Hà Lan cho thấy sự can thiệp có tổ chức của nhà nước vào thương mại có thể thay đổi phú thịnh quốc gia. Nhưng nếu thiếu sức thi hành, Ủy ban Thương mại trở nên vô hiệu — độc quyền bị né tránh, thuế quan thất thoát và nền kinh tế thương mại chung trở nên tồi tệ hơn."
 
  # MIL
 
@@ -76,7 +76,7 @@
  six_boards_deactivate_disables_oversight_law_tt: "Bãi bỏ [bureaucracy|e] này sẽ ngăn sử dụng luật [ShowLawName('six_ministries_overseer_law')]"
 
  grand_secretariat_bureaucracy: "Nội Các"
- grand_secretariat_bureaucracy_desc: "#italic Nèigé#! là hội đồng cố vấn cấp cao, trên thực tế cai trị đế quốc Minh bằng cách soạn thảo chiếu chỉ, điều hòa giữa hoàng đế và máy quan liêu ngoài và phối hợp chính sách qua $six_boards_bureaucracy$. Nội Các được tài trợ đầy đủ xây dựng uy tín hoàng gia bằng chính quyền thống nhất và quyết đoán — nhưng nếu thiếu kinh phí, cơ quan mất tai Hoàng đế và tính hợp pháp mà nó được tạo ra để duy trì bắt đầu sụp đổ."
+ grand_secretariat_bureaucracy_desc: "#italic Nèigé#! là hội đồng cố vấn cấp cao, trên thực tế cai trị đế quốc Minh bằng cách soạn thảo chiếu chỉ, điều hòa giữa hoàng đế và máy quan liêu ngoài và phối hợp chính sách qua $six_boards_bureaucracy$. Nội Các được tài trợ đầy đủ xây dựng uy vọng hoàng gia bằng chính quyền thống nhất và quyết đoán — nhưng nếu thiếu kinh phí, cơ quan mất tai Hoàng đế và tính chính danh mà nó được tạo ra để duy trì bắt đầu sụp đổ."
 
  # Muslim bureaucracies (pan-Islamic)
 
@@ -96,7 +96,7 @@
  barid_bureaucracy_desc: "#italic $barid_bureaucracy$#! là hệ thống bưu chính và tình báo của nhà nước Hồi giáo, với các kỵ sĩ và đặc vụ truyền tin giữa kinh đô và biên giới với tốc độ đáng kể. Hệ thống giúp quân chủ nắm tin tức và truyền lệnh nhanh khắp khoảng cách rộng, nhưng đòi hỏi duy trì và giám sát thường xuyên, nếu không kỵ sĩ có thể mang tin đồn thay vì tình báo và gây cớ thay vì phục vụ."
 
  diwan_al_hajj_bureaucracy: "Dīwān al-Ḥajj"
- diwan_al_hajj_bureaucracy_desc: "#italic $diwan_al_hajj_bureaucracy$#! tổ chức và cung cấp đoàn hành hương hàng năm tới Mecca, một nhiệm vụ mang uy tín to lớn cho người cai trị cầm maḥmal và bảo vệ con đường thánh. Cơ quan được tài trợ tốt biến Hajj thành minh chứng hàng năm cho lòng sùng tín của quốc gia; cơ quan quản lý kém làm quân chủ mất danh trước cộng đồng tín đồ, và các học giả pháp lý tận dụng khoảng trống để siết trật tự tôn giáo."
+ diwan_al_hajj_bureaucracy_desc: "#italic $diwan_al_hajj_bureaucracy$#! tổ chức và cung cấp đoàn hành hương hàng năm tới Mecca, một nhiệm vụ mang uy vọng to lớn cho người cai trị cầm maḥmal và bảo vệ con đường thánh. Cơ quan được tài trợ tốt biến Hajj thành minh chứng hàng năm cho lòng sùng tín của quốc gia; cơ quan quản lý kém làm quân chủ mất danh trước cộng đồng tín đồ, và các học giả pháp lý tận dụng khoảng trống để siết trật tự tôn giáo."
 
  diwan_al_jund_bureaucracy: "Dīwān al-Jund"
  diwan_al_jund_bureaucracy_desc: "#italic $diwan_al_jund_bureaucracy$#! do $rank_empire_muslim_ruler_male$ 'Umar lập ra là sổ ghi quân đội, ghi nhận binh sĩ hưởng lương từ kho bạc và người giữ đất để thay cho lương. Sổ ghi được duy trì giúp gọi quân và trả lương đều đặn, tăng nhân lực quân sự và giữ tinh thần binh sĩ cao."
