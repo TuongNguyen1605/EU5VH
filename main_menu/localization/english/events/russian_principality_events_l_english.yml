@@ -1,0 +1,41 @@
+﻿l_english:
+ 
+ russian_principality_events.2.title: "Thâm canh nông nghiệp"
+ russian_principality_events.2.desc: "Một thời kỳ hòa bình và ổn định kéo dài khác thường đã giúp nông dân tại các điền trang lớn của tu viện và các boyar bắt đầu áp dụng những kỹ thuật canh tác tân tiến hơn. Phương thức đốt rừng làm rẫy vẫn phổ biến tại nhiều vùng trong lãnh thổ của ta, song cùng với sự lan rộng của chế độ luân canh, dân số ở một số khu vực đang gia tăng đáng kể."
+ russian_principality_events.2.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ russian_principality_events.3.title: "Các lãnh chúa cấp thấp"
+ russian_principality_events.3.desc: "Khi ách thống trị của người Tatar dần trở thành ký ức xa xăm và lãnh thổ trực tiếp do [ROOT.GetCountry.GetGovernment.GetRulerTitle] cai quản ngày càng mở rộng, nhu cầu về thêm nhiều điền chủ cấp thấp đã trở nên rõ ràng. Theo truyền thống, tầng lớp quý tộc sở hữu đất đai là những ứng viên hàng đầu được ban đặc quyền này, kể cả đối với những mảnh đất nhỏ. Tuy nhiên, tình hình nội trị ổn định hơn có nghĩa là ta có thể thăng chức những người có phẩm chất khác để đảm trách các vấn đề kinh tế và nông nghiệp."
+ russian_principality_events.3.a: "Hãy tiếp tục ưu ái các boyar."
+ russian_principality_events.3.b: "Hãy phân chia đất đai cho các điền chủ nhỏ hơn."
+ 
+ russian_principality_events.4.title: "Thu nhận đất đai"
+ russian_principality_events.4.desc: "Quyền lực trung ương của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] ngày càng lớn mạnh; không còn phải cống nạp cho các hãn quốc Trung Á, ngân khố của ta cũng ngày một dư dả. Một vụ mùa bội thu khác thường đã đem lại cho ta khoản thặng dư đáng kể. Ta có thể dùng số của cải này để củng cố ngân khố phòng khi túng thiếu, nhưng cũng có thể đầu tư mua lại đất đai của các tiểu vương và điền trang tu viện."
+ russian_principality_events.4.a: "Đất đai mới là của cải đích thực."
+ russian_principality_events.4.b: "Ta cần vàng cho ngân khố hoàng gia."
+ russian_principality_events.4.c: "Ta phải dùng khoản này làm đòn bẩy trong quốc sự."
+ 
+ russian_principality_events.5.title: "Nạn đói tại [famine_province.GetNameWithNoTooltip]"
+ russian_principality_events.5.desc: "Dịch bệnh cùng thời tiết khắc nghiệt đã khiến mùa màng tại nhiều vùng trong lãnh thổ [ROOT.GetCountry.GetAdjective] hoàn toàn thất bát. Trong những lúc như thế này, nhiều người tìm đến nhà nước hoặc Giáo hội để cầu viện; những người khác rời bỏ ruộng đất hoặc tìm sự bảo hộ của các boyar quyền thế, các điền trang tu viện, thậm chí gia nhập đội Cossack nơi vùng hoang địa."
+ russian_principality_events.5.a: "Hãy để các boyar giải quyết việc này."
+ STATIC_MODIFIER_NAME_russian_famine: "Nạn đói"
+ russian_principality_events.5.b: "Ta sẽ để Giáo hội xử lý việc này."
+ russian_principality_events.5.c: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] sẽ giúp đỡ họ."
+ 
+
+ 
+ russian_principality_events.7.title: "Ngày lễ Thánh George"
+ russian_principality_events.7.desc: "Theo truyền thống, vào ngày lễ Thánh George, nông dân được phép chuyển từ khu vực này sang khu vực khác theo những quy định nhất định. Điều này bảo đảm một mức độ tự do đi lại, đồng thời vẫn bảo vệ mùa màng trong năm.\nTuy nhiên, gần đây, nhiều địa chủ phàn nàn rằng nông dân đang lợi dụng đặc quyền này để tìm kiếm cuộc sống tốt đẹp hơn. Hôm nay, các địa chủ đã xin được yết kiến, khẩn khoản yêu cầu ta thu hồi quyền này của nông dân thuộc điền trang họ. Nếu không, họ tuyên bố sẽ không thể cung cấp nghĩa vụ quân sự mà nhà nước đòi hỏi."
+ russian_principality_events.7.a: "Hạn chế quyền đi lại của họ."
+ russian_principality_events.7.b: "Ta sẽ không miễn trừ những vùng đất này khỏi luật pháp của ta."
+
+ russian_principality_events.8.title: "Chủ đất phong tử vong"
+ russian_principality_events.8.desc: "Một vương công của [ROOT.GetCountry.GetName] đã qua đời, và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đau buồn trước sự mất mát của người anh em. Với tư cách [ROOT.GetCountry.GetGovernment.GetRulerTitle] đương nhiệm, giờ đây ta phải phân chia lại những vùng đất mà người quá cố nắm giữ theo chế độ thái ấp. Những người anh em còn lại hẳn sẽ mong được chia phần, nhưng ta cũng có thể nhân cơ hội này để mở rộng lãnh thổ riêng của mình..."
+ russian_principality_events.8.a: "Hãy tịch thu đất đai cho riêng ta."
+ russian_principality_events.8.b: "Ta phải bảo đảm sự ủng hộ của các huynh đệ."
+ 
+ russian_principality_events.9.title: "Các phiên thuộc Tatar"
+ russian_principality_events.9.desc: "Sau khi thu nhận những vùng đất của người Tatar, ta đã trở thành quân chủ tối cao của những dân tộc mà ta từng phải quy phục suốt một thời gian dài. Dù đây là thắng lợi của người dân [ROOT.GetCountry.GetAdjective], đó cũng là một cơ hội.\nSuốt nhiều thế kỷ, ta đã nhận thức sâu sắc rằng người Tatar là những kỵ binh xuất sắc và am hiểu thảo nguyên hơn bất kỳ ai. Nếu cho phép các thủ lĩnh địa phương tiếp tục cai quản dân chúng nhân danh ta, họ có thể sẵn lòng phục vụ trong quân đội của ta."
+ russian_principality_events.9.a: "Một ý kiến tuyệt vời!"
+ russian_principality_events.9.b: "Ta không thể cho phép người Hồi giáo hưởng những quyền như vậy trong lãnh thổ của mình."
+ 
