@@ -2,12 +2,12 @@
  
  loan_icon: "Cho mượn thánh tượng"
  loan_icon_desc: "Cho một [ShowWorkOfArtTypeName('icon')] mượn sang một [country|e] khác trong #Y 10#! năm, đổi lấy khoản phí tùy theo [income|e] của họ và [art_quality|e] của [work_of_art|e]. Việc này cũng cải thiện [opinion|e] và [trust|e] giữa hai quốc gia."
- loan_icon_tt_no_target: "Chúng ta sẽ gửi đề nghị cho [country|e] mục tiêu mượn một trong những [works_of_art|e] của mình để đổi lấy [gold|e]"
+ loan_icon_tt_no_target: "Chúng ta sẽ gửi đề nghị cho [works_of_art|e] của mình mượn sang một [country|e] mục tiêu để đổi lấy [gold|e]"
  loan_icon_tt: "Họ sẽ nhận được đề nghị mượn [SCOPE.sWorkOfArt('target').GetName] của chúng ta để đổi lấy [SCOPE.GetValue('icon_price_value')|2][gold_i]"
  loan_icon_bad_economy_tt: "Có vẻ họ đang lâm vào cảnh túng quẫn, vì vậy #R họ có thể không chấp thuận#! nếu [opinion|e] của họ đối với chúng ta không đủ tốt"
  loan_icon_choose_icon: "Chọn [ShowWorkOfArtTypeName('icon')] để cho mượn"
  not_already_receiving_icon_tt: "Họ hiện không được cho mượn [ShowWorkOfArtTypeName('icon')] nào"
- icon_not_already_loaned_tt: "Hiện chúng ta không được [country|e] nào khác cho mượn [ShowWorkOfArtTypeName('icon')] này"
+ icon_not_already_loaned_tt: "Chúng ta hiện không được cho mượn [ShowWorkOfArtTypeName('icon')] này từ một [country|e] khác"
  icon_loan_pending_tt: "Chúng ta hiện không có đề nghị cho mượn [works_of_art|e] nào đang chờ hồi đáp"
 
  mend_schism: "Hàn gắn Ly giáo"
@@ -22,7 +22,7 @@
  add_omen_god: "Chọn thần linh dẫn dắt điềm triệu"
  select_omen: "Thỉnh cầu điềm triệu"
  select_omen_desc: "Quân vương của chúng ta sẽ thỉnh cầu một điềm triệu."
- select_omen_tt: "Quốc gia sẽ nhận được một khoản thưởng tạm thời. Sức mạnh của khoản thưởng tùy thuộc vào [ability|e] tương ứng của [ruler|e]."
+ select_omen_tt: "Chúng ta sẽ nhận được một khoản thưởng tạm thời cho [country|e]. Sức mạnh của khoản thưởng tùy thuộc vào [ability|e] tương ứng của [ruler|e]."
  select_omen_god_is_active_tt: "[target.GetName] hiện đang bận rộn với một [omen|e] khác."
  select_omen_god: "Chọn điềm triệu"
  select_omen_god_desc: "Quân vương của chúng ta sẽ chọn một vị thần để dẫn dắt việc lựa chọn [omen|e]."
@@ -30,9 +30,9 @@
 
  
  host_olympiad: "Tổ chức Thế vận hội"
- host_olympiad_desc: "Quân vương của chúng ta sẽ tổ chức đại hội tranh tài tại một [holy_site|e] của [ShowReligionAdjective('hellenism_religion')], nhằm tôn vinh chư thần."
+ host_olympiad_desc: "Quân vương của chúng ta sẽ tổ chức đại hội tranh tài tại một [ShowReligionAdjective('hellenism_religion')] [holy_site|e], nhằm tôn vinh chư thần."
  host_olympiad_location_tt: "[location|e] được chọn sẽ nhận [ShowModifier('host_olympiad_location_modifier')] trong suốt thời gian diễn ra sự kiện Thế vận hội."
- host_olympiad_effect_tt_location: "Hiệu quả sẽ gia tăng tùy theo [holy_site_importance_short|e] của [target.GetName], hiện ở mức [target.GetImportance]."
+ host_olympiad_effect_tt_location: "Hiệu quả sẽ gia tăng tùy theo [target.GetName] với [holy_site_importance_short|e] hiện ở mức [target.GetImportance]."
  host_olympiad_effect_tt_no_location: "Hiệu quả sẽ gia tăng tùy theo [holy_site_importance_short|e] của [holy_site|e] được chọn."
  
  sponsor_troop_feast: "Chiêu đãi binh sĩ"
@@ -82,7 +82,7 @@
  panionia_tt_mod: "Chúng ta sẽ nhận được [ShowModifier('panionia_modifier')]."
 
 
- hire_advisor_eunuch_chance_tt: "Có [actor.MakeScope.ScriptValue('hire_advisor_eunuch_chance')|V0]% cơ hội tuyển dụng một [character|e] có [ShowTraitName('eunuch')], với [abilities|e] trung bình cao hơn. Xác suất là 10%, cộng thêm 9% cho mỗi 10 điểm cố kết của [ShowBureaucracyTypeName('court_eunuchs_bureaucracy')] và 10% cho mỗi 0.5 [ShowModifierTypeName('eunuch_power')], tối đa 100%."
+ hire_advisor_eunuch_chance_tt: "Có [actor.MakeScope.ScriptValue('hire_advisor_eunuch_chance')|V0]% cơ hội tuyển dụng một [ShowTraitName('eunuch')] [character|e] với [abilities|e] trung bình cao hơn. Xác suất là 10%, cộng thêm 9% cho mỗi 10 điểm cố kết của [ShowBureaucracyTypeName('court_eunuchs_bureaucracy')] và 10% cho mỗi 0.5 [ShowModifierTypeName('eunuch_power')], tối đa 100%."
 
  grant_a_triumph: "Ban lễ khải hoàn"
  grant_a_triumph_desc: "Những chiến công xứng đáng được tôn vinh. Một vị tướng tài ba nên được nghênh đón trước dân chúng như người chiến thắng trong cuộc diễu hành khải hoàn huy hoàng."
