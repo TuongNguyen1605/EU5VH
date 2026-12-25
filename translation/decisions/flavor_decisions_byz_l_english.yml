@@ -1,0 +1,10 @@
+﻿l_english:
+ byz_army_reform_decision.title: "Cải tổ quân đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
+ byz_army_reform_decision.title.entry: "Cải tổ quân đội Byzantine"
+ byz_army_reform_decision.desc: "Dù trong quá khứ quân đội chúng ta từng thống trị nhờ hệ thống Thema cùng lực lượng quân trưng tập đông đảo mà hệ thống này cung ứng, sự gia tăng của cải và quá trình tập quyền trong các lãnh địa đã khiến binh nghiệp trở thành một nghề chuyên nghiệp toàn thời gian. [target_character.GetName] cùng hội đồng của [target_character.GetHerHis] đã miệt mài soạn thảo một cơ cấu tổ chức quân đội mới, ít phụ thuộc hơn vào [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] trong việc cung cấp binh sĩ."
+ byz_army_reform_decision.desc.entry: "Dù trong quá khứ quân đội chúng ta từng thống trị nhờ hệ thống Thema cùng lực lượng quân trưng tập đông đảo mà hệ thống này cung ứng, sự gia tăng của cải và quá trình tập quyền trong các lãnh địa đã khiến binh nghiệp trở thành một nghề chuyên nghiệp toàn thời gian. Nội các có thể soạn thảo kế hoạch cải tổ quân đội, giúp chúng ta bớt lệ thuộc vào giới quý tộc để nhận được sự hậu thuẫn."
+ byz_army_reform_decision.a: "Quân đội sẽ phụng sự [target_character.GetNameWithNoTooltip]."
+ byz_army_reform_decision.a.entry: "Quân đội sẽ phụng sự Đức Vua"
+ byz_army_reform_decision.b: "Chớ lấn át vai trò của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+ byz_army_reform_decision.b.entry: "Chớ lấn át vai trò của $nobles_estate$."
+ BYZ_ALL_THEMATA_PROVINCES_GAIN_NOBLE_LOYALTY: "Toàn bộ [pops|e] thuộc [ShowPopTypeName('nobles')] tại các [locations|e] có [ShowBuildingTypeName('thema_headquarters')] được tăng [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%]."
