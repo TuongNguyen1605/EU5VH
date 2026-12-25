@@ -1,0 +1,8 @@
+l_english:
+ flavor_kol.1.title: "Các Tổng giám mục xứ Bayern"
+ flavor_kol.1.entry: "$flavor_kol.1.title$"
+ flavor_kol.1.desc: "Một thành viên thuộc gia tộc cai trị Bayern đã được bổ nhiệm làm Tổng giám mục Köln. Điều này có thể mở ra một kỷ nguyên mới cho ảnh hưởng của Bayern tại đây. Chúng ta nên ứng xử thế nào?"
+ flavor_kol.1.a: "Chấp thuận ảnh hưởng của Bayern."
+ flavor_kol.1.b: "Chúng ta sẽ đi con đường riêng."
+ kol_bavarian_archbishop_replaced: "Tổng giám mục Bayern bị thay thế"
+ kol_bavarian_archbishop: "Tổng giám mục Bayern tại Köln"
