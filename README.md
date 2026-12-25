@@ -15,9 +15,9 @@ Không tạo locale `l_vietnamese` ở giai đoạn này.
 
 ## Quy trình
 
-1. Dịch trong `translation/`.
-2. Chạy `python3 tools/build.py`. Chuỗi lỗi cú pháp được giữ tiếng Anh và được liệt kê.
-3. Commit cả bản dịch lẫn đầu ra.
+1. Dịch trong `translation/` theo `AGENTS.md`.
+2. Khi vào `main`, GitHub Actions chạy `tools/build.py` và commit đầu ra. Pull request được kiểm tra cú pháp.
+3. Muốn kiểm tra trên máy: `python3 tools/build.py`.
 
 Không thêm hay sửa file trong `main_menu/`. Script sẽ dừng nếu phát hiện, để khỏi xóa mất bản dịch.
 Nếu đã lỡ ghi vào đó, chạy `python3 tools/absorb.py` để chuyển sang `translation/`.
