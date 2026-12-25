@@ -1,0 +1,30 @@
+﻿l_english:
+ build_suez_canal.title: "Xây dựng Kênh đào Suez"
+ build_suez_canal.desc: "Các kỹ sư của chúng ta báo cáo rằng việc đào một con kênh xuyên qua eo đất Suez đã nằm trong tầm tay kỹ thuật. Công trình này sẽ vô cùng đồ sộ, song phần thưởng — quyền kiểm soát toàn bộ thương mại phương Đông — còn lớn lao hơn nữa."
+ build_suez_canal.a: "Khởi công đào kênh."
+ build_suez_canal.b: "Chưa phải lúc này."
+
+ build_panama_canal.title: "Xây dựng Kênh đào Panama"
+ build_panama_canal.desc: "Các kỹ sư của chúng ta đã khảo sát dải đất hẹp nối liền Tân Thế giới. Việc đào một con kênh nối hai đại dương bao la là điều khả thi. Chi phí sẽ vô cùng khổng lồ, song lợi ích thu về khó lòng đo đếm."
+ build_panama_canal.a: "Khởi công đào kênh."
+ build_panama_canal.b: "Chưa phải lúc này."
+
+ close_suez_canal_to_enemies.title: "Đóng Kênh đào Suez với các nước không phải đồng minh"
+ close_suez_canal_to_enemies.desc: "Trong thời gian chiến tranh, hạn chế việc lưu thông qua Kênh đào Suez, chỉ cho phép đồng minh và các Nước phụ thuộc của chúng ta đi qua. Kẻ thù vốn đã tự động bị ngăn cản; biện pháp này còn loại trừ cả những nước trung lập và đối thủ."
+ close_suez_canal_to_enemies.a: "Cấm mọi nước trừ các đồng minh lưu thông."
+ close_suez_canal_to_enemies.b: "Chưa phải lúc này."
+
+ open_suez_canal_to_all.title: "Mở Kênh đào Suez cho tất cả"
+ open_suez_canal_to_all.desc: "Dỡ bỏ các hạn chế tại Kênh đào Suez và khôi phục quyền lưu thông cho mọi quốc gia mà chúng ta không trực tiếp giao chiến."
+ open_suez_canal_to_all.a: "Dỡ bỏ các hạn chế."
+ open_suez_canal_to_all.b: "Chưa phải lúc này."
+
+ close_panama_canal_to_enemies.title: "Đóng Kênh đào Panama với các nước không phải đồng minh"
+ close_panama_canal_to_enemies.desc: "Trong thời gian chiến tranh, hạn chế việc lưu thông qua Kênh đào Panama, chỉ cho phép đồng minh và các Nước phụ thuộc của chúng ta đi qua. Kẻ thù vốn đã tự động bị ngăn cản; biện pháp này còn loại trừ cả những nước trung lập và đối thủ."
+ close_panama_canal_to_enemies.a: "Cấm mọi nước trừ các đồng minh lưu thông."
+ close_panama_canal_to_enemies.b: "Chưa phải lúc này."
+
+ open_panama_canal_to_all.title: "Mở Kênh đào Panama cho tất cả"
+ open_panama_canal_to_all.desc: "Dỡ bỏ các hạn chế tại Kênh đào Panama và khôi phục quyền lưu thông cho mọi quốc gia mà chúng ta không trực tiếp giao chiến."
+ open_panama_canal_to_all.a: "Dỡ bỏ các hạn chế."
+ open_panama_canal_to_all.b: "Chưa phải lúc này."
