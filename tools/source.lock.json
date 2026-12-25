@@ -5272,7 +5272,10 @@
 "primasgermaniae.6.title": "e81366b392"
 },
 "events/random_events_l_english.yml": {
+"following_happens_because_of_peasants_free_peasantry_tt": "5a63cae6bd",
+"merchants_not_supported": "3f247ac188",
 "opinion_supports_dissidents": "baf4eb9b26",
+"opinion_united_in_faith": "f5f127716f",
 "random_event.1.a": "7d96860ab5",
 "random_event.1.desc": "676f46639e",
 "random_event.1.title": "ff0cdbff48",
