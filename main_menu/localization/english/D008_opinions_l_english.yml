@@ -1,0 +1,11 @@
+l_english:
+ opinion_dignitaries_of_hermes: "Các vị chức sắc của Hermes"
+ dignitaries_of_hermes_antagonism: "$opinion_dignitaries_of_hermes$"
+ 
+ trust_lent_icon: "Thánh tượng được cho mượn"
+ trust_returned_icon: "Thánh tượng được hoàn trả"
+ trust_refused_icon_return: "Từ chối hoàn trả thánh tượng"
+ opinion_lent_icon: "Đã cho mượn thánh tượng"
+ opinion_refused_icon: "Đã từ chối cho mượn thánh tượng"
+ opinion_returned_icon: "Đã hoàn trả thánh tượng"
+ opinion_refused_icon_return: "Đã từ chối hoàn trả thánh tượng"
