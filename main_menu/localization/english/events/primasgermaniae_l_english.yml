@@ -1,0 +1,29 @@
+﻿l_english:
+ primasgermaniae.1.title: "Primas Germaniae"
+ primasgermaniae.1.entry: "$primasgermaniae.1.title$"
+ primasgermaniae.1.desc: "Kể từ thế kỷ thứ mười, [target_country.GetGovernment.GetRulerTitle] của [target_country.GetName] đã nắm giữ danh hiệu cao quý [ShowGovernmentReformName('primas_germaniae')] - [ShowReligionAdjective('catholic')] [target_country.GetGovernment.GetRulerTitle] có địa vị cao nhất trong toàn thể [GetUniqueInternationalOrganization('hre').GetName].\n\nLẽ tự nhiên, danh hiệu ấy sẽ khơi dậy lòng đố kỵ nơi các quân vương khác trong Đế quốc... Người cai trị của chúng ta, [home_ruler.GetName], phải lưu tâm, chớ để $game_concept_prestige$ suy giảm quá thấp, bằng không danh hiệu có thể vuột khỏi tay chúng ta!"
+ primasgermaniae.1.a: "Ta hiểu rồi..."
+ 
+ primasgermaniae.2.title: "Danh hiệu Primas Germaniae bị nghi vấn"
+ primasgermaniae.2.desc: "Thưa [target_country.GetGovernment.GetRulerTitle] của ta, dường như phần đông cộng đồng [ShowReligionAdjective('catholic')] đã mất niềm tin nơi chúng ta! Thậm chí còn có lời đồn rằng một Tổng giáo phận khác đang dự định tranh đoạt danh hiệu [ShowGovernmentReformName('primas_germaniae')] của chúng ta!"
+ primasgermaniae.2.a: "Có lẽ chỉ là lời đồn."
+ 
+ primasgermaniae.3.title: "Primas Germaniae"
+ primasgermaniae.3.desc: "Danh hiệu [ShowGovernmentReformName('primas_germaniae')] - [ShowReligionAdjective('catholic')] [original_prime.GetGovernment.GetRulerTitle] có địa vị cao nhất trong toàn thể [GetUniqueInternationalOrganization('hre').GetName] - được thiết lập vào thế kỷ thứ mười, khi Tổng giáo phận Mainz trở thành Tổng giáo phận đầu tiên được ban danh hiệu này.\n\nViệc thế lực hạng thứ yếu [original_prime.GetLongName] nắm giữ một danh hiệu cao quý đến vậy dường như là sự xúc phạm đối với [GetUniqueInternationalOrganization('catholic_church').GetName]. Phải chăng có thể tìm được một ứng viên xứng đáng hơn?"
+ primasgermaniae.3.a: "Hay là... ta?"
+ opinion_accepted_primas_germaniae: "Chấp nhận danh hiệu Primas Germaniae"
+ primasgermaniae.3.b: "Cứ để đó. Tạm thời..."
+ opinion_supported_primas_germaniae: "Ủng hộ người được chọn làm Primas Germaniae mới"
+ 
+ primasgermaniae.4.title: "Mất danh hiệu Primas Germaniae"
+ primasgermaniae.4.desc: "Thưa [original_prime.GetGovernment.GetRulerTitle] của ta, chúng ta đã mất danh hiệu cao quý [ShowGovernmentReformName('primas_germaniae')]. Do vị thế gần đây của chúng ta trong [GetUniqueInternationalOrganization('hre').GetName] suy giảm, một Tổng giám mục khác, [new_primae.GetGovernment.GetRuler.GetName] của [new_primae.GetName], đã đứng ra tuyên bố nhận lấy danh hiệu này!"
+ primasgermaniae.4.a: "Được thôi, hãy chúc mừng ngài ấy..."
+ opinion_congratulated_new_primas_germaniae: "Chúc mừng tân Primas Germaniae"
+ primasgermaniae.4.b: "Chúng ta sẽ không quên chuyện này!"
+ opinion_lost_primas_germaniae: "Không ủng hộ người được chọn làm Primas Germaniae mới"
+ 
+ primasgermaniae.6.title: "Sứ giả từ [pope_country.GetGovernment.GetRulerTitle]"
+ primasgermaniae.6.desc: "Tin mừng! Chúng ta đã được [pope_country.GetGovernment.GetRulerTitle] lựa chọn để nắm giữ danh hiệu cao quý [ShowGovernmentReformName('primas_germaniae')] - Tổng giám mục [ShowReligionAdjective('catholic')] có địa vị cao nhất trong toàn thể [GetUniqueInternationalOrganization('hre').GetName] - sau khi người tiền nhiệm thất sủng."
+ primasgermaniae.6.a: "Chúng ta vui lòng tiếp nhận danh hiệu này."
+ primasgermaniae.6.b: "Chúng ta đành cung kính khước từ."
+ opinion_declined_primas_germaniae: "Khước từ danh hiệu Primas Germaniae"
