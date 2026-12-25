@@ -4852,7 +4852,22 @@
 "institution_events.71.c": "441bd83ce3",
 "institution_events.71.d": "a63b6ba602",
 "institution_events.71.desc": "10b4190891",
-"institution_events.71.title": "a57262a426"
+"institution_events.71.title": "a57262a426",
+"institution_events.80.a": "932ae33d39",
+"institution_events.80.b": "a79a4ff8eb",
+"institution_events.80.c": "f3258fa3de",
+"institution_events.80.desc": "28b742ff8f",
+"institution_events.80.title": "feb6b0ef33",
+"institution_events.81.a": "69a4d37bb4",
+"institution_events.81.closing_line": "6fe0f6a728",
+"institution_events.81.d": "91e0e8893e",
+"institution_events.81.desc": "4f30aac365",
+"institution_events.81.desc.combined_mercs": "16b240f7fb",
+"institution_events.81.desc.our_mercs": "04fbf41f41",
+"institution_events.81.desc.their_mercs": "2fd01cf284",
+"institution_events.81.our_mercs": "e3a72b384f",
+"institution_events.81.their_mercs": "99f540c6ca",
+"institution_events.81.title": "49e45139ce"
 },
 "events/religion/mayan_events_l_english.yml": {
 "mayan_events.1.a": "a5ed47e52b",
