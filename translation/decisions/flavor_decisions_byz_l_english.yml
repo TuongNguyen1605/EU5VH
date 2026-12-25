@@ -7,4 +7,4 @@
  byz_army_reform_decision.a.entry: "Quân đội sẽ phụng sự Đức Vua"
  byz_army_reform_decision.b: "Chớ lấn át vai trò của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  byz_army_reform_decision.b.entry: "Chớ lấn át vai trò của $nobles_estate$."
- BYZ_ALL_THEMATA_PROVINCES_GAIN_NOBLE_LOYALTY: "Toàn bộ [pops|e] thuộc [ShowPopTypeName('nobles')] tại các [locations|e] có [ShowBuildingTypeName('thema_headquarters')] được tăng [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%]."
+ BYZ_ALL_THEMATA_PROVINCES_GAIN_NOBLE_LOYALTY: "Toàn bộ [ShowPopTypeName('nobles')] [pops|e] tại các [locations|e] có [ShowBuildingTypeName('thema_headquarters')] được tăng [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction|e]."
