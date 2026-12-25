@@ -1,5 +1,0 @@
-﻿l_english: 
- exploration_success.1.title: "Vị sĩ quan tập sự xuất chúng"
- exploration_success.1.desc: "Khi đoàn thám hiểm trở về thắng lợi từ [target.GetName], chúng ta được biết [actor.GetName] đã dành nhiều lời ngợi khen cho một sĩ quan trẻ đầy triển vọng, người đã phụng sự đoàn thám hiểm với tài năng xuất chúng."
- exploration_success.1.a: "Giao cho chàng quyền chỉ huy các chuyến thám hiểm riêng."
- exploration_success.1.b: "Chúng ta cần những sĩ quan tập sự tài giỏi."
