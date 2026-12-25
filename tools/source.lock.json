@@ -5828,6 +5828,25 @@
 "thalassocracy_events.1.title": "f34dc77d6a",
 "unlock_thalassocracy_reform_tt": "acd29191bb"
 },
+"events/volcano_events_l_english.yml": {
+"STATIC_MODIFIER_NAME_volcanic_soil": "1889647d2b",
+"volcano_events_catastrophic.a": "0a251620d7",
+"volcano_events_catastrophic.b": "e6793d828f",
+"volcano_events_catastrophic.desc": "956132e2dc",
+"volcano_events_catastrophic.title": "07b7e3b709",
+"volcano_events_major.a": "c9d7aeeb20",
+"volcano_events_major.b": "19b785bf54",
+"volcano_events_major.desc": "1221469b3c",
+"volcano_events_major.title": "70c420d871",
+"volcano_events_minor.a": "e6034cad9e",
+"volcano_events_minor.b": "a5f7da9b9a",
+"volcano_events_minor.desc": "9f5550f5b3",
+"volcano_events_minor.title": "81177ed48d",
+"volcano_events_weak.a": "78f2bbf36e",
+"volcano_events_weak.b": "89083a9e3f",
+"volcano_events_weak.desc": "c979f41b94",
+"volcano_events_weak.title": "141a443e72"
+},
 "game_concepts_l_english.yml": {
 "game_concept_advance": "67e70c3c1a",
 "game_concept_advances": "232e6c9834",
