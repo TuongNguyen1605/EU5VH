@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  character_him: "họ"
  character_his: "của họ"
  character_her: "bà/cô"
@@ -12,7 +12,7 @@ l_english:
  expensive_in_depth_education: "Giáo dục chuyên sâu đắt đỏ"
  balanced_education_desc: "Cuộc đời đặt ra vô vàn thử thách cho những người được định đoạt ngai vàng. Nếu muốn chuẩn bị đủ cho con cháu hoàng tộc, chúng phải được giáo dục cân bằng."
  administrative_education_desc: "Máy móc nhà nước và thương lượng chính trị có thể quá sức với người lãnh đạo mới. Để tránh khiếm khuyết trong trị quốc, nên tập trung vào giáo dục hành chính."
- diplomatic_education_desc: "Sinh mạch của quốc gia là thương lượng và những động thái ngoại giao khôn ngoan. Vì vậy, ta phải hun đúc quan điểm ấy vào con cháu hoàng tộc nếu muốn giữ lợi thế ngoại giao trước kẻ thù."
+ diplomatic_education_desc: "Sinh mạch của quốc gia là thương lượng và những động thái ngoại giao khôn ngoan. Vì vậy, ta phải hun đúc quan điểm ấy vào con cháu hoàng tộc nếu muốn giữ lợi thế ngoại giao trước kẻ thù." 
  military_education_desc: "Thể hiện sức mạnh quân sự là xương sống quốc gia. Tập trung vào vấn đề quân sự, nghiên cứu bản chất chiến tranh và quản lý lực lượng vũ trang là cốt lõi của giáo dục."
  expensive_in_depth_education_desc: "Của cải ta dồi dào, đủ bảo đảm giáo dục chuyên sâu cho người thừa kế. Tiếp cận các thầy giỏi nhất và tài liệu quý sẽ ban cho ta tri thức độc nhất cùng nền giáo dục đắt nhất tiền có thể mua."
  character_role: "[role|e] hiện tại"
@@ -42,6 +42,7 @@ l_english:
  appoint_exploration: "Bổ nhiệm làm nhà thám hiểm"
  no_explorations_explorer: "@trigger_no! Không có [areas|e] để thám hiểm"
 
+ # Character List
  CHARACTER_ROLE_RULER: "[ruler|e]"
  CHARACTER_ROLE_HEIR: "[heir|e]"
  CHARACTER_ROLE_REGENT: "[regent|e]"
@@ -67,7 +68,8 @@ l_english:
  CHARACTER_FIRST_NAME_WITH_NO_TOOLTIP: "[ROOT.GetCharacter.GetFirstNameForEditbox]"
  CHARACTER_NICKNAME: "[ROOT.GetCharacter.GetNickname]"
  CHARACTER_NICKNAME_WITH_NO_TOOLTIP: "[ROOT.GetCharacter.GetNicknameWithNoTooltip]"
-
+ 
+ #Death Reasons
  DEATH_REASON_old_age: "[CHARACTER.GetHeSheFormal|U] qua đời một cách tự nhiên vì tuổi già."
  DEATH_REASON_country_annexed: "[CHARACTER.GetHeSheFormal|U] qua đời khi quốc gia của họ bị tiêu diệt."
  DEATH_REASON_battle: "[CHARACTER.GetHeSheFormal|U] qua đời khi chỉ huy quân trong chiến trận."
@@ -149,9 +151,10 @@ l_english:
 
  DEATH_REASON_starvation: "[CHARACTER.GetHeSheFormal|U] chết đói."
  DEATH_REASON_wild_animal: "[CHARACTER.GetHeSheFormal|U] chết sau khi bị [CHARACTER.GetLocation.Custom('GetDangerousWildAnimalName')] tấn công."
+ 
 
  DEATH_REASON_cannibalism: "[CHARACTER.GetHeSheFormal|U] bị đám nông dân ăn thịt."
-
+  
  CHAR_DIED_DATE: "[CHARACTER.GetDeathAndAgeInfo] vào $DATE|Y$\n"
  DIED_ON_DATE: "$DATE|Y$"
  DIED_OF_UNKNOWN_CAUSE: "[CHARACTER.GetHeSheFormal|U] chết vì nguyên nhân không rõ."
@@ -179,6 +182,8 @@ l_english:
  DEATH_REASON_stray_fire: "[CHARACTER.GetSheHe|U] bị giết bởi đạn lạc hoặc đại bác."
  DEATH_REASON_hanged_by_mob: "[CHARACTER.GetSheHe|U] bị đám đông giận dữ treo cổ."
  DEATH_REASON_hanged_by_mob_location: "[CHARACTER.GetSheHe|U] bị đám đông giận dữ treo cổ tại [SCOPE.sLocation('location').GetName]."
+
  DEATH_REASON_poisoned: "[CHARACTER.GetHeSheFormal|U] bị giết do đầu độc."
  DEATH_REASON_poisoned_killer: "[CHARACTER.GetHeSheFormal|U] bị [SCOPE.sCharacter('killer').GetName] đầu độc."
+
  DEATH_REASON_sickly_death: "[CHARACTER.GetHeSheFormal|U] qua đời do sức khỏe kém."

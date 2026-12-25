@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  insult_default: "Mẹ ngươi là chuột lang còn cha ngươi nồng nặc mùi cơm cháy!"
  insult_default2: "Ngày phán xét đã đến! Lũ tay sai của Lucifer đang bước đi trên mặt đất — ồ không, chỉ là người [TARGET_COUNTRY.GetAdjective] thôi."
  insult_default3: "Hơn nữa, ta tin rằng [TARGET_COUNTRY.GetCapital.GetName] nhất định phải bị hủy diệt!"

@@ -1,8 +1,8 @@
-l_english:
+﻿l_english:
  # Decision category
  DECISION_CATEGORY_INFRASTRUCTURE: "Cơ sở hạ tầng"
 
- # Construction name/tooltip strings used by CConstruction::GetNameWithNoTooltip
+ # CConstruction name/tooltip strings used by CConstruction::GetNameWithNoTooltip
  # and CConstruction::GetTooltip when _IsCanal is set.
  CANAL_CONSTRUCTING: "Đang xây dựng kênh đào tại [LOCATION.GetNameWithNoTooltip]"
  CANAL_CONST_DETAILS_TIP: "Một tuyến kênh đào cho tàu thuyền lưu thông sẽ được đào xuyên qua [LOCATION.GetNameWithNoTooltip], mở lối đi giữa những vùng biển mà nó nối liền."

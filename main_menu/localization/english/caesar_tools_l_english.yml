@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  MODS_GUI_MODS_TOOL: "Mở công cụ"
  MODS_GUI_OPEN_IN_FOLDER_TT: "Mở thư mục nếu mod đã được cài đặt trên máy (ví dụ: do bạn đăng ký)."
  OPEN_MOD_TOOLS: "Mở công cụ mod"
@@ -29,7 +29,7 @@ l_english:
  MOD_DELETE_DIALOG_DESC: "Thao tác này sẽ xóa vĩnh viễn mod khỏi Steam."
  MOD_DIALOG_CANCEL: "Hủy"
  MOD_UPLOAD_IN_PROGRESS: "Đang tải lên"
- MOD_CLOSE_BUTTON: "Đóng"
+ MOD_CLOSE_BUTTON: "Đóng"		
  MOD_TAGS: "Thẻ:"
  MOD_ID: "ID:"
  MOD_EDITBOX_ID: "ID của mod, ví dụ: 'mynick.mymod'; dùng để chỉ định phụ thuộc"
@@ -46,8 +46,8 @@ l_english:
  EVENTS_TAG: "Sự kiện"
  FIXES_TAG: "Sửa lỗi"
  FLAGS_TAG: "Cờ"
- GAMEPLAY_TAG: "Cách chơi"
- GOVERNMENTS_AND_ESTATES_TAG: "Chính quyền và Đẳng cấp"
+ GAMEPLAY_TAG:  "Cách chơi"
+ GOVERNMENTS_AND_ESTATES_TAG:  "Chính quyền và Đẳng cấp"
  HISTORICAL_TAG: "Lịch sử"
  INTERNATIONAL_ORGANIZATIONS_TAG: "Tổ chức quốc tế"
  LOADING_SCREEN_TAG: "Màn hình tải"

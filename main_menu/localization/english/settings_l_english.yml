@@ -1,26 +1,38 @@
-l_english:
+﻿l_english:
+ # Settings GUI
  DISCARD_DISABLED: "Không có thay đổi nào để hủy"
  DISCARD_SETTINGS_TOOLTIP: "[SelectLocalization(JominiSettingsWindow.HasChanged, '', 'DISCARD_DISABLED')]"
  SAVECLOSE_SETTINGS_BUTTON: "[SelectLocalization(JominiSettingsWindow.HasChanged, 'SAVE_SETTINGS', 'CLOSE_SETTINGS')]"
  SAVE_SETTINGS: "Lưu"
  CLOSE_SETTINGS: "Đóng"
- SETTING_VALUE_INT: "$VALUE|0$"
  REQUIRE_SAVE_DESCRIPTION: "Một số cài đặt chỉ có hiệu lực sau khi bạn nhấn Lưu"
  SETTINGS_CONFIRM_CHANGES: "Bạn có muốn lưu các thay đổi không?"
  APPLIES_ON_RESTART: "Có hiệu lực sau khi khởi động lại"
  APPLIES_ON_SAVE: "Có hiệu lực sau khi lưu"
  APPLIES_IMMEDIATLY: "Có hiệu lực ngay lập tức"
  CHANGE_PROFILE_NAME: "Đổi tên hồ sơ"
+
+ # General
+ SETTING_VALUE_INT: "$VALUE|0$"
+
+ # Graphics
  SETTING_TRIPLANAR_UV_QUALITY: "Chất lượng ánh xạ UV ba mặt phẳng"
  SETTING_TRIPLANAR_UV_QUALITY_TOOLTIP: "#T $SETTING_TRIPLANAR_UV_QUALITY$#!\nẢnh hưởng đến chất lượng kết cấu trên các bề mặt địa hình dốc."
  OPTION_VERY_LOW: "Rất thấp"
  OPTION_VERY_HIGH: "Rất cao"
  SETTING_UNIT_COA_RESOLUTION: "Độ phân giải huy hiệu đơn vị"
  SETTING_UNIT_COA_RESOLUTION_TOOLTIP: "#T $SETTING_UNIT_COA_RESOLUTION$#!\nẢnh hưởng đến độ phân giải huy hiệu được dùng trên quân phục của các đơn vị."
+
+ # System
  SETTING_EDITOR_TOOLTIP: "#T Trình soạn thảo văn bản #! Dùng để mở tệp trò chơi."
  SETTING_HIDE_GAMECONTROLLER_CURSOR: "Ẩn con trỏ tay cầm"
  SETTING_HIDE_GAMECONTROLLER_CURSOR_TOOLTIP: "#T $SETTING_HIDE_GAMECONTROLLER_CURSOR$#!\nẨn con trỏ khi dùng tay cầm thay vì chuột."
+
+ # Editor
+ # Override
  CAMERA_TABLETOP: "Sa bàn"
+
+ # Audio Volume Settings
  SETTING_Master: "Tổng âm lượng"
  SETTING_Music: "@setting_immediatly!Nhạc"
  SETTING_UI: "@setting_immediatly!Giao diện"
@@ -30,21 +42,32 @@ l_english:
  SETTING_Armies: "@setting_immediatly!Lục quân và hải quân"
  SETTING_Ambient_Map_Background: "@setting_immediatly!Âm thanh nền môi trường trên bản đồ"
  SETTING_Ambient_Objects: "@setting_immediatly!Vật thể trên bản đồ"
+
  SETTING_Ambient_Panel: "@setting_immediatly!Âm thanh nền tranh minh họa"
+
  SETTING_Master_TOOLTIP: "#T Âm lượng tổng\n#!Điều chỉnh âm lượng của toàn bộ âm thanh trong trò chơi."
+
  SETTING_Music_TOOLTIP: "#T Âm lượng nhạc\n#!Điều chỉnh âm lượng của toàn bộ nhạc trong trò chơi."
+
  SETTING_UI_TOOLTIP: "#T Âm lượng giao diện\n#!Điều chỉnh âm lượng của các âm thanh giao diện."
  SETTING_Ui_Clock_TOOLTIP: "#T Âm báo tốc độ trò chơi\n#!Điều chỉnh âm lượng tiếng tích tắc báo tốc độ trò chơi ở các tốc độ cao."
+
  SETTING_Effects_TOOLTIP: "#T Âm lượng hiệu ứng\n#!Điều chỉnh âm lượng của mọi âm thanh trong thế giới trò chơi, ngoại trừ nhạc và giao diện."
  SETTING_Ambient_Map_TOOLTIP: "#T Âm lượng môi trường\n#!Điều chỉnh âm lượng của mọi âm thanh phát ra từ góc nhìn bản đồ."
  SETTING_Armies_TOOLTIP: "#T Âm lượng lục quân và hải quân\n#!Điều chỉnh âm lượng của lục quân và hải quân trên bản đồ."
  SETTING_Ambient_Map_Background_TOOLTIP: "#T Âm lượng môi trường\n#!Điều chỉnh âm lượng của mọi âm thanh môi trường nền trên bản đồ."
  SETTING_Ambient_Objects_TOOLTIP: "#T Âm lượng vật thể trên bản đồ\n#!Điều chỉnh âm lượng của âm thanh phát ra từ các vật thể như khu định cư và động vật."
+
  SETTING_Ambient_Panel_TOOLTIP: "#T Âm lượng tranh minh họa\n#!Điều chỉnh âm lượng của mọi âm thanh môi trường liên quan đến bảng và tranh minh họa."
+
  SETTING_MUSIC_CATEGORY: "Nhạc"
+
+ # Audio Profiles Settings
+
+ #SETTING_AUDIO_DEBUG_LOG_LEVEL: "Debug Log Level"
  SETTING_AUDIO_DEVICE_PROFILE: "Cấu hình âm thanh"
  SETTING_AUDIO_DEVICE_PROFILE_TOOLTIP: "#T $SETTING_AUDIO_DEVICE_PROFILE$\n#!Chọn cấu hình âm thanh phù hợp với thiết bị hoặc sở thích nghe của bạn. Cài đặt này không ảnh hưởng đến việc định tuyến kênh âm thanh."
- SETTING_AUDIO_OPTION_OFF: "Tắt"
+ SETTING_AUDIO_OPTION_OFF: "Tắt" 
  SETTING_AUDIO_OPTION_OFF_TOOLTIP: "#T $SETTING_AUDIO_OPTION_OFF$\n#!Kiểu phối âm mặc định với dải động đầy đủ. Phù hợp với hầu hết người dùng và cấu hình loa."
  SETTING_AUDIO_OPTION_HOMECINEMA: "Rạp hát tại gia"
  SETTING_AUDIO_OPTION_HOMECINEMA_TOOLTIP: "#T $SETTING_AUDIO_OPTION_HOMECINEMA$\n#!Cấu hình âm thanh dành cho $SETTING_AUDIO_OPTION_HOMECINEMA$. Cân bằng dải động và tăng độ gọn của âm trầm, có thể phù hợp với hệ thống loa dùng loa siêu trầm."
@@ -56,10 +79,15 @@ l_english:
  SETTING_AUDIO_OPTION_TV_TOOLTIP: "#T $SETTING_AUDIO_OPTION_TV$\n#!Cấu hình âm thanh dành cho $SETTING_AUDIO_OPTION_TV$ và các loa nhỏ. Giúp kiểm soát âm trầm có thể lấn át loa tích hợp và làm rõ hơn một số âm cao."
  SETTING_AUDIO_OPTION_NIGHTMODE: "Chế độ ban đêm"
  SETTING_AUDIO_OPTION_NIGHTMODE_TOOLTIP: "#T $SETTING_AUDIO_OPTION_NIGHTMODE$\n#!Cấu hình âm thanh dịu hơn khi chơi ban đêm. Giảm dải động ở mọi tần số để dễ nghe hơn khi mở âm lượng nhỏ, đồng thời hạ nhẹ âm trầm để hạn chế làm phiền."
+
+ # Audio Music Settings
+
  SETTING_Music_Density: "Mật độ nhạc"
- SETTING_Music_Density_TOOLTIP: "#T Điều chỉnh mật độ nhạc\n#!Thiết lập khoảng nghỉ giữa các bản nhạc, từ nghỉ lâu đến phát gần như liên tục. Mức 20 là mặc định."
+ SETTING_Music_Density_TOOLTIP: "#T Điều chỉnh mật độ nhạc\n#!Thiết lập khoảng nghỉ giữa các bản nhạc, từ nghỉ lâu đến phát gần như liên tục. Mức 20 là mặc định." 
+
  SETTING_Music_Intensity: "Cường độ nhạc"
  SETTING_Music_Intensity_TOOLTIP: "#T Cường độ nhạc\n#!Điều chỉnh cường độ tổng thể của các bản phối nhạc tĩnh. Chỉ áp dụng cho chế độ nhạc điện ảnh hoặc nhạc văn hóa tĩnh."
+ 
  SETTING_MUSIC_SYSTEM_TYPE: "Kiểu hệ thống nhạc"
  SETTING_MUSIC_SYSTEM_TYPE_TOOLTIP: "#T $SETTING_MUSIC_SYSTEM_TYPE$\n#!Chọn cách hệ thống nhạc hoạt động: danh sách phát hoàn toàn linh hoạt, tuyển chọn theo phong cách điện ảnh hoặc văn hóa, danh sách phát tĩnh, hoặc tắt nhạc."
  SETTING_MUSIC_SYSTEM_TYPE_DYNAMIC_ALL: "Động - Tất cả"
@@ -74,11 +102,20 @@ l_english:
  SETTING_MUSIC_SYSTEM_TYPE_STATIC_CULTURAL_TOOLTIP: "#T $SETTING_MUSIC_SYSTEM_TYPE_STATIC_CULTURAL$\n#!Dùng danh sách phát tĩnh, ít thay đổi hơn và thiên về bối cảnh văn hóa."
  SETTING_MUSIC_SYSTEM_TYPE_NOMUSIC: "Không có nhạc"
  SETTING_MUSIC_SYSTEM_TYPE_NOMUSIC_TOOLTIP: "#T $SETTING_MUSIC_SYSTEM_TYPE_NOMUSIC$\n#!Tắt hệ thống nhạc."
+
+
+ # Game
  SETTING_DEBUG_SAVES: "Số bản lưu tự động"
  SETTING_DEBUG_SAVES_TOOLTIP: "#T $SETTING_DEBUG_SAVES$#!\nSố lượng bản lưu tự động tối đa được giữ lại"
  IRONMAN_BLOCKS_THIS: "@trigger_fail! Không hợp lệ với trò chơi Ironman."
+
+ # Multiplayer
  SETTING_MAX_TICKS_AHEAD: "Số nhịp máy chủ được phép đi trước"
  SETTING_MAX_TICKS_AHEAD_TOOLTIP: "#T $SETTING_MAX_TICKS_AHEAD$#!\nSố nhịp tối đa máy chủ được phép đi trước; sau đó máy chủ sẽ chờ máy khách bắt kịp."
+ # Override
+ SETTINGS_FILE_TRANSFER_SPEED_TOOLTIP: "#T $SETTINGS_FILE_TRANSFER_SPEED$#!\nThiết lập tốc độ tối đa truyền tệp bản lưu trong màn hình chọn quốc gia nhiều người chơi.\n\nTốc độ thấp hơn có thể cải thiện độ ổn định mạng khi tham gia trò chơi, nhưng sẽ làm thời gian tải nhiều người chơi lâu hơn."
+
+ # Accessibility
  RELEVANT_HINTS: "Gợi ý liên quan"
  SETTING_HINTS: "Gợi ý"
  SETTING_SHOW_HINTS: "Hiển thị gợi ý"
@@ -87,11 +124,14 @@ l_english:
  SETTING_LAST_PLAYER: "Người chơi gần nhất"
  SETTING_DIFFICULTY: "Độ khó"
  SETTING_DISABLED_ALERTS: "Cảnh báo đã tắt"
+
+
  AGENDA_SKIP_AGENDA_SETTING: "Không hiển thị Chương trình nghị sự khi bắt đầu trò chơi."
  AGENDA_HISTORICAL_CONTEXT: "Bối cảnh lịch sử"
  AGENDA_COUNTRY_CONTENT: "Nội dung [Country.GetAdjective]"
  AGENDA_WALKTHROUGH_DISABLED_MISSIONS: "@trigger_no! Không thể chạy Hướng dẫn nhập môn khi Nhiệm vụ bị tắt. Hãy bật Nhiệm vụ trong Luật chơi ở Menu chính."
  AGENDA_WALKTHROUGH_IS_RUNNING: "@trigger_no! Hướng dẫn nhập môn đang chạy."
+ # Map
  SETTING_DRAW_TERRAIN: "Hiển thị địa hình"
  SETTING_DRAW_WATER: "Hiển thị mặt nước"
  SETTING_DRAW_BORDERS: "Hiển thị biên giới"
@@ -111,6 +151,10 @@ l_english:
  SETTING_SHOW_COMBAT_FLOATING_LOSSES_TOOLTIP: "#T Hiển thị số thương vong trong trận#! Khi bật, các con số sẽ nổi phía trên đạo quân trong những trận chiến trên bộ có bạn tham gia. Tắt để ẩn chỉ báo tổn thất quân số."
  SETTINGS_GRID_TILE_SIZE_TEXT: "Kích thước công trình đô thị"
  SETTINGS_GRID_TILE_SIZE_TEXT_TOOLTIP: "Điều chỉnh kích thước công trình đô thị trên bản đồ 3D."
+
+ # Categories
+ SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE: "Ghim thanh chế độ bản đồ yêu thích"
+ SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE_TOOLTIP: "#T Ghim thanh chế độ bản đồ yêu thích#!\nKhi bật, thanh chế độ bản đồ yêu thích ở cạnh dưới giao diện luôn mở rộng khi bạn không sử dụng bộ chọn chế độ bản đồ."
  SETTINGS_CATEGORY_INTERFACE: "Giao diện"
  SETTINGS_CATEGORY_MULTIPLAYER: "Nhiều người chơi"
  SETTINGS_CATEGORY_MAP: "Bản đồ"
@@ -120,6 +164,7 @@ l_english:
  SETTINGS_CATEGORY_INPUT_LOCK: "Cài đặt khóa thao tác"
  SETTINGS_CATEGORY_DYNAMIC_NAMES: "Tên gọi tự động"
  SETTINGS_CATEGORY_PLAYSETS: "Bộ mod"
+ # Hotkeys
  SETTING_INPUT_CONTEXT_COMMON: "Chung"
  SETTING_INPUT_CONTEXT_COMMON_TOOLTIP: "#T Chung #! Các phím tắt được dùng nhiều nhất"
  SETTING_INPUT_CONTEXT_WINDOW_TAB: "Cửa sổ"
@@ -132,29 +177,6 @@ l_english:
  SETTING_INPUT_CONTEXT_PAUSE_MENU_TOOLTIP: "#T Menu tạm dừng #! Phím tắt dùng khi tạm dừng"
  SETTING_INPUT_CONTEXT_TIMELINE: "Dòng thời gian"
  SETTING_INPUT_CONTEXT_TIMELINE_TOOLTIP: "#T Dòng thời gian #! Phím tắt dùng trong dòng thời gian chiến dịch"
- SETTING_INPUT_ACTION_CLOSE: "Đóng"
- SETTING_INPUT_ACTION_CONFIRM: "Xác nhận"
- SETTING_INPUT_ACTION_DECLINE: "Từ chối"
- SETTING_INPUT_ACTION_TOGGLE_PAUSE: "Bật/tắt tạm dừng"
- SETTING_INPUT_ACTION_PAUSE: "Tạm dừng"
- SETTING_INPUT_ACTION_UNPAUSE: "Tiếp tục"
- SETTING_INPUT_ACTION_RESUME: "Tiếp tục"
- SETTING_INPUT_ACTION_REPORT_ISSUE: "Báo cáo vấn đề"
- SETTING_INPUT_ACTION_TOGGLE_ALERT_STASH: "Bật/tắt menu cảnh báo"
- SETTING_INPUT_ACTION_INCREASE_SPEED: "Tăng tốc độ"
- SETTING_INPUT_ACTION_DECREASE_SPEED: "Giảm tốc độ"
- SETTING_INPUT_ACTION_SHOW_MENU: "Hiện menu"
- SETTING_INPUT_ACTION_SAVE: "Lưu"
- SETTING_INPUT_ACTION_LOAD: "Tải"
- SETTING_INPUT_ACTION_GO_TO_CAPITAL: "Đến thủ đô"
- SETTING_INPUT_ACTION_FIND_PROVINCE: "Tìm tỉnh"
- SETTING_INPUT_ACTION_CONSOLIDATE: "Hợp nhất"
- SETTING_INPUT_ACTION_DETACH_SIEGE: "Tách lực lượng vây hãm"
- SETTING_INPUT_ACTION_DETACH_DAMAGED_SHIP: "Tách tàu bị hư hại"
- SETTING_INPUT_ACTION_SPLIT_HALF: "Chia đôi"
- SETTING_INPUT_ACTION_REORG_UNITS: "Tổ chức lại đơn vị"
- SETTING_INPUT_ACTION_MERGE_UNITS: "Hợp nhất đơn vị"
- SETTING_INPUT_ACTION_PREVIOUS_WINDOW: "Cửa sổ trước"
  SETTING_INPUT_ACTION_TIMELINE_TOGGLE_PLAY: "Phát/tạm dừng phát lại"
  SETTING_INPUT_ACTION_TIMELINE_SPEED_1: "Tốc độ phát lại 1"
  SETTING_INPUT_ACTION_TIMELINE_SPEED_2: "Tốc độ phát lại 2"
@@ -171,16 +193,40 @@ l_english:
  SETTING_INPUT_ACTION_TIMELINE_STEP_FORWARD_YEAR: "Tiến một năm"
  SETTING_INPUT_ACTION_TIMELINE_JUMP_TO_START: "Nhảy về đầu"
  SETTING_INPUT_ACTION_TIMELINE_JUMP_TO_END: "Nhảy đến cuối"
+ SETTING_INPUT_ACTION_CLOSE: "Đóng"
  SETTING_INPUT_ACTION_CLOSE_LEFT: "Đóng bảng bên trái"
  SETTING_INPUT_ACTION_CLOSE_RIGHT: "Đóng bảng bên phải"
+ SETTING_INPUT_ACTION_CONFIRM: "Xác nhận"
+ SETTING_INPUT_ACTION_DECLINE: "Từ chối"
+ SETTING_INPUT_ACTION_TOGGLE_PAUSE: "Bật/tắt tạm dừng"
+ SETTING_INPUT_ACTION_PAUSE: "Tạm dừng"
+ SETTING_INPUT_ACTION_UNPAUSE: "Tiếp tục"
+ SETTING_INPUT_ACTION_RESUME: "Tiếp tục"
+ SETTING_INPUT_ACTION_REPORT_ISSUE: "Báo cáo vấn đề"
+ SETTING_INPUT_ACTION_TOGGLE_ALERT_STASH: "Bật/tắt menu cảnh báo"
+ SETTING_INPUT_ACTION_INCREASE_SPEED: "Tăng tốc độ"
+ SETTING_INPUT_ACTION_DECREASE_SPEED: "Giảm tốc độ"
  SETTING_INPUT_ACTION_SPEED_ONE: "Tốc độ 1"
  SETTING_INPUT_ACTION_SPEED_TWO: "Tốc độ 2"
  SETTING_INPUT_ACTION_SPEED_THREE: "Tốc độ 3"
  SETTING_INPUT_ACTION_SPEED_FOUR: "Tốc độ 4"
  SETTING_INPUT_ACTION_SPEED_FIVE: "Tốc độ 5"
+ SETTING_INPUT_ACTION_SHOW_MENU: "Hiện menu"
+ SETTING_INPUT_ACTION_SAVE: "Lưu"
+ SETTING_INPUT_ACTION_LOAD: "Tải"
+ SETTING_INPUT_ACTION_GO_TO_CAPITAL: "Đến thủ đô"
+ SETTING_INPUT_ACTION_FIND_PROVINCE: "Tìm tỉnh"
+ SETTING_INPUT_ACTION_CONSOLIDATE: "Hợp nhất"
+ SETTING_INPUT_ACTION_DETACH_SIEGE: "Tách lực lượng vây hãm"
+ SETTING_INPUT_ACTION_DETACH_DAMAGED_SHIP: "Tách tàu bị hư hại"
+ SETTING_INPUT_ACTION_SPLIT_HALF: "Chia đôi"
+ SETTING_INPUT_ACTION_REORG_UNITS: "Tổ chức lại đơn vị"
+ SETTING_INPUT_ACTION_MERGE_UNITS: "Hợp nhất đơn vị"
+ SETTING_INPUT_ACTION_PREVIOUS_WINDOW: "Cửa sổ trước"
  SETTING_INPUT_ACTION_PREVIOUS_WINDOW_LEFT: "Cửa sổ trước bên trái"
  SETTING_INPUT_ACTION_PREVIOUS_WINDOW_RIGHT: "Cửa sổ trước bên phải"
  SETTING_INPUT_ACTION_TOGGLE_WINDOW_COLLAPSE: "Thu gọn/mở rộng cửa sổ"
+ SETTING_INPUT_ACTION_NEXT_WINDOW: "Cửa sổ kế tiếp"
  SETTING_INPUT_ACTION_NEXT_WINDOW_LEFT: "Cửa sổ kế tiếp bên trái"
  SETTING_INPUT_ACTION_NEXT_WINDOW_RIGHT: "Cửa sổ kế tiếp bên phải"
  SETTING_INPUT_ACTION_MACRO_BUILDER: "Bộ tạo lệnh hàng loạt"
@@ -233,7 +279,8 @@ l_english:
  SETTING_INPUT_ACTION_CONTROL_GROUP_8: "Nhóm điều khiển 8"
  SETTING_INPUT_ACTION_CONTROL_GROUP_9: "Nhóm điều khiển 9"
  SETTING_INPUT_ACTION_MAPMODE_MENU: "Bật/tắt menu chế độ bản đồ"
- SETTING_INPUT_ACTION_NEXT_WINDOW: "Cửa sổ kế tiếp"
+
+ # Tooltips
  SETTING_TOOLTIP_MODE: "Chế độ chú giải"
  SETTING_TOOLTIP_MODE_TOOLTIP: "#T $SETTING_TOOLTIP_MODE$#!\nThiết lập cách khóa chú giải."
  SETTING_TOOLTIP_MODE_NO_LOCK: "Không khóa"
@@ -243,16 +290,18 @@ l_english:
  SETTING_TOOLTIP_MODE_LOCK_ON_ACTION_WIDGET_ANCHOR: "Khóa theo thao tác"
  SETTING_TOOLTIP_MODE_LOCK_ON_TIMER_WIDGET_ANCHOR: "Khóa theo thời gian"
  SETTING_TOOLTIP_MODE_LOCK_ON_TIMER_OR_ACTION_WIDGET_ANCHOR: "Khóa theo thời gian hoặc thao tác"
- SETTING_TOOLTIP_DELAY: "Độ trễ hiển thị"
  SETTING_TOOLTIP_DELAY_TOOLTIP: "#T $SETTING_TOOLTIP_DELAY$#!\nThiết lập thời gian chờ trước khi chú giải xuất hiện."
- SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME: "Độ trễ hiển thị thông tin bổ sung"
- SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME_TOOLTIP: "#T $SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME$#!\nThiết lập thời gian chờ trước khi thông tin bổ sung xuất hiện."
- SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED: "Độ trễ mở khi chú giải khác đang khóa"
- SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED_TOOLTIP: "#T $SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED$#!\nThiết lập thời gian chờ trước khi khóa chú giải khi một chú giải khác đang mở."
+ SETTING_TOOLTIP_DELAY: "Độ trễ hiển thị"
  SETTING_TOOLTIP_UNLOCK_TIME: "Độ trễ mở khóa"
  SETTING_TOOLTIP_UNLOCK_TIME_TOOLTIP: "#T $SETTING_TOOLTIP_UNLOCK_TIME$#!\nThiết lập thời gian chờ trước khi chú giải được mở khóa."
  SETTING_TOOLTIP_LOCK_TIME: "Độ trễ khóa"
  SETTING_TOOLTIP_LOCK_TIME_TOOLTIP: "#T $SETTING_TOOLTIP_LOCK_TIME$#!\nThiết lập thời gian chờ trước khi chú giải bị khóa."
+ SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME: "Độ trễ hiển thị thông tin bổ sung"
+ SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME_TOOLTIP: "#T $SETTING_TOOLTIP_SHOW_EXTRA_INFO_DELAY_TIME$#!\nThiết lập thời gian chờ trước khi thông tin bổ sung xuất hiện."
+ SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED: "Độ trễ mở khi chú giải khác đang khóa"
+ SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED_TOOLTIP: "#T $SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED$#!\nThiết lập thời gian chờ trước khi khóa chú giải khi một chú giải khác đang mở."
+
+ #Map tooltips
  SETTING_MAP_TOOLTIPS_ENABLE: "Chú giải trên bản đồ"
  SETTING_MAP_TOOLTIPS_ENABLE_TOOLTIP: "#T $SETTING_MAP_TOOLTIPS_ENABLE$#!\nBật chú giải khi di con trỏ chuột lên bản đồ."
  SETTING_MAP_TOOLTIPS_DELAY: "Độ trễ chú giải bản đồ"
@@ -260,6 +309,8 @@ l_english:
  SETTING_MAP_TOOLTIPS_ENABLE_DISABLED: "Tắt"
  SETTING_MAP_TOOLTIPS_ENABLE_NO_SEAZONES: "Không gồm vùng biển"
  SETTING_MAP_TOOLTIPS_ENABLE_ENABLED: "Bật"
+
+ #Player Proficiency
  SETTING_PLAYER_PROFICIENCY: "Trình độ người chơi"
  SETTING_PLAYER_PROFICIENCY_TOOLTIP: "#T $SETTING_PLAYER_PROFICIENCY$#!\nThiết lập mức độ trợ giúp dành cho người chơi trong trò chơi."
  SETTING_PLAYER_PROFICIENCY_UNKNOWN: "Chưa thiết lập"
@@ -267,24 +318,32 @@ l_english:
  SETTING_PLAYER_PROFICIENCY_EXPERIENCED: "Có kinh nghiệm"
  SETTING_PLAYER_PROFICIENCY_ADVANCED: "Nâng cao"
  SETTING_PLAYER_PROFICIENCY_EXPERT: "Chuyên gia"
+
  SETTING_SKIP_WELCOME_NEW_GAME: "Bỏ qua cửa sổ chào mừng khi bắt đầu trò chơi mới"
  SETTING_SKIP_WELCOME_NEW_GAME_TOOLTIP: "#T $SETTING_SKIP_WELCOME_NEW_GAME$#!\n$SETTING_SKIP_WELCOME_NEW_GAME_POPUP$"
  SETTING_SKIP_WELCOME_NEW_GAME_POPUP: "Không hiển thị lại cửa sổ chào mừng và mở thẳng bản đồ thế giới."
+
+ #MP Chat Position
  SETTING_MP_CHAT_POSITION: "Vị trí khung chat nhiều người chơi trong trò chơi"
  SETTING_MP_CHAT_POSITION_LOBBY: "Vị trí khung chat nhiều người chơi trong màn hình chọn quốc gia"
+
+ #MP Chat Sound
  SETTING_MP_CHAT_SOUND: "Âm thanh thông báo chat nhiều người chơi"
  SETTING_MP_CHAT_SOUND_TOOLTIP: "#T $SETTING_MP_CHAT_SOUND$#!\nPhát âm thanh khi nhận tin nhắn chat hoặc tin nhắn riêng lúc cửa sổ chat đang đóng."
+
+ # Confirm
  SETTING_CONFIRM_MODE: "Chế độ xác nhận"
  SETTING_CONFIRM_MODE_HOLD: "Nhấn giữ"
  SETTING_CONFIRM_MODE_DIALOG: "Hộp thoại"
  SETTING_CONFIRM_MODE_TOOLTIP: "#T $SETTING_CONFIRM_MODE$#!\nThiết lập cách xác nhận thao tác."
+
+ #Dismiss
  SETTING_EVENT_WINDOW_INPUT_LOCK_TIME: "Khóa thao tác trên cửa sổ sự kiện"
  SETTING_EVENT_WINDOW_INPUT_LOCK_TIME_TOOLTIP: "#T $SETTING_EVENT_WINDOW_INPUT_LOCK_TIME$#!\nKhóa các nút trong cửa sổ sự kiện trong một khoảng thời gian nhất định."
  SETTING_POPUP_MESSAGE_INPUT_LOCK_TIME: "Khóa thao tác trên thông báo bật lên"
  SETTING_POPUP_MESSAGE_INPUT_LOCK_TIME_TOOLTIP: "#T $SETTING_POPUP_MESSAGE_INPUT_LOCK_TIME$#!\nKhóa các nút trong thông báo bật lên trong một khoảng thời gian nhất định."
- SETTINGS_FILE_TRANSFER_SPEED_TOOLTIP: "#T $SETTINGS_FILE_TRANSFER_SPEED$#!\nThiết lập tốc độ tối đa truyền tệp bản lưu trong màn hình chọn quốc gia nhiều người chơi.\n\nTốc độ thấp hơn có thể cải thiện độ ổn định mạng khi tham gia trò chơi, nhưng sẽ làm thời gian tải nhiều người chơi lâu hơn."
- SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE: "Ghim thanh chế độ bản đồ yêu thích"
- SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE_TOOLTIP: "#T Ghim thanh chế độ bản đồ yêu thích#!\nKhi bật, thanh chế độ bản đồ yêu thích ở cạnh dưới giao diện luôn mở rộng khi bạn không sử dụng bộ chọn chế độ bản đồ."
+
+ #Graphics
  SETTING_SSR_QUALITY: "Chất lượng phản chiếu"
  SETTING_SSR_QUALITY_TOOLTIP: "#T $SETTING_SSR_QUALITY$#!\nChất lượng thấp hơn có thể cải thiện tốc độ khung hình."
  SETTING_ICON_SCALING_QUALITY: "Chất lượng co giãn biểu tượng"
@@ -306,7 +365,7 @@ l_english:
  SETTING_DISABLE_3D_TERRAIN: "Tắt địa hình 3D"
  SETTING_DISABLE_3D_TERRAIN_TOOLTIP: "#T $SETTING_DISABLE_3D_TERRAIN$#!\nKhông tải địa hình 3D để cải thiện hiệu năng."
  SETTING_FILL_IN_IMPASSABLE_TERRAIN: "Tô kín địa hình không thể vượt qua"
- SETTING_FILL_IN_IMPASSABLE_TERRAIN_TOOLTIP: "#T $SETTING_FILL_IN_IMPASSABLE_TERRAIN$#!\nQuyết định địa hình không thể vượt qua có được tính vào biên giới quốc gia trên bản đồ hay không."
+ SETTING_FILL_IN_IMPASSABLE_TERRAIN_TOOLTIP: "#T $SETTING_FILL_IN_IMPASSABLE_TERRAIN$#!\nQuyết định địa hình không thể vượt qua có được tính vào biên giới quốc gia trên bản đồ hay không." 
  SETTING_CAMERA_ROTATION_RESET: "Đặt lại góc xoay camera"
  SETTING_CAMERA_ROTATION_RESET_TOOLTIP: "#T $SETTING_CAMERA_ROTATION_RESET$#!\nQuyết định camera có tự động trở về vị trí mặc định sau khi người chơi xoay hay không."
  SETTING_GOVERNMENT_REFORMS_EXPANDED_VIEW: "Mở rộng chế độ xem cải cách chính quyền"
@@ -315,42 +374,51 @@ l_english:
  SETTING_FLATMAP_WATER_COLOR_TOOLTIP: "#T $SETTING_FLATMAP_WATER_COLOR$#!\nChọn màu dùng để thể hiện mặt nước trên bản đồ phẳng."
  SETTING_BLUE_WATER: "Xanh lam"
  SETTING_BROWN_WATER: "Nâu"
+
  SETTING_PROVINCE_NAMES: "Tên tỉnh"
  SETTING_PROVINCE_NAMES_TOOLTIP: "#T $SETTING_PROVINCE_NAMES$#!\nQuyết định tên thành phố và tỉnh hiển thị trên bản đồ như thế nào."
  MAPNAME_MODE_MOUSE_OVER: "Khi trỏ chuột"
  MAPNAME_MODE_ALWAYS_ON: "Luôn bật"
  MAPNAME_MODE_ALWAYS_OFF: "Luôn tắt"
+
  SETTING_SUBJECTS_USE_OVERLORD_NAME: "Nước phụ thuộc dùng tên nước bá chủ"
  SETTING_SUBJECTS_USE_OVERLORD_NAME_TOOLTIP: "#T $SETTING_SUBJECTS_USE_OVERLORD_NAME$#!\nQuyết định các nước phụ thuộc có hiển thị tên nước bá chủ khi bản đồ chính trị được thu nhỏ hay không."
  SETTING_SUBJECTS_USE_OVERLORD_NAME_NO: "Không (Mặc định)"
  SETTING_SUBJECTS_USE_OVERLORD_NAME_YES: "Có"
+
  SETTING_SUBJECTS_USE_OVERLORD_COLOR: "Nước phụ thuộc dùng màu nước bá chủ"
  SETTING_SUBJECTS_USE_OVERLORD_COLOR_TOOLTIP: "#T $SETTING_SUBJECTS_USE_OVERLORD_COLOR$#!\nQuyết định cách các nước phụ thuộc hiển thị màu của nước bá chủ trên bản đồ chính trị."
  SETTING_SUBJECTS_USE_OVERLORD_COLOR_NO: "Không"
  SETTING_SUBJECTS_USE_OVERLORD_COLOR_BLEND: "Pha trộn (Mặc định)"
  SETTING_SUBJECTS_USE_OVERLORD_COLOR_YES: "Có"
+
  SETTING_COUNTRY_NAMES: "Tên quốc gia trên bản đồ"
  SETTING_COUNTRY_NAMES_TOOLTIP: "#T $SETTING_COUNTRY_NAMES$#!\nQuyết định tên quốc gia trên bản đồ luôn ở dạng ngắn (Anh), dạng đầy đủ (Vương quốc Anh) hay tự động thay đổi theo quy mô."
  SETTING_COUNTRY_NAMES_SHORT: "Luôn dùng tên ngắn"
  SETTING_COUNTRY_NAMES_DYNAMIC: "Tự động theo quy mô (Mặc định)"
  SETTING_COUNTRY_NAMES_LONG: "Luôn dùng tên đầy đủ"
+
  SETTING_IO_SHOW_AS_OVERLORDS: "Hiển thị tổ chức quốc tế như nước bá chủ"
  SETTING_IO_SHOW_AS_OVERLORDS_TOOLTIP: "#T $SETTING_IO_SHOW_AS_OVERLORDS$#!\nQuyết định một số tổ chức quốc tế (như Đế chế La Mã Thần thánh) có hiển thị như nước bá chủ trên bản đồ chính trị hay không."
  SETTING_IO_SHOW_AS_OVERLORDS_NO: "Không (Mặc định)"
  SETTING_IO_SHOW_AS_OVERLORDS_YES: "Có"
+
  SETTING_LOCATION_NAME_LANGUAGE: "Ngôn ngữ tên địa điểm"
  SETTING_LOCATION_NAME_LANGUAGE_TOOLTIP: "#T $SETTING_LOCATION_NAME_LANGUAGE$#!\nQuyết định ngôn ngữ có ảnh hưởng đến tên địa điểm hay không.\n\n$SETTING_LOCATION_NAME_LANGUAGE_COMMON$: Địa điểm dùng ngôn ngữ của văn hóa chính của nước sở hữu.\n\n$SETTING_LOCATION_NAME_LANGUAGE_DOMINANT$: Địa điểm dùng ngôn ngữ phổ biến nhất trong dân cư.\n\n$SETTING_LOCATION_NAME_LANGUAGE_UNTRANSLATED$: Địa điểm luôn dùng tên gốc."
  SETTING_LOCATION_NAME_LANGUAGE_COMMON: "Nước sở hữu (Mặc định)"
  SETTING_LOCATION_NAME_LANGUAGE_DOMINANT: "Ngôn ngữ phổ biến nhất"
  SETTING_LOCATION_NAME_LANGUAGE_UNTRANSLATED: "Tên gốc"
+
  SETTING_ESTATES_NAME_LANGUAGE: "Ngôn ngữ tên đẳng cấp"
  SETTING_ESTATES_NAME_LANGUAGE_TOOLTIP: "#T $SETTING_ESTATES_NAME_LANGUAGE$#!\nQuyết định ngôn ngữ có ảnh hưởng đến tên các đẳng cấp hay không.\n\n$SETTING_ESTATES_NAME_LANGUAGE_COMMON$: Đẳng cấp dùng ngôn ngữ của văn hóa chính của quốc gia.\n\n$SETTING_ESTATES_NAME_LANGUAGE_UNTRANSLATED$: Đẳng cấp luôn dùng tên gốc."
  SETTING_ESTATES_NAME_LANGUAGE_COMMON: "Nước sở hữu (Mặc định)"
  SETTING_ESTATES_NAME_LANGUAGE_UNTRANSLATED: "Tên gốc"
+
  SETTING_PARLIAMENT_NAME_LANGUAGE: "Ngôn ngữ tên nghị viện"
  SETTING_PARLIAMENT_NAME_LANGUAGE_TOOLTIP: "#T $SETTING_PARLIAMENT_NAME_LANGUAGE$#!\nQuyết định ngôn ngữ có ảnh hưởng đến tên nghị viện hay không.\n\n$SETTING_PARLIAMENT_NAME_LANGUAGE_COMMON$: Nghị viện dùng ngôn ngữ của văn hóa chính của quốc gia.\n\n$SETTING_PARLIAMENT_NAME_LANGUAGE_UNTRANSLATED$: Nghị viện luôn dùng tên gốc."
  SETTING_PARLIAMENT_NAME_LANGUAGE_COMMON: "Nước sở hữu (Mặc định)"
  SETTING_PARLIAMENT_NAME_LANGUAGE_UNTRANSLATED: "Tên gốc"
+
  SETTING_LOW_QUALITY_SHADERS: "Đổ bóng chất lượng thấp"
  SETTING_LOW_QUALITY_SHADERS_TOOLTIP: "#T $SETTING_LOW_QUALITY_SHADERS$#!\nGiảm một phần chất lượng để cải thiện hiệu năng.\nCài đặt này có thể làm giảm đáng kể chất lượng hình ảnh, nhưng chỉ cải thiện hiệu năng rõ rệt trên máy có GPU yếu hoặc đồ họa tích hợp."
  SETTING_MONTHLY_AUTOPAUSE: "Tự động tạm dừng hàng tháng"
@@ -365,8 +433,12 @@ l_english:
  SETTING_GAME_SPEED_ON_WAR_5: "Tốc độ cao nhất"
  SETTING_GAME_SPEED_ON_UNIT_SELECT: "Tốc độ trò chơi khi chọn đơn vị"
  SETTING_GAME_SPEED_ON_UNIT_SELECT_TOOLTIP: "#T $SETTING_GAME_SPEED_ON_UNIT_SELECT$#!\nThay đổi tốc độ trò chơi khi bạn chọn một đơn vị."
+
  SETTING_ENABLE_PARTICLES: "Bật hiệu ứng hạt"
  SETTING_ENABLE_PARTICLES_TOOLTIP: "#T $SETTING_ENABLE_PARTICLES$\n#!Cho phép tắt hiệu ứng hạt trong trò chơi để cải thiện hiệu năng."
+
  SETTING_GUI_TEXTURE_STREAMING: "Truyền phát kết cấu giao diện"
  SETTING_GUI_TEXTURE_STREAMING_TOOLTIP: "#T $SETTING_GUI_TEXTURE_STREAMING$\n#!Bật/tắt truyền phát các thành phần thuộc giao diện đồ họa.\nBật tính năng này sẽ giảm mức sử dụng VRAM nhưng có thể tạm thời làm giảm chất lượng hình ảnh."
+
+#Playsets
  SETTING_WARNING_PLAYSET_TOOLTIP: "#T $SETTING_WARNING_PLAYSET$\n#!Khi bật, một hộp thoại cảnh báo sẽ xuất hiện nếu có bản mod trong bộ mod đang dùng gặp lỗi."

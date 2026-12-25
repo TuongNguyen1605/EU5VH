@@ -1,6 +1,33 @@
 # EU5VH
-Mod Việt hóa cho Europa Universalis V
 
-Các chuỗi tiếng Việt được nạp khi trò chơi chạy bằng English được đặt trong
-`main_menu/localization/english/` và dùng locale `l_english`. Không tạo locale
-`l_vietnamese` ở giai đoạn này.
+Mod Việt hóa cho Europa Universalis V. Ghi đè ngôn ngữ English (`l_english`): chạy trò chơi bằng English.
+Không tạo locale `l_vietnamese` ở giai đoạn này.
+
+## Cấu trúc
+
+| Thư mục | Vai trò | Sửa tay? |
+|---|---|---|
+| `source/` | Bản English gốc, chép từ `game/main_menu/localization/english/` | Chỉ thay khi game cập nhật |
+| `translation/` | Chỉ chứa key đã dịch, cùng đường dẫn với `source/` | Có |
+| `main_menu/localization/english/` | Đầu ra của script, ghi đè nguyên file | Không |
+| `.metadata/` | Khai báo mod | Có |
+
+## Quy trình
+
+1. Dịch trong `translation/`.
+2. Chạy `python3 tools/build.py`. Chuỗi lỗi cú pháp được giữ tiếng Anh và được liệt kê.
+3. Commit cả bản dịch lẫn đầu ra.
+
+Khi game cập nhật: thay `source/`, chạy build và rà các mục "English đã đổi" và "Key không còn trong nguồn".
+Sau khi rà xong, chạy `python3 tools/build.py --update-lock` để chốt mốc mới.
+
+## Cài đặt để thử
+
+Chép `.metadata/` và `main_menu/` vào
+`Documents/Paradox Interactive/Europa Universalis V/mod/eu5vh/`, rồi bật mod trong launcher.
+
+## Chưa xác minh
+
+- Chưa chạy thử trong game.
+- Phiên bản game của `source/` chưa được ghi lại (`supported_game_version` đang để `1.*`).
+- `source/dlc/` được giả định khớp đường dẫn `english/dlc/` của game.

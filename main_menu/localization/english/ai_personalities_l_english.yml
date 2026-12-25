@@ -1,4 +1,5 @@
-l_english:
+﻿l_english:
+ # AI Personality names (used as PdxDataLocalize(GetKey()) in CAiPersonality::GetName)
  ai_balanced: "Cân bằng"
  ai_aggressive: "Hiếu chiến"
  ai_expansionist: "Mở rộng"
@@ -8,6 +9,7 @@ l_english:
  ai_isolationist: "Cô lập"
  ai_friendly: "Hòa nhã"
 
+ # AI Personality descriptions (key + "_desc")
  ai_balanced_desc: "Quốc gia này không có khuynh hướng nổi trội. Hành động của họ chủ yếu bị chi phối bởi tính cách quân chủ, giá trị xã hội và hoàn cảnh."
  ai_aggressive_desc: "Quốc gia này theo đuổi quyền lực bằng vũ lực. Họ nhanh chóng khởi chiến, đặt ra điều khoản hòa bình hà khắc và coi các cường quốc láng giềng là trở ngại cần loại bỏ, thay vì đối tác cần vun đắp."
  ai_expansionist_desc: "Quốc gia này tìm cách mở rộng biên giới và ảnh hưởng. Họ thiên về tăng lãnh thổ, tích cực theo đuổi các yêu sách và có xu hướng khuất phục thay vì sáp nhập trực tiếp khi có cơ hội."
@@ -17,9 +19,13 @@ l_english:
  ai_isolationist_desc: "Quốc gia này tập trung nội bộ, ưu tiên phát triển trong nước và tránh dính líu ngoại bang. Họ duy trì xu hướng trung lập mạnh mẽ và nghi ngờ các nghĩa vụ ngoại giao."
  ai_friendly_desc: "Quốc gia này coi trọng liên minh, thiện chí và giao dịch công bằng. Họ đầu tư mạnh vào ngoại giao, chấp nhận điều khoản hòa bình hợp lý và có xu hướng tích lũy các đối tác đáng tin."
 
+ # Diplomacy filter category header
  CUSTOM_SEARCH_FILTER_AI_PERSONALITY_CATEGORY_NAME: "Tính cách quốc gia"
+
+ # Tooltip section header
  AI_PERSONALITY_MODIFIERS: "Hiệu ứng điều chỉnh hành vi"
 
+ # AI disposition labels (how this country sees the player)
  AI_DISPOSITION_ALARMED: "Báo động"
  AI_DISPOSITION_WARY: "Cảnh giác"
  AI_DISPOSITION_PLANNING_WAR: "Chuẩn bị chiến tranh"
@@ -30,6 +36,7 @@ l_english:
  AI_DISPOSITION_FRIENDLY: "Hữu nghị"
  AI_DISPOSITION_SELF: "Quốc gia của bạn"
 
+ # AI disposition descriptions (tooltip body for each disposition)
  AI_DISPOSITION_ALARMED_DESC: "[country_disposition|e] này nghĩa là họ coi bạn là mối đe dọa sinh tử và có thể tìm liên minh phòng thủ hoặc hành động tấn công phủ đầu."
  AI_DISPOSITION_WARY_DESC: "[country_disposition|e] này nghĩa là họ thận trọng với bạn và ngại nhượng bộ hoặc hạ cảnh giác."
  AI_DISPOSITION_PLANNING_WAR_DESC: "[country_disposition|e] này nghĩa là họ có yêu sách hoặc bất bình đang tồn tại và đang chuẩn bị ép buộc bằng vũ lực."
@@ -39,8 +46,11 @@ l_english:
  AI_DISPOSITION_INDIFFERENT_DESC: "[country_disposition|e] này cho thấy họ hiện không có cảm xúc mạnh mẽ đối với bạn."
  AI_DISPOSITION_FRIENDLY_DESC: "[country_disposition|e] này nghĩa là họ xem bạn là bạn bè, dù nhờ liên minh phòng thủ lâu dài hay quan hệ thuận lợi, và sẵn hợp tác."
 
+ # Country tooltip row labels
  AI_ATTITUDE_TOOLTIP_TITLE: "Thái độ và lập trường"
  AI_SEES_YOU_AS: "Xem bạn là"
+
+ # Objectives display text (shown in country tooltip)
  OBJECTIVES_HEADER: "Mục tiêu"
  OBJECTIVES_SPY_NETWORK_REQUIRED: "Xây dựng [spy_network|e] trên #G 25#! để bộc lộ mục tiêu chiến lược."
  OBJECTIVE_EXPAND_AGAINST: "• Tìm cách chinh phục [COUNTRY.GetLongName]"
@@ -50,6 +60,7 @@ l_english:
  OBJECTIVE_BUILD_OPINION: "• Xây dựng tình hữu nghị với [COUNTRY.GetLongName]"
  CURRENTLY_NO_DIPLOMATIC_OBJECTIVES: "Hiện họ không có mục tiêu ngoại giao nào."
 
+ # EAiDisposition enum token localization (used in trigger description tooltips)
  alarmed: "Báo động"
  wary: "Cảnh giác"
  planning_war: "Chuẩn bị chiến tranh"
@@ -59,10 +70,12 @@ l_english:
  indifferent: "Thờ ơ"
  friendly: "Hữu nghị"
 
+ # Personality mapmode tooltip title ("[Country] is [Personality]")
  AI_PERSONALITY_MAPMODE_TITLE: "[COUNTRY.GetLongNameWithNoTooltip] là $PERSONALITY$"
  AI_PERSONALITY_PLAYER_MAPMODE_TITLE: "[COUNTRY.GetLongNameWithNoTooltip] do người chơi điều khiển"
  AI_PERSONALITY_PLAYER_MAPMODE_DESC: "Quốc gia này do người chơi điều khiển. Ai biết họ có tính cách gì?"
 
+ # Disposition mapmode tooltip titles (per disposition, for country hover while in ai_disposition_mapmode)
  AI_DISPOSITION_ALARMED_MAPMODE_TITLE: "[COUNTRY.GetName] đang Báo động"
  AI_DISPOSITION_WARY_MAPMODE_TITLE: "[COUNTRY.GetName] đang Cảnh giác"
  AI_DISPOSITION_PLANNING_WAR_MAPMODE_TITLE: "[COUNTRY.GetName] đang Chuẩn bị chiến tranh"
@@ -73,6 +86,7 @@ l_english:
  AI_DISPOSITION_FRIENDLY_MAPMODE_TITLE: "[COUNTRY.GetName] hữu nghị với bạn"
  AI_DISPOSITION_NO_PLAYER_COUNTRY: "Các quốc gia không có thái độ với bạn vì bạn không điều khiển quốc gia nào."
 
+ # Disposition reason text (dynamic "why" lines appended to _DESC in GetDispositionToPlayerDesc)
  AI_DISPOSITION_REASON_ECO: "Nền kinh tế của bạn vượt xa nền kinh tế của họ."
  AI_DISPOSITION_REASON_MILITARY: "Sức mạnh quân sự của bạn vượt xa họ."
  AI_DISPOSITION_REASON_COVETS_COUNT: "Họ thèm $COUNT|Y$ lãnh thổ của bạn."
@@ -84,6 +98,7 @@ l_english:
  AI_DISPOSITION_REASON_ALLIED: "Bạn cùng đứng trong một liên minh phòng thủ."
  AI_DISPOSITION_REASON_FAVORABLE: "Họ nhìn nhận bạn với thiện cảm."
 
+ # Third-party variants (shown when reading another country's stance toward a country that is not the player)
  AI_DISPOSITION_REASON_MILITARY_THIRD_PARTY: "Sức mạnh quân sự của [TARGET_COUNTRY.GetName] vượt xa [COUNTRY.GetName]."
  AI_DISPOSITION_REASON_ECO_THIRD_PARTY: "Nền kinh tế của [TARGET_COUNTRY.GetName] vượt xa [COUNTRY.GetName]."
  AI_DISPOSITION_REASON_COVETS_COUNT_THIRD_PARTY: "[COUNTRY.GetName] thèm $COUNT|Y$ lãnh thổ của [TARGET_COUNTRY.GetName]."
@@ -95,6 +110,7 @@ l_english:
  AI_DISPOSITION_REASON_ALLIED_THIRD_PARTY: "[COUNTRY.GetName] và [TARGET_COUNTRY.GetName] cùng đứng trong một liên minh phòng thủ."
  AI_DISPOSITION_REASON_FAVORABLE_THIRD_PARTY: "[COUNTRY.GetName] nhìn nhận [TARGET_COUNTRY.GetName] với thiện cảm."
 
+ # Disposition breakdown ("why they feel this way" factor block + behavioral implication line, shown in AiDisposition_tooltip)
  AI_DISPOSITION_WHY_HEADER: "Lý do họ có thái độ này"
  AI_DISPOSITION_FACTOR_COVETED_LOCATION: "[LOCATION.GetName]: $SCORE|2Y$"
  AI_DISPOSITION_FACTOR_COVETED_MORE: "và $COUNT|Y$ lãnh thổ khác của bạn"
@@ -116,6 +132,7 @@ l_english:
  AI_DISPOSITION_EXPECT_RIVALS: "Dự kiến họ hỗ trợ kẻ thù, ngăn trở hành động và liên tục chống đối."
  AI_DISPOSITION_EXPECT_FRIENDLY: "Dự kiến hợp tác, hỗ trợ trong chiến tranh và mở lòng với quan hệ gần gũi."
 
+ # Disposition-change digest (one grouped sentence per disposition; $ACTORS$ is an economy-sorted name list built with MakeCommaSeparatedList)
  AI_DISPOSITION_DIGEST_ALARMED: "$ACTORS$ giờ đây báo động trước sức mạnh của chúng ta."
  AI_DISPOSITION_DIGEST_PLANNING_WAR: "$ACTORS$ giờ đây đang chuẩn bị [war|e] chống lại chúng ta."
  AI_DISPOSITION_DIGEST_COVETS: "$ACTORS$ giờ đây thèm lãnh thổ của chúng ta và có thể đưa ra [casus_belli|e]."
@@ -125,20 +142,24 @@ l_english:
  AI_DISPOSITION_DIGEST_WARY: "$ACTORS$ giờ đây cảnh giác với chúng ta."
  AI_DISPOSITION_DIGEST_FRIENDLY: "$ACTORS$ giờ đây nhìn nhận chúng ta theo hướng hữu nghị."
 
+ # Footnote shown in the disposition map mode when reading a foreign country's perspective (4B)
  AI_DISPOSITION_MAP_STALENESS_NOTE: "#italic Thái độ của các cường quốc xa xôi có thể đã lỗi vài tháng.#!"
 
+ # "Notable stances" block in the foreign-country panel (4A) - this country's strongest dispositions toward others
  AI_NOTABLE_DISPOSITIONS_HEADER: "#T Thái độ đáng chú ý#!"
  AI_NOTABLE_DISPOSITION_LINE: "$BULLET$$DISPOSITION$ đối với [COUNTRY.GetNameWithFlagWithNoTooltip]"
  AI_NOTABLE_DISPOSITION_LINE_YOU: "$BULLET$$DISPOSITION$ đối với #R bạn#!"
  NOTABLE_STANCES_HEADER_TOOLTIP: "#T Thái độ đáng chú ý#!\nĐây là những thái độ đáng chú ý nhất của [Country.GetNameWithFlagWithNoTooltip] đối với các quốc gia khác."
  AI_DISPOSITION_PAIR_TITLE: "$DISPOSITION$ đối với [TARGET_COUNTRY.GetLongNameWithNoTooltip]"
 
+ # Conquer desire location tooltip strings
  AI_CONQUER_DESIRE_NO_SELECTION: "Chọn một quốc gia để xem tham vọng chiến lược."
  AI_CONQUER_DESIRE_LOCATION_OWNED: "[COUNTRY.GetLongName] đã sở hữu địa điểm này."
  AI_CONQUER_DESIRE_LOCATION_NONE: "[COUNTRY.GetLongName] không quan tâm chinh phục địa điểm này."
  AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] muốn địa điểm này với mức $SCORE|2/%G$!"
  AI_CONQUER_DESIRE_LOCATION_PLAYER: "[COUNTRY.GetLongName] do người chơi điều khiển và không có tham vọng AI chinh phục."
 
+ # Conquer desire score breakdown — per-term labels with embedded $VAL$ placeholder shown on hover
  AI_CONQUER_DESIRE_BREAKDOWN_RANK_HEADER: "Điểm dựa trên tư cách [COUNTRY.GetRank.GetName]"
  AI_CONQUER_DESIRE_BREAKDOWN_SAME_CULTURE: "[dominant_culture|e] là [primary_culture|e] của chúng ta: $VAL|2+=/%$"
  AI_CONQUER_DESIRE_BREAKDOWN_ACCEPTED_CULTURE: "[dominant_culture|e] là [accepted_culture|e] của chúng ta: $VAL|2+=/%$"
@@ -162,7 +183,9 @@ l_english:
  AI_CONQUER_DESIRE_BREAKDOWN_DYNASTIC: "Lựa chọn thay thế theo triều đại: ×$VAL|V2$"
  AI_CONQUER_DESIRE_BREAKDOWN_AI_TARGETS: "Mục tiêu AI: $VAL|V2$"
 
+ # Map mode names and descriptions
  ai_personality_mapmode: "Tính cách quốc gia"
  ai_personality_mapmode_desc: "Tô màu từng quốc gia theo tính cách, nét tính cách nền tảng chi phối hành vi ngoại giao và quân sự của họ."
  ai_disposition_mapmode: "Thái độ quốc gia"
  ai_disposition_mapmode_desc: "Tô màu từng quốc gia theo cách họ nhìn nhận bạn, từ báo động, cảnh giác, thèm lãnh thổ, tìm cách thống trị, đến chủ động chuẩn bị chiến tranh."
+

@@ -1,6 +1,8 @@
-l_english:
+﻿l_english:
+ #Tags
  cannot_be_enforced_peace_on: "Không thể bị ép chấm dứt bằng hòa bình cưỡng chế"
  reduced_take_maps_cost: "Giảm chi phí [war_score|e] để [ShowPeaceTreatyTypeName('steal_maps_treaty')] đi [ShowNamedValue('STEAL_MAP_TREATY_COST_MULTIPLIER')|+=2%]"
+ #CBs
  cb_conquer_province: "Yêu sách tỉnh"
  cb_conquer_province_PROV: "Yêu sách [PROVINCE.GetName]"
  cb_parliament_conquer_province: "Yêu sách tỉnh được nghị viện phê chuẩn"

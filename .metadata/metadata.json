@@ -1,0 +1,10 @@
+{
+  "name": "EU5VH - Việt hóa",
+  "id": "eu5vh",
+  "version": "0.1.0",
+  "supported_game_version": "1.*",
+  "short_description": "Bản Việt hóa Europa Universalis V, ghi đè ngôn ngữ English.",
+  "tags": ["Translation"],
+  "relationships": [],
+  "game_custom_data": { "multiplayer_synchronized": false }
+}

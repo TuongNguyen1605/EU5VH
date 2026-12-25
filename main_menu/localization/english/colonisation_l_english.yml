@@ -1,13 +1,16 @@
-l_english:
+﻿l_english:
  COLONIAL_CHARTER: "Thuộc địa $ADJ$ của [PROVINCE_DEFINITION.GetNameWithNoTooltip]"
  START_COLONY_TT: "Tạo Điều lệ thuộc địa cho [PROVINCE_DEFINITION.GetName|Y] sẽ tốn $COST$ ngay lập tức. Điều này sẽ thu hút [pops|e] tới các [locations|E] trong [PROVINCE_DEFINITION.GetName] theo thời gian, và cuối cùng giao toàn bộ lãnh thổ cho ta."
  ABANDON_COLONY_TT: "Từ bỏ Điều lệ thuộc địa cho [COLONIAL_CHARTER.GetName|Y] sẽ tốn $COST$ ngay lập tức. [pops|e] đã di cư vào các [locations|E] chưa thuộc ta sẽ bị ta bỏ rơi."
  START_COLONY_TT_NO_COST: "Tạo Điều lệ thuộc địa sẽ thu hút [pops|e] tới các [locations|E] trong [PROVINCE_DEFINITION.GetName] theo thời gian, và cuối cùng giao toàn bộ lãnh thổ cho ta."
  ABANDON_COLONY_TT_NO_COST: "Từ bỏ Điều lệ thuộc địa sẽ dừng di cư của dân. [pops|e] đã di cư vào các [locations|E] chưa thuộc ta sẽ bị ta bỏ rơi."
  ABANDON_BUTTON: "Từ bỏ Điều lệ thuộc địa"
+ 
  NO_COLONIAL_CHARTER_EXCLUSIVE: "@trigger_no! Khu vực này bị [COUNTRY.GetName] yêu sách vì $NAME$."
  NO_COLONIAL_CHARTER_RELIGION: "@trigger_no! Do $NAME|Y$, chỉ [COUNTRY.GetName] được phép thuộc địa hóa nơi này; mọi quốc gia [COUNTRY.GetReligion.GetAdjective] khác đều bị chặn."
+ 
  treaty_of_noteborg: "Hiệp ước '#Y $oreshek$#!', qua đó Novgorod và Thụy Điển giải quyết yêu sách tại Phần Lan và Karelia"
+ 
  COLONIAL_PROGRESS_POT_HEADER: "Tiến độ thuộc địa"
  COLONIAL_MIGRATION_HEADER_TT: "Di cư hàng tháng tới [ColonialCharter.GetNameWithNoTooltip]"
  COLONIAL_CHARTER_TOTAL_MIGRATION: "Tổng [migration|e]: $VAL|y$ [pops|e] mỗi tháng."
@@ -25,6 +28,7 @@ l_english:
  COLONIAL_MARITIME_SEAZONE_ENTRY: "[LOCATION.GetName]: x$VAL|Y2$"
  COLONIAL_MARITIME_NOT_IN: "[REGION.GetName] không [coastal|e]: x$VAL|Y2$"
  COLONIAL_DISTANCE: "Khoảng cách từ [COUNTRY.GetCapital.GetName]: x$VAL|Y2$"
+
  COLONIZE_DESC: "Ta sẽ cố gắng [colonize|e] [PROVINCE_DEFINITION.GetName] bằng cách cấp [colonial_charter|e] tại đó"
  COLONIAL_TARGET_IS_ABOUT_TO_BE_OURS: "[LOCATION.GetName] sắp thuộc về ta!"
  COLONIAL_TARGET_IS_ABOUT_TO_BE_OTHERS: "[LOCATION.GetName] sắp thuộc về [TARGET_COUNTRY.GetName]!"
@@ -44,12 +48,14 @@ l_english:
  COLONIAL_TARGET_LOCATION_NOBODY_LIVES_THERE: "$BULLET_WITH_TAB$Không đủ người sinh sống tại [LOCATION.GetName].\nHiện tại: [LOCATION.GetTotalPopulation]\nDân số tối thiểu: #TOOLTIP:$BREAKDOWN_TAG$ $NEED|V$#!"
  COLONIAL_TARGET_LOCATION_CAN_FLIP: "[LOCATION.GetName] có thể chuyển quyền sở hữu sang [COUNTRY.GetName]."
  COLONIAL_TARGET_LOCATION_CANNOT_FLIP: "[LOCATION.GetName] chưa thể chuyển quyền sở hữu sang [COUNTRY.GetName]:\n$REASONS$"
+
  COLONIAL_TARGET_ENTRY: "$BULLET_WITH_TAB$[LOCATION.GetName]: Đã di chuyển - $MOVED|V$; Cần - #TOOLTIP:$BREAKDOWN_TAG$ $NEED|%L2$#!"
  COLONY_POP_TARGET_PP_COUNTRY: "[power_projection|e] của [COUNTRY.GetName]: $VAL$"
  COLONY_POP_TARGET_PP_EXISTS: "[power_projection|e] tại [LOCATION.GetName]: $VAL$"
  COLONY_POP_TARGET_MIN_POPS: "[pops|e] tối thiểu cần tại [LOCATION.GetName], không tính [population|e]: $VAL$"
  COLONY_POP_TARGET_MAX_POPS: "[pops|e] tối đa cần tại [LOCATION.GetName], không tính [population|e]: $VAL$"
  COLONY_POP_TARGET_LOCATION_POPULATION: "Khi tính với [population|e] $POPULATION$ của [location|e], mục tiêu dân số là $NEED$"
+
  COLONIAL_CHARTER_LABEL: "[colonial_charter|e] của [PROVINCE_DEFINITION.GetName] đã hoàn thành $PERC|2V%$ tiến trình trở thành [fully_settled|e]."
  COLONIAL_CHARTER_FULLY_OURS: "[LOCATION.GetName]: $PERC|G0%$"
  COLONIAL_CHARTER_ENTRY: "[LOCATION.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $PERC|2%LV$#!"

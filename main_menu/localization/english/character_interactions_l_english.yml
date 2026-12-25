@@ -1,4 +1,6 @@
-l_english:
+﻿l_english:
+ 
+ 
  adapt_culture_for_ruler: "Thích ứng văn hóa địa phương"
  adapt_culture_for_ruler_concept: "[culture|e]"
  adapt_culture_for_ruler_act: "$adapt_culture_for_ruler$"
@@ -7,6 +9,7 @@ l_english:
  adapt_culture_for_ruler_past: "[SCOPE.sCharacter('recipient').GetName] đã trở thành [SCOPE.sCountry('actor').GetCulture.GetName]!"
  adapt_culture_for_ruler_act_past: "[SCOPE.sCharacter('recipient').GetName] đã thích ứng [culture|e] [SCOPE.sCountry('actor').GetCulture.GetName] để cai trị tốt hơn [SCOPE.sCountry('actor').GetLongName]."
  
+ 
  adapt_religion_for_ruler: "Tiếp nhận tôn giáo quốc gia"
  adapt_religion_for_ruler_concept: "[religion|e]"
  adapt_religion_for_ruler_act: "$adapt_religion_for_ruler$"
@@ -14,7 +17,8 @@ l_english:
  adapt_religion_for_ruler_desc: "[character|e] sẽ tiếp nhận [religion|e] của [country|e]."
  adapt_religion_for_ruler_past: "[SCOPE.sCharacter('recipient').GetName] đã trở thành tín đồ [SCOPE.sCountry('actor').GetReligion.GetName]!"
  adapt_religion_for_ruler_act_past: "[SCOPE.sCharacter('recipient').GetName] đã tiếp nhận [religion|e] [SCOPE.sCountry('actor').GetReligion.GetName] của [SCOPE.sCountry('actor').GetLongName]."
- 
+
+
  make_regent_ruler: "Nắm lấy ngai vàng"
  make_regent_ruler_concept: "[ruler|e]"
  make_regent_ruler_act: "$make_regent_ruler$"
@@ -22,7 +26,9 @@ l_english:
  make_regent_ruler_desc: "[character|e] sẽ trở thành [ruler|e] mới của [country|e]."
  make_regent_ruler_past: "[SCOPE.sCharacter('recipient').GetName] đã trở thành [SCOPE.sCountry('actor').GetGovernment.GetRulerTitle] mới!"
  make_regent_ruler_act_past: "[SCOPE.sCharacter('recipient').GetName] đã nắm ngai vàng của [SCOPE.sCountry('actor').GetNameWithNoTooltip] và nay là [SCOPE.sCountry('actor').GetGovernment.GetRulerTitle] của [SCOPE.sCountry('actor').GetLongName]."
- 
+
+
+
  resign_as_grand_master: "Từ nhiệm Đại sư"
  resign_as_grand_master_concept: "[ruler|e]"
  resign_as_grand_master_act: "$resign_as_grand_master$"
@@ -30,7 +36,7 @@ l_english:
  resign_as_grand_master_desc: "[character|e] sẽ từ chức [ruler|e] của [country|e]."
  resign_as_grand_master_past: "[SCOPE.sCountry('actor').GetGovernment.GetRulerTitle] đã từ nhiệm!"
  resign_as_grand_master_act_past: "[SCOPE.sCharacter('recipient').GetName] đã từ chức [ruler|e] của [SCOPE.sCountry('actor').GetName]."
- 
+
  dismiss_prince: "Truất Hoàng tử"
  dismiss_prince_concept: "[ruler|e]"
  dismiss_prince_act: "$dismiss_prince$"
@@ -46,7 +52,7 @@ l_english:
  seppuku_desc: "[character|e] sẽ thực hiện Seppuku."
  seppuku_past: "Đã thực hiện Seppuku!"
  seppuku_act_past: "[SCOPE.sCharacter('recipient').GetName] đã thực hiện Seppuku."
- 
+
  marry_noble: "Kết hôn với quý tộc"
  marry_noble_concept: "[marriage|E]"
  marry_noble_select_title: "Chọn quý tộc để kết hôn"
@@ -67,7 +73,7 @@ l_english:
  marry_lowborn_act_past: "[SCOPE.sCharacter('recipient').GetName] kết hôn với [lowborn|e]."
  marry_lowborn_choose_estate: "Họ nên kết hôn vào [estate|e] nào?"
  marry_lowborn_close_relative_tt: "Là thân nhân gần của [ruler|e], hoặc của [heir|e] nếu quân chủ là [regent|e]"
- 
+
  move_child_to_court: "Đưa con về triều ta"
  move_child_to_court_concept: "[character|e]"
  move_child_to_court_act: "$move_child_to_court$"
@@ -97,7 +103,7 @@ l_english:
  enoble_founds_dynasty_no_location_tt: "Thành lập [dynasty|e] mới tại [location|e] đã chọn"
  ennoble_select_location_title: "Chọn kinh đô của triều đại mới"
  ennoble_map_tt: "[control|e] hiện tại tại [SCOPE.sLocation('target').GetName] là [SCOPE.sLocation('target').GetControl|0%]"
- 
+
  pardon: "Tha tội"
  pardon_concept: "[character|e]"
  pardon_act: "$pardon$"
@@ -113,7 +119,7 @@ l_english:
  appoint_as_heir_desc: "[character|e] sẽ được chọn làm người thừa kế được bổ nhiệm."
  appoint_as_heir_past: "[recipient.GetName] được bổ nhiệm làm người thừa kế"
  appoint_as_heir_act_past: "[recipient.GetName] đã được bổ nhiệm làm người thừa kế."
- 
+
  grant_cabinet_right: "Trao quyền Nội các"
  grant_cabinet_right_concept: "[cabinet|e]"
  grant_cabinet_right_act: "$grant_cabinet_right$"
@@ -129,6 +135,7 @@ l_english:
  take_the_vows_desc: "[character|e] sẽ bị ép gia nhập dòng tu tôn giáo."
  take_the_vows_past: "[recipient.GetName] đã thọ giới"
  take_the_vows_act_past: "[recipient.GetName] bị ép gia nhập dòng tu tôn giáo và trở thành thành viên [SCOPE.sCountry('actor').GetGovernment.GetEstateName('clergy_estate')]."
+
  
  pap_reassign_cleric: "Điều chuyển giáo sĩ"
  pap_reassign_cleric_concept: "[character|e]"
@@ -138,7 +145,7 @@ l_english:
  pap_reassign_cleric_past: "[recipient.GetNameWithNoTooltip] đã được điều chuyển"
  pap_reassign_cleric_act_past: "[recipient.GetName] đã bị [actor.GetLongName] điều chuyển."
  pap_reassign_cleric_select_title: "Chọn [country] đích"
- 
+
  commission_art: "Đặt làm tác phẩm"
  commission_art_concept: "[work_of_art|e]"
  commission_art_act: "$commission_art$"
@@ -146,7 +153,7 @@ l_english:
  commission_art_desc: "[character|e] sẽ tạo một [work_of_art|e]."
  commission_art_past: "Đã đặt làm tác phẩm."
  commission_art_act_past: "[SCOPE.sCharacter('recipient').GetName] được chọn tạo một [work_of_art|e] tráng lệ cho ta."
- 
+
  abdicate: "Thoái vị"
  abdicate_concept: "[ruler|e]"
  abdicate_act: "$abdicate$"
@@ -154,7 +161,7 @@ l_english:
  abdicate_desc: "[character|e] sẽ thoái vị."
  abdicate_past: "Đã thoái vị!"
  abdicate_act_past: "[recipient.GetName] đã thoái vị. [actor.GetGovernment.GetHeir.GetName] là [actor.GetGovernment.GetFutureRulerTitle|w] mới."
- 
+
  choose_theologian_duelist: "Chọn nhà tranh luận thần học"
  choose_theologian_duelist_concept: "[character|e]"
  choose_theologian_duelist_act: "$choose_theologian_duelist$"
@@ -163,7 +170,7 @@ l_english:
  choose_theologian_duelist_past: "Đã chọn [recipient.GetName]"
  choose_theologian_duelist_act_past: "[recipient.GetName] được chọn đại diện ta trong tranh luận tôn giáo. Mong năng lực [recipient.GetHerHis] mang vinh quang cho quốc gia. ([recipient.GetTotalAbility])"
  choose_theologian_duelist_ct: "[actor.GetName] chưa chọn [character|e] làm nhà tranh luận thần học."
- 
+
  aclla_distribution: "Kết hôn Aclla"
  aclla_distribution_concept: "[marriage|e]"
  aclla_distribution_act: "$aclla_distribution$"
@@ -175,7 +182,7 @@ l_english:
  STATIC_MODIFIER_NAME_aclla_distributed: "Đã gả Aclla"
  aclla_distributed: "Đã gả Aclla"
  desc_aclla_distributed: "Một Aclla đã kết hôn với thống đốc địa phương, bảo đảm lòng trung thành của tỉnh với bá chủ."
- 
+
  prefection: "Thăng Praefecta"
  prefection_concept: "[character|e]"
  prefection_act: "$prefection$"
@@ -184,7 +191,7 @@ l_english:
  prefection_desc: "[character|e] $prefection_common_desc$"
  prefection_past: "[SCOPE.sCountry('actor').GetGovernment.GetRulerTitle] đã ban cho [SCOPE.sCharacter('recipient').GetName] địa vị #italic praefecta#!!"
  prefection_act_past: "[SCOPE.sCharacter('recipient').GetName] nay đủ tư cách làm người thừa kế của một vài [heir_selections|e] và tương tác đặc thù [character_interactions|e]."
- 
+
  join_foreign_order_of_chivalry: "Gia nhập Hội Hiệp sĩ nước ngoài"
  join_foreign_order_of_chivalry_concept: "[character|e]"
  join_foreign_order_of_chivalry_act: "$join_foreign_order_of_chivalry$"
@@ -196,7 +203,7 @@ l_english:
  character_can_join_order_of_chivalry_tt: "[SCOPE.sCharacter('recipient').GetName] có thể gia nhập #Y Hội Hiệp sĩ#! khả dụng"
  join_foreign_order_of_chivalry_no_countries: "@trigger_no! Không có #Y Hội Hiệp sĩ#! hợp lệ."
  order_of_chivalry_country_cooldown: "Không [character|e] nào khác gia nhập #Y Hội Hiệp sĩ#! trong #Y 10 năm#! qua."
- 
+
  invite_to_order_of_chivalry: "Mời vào Hội Hiệp sĩ"
  invite_to_order_of_chivalry_concept: "[character|e]"
  invite_to_order_of_chivalry_act: "$invite_to_order_of_chivalry$"
@@ -204,7 +211,7 @@ l_english:
  invite_to_order_of_chivalry_desc: "[character|e] sẽ được mời vào #Y Hội Hiệp sĩ#! của ta."
  invite_to_order_of_chivalry_past: "[SCOPE.sCharacter('recipient').GetName] đã gia nhập #Y [SCOPE.sCountry('actor').GetActiveChivalricOrder.GetNameWithNoTooltip]#!!"
  invite_to_order_of_chivalry_act_past: "Các hiệu ứng sau nay áp dụng cho [SCOPE.sCharacter('recipient').GetHimHer]:\n[SCOPE.sCountry('actor').GetActiveChivalricOrder.GetCharacterModifierText]"
- 
+
  banish_character: "Trục xuất"
  banish_character_concept: "[character|e]"
  banish_character_act: "$banish_character$"
@@ -223,7 +230,7 @@ l_english:
  execute_character_act_past: "[SCOPE.sCharacter('recipient').GetName] sẽ không còn là vấn đề của [SCOPE.sCountry('actor').GetName]."
  increase_gov_power_cost_banished_character_tt: "$banish_execute_cost_increase_string_start$ #R 2.50#! $banish_execute_cost_increase_string_end$"
  increase_gov_power_cost_executed_character_tt: "$banish_execute_cost_increase_string_start$ #R 5.00#! $banish_execute_cost_increase_string_end$"
- 
+
  promote_to_head_of_cabinet: "Thăng làm Trưởng nội các"
  promote_to_head_of_cabinet_concept: "[cabinet|e]"
  promote_to_head_of_cabinet_act: "$promote_to_head_of_cabinet$"
@@ -236,11 +243,12 @@ l_english:
  head_of_cabinet_influence_effect_tt: "Do nhân vật thuộc [ESTATE.GetName], các hiệu ứng sau sẽ xảy ra:"
  head_of_cabinet_influence_desc: "khi [character|e] còn trong [cabinet|e]"
  head_of_cabinet_promotion: "Thăng chức Trưởng nội các"
+
  nobles_estate_head_of_cabinet_influence_effect_tt: "Do thuộc đẳng cấp quý tộc của [SCOPE.sCharacter('recipient').GetName], ta nhận hiệu ứng sau đến khi [SCOPE.sCountry('actor').Custom('GetHeadOfCabinetName')] rời [cabinet|e]:\n[ShowModifierEffect('nobles_estate_head_of_cabinet_influence')]"
  burghers_estate_head_of_cabinet_influence_effect_tt: "Do thuộc đẳng cấp thị dân của [SCOPE.sCharacter('recipient').GetName], ta nhận hiệu ứng sau đến khi [SCOPE.sCountry('actor').Custom('GetHeadOfCabinetName')] rời [cabinet|e]:\n[ShowModifierEffect('burghers_estate_head_of_cabinet_influence')]"
  clergy_estate_head_of_cabinet_influence_effect_tt: "Do thuộc đẳng cấp giáo sĩ của [SCOPE.sCharacter('recipient').GetName], ta nhận hiệu ứng sau đến khi [SCOPE.sCountry('actor').Custom('GetHeadOfCabinetName')] rời [cabinet|e]:\n[ShowModifierEffect('clergy_estate_head_of_cabinet_influence')]"
  peasants_estate_head_of_cabinet_influence_effect_tt: "Do thuộc đẳng cấp nông dân của [SCOPE.sCharacter('recipient').GetName], ta nhận hiệu ứng sau đến khi [SCOPE.sCountry('actor').Custom('GetHeadOfCabinetName')] rời [cabinet|e]:\n[ShowModifierEffect('peasants_estate_head_of_cabinet_influence')]"
- 
+
  assume_fort_command: "Chịu trách nhiệm công sự"
  assume_fort_command_concept: "[fort|e]"
  assume_fort_command_act: "$assume_fort_command$"
@@ -250,7 +258,8 @@ l_english:
  assume_fort_command_act_past: "[SCOPE.sCharacter('recipient').GetName] đã nắm phòng thủ [SCOPE.sArea('target').GetName]."
  assume_fort_command_tt: "[area|e] mục tiêu nhận [ShowModifier('assume_fort_command_modifier')] trong #Y 10 năm#!\nHiệu ứng tính theo [ability|e] hành chính của [SCOPE.sCharacter('recipient').GetName]"
  assume_fort_command_select_area_title: "Chọn khu vực mục tiêu"
- 
+
+  #Timurids
  assign_governor: "Trao chức thống đốc"
  assign_governor_concept: "[character|e]"
  assign_governor_act: "$assign_governor$"
@@ -267,7 +276,7 @@ l_english:
  tim_educational_governor_effects_tt: "Thiết lập [SCOPE.sCharacter('recipient').GetName] làm [target_reform.GetName] trong [area|e]. Điều này bảo đảm [SCOPE.sCharacter('recipient').GetSheHe] nhận nhiều [total_ability|e] hơn từ [events|e], nhưng [area|e] có thể mất [development|e] và [prosperity|e].\n\n[area|e] có thể được thừa kế sau khi [SCOPE.sCharacter('recipient').GetName] cai trị [area|e] trong #Y 10#! năm, hoặc [SCOPE.sCharacter('recipient').GetSheHe] có thể trở thành [ShowGovernmentReformName('soyurghal_governor_effective_governor_reform')]."
  tim_is_related_to_ruler_tt: "[character|e] là tổ tiên của [ruler|e] ta"
  execute_character_not_pretender_tt: "[character|e] không phải kẻ soán vị trong khủng hoảng kế vị đang diễn ra"
- 
+
  tur_appoint_dragoman: "Bổ nhiệm làm Dragoman"
  tur_appoint_dragoman_concept: "[character|e]"
  tur_appoint_dragoman_act: "$tur_appoint_dragoman$"
@@ -275,7 +284,7 @@ l_english:
  tur_appoint_dragoman_desc_specific: "Bổ nhiệm [character|e] làm Dragoman, trao cho họ [modifier|e] [ShowModifier('dragoman_modifier')]."
  tur_appoint_dragoman_past: "[SCOPE.sCharacter('recipient').GetName] được bổ nhiệm làm [ShowModifier('dragoman_modifier')]"
  tur_appoint_dragoman_act_past: "[SCOPE.sCharacter('recipient').GetName] được bổ nhiệm làm [ShowModifier('dragoman_modifier')], làm tăng người [SCOPE.sCharacter('recipient').GetCulture.GetName]."
- 
+
  dismiss_artist: "Sa thải nghệ sĩ"
  dismiss_artist_concept: "[artist|e]"
  dismiss_artist_act: "$dismiss_artist$"

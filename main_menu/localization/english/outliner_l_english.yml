@@ -1,7 +1,7 @@
-l_english:
+﻿l_english:
  OUTLINER_SHOWHIDE_TOOLTIP: "#T Bật/tắt Bảng tổng quan#!\nBảng tổng quan cung cấp quyền truy cập nhanh và thông tin tình trạng về những yếu tố quan trọng như [armies|e], [navies|e], các trận giao chiến, nhân vật bất trung cùng nhiều nội dung khác."
  OUTLINER_SETTINGS: "#T Thiết lập Bảng tổng quan#!\nMở trình đơn cho phép thiết lập những nội dung sẽ hiển thị trong Bảng tổng quan."
-
+ 
  OUTLINER_CATEGORY_NAME_PLAYER: "Người chơi"
  OUTLINER_CATEGORY_NAME_COUNTRY: "$game_concept_countries$"
  OUTLINER_CATEGORY_NAME_IO: "$game_concept_international_organizations$"
@@ -35,7 +35,7 @@ l_english:
 
  OUTLINER_ENTRY_PARLIAMENT_DAYS_LEFT: "Còn [Parliament.GetRemainingParliamentDuration] ngày"
  OUTLINER_ENTRY_PARLIAMENT_CURRENT_SUPPORT: "[Parliament.GetParliamentIssueSupport|2G%]"
-
+  
  OUTLINER_CATEGORY_CONSTRUCTIONS_ARMIES: "Xây dựng lục quân"
 
  OUTLINER_CATEGORY_WARS_NAME: "Hạng mục chiến tranh"
@@ -158,7 +158,7 @@ l_english:
  OUTLINER_CATEGORY_GEOPOLITICS_EXPLORATIONS_TOOLTIP: "Bật/tắt các chuyến thám hiểm hiện tại"
  OUTLINER_CATEGORY_GEOPOLITICS_PRIVATEERS: "Các đội tư nhân vũ trang hiện tại"
  OUTLINER_CATEGORY_GEOPOLITICS_PRIVATEERS_TOOLTIP: "Bật/tắt các đội tư nhân vũ trang hiện tại"
- OUTLINER_TYPE_GEOPOLITICS_COLONIES: "$AMOUNT$ [colonial_charters|e] đang được khai khẩn"
+ OUTLINER_TYPE_GEOPOLITICS_COLONIES: "$AMOUNT$ [colonial_charters|e] đang được khai khẩn" 
  OUTLINER_TYPE_GEOPOLITICS_COLONIES_TOOLTIP: "Bật/tắt toàn bộ [colonial_charters|e]"
  OUTLINER_TYPE_GEOPOLITICS_EXPLORATIONS: "$AMOUNT$ [explorations|e] đang tiến hành"
  OUTLINER_TYPE_GEOPOLITICS_EXPLORATIONS_TOOLTIP: "Bật/tắt toàn bộ [explorations|e]"
@@ -171,6 +171,7 @@ l_english:
  OUTLINER_ITEM_GEOPOLITICS_PRIVATEERS_STATUS: "$POWER|2%Y$"
  OUTLINER_OPEN_EXPEDITIONS: "Mở thẻ Viễn chinh"
 
+ 
  INTEGRATION_TEXT_OUTLINER: "$CURR|2Y$/$NEED$"
  INTEGRATE_OUTLINER_TT: "[integration|e] tiến triển $SPEED|+=/$ mỗi tháng nhờ:\n$WHY$\nDự kiến hoàn tất việc hợp nhất vào khoảng $WHEN|Y$."
  INTEGRATE_OUTLINER_NEVER_TT: "Việc hợp nhất tiến triển $SPEED|+=/$ mỗi tháng nhờ:\n$WHY$"
@@ -184,20 +185,22 @@ l_english:
  CREATING_CASUS_BELLI_TT: "Tiến độ hằng tháng là #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=/%L$#!"
  SPY_NETWORK_OUTLINER_VAL: "$VAL|0$"
  FAVORS_OUTLINER_VAL: "$VAL|0$"
-
+ 
  DAYS_LEFT_IN_OCCUPATION: "Còn $DAYS|Y$ ngày"
 
  OUTLINER_IO_LAW_DEBATE: "#L [IOLawOutlinerEntry.GetOutlinerName]#! đang được nghị luận"
  OUTLINER_IO_LAW_DEBATE_SHORT: "[IOLawOutlinerEntry.GetDaysLeft|0]$DAYS_SHORT_LOC$"
-
+ 
  OUTLINER_ITEM_WAR: "[WAR.GetName]"
-
+  
  OUTLINER_CATEGORY_HUMAN_PLAYERS: "Người chơi thực"
  OUTLINER_CATEGORY_HUMAN_PLAYERS_TOOLTIP: "Người chơi thực"
  OUTLINER_ITEM_HUMAN_PLAYER_TOOLTIP: "$NAME$ ($USER$) đang chơi [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetName]"
  OUTLINER_ITEM_HUMAN_PLAYER_NO_COUNTRY_TOOLTIP: "$USER$ vẫn chưa chọn quốc gia"
  OUTLINER_ITEM_HUMAN_PLAYER_OBSERVER_TOOLTIP: "$NAME$ ($USER$) đang chơi với tư cách người quan sát"
  OUTLINER_PLAYER_CURRENT_SCORE: "[score|E] hiện tại: #Y [Score.GetScore|2L]#!"
+
+
 
  OUTLINER_IMP_OPINION: "Đang cải thiện [opinion|e] với $NAME$"
 
@@ -224,6 +227,7 @@ l_english:
 
  #Law tooltip
  OUTLINER_LAW_SIDEMENU: "Nhấn để chọn [policy|e] cho"
+
 
  # Construction names.. map tooltips and on c
  UNIT_RECRUIT_SHORT: "Đang tuyển mộ"

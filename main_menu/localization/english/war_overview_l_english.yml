@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  WAR_LATERALVIEW_SUE_FOR_PEACE: "Cầu hòa"
  WAR_LATERALVIEW_SUE_FOR_PEACE_TOOLTIP: "Cầu hòa"
  WAR_LATERALVIEW_CIVIL_WAR: "@trigger_no!Ta không thể cầu [peace|e] trong một cuộc [civil_war|e]"
@@ -11,7 +11,7 @@ l_english:
  WAR_LATERALVIEW_REIN_IN_SUBJECT: "Kiềm chế nước phụ thuộc"
  WAR_LATERALVIEW_REIN_IN_SUBJECT_TOOLTIP: "Mở đàm phán hòa bình để chấm dứt chiến tranh độc lập mà vẫn giữ [COUNTRY.GetName] làm nước phụ thuộc.\n\nNếu ký hòa ước không trao độc lập, [COUNTRY.GetName] sẽ trở lại thân phận [subject|e]. Bạn cũng có thể đàm phán [white_peace|e] để kết thúc chiến tranh không thay đổi lãnh thổ.\n\n#S Bạn có đủ [war_score|e] để buộc [COUNTRY.GetName] chấp nhận hòa bình.#!"
  WAR_LATERALVIEW_GRANT_INDEPENDENCE_THIRD_OUTCOME_HINT: "#S Mẹo: Đây không phải lựa chọn duy nhất. Nếu bạn đàm phán hòa bình không trao độc lập — hoặc đơn giản là thắng cuộc chiến này — [COUNTRY.GetName] sẽ trở lại làm [subject|e] của bạn.#!"
-
+ 
  WARGOAL_IS_CONTESTED: "@trigger_no! Mục tiêu chiến tranh vẫn đang bị tranh chấp."
  WARGOAL_NOT_MAX_TICKED_ENOUGH_DAYS_PEACE: "Sau khi trôi qua $NEED|Y$ ngày mà mục tiêu chiến tranh không bị tranh chấp, hòa bình trắng có thể được ký và $WHO|Y$ sẽ giữ được $NAME|Y$!\nHiện đã trôi qua $DAYS|G$ ngày."
  WARGOAL_TICKED_ENOUGH_DAYS_PEACE: "Đã hơn $NEED|Y$ ngày trôi qua với $NAME|Y$ được bảo vệ hoàn toàn, $WHO|Y$ giờ có thể ép ký hòa bình trắng!"
@@ -31,7 +31,7 @@ l_english:
 
  WAR_LATERALVIEW_DATE_TOOLTIP: "Chiến tranh bắt đầu vào [WarLateralView.GetWar.GetStartDate]"
  WAR_LATERALVIEW_WAR_GOAL_TOOLTIP: "Cuộc chiến này do [WarLateralView.GetWar.GetOriginalAttacker.GetName] phát động chống lại [WarLateralView.GetWar.GetOriginalDefendersList].\n[WarLateralView.GetWar.GetWarGoal.GetDescription]"
-
+ 
  WAR_OVERVIEW_WINLOSE_VS: "[COUNTRY.GetFlagIconWithNoTooltip] $NUM$ so với [TARGET_COUNTRY.GetFlagIconWithNoTooltip] $TARGET_NUM$"
  WAR_OVERVIEW_RESULT_WIN: "#G Thắng#!"
  WAR_OVERVIEW_RESULT_LOSS: "#R Thua#!"
@@ -98,15 +98,16 @@ l_english:
  WAR_PARTICIPATION_TT: "[war_participation|e] của [WarLateralViewParticipant.GetCountry.GetName]: [WarLateralViewParticipant.GetWarParticipation|0%]"
  WAR_ARMY_LOSSES_TT: "Tổn thất lục quân"
  WAR_NAVAL_LOSSES_TT: "Tổn thất hải quân"
- WAR_PARTICIPATION_LABEL: "[war_participation|e]"
+ WAR_PARTICIPATION_LABEL: "[war_participation|e]" 
  WAR_SELECT_COUNTRY: "Chọn quốc gia này để đề nghị hòa ước.\nChọn thủ lĩnh phe chiến tranh sẽ bao gồm toàn bộ đồng minh của họ."
-
+ 
  WAR_FR_L_A_D: "[COUNTRY.GetLongNameWithFlag]: [COUNTRY.GetTotalStrength]@army_strength!"
  WAR_FR_N_A_D: "[COUNTRY.GetLongNameWithFlag]: [COUNTRY.GetTotalShips]@navy_strength!"
-
+ 
  NO_BATTLES_WON: "Phe này chưa thắng [battles|e] nào trong cuộc [war|e] này."
  BATTLE_WAR_LAT_ENTRY: "#TOOLTIP:$BREAKDOWN_TAG$ $NAME|L$#!: $VAL|+=2$"
 
+ 
  BLOCKADED_LOC_TT_ENTRY: "[LOCATION.GetRank.GetIcon][LOCATION.GetName]: [LOCATION.GetTotalPopulationWithBreakDown]"
 
  WAR_BATTLE_TOOLTIP_H: "$NAME$, $DATE$"
@@ -115,7 +116,7 @@ l_english:
  WAR_BATTLE_TOOLTIP_SC: "Điểm trận đánh: $SCORE|+=2$"
  WAR_BATTLE_TOOLTIP_W: "Phe thắng: $WIN$\nTổn thất: $WINUNITS$"
  WAR_BATTLE_TOOLTIP_L: "Phe thua: $LOSS$\nTổn thất: $LOSSUNITS$"
-
+ 
  WAR_BATTLE_ONGOING_TOOLTIP: "$NAME$.\n\nBên tấn công: $ATA$.\nSĩ khí bên tấn công: $ATAMORALE$ trên $MAXATAMORALE$.\n\nBên phòng thủ: $DEF$\nSĩ khí bên phòng thủ: $DEFMORALE$ trên $MAXDEFMORALE$."
  WAR_GO_TO: "Tới trận đánh"
  GO_TO: "Đi tới"

@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  empty_text: ""
  getrulertitle_ruler: "[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  getrulertitle_regent: "nhiếp chính"
@@ -10,27 +10,27 @@ l_english:
  country_parent_motherland: "tổ quốc"
  country_parent_fatherland: "tổ quốc"
  country_parent_homeland: "quê hương"
-
+ #
  affair_mistress: "người tình"
  affair_beau: "người yêu"
  affair_lover: "người yêu"
-
+ #
  family_relations_sisters: "chị em"
  family_relations_brothers: "anh em"
  family_relations_siblings: "anh chị em"
  family_relations_sister: "chị/em gái"
  family_relations_brother: "anh/em trai"
  family_relations_sibling: "anh chị em"
-
+ #
  no_more_ruler_reason_abdication: "thoái vị"
  no_more_ruler_reason_death: "qua đời"
  no_more_ruler_reason_vanishment: "biến mất"
-
+ #
  character_title_lady: "Quý bà"
  character_title_lord: "Quý ngài"
  character_title_princess: "Công chúa"
  character_title_prince: "Hoàng tử"
-
+ #
  dangerous_wild_animal_tiger: "một con hổ"
  dangerous_wild_animal_elephant: "một con voi"
  dangerous_wild_animal_moose: "một con nai sừng tấm"
@@ -55,7 +55,8 @@ l_english:
  dangerous_wild_animal_shark: "một con cá mập"
  dangerous_wild_animal_kraken: "một con kraken"
  dangerous_wild_animal_default: "một con thú dữ"
-
+ #
+ #Reformers
  martin_luther_key: "[GetCharacter('martin_luther').GetName]\n"
  martin_luther_key_with_no_tooltip: "[GetCharacter('martin_luther').GetNameWithNoTooltip]\n"
  reformer_philip_melanchton_key: "[GetCharacter('reformer_philip_melanchton').GetName]\n"
@@ -76,7 +77,7 @@ l_english:
  script_john_knox_key_with_no_tooltip: "[GetCharacter('script_john_knox').GetNameWithNoTooltip]\n"
  reformation_wido_de_bres_key: "[GetCharacter('reformation_wido_de_bres').GetName]\n"
  reformation_wido_de_bres_key_with_no_tooltip: "[GetCharacter('reformation_wido_de_bres').GetNameWithNoTooltip]\n"
-
+ #Prime Minister Titles
  cabinet_role_head_of_cabinet_procurator_of_saint_mark: "Quan bảo tồn Thánh Mark"
  cabinet_role_head_of_cabinet_grand_vizier: "Đại tể tướng"
  cabinet_role_head_of_cabinet_chancellor: "Quản tướng"
@@ -84,19 +85,99 @@ l_english:
  cabinet_role_head_of_cabinet_prime_minister: "Thủ tướng"
  cabinet_role_head_of_cabinet_hajib: "Ḥājib"
  cabinet_role_head_of_cabinet_pirate_yarr: "Quản quân nhu"
-
+ #
  this_ruler_title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  this_heir_title: "[ROOT.GetCountry.GetGovernment.GetHeirTitle]"
-
+ #
  faction_default: "phe"
  faction_guelphs: "[GetUniqueInternationalOrganization('guelphs_io').GetName]"
  faction_ghibellines: "[GetUniqueInternationalOrganization('ghibellines_io').GetName]"
  faction_guelphs_no_tt: "[GetUniqueInternationalOrganization('guelphs_io').GetName]"
  faction_ghibellines_no_tt: "[GetUniqueInternationalOrganization('ghibellines_io').GetName]"
-
+ #
  seat_of_power_throne: "Ngai vàng"
  seat_of_power_state: "Nhà nước"
-
+ #
+ #Gender specific verbs (female, male, fallback)
+ #Covers the tenses (past, present, future), the type of tenses (simple, perfect, continuous, perfect continuous) and the different references to actors (first person, second, plural, etc.)
  verb_bore: "đẻ"
  verb_sired: "sinh ra"
  verb_conceived: "thụ thai"
+ #The below is a template for a single verb
+ #verb_<verb>_base: "<verb>"
+ #verb_<verb>_infinitive: "to <verb>"
+ #verb_<verb>_continuous: "<verb>ing"
+ #verb_<verb>_past_tense: "<verb>ed"
+ #verb_<verb>_past_participle: "<verb>ed"
+ #verb_<verb>_first_singular_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_first_singular_simple_present: "<verb>"
+ #verb_<verb>_first_singular_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_first_singular_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_first_singular_perfect_present: "have $verb_<verb>_past_participle$"
+ #verb_<verb>_first_singular_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_first_singular_continuous_past: "was $verb_<verb>_continuous$"
+ #verb_<verb>_first_singular_continuous_present: "am $verb_<verb>_continuous$"
+ #verb_<verb>_first_singular_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_first_singular_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_first_singular_perfect_continuous_present: "have been $verb_<verb>_continuous$"
+ #verb_<verb>_first_singular_perfect_continuous_future: "will have been $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_second_singular_simple_present: "<verb>"
+ #verb_<verb>_second_singular_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_second_singular_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_second_singular_perfect_present: "have $verb_<verb>_past_participle$"
+ #verb_<verb>_second_singular_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_second_singular_continuous_past: "was $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_continuous_present: "are $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_perfect_continuous_present: "have been $verb_<verb>_continuous$"
+ #verb_<verb>_second_singular_perfect_continuous_future: "will have been $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_third_singular_simple_present: "<verb>s"
+ #verb_<verb>_third_singular_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_third_singular_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_third_singular_perfect_present: "has $verb_<verb>_past_participle$"
+ #verb_<verb>_third_singular_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_third_singular_continuous_past: "was $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_continuous_present: "is $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_perfect_continuous_present: "has been $verb_<verb>_continuous$"
+ #verb_<verb>_third_singular_perfect_continuous_future: "will have been $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_first_plural_simple_present: "<verb>"
+ #verb_<verb>_first_plural_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_first_plural_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_first_plural_perfect_present: "have $verb_<verb>_past_participle$"
+ #verb_<verb>_first_plural_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_first_plural_continuous_past: "were $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_continuous_present: "are $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_perfect_continuous_present: "have been $verb_<verb>_continuous$"
+ #verb_<verb>_first_plural_perfect_continuous_future: "will have been $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_second_plural_simple_present: "<verb>"
+ #verb_<verb>_second_plural_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_second_plural_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_second_plural_perfect_present: "have $verb_<verb>_past_participle$"
+ #verb_<verb>_second_plural_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_second_plural_continuous_past: "were $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_continuous_present: "are $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_perfect_continuous_present: "have been $verb_<verb>_continuous$"
+ #verb_<verb>_second_plural_perfect_continuous_future: "will have been $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_simple_past: "$verb_<verb>_past_tense$"
+ #verb_<verb>_third_plural_simple_present: "<verb>"
+ #verb_<verb>_third_plural_simple_future: "will $verb_<verb>_base$"
+ #verb_<verb>_third_plural_perfect_past: "had $verb_<verb>_past_participle$"
+ #verb_<verb>_third_plural_perfect_present: "have $verb_<verb>_past_participle$"
+ #verb_<verb>_third_plural_perfect_future: "will have $verb_<verb>_past_participle$"
+ #verb_<verb>_third_plural_continuous_past: "were $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_continuous_present: "are $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_continuous_future: "will be $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_perfect_continuous_past: "had been $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_perfect_continuous_present: "have been $verb_<verb>_continuous$"
+ #verb_<verb>_third_plural_perfect_continuous_future: "will have been $verb_<verb>_continuous$"

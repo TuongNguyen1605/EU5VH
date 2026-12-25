@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  nobles: "Quý tộc"
  clergy: "Giáo sĩ"
  burghers: "Thị dân"
@@ -17,6 +17,7 @@ l_english:
  laborers_desc: "Đây là những người lao động chân tay tại các [towns_and_cities|e] và [rural_locations|e]. Họ canh tác đất đai để tạo ra, thu hoạch và khai thác [raw_materials|e] làm xương sống cho đất nước, hoặc làm lao động phổ thông tại các xưởng."
  soldiers_desc: "Đây là những người dân thường cung cấp [manpower|e] cho [armies|e] và [garrisons|e], cũng như [sailors|e] cho [navies|e] của chúng ta."
 
+ 
  #
  nobles_literacy_impact: "[literacy|e] trung bình của [ShowPopTypeName('nobles')]"
  clergy_literacy_impact: "[literacy|e] trung bình của [ShowPopTypeName('clergy')]"
@@ -26,7 +27,8 @@ l_english:
  peasants_literacy_impact: "[literacy|e] trung bình của [ShowPopTypeName('peasants')]"
  slaves_literacy_impact: "[literacy|e] trung bình của [ShowPopTypeName('slaves')]"
  tribesmen_literacy_impact: "[literacy|e] trung bình của [ShowPopTypeName('tribesmen')]"
-
+ 
+ 
  nobles_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('nobles')]"
  clergy_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('clergy')]"
  burghers_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('burghers')]"
@@ -35,7 +37,10 @@ l_english:
  peasants_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('peasants')]"
  slaves_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('slaves')]"
  tribesmen_pop_percentage_impact: "Tỷ lệ tương đối của [ShowPopTypeName('tribesmen')]"
-
+ 
+ 
+ 
+ 
  #
  POP_TYPE_BELONGS_TO: "Thuộc [estate|e] [ESTATE.GetName]"
  POP_TYPE_FOOD: "Mỗi #Y 1,000#! [pops|e] tiêu thụ $VAL|2Y$ [food|e] mỗi tháng."
@@ -49,3 +54,4 @@ l_english:
  POP_TYPE_SCALE_FOR_MIGRATE_PRO: "[migrates|e] với tốc độ $VAL|2%V$."
  POP_TYPE_SCALE_FOR_PROMOTE_PRO_BY_TYPE: "[POP_TYPE.GetName] [promote|e] với tốc độ $SPEED|2%V$.\n"
  POP_TYPE_SCALE_FOR_PROMOTE_PRO_BY_TYPE_MODIFIED: "[POP_TYPE.GetName] [promote|e] với tốc độ #TOOLTIP:$BREAKDOWN_TAG$ $SPEED|2%L$#!.\n"
+

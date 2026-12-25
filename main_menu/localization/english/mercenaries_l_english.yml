@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  generic_mercenary_name: "Công ty [AREA.GetName]"
  burgher_cogs_name: "Thuyền [AREA.GetName]"
  rogue_free_company_1: "Công ty đánh thuê Routriers"
