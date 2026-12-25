@@ -3203,6 +3203,15 @@
 "sco_witchcraft_act_decision.title.entry": "4ae53829e3",
 "unlocked_advance_coke_smelting_tt": "64fba18d56"
 },
+"decisions/flavor_decisions_fra_l_english.yml": {
+"enables_taille_laws": "fea54fa7c5",
+"fra_taille_tax_decision.a": "53ca111a4c",
+"fra_taille_tax_decision.b": "d5d903da09",
+"fra_taille_tax_decision.desc": "9616e8c3e3",
+"fra_taille_tax_decision.desc.entry": "c5a35ac068",
+"fra_taille_tax_decision.historical_info": "1b3f2c3f3f",
+"fra_taille_tax_decision.title": "811b820877"
+},
 "decisions/flavor_decisions_jap_l_english.yml": {
 "jap_adopt_japan_identity_decision.a": "2e4b57c7e2",
 "jap_adopt_japan_identity_decision.color_tt": "911b516116",
