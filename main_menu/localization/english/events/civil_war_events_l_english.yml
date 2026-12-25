@@ -1,0 +1,6 @@
+﻿l_english:
+ civil_war.1.title: "Thất bại trong Nội chiến"
+ civil_war.1.desc: "Cuộc Nội chiến [loser.GetAdjective] đã kết thúc. Chúng ta đã thất bại. May thay, đây chưa phải là dấu chấm hết, mà có lẽ còn là một cơ hội."
+ civil_war.1.a: "Từ tro tàn, sự sống lại nảy mầm!"
+ civil_war.1.b: "Đã đến lúc trả giá cho những gì đã gây ra."
+ civil_war_game_over: "Điều này sẽ kết thúc ván chơi của chúng ta!\n@trigger_no! #R KẾT THÚC TRÒ CHƠI !#! @trigger_no!"

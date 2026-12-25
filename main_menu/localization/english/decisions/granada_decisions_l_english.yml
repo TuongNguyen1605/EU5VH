@@ -1,0 +1,4 @@
+﻿l_english:
+ gra_expand_seda_de_granada.title: "Mở rộng ngành [ShowGoodsNameWithNoTooltip('silk')] của [ShowLocationNameWithNoTooltip('granada')]"
+ gra_expand_seda_de_granada.desc: "Sau cuộc chinh phục [ShowLocationName('murcia')], chúng ta có cơ hội mở rộng ngành sản xuất [ShowGoodsName('silk')] lừng danh, đồng thời gia tăng lượng hàng xuất khẩu đến khắp [ShowContinentName('europe')]."
+ gra_expand_seda_de_granada.a: "Hãy mở rộng sản lượng của chúng ta."
