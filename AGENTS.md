@@ -31,6 +31,8 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 - "you" trong nút bấm, cài đặt, mod: lược đại từ.
 - "your" do nước khác nói hoặc nói về người chơi: "ta"; lời đối thoại có thể dùng "ngài".
 - Không dùng "chúng tôi", "bạn".
+- Ngoại lệ, được giữ "chúng tôi", "tôi": người nói là nhà phát hành (điều khoản, thông báo pháp lý), câu trích dẫn, hoặc hội thoại cá nhân.
+- "bạn" với nghĩa bằng hữu (bạn bè, "bạn hay thù") không phải đại từ xưng hô, được dùng.
 
 ## Thuật ngữ
 `glossary/glossary.tsv` là nguồn duy nhất. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
