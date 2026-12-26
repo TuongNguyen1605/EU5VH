@@ -103,7 +103,7 @@
  TRADE_ORDER_MARKET_GROUP_COLONIAL_TT: "Chỉ [markets] thuộc về thần thuộc thuộc địa của ngươi được xét. Đánh giá lại liên tục khi thần thuộc của ngươi được hoặc mất [markets]."
  TRADE_ORDER_MARKET_GROUP_DOMESTIC_TT: "Chỉ [markets] của riêng ngươi nơi ngươi có [pops|e] được xét. Đánh giá lại liên tục khi dân số ngươi định cư hoặc rời đi."
  TRADE_ORDER_MARKET_GROUP_SUBJECT_TT: "Chỉ [markets] thuộc về thần thuộc của ngươi được xét. Đánh giá lại liên tục khi thần thuộc của ngươi được hoặc mất [markets]."
- TRADE_ORDER_MARKET_GROUP_MISSING_INSTITUTION_TT: "Chỉ [markets] có trung tâm sở hữu [institution] mà trung tâm thị trường này thiếu được xét. Giao dịch với chúng lan tỏa [institution] đó đây, nhanh hơn khi chúng càng gần. Đánh giá lại liên tục khi [institutions] lan tỏa."
+ TRADE_ORDER_MARKET_GROUP_MISSING_INSTITUTION_TT: "Chỉ [markets] có trung tâm sở hữu [institution|e] mà trung tâm thị trường này thiếu được xét. Giao dịch với chúng lan tỏa [institution] đó đây, nhanh hơn khi chúng càng gần. Đánh giá lại liên tục khi [institutions] lan tỏa."
  TRADE_ORDER_MARKET_SCOPE_INCLUDES_TT: "Bao gồm: $GROUPS$"
  TRADE_ORDER_MARKET_SCOPE_INCLUDES_IMPORT_TT: "[markets] [import_with_icon|e] sẽ tự động bao gồm tất cả $GROUPS$."
  TRADE_ORDER_MARKET_SCOPE_INCLUDES_EXPORT_TT: "[markets] [export_with_icon|e] sẽ tự động bao gồm tất cả $GROUPS$."
