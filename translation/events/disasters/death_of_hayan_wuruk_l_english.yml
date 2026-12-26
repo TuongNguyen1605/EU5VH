@@ -1,0 +1,35 @@
+﻿l_english:
+ death_of_hayan_wuruk.1.title: "Cái chết của [target_hayan.GetNameWithNoTooltip]"
+ death_of_hayan_wuruk.1.desc: "Một trong những vị quân chủ vĩ đại nhất trong lịch sử [target_country.GetLongName], [target_hayan.GetName] đã băng hà. Những lời xì xầm trong bóng tối và giữa thần dân nay đã biến thành những đòi hỏi quyền tự trị, khi quyền uy của chúng ta ngày một suy yếu. Vào thời khắc then chốt này, chúng ta phải thể hiện uy thế và giữ cho các nước láng giềng cũng như thần dân đều quy phục!"
+ death_of_hayan_wuruk.1.a: "Chúng ta đã mất đi một vị lãnh tụ vĩ đại..."
+ death_of_hayan_wuruk_deadline_tt: "Chúng ta phải chấm dứt [disaster|e] trong vòng #Y 20#! năm, nếu không toàn bộ [subjects|e] sẽ thoát khỏi quyền kiểm soát"
+ death_of_hayan_wuruk.1.historical_info: "Hayam Wuruk, quân chủ Đế quốc Majapahit từ năm 1350 đến 1389, đã đưa đế quốc đến đỉnh cao quyền lực, mở rộng ảnh hưởng khắp Đông Nam Á với sự trợ giúp của tể tướng Gajah Mada. Cái chết của ông vào năm 1389 đã châm ngòi cho cuộc tranh đoạt quyền kế vị. Xung đột này culminated trong Chiến tranh Paregreg, khiến đế quốc suy yếu từ bên trong. Những tranh chấp nội bộ, cùng sự trỗi dậy của các vương quốc Hồi giáo, dần dẫn đến sự suy tàn của Majapahit trong những thế kỷ tiếp theo."
+ 
+ death_of_hayan_wuruk.2.title: "Đòi hỏi quyền tự trị"
+ death_of_hayan_wuruk.2.desc: "Tin tức từ các nước phụ thuộc tại [target_location.GetName] cho hay những phong trào đòi độc lập đang âm ỉ chống lại quyền cai trị của chúng ta. Sau khi hay tin [target_hayan.GetName] băng hà, dường như khát vọng tự trị lại được khơi dậy. Dù những tin tức này có xác thực hay không, và dân chúng [target_subject.GetAdjective] sẵn sàng cầm vũ khí chống lại chúng ta đến mức nào, chúng ta vẫn phải hành động để duy trì trật tự!"
+ death_of_hayan_wuruk.2.a: "Buộc chúng phải tuyên thệ trung thành."
+ death_of_hayan_wuruk.2.b: "Chúng ta không thể đối đầu với họ, hãy ban cho họ một phần quyền tự trị."
+ 
+ death_of_hayan_wuruk.3.title: "[target_overlord.GetNameWithNoTooltip] đòi hỏi chúng ta quy phục"
+ death_of_hayan_wuruk.3.desc: "Chưa bao lâu kể từ khi vị đại quân chủ [target_hayan.GetName] băng hà, cái gọi là [target_overlord.GetLongName] đã dần chìm vào cảnh điên loạn và hỗn loạn. Giữa cuộc kế vị đầy biến động, họ đã đến đòi chúng ta biểu thị lòng trung thành. Đây là một hành động gây hấn, rõ ràng là màn phô trương quyền lực đầy nhục mạ nhằm vào chúng ta, xuất phát từ một triều đại [target_overlord.GetGovernment.GetAdjective] suy tàn đang tuyệt vọng bám víu lấy quyền lực."
+ death_of_hayan_wuruk.3.a: "Chúng ta sẽ tuân theo."
+ death_of_hayan_wuruk.3.b: "Đã đến lúc tiễn họ xuống mồ như [target_hayan.GetShortNameWithNoTooltip]!"
+ 
+ death_of_hayan_wuruk.4.title: "[target_subject.GetNameWithNoTooltip] chống lại quyền uy của chúng ta"
+ death_of_hayan_wuruk.4.desc: "Trong một hành động chưa từng có tiền lệ, dân chúng [target_subject.GetName] đã công khai khinh nhờn chúng ta và khước từ những đòi hỏi! Bất chấp mối quan hệ giữa đôi bên cùng sự nhân từ của chúng ta với tư cách tông chủ, cái chết của vị quân chủ quá cố [target_hayan.GetName] đã gieo mầm độc lập và khát vọng tự do chống lại chúng ta!"
+ death_of_hayan_wuruk.4.a: "Chúng sẽ phải trả giá."
+ maj_scope_subject_country_will_fight_for_their_freedom_tt: "[target_subject.GetNameWithNoTooltip] sẽ chiến đấu giành độc lập"
+ 
+ death_of_hayan_wuruk.5.title: "[target_subject.GetNameWithNoTooltip] bày tỏ lòng trung thành"
+ death_of_hayan_wuruk.5.desc: "Bằng một nước cờ ngoại giao tài tình, các sứ thần của chúng ta tại [target_location.GetName] đã thành công buộc [target_subject.GetName] phải khuất phục và thừa nhận quyền uy của chúng ta đối với việc cai quản họ!"
+ death_of_hayan_wuruk.5.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ death_of_hayan_wuruk.6.title: "Sự truyền bá [ShowReligionGroupNameWithNoTooltip('muslim')] tại [GetCountry('MAJ').GetNameWithNoTooltip]"
+ death_of_hayan_wuruk.6.desc: "Các thương nhân từ phương xa cùng sự suy yếu của quyền lực trung ương đã khiến dân chúng tại [target_province.GetName] cải đạo sang [ShowReligionName('sunni')]. Sự truyền bá những giáo lý khác biệt vốn chưa từng là vấn đề. Thế nhưng, việc vun bồi những tín ngưỡng không thể chung sống với chúng ta, giữa thời buổi biến động và bất ổn, lại tạo nên một tiền lệ nguy hiểm."
+ death_of_hayan_wuruk.6.a: "Một biến chuyển đáng chú ý."
+ 
+ death_of_hayan_wuruk.7.title: "Khủng hoảng tại [GetCountry('MAJ').GetLongNameWithNoTooltip] chấm dứt"
+ death_of_hayan_wuruk.7.desc.a: "Đã nhiều thập niên trôi qua kể từ khi vị lãnh tụ vĩ đại [target_hayan.GetName] của chúng ta băng hà. Dù đã hết sức nỗ lực kiềm chế khủng hoảng và phô bày uy thế trước bên ngoài, chúng ta vẫn không thể khôi phục phép nước. Điều này sẽ mang lại hệ quả gì cho thần dân, chỉ thời gian mới có thể trả lời..."
+ death_of_hayan_wuruk.7.desc.b: "Bất chấp những nỗ lực gây bất ổn từ cả bên ngoài lẫn bên trong, chúng ta đã khôi phục được trật tự sau khi vị đại quân chủ [target_hayan.GetName] băng hà. Bất ổn và những lời đồn về nổi loạn nay chỉ còn là chuyện quá khứ, khi chúng ta hướng tới một thời đại mới."
+ death_of_hayan_wuruk.7.a: "Than ôi, có lẽ đây là hồi kết."
+ death_of_hayan_wuruk.7.b: "Há đã từng có ai nghi ngờ điều đó chăng?"
