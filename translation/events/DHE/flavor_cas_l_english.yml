@@ -81,7 +81,7 @@
  
  flavor_cas.12.title: "El Greco xin được phụng sự"
  flavor_cas.12.entry: "$flavor_cas.12.title$"
- flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Với danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], [target_artist.GetName] đã tự tạo dựng danh tiếng và được [target_artist.GetHerselfHimself] ban biệt hiệu #italic el Greco#!; nay ông xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
+ flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Với danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], ông được [target_artist.GetHerselfHimself] ban biệt hiệu #italic el Greco#!; nay ông xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
  flavor_cas.12.a: "Lập tức thu dụng ông ta!"
  flavor_cas.12.b: "Cho ông ta lui."
  
