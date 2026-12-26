@@ -5,7 +5,7 @@
  hussite_flavor.1.b: "Chúng ta không thể dành khoản tiền ấy."
 
  hussite_flavor.2.title: "Các thành viên có thế lực trong [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] bất đồng với chính sách của chúng ta"
- hussite_flavor.2.desc: "Dẫn dắt dân chúng chẳng phải nhiệm vụ dễ dàng. Vì lẽ đó, nhiều thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã tìm cách chen chân vào bộ máy hành chính để, theo lời họ, uốn nắn đường lối hành động của chúng ta. Người ta tin rằng một số chính sách của chúng ta либо chưa được thi hành đúng mức, либо đi ngược hẳn các giáo lý [ShowReligionAdjective('hussite')]."
+ hussite_flavor.2.desc: "Dẫn dắt dân chúng chẳng phải nhiệm vụ dễ dàng. Vì lẽ đó, nhiều thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã tìm cách chen chân vào bộ máy hành chính để, theo lời họ, uốn nắn đường lối hành động của chúng ta. Người ta tin rằng một số chính sách của chúng ta hoặc chưa được thi hành đúng mức, hoặc đi ngược hẳn các giáo lý [ShowReligionAdjective('hussite')]."
  hussite_flavor.2.a: "Chúng ta phải chấn chỉnh đường lối."
  hussite_flavor.2.b: "Họ sẽ phải im tiếng."
 
