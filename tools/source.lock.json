@@ -6125,6 +6125,13 @@
 "flavor_arm.2.entry": "c6dc9135fe",
 "flavor_arm.2.title": "a45fd90eb2"
 },
+"events/DHE/flavor_ayd_l_english.yml": {
+"flavor_ayd.1.a": "e171a6fd1a",
+"flavor_ayd.1.desc": "0751e76645",
+"flavor_ayd.1.entry": "ac2db85848",
+"flavor_ayd.1.historical_info": "0fc8b10377",
+"flavor_ayd.1.title": "383454437b"
+},
 "events/DHE/flavor_brb_l_english.yml": {
 "flavor_brb.1.a": "fbb6ff50b9",
 "flavor_brb.1.a.entry": "674af8f2d9",
