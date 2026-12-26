@@ -83,3 +83,68 @@
  lutheranism_events.18.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] nhận ra sai lầm của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis]"
  lutheranism_events.18.desc: "Sau khi đã giải thích tường tận cho [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] những điều được kỳ vọng ở [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim], [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đã đồng ý công khai giữ khoảng cách rõ ràng hơn với người Công giáo và giáo lý của họ, đồng thời tự tách [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] khỏi ảnh hưởng ấy."
  lutheranism_events.18.a: "Tạ ơn Thiên Chúa!"
+
+ lutheranism_events.20.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] không chịu nhượng bộ"
+ lutheranism_events.20.desc: "Dù chúng ta đã hết sức giải thích những kỳ vọng đặt lên người thừa kế hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng giữ mối say mê tai hại đối với Giáo hội Công giáo. Tại kinh đô, những kẻ tuyên truyền và châm biếm đã bắt đầu phát tán truyền đơn, chế giễu rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] còn chẳng thể kiểm soát nổi thân quyến của mình, huống hồ bảo vệ các tín hữu trong vương quốc."
+ lutheranism_events.20.a: "Chẳng còn gì có thể làm được."
+ lutheranism_events.20.b: "Chúng ta buộc phải tước quyền kế vị của [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip]!"
+ STATIC_MODIFIER_NAME_disinherited: "Bị tước quyền kế vị"
+
+ lutheranism_events.22.title: "Niềm hy vọng hòa giải còn dai dẳng"
+ lutheranism_events.22.desc: "Vẫn còn những người hoài niệm thời kỳ đức tin Kitô giáo chưa bị chia rẽ. Họ cho rằng phong trào Cải cách và sự khai sinh của đạo Luther là điều cần thiết, song cũng tiếc nuối vì điều ấy không thể thành tựu nếu thiếu một cuộc ly giáo.\n\nDù xuất phát từ thiện ý, khuynh hướng như vậy có thể gây tổn hại nghiêm trọng cho một Giáo hội Quốc gia như chúng ta. Bởi thế, việc một số chức sắc trong Giáo hội cùng vài người tại Chủng viện dường như đang nuôi dưỡng những tư tưởng ấy là điều đáng quan ngại."
+ lutheranism_events.22.a: "Một lời khiển trách là đủ."
+ STATIC_MODIFIER_NAME_phillipists: "Phe Philippist"
+ lutheranism_events.22.b: "Bắt giữ những kẻ cầm đầu và xét xử tội phản quốc."
+
+ lutheranism_events.23.title: "Cộng đồng Luther lưu vong"
+ lutheranism_events.23.desc: "Khi thế giới Kitô giáo ngày càng chia rẽ, dòng người tị nạn tôn giáo đổ vào đất nước chúng ta đã từ lác đác trở thành liên tục. Xung đột tôn giáo tại các cường quốc Công giáo khiến nhiều tín đồ Luther phải rời bỏ quê hương. Là một quốc gia Luther có Giáo hội riêng, chúng ta có thể che chở họ, đồng thời tận dụng tài năng và tài sản của họ.\n\nTuy nhiên, đạo Luther còn lâu mới là một đức tin thống nhất; không chắc tất cả những người đến đây đều thấy Giáo hội [ROOT.GetCountry.GetName] hoàn toàn phù hợp với tín điều của mình. Dù tiếp nhận mọi di dân Luther là điều đáng trọng, có lẽ khôn ngoan hơn nếu tuyển chọn những người sở hữu kỹ năng hữu ích."
+ lutheranism_events.23.a: "Mở cửa biên giới đón mọi tín đồ Luther."
+ lutheranism_events.23.c: "Cấp đất cho họ tại Tân Thế giới."
+ lutheranism_events.23.d: "Từ chối tiếp nhận họ."
+ welcomed_fleeing_lutherans: "Đã đón nhận người tị nạn"
+ turned_away_fleeing_lutherans: "Đã khước từ người tị nạn"
+
+ lutheranism_events.27.title: "Nhà thần học nghiêm cẩn"
+ lutheranism_events.27.desc: "Gần đây, hệ thống giáo dục của Giáo hội [ROOT.GetCountry.GetName] đã sản sinh một nhân vật phi thường. Ông là một linh mục có sức lôi cuốn và niềm tin kiên định hiếm thấy; thay vì mong muốn cải biến Giáo hội theo xác tín riêng, ông quyết tâm truyền dạy cho môn đồ giá trị của việc gìn giữ truyền thống và giáo điều Luther của Giáo hội Quốc gia.\n\nTrong thời buổi này, ông quả là người đáng trọng dụng, và chúng ta hẳn có thể giao phó cho ông một trọng trách."
+ lutheranism_events.27.a: "Để ông đào tạo hàng giáo sĩ."
+ lutheranism_events.27.b: "Dùng ông để chống lại tà giáo."
+
+ lutheranism_events.29.title: "Nhà cải cách ca ngợi Giáo hội [ROOT.GetCountry.GetNameWithNoTooltip]"
+ lutheranism_events.29.desc: "Một trong những nhà tư tưởng lỗi lạc đi đầu phong trào Cải cách gần đây đã nêu gương đất nước chúng ta như hình mẫu để các quốc gia khác noi theo, cả trong một ấn phẩm lẫn tại một cuộc tranh biện thần học. Điều này chắc chắn sẽ nâng cao thanh danh quốc tế, đồng thời củng cố thêm uy quyền của chính Giáo hội chúng ta."
+ lutheranism_events.29.a: "Tận dụng lời ca ngợi này trong công cuộc tuyên truyền trong nước."
+ lutheranism_events.29.b: "Điều này sẽ giúp chúng ta gần gũi hơn với các quốc gia Luther khác."
+ beacon_of_lutheranism: "Quốc gia Luther lý tưởng"
+ lutheran_ideal: "Quốc gia Luther lý tưởng"
+
+ lutheranism_events.30.title: "Các phiên tòa xét xử phù thủy tại [witch_location.GetNameWithNoTooltip]"
+ lutheranism_events.30.desc: "Nhìn chung, quá trình chuyển đổi từ Giáo hội Công giáo Roma rộng lớn sang Giáo hội địa phương của [ROOT.GetCountry.GetLongName] diễn ra thuận lợi; song tại một số nơi như [witch_location.GetName], thẩm quyền tôn giáo đã trở nên mơ hồ. Thuở trước, khi có lời cáo buộc phù thủy, Giáo hội Công giáo thường can thiệp và phần nào kiềm chế cơn phẫn nộ của dân chúng. Trái lại, phong trào Cải cách đã góp phần củng cố niềm tin vào những hình thức Kitô giáo bình dân nằm ngoài Giáo hội Roma.\n\nTại [ROOT.GetCountry.GetNameWithNoTooltip], nhiều phụ nữ đang bị buộc tội phù thủy, và người ta đã bắt đầu truy tìm thêm những kẻ tình nghi. Linh mục cùng quan tòa địa phương đều bị cuốn vào các phiên xét xử, nhưng cho đến nay nhà nước vẫn chưa can dự. Khi số phụ nữ chờ ngày ra tòa ngày một đông, có lẽ chúng ta buộc phải hành động."
+ lutheranism_events.30.a: "Chuẩn thuận các phiên tòa."
+ lutheranism_events.30.b: "Làm ngơ trước các phiên tòa."
+ lutheranism_events.30.c: "Phải chấm dứt các phiên tòa này."
+
+ lutheranism_events.40.title: "Nhà nước bị xem là che chở phù thủy"
+ lutheranism_events.40.desc: "Nỗ lực kiềm chế cuộc săn lùng phù thủy ngày càng hoang tưởng tại [witch_location.GetName] của chúng ta đã bị dân địa phương hiểu sai hoàn toàn. Chính các sứ giả của chúng ta cũng bị buộc tội phù thủy, còn một bộ phận dân chúng trở nên thù địch với bất kỳ thế lực bên ngoài nào bị cho là đang bảo vệ những mụ phù thủy được đồn đại ám ảnh vùng đất này."
+ lutheranism_events.40.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ lutheranism_events.31.title: "Các ấn phẩm thù địch được lưu truyền"
+ lutheranism_events.31.desc: "Gần đây, vô số truyền đơn, tranh khắc gỗ và những ấn phẩm nhỏ khác bắt đầu lưu hành, hẳn là do kẻ thù của chúng ta tài trợ. Trong những văn bản đê tiện ấy, người ta cáo buộc nhiều phương diện của Giáo hội [ROOT.GetCountry.GetName] chỉ được dựng nên nhằm phục vụ lợi ích nhất thời của nhà nước.\n\nDù lời chỉ trích này khó có thể gây tổn hại lâu dài đến thanh danh Giáo hội Quốc gia, hình ảnh của Giáo hội trước mắt đã bị hoen ố."
+ lutheranism_events.31.a: "Thật đáng tiếc."
+
+ lutheranism_events.32.title: "Sáp nhập các vùng đất mới"
+ lutheranism_events.32.desc: "Khi lãnh thổ quốc gia mở rộng đến những miền đất có cư dân theo đạo Luther, chúng ta đã bắt đầu đưa họ vào Giáo hội Quốc gia. Việc lập sổ bộ giáo khu tại một số vùng đất mới chiếm hữu đã đem lại một phát hiện bất ngờ: mật độ dân cư nơi đây cao hơn nhiều so với nhận định của những chủ nhân trước kia."
+ lutheranism_events.32.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ lutheranism_events.33.title: "Phong trào Sùng tín"
+ lutheranism_events.33.desc: "Một phong trào Luther mới mang tên Sùng tín đang bắt đầu bén rễ trong đất nước chúng ta. Những người theo phong trào này chú trọng sự cứu rỗi nội tâm, ít quan tâm đến việc nghiên cứu thần học cũng như giáo điều của Giáo hội Quốc gia."
+ lutheranism_events.33.a: "Tìm cách hạn chế ảnh hưởng của phong trào."
+ lutheranism_events.33.b: "Hãy tiếp cận những người theo phái Sùng tín với thái độ cởi mở."
+
+ lutheranism_events.34.title: "Bạo loạn đập phá thánh tượng tại [target_province.GetNameWithNoTooltip]"
+ lutheranism_events.34.desc: "Sự căm ghét các thánh tượng và hình ảnh của Giáo hội Công giáo cũ là điểm chung của nhiều tín đồ Luther; vì vậy, chính sách cho phép lưu giữ những hình ảnh ấy trong Giáo hội [ROOT.GetCountry.GetName] chưa bao giờ hoàn toàn yên ổn.\n\nPhẫn nộ trước điều họ xem là sự thờ ngẫu tượng, dân chúng [target_province.GetName] đã tràn vào nhiều nhà thờ trong tỉnh, đập vỡ cửa kính màu và phá hủy các thánh tượng cùng bàn thờ."
+ lutheranism_events.34.a: "Trừng phạt những kẻ gây rối."
+ lutheranism_events.34.b: "Tu sửa và phục hồi các nhà thờ bị hư hại."
+
+ lutheranism_events.35.title: "Nhà thuyết giáo yêu nước đầy sức lôi cuốn tại [target_province.GetNameWithNoTooltip]"
+ lutheranism_events.35.desc: "[target_province.GetName] là vùng đất có nhiều nhà thờ Luther nhỏ, tất cả đều bác bỏ ý niệm về một Giáo hội tập quyền và giáo điều.\n\nTại đây, một nhà thuyết giáo đầy sức lôi cuốn đã nổi danh. Những bài giảng của ông gắn kết các cộng đồng địa phương, nhưng đồng thời cũng củng cố quyết tâm duy trì quyền tự trị của họ, không chịu khuất phục trước Giáo hội nơi quê hương cũ."
+ lutheranism_events.35.a: "Can thiệp cũng chẳng đáng công."
+ lutheranism_events.35.b: "Tìm cách làm suy giảm ảnh hưởng của ông ta."
