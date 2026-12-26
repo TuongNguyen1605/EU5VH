@@ -85,7 +85,7 @@
  lutheranism_events.18.a: "Tạ ơn Thiên Chúa!"
 
  lutheranism_events.20.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] không chịu nhượng bộ"
- lutheranism_events.20.desc: "Dù chúng ta đã hết sức giải thích những kỳ vọng đặt lên người thừa kế hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng giữ mối say mê tai hại đối với Giáo hội Công giáo. Tại kinh đô, những kẻ tuyên truyền và châm biếm đã bắt đầu phát tán truyền đơn, chế giễu rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] còn chẳng thể kiểm soát nổi thân quyến của mình, huống hồ bảo vệ các tín hữu trong vương quốc."
+ lutheranism_events.20.desc: "Dù chúng ta đã hết sức giải thích những kỳ vọng đặt lên người thừa kế hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng giữ [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] mối say mê tai hại đối với Giáo hội Công giáo. Tại kinh đô, những kẻ tuyên truyền và châm biếm đã bắt đầu phát tán truyền đơn, chế giễu rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] còn chẳng thể kiểm soát nổi thân quyến của mình, huống hồ bảo vệ các tín hữu trong vương quốc."
  lutheranism_events.20.a: "Chẳng còn gì có thể làm được."
  lutheranism_events.20.b: "Chúng ta buộc phải tước quyền kế vị của [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip]!"
  STATIC_MODIFIER_NAME_disinherited: "Bị tước quyền kế vị"
