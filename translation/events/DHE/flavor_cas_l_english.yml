@@ -81,7 +81,7 @@
  
  flavor_cas.12.title: "El Greco xin được phụng sự"
  flavor_cas.12.entry: "$flavor_cas.12.title$"
- flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Khi danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], ông đã tự tạo dựng danh tiếng tại [ROOT.GetCountry.GetName] và được ban biệt hiệu #italic el Greco#!; nay ông xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
+ flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Với danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], [target_artist.GetName] đã tự tạo dựng danh tiếng và được [target_artist.GetHerselfHimself] ban biệt hiệu #italic el Greco#!; nay ông xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
  flavor_cas.12.a: "Lập tức thu dụng ông ta!"
  flavor_cas.12.b: "Cho ông ta lui."
  
@@ -174,7 +174,7 @@
  
  flavor_cas.26.title: "[target_character.GetNameWithNoTooltip]"
  flavor_cas.26.entry: "Pero López de Ayala"
- flavor_cas.26.desc: "Triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã nghe danh [target_character.GetName], một học giả, sử gia, thi sĩ và chính khách lừng danh, người có trí tuệ sắc bén cùng tài hùng biện đã đưa ông trở thành một trong những nhân vật được kính trọng nhất tại [ROOT.GetCountry.GetName]. Một số người đề nghị mời ông đảm nhiệm chức nghệ sĩ triều đình, bởi tài năng của ông có thể vô cùng quý giá trong việc ghi chép chính sự và biến cố thời đại, bảo đảm những thành tựu của chúng ta được hậu thế ghi nhớ."
+ flavor_cas.26.desc: "Triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã nghe danh [target_character.GetName], một học giả, sử gia, thi sĩ và chính khách lừng danh, người có trí tuệ sắc bén cùng tài hùng biện đã đưa ông trở thành một trong những nhân vật được kính trọng nhất tại [ROOT.GetCountry.GetName]. Một số người đề nghị mời ông đảm nhiệm chức nghệ sĩ [ROOT.GetCountry.GetGovernment.GetCourtTitle], bởi tài năng của ông có thể vô cùng quý giá trong việc ghi chép chính sự và biến cố thời đại, bảo đảm những thành tựu của chúng ta được hậu thế ghi nhớ."
  flavor_cas.26.a: "Thu dụng ông làm nghệ sĩ [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_cas.26.a.entry: "Thu dụng ông làm nghệ sĩ triều đình."
  flavor_cas.26.b: "Chúng ta không đủ khả năng chi trả cho ông ta."
