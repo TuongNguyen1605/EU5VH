@@ -1,0 +1,82 @@
+﻿l_english: 
+ flavor_nor.1.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_nor.1.entry: "Sigurd Jonsson, chính khách Na Uy"
+ flavor_nor.1.desc: "[target_character.GetCulture.GetName] Quý tộc và hiệp sĩ, [target_character.GetName], là một drottsete cũ, một người có thể cai trị đất nước nhân danh [ROOT.GetCountry.GetGovernment.GetRulerTitle], và là nhiếp chính của [ROOT.GetCountry.GetName]. Ông là hậu duệ trực tiếp của gia đình hoàng gia [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cũ và là chỉ huy của Pháo đài Akershus từ năm 1440 đến năm 1445. [target_character.GetNameWithNoTooltip] là một trong những người ủng hộ hàng đầu các chính sách chống [target_country.GetAdjective] ở [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_nor.1.a: "Anh ấy có thể hữu ích cho [ROOT.GetCountry.GetFlavorRank]."
+ flavor_nor.1.a.entry: "Anh ta có thể hữu ích cho vương quốc."
+ flavor_nor.1.b: "Chúng tôi không muốn gây thù địch với [target_country.GetNameWithNoTooltip]."
+ flavor_nor.1.b.entry: "Chúng tôi không muốn gây thù địch với họ."
+ 
+ hanseatic_conflict: "Xung đột Hanseatic-Scandinavia"
+
+
+ flavor_nor.2.title: "Gyldenløve"
+ flavor_nor.2.entry: "$flavor_nor.2.title$"
+ flavor_nor.2.desc: "Con trai của Cố vấn Quốc gia Henrik Jensson, [niels.GetName], gần đây đã kết hôn với Ingerd Ottesdatter và củng cố quyền sở hữu các điền trang ở Austrått. Ông hiện là một trong những chủ đất lớn nhất Na Uy, với các tài sản ở Bergen, Vardøhus, Hålogaland, Fosen, Frosta, Stjørdal, Sunnmøre, Romsdal, Edøy, Selbu và Herjedalen. Ông đã được đề cử vào vị trí Cố vấn Quốc gia."
+ flavor_nor.2.a: "Hãy để anh ta trở thành cố vấn."
+ 
+ flavor_nor.3.title: "Pháo đài Vardøhus"
+ flavor_nor.3.entry: "$flavor_nor.3.title$"
+ flavor_nor.3.desc: "Pháo đài đầu tiên ở đô thị Vardø thuộc hạt Finnmark được xây dựng vào năm 1306 và có tên là Varghøya. Pháo đài thứ hai được xây dựng ở Østervågen, dựng lên trong khoảng thời gian từ năm 1450 đến năm 1500, là một pháo đài hình chữ nhật với hai pháo đài nhỏ ở hai góc."
+ flavor_nor.3.a: "Củng cố pháo đài hơn nữa."
+ flavor_nor.3.b: "Tăng cường phòng thủ trên toàn Na Uy."
+ flavor_nor.3.c: "Đừng làm gì cả."
+ 
+ 
+ flavor_nor.5.title: "Một cuộc hôn nhân chiến lược"
+ flavor_nor.5.entry: "$flavor_nor.5.title$"
+ flavor_nor.5.desc: "Kể từ hiệp ước Perth thế kỷ 13, [GetCountry('SCO').GetName] đã có nghĩa vụ phải trả một khoản tiền hàng năm cho [ROOT.GetCountry.GetLongName] để đổi lấy quyền kiểm soát quần đảo Hebrides. Tuy nhiên, các khoản thanh toán này hiện đã quá hạn từ lâu, và đây là nguyên nhân gây ra căng thẳng liên tục. Bất kể những tuyên bố về quyền lực tổ tiên của chúng ta, khả năng thể hiện quyền lực của chúng ta ở [ShowAreaName('scottish_highlands_area')] không còn như xưa nữa, và chúng ta có những vấn đề lớn hơn cần giải quyết gần nhà hơn. Người ta đã đề xuất rằng cuộc xung đột này nên được giải quyết dứt điểm. Lãnh địa Jarldom của [ShowLocationName('orkney')] sẽ được cầm cố và sau đó chuyển giao cho người Scotland. \n\n[ShowLocationNameWithNoTooltip('orkney')] vẫn là một trong những tước hiệu cao quý nhất ở [ROOT.GetCountry.GetLongNameWithNoTooltip], một tước hiệu đôi khi là bước đệm để lên ngôi [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Mặc dù họ vẫn là một thế lực yếu, [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] rất cảnh giác với thỏa thuận này."
+ flavor_nor.5.historical_info: "Năm 1468, vị vua nghèo khó của Đan Mạch, Na Uy và Thụy Điển, Christian I, đã gả con gái duy nhất của mình là Margaret cho James III của Scotland. Vì không thể lo đủ của hồi môn như đã hứa, ông đã cầm cố quần đảo Orkney cho James III của Scotland để đổi lấy 50.000 florin. Quần đảo Shetland cũng được cầm cố thêm 8.000 florin nữa."
+ flavor_nor.5.a: "Hãy chấm dứt cuộc xung đột này."
+ flavor_nor.5.a.tt: "#flavor Nếu [GetCountry('SCO').GetName] chấp nhận thì những điều sau đây sẽ xảy ra:#!"
+ nor_gave_away_orkney: "Đã tặng Orkney"
+ nor_strategic_marriage: "Hôn nhân chiến lược"
+ flavor_nor.5.b: "Chúng tôi sẽ không bao giờ từ bỏ quyền sở hữu đối với những vùng đất này!"
+ nor_taxation_conflict_over_hebrides: "Căng thẳng leo thang ở quần đảo Hebrides"
+  
+ flavor_nor.6.title: "Bá tước xứ Orkney"
+ flavor_nor.6.desc: "Kể từ hiệp ước Perth thế kỷ 13, Scotland đã có nghĩa vụ phải trả một khoản tiền hàng năm cho Vương quốc Na Uy để đổi lấy quyền kiểm soát quần đảo Hebrides của Na Uy. Tuy nhiên, các khoản thanh toán này hiện đã quá hạn từ lâu, và đây là nguyên nhân gây ra căng thẳng liên tục. [GetCountry('NOR').GetName] hiện đã đề xuất giải quyết xung đột này một lần và mãi mãi."
+ flavor_nor.6.a: "Hãy hoàn tất thỏa thuận!"
+ flavor_nor.6.b: "Chúng tôi thà giải quyết chuyện này bằng vũ lực."
+ 
+ 
+ flavor_nor.8.title: "Scotland chấp nhận"
+ flavor_nor.8.desc: "Chúng tôi đã từ bỏ các yêu sách tổ tiên của Na Uy đối với quần đảo Hebrides, Orkney và bất kỳ phần nào khác của vùng Cao nguyên. Quan hệ với người Scotland chưa bao giờ tốt đẹp hơn thế."
+ flavor_nor.8.a: "Xong rồi."
+ 
+ flavor_nor.9.title: "Scotland từ chối"
+ flavor_nor.9.entry: "$flavor_nor.9.title$"
+ flavor_nor.9.desc: "Người Scotland đã từ chối thỏa thuận của chúng tôi nhằm giải quyết các tranh chấp về chủ quyền ở quần đảo Hebrides và Orkney. Kết quả là căng thẳng lại leo thang."
+ flavor_nor.9.a: "Chúng ta sẽ không bao giờ đầu hàng!"
+
+ 
+
+ flavor_nor.16.title: "Hollendertiden"
+ flavor_nor.16.entry: "$flavor_nor.16.title$"
+ flavor_nor.16.desc: "Gỗ luôn là mặt hàng xuất khẩu chính của nền kinh tế Na Uy và các tàu buôn từ các nước vùng thấp ngày càng trở nên phổ biến dọc theo bờ biển Na Uy. Không giống như các thương nhân Hanseatic đã thống trị nền kinh tế của chúng ta trong nhiều thế kỷ, người Hà Lan hài lòng với việc buôn bán mà không can thiệp vào các doanh nghiệp địa phương hoặc vi phạm luật pháp. Với nhu cầu ngày càng tăng từ các nhà đóng tàu Hà Lan, ngành công nghiệp gỗ ở Na Uy hoàn toàn có thể phát triển trở thành ngành lớn nhất ở châu Âu. Là một dân tộc đi biển và đóng tàu, chúng ta chắc chắn có thể học hỏi được rất nhiều từ các doanh nhân Hà Lan bằng cách liên minh với họ chống lại người Đức."
+ flavor_nor.16.a: "Thời đại của người Hà Lan đã đến."
+ STATIC_MODIFIER_NAME_nor_hollendertiden: "Hollendertiden"
+ 
+
+ 
+ flavor_nor.21.title: "[tordenskiold.GetNameWithNoTooltip]"
+ flavor_nor.21.entry: "Tordenskiøld"
+ flavor_nor.21.desc: "Thông qua những cuộc tấn công táo bạo và những thao tác khéo léo,[tordenskiold.GetName] đã tạo dựng được tên tuổi cho mình như một thuyền trưởng đầy triển vọng trong hải quân Na Uy. Sự không bao giờ lùi bước trước bất kỳ cuộc giao chiến nào, bất kể kích thước của các tàu tham gia hay bất kỳ hoàn cảnh nào khác, đã giúp anh ta thăng tiến nhanh chóng. Hôm nay, anh ta đứng trước [ROOT.GetCountry.GetGovernment.GetRuler.GetName] để được phong tước quý tộc vì những chiến công vĩ đại của mình trên biển cả."
+ flavor_nor.21.a: "Từ nay về sau, ông ta sẽ được biết đến với cái tên 'Tordenskiold' - Lá chắn Sấm sét."
+ 
+ flavor_nor.22.title: "[cort_adeler.GetNameWithNoTooltip]"
+ flavor_nor.22.entry: "Cort Adeler"
+ flavor_nor.22.desc: "Ở tuổi 15, con trai của một thuyền trưởng trẻ [cort_adeler.GetName] đã rời bỏ Na Uy để ra khơi và kể từ đó, anh đã tạo dựng được sự nghiệp là một thuyền trưởng thương gia thành công ở vùng đất thấp, Địa Trung Hải và thậm chí xa hơn nữa là đến bờ biển Coromandel ở Ấn Độ. Từng giữ chức thuyền trưởng trong thời chiến trong các trận hải chiến của Hà Lan, Anh, Venice và Thổ Nhĩ Kỳ, Adeler sở hữu kinh nghiệm và các mối quan hệ mà ít người cùng thế hệ có được. Thông qua các hoạt động kinh doanh thương mại khác nhau, anh đã tích lũy được một khối tài sản cá nhân đáng kể, một phần trong số đó anh đã đầu tư vào quê hương, đặc biệt là các điền trang mà anh bắt đầu phát triển bên ngoài thành phố Skien của Na Uy.\n Một người có tầm cỡ như Adeler chắc chắn có thể được sử dụng hiệu quả trong việc phục vụ nhà nước."
+ flavor_nor.22.a: "Một người đàn ông phi thường!"
+ 
+ flavor_nor.23.title: "Đại hỏa hoạn Oslo"
+ flavor_nor.23.entry: "$flavor_nor.23.title$"
+ flavor_nor.23.desc: "Trong ba ngày qua, những đám cháy đã tàn phá thành phố gỗ Oslo và giờ đây hầu hết các tòa nhà ở thủ đô của đất nước chúng ta đều nằm trong đống tro tàn. Mặc dù hỏa hoạn đã từng xảy ra ở Oslo trước đây, nhưng sự tàn phá mà chúng ta phải đối mặt hiện nay quá nghiêm trọng đến mức người ta đã đề xuất rằng chúng ta nên di dời toàn bộ thành phố trong quá trình xây dựng lại. Thay vì xây dựng bằng gỗ và chờ đợi thảm họa tiếp theo, người ta đã đề xuất rằng chúng ta nên xây dựng lại gần pháo đài Akershus hơn, sử dụng các kỹ thuật xây dựng và quy hoạch đô thị vững chắc hơn, phù hợp với một thủ đô trong thời đại của chúng ta. Việc xây dựng lại gần Akershus hơn cũng sẽ cho phép chúng ta củng cố thành phố một cách đúng đắn, điều này có thể mang lại lợi ích rất lớn trong thời điểm này. Tuy nhiên, trên thực tế, các nhà cai trị trước đây đã gặp khó khăn trong việc ngăn cản người dân Oslo xây dựng lại bằng bất kỳ vật liệu và phương thức nào họ muốn, vì vậy việc cải tạo đúng cách có thể sẽ rất tốn kém."
+ flavor_nor.23.a: "Chúng ta phải xây dựng một thành phố mới!"
+ STATIC_MODIFIER_NAME_nor_rebuilding_oslo: "Tái thiết Oslo"
+ flavor_nor.23.b: "Những gì đã mất thì đã mất, hãy để mọi người xây dựng lại theo ý muốn của họ."
+ 
+ flavor_nor.24.title: "Quan hệ Hà Lan-Na Uy được tăng cường."
+ flavor_nor.24.entry: "$flavor_nor.24.title$"
+ flavor_nor.24.desc: "Theo thời gian, sự hội nhập sâu rộng của Na Uy vào nền kinh tế của các thành phố giàu có ở Vùng đất thấp đã dẫn đến sự phát triển mạnh mẽ của ngành công nghiệp đóng tàu trong nước. Các thành phố của Na Uy gắn bó chặt chẽ với ngành thương mại gỗ đang phát triển nhanh chóng hơn bao giờ hết, với sự giao thoa của các thương nhân Na Uy, Hà Lan, Đan Mạch, Scotland, Anh và Thụy Điển, tạo nên một môi trường hàng hải đa văn hóa. \n Nam thanh niên Na Uy cũng bắt đầu di cư đến Vùng đất thấp với số lượng ngày càng tăng. Một số định cư ở đó trong khi những người khác tiếp tục ra khơi. Số lượng người Na Uy sống ở nước ngoài ngày càng tăng và những người cuối cùng trở về quê hương đang cùng nhau đưa đất nước chúng ta ngày càng hội nhập sâu hơn vào nền kinh tế toàn cầu đang nổi lên."
+ flavor_nor.24.a: "Biển cả là tương lai và quá khứ của chúng ta."

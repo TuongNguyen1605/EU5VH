@@ -1,0 +1,22 @@
+﻿l_english: 
+ 
+ flavor_lub.1.title: "Cổng của [target_location.GetNameWithNoTooltip]"
+ flavor_lub.1.entry: "Cổng Lübeck"
+ flavor_lub.1.desc: "Những kỹ sư giỏi nhất trong toàn lãnh địa đã tập hợp tại [target_location.GetName] để thúc đẩy kế hoạch xây dựng một cổng mới cho [target_location.GetRank.GetNameWithNoTooltip] thân yêu của chúng ta. Theo kế hoạch của họ, họ muốn xây dựng một [ShowBuildingTypeName('hsa_burgtor')] để làm cổng chính của thủ đô.\n\n Đồng thời, công trình này sẽ được trang hoàng bằng kiến trúc tuyệt đẹp. Vị trí chiến lược của nó dọc theo các công sự hiện có sẽ cho phép lính canh dễ dàng giám sát và điều tiết giao thông ra vào."
+ flavor_lub.1.a: "Chúng tôi sẽ tài trợ cho việc đó!"
+ flavor_lub.1.b: "Có lẽ [target_country.GetNameWithNoTooltip] có thể trả tiền xây dựng nó?"
+ flavor_lub.1.b.entry: "Có lẽ họ có thể chi trả cho việc xây dựng nó?"
+ flavor_lub.1.c: "Chúng tôi không quan tâm đến những khoản chi tiêu đó."
+
+ flavor_lub.2.title: "Hỗ trợ tài chính cho [target_country2.GetNameWithNoTooltip]"
+ flavor_lub.2.desc: "Các sứ giả từ tòa án thành phố [target_country2.GetName] gần đây đã tiếp cận các thương nhân của chúng ta. Họ đề xuất hợp tác chặt chẽ hơn giữa các nhà ngoại giao của chúng ta thông qua việc chúng ta tài trợ cho dự án kỹ thuật mới nhất của họ. Họ muốn xây dựng một [ShowBuildingTypeName('hsa_burgtor')] có thể đóng vai trò là cổng chính của [target_location.GetRank.GetNameWithNoTooltip] và tất cả những gì họ yêu cầu chỉ là một khoản đóng góp khiêm tốn..."
+ flavor_lub.2.a: "Rất tốt..."
+ flavor_lub.2.b: "Họ coi chúng ta là những kẻ ngốc sao?"
+ opinion_financed_burgtor_modifier: "Đã tài trợ cho $hsa_burgtor$"
+ opinion_refused_to_finance_burgtor_modifier: "Từ chối tài trợ cho $hsa_burgtor$"
+
+ flavor_lub.3.title: "Phản hồi của [target_country.GetNameWithNoTooltip]"
+ flavor_lub.3.desc: "Một sứ giả từ hiệp hội [target_country.GetName] đã đến, mang theo một bức thư niêm phong chứa phản hồi của các thương nhân về vấn đề tài chính của chúng ta. Bức thư thể hiện sự hợp tác liên tục giữa người dân chúng ta, trong phạm vi lợi ích chung. Bức thư kết thúc bằng quyết định của Liên minh về vấn đề này..."
+ flavor_lub.3.a: "...họ sẽ tài trợ cho nó!"
+ flavor_lub.3.b: "...họ đã quyết định không tài trợ cho dự án đó!"
+ 

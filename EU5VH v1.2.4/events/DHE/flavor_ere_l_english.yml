@@ -1,0 +1,43 @@
+﻿l_english: 
+ flavor_ere.1.title: "Nỗ lực giành độc lập"
+ flavor_ere.1.entry: "$flavor_ere.1.title$"
+ flavor_ere.1.desc: "Từ lâu, những kẻ thống trị ở phương Đông đã áp đặt quyền lực lên người dân chúng ta. Với sự sụp đổ của chế độ cũ và sự cai trị của Ilkhanids, nhiều lãnh chúa đã tìm cách mở rộng lãnh thổ của họ khắp [ShowRegionName('persia_region')] và thậm chí đến tận [ShowRegionName('anatolia_region')]. Tuy nhiên, vì lãnh thổ của chúng ta khá rộng lớn, vấn đề độc lập của chúng ta trở nên cấp bách..."
+ flavor_ere.1.a: "Đã đến lúc chúng ta phải thoát khỏi xiềng xích [target_country.GetAdjectiveWithNoTooltip] của mình!"
+ flavor_ere.1.a.entry: "Đã đến lúc chúng ta phải thoát khỏi xiềng xích của chúng!"
+ flavor_ere.1.b: "Chưa."
+ declare_indep_war_tt: "Điều này có thể dẫn đến một cuộc #italic Chiến tranh giành độc lập#! chống lại họ!"
+
+ flavor_ere.2.title: "Rắc rối ở [ShowRegionNameWithNoTooltip('anatolia_region')]"
+ flavor_ere.2.desc: "Bất chấp những nỗ lực tốt nhất của chúng ta để kiểm soát sự hỗn loạn suy tàn sau sự sụp đổ của Ilkhanids, dường như thần dân của chúng ta dưới sự cai trị của [target_character.GetName] đã chọn đưa ra tối hậu thư cho chúng ta. Họ sẵn sàng cầm vũ khí trừ khi chúng ta trao cho họ tự do tuyệt đối và giải phóng họ khỏi quyền lực của chúng ta!"
+ flavor_ere.2.a: "Chiến tranh sẽ nổ ra!"
+ flavor_ere.2.b: "Chúng ta không thể mạo hiểm gây ra chiến sự công khai, được chứ..."
+ flavor_ere.2.historical_info: "Đến giữa thế kỷ 14, nhà Eretnid ngày càng trở nên tự trị và hướng tới việc củng cố quyền kiểm soát Anatolia. Điều này dẫn đến các cuộc xung đột với nhà Jalayirid, những người đang cố gắng giành quyền kiểm soát các vùng lãnh thổ từng thuộc về Hãn quốc Ilkhanate. Dưới sự lãnh đạo của Ḥasan Buzurg và sau đó là người kế nhiệm ông, Shaykh Uways, nhà Jalayirid tìm cách mở rộng ảnh hưởng của mình vào Anatolia và duy trì quyền lực đối với các phe phái người Turk và Mông Cổ trong khu vực."
+
+ flavor_ere.3.title: "Vị tiên tri không râu"
+ flavor_ere.3.entry: "$flavor_ere.3.title$"
+ flavor_ere.3.desc: "Một cuộc chiến tranh giành độc lập tàn khốc chống lại những kẻ thống trị cũ của chúng ta, [target_country.GetName], đã kết thúc và cuộc đấu tranh của chúng ta đã được giải quyết bằng một chiến thắng vang dội! Diễu hành trên đường phố, người dân ăn mừng tên tuổi của [target_character.GetName] và ca ngợi sức mạnh và sự kiên cường của người cai trị chúng ta trước hiểm nguy. Sự phát triển như vậy chắc chắn là một dấu hiệu của ân huệ thiêng liêng và chắc chắn sẽ mở đường cho sự trỗi dậy của một Beylik hùng mạnh ở [ShowRegionName('anatolia_region')]."
+ flavor_ere.3.a: "Mong [target_character.GetSheHe] sống lâu!"
+ flavor_ere.3.a.entry: "Mong ông ấy sống lâu!"
+ beardless_prophet: "Nhà tiên tri không râu"
+ flavor_ere.3.historical_info: "Nắm quyền ở Trung Anatolia sau cái chết của Hasan Kuchak, Eretna tự xưng là sultan và cho đúc tiền mang tên mình. Ông mở rộng lãnh thổ đáng kể, kiểm soát các vùng từ Konya đến Erzurum, bao gồm các thành phố như Ankara, Kayseri và Sivas, từng là kinh đô của ông vào những thời điểm khác nhau. Là một nhà cai trị tài ba, Eretna đã lợi dụng sự hỗn loạn chính trị ở Ai Cập và cái chết của các nhà lãnh đạo đối thủ để củng cố và mở rộng lãnh thổ của mình. Trong khi ông giành được sự ủng hộ của các bộ lạc Mông Cổ được gọi là người Tatar Qara và làm nổi bật di sản Mông Cổ của mình thông qua tiền xu, ông đã bổ nhiệm các Mamluk và người Thổ Nhĩ Kỳ địa phương vào các vị trí chủ chốt một cách chiến lược để tránh sự trỗi dậy của người Mông Cổ. Là một người cai trị uyên bác và được kính trọng, Eretna đã duy trì trật tự và ổn định trong suốt triều đại của mình."
+
+ flavor_ere.4.title: "Một vị chỉ huy đầy triển vọng"
+ flavor_ere.4.entry: "$flavor_ere.4.title$"
+ flavor_ere.4.desc: "Trên chiến trường, hành động nhanh chóng và quyết đoán có thể giữ vững ranh giới giữa một thất bại thảm hại và một chiến thắng vẻ vang. Đưa ra những quyết định khó khăn nhất và duy trì lợi thế chiến thuật chỉ là một trong nhiều điểm mạnh. Là một người lính dày dạn kinh nghiệm, anh ta đã tham gia nhiều cuộc đụng độ với tư cách là một người lính bộ binh và gần đây đã thăng tiến trong quân đội của chúng ta."
+ flavor_ere.4.a: "Giao cho anh ta quyền chỉ huy một đơn vị."
+ flavor_ere.4.b: "Chúng ta không có chỗ cho nông dân!"
+ target_character_will_make_fine_general_tt: "[target_character.GetShortNameWithNoTooltip] sẽ có thể đóng vai trò là một vị tướng"
+
+ flavor_ere.5.title: "[target_character2.GetNameWithNoTooltip] Yêu cầu của Vương miện"
+ flavor_ere.5.entry: "Burhan al-Din đòi vương miện"
+ flavor_ere.5.desc: "Trong suốt những năm qua, [target_character2.GetName] đã phục vụ tận tụy dưới ngọn cờ của chúng ta. Tuy nhiên, thời kỳ hỗn loạn gần đây trong lĩnh vực ngoại giao và nội bộ đã gây ra nhiều bất hạnh. Bất hạnh mới nhất và lớn nhất trong số đó không ai khác ngoài [target_character2.GetShortNameWithNoTooltip], người tự cho mình là người kế vị bằng gươm đao chống lại [target_character.GetName].\n\nThông điệp mị dân của ông ta về việc vực dậy nhân dân và khôi phục sức mạnh của chúng ta đã nhận được sự ủng hộ của nhiều người và rắc rối đang rình rập chúng ta ở mọi ngóc ngách..."
+ flavor_ere.5.a: "Kẻ ngu dốt sẽ mang đến tai họa cho nhân dân!"
+ impacted_locations_var_tt: "Khoảng [ROOT.GetVariable('num_rebelling_locations').GetValue] [locations|e] sẽ tham gia vào sự nghiệp của [target_character2.GetNameWithNoTooltip]"
+ burhan_al_din_pretenders: "[GetCharacter('ere_burhan_al_din').GetShortNameWithNoTooltip] Kẻ giả mạo"
+
+ flavor_ere.6.title: "Köşkmedrese"
+ flavor_ere.6.entry: "$flavor_ere.6.title$"
+ flavor_ere.6.desc: "Sự ra đi đáng tiếc của [ere_suli_scope.GetName] đã giáng một đòn khủng khiếp vào tinh thần của người cai trị kính yêu của chúng ta [ruler_scope.GetName] đến mức các nghi lễ tang lễ thông thường dường như không đủ để tôn vinh ký ức của bà.\n\n Một kiến trúc sư nổi tiếng [ShowCultureName('armenian_culture')] tên là [ere_kaluyan_scope.GetName] đã đề xuất xây dựng một [ShowBuildingTypeName('madrasa')] mới ở [ShowLocationName('kayseri')] mang tên [ere_suli_scope.GetShortNameWithNoTooltip] như một cách để bất tử hóa bà mãi mãi."
+ flavor_ere.6.a: "Hãy thuê người đó và xây dựng nó."
+ flavor_ere.6.b: "Chúng ta không đủ khả năng chi trả."
+ 

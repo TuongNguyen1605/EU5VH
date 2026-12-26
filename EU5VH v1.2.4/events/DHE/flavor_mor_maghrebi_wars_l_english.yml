@@ -1,0 +1,37 @@
+﻿l_english: 
+ flavor_mor_maghrebi_wars.1000.title: "Người anh trai đầy tham vọng"
+ flavor_mor_maghrebi_wars.1000.desc: "Sau cái chết của người [old_ruler.GetName] yêu quý, con trai ông [new_ruler.GetName] đã lên ngôi [GetCountry('TUN').GetName] theo nguyện vọng của [old_ruler.GetShortNameWithNoTooltip].\n\n Thay vì tôn trọng công nhận vị trí hợp pháp của người cai trị mới, em trai ông [usurper_scope.GetName] đã tiến hành một cuộc đảo chính và chiếm đoạt quyền lực cho mình. Trước sự kinh hoàng của [ShowEstateTypeName('nobles_estate')] hiện tại, kẻ tiếm quyền đã hành quyết em trai mình, loại bỏ mọi cơ hội khôi phục lại vị trí hợp pháp [ROOT.GetCountry.GetGovernment.GetRulerTitle].\n\n Lựa chọn duy nhất còn lại cho những người trung thành là mời một quốc gia nước ngoài vào đất nước để giúp họ lật đổ kẻ tiếm quyền."
+ flavor_mor_maghrebi_wars.1000.historical_info: "Sau cái chết của Sultan Hafsid, Abu Yahya Abu Bakr, một cuộc khủng hoảng triều đình bắt đầu với lễ đăng quang của kẻ tiếm quyền, Abu Hafs Umar, người đã ra lệnh ám sát tất cả các anh em trai của mình, đảm bảo quyền thừa kế ngai vàng duy nhất của ông ta."
+ flavor_mor_maghrebi_wars.1000.a: "Mời [GetCountry('MOR').GetLongNameWithNoTooltip]."
+ flavor_mor_maghrebi_wars.1000.a.entry: "Mời $MOR$."
+ flavor_mor_maghrebi_wars.1000.b: "Mời [ally_scope.GetNameWithNoTooltip]."
+ flavor_mor_maghrebi_wars.1000.b.entry: "Mời họ."
+ flavor_mor_maghrebi_wars.1000.c: "Hãy tập hợp ủng hộ [usurper_scope.GetNameWithNoTooltip]."
+ flavor_mor_maghrebi_wars.1000.c.entry: "Hãy ủng hộ kẻ tiếm quyền."
+
+ flavor_mor_maghrebi_wars.1001.title: "Sự kế vị [GetCountry('TUN').GetAdjectiveWithNoTooltip]"
+ flavor_mor_maghrebi_wars.1001.p1: "Sau cái chết của [old_ruler.GetName], con trai ông [new_ruler.GetName] đáng lẽ phải lên ngôi vua của [GetCountry('TUN').GetName]. Thay vào đó, em trai ông [usurper_scope.GetName] đã ám sát ông và chiếm đoạt quyền lực cho mình, gây ra nỗi kinh hoàng cho [ShowEstateTypeName('nobles_estate')] hiện tại."
+ flavor_mor_maghrebi_wars.1001.desc: "$flavor_mor_maghrebi_wars.1001.p1$\n\nGiờ đây, những người trung thành còn sống sót đã mời chúng ta vào nước để giúp họ lật đổ kẻ tiếm quyền."
+ flavor_mor_maghrebi_wars.1001.a: "Nỗi đau khổ của họ lại là lợi ích cho chúng ta."
+ flavor_mor_maghrebi_wars.1001.b: "Chúng ta sẽ không gây nguy hiểm cho liên minh của mình."
+
+ flavor_mor_maghrebi_wars.1002.title: "$flavor_mor_maghrebi_wars.1001.title$"
+ flavor_mor_maghrebi_wars.1002.desc: "Để làm vui lòng những người vẫn trung thành với [dead_ruler_scope.GetName], đồng minh cũ của chúng ta [ally_scope.GetName], đã quyết định chấp nhận đề xuất sáp nhập của họ và hiện đang chuẩn bị quân đội để xâm lược chúng ta."
+ flavor_mor_maghrebi_wars.1002.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ flavor_mor_maghrebi_wars.1002.a.entry: "$common_string_curses$"
+
+ flavor_mor_maghrebi_wars.1003.title: "$flavor_mor_maghrebi_wars.1001.title$"
+ flavor_mor_maghrebi_wars.1003.desc: "Trước sự tuyệt vọng của những người vẫn trung thành với [dead_ruler_scope.GetName], đồng minh khôn ngoan của chúng ta [ally_scope.GetName] đã quyết định bác bỏ đề xuất sáp nhập của họ."
+ flavor_mor_maghrebi_wars.1003.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_mor_maghrebi_wars.1003.a.entry: "$common_string_brilliant$"
+
+ flavor_mor_maghrebi_wars.1004.title: "Số phận của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_mor_maghrebi_wars.1004.desc: "$flavor_mor_maghrebi_wars.1001.p1$\n\nNhững người trung thành còn sống sót đã mời chúng ta vào nước để giúp họ lật đổ kẻ tiếm quyền. Sau khi cân nhắc đề xuất này, người cai trị sáng suốt của chúng ta [ruler_scope.GetName] đã nhận thấy rõ ràng rằng định mệnh của chúng ta là thống nhất tất cả các vùng lãnh thổ trong [ShowRegionName('maghreb_region')] và kiểm soát hoạt động buôn bán ở Sahara như thời Almohads."
+ flavor_mor_maghrebi_wars.1004.a: "Chúng ta sẽ tiến đến vinh quang."
+ flavor_mor_maghrebi_wars.1004.b: "Không, chúng tôi sẽ lo việc của mình."
+ flavor_mor_maghrebi_wars.1004.historical_info: "Triều đại Marinid lúc bấy giờ là người bảo đảm cho sự kế vị của triều đại Hafsid, và vì vậy, khi kẻ tiếm quyền Abu Hafs Umar lên ngôi vua Tunis, quân đội Marinid đã xâm lược để lật đổ hắn. Sau khi bắt giữ và xử tử kẻ tiếm quyền, Sultan Abu'l Hasan của triều đại Marinid đã tiến vào kinh đô Tunis một cách thắng lợi và thống nhất vương quốc dưới ngọn cờ của mình."
+
+ flavor_mor_maghrebi_wars.1100.title: "Người cai trị mới của [ShowRegionNameWithNoTooltip('maghreb_region')]"
+ flavor_mor_maghrebi_wars.1100.desc: "Cuối cùng chúng ta đã thống nhất các vùng đất của [ShowRegionName('maghreb_region')] như chúng từng tồn tại dưới triều đại Almohads. Thương mại Sahara cuối cùng đã nằm dưới sự kiểm soát của chúng ta, một thời kỳ thịnh vượng mới đang đến với chúng ta và toàn bộ [religion_scope.GetAdjective] thế giới."
+ flavor_mor_maghrebi_wars.1100.a: "Các đồng nghiệp của chúng tôi gửi lời chúc mừng."
+ flavor_mor_maghrebi_wars.1100.tt: "Tất cả các quốc gia [religion_scope.GetAdjectiveWithNoTooltip] trong [diplomatic_range|e] của chúng ta đều có cái nhìn tốt hơn về chúng ta."

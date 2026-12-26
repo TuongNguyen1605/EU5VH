@@ -1,0 +1,37 @@
+﻿l_english: 
+ flavor_dan_skane_war.1.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
+ flavor_dan_skane_war.1.entry: "Cuộc nổi loạn của Johan Offesson"
+ flavor_dan_skane_war.1.desc: "[target_character.GetName], một trong những thành viên được kính trọng nhất của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng ta, đã bị phát hiện âm mưu chống lại [GetCountry('SWE').GetAdjective] Lãnh địa của [ROOT.GetCountry.GetName]. Lý do bất mãn của ông ta với Lãnh địa của chúng ta không phải là không có cơ sở, vì [target_ruler.GetName] thường xuyên bỏ bê các vấn đề của quốc gia để ưu tiên cho [GetCountry('SWE').GetCulture.GetNameWithNoTooltip] [GetCountry('SWE').GetGovernment.GetEstateName('nobles_estate')]. Với những diễn biến gần đây ở [GetCountry('DAN').GetName], có lẽ sẽ có lợi nếu chúng ta một lần nữa tuyên bố lòng trung thành của mình với quốc gia [GetCountry('DAN').GetAdjectiveWithNoTooltip]."
+ flavor_dan_skane_war.1.a: "Hãy đày hắn đến [GetCountry('DAN').GetNameWithNoTooltip]."
+ flavor_dan_skane_war.1.a.entry: "Hãy đày hắn đến $DAN$."
+ flavor_dan_skane_war.1.b: "Hãy ủng hộ cuộc nổi dậy của anh ta."
+ flavor_dan_skane_war.1.b.tt: "Điều này có thể dẫn đến việc đất nước chúng ta bị sáp nhập bởi [GetCountry('DAN').GetName]"
+
+ flavor_dan_skane_war.2.title: "[target_character.GetNameWithNoTooltip] Cung cấp dịch vụ của mình"
+ flavor_dan_skane_war.2.desc: "[target_character.GetName] đã đến từ [GetCountry('SKE').GetName], nơi ông đã đấu tranh để một lần nữa tuyên bố quyền cai trị chính đáng [ROOT.GetCountry.GetAdjective] đối với [ShowAreaName('skaneland_area')]. Với ông ấy trong triều đình của chúng ta, chúng ta sẽ có thể thúc đẩy liên lạc với các thành viên thân thiện [ShowCultureName('danish')] của [GetCountry('SKE').GetAdjective] [GetCountry('SKE').GetGovernment.GetEstateName('nobles_estate')]."
+ flavor_dan_skane_war.2.a: "Anh ấy rất được chào đón!"
+ flavor_dan_skane_war.2.a.tt: "Khi thời điểm thích hợp đến, chúng ta sẽ có thể trông cậy vào sự hỗ trợ của [GetCountry('SKE').GetAdjectiveWithNoTooltip]"
+ flavor_dan_skane_war.2.b: "Chúng tôi không cần bất kỳ sự giúp đỡ nào."
+
+ flavor_dan_skane_war.3.title: "[GetCountry('SKE').GetNameWithNoTooltip] Trở lại với tổ"
+ flavor_dan_skane_war.3.desc: "[GetCountry('SKE').GetGovernment.GetEstateName('nobles_estate')] của [GetCountry('SKE').GetName] một lần nữa đã sáng suốt và quyết định bầu [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta làm người cai trị hợp pháp của họ. Mặc dù điều này chắc chắn sẽ khiến [GetCountry('SWE').GetLongName] tức giận, nhưng chẳng có lý do gì để từ chối lễ đăng quang cả."
+ flavor_dan_skane_war.3.a: "Một ngày tuyệt vời!"
+ flavor_dan_skane_war.3.b: "Chiếc vương miện đó vô giá trị."
+
+ flavor_dan_skane_war.4.title: "[GetCountry('SKE').GetNameWithNoTooltip] Tham gia [GetCountry('DAN').GetNameWithNoTooltip]"
+ flavor_dan_skane_war.4.desc: "Kẻ phản bội [GetCountry('SKE').GetGovernment.GetEstateName('nobles_estate')] của [GetCountry('SKE').GetName] đã cấu kết với [GetCountry('DAN').GetName] để chấm dứt sự cai trị của chúng ta ở [ShowAreaName('skaneland_area')]. Nếu chúng ta không hành động nhanh chóng, khu vực này sẽ tuột khỏi tầm kiểm soát của chúng ta, có thể là mãi mãi."
+ flavor_dan_skane_war.4.a: "Thật quá đáng!"
+
+ flavor_dan_skane_war.5.title: "Đề nghị mua [GetCountry('SKE').GetNameWithNoTooltip]"
+ flavor_dan_skane_war.5.desc: "Mặc dù cuộc nổi dậy công khai hiếm khi xảy ra ở [GetCountry('SKE').GetName], nhưng xung đột giữa đất nước và [GetCountry('SWE').GetName] vẫn chưa chấm dứt kể từ cuộc nổi dậy của [target_character.GetName].\n\nChúng ta nên đưa ra lời đề nghị mua lại đất từ [GetCountry('SWE').GetNameWithNoTooltip], điều này sẽ tránh đổ máu ở [ShowRegionName('scandinavian_region')] và đảm bảo hòa bình."
+ flavor_dan_skane_war.5.a: "Đưa ra lời đề nghị."
+ flavor_dan_skane_war.5.a.tt: "Chúng tôi sẽ dùng 6 tháng thu nhập của mình để trả cho [GetCountry('SKE').GetNameWithNoTooltip], điều này sẽ biến họ thành chư hầu nếu [GetCountry('SWE').GetNameWithNoTooltip] chấp nhận."
+ flavor_dan_skane_war.5.b: "Điều này không còn mang lại lợi ích gì cho chúng ta nữa."
+
+ flavor_dan_skane_war.6.title: "[GetCountry('DAN').GetNameWithNoTooltip] Đề nghị mua [GetCountry('SKE').GetNameWithNoTooltip]"
+ flavor_dan_skane_war.6.desc: "[GetCountry('DAN').GetName] đã gửi cho chúng tôi một đề xuất mua lại quyền thống trị [GetCountry('SKE').GetName]. Chấp nhận lời đề nghị này sẽ mang lại cho chúng tôi một lượng vàng dồi dào có thể được sử dụng hiệu quả, nhưng đồng thời cũng khiến chúng tôi mất quyền tiếp cận ngay lập tức với [ShowLocationName('oresund')]."
+ flavor_dan_skane_war.6.a: "Chúng tôi chấp nhận!"
+ flavor_dan_skane_war.6.b: "Hãy bác bỏ đề xuất này!"
+ flavor_dan_skane_war.7.title: "[GetCountry('SWE').GetNameWithNoTooltip] Chấp nhận lời đề nghị của chúng tôi"
+ flavor_dan_skane_war.7.desc: "[GetCountry('SWE').GetName] đã chấp nhận đề nghị của chúng tôi về việc mua lại quyền cai quản đối với [GetCountry('SKE').GetName]. Mặc dù một số thủ tục vẫn đang được tiến hành, nhưng hiệp ước đã được phê chuẩn và có hiệu lực."
+ flavor_dan_skane_war.7.a: "$common_string_brilliant$"

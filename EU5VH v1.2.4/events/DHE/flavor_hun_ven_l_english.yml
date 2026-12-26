@@ -1,0 +1,13 @@
+﻿l_english: 
+ flavor_hun_ven.1.title: "Khu định cư [ShowCultureNameWithNoTooltip('dalmatian')|U]"
+ flavor_hun_ven.1.entry: "Hiệp ước Zadar - Sự kiện của Hungary"
+ flavor_hun_ven.1.desc: "Trong nhiều năm, [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đã mơ ước thoát khỏi sự giam cầm của nội địa và giành được một cửa ngõ hướng ra [ShowAreaName('adriatic_sea_area')]. Khi các đặc vụ của chúng ta mang đến tin tức về sự suy yếu của [GetCountry('VEN').GetAdjective], một số người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng đây chính là cơ hội mà chúng ta đã chờ đợi. Thay vì lao thẳng vào chiến tranh, người ta đề xuất rằng chúng ta nên gây áp lực lên [GetCountry('VEN').GetNameWithNoTooltip] để họ nhượng bộ bằng con đường ngoại giao."
+ flavor_hun_ven.1.a: "Đàm phán là một sự lãng phí thời gian."
+ flavor_hun_ven.1.b: "Hãy thử gây áp lực ngoại giao."
+ flavor_hun_ven.1.historical_info: "Dưới triều đại của Louis I, Hungary tìm cách mở rộng đường tiếp cận biển Adriatic và làm suy yếu sự thống trị của Venice dọc theo bờ biển Dalmatia. Louis đã phát động cuộc tấn công vào Venice năm 1356 và nhanh chóng chiếm được nhiều thị trấn quan trọng ở Dalmatia. Đến năm 1358, Venice đã phải chịu một loạt thất bại lớn và bị căng thẳng bởi các vấn đề nội bộ, vì vậy Cộng hòa Lagos đã đồng ý đàm phán. Theo Hiệp ước Zadar đạt được, Venice từ bỏ quyền kiểm soát Dalmatia, điều này tạo điều kiện cho sự ra đời của Cộng hòa Ragusa như một quốc gia bán độc lập thuộc Hungary."
+ 
+ flavor_hun_ven.2.title: "Khu định cư [ShowCultureNameWithNoTooltip('dalmatian')|U]"
+ flavor_hun_ven.2.desc: "Nỗi đau khổ nội tâm của [ROOT.GetCountry.GetFlavorRank] không hề bị bỏ qua. [GetCountry('HUN').GetName] đã đề xuất một cuộc họp của các phái đoàn để đàm phán về việc nhượng lại [ShowCultureName('dalmatian')|U] tài sản của chúng ta cho [GetCountry('HUN').GetNameWithNoTooltip]. [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang chia rẽ về vấn đề này. Nhiều người lên án đề xuất này như một đòn giáng nhục nhã vào danh dự và sức mạnh của chúng ta. Những người khác kêu gọi thận trọng, lập luận rằng việc từ chối các điều khoản của họ có thể gây ra một cuộc chiến mà chúng ta có thể mất nhiều hơn chỉ là Dalmatia."
+ flavor_hun_ven.2.a: "Đề xuất này ngu ngốc như [GetCountry('HUN').GetGovernment.GetRulerTitle] của họ!"
+ flavor_hun_ven.2.a.entry: "Đề xuất này ngu ngốc chẳng khác gì chính nhà lãnh đạo của họ!"
+ flavor_hun_ven.2.b: "Chúng ta chẳng còn lựa chọn nào khác ngoài chấp nhận."

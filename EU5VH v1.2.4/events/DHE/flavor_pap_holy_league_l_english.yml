@@ -1,0 +1,48 @@
+﻿l_english: 
+ flavor_pap_holy_league.1.title: "Liên minh Thánh"
+ flavor_pap_holy_league.1.entry: "$flavor_pap_holy_league.1.title$"
+ flavor_pap_holy_league.1.desc: "Sự sụp đổ của [ShowLocationName('constantinople')] và sự bành trướng sau đó của [GetCountry('TUR').GetAdjective] vào [ShowRegionName('balkan_region')] đã giáng một đòn tàn khốc vào Cơ Đốc giáo. Kết quả là, nhiều người đã kêu gọi chúng ta hành động để trả đũa. Là người lãnh đạo của [GetUniqueInternationalOrganization('catholic_church').GetName], nhiệm vụ thiêng liêng của chúng ta là tập hợp các cường quốc hàng hải của [ShowRegionName('italy_region')] và Địa Trung Hải về phía mình và phát động một cuộc thập tự chinh để trục xuất những kẻ ngoại đạo khỏi [ShowContinentName('europe')] mãi mãi."
+ flavor_pap_holy_league.1.a: "Hãy phát động cuộc thập tự chinh!"
+ flavor_pap_holy_league.1.a.tt: "[THIS.GetCountry.GetName] sẽ được mời đến [crusade|e]."
+ flavor_pap_holy_league.1.b: "Chúng ta không thể đối mặt với họ..."
+ flavor_pap_holy_league.1.historical_info: "Các Liên minh Thần thánh là những liên minh giữa các quốc gia Kitô giáo, chủ yếu do Giáo hoàng tổ chức, nhằm chống lại sự bành trướng của Đế quốc Ottoman, vốn đặt ra mối đe dọa đáng kể đối với các vương quốc Kitô giáo và Giáo hội Công giáo. Các liên minh này đóng vai trò quan trọng trong việc làm chậm bước tiến của Ottoman và bảo vệ châu Âu khỏi các cuộc xâm lược tiếp theo của Thổ Nhĩ Kỳ."
+ 
+ flavor_pap_holy_league.2.title: "Lời kêu gọi Thập tự chinh"
+ flavor_pap_holy_league.2.desc: "Một thông điệp từ [GetCountry('PAP').GetGovernment.GetRulerTitle] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. [pope_ruler.GetHeSheFormal|U] đã quyết định thành lập Liên minh Thần thánh của các cường quốc Địa Trung Hải nhằm đánh bại mối đe dọa [GetCountry('TUR').GetAdjective], ngăn chặn sự bành trướng của chúng ở Bán đảo [ShowRegionName('balkan_region')] và bảo vệ [ShowRegionName('italy_region')]."
+ flavor_pap_holy_league.2.a: "Gia nhập Liên minh Thánh là bổn phận của chúng ta."
+ flavor_pap_holy_league.2.b: "Việc này không liên quan đến chúng tôi."
+ 
+ flavor_pap_holy_league.3.title: "[target_country.GetNameWithNoTooltip] Gia nhập Liên minh Thánh"
+ flavor_pap_holy_league.3.desc: "Chúng tôi đã nhận được tin tuyệt vời! [target_ruler.GetName] của [target_country.GetName] đã chấp nhận lời mời của chúng tôi để gia nhập Liên minh Thánh, và do đó quân đội [target_country.GetAdjectiveWithNoTooltip] sẽ hành quân cùng chúng tôi chống lại [GetCountry('TUR').GetName]."
+ flavor_pap_holy_league.3.a: "Deus Vult!"
+ 
+ flavor_pap_holy_league.4.title: "[target_country.GetNameWithNoTooltip] Từ chối gia nhập Liên minh Thánh"
+ flavor_pap_holy_league.4.desc: "Tên hèn nhát [target_ruler.GetName] của [target_country.GetName] đã từ chối lời mời tham gia Liên minh Thánh chiến của chúng ta, và vì vậy chúng ta không còn sự hỗ trợ của quân đội [target_country.GetAdjectiveWithNoTooltip] trong cuộc chiến chống lại [GetCountry('TUR').GetName]."
+ flavor_pap_holy_league.4.a: "Rồi một ngày, họ sẽ phải trả lời trước Chúa!"
+ 
+ flavor_pap_holy_league.5.title: "Chiến thắng của Liên minh Thánh"
+ flavor_pap_holy_league.5.desc: "Quân đội của Liên minh Thánh đã thành công trong cuộc thập tự chinh chống lại [GetCountry('TUR').GetName] và đã giành được một chiến thắng quyết định. Hy vọng rằng chiến thắng này chỉ là bước đầu tiên trong nỗ lực của chúng ta nhằm giải phóng [ShowRegionName('balkan_region')] khỏi ảnh hưởng của ngoại đạo và khôi phục sự cai trị của Thánh Giá đối với khu vực này."
+ flavor_pap_holy_league.5.a: "Chúa luôn ở bên cạnh chúng ta!"
+ flavor_pap_holy_league.5.historical_info: "Liên minh Thần thánh đã giành được nhiều chiến thắng trong các cuộc xung đột chống lại Đế quốc Ottoman. Ví dụ, Trận Lepanto hay Cuộc vây hãm Vienna đã chứng kiến quân Ottoman bị đánh bại, dẫn đến việc họ phải rút lui khỏi nhiều vùng rộng lớn ở châu Âu và làm suy yếu đáng kể sức mạnh của họ, cả trên bộ và trên biển."
+ 
+ flavor_pap_holy_league.6.title: "Thất bại của Liên minh Thánh"
+ flavor_pap_holy_league.6.desc: "Với việc ký kết một hiệp ước hòa bình nhục nhã, những nỗ lực của Liên minh Thánh nhằm phá vỡ sự cai trị của [GetCountry('TUR').GetAdjective] đối với [ShowRegionName('balkan_region')] đã thất bại. Đòn giáng mạnh này có thể sẽ cho phép họ củng cố quyền thống trị đối với [ShowRegionNameWithNoTooltip('balkan_region')] và gây chấn động khắp [ShowContinentName('europe')]. Những chiến binh thập tự chinh từng tự tin giờ đang rút lui, và [GetCountry('TUR').GetNameWithNoTooltip] hiện đang sẵn sàng mở rộng đế chế của họ hơn nữa."
+ flavor_pap_holy_league.6.a: "Một đòn giáng mạnh..."
+ flavor_pap_holy_league.6.historical_info: "Đế quốc Ottoman đã giành được nhiều chiến thắng trong các cuộc xung đột liên quan đến Liên minh Thần thánh. Ví dụ, trong trận Nicopolis, Varna, hoặc các cuộc chiến của Suleiman chống lại Liên minh, Ottoman đều giành chiến thắng, cho phép họ mở rộng lãnh thổ hơn nữa ở châu Âu và củng cố quyền lực thống trị ở phía đông Địa Trung Hải."
+ 
+ flavor_pap_holy_league.7.title: "Trận chiến Lepanto"
+ flavor_pap_holy_league.7.desc: "Trong một cuộc đụng độ trọng đại và mang tính lịch sử, hải quân [ROOT.GetCountry.GetAdjective] đã giành được chiến thắng quyết định trước hạm đội [GetCountry('TUR').GetAdjective] tại Trận Lepanto. Chiến thắng chưa từng có này trong chiến tranh hải quân, một trong những chiến thắng vĩ đại nhất kể từ thời cổ đại, đã giáng một đòn mạnh vào sức mạnh hải quân [GetCountry('TUR').GetAdjectiveWithNoTooltip] và có tiềm năng xoay chuyển cục diện có lợi cho Cơ Đốc giáo. Lòng dũng cảm và kỹ năng của các thủy thủ và chỉ huy của chúng ta không chỉ đảm bảo một chiến thắng chiến lược quan trọng mà còn nâng cao tinh thần của tất cả các quốc gia [ShowReligionGroupAdjective('christian')]."
+ flavor_pap_holy_league.7.a: "Sức mạnh hải quân của chúng ta là vô song!"
+ flavor_pap_holy_league.7.historical_info: "Trận Lepanto, diễn ra vào ngày 7 tháng 10 năm 1571, là một trận hải chiến quan trọng giữa Liên minh Thánh chiến, một liên minh các quốc gia Kitô giáo bao gồm Venice, Tây Ban Nha và Giáo hoàng, cùng nhau chống lại sức mạnh hải quân của Đế quốc Ottoman. Chiến thắng của Liên minh Thánh chiến đánh dấu một bước ngoặt trong cuộc đấu tranh giành quyền kiểm soát Địa Trung Hải, hạn chế đáng kể sự bành trướng của Ottoman và khẳng định ưu thế hải quân của Kitô giáo trong khu vực."
+ 
+ flavor_pap_holy_league.8.title: "Cuộc Thập tự chinh của Liên minh Thánh"
+ flavor_pap_holy_league.8.desc: "Trong nỗ lực ngăn chặn cuộc tấn công của [ROOT.GetCountry.GetAdjective] vào [ShowRegionName('balkan_region')], những kẻ ngoại đạo đã thành lập một liên minh do [GetCountry('PAP').GetName] lãnh đạo. Chúng đã kêu gọi các quốc gia khác tham gia vào cuộc chiến của mình, và với tuyên bố chiến tranh, các đội quân thập tự chinh khổng lồ đang được tập hợp. Cái gọi là Liên minh Thánh sẽ sớm vượt qua biên giới của chúng ta và tiến quân vào [ShowLocationName('constantinople')]."
+ flavor_pap_holy_league.8.a: "Hãy để họ đến..."
+ 
+ flavor_pap_holy_league.9.title: "Thất bại của Liên minh Thánh"
+ flavor_pap_holy_league.9.desc: "Những lá cờ thập tự giá đã bị xé toạc, và quân đội của Liên minh Thánh chiến đã bị đánh bại. Bất chấp mọi khó khăn, chúng ta đã đứng vững trước một trong những liên minh hùng mạnh nhất từng được tập hợp chống lại chúng ta. Giấc mơ của [GetCountry('PAP').GetGovernment.GetRulerTitle] về việc giành lại [ShowRegionName('balkan_region')] cho Cơ Đốc giáo đã tan vỡ, và những vị vua [ShowReligionGroupAdjective('christian')] dám thách thức sức mạnh của chúng ta giờ đang liếm vết thương, rút lui về đất nước của họ trong nhục nhã."
+ flavor_pap_holy_league.9.a: "Chiến thắng của chúng ta sẽ được ghi danh vào sử sách!"
+ 
+ flavor_pap_holy_league.10.title: "Chiến thắng của Liên minh Thánh"
+ flavor_pap_holy_league.10.desc: "Quân đội của Liên minh Thánh đã chiến thắng, và lực lượng kiêu hãnh của chúng ta đã bị đánh bại trên chiến trường. Các vị vua [ShowReligionGroupAdjective('christian')], được thống nhất bởi lời kêu gọi thập tự chinh của [GetCountry('PAP').GetGovernment.GetRulerTitle], đã giáng một đòn mạnh vào [ROOT.GetCountry.GetFlavorRank] của chúng ta. Khắp [ShowContinentName('europe')], chuông nhà thờ vang lên ăn mừng chiến thắng của Liên minh Thánh, trong khi ở đất nước chúng ta, tình trạng bất ổn đang diễn ra. Nỗi nhục nhã của thất bại đè nặng lên người dân. Kẻ thù của chúng ta ngày càng táo bạo, và các vị vua [ShowReligionGroupAdjectiveWithNoTooltip('christian')] có thể tìm kiếm thêm lợi ích trong khi chúng ta đang suy yếu."
+ flavor_pap_holy_league.10.a: "Một đòn giáng mạnh..."

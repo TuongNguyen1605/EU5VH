@@ -1,0 +1,19 @@
+﻿l_english: 
+ flavor_pal.1.title: "Một sự lựa chọn tốt"
+ flavor_pal.1.entry: "$flavor_pal.1.title$"
+ flavor_pal.1.desc: "Sự ủng hộ của chúng tôi đối với [GetCountry('PAP').GetGovernment.GetRulerTitle] thực sự ở [ShowSituationName('western_schism')] đã giúp chúng tôi nhận được thiện cảm của [ShowLocationName('rome')], điều này đã khiến [pope_ruler.GetName] vinh hiển ban cho chúng tôi một sắc lệnh giáo hoàng mới cho phép xây dựng một [ShowBuildingTypeName('university')] mới ở [ShowLocationName('heidelberg')] theo mô hình của trường đại học [ShowLocationName('paris')]."
+ flavor_pal.1.a: "Bắt đầu thi công."
+ flavor_pal.1.b: "Chúng tôi không đủ khả năng chi trả khoản phí đó."
+
+ flavor_pal.2.title: "Cuộc đàn áp [target_character.GetNameWithNoTooltip]"
+ flavor_pal.2.entry: "Cuộc đàn áp Johannes Reuchlin"
+ flavor_pal.2.desc: "[target_character.GetName], trong khi là một học giả và nhà nhân văn được kính trọng, cũng có tài năng trong việc xung đột với các nhà thần học [ShowReligionAdjective('catholic')] khác. Gần đây, ông đã phải rời bỏ công ty cũ do mâu thuẫn cá nhân với các cố vấn khác.\n\nMay mắn thay cho chúng ta, ông ấy rất quan tâm đến việc phục vụ chúng ta và đã bắt đầu hành trình của mình vào [ROOT.GetCountry.GetCapital.GetName]. Nhờ bản chất nhân văn của mình, ông ấy có thể mang lại lợi ích rất lớn cho danh tiếng của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng ta."
+ flavor_pal.2.a: "Anh ấy sẽ có một nơi ở mới."
+ flavor_pal.2.b: "Anh ta nên quay người và đi chỗ khác."
+
+ flavor_pal.3.title: "Di dời $game_concept_capital$"
+ flavor_pal.3.entry: "$flavor_pal.3.title$"
+ flavor_pal.3.desc: "Do căng thẳng tôn giáo đang diễn ra ở [ShowLocationName('heidelberg')], [target_ruler.GetName] xem xét việc di dời $game_concept_capital$ đến $mannheim$ gần đó. Động thái này có thể mang lại một khởi đầu mới và giảm xung đột nhưng có thể gây bất ổn cho người dân và làm quá tải nguồn lực."
+ flavor_pal.3.a: "Di chuyển vốn đến $mannheim$."
+ flavor_pal.3.b: "Giữ nguyên [ShowLocationNameWithNoTooltip('heidelberg')] là $game_concept_capital$."
+ flavor_pal.3.historical_info: "Năm 1720, Tuyển hầu tước Charles III Philip phải đối mặt với những xung đột tôn giáo nghiêm trọng ở Heidelberg, xuất phát từ căng thẳng giữa chính quyền Công giáo của ông và đa số người Tin lành trong thành phố. Nhằm xoa dịu những vấn đề này và thiết lập một trung tâm quyền lực hài hòa hơn, ông quyết định dời thủ đô đến Mannheim. Việc xây dựng Cung điện Mannheim bắt đầu cùng năm đó trên nền của pháo đài Friedrichsburg cũ, tượng trưng cho sự khởi đầu của một kỷ nguyên mới cho Tuyển hầu tước. Bước đi chiến lược này không chỉ nhằm mục đích xoa dịu xung đột tôn giáo mà còn định vị Mannheim như một trung tâm đang phát triển mạnh mẽ về chính trị và văn hóa trong khu vực."

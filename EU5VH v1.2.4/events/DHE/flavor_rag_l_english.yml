@@ -1,0 +1,13 @@
+﻿l_english: 
+ flavor_rag.1000.title: "Kẻ thù ở cổng thành"
+ flavor_rag.1000.entry: "$flavor_rag.1000.title$"
+ flavor_rag.1000.desc: "Tin dữ đã đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle]: của chúng ta. Đội quân [GetCountry('TUR').GetAdjective] hùng mạnh cuối cùng đã đến biên giới của chúng ta. Rõ ràng là [ROOT.GetCountry.GetFlavorRank] của chúng ta không bao giờ có hy vọng chống lại họ bằng vũ lực, và vì vậy một số quý tộc của chúng ta đã đưa ra một đề xuất táo bạo. Họ lập luận rằng lợi ích của [GetCountry('TUR').GetNameWithNoTooltip] và [ROOT.GetCountry.GetName] về cơ bản không xung đột, và việc công nhận quyền tối cao của họ và cống nạp hàng năm để đổi lấy sự bảo vệ và tự do có thể là cách để chúng ta tồn tại."
+ flavor_rag.1000.a: "Cử một phái viên đến đàm phán với [GetCountry('TUR').GetGovernment.GetRulerTitle]."
+ flavor_rag.1000.a.entry: "Hãy cử một phái viên đến đàm phán với ông ta."
+ flavor_rag.1000.b: "Chúng ta sẽ bảo vệ nền độc lập của mình bằng mọi giá!"
+ flavor_rag.1000.historical_info: "Năm 1458, Cộng hòa Ragusa chính thức thiết lập quan hệ chư hầu với Đế quốc Ottoman. Mặc dù thỏa thuận buộc Ragusa phải cống nạp hàng năm khoảng 12.500 đồng ducat vàng, nhưng nước này vẫn giữ được quyền tự trị đáng kể, duy trì hạm đội thương thuyền và tiến hành ngoại giao. Mối quan hệ cùng có lợi này kéo dài hàng thế kỷ, với Ragusa vẫn là chư hầu của Ottoman cho đến khi nền Cộng hòa bị bãi bỏ vào năm 1808 trong Chiến tranh Napoléon."
+ 
+ flavor_rag.1001.title: "Một lời đề nghị từ [GetCountry('RAG').GetNameWithNoTooltip]"
+ flavor_rag.1001.desc: "Một sứ giả từ [GetCountry('RAG').GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] với một đề xuất khiêm tốn để trình lên [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Sứ giả [GetCountry('RAG').GetAdjectiveWithNoTooltip] thừa nhận rằng [GetCountry('RAG').GetFlavorRank] của họ không thể hy vọng chống lại sức mạnh của chúng ta, và thay vào đó tìm kiếm một thỏa thuận thực dụng. Họ đề nghị công nhận quyền tối cao của chúng ta và cống nạp hàng năm để đổi lấy sự bảo vệ và tự do giao thương. Trong khi một số người tin rằng đây là một thỏa thuận công bằng có lợi cho phạm vi ảnh hưởng của chúng ta, những người khác lại lập luận rằng một quốc gia yếu như vậy nên bị chinh phục hoàn toàn."
+ flavor_rag.1001.a: "Hãy chấp nhận sự tôn kính của họ."
+ flavor_rag.1001.b: "Sao phải mặc cả khi ta có thể chinh phục?"

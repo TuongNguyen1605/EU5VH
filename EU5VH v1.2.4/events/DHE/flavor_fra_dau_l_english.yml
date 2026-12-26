@@ -1,0 +1,21 @@
+﻿l_english: 
+ flavor_fra_dau.100.title: "Điều lệ Delphinal"
+ flavor_fra_dau.100.entry: "$flavor_fra_dau.100.title$"
+ flavor_fra_dau.100.desc: "Mặc dù [target_country.GetLongName] đã giữ được nền độc lập qua nhiều thế kỷ, nhưng nó cũng vẫn là khu vực thu hút sự quan tâm lớn của [ROOT.GetCountry.GetLongName] do vị trí gần với [GetInternationalOrganizationType('hre').GetName] và [ShowRegionName('italy_region')]. Tuy nhiên, người cai trị hiện tại, [scope_rule_dau.GetName], đã liên hệ với [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle] và đưa ra một lời đề nghị. Kể từ khi thừa kế [target_country.GetNameWithNoTooltip] sau cái chết của anh trai [scope_rule_dau.GetHerHis] vào năm 1333, [scope_rule_dau.GetShortNameWithNoTooltip] đã phải đối mặt với những khó khăn tài chính, ngày càng trở nên tồi tệ hơn theo thời gian. \n\n Ban đầu dự định bán [scope_rule_dau.GetHerHis] đất đai và tước hiệu cho [GetCountry('PAP').GetLongName], [scope_rule_dau.GetShortNameWithNoTooltip] thay vào đó đã đề nghị bán cho [ROOT.GetCountry.GetNameWithNoTooltip] nếu các yêu cầu của [scope_rule_dau.GetHerHis] được đáp ứng. Đổi lại vùng đất của [target_country.GetNameWithNoTooltip], lãnh thổ của nó phải được miễn thuế và một số sắc lệnh nhất định của nhà nước. Hơn nữa, danh hiệu của $country_flavor_france_dauphin$ phải được coi là một danh hiệu riêng biệt, độc nhất trong số các danh hiệu do những người cai trị của [ROOT.GetCountry.GetNameWithNoTooltip] nắm giữ."
+ flavor_fra_dau.100.a: "Chúng tôi sẽ chấp nhận lời đề nghị [scope_rule_dau.GetHerHis] và đặt $country_flavor_france_dauphin$ một tiêu đề [ROOT.GetCountry.GetGovernment.GetAdjective] riêng biệt."
+ flavor_fra_dau.100.a.entry: "Chúng ta sẽ chấp nhận lời đề nghị của ông ấy và biến $country_flavor_france_dauphin$ thành một tước hiệu hoàng gia riêng biệt."
+ flavor_fra_dau.100.b: "Chấp nhận đề nghị [scope_rule_dau.GetHerHis], nhưng hãy hợp nhất nó với các tiêu đề [ROOT.GetCountry.GetGovernment.GetAdjective] khác."
+ flavor_fra_dau.100.b.entry: "Hãy chấp nhận lời đề nghị của ông ta, nhưng hãy sáp nhập nó với các tước hiệu hoàng gia khác."
+ flavor_fra_dau.100.c: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] sẽ không cứu [scope_rule_dau.GetHimHer] trong bất kỳ trường hợp nào."
+ flavor_fra_dau.100.c.entry: "$crown_estate$ sẽ không bảo lãnh cho anh ta trong bất kỳ hoàn cảnh nào."
+
+
+ flavor_fra_dau.101.title: "Điều lệ Delphinal"
+ flavor_fra_dau.101.entry: "$flavor_fra_dau.101.title$"
+ flavor_fra_dau.101.desc: "Trong khi [GetCountry('DAU').GetName] đã giữ được nền độc lập dưới sự cai trị của [scope_rule_dau.GetName], việc [scope_rule_dau.GetHerHis] thừa kế khoản nợ gia tộc [scope_rule_dau.GetDynasty.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetRulerTitle] cân nhắc việc bán [ROOT.GetCountry.GetFlavorRank]. Mặc dù [scope_rule_dau.GetShortNameWithNoTooltip] hy vọng sẽ đạt được thỏa thuận với [GetCountry('PAP').GetName], nhưng các cuộc đàm phán đã đổ vỡ vì họ không còn bày tỏ sự quan tâm nữa. \n\nCác thành viên của [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất rằng chúng ta nên nỗ lực đạt được thỏa thuận với [target_country.GetLongName] để giải thoát [scope_rule_dau.GetShortNameWithNoTooltip] khỏi khoản nợ [scope_rule_dau.GetHerHis]. Mặc dù [scope_rule_dau.GetShortNameWithNoTooltip] sẽ từ bỏ [scope_rule_dau.GetHerHis] tước hiệu và quyền cai trị, nhưng bất kỳ thỏa thuận nào với [target_country.GetNameWithNoTooltip] cũng sẽ được soạn thảo theo cách mà [ROOT.GetCountry.GetNameWithNoTooltip] vẫn giữ được quyền tự trị."
+ flavor_fra_dau.101.a: "Đề nghị thỏa thuận với [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetCourtTitle]."
+ flavor_fra_dau.101.a.entry: "Đưa thỏa thuận đó ra tòa án của họ."
+ flavor_fra_dau.101.b: "Chúng ta sẽ không bao giờ bán rẻ nền độc lập của mình!"
+ # Tooltips
+ dau_sale_of_viennois_tt: "Nếu [target_country.GetName] chấp nhận, chúng ta sẽ trở thành đối tác nhỏ hơn trong một liên minh cá nhân và chúng ta sẽ nhận được #G +1000#! [gold|e]"
+ heirs_will_inherit_dauphin_title: "Danh hiệu $country_flavor_france_dauphin$ sẽ được trao cho người thừa kế của [ROOT.GetCountry.GetName]"

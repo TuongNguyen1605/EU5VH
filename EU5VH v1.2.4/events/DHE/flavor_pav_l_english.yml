@@ -1,0 +1,13 @@
+﻿l_english: 
+ flavor_pav.1.title: "Trục xuất [expelled_ruler.GetDynasty.GetNameWithNoTooltip]"
+ flavor_pav.1.entry: "Trục xuất người cai trị bị phế truất"
+ flavor_pav.1.desc: "Thành phố [ROOT.GetCountry.GetCapital.GetName] đang chìm trong biển lửa khi một cuộc nổi dậy khác chống lại [expelled_ruler.GetDynasty.GetName] nổ ra. Lần này, cuộc nổi dậy do vị giáo sĩ lôi cuốn [pav_iacopo_bussolari_scope.GetName] lãnh đạo, người đã đoàn kết thành phố chống lại [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Nếu không có biện pháp gì được thực hiện, [expelled_ruler.GetName] sẽ phải bỏ chạy, có thể rơi vào vòng xoáy xấu xa của [ShowDynastyName('visconti_dynasty')]."
+ flavor_pav.1.historical_info: "Năm 1356, dòng họ Beccaria bị đánh đuổi khỏi Pavia bởi một cuộc nổi dậy của dân chúng do tu sĩ Iacopo Bussolari lãnh đạo. Sau đó, ông đã giúp cứu thành phố khỏi bị bao vây bởi nhà Visconti. Những người bị trục xuất đã liên minh với nhau và thành phố rơi vào tay Milan năm 1359, sau đó dòng họ Beccaria được khôi phục một số đặc quyền nhưng thành phố vẫn nằm dưới sự kiểm soát của người Milan."
+ flavor_pav.1.a: "Hãy làm theo những lời rao giảng của ông ấy!"
+ flavor_pav.1.b: "Chúng ta phải chống lại tình trạng bất ổn này."
+
+ flavor_pav.2.title: "$flavor_pav.1.title$"
+ flavor_pav.2.desc: "Chúng tôi nhận được tin về một cuộc nổi dậy của người dân ở [target_country.GetName] do [pav_iacopo_bussolari_scope.GetName] lãnh đạo đầy sức hút. Dưới vỏ bọc [pav_iacopo_bussolari_scope.GetHisHer], người dân [target_country.GetCapital.GetNameWithNoTooltip] đã thành công trong việc đánh đuổi triều đại [expelled_ruler.GetDynasty.GetName] khỏi quyền cai trị thành phố của họ, bao gồm cả [expelled_ruler.GetName], người đã quay sang phe chúng ta để cầu cứu. Mặc dù trước đây chúng ta từng có mâu thuẫn với [expelled_ruler.GetDynasty.GetNameWithNoTooltip], nhưng chúng ta có thể tận dụng cơ hội này để cuối cùng giành lại thành phố này một cách vĩnh viễn."
+ flavor_pav.2.historical_info: "$flavor_pav.1.historical_info$"
+ flavor_pav.2.a: "Hãy tận dụng sự hỗn loạn."
+ flavor_pav.2.b: "Đó không phải việc của chúng tôi."

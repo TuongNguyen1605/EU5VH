@@ -1,0 +1,19 @@
+﻿l_english: 
+ flavor_liv.1.title: "[target_government_reform.GetNameWithNoTooltip]"
+ flavor_liv.1.entry: "$livonian_confederation$"
+ flavor_liv.1.desc: "Quyền lực của [ROOT.GetCountry.GetGovernment.GetRulerTitle] đang liên tục suy yếu và ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lệ thuộc mạnh hơn bao giờ hết. Trong trường hợp như vậy, một đề xuất trước đây không được chấp nhận nay đã trở thành một giải pháp khả thi cho cuộc khủng hoảng này. [target_government_reform.GetName], như tên gọi của nó, sẽ thống nhất [ROOT.GetCountry.GetName] và thần dân của nó thành một liên minh, trao nhiều quyền lực cho các giám mục có đất đai và các nhân vật chư hầu khác, những người sẽ có nhiều quyền lực hơn trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_liv.1.historical_info: "Sau trận chiến Ukmergė năm 1435, giới lãnh đạo của Dòng Livonia bị suy yếu nghiêm trọng do tổn thất nặng nề trong trận đánh. Ngay sau đó, một thỏa thuận được ký kết vào ngày 4 tháng 12 cùng năm, thành lập Liên minh Livonia và ban nhiều đặc quyền cho các giám mục và các chư hầu khác."
+ flavor_liv.1.a: "Hãy nhượng bộ trước áp lực."
+ flavor_liv.1.b: "Tại sao họ không tìm một người khác [ROOT.GetCountry.GetFlavorRank] để cai trị?"
+ flavor_liv.1.b.entry: "Tại sao họ không tìm một vương quốc khác để cai trị?"
+
+ flavor_liv.2.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_liv.2.entry: "Balthasar Russow, người ghi chép biên niên sử Livonia"
+ flavor_liv.2.desc: "Chúng tôi được biết về một giáo sĩ tên là [target_character.GetName], một [target_character.GetWomanMan] lỗi lạc với nhiều phẩm chất. Sinh ra ở [target_character.GetBirthLocation.GetName], ông là một [target_character.GetArtistType.GetName] có nguồn gốc [target_character.GetCulture.GetName], người mà bên cạnh việc thuyết giảng hàng ngày, rất có khả năng viết một [ShowWorkOfArtTypeName('chronicle')] về lịch sử của khu vực [ShowAreaName('baltic_area')]."
+ flavor_liv.2.a: "Ủy ban [ShowWorkOfArtTypeNameWithNoTooltip('chronicle')]."
+ flavor_liv.2.b: "Chúng tôi không cần đến dịch vụ của anh ta."
+
+ flavor_liv.3.title: "$chronica_provinz_lyfflandt$ đã hoàn thành"
+ flavor_liv.3.desc: "[ShowWorkOfArtTypeName('chronicle')] của [target_character.GetName] cuối cùng đã được xuất bản. [target_work_of_art.GetName], như tên gọi của nó, bao gồm lịch sử của [ShowAreaName('baltic_area')] từ sự trỗi dậy của [GetCountry('LIV').GetLongName] đến tình trạng hiện tại dưới ảnh hưởng giám sát của [ROOT.GetCountry.GetName]. Tuy nhiên, tác phẩm này hoàn toàn không khách quan về mặt [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cai trị, phủ bóng đen lên tính hợp pháp và thiện chí của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng ta, những người đang nắm giữ các vùng lãnh thổ đó."
+ flavor_liv.3.a: "Những lời phê bình như vậy là có thể chấp nhận được."
+ flavor_liv.3.b: "Hãy trục xuất hắn và những việc làm của hắn!"

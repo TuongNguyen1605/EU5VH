@@ -1,0 +1,13 @@
+﻿l_english: 
+ flavor_ned_plc.1.title: "[target_country.GetAdjectiveWithNoTooltip] Các thương nhân ở [target_location.GetNameWithNoTooltip]"
+ flavor_ned_plc.1.entry: "Các thương nhân Hà Lan ở Gdansk"
+ flavor_ned_plc.1.desc: "Lợi ích của [receiving_country.GetLongName] và [target_country.GetLongName] trùng khớp theo nhiều cách khác nhau. Hàng năm, nhiều [target_country.GetGovernment.GetEstateName('burghers_estate')] của họ đến các cảng của [target_market.GetName] và đặc biệt là [target_good.GetName] Entrepôt của [target_location.GetName]. Mặt khác, [receiving_country.GetGovernment.GetEstateName('nobles_estate')] của [receiving_country.GetNameWithNoTooltip] rõ ràng được hưởng lợi từ mối quan hệ đối tác này, có thể trao đổi lượng [target_good.GetNameWithNoTooltip] dư thừa của họ lấy những mặt hàng xa xỉ do các thương nhân mang đến."
+ flavor_ned_plc.1.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_ned_plc.1.a.entry: "$common_string_brilliant$"
+ plc_dutch_ships: "Thương mại Hà Lan"
+
+ flavor_ned_plc.2.title: "$flavor_ned_plc.1.title$"
+ flavor_ned_plc.2.desc: "$flavor_ned_plc.1.desc$"
+ flavor_ned_plc.2.a: "Hãy rót thêm vốn vào các giao dịch khối lượng lớn."
+ flavor_ned_plc.2.b: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_ned_plc.2.b.entry: "$common_string_brilliant$"

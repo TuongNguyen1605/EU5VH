@@ -1,0 +1,41 @@
+﻿l_english: 
+
+flavor_pue.101.title: "Những con đường Chaco"
+ flavor_pue.101.entry: "$flavor_pue.101.title$"
+flavor_pue.101.desc: "Mặc dù mục đích sử dụng chính của tổ tiên chúng ta đã qua từ lâu, những con đường Chaco xuyên suốt [ShowLocationNameWithNoTooltip('aaku')] và [ShowLocationNameWithNoTooltip('shiewhibak')] vẫn phục vụ người dân chúng ta như một cột mốc quan trọng để vận chuyển lương thực và hàng hóa khác. Tuy nhiên, qua nhiều thế kỷ, một số đoạn đường này đã bị hư hỏng, dẫn đến những con đường quan trọng dần biến mất.\n\n Nhằm khôi phục lại một số đoạn đường này, [our_ruler.GetName] đã kêu gọi sự giúp đỡ trên khắp [ROOT.GetCountry.GetCapital.GetName], tìm kiếm các tình nguyện viên để khôi phục những khu vực bị hư hại này trước khi chúng biến mất vĩnh viễn."
+flavor_pue.101.a: "Hãy xây dựng lại những con đường của tổ tiên chúng ta."
+flavor_pue.101.b: "Chúng ta không thể dành ra nguồn lực."
+
+flavor_pue.102.title: "Tưới tiêu của [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+ flavor_pue.102.entry: "$flavor_pue.102.title$"
+flavor_pue.102.desc: "Mặc dù người dân của chúng tôi đã thành lập được một khu định cư độc đáo với [ROOT.GetCountry.GetCapital.GetName] nằm trên cao nguyên, nhưng điều này cũng mang đến những thách thức về thủy lợi giống như nhiều khu định cư khác trong [ShowAreaName('shiewhibak_area')]. Nhằm thiết lập một hệ thống thủy lợi vững chắc, [our_ruler.GetName] đã yêu cầu hỗ trợ củng cố các kênh mương hiện có, để đảm bảo nguồn nước ổn định hơn cho [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]."
+flavor_pue.102.a: "Chuyển hướng nguồn lực để cải thiện hệ thống tưới tiêu của [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]."
+flavor_pue.102.b: "Chúng ta không cần những nỗ lực này."
+
+flavor_pue.103.title: "Một nơi đã luôn hiện hữu"
+ flavor_pue.103.entry: "$flavor_pue.103.title$"
+flavor_pue.103.desc: "Mặc dù nhiều khu định cư [ShowCultureGroupName('puebloan_group')] trên khắp [ShowAreaName('shiewhibak_area')] nằm trên vách đá, [ShowCultureGroupNameWithNoTooltip('puebloan_group')] của [ShowLocationName('aaku')] vẫn là một trong những nơi độc đáo nhất, nằm trên một cao nguyên. Mặc dù [ShowLocationNameWithNoTooltip('aaku')] đã gặp phải những thách thức do vị trí cao đặc biệt của mình, nhưng đây cũng là một trong những thế mạnh lớn nhất của nó, mang lại một vị trí phòng thủ cực kỳ vững chắc nếu người dân buộc phải tham chiến."
+flavor_pue.103.a: "[ShowLocationNameWithNoTooltip('aaku')] Vị trí này là độc nhất vô nhị."
+
+flavor_pue.104.title: "Nơi an nghỉ của tổ tiên chúng ta"
+ flavor_pue.104.entry: "$flavor_pue.104.title$"
+flavor_pue.104.desc: "Sau khi trở thành [ROOT.GetCountry.GetGovernment.GetRulerTitle] của nhiều [ShowCultureGroupName('puebloan_group')] bộ lạc, [our_ruler.GetName] cùng với sự hỗ trợ của [our_ruler.GetHisHer] nhóm thân cận, đã yêu cầu sự hỗ trợ từ các [ShowCultureGroupNameWithNoTooltip('puebloan_group')] khu định cư để tái định cư vùng [ShowLocationName('tse_bitai')] bị bỏ hoang. Từng là một trung tâm quan trọng của tổ tiên chúng ta, việc bỏ hoang [ShowLocationNameWithNoTooltip('tse_bitai')] đã dẫn đến sự phân mảnh của người dân chúng ta thành nhiều bộ lạc. Mặc dù điều kiện khắc nghiệt cũng góp phần khiến tổ tiên chúng ta bỏ hoang vùng đất này, [our_ruler.GetNameWithNoTooltip] hy vọng rằng thông qua nỗ lực chung, việc giành lại [ShowLocationNameWithNoTooltip('tse_bitai')] giờ đây có thể trở thành hiện thực."
+flavor_pue.104.a: "Chúng ta sẽ trở về nơi ở của tổ tiên mình."
+flavor_pue.104.b: "Tốt nhất là chúng ta không nên đi theo con đường của tổ tiên."
+
+flavor_pue.105.title: "Tái định cư của [ShowLocationNameWithNoTooltip('tse_bitai')]"
+ flavor_pue.105.entry: "Tái định cư Tse Bit'a'i"
+flavor_pue.105.desc: "Sau khi đến tái định cư [ShowLocationName('tse_bitai')], [our_ruler.GetName] cùng với các thành viên của các khu định cư [ShowCultureGroupName('puebloan_group')] thuộc [ROOT.GetCountry.GetName] đã tranh luận về việc chỉ định nơi này làm thủ đô chính mới. Mặc dù [ROOT.GetCountry.GetCapital.GetName] từ lâu đã phục vụ bộ tộc chúng ta kể từ khi tổ tiên chúng ta di cư khỏi [ShowLocationNameWithNoTooltip('tse_bitai')], nhưng sự trở lại gần đây của chúng ta đã làm dấy lên cuộc tranh luận về việc liệu nơi này có nên một lần nữa đóng vai trò là khu định cư chính cho người dân của chúng ta hay không. Mặc dù việc tái định cư [ShowLocationNameWithNoTooltip('tse_bitai')] vẫn đang diễn ra sôi nổi, nhưng vẫn còn những nỗi lo sợ cũ rằng những trận hạn hán khắc nghiệt đã buộc tổ tiên chúng ta phải bỏ chạy có thể tái diễn và gây ra một sự sụp đổ khác."
+flavor_pue.105.a: "Nơi này sẽ lại trở thành chỗ ngồi của chúng ta."
+flavor_pue.105.b: "Sẽ tốt hơn nếu [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] vẫn là nơi đặt trụ sở của [ROOT.GetCountry.GetNameWithNoTooltip]."
+
+flavor_pue.106.title: "Đoàn tụ [ShowCultureGroupNameWithNoTooltip('puebloan_group')]"
+ flavor_pue.106.entry: "Đoàn tụ người Pueblo"
+flavor_pue.106.desc: "Nhờ những nỗ lực của [our_ruler.GetName], một số [ShowCultureGroupName('puebloan_group')] bộ lạc đã được hợp nhất dưới một [ROOT.GetCountry.GetGovernment.GetRulerTitle] duy nhất. Mặc dù đã nhiều thế kỷ trôi qua kể từ khi xã hội tổ tiên chúng ta sụp đổ, một số người coi [our_ruler.GetNameWithNoTooltip] là một nhân vật thống nhất, người có thể một lần nữa đoàn kết các [ShowCultureGroupNameWithNoTooltip('puebloan_group')] bộ lạc khác nhau đã rời bỏ vùng đất tổ tiên của chúng ta từ lâu."
+flavor_pue.106.a: "Đã đến lúc nhân dân ta đoàn kết một lần nữa."
+flavor_pue.106.b: "Đó sẽ là một nỗ lực tốn kém, thay vào đó chúng ta hãy tập trung vào hòa bình."
+
+flavor_pue.107.title: "Những người kế vị tổ tiên [ShowCultureGroupNameWithNoTooltip('puebloan_group')]"
+ flavor_pue.107.entry: "Những người kế thừa của người Pueblo cổ đại"
+flavor_pue.107.desc: "Từng được coi là một nhiệm vụ bất khả thi, [our_ruler.GetName] đã thành công trong việc thống nhất các bộ lạc [ShowCultureGroupName('puebloan_group')] khác nhau bị chia rẽ sau sự sụp đổ của tổ tiên chúng ta. Với cam kết cho phép mỗi bộ lạc giữ quyền tự trị trong bản sắc đã phát triển của mình, [our_ruler.GetNameWithNoTooltip] hy vọng rằng các dân tộc được thống nhất có thể duy trì tình thân trong những thế kỷ tới và tránh những xung đột đã chia rẽ tổ tiên chúng ta."
+flavor_pue.107.a: "Mong nhân dân ta mãi mãi đoàn kết!"

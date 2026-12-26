@@ -1,0 +1,11 @@
+﻿l_english: 
+ flavor_ven_papal_interdicts.1000.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Lệnh cấm"
+ flavor_ven_papal_interdicts.1000.entry: "$flavor_ven_papal_interdicts.1000.title$"
+ flavor_ven_papal_interdicts.1000.desc: "[GetCountry('PAP').GetGovernment.GetRulerTitle] đã đặt [ROOT.GetCountry.GetName] dưới lệnh cấm, bề ngoài là để đáp trả sự tự do của chủ nghĩa cuồng tín tôn giáo tồn tại trong thành phố, điều mà rõ ràng là một sự xúc phạm liên tục đối với [GetCountry('PAP').GetName]. Tuy nhiên, rõ ràng với chúng tôi rằng đây chỉ là một mưu mẹo mà họ đang sử dụng để thúc đẩy tham vọng của mình."
+ flavor_ven_papal_interdicts.1000.a: "[ROOT.GetCountry.GetLongNameWithNoTooltip] là [ROOT.GetCountry.GetLongNameWithNoTooltip]!"
+ flavor_ven_papal_interdicts.1000.a.entry: "Chúng ta là chính chúng ta!"
+ flavor_ven_papal_interdicts.1000.b: "Hãy quỳ xuống trước mặt Đức Thánh Cha."
+ flavor_ven_papal_interdicts.1001.title: "Thị trấn tội lỗi"
+ flavor_ven_papal_interdicts.1001.desc: "Những người ở [target_sinner_country.GetName] vô cùng độc ác và tội lỗi trước mặt Chúa. Không có một người công chính nào sống trong thành phố thương mại đó, và nó đầy rẫy những loại người mà Con Thiên Chúa đã đuổi ra khỏi Đền thờ. Là những người đại diện của Chúa trên trái đất, chúng ta phải hành động!"
+ flavor_ven_papal_interdicts.1001.a: "[venice_target.GetNameWithNoTooltip] sẽ sụp đổ như Sô-đôm và Gô-mô-ra!"
+ flavor_ven_papal_interdicts.1001.a.entry: "Nơi này sẽ sụp đổ như Sô-đôm và Gô-mô-ra!"

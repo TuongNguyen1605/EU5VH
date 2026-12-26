@@ -1,0 +1,125 @@
+﻿l_english: 
+ flavor_usa.1.title: "Hội đồng đại biểu"
+ flavor_usa.1.desc: "Các đại biểu của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] chúng ta đã tập trung để thảo luận về những vấn đề quan trọng trong ngày. Trong số những vấn đề cấp bách nhất là vấn đề quản lý và liệu chúng ta nên ủng hộ chính quyền địa phương hay hướng tới một nhà nước tập trung. Mặc dù đa số đại biểu của chúng ta ủng hộ phân quyền, nhưng chúng ta vẫn nhận được sự ủng hộ mạnh mẽ từ đa số đại biểu và chắc chắn có thể thuyết phục họ ủng hộ việc tập trung hóa hơn nữa."
+ flavor_usa.1.a: "Quyền tự chủ địa phương phải luôn là trọng tâm của chúng ta."
+ flavor_usa.1.b: "Tận dụng vị thế của chúng ta để tập trung hóa quyền lực."
+
+ flavor_usa.2.title: "Hiệp định Liên bang"
+ flavor_usa.2.desc: "Các quốc gia đã thành lập [ROOT.GetCountry.GetLongName] như một liên minh các quốc gia có chủ quyền đã phê duyệt một văn kiện, sẽ đóng vai trò là khuôn khổ pháp lý cho đất nước chúng ta, cả về ổn định nội bộ và đối ngoại."
+ flavor_usa.2.a: "Phê chuẩn các điều khoản."
+
+ flavor_usa.3.title: "Sắc lệnh Tây Bắc"
+ flavor_usa.3.desc: "Các khu vực giữa sông Mississippi, [ShowAreaName('great_lakes_sea_zones_area')] và sông Ohio, còn được gọi là Sắc lệnh Tây Bắc, đã tồn tại ở vùng ngoại vi của đất nước chúng ta một thời gian rồi. Một câu hỏi cụ thể là vị thế hành chính của chúng trong lãnh thổ của chúng ta và liệu chúng sẽ được cai trị từ thủ đô của chúng ta hay chúng nên trở thành các tiểu bang mới trong [ROOT.GetCountry.GetName]. Chúng ta nên giải quyết xung đột này ngay bây giờ, để một sự cai trị ổn định đối với những vùng đất này có thể bắt đầu."
+ flavor_usa.3.a: "Chúng sẽ là những tiểu bang riêng biệt."
+ flavor_usa.3.a.tt: "Mỗi [location|e] được sở hữu trong Sắc lệnh Tây Bắc sẽ nhận được [ShowNamedValue('development_weak_bonus')|+=] [development|e] và mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
+ flavor_usa.3.b: "Hãy thi hành luật lệ của chúng ta đối với các tỉnh này."
+ flavor_usa.3.b.tt: "Mọi tài sản [location|e] trong Sắc lệnh Tây Bắc sẽ mất [ShowNamedValue('development_weak_penalty')|+=] [development|e] và được [ShowNamedValue('control_mild_bonus')|+=2%] [control|e]"
+
+ flavor_usa.4.title: "Tuyên ngôn độc lập"
+ flavor_usa.4.desc: "Nhiều tiếng nói trong nước ta, đặc biệt là những người từng ủng hộ nền độc lập của chúng ta trước đây, đang kêu gọi một hành động chính thức để khẳng định [ROOT.GetCountry.GetLongName] là một quốc gia hợp pháp. Họ lập luận rằng nếu không có Tuyên ngôn Độc lập, chúng ta sẽ bị các nước [ShowContinentName('europe')] coi là những kẻ ngoài vòng pháp luật, những kẻ nổi loạn chống lại một chính phủ và nhà nước có chủ quyền hợp pháp. Để biến chúng ta thành một quốc gia hợp pháp, chúng ta cần sự công nhận quốc tế cho chính nghĩa của mình và các đồng minh nước ngoài ủng hộ."
+ flavor_usa.4.a: "Hãy ký Tuyên ngôn Độc lập."
+
+ flavor_usa.5.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_usa.5.desc: "[target_character.GetName] đã được ghi nhận rộng rãi về công lao phục vụ [ROOT.GetCountry.GetName]. Những nỗ lực vận động cho sự thống nhất quốc gia của ông đã góp phần ổn định đất nước và củng cố nền độc lập của chúng ta. Nếu không có công sức và năng lượng không ngừng nghỉ của ông, [ROOT.GetCountry.GetLongName] có thể vẫn đang bị cai trị bởi những bạo chúa nước ngoài."
+ flavor_usa.5.a: "Ông ấy sẽ tiếp tục phục vụ chúng ta một cách tốt nhất."
+
+ flavor_usa.6.title: "Giao dịch [ShowGoodsNameWithNoTooltip('fur')]"
+ flavor_usa.6.desc: "Không gian rộng lớn của [ShowSubContinentName('north_america')] nổi tiếng với chất lượng cao của [ShowGoodsName('fur')]. Với nhu cầu ngày càng tăng của [ShowContinentName('europe')], chúng ta nên tập trung lại nền kinh tế vào việc thu mua và buôn bán [ShowGoodsNameWithNoTooltip('fur')] để thu lợi nhuận liên tục từ nó."
+ flavor_usa.6.a: "Đầu tư thêm thợ săn bẫy."
+ flavor_usa.6.a.tt: "Điều này sẽ cải thiện tất cả các hoạt động khai thác [ShowGoodsNameWithNoTooltip('fur')] trong nước ta."
+ flavor_usa.6.b: "Chúng ta cần tập trung vào những việc khác."
+
+ flavor_usa.7.title: "Đồng hóa người bản địa"
+ flavor_usa.7.desc: "Vùng đất mà chúng tôi tuyên bố chủ quyền cũng có một lượng lớn người bản địa sinh sống, những người này buộc phải sống trong tình trạng pháp lý không chắc chắn. Một số thành viên trong chính phủ của chúng tôi đã đề xuất chính sách đồng hóa, khuyến khích những người này thích nghi tốt hơn với văn hóa [ROOT.GetCountry.GetCulture.GetName]."
+ flavor_usa.7.a: "Áp dụng chính sách của [ShowPolicyNameWithNoTooltip('native_integration')]."
+ flavor_usa.7.b: "Hãy để họ yên."
+
+ flavor_usa.8.title: "[ShowBuildingTypeNameWithNoTooltip('usa_academy_of_arts_and_sciences')]"
+ flavor_usa.8.desc: "Trước đây, chúng ta phải dựa vào các nước ngoài để giáo dục người dân của mình. Với những thay đổi trong thời gian gần đây, điều này không còn có thể chấp nhận được nữa. Chúng ta sẽ cần có các thể chế riêng để giáo dục người dân và nuôi dưỡng bản sắc văn hóa của [ROOT.GetCountry.GetName]."
+ flavor_usa.8.a: "Hãy tài trợ cho tổ chức này."
+ flavor_usa.8.b: "Hãy phớt lờ nó đi."
+
+ flavor_usa.9.title: "Thuế bất công"
+ flavor_usa.9.desc: "Các loại thuế nặng nề mà chúng ta đang áp đặt lên [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã gây ra bất ổn ở [unrest_location.GetName]. Không chỉ bản thân [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] đang phẫn nộ về sự bất công này, mà hầu hết đồng bào của họ ở [unrest_location.GetProvince.GetName] cũng vậy. Nếu chúng ta không giải quyết mối lo ngại của họ, điều này có thể leo thang thành một vấn đề lớn hơn."
+ flavor_usa.9.a: "Họ biết gì về thuế má?"
+ flavor_usa.9.a.tt: "Tất cả [pops|e] trong tỉnh [unrest_location.GetProvince.GetName] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] nhưng các địa điểm cũng được lợi [ShowNamedValue('control_weak_bonus')|+=2%] [control|e]"
+ flavor_usa.9.b: "Hãy trao cho họ quyền tự chủ lớn hơn."
+ flavor_usa.9.b.tt: "Tất cả [pops|e] trong tỉnh [unrest_location.GetProvince.GetName] đều được hưởng lợi [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e] nhưng các địa điểm cũng bị thiệt hại [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
+
+ flavor_usa.10.title: "[unrest_location.GetNameWithNoTooltip] Đường Bưu điện"
+ flavor_usa.10.desc: "Vùng nông thôn của [ROOT.GetCountry.GetName] có hệ thống giao thông kết nối kém với các trung tâm đô thị của chúng ta, và việc đầu tư vào mạng lưới đường bộ đã được yêu cầu nhiều lần. Đường sá tốt hơn không chỉ mang lại lợi ích cho người dân mà còn giúp quân đội của chúng ta phản ứng nhanh hơn trước bất kỳ hành động xâm lược nào từ nước ngoài, vì vậy việc đầu tư có vẻ là một quyết định sáng suốt."
+ flavor_usa.10.a: "Chính quyền nên tổ chức việc đó."
+ flavor_usa.10.b: "Việc này sẽ chỉ phí thời gian mà thôi."
+
+ flavor_usa.11.title: "[ShowBuildingTypeNameWithNoTooltip('usa_philosophical_society')]"
+ flavor_usa.11.a: "Nghe có vẻ ấn tượng, hãy để chúng tôi tài trợ!"
+
+ flavor_usa.12.title: "Đại hỏa hoạn [target_location.GetNameWithNoTooltip]"
+ flavor_usa.12.desc: "[target_location.GetRank.GetName] của [target_location.GetName] bị lửa thiêu rụi!\n\nTrong khi ngọn lửa đói khát vẫn đang thiêu rụi các ngôi nhà, một số đại diện từ [target_location.GetNameWithNoTooltip] đã bắt đầu tổ chức kế hoạch cứu trợ và tái thiết cho [target_location.GetRank.GetNameWithNoTooltip]. Đây sẽ là một công việc tốn kém, nhưng nó có thể chứng minh là một khoản đầu tư dài hạn tốt cho một mảnh đất có giá trị."
+ flavor_usa.12.a.tt: "[target_location.GetName] sẽ mất [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị ảnh hưởng bởi đám cháy"
+ flavor_usa.12.a: "Hãy theo đuổi kế hoạch đầy tham vọng!"
+ flavor_usa.12.b.tt: "[target_location.GetName] sẽ mất [prosperity|e], mất [development|e], mất [pops|e] và một số [buildings|e] sẽ bị ảnh hưởng bởi đám cháy"
+ flavor_usa.12.b: "Chỉ làm những việc cần thiết!"
+
+ flavor_usa.13.title: "Cuộc thám hiểm của [target_character.GetNameWithNoTooltip] và [target_character_2.GetNameWithNoTooltip]"
+ flavor_usa.13.desc: "[target_character.GetName] và người bạn thân [target_character_2.GetName] đang đề xuất một cuộc thám hiểm của người dân [ROOT.GetCountry.GetAdjective] để băng qua phần phía Tây của [ShowSubContinent('north_america')], nhằm tìm kiếm tuyến đường thủy trực tiếp và khả thi nhất xuyên lục địa. Cùng với một nhóm nhỏ các tình nguyện viên, hai người sẽ băng qua lục địa và khám phá sông Missouri, để tìm xem liệu có con sông nào có thể cung cấp tuyến đường thủy xuyên lục địa này phục vụ mục đích thương mại hay không."
+ flavor_usa.13.a: "Hãy tài trợ cho chuyến thám hiểm của họ."
+ flavor_usa.13.b: "Họ cần chuẩn bị kỹ hơn."
+
+ flavor_usa.14.title: "[ShowBuildingTypeNameWithNoTooltip('usa_national_bank')]"
+ flavor_usa.14.desc_generic: "Việc thành lập một tổ chức như vậy ở [target_location.GetName] có thể là bước đầu tiên để thiết lập [ROOT.GetCountry.GetName] như một đối tác thương mại đáng tin cậy với đồng tiền ổn định cho các cường quốc nước ngoài."
+ flavor_usa.14.desc: "Để chống lại sự bất ổn kinh tế và ổn định ngân khố quốc gia, việc thành lập [ShowBuildingTypeName('usa_national_bank')] đã được đề xuất. $flavor_usa.14.desc_generic$"
+ flavor_usa.14.a: "Đã tìm thấy [ShowBuildingTypeNameWithNoTooltip('usa_national_bank')]."
+ flavor_usa.14.b: "Nghe có vẻ đắt tiền."
+
+ flavor_usa.15.title: "Phát minh của [ShowModifierWithNoTooltip('cotton_gin')]"
+ flavor_usa.15.desc: "Một loại máy mới có khả năng tách [ShowGoodsName('cotton')] sợi khỏi hạt một cách nhanh chóng và dễ dàng hiện đang được phát triển, và có thể cải thiện đáng kể sản lượng sản xuất [ShowGoodsNameWithNoTooltip('cotton')] của chúng tôi. Máy này là một trống gỗ có các móc dây nhỏ kéo [ShowGoodsNameWithNoTooltip('cotton')] sợi qua một lưới để tách hạt khỏi phần còn lại của cây trong khi các bàn chải loại bỏ xơ vải thừa để ngăn ngừa tắc nghẽn."
+ flavor_usa.15.a: "Chúng ta sẽ cần đến cỗ máy này!"
+ flavor_usa.15.a.tt: "Mỗi [location|e] với [ShowGoodsNameWithNoTooltip('cotton')] [raw_material|e] sẽ nhận được [ShowModifier('cotton_gin')]."
+ flavor_usa.15.b: "Những cách làm cũ vẫn rất tốt."
+
+ flavor_usa.16.title: "[ShowBuildingTypeNameWithNoTooltip('usa_national_mint')]"
+ flavor_usa.16.desc: "Đáng tiếc là tiền tệ của chúng ta không đạt tiêu chuẩn do các cường quốc nước ngoài đặt ra, vì chính phủ chúng ta không có cơ quan đúc tiền. $flavor_usa.14.desc_generic$"
+ flavor_usa.16.a: "Thiết lập [ShowBuildingTypeNameWithNoTooltip('usa_national_mint')]."
+ flavor_usa.16.b: "Chúng ta sẽ bàn đến vấn đề này sau."
+
+ flavor_usa.17.title: "Căng thẳng với người bản địa"
+ flavor_usa.17.desc: "Sự bành trướng chậm rãi và ổn định của những người định cư [ROOT.GetCountry.GetAdjective] ở [ShowContinentName('america')] đã gây ra những xung đột mới với người bản địa. Sự hiện diện của chúng ta trên vùng đất mà họ coi là nhà đã khiến nhiều người đoàn kết và tổ chức kháng chiến chống lại chúng ta."
+ flavor_usa.17.a: "Chúng ta phải thắng!"
+
+ flavor_usa.18.title: "[target_shays_rebellion.GetName]."
+ flavor_usa.18.desc: "Mức thuế cao và tình trạng tài chính yếu kém của chúng ta đã gây ra sự phẫn nộ trong [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Một nông dân đầy sức thuyết phục, [target_character.GetName], đã tập hợp lại để phản đối việc chính phủ trung ương đánh thuế và muốn bảo vệ quyền tự trị của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]. Nếu chúng ta không xử lý tình huống này một cách cẩn thận, ảnh hưởng của ông ta có thể lan rộng và gây ra tình trạng bất ổn trên diện rộng."
+ flavor_usa.18.a: "Chúng ta sẽ xoay sở được."
+ shays_rebellion: "Cuộc nổi loạn của Shays"
+
+ flavor_usa.19.title: "Tương lai của Quân đội"
+ flavor_usa.19.desc: "Giờ đây, khi chúng ta nắm quyền kiểm soát vận mệnh của chính mình trong [ShowContinentName('america')], chúng ta nên xác định thành phần và việc tuyển mộ quân đội của mình. Có những lập luận mạnh mẽ cho cả [ShowPolicyName('elite_training_policy')] và [ShowPolicyName('levee_en_masse_policy')], nhưng giờ đây cần phải quyết định loại quân đội nào chúng ta muốn theo đuổi cho tương lai mới."
+ flavor_usa.19.a: "Hãy áp dụng [ShowPolicyNameWithNoTooltip('elite_training_policy')]."
+ flavor_usa.19.b: "Hãy dựa vào [ShowPolicyNameWithNoTooltip('levee_en_masse_policy')]."
+
+ flavor_usa.20.title: "Người dân có bánh mì"
+ flavor_usa.20.desc: "Ngày xưa, một lời than phiền phổ biến của người dân là sự khan hiếm bánh bao. May mắn thay, giờ đây chúng ta đang sống trong thời đại sung túc và sung túc, và tất cả [ROOT.GetCountry.GetAdjective] công dân đều có thể thưởng thức bánh bao theo cách họ thích."
+ flavor_usa.20.a: "Bánh mì ngon tuyệt!"
+
+ flavor_usa.1000.title: "Hội nghị lập hiến"
+ flavor_usa.1000.desc: "Thời gian đã phơi bày một số thiếu sót trong việc quản trị của [GetInternationalOrganizationType('colonial_federation').GetName] chúng ta. Là người lãnh đạo của [target_io.GetName], chúng ta có thể kêu gọi tất cả các thành viên cùng nhau thảo luận về những cải cách cần thiết. Cải cách là một nhiệm vụ khó khăn và kết quả không đảm bảo sẽ làm hài lòng mọi thành viên của [target_io.GetNameWithNoTooltip], nhưng để những vấn đề hiện tại kéo dài có thể gây ra nhiều rắc rối hơn nữa trong tương lai."
+ flavor_usa.1000.a: "Chúng ta hãy gọi các đại diện đến đây."
+ flavor_usa.100.b: "Chính quyền hiện tại của chúng ta không có vấn đề gì."
+
+ flavor_usa.1001.title: "Cải cách pháp luật"
+ flavor_usa.1001.desc: "Với tất cả các đại diện đã tập trung tại [ROOT.GetCountry.GetCapital.GetName], cuối cùng chúng ta có thể bắt đầu thảo luận về những vấn đề quan trọng trong ngày. Trước tiên, chúng ta nên thảo luận về bộ luật của chúng ta và luật pháp của mỗi thành viên của [target_io.GetName]. Liệu mỗi tiểu bang nên tự quyết định luật pháp của mình, hay chúng ta nên thiết lập một cơ quan tập trung để ban hành luật cho tất cả?"
+ flavor_usa.1001.a: "Chính quyền địa phương sẽ được trao thêm quyền hạn."
+ flavor_usa.1001.b: "Chính quyền trung ương sẽ thực thi quyền lực của mình."
+
+ flavor_usa.1002.title: "Buôn bán nô lệ"
+ flavor_usa.1002.desc: "Sau khi các vấn đề pháp lý được giải quyết, một nhóm thiểu số đại biểu hiện đang thúc đẩy thảo luận về vấn đề nô lệ. Mặc dù họ lên án chế độ này là vô nhân đạo, nhưng nhiều thành viên của [target_io.GetName] lại phụ thuộc rất nhiều vào lao động của [ShowPopTypeName('slaves')] trong các đồn điền của họ. Việc cấm hoàn toàn chế độ này đối với tất cả các thành viên có thể gây bất ổn nghiêm trọng cho chúng ta, và có thể gây tổn hại lớn đến mối quan hệ với một số tiểu bang và có nguy cơ khiến họ rời khỏi Hội nghị Lập hiến."
+ flavor_usa.1002.a: "Mỗi thành viên hãy tự quyết định."
+ flavor_usa.1002.b: "Hãy bãi bỏ nó cho tất cả mọi người."
+ flavor_usa.1002.b.tt: "Tất cả [ShowPopTypeName('peasants')] và cựu [ShowPopTypeName('slaves')] [pops|e] trong nước ta đều được hưởng lợi [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]."
+
+ flavor_usa.1003.title: "Các tội danh có thể bị luận tội"
+ flavor_usa.1003.desc: "Sau khi duy trì Công ước về vấn đề nô lệ, giờ đây chúng ta có thể chuyển sang thảo luận về những [ShowLawName('legal_code_law')] cụ thể mà chúng ta nên tuân theo. Chúng ta không chỉ cần quyết định xem tất cả các tiểu bang của [target_io.GetName] có nên tuân theo cùng một [ShowLawNameWithNoTooltip('legal_code_law')] hay không, mà còn cần xác định bộ luật nào chúng ta nên dựa vào."
+ flavor_usa.1003.a: "Hãy áp dụng [ShowPolicyNameWithNoTooltip('civil_law_policy')]."
+ flavor_usa.1003.b: "Chúng tôi thích [ShowPolicyNameWithNoTooltip('common_law_policy')]."
+ flavor_usa.1003.c: "[ShowPolicyNameWithNoTooltip('traditional_law_policy')] nên là luật."
+ flavor_usa.1003.d: "Không cần thiết phải áp đặt điều này cho tất cả mọi người."

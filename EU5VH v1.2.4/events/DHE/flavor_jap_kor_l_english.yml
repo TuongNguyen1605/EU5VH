@@ -1,0 +1,11 @@
+﻿l_english: 
+ flavor_jap_kor.1.title: "Tham vọng Thiên đường"
+ flavor_jap_kor.1.entry: "$flavor_jap_kor.1.title$"
+ flavor_jap_kor.1.desc: "Sự thống nhất của [ShowRegionName('japan_region')] cuối cùng đã hoàn tất dưới sự giám sát chặt chẽ của [ROOT.GetCountry.GetName]. Không còn kẻ thù để chiến đấu nữa, [ShowGovernmentReformName('daimyo')] của chúng ta có thể chuyển sang đấu tranh nội bộ, hoặc tệ hơn nữa, đoàn kết chống lại chúng ta để thoát khỏi sự cai trị của chúng ta. Chúng ta không thể để điều đó xảy ra và do đó, điều bắt buộc là chúng ta phải tìm một cuộc xung đột mới để theo đuổi, và cuộc xung đột nào khác ngoài việc chinh phục $china$ và lật đổ [target_country2.GetAdjective]. Tuy nhiên, để làm được điều đó, chúng ta sẽ cần phải chinh phục [target_country.GetName]."
+ flavor_jap_kor.1.a: "Ra trận!"
+ flavor_jap_kor.1.b: "Chúng ta phải chuẩn bị cho cuộc xung đột."
+ flavor_jap_kor.1.c: "Chúng ta không nên gây gổ với hàng xóm."
+
+ flavor_jap_kor.2.title: "Chiến tranh đã cận kề!"
+ flavor_jap_kor.2.desc: "Nếu việc thống nhất [ShowRegionName('japan_region')] chưa đủ rắc rối, thì nỗi sợ hãi tồi tệ nhất của chúng ta đã thành hiện thực - nhà nước [from_country.GetAdjective] hiếu chiến đã tuyên chiến với chúng ta! Chúng ta phải chuẩn bị quân đội và hải quân cho cuộc đổ bộ không thể tránh khỏi của họ vào [ShowRegionName('korea_region')]. Mặc dù động cơ của họ không rõ ràng, nhưng có một điều chúng ta biết chắc là họ coi chúng ta không hơn gì một chướng ngại vật cho mục tiêu thực sự của họ - [GetInternationalOrganization('middle_kingdom').GetName]."
+ flavor_jap_kor.2.a: "Chúng ta sẽ không để chúng vượt qua!"

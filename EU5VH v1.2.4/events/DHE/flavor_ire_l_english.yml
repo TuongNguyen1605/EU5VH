@@ -1,0 +1,38 @@
+﻿l_english: 
+ ireland.10.title: "Sự châm biếm gay gắt"
+ ireland.10.desc: "Thơ ca của các thi sĩ theo truyền thống được coi là một biên niên sử đáng tin cậy về [bard_country.GetCulture.GetName] lịch sử; do đó, nó có thể được khai thác để đạt được lợi ích chính trị.\n\nMột trong những thi sĩ làm việc cho [bard_ruler.GetName] đã viết một bài thơ châm biếm đặc biệt gay gắt về [neighbor_ruler.GetName], người cai trị [neighbor_ruler.GetCountry.GetName].\n\nCùng với một số lời lăng mạ hài hước và nhắm đúng mục tiêu, nó cũng đặt dòng máu của [neighbor_ruler.GetHisHer] vào nghi vấn."
+ ireland.10.a: "Điều này sẽ hủy hoại danh tiếng của [neighbor_ruler.GetShortNameWithNoTooltip]!"
+ ireland.10.a.entry: "Việc này sẽ hủy hoại danh tiếng của anh ta!"
+ ireland.10.b: "Thay vào đó, hãy ca ngợi vinh quang của [bard_ruler.GetShortNameWithNoTooltip]."
+ ireland.10.b.entry: "Hãy ca ngợi vinh quang của Ngài."
+ #
+ ireland.11.title: "Sự châm biếm gay gắt"
+ ireland.11.desc: "Thơ ca của các thi sĩ theo truyền thống được coi là một biên niên sử đáng tin cậy về [bard_country.GetCulture.GetName] lịch sử; do đó, nó có thể được khai thác để đạt được lợi ích chính trị.\n\nMột trong những thi sĩ phục vụ cho [bard_ruler.GetName], người cai trị [bard_country.GetName], đã viết một bài thơ châm biếm đặc biệt gay gắt về người cai trị của chúng ta, [neighbor_ruler.GetName].\n\nCùng với một số lời lăng mạ hài hước và nhắm đúng mục tiêu, nó cũng đặt [neighbor_ruler.GetHisHer] dòng máu vào nghi vấn."
+ ireland.11.a: "Danh tiếng của [neighbor_ruler.GetShortNameWithNoTooltip] đã bị hủy hoại!"
+ ireland.11.a.entry: "Danh tiếng của anh ta đã bị hủy hoại!"
+ opinion_scathing_bardic_satire: "Lời châm biếm sắc bén của thi ca"
+ #
+ ireland.20.title: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] Yêu cầu cải cách"
+ ireland.20.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã đóng vai trò thứ yếu so với tầng lớp thi sĩ trong xã hội chúng ta; lễ đăng quang và hôn lễ được chủ trì bởi các nhà thơ uyên bác, và gia phả được ghi chép bởi các nhà sử học truyền thống bằng [ROOT.GetCountry.GetCourtLanguage.GetName] cổ xưa. \n\nTầng lớp giáo sĩ — vốn quen là những nhân vật xã hội nổi bật nhất ở các quốc gia khác — giờ đây đang công khai phàn nàn (tất nhiên là bằng [ROOT.GetCountry.GetReligion.GetLanguage.GetName]) rằng những cách thức cũ đã lỗi thời và không [ROOT.GetCountry.GetReligion.GetGroup.GetName]."
+ ireland.20.a: "Giải tán hoàn toàn tầng lớp thi sĩ."
+ ireland.20.b: "Hối lộ giới tăng lữ."
+ ireland.20.c: "Lối sống này có từ trước khi Công giáo ra đời."
+ # 
+ ireland.30.title: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] Bãi bỏ Luật Brehon"
+ ireland.30.desc: "Từ lâu, những phong tục truyền thống của người Celtic đã gây ra nhiều rắc rối [ROOT.GetCountry.GetName]. Kể từ khi tầng lớp giáo sĩ nắm quyền nhiếp chính, mục tiêu chính của họ là loại bỏ các Bard và Brehon khỏi đời sống công cộng."
+ ireland.30.a: "Chúng tôi tin tưởng [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ hiện đại hóa [ROOT.GetCountry.GetNameWithNoTooltip]."
+ ireland.30.a.entry: "Chúng tôi tin tưởng $clergy_estate$ sẽ hiện đại hóa chúng ta."
+ ireland.30.b: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] nên tập trung vào việc cầu nguyện."
+ ireland.30.b.entry: "$clergy_estate$ nên tập trung vào việc cầu nguyện."
+ # 
+ ireland.40.title: "Nhiều hơn [native_culture.GetNameWithNoTooltip] so với chính [native_culture.GetNameWithNoTooltip] họ"
+ ireland.40.desc: "Nhiều thế hệ sống chung với [native_culture.GetName] đã dẫn đến sự thay đổi dần dần nhưng rõ rệt trong lối sống của chúng ta. [judgmental_culture.GetName] không còn coi chúng ta là [judgmental_culture.GetNameWithNoTooltip] nữa, trong khi [native_culture.GetNameWithNoTooltip] không còn coi chúng ta là người mới đến nữa..."
+ ireland.40.a: "Chúng ta đã trở nên [native_culture.GetNameWithNoTooltip] hơn cả chính [native_culture.GetNameWithNoTooltip] họ!"
+ ireland.40.a.entry: "Chúng ta đã trở nên văn minh hơn họ!"
+ ireland.40.b: "Chúng ta phải bảo tồn di sản của mình trên vùng đất hoang sơ này!"
+ opinion_gone_native: "Hòa mình vào thiên nhiên"
+ #
+ ireland.50.title: "Gallowglass"
+ ireland.50.desc: "Một hạm đội [origin_pop.GetCulture.GetName] thuyền chiến do Thuyền trưởng [captain.GetName] chỉ huy đã tiến vào cảng [target_location.GetName].\n\n[captain.GetShortNameWithNoTooltip] tuyên bố rằng gia tộc của ông đã bị tước đoạt quê hương ở [origin_location.GetName], và các chiến binh của ông sẵn sàng phục vụ [ROOT.GetCountry.GetLongName] của chúng ta với tư cách là thần dân trung thành nếu chúng ta cho phép họ định cư ở [target_location.GetName]."
+ ireland.50.a: "Hãy để họ ở lại!"
+ ireland.50.b: "Chúng ta sẽ không gặp rắc rối gì ở đây!"

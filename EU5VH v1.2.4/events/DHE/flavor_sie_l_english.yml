@@ -1,0 +1,11 @@
+﻿l_english: 
+ flavor_sie.1.title: "Banca Monte dei Paschi"
+ flavor_sie.1.entry: "$flavor_sie.1.title$"
+ flavor_sie.1.desc: "Các Núi của Lòng Thương Xót, hay #italic Monte di Pietà#! đang ngày càng trở nên phổ biến ở đất nước chúng ta và xung quanh chúng ta. Chúng là các tổ chức từ thiện, sử dụng quỹ từ các nhà hảo tâm để cho phép những người kém may mắn tiếp cận các khoản vay lãi suất thấp. Tài trợ cho một trong những tổ chức như vậy ở [monte_paschi_bank_hq.GetName] sẽ góp phần làm tăng sự giàu có và thịnh vượng chung của [ROOT.GetCountry.GetFlavorRank] chúng ta, và đóng vai trò như ngân hàng quốc gia của chúng ta."
+ flavor_sie.1.a: "Tiền sẽ chảy vào."
+ flavor_sie.1.b: "Quả là một tổ chức mộ đạo!"
+ flavor_sie.1.historical_info: "#italic Ngân hàng Monte dei Paschi di Siena#! được thành lập tại Cộng hòa Siena vào năm 1472 và có vị thế là ngân hàng lâu đời nhất trên thế giới vẫn hoạt động liên tục. Khởi đầu là một ngọn núi của lòng mộ đạo, nó có hình thức hiện đại với Đại công quốc Tuscany, và sau khi nước Ý thống nhất, nó đã mở rộng sự hiện diện của mình ra toàn bộ bán đảo."
+
+ flavor_sie.2.title: "$flavor_sie.1.title$"
+ flavor_sie.2.desc: "Các tổ chức Mounts of Piety là những tổ chức từ thiện nhằm giúp đỡ những người kém may mắn. Tuy nhiên, việc chúng tôi xuất thân như vậy không có nghĩa là chúng tôi không thể thu lợi nhuận từ những hoạt động này và các hoạt động khác, và làm giàu cho bản thân trong quá trình đó."
+ flavor_sie.2.a: "Tiền sẽ thuộc về chúng ta!"
