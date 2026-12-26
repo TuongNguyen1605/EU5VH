@@ -59,4 +59,4 @@
  CLICK_ACTION_ROAD_BUILDER_BACK_TO_BUILDING_MODE: "Quay lại chế độ xây đường"
  CLICK_ACTION_ROAD_BUILDER_TOGGLE_MODE: "Bật/tắt chế độ xây dựng"
  CLICK_ACTION_ROAD_BUILDER_SET_SOURCE: "Xây đường từ [LOCATION.GetName]"
- CLICK_ACTION_ROAD_BUILDER_SET_SOURCE_DISABLED: "@trigger_no! Bạn chỉ có thể xây đường từ các địa điểm của mình hoặc của [subjects|E]"
+ CLICK_ACTION_ROAD_BUILDER_SET_SOURCE_DISABLED: "@trigger_no! Chỉ có thể mở đường từ địa điểm của ta hoặc của [subjects|E]"
