@@ -1,0 +1,70 @@
+﻿l_english:
+ lots_of_sikhs: "Nhiều [pops|e] trong [country|e] của chúng ta nay đang theo [ShowReligionName('sikhism')]."
+ sikhism.1.title: "Đức tin [ShowReligionAdjectiveWithNoTooltip('sikhism')]"
+ sikhism.1.desc: "[target_location.GetName] nằm giữa ranh giới của những tín đồ [ShowReligionName('hindu')] và [ShowReligionGroupName('muslim')]. Giữa vùng đất đầy căng thẳng và dị biệt tôn giáo này, một người tên [target_character.GetName] đã bắt đầu rao giảng rằng không có [ShowReligionAdjectiveWithNoTooltip('hindu')] hay [ShowReligionGroupAdjectiveWithNoTooltip('muslim')], mà chân lý thuộc về Thượng Đế, Đấng không thuộc về riêng bên nào.\n\nDù việc [target_character.GetHisHer] bác bỏ các tập tục cổ xưa đã khiến những tín đồ [target_religion.GetAdjectiveWithNoTooltip] mộ đạo phẫn nộ, thái độ không câu nệ giáo điều của [target_character.GetNameWithNoTooltip] lại giúp giáo lý [target_character.GetHisHer] bén rễ trong dân chúng. Các môn đồ [target_character.GetHisHer] được gọi là người Sikh và đang nhanh chóng truyền bá đức tin mới này khắp [target_location.GetNameWithNoTooltip]."
+ sikhism.1.a: "Điều này không có chỗ đứng trong [ROOT.GetCountry.GetLongNameWithNoTooltip]."
+ sikhism.1.b: "Chúng ta cần đàm đạo với [target_character.GetShortNameWithNoTooltip] về đức tin [ShowReligionAdjectiveWithNoTooltip('sikhism')]."
+ sikhism.1.c: "Chúng ta sẽ hết lòng noi theo giáo huấn của [target_character.GetNameWithNoTooltip]."
+
+ sikhism.2.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.2.desc: ""Hỡi người đời, cái chết sẽ chẳng còn là điều xấu xa nếu ta biết thế nào là thực sự lìa đời."\n\nVị khai sáng đức tin của chúng ta đã qua đời. Thân xác [previous_guru.GetName] đã khuất, nhưng linh quang của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] vẫn tiếp nối nơi người kế vị [previous_guru.GetHerHis], [target_character.GetName]. [target_character.GetShortNameWithNoTooltip] từng là một trong những môn đồ trung thành nhất của [previous_guru.GetShortNameWithNoTooltip], nay tiếp nối di sản [previous_guru.GetHerHis] trong việc gây dựng cộng đồng [ROOT.GetCountry.GetReligion.GetAdjective], đồng thời phổ biến một hệ chữ viết mới nhằm khuyến khích việc học hành của lớp trẻ."
+ sikhism.2.a: "Ánh sáng của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] vẫn rạng ngời."
+ sikhism.2.tt: "Mở khóa [ShowLawName('guru_angad_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.3.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.3.desc: "[previous_guru.GetName] đã viên tịch và trao quyền đạo sư cho bề tôi trung thành [target_character.GetName]. Là người hết mực khiêm nhường, [target_character.GetShortNameWithNoTooltip] vẫn mang hoài bão lớn lao đối với giáo lý [ROOT.GetCountry.GetReligion.GetName], củng cố học thuyết bình đẳng vốn ngày càng được dân chúng ủng hộ, đồng thời lập nên các đại diện tôn giáo gọi là Masand để truyền bá đức tin vượt xa phạm vi mà riêng vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] có thể vươn tới."
+ sikhism.3.a: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta là sức mạnh của kẻ yếu và là sự giải phóng cho người nô lệ!"
+ sikhism.3.tt: "Mở khóa [ShowLawName('guru_amar_das_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.4.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.4.desc: "[previous_guru.GetName] đã lìa cõi thế, trao quyền đạo sư cho môn đồ [target_character.GetName]. [target_character.GetSheHe|U] sẽ giám sát việc tiếp tục xây dựng thánh đô của chúng ta, đồng thời khuyến khích tín đồ đạt tới giác ngộ không chỉ bằng thiền định đơn độc, mà còn thông qua việc tích cực gắn bó với cộng đồng và những người đồng đạo [ROOT.GetCountry.GetReligion.GetAdjective]."
+ sikhism.4.a: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] là tôi tớ của [ROOT.GetCountry.GetReligion.GetGodName], và chúng ta phụng sự [target_character.GetHerHim]."
+ sikhism.4.tt: "Mở khóa [ShowLawName('guru_ram_das_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.5.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.5.desc: "Sau khi [previous_guru.GetName] qua đời, [target_character.GetName] được chọn làm vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp, bất chấp sự chống đối từ những kẻ phản đối [target_character.GetNameWithNoTooltip]. Để gìn giữ tri thức và thánh ca của các bậc tiền nhân, [target_character.GetShortNameWithNoTooltip] đã bắt đầu biên soạn một bộ kinh mang tên [ShowPolicyName('adi_granth')]. Những lời kinh thiêng liêng được tập hợp trong đó bắt nguồn từ nhiều bậc thầy lỗi lạc, và vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã truyền rằng bất cứ ai cũng có thể tiếp cận. [target_character.GetSheHe|U] còn cho xây dựng ngôi đền nguy nga Harmandir Sahib, nơi mọi tín đồ [ROOT.GetCountry.GetReligion.GetAdjective] có thể hội họp và hành lễ."
+ sikhism.5.a: "Chúng ta sẽ gìn giữ tri thức và bồi đắp thêm cho di sản ấy."
+ sikhism.5.tt: "Mở khóa [ShowLawName('guru_arjan_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.6.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.6.desc: ""Khi ta nghiền nát những củ hành các ngươi mang đến, con trai các ngươi cũng sẽ nghiền nát đầu kẻ thù; nó vừa là một chiến binh vĩ đại, vừa là vị $guru$ cao quý."\n\nNgười ta đã nói như vậy về người kế vị [previous_guru.GetName], [target_character.GetName]. Thế sự đã đổi thay, người [ROOT.GetCountry.GetReligion.GetAdjective] không thể trông mong những kẻ thù tiềm tàng sẽ khoan dung. Vì vậy, họ đã cầm vũ khí chống lại những kẻ muốn biến vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] cùng các môn đồ [target_character.GetHerHis] thành những người tử vì đạo."
+ sikhism.6.a: "Gươm đao sẽ thay thế vương miện của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ sikhism.6.tt: "Mở khóa [ShowLawName('guru_hargobind_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.7.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.7.desc: "Người kế vị [previous_guru.GetName], [target_character.GetName], đã được rèn luyện để chuẩn bị tiếp nhận quyền đạo sư, và giờ đây thời khắc ấy đã đến. Dù được truyền dạy võ nghệ và việc duy trì đạo quân do người tiền nhiệm [target_character.GetHerHis] gây dựng, [target_character.GetNameWithNoTooltip] lại có tính tình ôn hòa hơn; lòng trắc ẩn dành cho muôn loài thôi thúc [target_character.GetHerHim] tìm kiếm giải pháp ngoại giao."
+ sikhism.7.a: "Đã đến lúc thôi binh đao và chữa lành những vết thương."
+ sikhism.7.tt: "Mở khóa [ShowLawName('guru_har_rai_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.8.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.8.desc: "Thân xác [previous_guru.GetName] đã lìa trần, để lại một người kế vị còn rất trẻ gánh vác trọng trách. [target_character.GetName] được xem là ứng viên thích hợp hơn những người khác, vốn đặt sự thực dụng ngoại giao lên trên lòng trung thành với đức tin. Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của chúng ta tuy không thiếu lòng mộ đạo hay nhân từ, nhưng tuổi đời non trẻ khiến những lựa chọn ngoại giao của chúng ta bị hạn chế."
+ sikhism.8.a: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] vẫn là phúc lành của chúng ta."
+ sikhism.8.tt: "Mở khóa [ShowLawName('guru_har_krishan_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.9.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.9.desc: "[previous_guru.GetName] đã bất hạnh qua đời. Sau một thời gian rối ren vì chưa rõ ai sẽ kế vị, [target_character.GetName] được chọn làm vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới. Từng là một [target_character.GetWomanMan] sống ẩn dật, [target_character.GetSheHe] nay đã đảm đương trọng trách và chứng tỏ mình là một nhà lãnh đạo cương nghị. Dù bản thân bác bỏ các nghi lễ và tập tục tế tự, [target_character.GetSheHe] vẫn nhận lấy sứ mệnh bảo vệ không chỉ tôn giáo của các tín đồ mình, mà cả những người tị nạn [ShowReligionAdjective('hindu')] chạy đến lãnh thổ chúng ta để trốn khỏi cảnh bách hại."
+ sikhism.9.a: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta là Chân Vương và là tấm khiên che chở người bị áp bức."
+ sikhism.9.tt: "Mở khóa [ShowLawName('guru_tegh_bahadur_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.10.title: "[target_character.GetNameWithNoTooltip]"
+ sikhism.10.desc: "Cùng với cái chết của [previous_guru.GetName], các tín đồ [ROOT.GetCountry.GetReligion.GetAdjective] một lần nữa phải đối mặt với sự thù địch từ những kẻ thù chính trị và tôn giáo. Người kế vị [previous_guru.GetHerHis], [target_character.GetName], quyết tâm thống nhất dân chúng và tập hợp những người sẵn sàng hy sinh tính mạng vì vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] của họ. Những thập niên sắp tới sẽ mở đường cho sự ra đời của [ShowLawName('khalsa_law')], đoàn thể những người được khai tâm vào đức tin qua nghi lễ của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle]; danh tiếng [target_character.GetNameWithNoTooltip] sẽ còn lưu truyền mãi trong sử sách."
+ sikhism.10.a: "[ShowLawNameWithNoTooltip('khalsa_law')] thuộc về [ROOT.GetCountry.GetReligion.GetGodName], thắng lợi cũng thuộc về [ROOT.GetCountry.GetReligion.GetGodName]!"
+ sikhism.10.tt: "Mở khóa [ShowLawName('guru_gobind_singh_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+ sikhism.10.khalsa.tt: "Mở khóa [ShowLawName('khalsa_law')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.11.title: "[ShowWorkOfArtNameWithNoTooltip('guru_granth_sahib')]"
+ sikhism.11.desc: "[previous_guru.GetName] đã khuất, nhưng quyền đạo sư được trao lại cho một đấng sẽ không bao giờ qua đời. Bộ thánh thư mang tên [ShowPolicyName('adi_granth')], vốn được [GetCharacter('guru_arjan').GetName] biên soạn và được các vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp sau [GetCharacter('guru_arjan').GetHerHim] bổ sung, đã được [previous_guru.GetNameWithNoTooltip] chỉ định làm người kế vị cuối cùng dẫn dắt dân tộc [ROOT.GetCountry.GetReligion.GetAdjective]: [ShowWorkOfArtName('guru_granth_sahib')]. Từ nay, mọi thắc mắc mà tín đồ [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip] muốn thỉnh vấn vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ được giải đáp bằng tri thức chứa đựng trong bộ thánh thư ấy."
+ sikhism.11.a: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] là đấng hoàn thành mọi ước nguyện trong tâm."
+ sikhism.11.b: "Ai mong gặp [ROOT.GetCountry.GetReligion.GetGodName] sẽ tìm thấy Ngài trong những thánh ca của bộ kinh."
+ sikhism.11.tt: "Mở khóa [ShowLawName('guru_granth_sahib_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
+
+ sikhism.12.title: "$guru$ tại [target_location.GetNameWithNoTooltip]"
+ sikhism.12.desc: "Tin tức về một người được vài kẻ gọi là $guru$ đã truyền đến [target_location.GetName]. [target_character.GetSheHe|U] tuyên bố đã nhận được mặc khải, được Thiên ý gọi rời quê nhà để đến những miền đất xa xôi, truyền bá thông điệp về Đấng Thượng Đế duy nhất chân chính.\n\nCác môn đồ địa phương của [target_character.GetHerHis] khăng khăng rằng Thượng Đế ấy hiển hiện trong mọi tôn giáo, kể cả [ROOT.GetCountry.GetReligion.GetName], và bênh vực [target_character.GetName] rằng [target_character.GetSheHe] chỉ đang khai mở chân lý vốn có trong đức tin của chúng ta. Tuy nhiên, không thể phủ nhận rằng những giáo huấn này bác bỏ nghi lễ và truyền thống của chúng ta, khiến dân chúng rời xa chính đạo [ROOT.GetCountry.GetReligion.GetNameWithNoTooltip]."
+ sikhism.12.a: "Miễn là họ nộp thuế, muốn tin điều gì cũng được."
+ sikhism.12.b: "Chúng ta không nghe lời đám dị giáo ấy!"
+ sikhism.12.b.tt: "Toàn bộ [pops|e] [ShowReligionAdjective('hindu')] và [ShowReligionGroupAdjective('muslim')] tại [target_location.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
+
+ sikhism.13.title: "Dòng truyền thừa $character_title_guru$ đoạn tuyệt"
+ sikhism.13.desc: "Thế giới [ShowReligionName('sikhism')] đang rơi vào hỗn loạn sau khi dòng truyền thừa $character_title_guru$ bị đoạn tuyệt. Với tư cách những tín đồ [ShowReligionAdjectiveWithNoTooltip('sikhism')] trung thành, chúng ta phải khôi phục dòng truyền thừa ấy trên lãnh thổ mình, bảo đảm một dòng $character_title_guru$ mới được thiết lập tại [target_location.GetName] cùng với [guru_country.GetLongName]."
+ sikhism.13.a: "Vị $character_title_guru$ [ShowReligionAdjectiveWithNoTooltip('sikhism')] không bao giờ có thể qua đời."
+ sikhism.13.b: "Chính chúng ta sẽ dẫn dắt kỷ nguyên mới này."

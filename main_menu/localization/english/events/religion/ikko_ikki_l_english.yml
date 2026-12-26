@@ -1,0 +1,62 @@
+﻿l_english:
+ ikko_ikki.1.title: "Cuộc nổi dậy của $ikko_ikki$!"
+ ikko_ikki.1.desc: "Sự bất mãn trước cảnh chiến tranh triền miên đã khiến một nhóm nông dân, tăng lữ và tiểu địa chủ, theo phái [target_io.GetName] thuộc [ShowReligionGroupName('buddhist')], công khai lên tiếng phản kháng sự cai trị của [target_character.GetName]. Nếu chúng ta không hành động cương quyết và nhanh chóng trấn áp nhóm người ô hợp này, tình trạng bất ổn có thể lan rộng và càng làm mất ổn định lãnh thổ của chúng ta."
+ ikko_ikki.1.a: "Đưa chúng vào khuôn phép!"
+ ikko_ikki.1.b: "Tránh làm tình hình thêm căng thẳng."
+
+ ikko_ikki.2.title: "$ikko_ikki$ lan đến [ROOT.GetCountry.GetNameWithNoTooltip]!"
+ ikko_ikki.2.desc: "Những rắc rối ngày càng gia tăng của nước láng giềng [target_country.GetFlavorRank] với $ikko_ikki$ đã lên đến đỉnh điểm, dẫn tới các cuộc đụng độ quân sự. Sự tàn khốc của giao tranh khiến những người sống sót thuộc phái Nhất Tâm tràn sang [ROOT.GetCountry.GetFlavorRank] của chúng ta; những toán nông dân, tăng lữ và tiểu địa chủ này đã gia tăng lực lượng nhờ thu hút thêm tín đồ trong chính dân chúng ta. Chúng chắc chắn sẽ tiếp tục gây thêm nhiều rắc rối nếu chúng ta không hành động mau lẹ và dứt khoát."
+ ikko_ikki.2.a: "$ikko_ikki.1.a$"
+ ikko_ikki.2.b: "$ikko_ikki.1.b$"
+ 
+ ikko_ikki.3.title: "[target_io.GetNameWithNoTooltip]"
+ ikko_ikki.3.desc: "Trong thời buổi tao loạn này, ngày càng nhiều người tìm đến tôn giáo để cầu xin sự chỉ dẫn và chở che. [ShowReligionGroupName('buddhist')] đã thấm sâu vào xã hội chúng ta từ lâu, song gần đây số tín đồ tăng nhanh chóng, và ngày càng nhiều truyền thống [ShowReligionGroupAdjectiveWithNoTooltip('buddhist')] len lỏi vào đời sống thường nhật của người dân [ROOT.GetCountry.GetAdjective].\n\nMột trong những truyền thống mới ấy là phái [target_io.GetName], một nhánh của [ShowPolicyName('pure_land_school_policy')], hình thành từ giáo lý của [ShowPolicyName('tiantai_policy')]. Lời hứa hẹn về sự cứu độ và cơ hội đổi đời trong cộng đồng tín đồ đang thu hút đông đảo người theo, khiến giáo lý của phái này lan truyền khắp [ROOT.GetCountry.GetFlavorRank], nơi dân chúng tập hợp thành những nhóm được gọi là $ikko_ikki$."
+ ikko_ikki.3.a: "Lòng nhiệt thành này thật đáng khích lệ! Hãy bảo trợ phong trào ấy."
+ sect_gains_favor_tt: "[target_io.GetName] sẽ nhận được #Y 10#! $sect_favor$"
+ ikko_ikki.3.b: "Khó lòng phản đối niềm tin mãnh liệt của những người mộ đạo."
+ ikko_ikki.3.c: "Hãy áp đặt những hạn chế nghiêm ngặt đối với mọi điều có thể trao thêm quyền lực cho người nghèo."
+
+ ikko_ikki.4.title: "Jinaichō"
+ ikko_ikki.4.desc: "Các cộng đồng tín đồ phái [target_io.GetName] bắt đầu phát triển thành những thị trấn nhỏ quanh các ngôi chùa [ShowReligionGroupName('buddhist')] lớn trong [ROOT.GetCountry.GetFlavorRank]. Những khu định cư này được gọi là #italic Jinaichō#! hoặc #italic Jinaimachi#! vì nằm trong khuôn viên [ShowBuildingTypeName('temple')]. Chúng không chỉ có ảnh hưởng về mặt tâm linh, mà còn tập hợp lực lượng phòng vệ riêng, từ các địa chủ cấp thấp gọi là Jizamurai cho đến nông dân và tăng lữ mang vũ khí. Với hình thức tự quản, những cộng đồng này đe dọa quyền uy của [ROOT.GetCountry.GetFlavorRank] đang cai quản vùng đất xung quanh.\n\nMột cộng đồng như vậy đã hình thành quanh một [ShowBuildingTypeNameWithNoTooltip('temple')] tại [target_location.GetName]. Dù chúng ta có thể thu được lợi ích từ sự ủng hộ của họ, sự kết hợp đầy nguy hiểm giữa lòng nhiệt thành tôn giáo, vũ khí và quyền tự trị này có thể đe dọa sự ổn định của [ROOT.GetCountry.GetFlavorRank]."
+ ikko_ikki.4.a: "Phải triệt hạ những ổ ong vò vẽ này."
+ ikko_ikki.4.b: "Hãy tìm cách hợp tác với đạo quân của những người mộ đạo."
+ ikko_ikki.4.c: "Cho phép xây dựng thêm các thị trấn chùa."
+
+ ikko_ikki.5.title: "Căng thẳng xã hội"
+ ikko_ikki.5.desc: "$ikko_ikki$ tại [ROOT.GetCountry.GetFlavorRank] của chúng ta ngày càng lớn mạnh, đông đảo và, trên hết, táo tợn hơn. Quan chức báo cáo rằng đôi khi viên thu thuế của triều đình đến một ngôi làng thì người thuộc phái [target_io.GetName] đã thu thuế trước. Thương nhân cũng không còn cảm thấy an toàn khi đi qua những cộng đồng này. $ikko_ikki$ nay đã mạnh đến mức nhiều người bắt đầu chất vấn những đặc quyền mà họ được hưởng."
+ ikko_ikki.5.a: "Đó vốn là quyền của họ."
+ ikko_ikki.5.b: "Họ không được phép mở rộng ra ngoài ranh giới hiện tại."
+ ikko_ikki.5.c: "Không thể dung thứ cho sự ngạo mạn của họ!"
+
+ ikko_ikki.6.title: "Chấm dứt quyền tự quản tôn giáo"
+ ikko_ikki.6.desc: "$ikko_ikki$ đã bị kiềm chế, và những thị trấn dưới quyền họ đã bị giải thể. Tín đồ của họ bị tước vũ khí, còn các quan chức của chúng ta giờ đây là những người duy nhất có quyền thu phí qua lại, thu thuế và tổ chức phòng thủ trước ngoại bang."
+ ikko_ikki.6.a: "Trật tự đã được khôi phục."
+ ikko_ikki_no_longer_available.tt: "Chúng ta sẽ không còn được tiếp cận [religious_faction|e] $ikko_ikki$ nữa"
+ ikko_ikki.6.b: "Một lần nữa, hãy tìm niềm an ủi trong đức tin [target_io.GetNameWithNoTooltip]."
+
+ ikko_ikki.7.title: "Quyền lực song hành"
+ ikko_ikki.7.desc: "Các cộng đồng $ikko_ikki$ dường như sẽ tồn tại lâu dài. Dù đã cố bảo toàn quyền uy của mình, chúng ta cũng nhượng lại nhiều quyền hạn và đặc quyền đáng kể cho các Jinaichō của họ; có vẻ những cộng đồng này sẽ tiếp tục giữ vai trò quan trọng trong xã hội."
+ ikko_ikki.7.a: "Họ sẽ phụng sự mục đích của chúng ta."
+ ikko_ikki.7.b: "Ảnh hưởng của họ đang gia tăng quá mức."
+
+ ikko_ikki.8.title: "Sự ủng hộ dành cho $ikko_ikki$"
+ ikko_ikki.8.desc: "Trong một thời gian, chúng ta đã bảo trợ sự phát triển của các cộng đồng chùa chiền thuộc phái [target_io.GetName], bởi vậy chúng ta dần gắn liền với $ikko_ikki$. Các thủ lĩnh của những cộng đồng chùa chiền [ShowReligionGroupAdjective('buddhist')] có thể nắm giữ ảnh hưởng lớn trong xã hội, nhưng họ cũng là những người ủng hộ nhiệt thành cho [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+ ikko_ikki.8.a: "Tiếp tục ủng hộ họ; họ rất hữu ích."
+ ikko_ikki.8.b: "Có lẽ chúng ta đã dành cho họ quá nhiều sự hậu thuẫn."
+
+ ikko_ikki.9.title: "Phật A Di Đà"
+ ikko_ikki.9.desc: "Sự ủng hộ lâu dài của chúng ta dành cho phái [target_io.GetName] không phải lúc nào cũng êm thấm; trong nhiều tình huống, dường như tại [ROOT.GetCountry.GetName] tồn tại hai quyền lực song hành. Dẫu vậy, theo nhiều người trong [ROOT.GetCountry.GetFlavorRank] của chúng ta, $ikko_ikki$ hẳn đã không thể phát triển đến mức hiện nay nếu thiếu sự bảo hộ của chúng ta.\n\nTrước những biến chuyển tôn giáo gần đây, nhiều người mong chúng ta đưa các thủ lĩnh $ikko_ikki$ lên những chức vị cao và chính thức bảo trợ đức tin của họ dưới danh nghĩa [ROOT.GetCountry.GetFlavorRank]. Tuy nhiên, với nhiều người khác, đó sẽ là sự xúc phạm nghiêm trọng đối với truyền thống lâu đời của chúng ta."
+ ikko_ikki.9.a: "Chúng ta không thể hoàn toàn quay lưng với truyền thống tổ tiên."
+ ikko_ikki.9.b: "#italic Namu Amida Butsu#!. Chúng ta phải đón nhận tín ngưỡng của họ và tôn lập tín ngưỡng ấy."
+ ikko_ikki.9.c: "#italic Namu Amida Butsu#!. Các cộng đồng của họ sẽ được trao toàn quyền."
+ ikko_ikki.9.d: "#italic Namu Amida Butsu#!, nhưng chúng ta không thể để họ cai trị."
+ ikko_ikki_lots_of_mahayana.tt: "Nhiều [pops|e] của chúng ta sẽ cải đạo sang [ShowReligionName('mahayana')]"
+
+ ikko_ikki.10.title: "$ikko_ikki$"
+ ikko_ikki.10.desc: "Sự trỗi dậy gần đây của đức tin [target_io.GetName] tại [target_origin_country.GetLongName] báo hiệu một biến chuyển quan trọng đối với mọi quốc gia [ShowReligionAdjective('shinto')], vốn sẽ phải quyết định cách ứng xử với phe phái mới nổi này. Dù họ chọn ủng hộ đức tin mới hay xa lánh tín đồ của nó, không thể phủ nhận rằng ảnh hưởng của phong trào sẽ lan tới khắp nơi."
+ ikko_ikki.10.a: "Những thời cuộc đáng chú ý đang chờ phía trước."
+ ikko_ikki_enabled.tt: "Giờ đây chúng ta có thể sử dụng [religious_faction|e] $ikko_ikki$"
+
+ ikko_ikki.11.title: "$ikko_ikki.6.title$"
+ ikko_ikki.11.desc: "Các toán $ikko_ikki$ đã bị giải thể hoàn toàn, và không còn ai theo đức tin của họ nữa. Thời kỳ lãnh thổ chúng ta phải chịu cảnh tàn phá bởi những biến động tôn giáo do họ gây ra đã lùi xa; [target_origin_country.GetLongName] vừa công khai tuyên bố các tín đồ $ikko_ikki$ đã bị tận diệt, khiến nhiều người thở phào nhẹ nhõm."
+ ikko_ikki.11.a: "Đức tin của họ không đủ vững mạnh."
