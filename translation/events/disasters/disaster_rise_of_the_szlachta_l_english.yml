@@ -1,0 +1,45 @@
+﻿l_english:
+  rise_of_the_szlachta.1.title: "Sự trỗi dậy của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+  rise_of_the_szlachta.1.desc: "Mưu đồ chính trị nội bộ thường đan xen với cuộc tranh đoạt quyền lực không hồi kết. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] từ lâu vẫn tự nhận mình là những người bảo hộ tối cao của vương quốc, luôn đặt [ROOT.GetCountry.GetName] cùng lợi ích của quốc gia lên hàng đầu.\n\nThế nhưng, xem ra quyền lực tuyệt đối quả thực dẫn đến sự tha hóa tuyệt đối, và chính họ cũng đã sa vào những tham vọng ngây thơ của mình. Không chỉ khước từ quyền tối thượng của chúng ta, họ còn công khai chất vấn tính chính danh của chính nền tảng quốc gia!"
+  rise_of_the_szlachta.1.a: "Chúng dám cả gan đến thế ư?"
+  
+  rise_of_the_szlachta.2.title: "Những đòi hỏi đặc quyền"
+  rise_of_the_szlachta.2.desc: "Những kẻ kền kền tham lam như [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] luôn tìm cách cắm những móng vuốt tham tàn vào khối quyền lực và ảnh hưởng béo bở. Do địa vị hiện thời của chúng ta đã suy yếu trước nhiều nhân vật thế lực trong vương quốc, đại diện của cả hai đẳng cấp này một lần nữa lại xuất hiện tại triều đình, mưu cầu mở rộng quyền uy vốn đã ăn sâu bén rễ của họ."
+  rise_of_the_szlachta.2.a: "Hãy trao điều ấy cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+  rise_of_the_szlachta.2.b: "Chi bằng ủng hộ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
+  rise_of_the_szlachta.2.c: "Ta chẳng màng tiếng tru của lũ chó điên!"
+  
+  rise_of_the_szlachta.3.title: "Tranh chấp giữa các đẳng cấp"
+  rise_of_the_szlachta.3.desc: "Những cuộc tranh đoạt quyền lực chẳng bao giờ diễn ra trong yên lặng. Phần lớn thời gian, xung đột giữa các đẳng cấp thế lực nhất đều leo thang thành đối đầu công khai. Đáng tiếc, lần này cũng không ngoại lệ: thành viên của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đe dọa nổi loạn nếu những yêu sách loại trừ lẫn nhau của họ không được đáp ứng tại [target_location.GetName]."
+  rise_of_the_szlachta.3.a: "Chúng ta sẽ đứng về phía [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
+  rise_of_the_szlachta.3.b: "Hãy đứng về phía [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+  based_on_burghers_estate_power_tt: "Dựa trên [estate_power|e] của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]:"
+  based_on_burghers_estate_satisfaction_tt: "Dựa trên [estate_satisfaction|e] hiện tại của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]:"
+  based_on_nobles_estate_power_tt: "Dựa trên [estate_power|e] hiện tại của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]:"
+  estate_satisfaction_burghers_tt: "Chịu tác động bởi mức hài lòng hiện tại của đẳng cấp này"
+  
+  rise_of_the_szlachta.4.title: "Sự ủng hộ của dân chúng"
+  rise_of_the_szlachta.4.desc: "Tranh luận là thú tiêu khiển sôi nổi giữa các đẳng cấp đang chi phối vận mệnh thần dân. Khi nỗ lực thông qua những cải cách trọng yếu dưới ánh mắt tham lam của những kẻ hiện diện trong nghị sự, chúng ta không khỏi nhận thấy công việc sẽ suôn sẻ hơn đáng kể nếu chấp thuận theo đuổi một số nghị trình do những nhân vật thế lực ấy đề xuất."
+  rise_of_the_szlachta.4.a: "Hãy dựa vào [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+  rise_of_the_szlachta.4.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] sẽ trợ giúp chúng ta."
+  rise_of_the_szlachta.4.c: "Chúng ta chẳng cần chỗ dựa nào."
+  
+  rise_of_the_szlachta.5.title: "Các đẳng cấp đòi triệu tập phiên họp [ROOT.GetCountry.GetGovernment.GetParliament.GetName]"
+  rise_of_the_szlachta.5.desc: "Chính sự tại triều đình của những nhân vật thế lực trong cương vực chúng ta phần lớn phụ thuộc vào nghị sự của [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Việc đã lâu chúng ta không triệu tập phiên họp bắt đầu khơi dậy sự bất mãn trong hàng ngũ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')]."
+  rise_of_the_szlachta.5.a: "Được thôi, chúng ta sẽ lắng nghe họ."
+  rise_of_the_szlachta.5.b: "Triệu tập phiên họp thì được, nhưng không dành cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]!"
+  rise_of_the_szlachta.5.c: "Ta không nhận lệnh từ đám cận thần tầm thường."
+  based_on_crown_estate_power_tt: "Dựa trên [estate_power|e] của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]:"
+  
+  rise_of_the_szlachta.6.title: "Chiến thắng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+  rise_of_the_szlachta.6.desc: "Nhiều năm tranh đấu nội bộ đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] suy kiệt, chỉ còn là cái bóng của chính mình thuở trước. Bằng mưu mô, những thỏa thuận hậu trường và nạn tham nhũng tràn lan, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã thành công xác lập vị thế quyền lực tối cao và duy nhất trong quốc gia."
+  rise_of_the_szlachta.6.a: "Điều này có ý nghĩa gì đối với thần dân?"
+  
+  rise_of_the_szlachta.7.title: "Chiến thắng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]"
+  rise_of_the_szlachta.7.desc: "Khởi đầu là một cuộc chính biến nhằm vào [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] theo ý muốn của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], sự việc nhanh chóng phơi bày rằng nhiều thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã âm thầm vui hưởng những toan tính trong bóng tối. Chỉ bằng một đòn chớp nhoáng cùng ảnh hưởng không gì ngăn nổi, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đã đoạt lấy quyền lực từ tay [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và tự lập mình thành thế lực cai trị tối cao trên lãnh thổ chúng ta, dù kết cục tốt hay xấu."
+  rise_of_the_szlachta.7.a: "Một bước ngoặt thật lạ lùng..."
+  
+  rise_of_the_szlachta.8.title: "Chiến thắng của Vương thất"
+  rise_of_the_szlachta.8.desc: "Ít ai ngờ [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] có thể vượt qua biến cố này mà không tổn hại. Thế nhưng, trái với mọi dự liệu và trong bước ngoặt đầy kịch tính, [target_character.GetName] không những đẩy lùi ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], mà còn khôi phục niềm tin vào quyền lực trung ương, mở ra một kỷ nguyên mới cho [ROOT.GetCountry.GetName] và thần dân."
+  rise_of_the_szlachta.8.a: "Cuối cùng cũng thành công!"
+  has_had_struggle_for_royal_power_disaster_tt: "Đã kết thúc thành công [disaster|e] #Y Cuộc tranh đoạt Vương quyền#!";
