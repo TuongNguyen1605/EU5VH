@@ -1,0 +1,67 @@
+﻿l_english:
+ twilight_of_the_tsardom.1.title: "Hoàng hôn của $rank_empire_bulgarian$"
+ twilight_of_the_tsardom.1.desc: "Sức mạnh từng đưa cờ hiệu của chúng ta tung hoành khắp [ShowRegionName('balkan_region')] nay suy giảm theo từng năm tháng. Quyền uy của ta ngày càng rỗng tuếch, trong khi quân thù từ bốn phía lấn tới. Những vết thương do chiến tranh và tranh chấp nội bộ trong quá khứ gây ra vẫn chưa lành; nếu không hành động quyết đoán, [GetCountry('BUL').GetFlavorRank] chẳng bao lâu nữa sẽ chỉ còn là ký ức. Ta phải làm mọi điều có thể để ngăn thảm họa sụp đổ từng giáng xuống Đế quốc [GetCountry('BUL').GetAdjective] thứ nhất."
+ twilight_of_the_tsardom.1.a: "[GetCountry('BUL').GetFlavorRank] quyết không khuất phục!"
+ twilight_of_the_tsardom.1.a.tt: "Nếu kết thúc [disaster|e] $twilight_of_the_tsardom$ mà không sở hữu [ShowLocationName('constantinople')], những điều sau sẽ xảy ra:"
+ twilight_of_the_tsardom.1.a.tt2: "Nếu kết thúc [disaster|e] $twilight_of_the_tsardom$ khi chúng ta cũng sở hữu [ShowLocationName('constantinople')], những điều sau sẽ xảy ra:"
+ twilight_of_the_tsardom.1.a.tt3: "Nếu kết thúc [disaster|e] $twilight_of_the_tsardom$ khi chúng ta cũng sở hữu [ShowLocationName('constantinople')] và là một [regional_power|e], những điều sau sẽ xảy ra:"
+ twilight_of_the_tsardom.1.historical_info: "Sau khi Ivan Asen II qua đời năm 1241, Bulgaria bước vào thời kỳ kéo dài với nền cai trị yếu kém, giới quý tộc tranh giành quyền lực và các cuộc tập kích của quân Mông Cổ. Các vị quân chủ kế tiếp đều không thể chống lại sự xâm lấn từ bên ngoài, khiến lãnh thổ quốc gia tổn thất nghiêm trọng. Bất ổn nội bộ lên đến đỉnh điểm trong cuộc nổi dậy của Ivaylo, rồi tiếp diễn qua nhiều thập niên nội chiến và sự can thiệp của ngoại bang. Dẫu Bulgaria có một thời kỳ phục hưng ngắn ngủi vào đầu thế kỷ XIV, thất bại tại Velbazhd năm 1330 cùng áp lực ngoại bang tái diễn đã khiến đất nước suy yếu, ngày càng dễ bị tổn thương vào năm 1337. Quốc gia suy kiệt ấy chẳng bao giờ hồi phục sau cuộc đấu tranh này, và cuối cùng sẽ sụp đổ dưới tay người Ottoman."
+ 
+ twilight_of_the_tsardom.2.title: "$rank_empire_bulgarian$ Trường tồn"
+ twilight_of_the_tsardom.2.desc: "Vượt ngoài mọi dự liệu, $rank_empire_bulgarian$ đã đứng vững qua bao năm tháng hỗn loạn, mưu mô và suy thoái. Dẫu những vết thương vẫn còn đó và quốc gia chưa thể hoàn toàn phục hồi, chúng ta đã kiên cường tồn tại trong khi nhiều kẻ từng tin rằng ta sẽ sụp đổ. Hoàng hôn đã qua, song liệu bình minh mới có đến hay không vẫn còn phải chờ thời gian phán xét."
+ twilight_of_the_tsardom.2.a: "Ta sẽ dựng lại những gì đã mất."
+ twilight_of_the_tsardom_modifier_removal_tt: "[ShowModifier('bul_powerful_local_elites')] sẽ bị loại bỏ khỏi mọi địa điểm thuộc quyền sở hữu hiện đang mang điều chỉnh này"
+ 
+ twilight_of_the_tsardom.3.title: "[GetCountry('BUL').GetNameWithNoTooltip] Trỗi dậy"
+ twilight_of_the_tsardom.3.desc: "Từ vực sâu khủng hoảng, [GetCountry('BUL').GetName] đã vươn lên, vừa được phục hồi vừa thêm phần cương nghị. Việc chiếm được [ShowLocationName('constantinople')] là chiến công mà ít ai có thể hình dung trong những ngày đen tối nhất của biến loạn. $rank_empire_bulgarian$ nay đã trở thành thế lực thống trị tại [ShowRegionName('balkan_region')], và tất cả những kẻ từng nghi ngờ sức mạnh của chúng ta giờ đây phải nhìn nhận sự phục hưng ấy."
+ twilight_of_the_tsardom.3.a: "Hãy để thế gian nhận biết sức mạnh của ta!"
+ 
+ twilight_of_the_tsardom.4.title: "Bình minh của Đế quốc mới"
+ twilight_of_the_tsardom.4.desc: "$rank_empire_bulgarian$ [GetCountry('BUL').GetAdjective], từng đứng bên bờ sụp đổ, nay đã sánh vai cùng những quốc gia hùng mạnh nhất thế gian. Trong cuộc đấu tranh sinh tồn, chúng ta tìm thấy sức mạnh và hy vọng, kết tinh thành sự trỗi dậy của một đế quyền mới. Với [ShowLocationName('constantinople')] trong tay, vận mệnh đã định rằng chúng ta sẽ lưu danh trong sử sách. Mong ngày này được ghi nhớ là buổi khai sinh Đế quốc [GetCountry('BUL').GetAdjectiveWithNoTooltip] thứ ba!"
+ twilight_of_the_tsardom.4.a: "Kỷ nguyên hoàng kim bắt đầu từ hôm nay!"
+ 
+ twilight_of_the_tsardom.5.title: "Giới tinh hoa địa phương nghi ngờ quyền uy của ta"
+ twilight_of_the_tsardom.5.desc: "Giới tinh hoa vùng miền tại [target_location.GetName] đã bắt đầu hành xử độc lập, phớt lờ chiếu lệnh của ta và cai trị đất đai như thể họ là những quân chủ có chủ quyền. Được khích lệ bởi quyền lực trung ương suy yếu, những kẻ khác có thể sớm noi theo. Nếu không hành động quyết đoán, tình trạng này có thể dẫn đến sự phân liệt nghiêm trọng hơn."
+ twilight_of_the_tsardom.5.a: "Ta còn những mối bận tâm trọng đại hơn."
+ twilight_of_the_tsardom.5.b: "Tái lập quyền kiểm soát đối với [target_location.GetNameWithNoTooltip]."
+ 
+ twilight_of_the_tsardom.6.title: "Triều thần bị buộc tội phản quốc"
+ twilight_of_the_tsardom.6.desc: "Một cố vấn thân tín của chúng ta, [target_character.GetName], đang bị nghi ngờ nghiêm trọng. [target_character.GetSheHe|U] bị cáo buộc nhận tiền của một thế lực ngoại bang để tiết lộ những tin tức mật về $rank_empire_bulgarian$. Dẫu chưa tìm thấy bằng chứng rõ ràng, chỉ riêng lời buộc tội cũng đã khuấy động nỗi bất an trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Nếu bỏ qua việc này, kẻ phản bội có thể tự do hành động giữa hàng ngũ thân cận; song nếu vội vàng, một bề tôi trung thành có thể bị trừng phạt oan khuất."
+ twilight_of_the_tsardom.6.a: "Lập tức cách chức [target_character.GetHerHim]!"
+ twilight_of_the_tsardom.6.b: "Ắt hẳn đây chỉ là lời đồn..."
+ 
+ twilight_of_the_tsardom.7.title: "Binh sĩ nổi loạn trong quân đội"
+ twilight_of_the_tsardom.7.desc: "Sĩ khí quân đội đang suy sụp khi binh sĩ chưa được trả lương liên tục oán trách, còn các sĩ quan chật vật duy trì kỷ cương. Tiền lương ngày càng chậm trễ, hệ thống chỉ huy suy yếu qua từng ngày; chúng ta có nguy cơ biến những người lính từng là trụ cột sức mạnh thành mối họa đối với chính quốc gia."
+ twilight_of_the_tsardom.7.a: "Thanh toán đầy đủ số tiền còn nợ họ."
+ twilight_of_the_tsardom.7.b: "Ta không đủ khả năng chi trả."
+ twilight_of_the_tsardom.7.c: "Dập tắt cuộc binh biến trước khi nó lan rộng!"
+ 
+ twilight_of_the_tsardom.8.title: "Một nước phụ thuộc bất phục"
+ twilight_of_the_tsardom.8.desc: "Tin đồn đã truyền đến kinh đô rằng giới tinh hoa của [subject_target.GetName] ngày càng ngang ngạnh, bí mật âm mưu và thăm dò giới hạn lòng trung thành của họ. Dẫu chưa công khai nổi loạn, các nguồn tin đáng tin cậy báo rằng [subject_target.GetGovernment.GetCourtTitle] của họ đang đầy rẫy những lời bàn tán về độc lập."
+ twilight_of_the_tsardom.8.a: "Xoa dịu họ bằng những nhượng bộ."
+ twilight_of_the_tsardom.8.b: "Hiện thời, ta khó lòng làm được gì."
+ 
+ twilight_of_the_tsardom.9.title: "Đồn trú chưa được trả lương"
+ twilight_of_the_tsardom.9.desc: "Quân phòng thủ đồn trú tại [target_location.GetName] đang trở nên bất mãn. Họ cáo buộc các quan cai trị địa phương bỏ mặc công sự phòng thủ và không trả lương xứng đáng cho đồn quân. Những binh sĩ được giao trọng trách bảo vệ pháo đài trọng yếu che chở toàn bộ [target_area.GetName] nay chẳng còn thấy lý do để trung thành với vương quyền không thể chu cấp cho họ."
+ twilight_of_the_tsardom.9.a: "Lập tức trả lương cho họ!"
+ twilight_of_the_tsardom.9.b: "Buộc giới tinh hoa địa phương thanh toán."
+ twilight_of_the_tsardom.9.c: "Ta không thể xuất thêm ngân khoản."
+ 
+ twilight_of_the_tsardom.10.title: "Các đẳng cấp tranh chấp"
+ twilight_of_the_tsardom.10.desc: "Quyền lực trung ương suy yếu trong những năm gần đây đã khiến các đẳng cấp trong $rank_empire_bulgarian$ thêm phần lấn lướt, mỗi bên đều tìm cách gia tăng ảnh hưởng đối với [GetEstateName('crown_estate')] vốn đã suy yếu. Những mối kình địch âm ỉ nay bùng phát thành thù địch công khai, khiến việc giữ thái độ trung lập ngày càng khó khăn. Khi có nguy cơ cả hai phe cùng quay lưng với ta, có lẽ ta vẫn có thể giành được lòng trung thành của một bên, đổi lại là sự chia rẽ sâu sắc hơn trong quốc gia."
+ twilight_of_the_tsardom.10.a: "Ta sẽ đứng về phía [first_estate.GetNameWithNoTooltip]."
+ twilight_of_the_tsardom.10.b: "Hãy bảo vệ quyền lợi của [second_estate.GetNameWithNoTooltip]."
+ twilight_of_the_tsardom.10.c: "Không đứng về phe nào trong cuộc tranh chấp này."
+ 
+ bul_restore_the_realms_unity: "Khôi phục sự thống nhất của quốc gia"
+ bul_restore_the_realms_unity_desc: "Những vùng đất từng là bộ phận không thể tách rời của [GetCountry('BUL').GetFlavorRank] đã thoát khỏi quyền kiểm soát của ta, không còn chịu sự cai quản của ngai vàng. Muốn vượt qua buổi hoàng hôn này, ta phải bảo đảm chúng được tái hợp với chính quốc. Nếu cần, sẽ dùng đến vũ lực..."
+ bul_reassert_our_authority: "Tái khẳng định quyền uy"
+ bul_reassert_our_authority_desc: "Sự suy yếu nội bộ của [GetCountry('BUL').GetName] đã khuyến khích nhiều thế lực tinh hoa khắp [GetCountry('BUL').GetFlavorRank] thách thức quyền uy của ta và cai trị đất đai như thể chẳng phải quy phục ai. Ta phải ngăn chặn sự phân liệt của quốc gia bằng cách tái lập quyền kiểm soát các lãnh địa ấy, buộc họ một lần nữa phải cúi mình trước ngai vàng."
+ bul_push_for_diplomatic_reintegration: "Thúc đẩy tái thống nhất bằng ngoại giao"
+ bul_push_for_diplomatic_reintegration_desc: "Để ngăn nội chiến bùng phát, chúng ta đã nhượng một phần lãnh thổ cho các lãnh chúa cai trị nhân danh mình. Giải pháp này có thể hữu hiệu trong ngắn hạn, song lợi ích lâu dài đòi hỏi ta phải xúc tiến việc tái thống nhất $rank_empire_bulgarian$ bằng con đường ngoại giao; một quốc gia chia cắt sẽ không thể tồn tại trước những thử thách sắp tới."
+ 
+ twilight_of_the_tsardom.11.title: "Bị kền kền vây quanh"
+ twilight_of_the_tsardom.11.desc: "Trong khi chúng ta còn chìm đắm trong tranh chấp nội bộ, các nước láng giềng cơ hội đang lượn quanh như kền kền chờ con mồi hấp hối. Cảm nhận được sự suy yếu, chúng theo dõi từng động thái của ta và kiên nhẫn chờ thời cơ xâu xé những gì còn sót lại của $rank_empire_bulgarian$. Gần đây, chúng ta được biết [target_country.GetName] đã tuyên bố chủ quyền đối với [border_claim_province.GetName], với ý định chiếm đoạt vùng đất ấy nếu có cơ hội."
+ twilight_of_the_tsardom.11.a: "Cứ để chúng thử vận may!"
+ twilight_of_the_tsardom.11.b: "Hối lộ chúng để từ bỏ yêu sách."
+ 

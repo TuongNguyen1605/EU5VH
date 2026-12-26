@@ -1,0 +1,79 @@
+﻿l_english:
+ 
+  #Events
+  time_of_troubles.1.title: "[ShowDisasterNameWithNoTooltip('time_of_troubles')]"
+  time_of_troubles.1.desc: "Nỗi tuyệt vọng bao trùm khi lời đồn phản loạn lan nhanh như lửa đồng. [ROOT.GetCountry.GetFlavorRank] từng hùng mạnh nay chao đảo vì lãnh đạo yếu kém và mùa màng thất bát. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] âm mưu chống lại [ROOT.GetCountry.GetGovernment.GetCourtTitle], nông dân đói khát vùng lên, ngoại bang rình rập chờ cơ hội. [ShowDisasterName('time_of_troubles')] mở đầu thời kỳ biến động thử thách bản lĩnh toàn dân. Quốc gia sẽ đứng vững hay bị cuốn phăng trong cơn bão loạn lạc?"
+  time_of_troubles.1.historical_info: "Thời kỳ Loạn lạc kéo dài từ khi Feodor Ivanovich, vị Sa hoàng cuối cùng của dòng tộc Rurik tồn tại suốt 700 năm, qua đời năm 1598, đến khi Mikhail Fyodorovich thuộc dòng tộc Romanov lên ngôi năm 1613. Nạn đói, dịch bệnh, bất ổn dân chúng và những kẻ mạo nhận đẩy đất nước vào một thập niên biến động, tạo cơ hội cho Thụy Điển và Ba Lan can thiệp."
+  time_of_troubles.1.a: "Ý chí kiên cường sẽ giúp chúng ta vượt qua."
+
+  time_of_troubles.2.title: "Sự điên loạn"
+  time_of_troubles.2.desc: "Trong vài tháng qua, hành vi thất thường của [target_character.GetShortName] ngày càng khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] và toàn thể [ROOT.GetCountry.GetFlavorRank] lo ngại. Những biểu hiện lập dị đã leo thang thành hành động khó lường, khiến cố vấn và triều thần bất an.\n\nMột số người thì thầm rằng [target_character.GetSheHe] đã hoàn toàn mất [target_character.GetHerHis] sự tỉnh táo, viện dẫn những cơn bộc phát kỳ quặc, quyết định quái dị và thái độ xa rời thực tại. Tình trạng bất ổn này còn kéo dài bao lâu trước khi làm tan rã nền trị chính?"
+  time_of_troubles.2.a: "Hãy để [target_character.GetShortNameWithNoTooltip] tiếp tục nắm quyền."
+  time_of_troubles.2.b: "Chúng ta sẽ tin cậy [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], những người ủng hộ [target_character_2.GetShortNameWithNoTooltip]!"
+
+  time_of_troubles.3.title: "Những năm cấm đoán"
+  time_of_troubles.3.desc: "[ROOT.GetCountry.GetFlavorRank] đang bị các thế lực nội bộ chi phối. Những kẻ mưu cầu lợi ích riêng thường gây sức ép lên [target_character.GetName], nhằm tác động đến các quyết sách của [target_character.GetHerHis].\n\nMột nhóm gồm các [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] yêu cầu cắt giảm quyền của [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], viện cớ cần ổn định quyền chiếm hữu ruộng đất trong thời buổi khó khăn. Biện pháp này sẽ định hình [ROOT.GetCountry.GetFlavorRank] nhiều năm tới."
+  time_of_troubles.3.a: "Chấp thuận biện pháp này."
+  time_of_troubles.3.b: "Đây là sự phản bội đối với thần dân!"
+  time_of_troubles.3.historical_info: "Việc nông dân Nga bị ràng buộc vào thân phận nông nô trong thế kỷ XVI diễn ra dần dần do chính sách nhà nước và biến chuyển kinh tế - xã hội. Ban đầu, họ còn được tự do chuyển điền trang. Năm 1581, Ivan IV ban hành #italic Những năm cấm đoán#! (zapovednye leta), hạn chế việc di chuyển nhằm ổn định thuế khóa và bảo đảm nhân lực cho địa chủ. Theo thời gian, biện pháp này trở thành vĩnh viễn."
+
+  time_of_troubles.4.title: "Nạn đói giáng xuống đất nước"
+  time_of_troubles.4.desc: "Những năm gần đây gây hậu quả khủng khiếp cho nhiều [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Giặc cướp, dịch bệnh và bất ổn kinh tế tàn phá khắp nơi. Mùa màng thất bát cùng thời tiết trái mùa gây nạn đói tại [target_area.GetName]. Nạn chết đói trên diện rộng sắp xảy ra.\n\nDân tị nạn đổ về [target_province.GetName], trong đó có [target_location.GetName], khiến nguồn lực địa phương quá tải. Thảm họa làm trầm trọng sự sụp đổ kinh tế và bất ổn, tạo mầm mống nổi dậy khắp [ROOT.GetCountry.GetFlavorRank]."
+  time_of_troubles.4.a: "Chúng ta sẽ không cứu giúp họ."
+  time_of_troubles.4.b: "Hãy gửi mọi vật phẩm cứu tế có thể dành dụm!"
+  pops_in_target_area_suffer_10_sat_tt: "[pops|e] của chúng ta tại [target_area.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+
+  time_of_troubles.5.title: "Tai họa giặc cướp"
+  time_of_troubles.5.desc: "Nạn đói và dịch bệnh đẩy phần lớn đất nước vào hỗn loạn. Tại [target_area.GetName], trật tự sụp đổ, biến nơi đây thành vùng đất vô pháp.\n\nCác toán giặc cướp mặc sức cướp phá làng mạc, phục kích lữ khách và khủng bố cư dân. Thiếu vắng quyền lực, dân chúng phải tự lo thân, trong khi phần còn lại của [ROOT.GetCountry.GetFlavorRank] vẫn vật lộn phục hồi."
+  time_of_troubles.5.a: "Cứ mặc cho chúng muốn làm gì thì làm."
+  time_of_troubles.5.b: "Gửi ngân khoản trợ giúp quan chức địa phương."
+  time_of_troubles.5.c: "Hay dụ thủ lĩnh của chúng bằng một chức vụ hoặc tước hiệu?"
+  every_location_in_area_severe_penalty_control_and_10_pop_sat_loss_tt: "Mọi [location|e] thuộc quyền sở hữu tại [target_area.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('control_severe_penalty')|+=2%] [control|e], và [pops|e] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+  every_location_in_area_mild_penalty_control_tt: "[location|e] của chúng ta tại [target_area.GetNameWithNoTooltip] chỉ mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e] nhờ viện trợ"
+  every_location_in_area_mild_penalty_control_brigand_leader_tt: "Đổi lấy một chức vụ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], [target_character_2.GetShortName] sẽ phần lớn chấm dứt hoạt động phi pháp tại [target_area.GetNameWithNoTooltip]"
+
+  time_of_troubles.6.title: "Kẻ kế vị giả mạo"
+  time_of_troubles.6.desc: "Một [target_character_2.GetWomanMan] tên [target_character_2.GetShortName] xuất hiện, tự nhận là [target_character_2.GetSisterBrother] em của [target_dead_heir.GetName], và có yêu sách chính thống đối với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle]. [target_character_2.GetShortNameWithNoTooltip] nhanh chóng thu hút người ủng hộ khắp [ROOT.GetCountry.GetFlavorRank], nhất là trong hàng ngũ đối thủ.\n\nGần đây, [target_character_2.GetShortNameWithNoTooltip] vượt biên vào [ROOT.GetCountry.GetNameWithNoTooltip] cùng quân ngoại bang và bản địa. [target_character_2.GetSheHe] được hậu thuẫn bởi những kẻ mong chúng ta sụp đổ."
+  time_of_troubles.6.historical_info: "Năm 1604, giữa thời kỳ Loạn lạc ở Nga, một nhân vật bí ẩn tự nhận là Dmitry, con trai đã chết của Ivan Bạo Chúa. Kẻ mạo danh được quý tộc Ba Lan và Giáo hội Công giáo hậu thuẫn, tiến vào Nga hứa hẹn ổn định. Hắn được tôn làm Sa hoàng năm 1605, nhưng chỉ một năm sau đã bị lật đổ. Huyền thoại Dmitry giả tiếp diễn, sinh ra thêm nhiều kẻ tiếm xưng khi Nga chìm sâu trong loạn lạc."
+  time_of_troubles.6.a: "Yêu sách của [target_character_2.GetHerHis|U] là sự xúc phạm đối với chúng ta."
+  fake_dmitry_pretender_rebels: "Phiến quân ủng hộ kẻ tiếm vị giả mạo"
+  rebellion_may_attract_foreign_aid_tt: "[target_rebel.GetName] có thể cầu viện nước ngoài để chống lại chúng ta"
+
+  time_of_troubles.7.title: "Bạo loạn vì lương thực"
+  time_of_troubles.7.desc: "Khí hậu biến đổi cùng nhiều năm sương giá bất thường đã biến đồng ruộng màu mỡ thành đất hoang. Nông dân mất hết phẩm giá và địa vị. Đám đông phẫn nộ tuần hành tại các khu định cư khắp [target_area.GetName], bất mãn với sự cai trị của [target_character.GetName] và đe dọa nổi dậy."
+  time_of_troubles.7.a: "Lũ nông dân đáng nguyền rủa!"
+  every_pop_in_area_loses_15_sat_tt: "[pops|e] của chúng ta tại [target_area.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+ 
+  time_of_troubles.8.title: "Cuộc nổi dậy Khlopko"
+  time_of_troubles.8.desc: "Việc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] bị biến thành nông nô, cùng nạn đói, dịch bệnh và cướp bóc, đã châm ngòi cuộc đại nổi dậy đe dọa nhấn chìm [ROOT.GetCountry.GetFlavorRank]."
+  time_of_troubles.8.a: "Tai họa!"
+  time_of_troubles.8.historical_info: "Cuộc nổi dậy Khlopko năm 1603 là khởi nghĩa nông dân tại Nga. Dưới sự lãnh đạo của Khlopko Kosolap, nông dân, nông nô bỏ trốn và người Cossack phản đối chính sách nông nô hà khắc. Họ tấn công điền trang, giải phóng nông nô và thách thức quyền quý tộc."
+  khlopko_rebellion: "Nổi dậy Khlopko"
+
+  time_of_troubles.9.title: "Chính nghĩa chăng?"
+  time_of_troubles.9.desc: "Một [target_character_3.GetWomanMan] tự nhận thuộc dòng tộc [target_dynasty.GetName], là người anh chị em thất lạc của [target_character_2.GetName], xuất hiện tại [target_country.GetName] thách thức [target_character.GetName]. [target_character_3.GetSheHe|U] phái sứ giả cầu viện, hứa giáng đòn vào kẻ thù. Hậu thuẫn có thể làm suy yếu đối thủ, song cũng khơi dậy phản ứng từ [target_location.GetName]. Liệu có nên đánh cược vào thành công của [target_character_3.GetHerHis]?"
+  time_of_troubles.9.a: "Rót ngân khoản hào phóng cho nỗ lực của [target_character_3.GetHerHis]!"
+  time_of_troubles.9.b: "Chúng ta có thể viện trợ một khoản tiền."
+  time_of_troubles.9.c: "Đàm phán với phiến loạn là điều thấp kém."
+  tot_we_may_not_get_another_chance_tt: "Chúng ta có thể sẽ không còn cơ hội nào khác để ủng hộ chính nghĩa này"
+
+  time_of_troubles.10.title: "Khủng hoảng tại [target_country.GetNameWithNoTooltip]"
+  time_of_troubles.10.desc: "[ShowDisasterName('time_of_troubles')] đã nhấn chìm [target_country.GetName], khiến quân đội suy yếu và biên giới mong manh. Trong lúc hỗn loạn bao trùm [target_country.GetFlavorRank], [target_province.GetName] đang phơi mình trước hiểm họa. Thúc đẩy yêu sách lúc này có thể mở rộng [ROOT.GetCountry.GetFlavorRank], nhưng cũng khơi dậy cơn thịnh nộ của kẻ thù khi chúng phục hồi."
+  time_of_troubles.10.a: "Trong cơn khủng hoảng ẩn chứa thời cơ!"
+
+  time_of_troubles.11.title: "Dịch bệnh cướp đi một tỉnh"
+  time_of_troubles.11.desc: "Dịch bệnh chết người tấn công [target_province.GetName]. Đường phố [target_location.GetName] vang tiếng than khóc, chính quyền địa phương chật vật ngăn dịch. Thương mại đình trệ, đồng ruộng bỏ hoang, nỗi sợ bao trùm dân chúng. Tỉnh từng phồn thịnh nay chìm trong tuyệt vọng, cư dân hướng về vương thất cầu cứu."
+  time_of_troubles.11.a: "Tình cảnh còn có thể tồi tệ hơn nữa chăng?"
+  weak_penalty_outcome_tt: "[locations|e] của chúng ta tại [target_province.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('prosperity_very_weak_penalty')|+=2%] [prosperity|e], và chúng ta sẽ mất khoảng #Y 2%#! [pops|e] trong [province|e]"
+  mild_penalty_outcome_tt: "[locations|e] của chúng ta tại [target_province.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e], và chúng ta sẽ mất khoảng #Y 5%#! [pops|e] trong [province|e]"
+  strong_penalty_outcome_tt: "[locations|e] của chúng ta tại [target_province.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('prosperity_severe_penalty')|+=2%] [prosperity|e], và chúng ta sẽ mất khoảng #Y 7.5%#! [pops|e] trong [province|e]"
+
+  time_of_troubles.12.title: "Cái chết của dòng tộc [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetDynasty.GetNameWithNoTooltip]"
+  time_of_troubles.12.desc: "Vào một ngày yên bình năm [GetCurrentYear], thảm kịch xảy ra tại [ROOT.GetCountry.GetCapital.GetName]. [target_heir.GetName], người kế vị đầy triển vọng, được phát hiện đã chết cùng nhiều thành viên khác trong gia đình [target_heir.GetHerHis]. Câu chuyện chính thức cho rằng đó là tai nạn, nhưng lời đồn ám hại lan rộng. Nhiều người nghi ngờ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')].\n\nCái chết của [target_heir.GetShortNameWithNoTooltip] để lại vết sẹo trong [ROOT.GetCountry.GetFlavorRank]. Cái chết của [target_heir.GetHerHis|U] làm lung lay nền móng [ROOT.GetCountry.GetLongName], gieo ngờ vực trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] và khích lệ các phe phái muốn đoạt quyền. Đây là mất mát bi thương hay nước cờ của nhiếp chính đầy tham vọng?"
+  time_of_troubles.12.a: "Một ngày thật tang thương..."
+  time_of_troubles.12.historical_info: "Năm 1591, Dmitry, con trai út của Ivan Bạo Chúa, qua đời bí ẩn tại Uglich. Cái chết được xem là tai nạn, nhưng nhiều người nghi là sát hại. Nước Nga không còn người kế vị rõ ràng, châm ngòi khủng hoảng triều đại. Những Dmitry giả xuất hiện, lợi dụng bất mãn dân chúng, kích động nổi dậy và mở đường cho ngoại bang can thiệp. Cái chết của Dmitry tượng trưng cho sự sụp đổ quyền lực trung ương cho đến khi Romanov khôi phục trật tự năm 1613."
+
+  time_of_troubles.13.title: "Hồi kết của [ShowDisasterNameWithNoTooltip('time_of_troubles')]"
+  time_of_troubles.13.desc: "Ổn định và hòa bình trở lại [ROOT.GetCountry.GetLongName], chấm dứt thời kỳ biến động mang tên [ShowDisasterName('time_of_troubles')]. Nạn đói, nội chiến và hỗn loạn chính trị từng tàn phá đất nước nay nhường chỗ cho trật tự và hy vọng. Dưới sự dẫn dắt của [target_character.GetName], một ngày mới đang rạng lên."
+  time_of_troubles.13.a: "Dân chúng một lần nữa chứng tỏ sức chịu đựng phi thường!"
+  time_of_troubles.13.historical_info: "Thời kỳ Loạn lạc kết thúc năm 1613, mở đường cho Romanov và khôi phục ổn định. Triều đại Mikhail Romanov tái lập quyền lực trung ương, kiềm chế bất ổn và phục hồi kinh tế. Nhà nước mở rộng chế độ nông nô, củng cố lãnh thổ và biên giới. Thời kỳ phục hồi đặt nền móng cho chính quyền tập quyền, tạo điều kiện để Nga vươn lên thành đế quốc hùng mạnh và cường quốc tại Đông Âu."

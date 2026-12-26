@@ -1,0 +1,18 @@
+﻿l_english:
+ revolution_disaster.1.title: "Khởi nghĩa tại [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+ revolution_disaster.1.desc: "Nhiều thập niên áp bức phong kiến, bất khoan dung tôn giáo và thuế khóa bất công đã góp phần làm nảy sinh các phong trào cách mạng trên khắp lãnh thổ. [target_ruler.GetName] tuyệt vọng tìm kiếm giải pháp cho những vấn nạn ngày càng chồng chất, khi đất nước rơi vào tay [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] ngày càng tham vọng, được [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] phẫn nộ hậu thuẫn.\n\n[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] tại [ROOT.GetCountry.GetCapital.GetArea.GetName] đã gia nhập [target_rebel.GetName] ở [ROOT.GetCountry.GetCapital.GetProvince.GetName]. Trong một đòn đánh chớp nhoáng, quân khởi nghĩa xông vào nhà ngục địa phương tại [ROOT.GetCountry.GetCapital.GetName], chiếm vũ khí ngay trong lúc ấy và tuyên bố phát động [ShowDisasterName('revolution_disaster')] chống lại Chế độ Cũ!"
+ revolution_disaster.1.a: "Những ngày tháng đen tối đang chờ đợi chúng ta."
+ revolution_disaster.1.a.tt: "Khoảng [ROOT.GetVariable('rev_rebelling_num_pops_var').GetValue|V0]#Y K#! [pops|e] của chúng ta trên khắp #Y [ROOT.GetVariable('rev_rebelling_num_provinces_var').GetValue]#! [provinces|e] sẽ gia nhập chính nghĩa của [target_rebel.GetName]"
+
+ revolution_disaster.2.title: "Cuộc cách mạng [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
+ revolution_disaster.2.desc: "Sau khi [ROOT.GetCountry.GetCapital.GetName] bị tấn công và thất thủ, [rebel.GetName] đã tuyên bố nội chiến chống lại [target_ruler.GetName] và toàn thể [ROOT.GetCountry.GetFlavorRank]. [target.GetLongName] có thể chẳng hơn gì một hội đồng lâm thời, nhưng sự hiện diện của nó là mối đe dọa thực sự đối với [ROOT.GetCountry.GetLongName]. Nếu không nhanh chóng xử lý, toàn bộ quốc gia chúng ta có thể sụp đổ..."
+ revolution_disaster.2.a: "Chúng ta phải cho lũ mới nổi này biết thân phận!"
+ revolution_disaster.2.b: "Có lẽ họ nói đúng..."
+
+ revolution_disaster.3.title: "Cuộc cách mạng [ROOT.GetCountry.GetAdjectiveWithNoTooltip] chấm dứt"
+ revolution_disaster.3.desc: "Chúng ta đã đập tan lũ cách mạng mới nổi! Không ai còn có thể tranh đoạt quyền cai trị của [target_character.GetName], và quân nổi loạn cách mạng đã bị xử tử vì tội phản nghịch chống lại [ROOT.GetCountry.GetLongName]."
+ revolution_disaster.3.a: "Trật tự đã được khôi phục."
+
+ revolution_disaster.4.title: "Nhà nước cách mạng [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trỗi dậy"
+ revolution_disaster.4.desc: "Với chiến thắng của lực lượng cách mạng, chính quyền cũ đã không còn. Bất kỳ dấu tích đoàn kết và che chở nào mà chính quyền ấy từng đem lại nay chỉ còn là ký ức xa xăm, trong khi nỗi kinh hoàng và sự quản trị yếu kém mà nó gây ra cho nhân dân [ROOT.GetCountry.GetAdjective] vẫn còn dai dẳng đến hôm nay.\n\nDưới sự lãnh đạo được bầu chọn của [target_character.GetName], [ROOT.GetCountry.GetLongNameWithNoTooltip] vừa thành lập sẽ đem lại thịnh vượng, phá bỏ xiềng xích cổ xưa trói buộc [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] vào tay chủ nhân của họ, và khiến trật tự thế giới cũ phải run sợ!"
+ revolution_disaster.4.a: "Cách mạng muôn năm!"

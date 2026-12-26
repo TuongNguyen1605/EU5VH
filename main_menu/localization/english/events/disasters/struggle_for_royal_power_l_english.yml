@@ -1,0 +1,17 @@
+﻿l_english:
+ struggle_for_royal_power.1.title: "Cuộc tranh đoạt vương quyền"
+ struggle_for_royal_power.1.desc: "Căng thẳng giữa [ROOT.GetCountry.GetGovernment.GetRulerTitle] và Nghị viện Sejm đã lên đến đỉnh điểm. [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã hoàn toàn mất kiên nhẫn trước việc phải liên tục thỏa hiệp với giới quý tộc Szlachta chỉ để thực hiện cả những công việc cai trị nhỏ nhặt nhất; trong khi đó, các quý tộc này luôn tìm cớ chống lại quân chủ vào mọi thời điểm có thể. [ROOT.GetCountry.GetGovernment.GetRulerTitle] cho rằng đã đến lúc chấm dứt quyền lực của Nghị viện Sejm tại [ROOT.GetCountry.GetName]."
+ struggle_for_royal_power.1.a: "Phát động chiến tranh chống giới quý tộc Szlachta."
+ 
+ 
+ struggle_for_royal_power.100.title: "Cuộc tranh đoạt vương quyền chấm dứt"
+ struggle_for_royal_power.100.desc: "Sau cuộc tranh đấu lâu dài với cả xung đột chính trị lẫn quân sự, cuộc khủng hoảng tại [ROOT.GetCountry.GetName] đã kết thúc. Không còn nghi ngờ gì về việc quyền lực thực sự tại [ROOT.GetCountry.GetName] thuộc về ai."
+ struggle_for_royal_power.100.a: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] nắm quyền tối thượng!"
+ struggle_for_royal_power.100.b: "Nghị viện Sejm nắm quyền tối thượng!"
+ struggle_for_royal_power.100.c: "Cuộc nội chiến này sẽ là dấu chấm hết cho [ROOT.GetCountry.GetNameWithNoTooltip]"
+
+ struggle_for_royal_power.10.title: "Konfederacja"
+ struggle_for_royal_power.10.desc: "Cũng như [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã quyết tâm tước bỏ quyền lực của Nghị viện Sejm, chính Nghị viện cũng đưa ra những yêu sách riêng với [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Mikolaj Zebrzydowski, Jan Szczesny Herburt, Stanislaw Stadnicki, Aleksander Józef Lisowski và Janusz Radziwill đã thành lập một cuộc rokosz, tức cuộc nổi loạn bán hợp pháp, tại Stezyca và Lublin. Các quý tộc tập hợp tại cuộc rokosz đã lập nên một liên minh Konfederacja, đề ra 67 điều khoản yêu sách, đòi phế truất [ROOT.GetCountry.GetGovernment.GetRuler.GetName] vì vi phạm các Điều khoản Henrician, đồng thời đòi quyền để Nghị viện Sejm bổ nhiệm quan chức nhà nước thay cho [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ struggle_for_royal_power.10.a: "Thử thương lượng với liên minh Konfederacja."
+ struggle_for_royal_power.10.b: "Bác bỏ những yêu sách của họ."
+ 

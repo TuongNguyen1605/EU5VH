@@ -1,0 +1,48 @@
+﻿l_english:
+  reform_society.1.title: "Cải cách xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
+  reform_society.1.desc: "Trong thời gian quá dài, chúng ta đã phải chịu sự tùy tiện của những kẻ cai trị địa phương nhỏ bé tại các thành bang khác. Nay với ảnh hưởng ngày càng lớn trong khu vực cùng sức mạnh quân sự đủ để bảo vệ yêu sách của mình, chúng ta sẽ mở đường cho một thể chế chính quyền mới và thống nhất lãnh thổ dưới một ngọn cờ, loại bỏ mọi bất đồng cùng xu hướng phân quyền."
+  reform_society.1.a: "Chúng ta sẽ kiên trì..."
+  has_completed_all_religious_focuses_tt: "Đã hoàn thành mọi [religious_focus|e] khả thi"
+
+  reform_society.2.title: "Kỷ nguyên mới của [ROOT.GetCountry.GetNameWithNoTooltip]"
+  reform_society.2.desc: "Bất chấp sự chống đối từ nhiều phía, từ kẻ thù cho đến cả những thành viên có thế lực trong các đẳng cấp của đất nước, công cuộc cải cách nhằm tập quyền hóa lãnh thổ của chúng ta đã thành công rực rỡ. Điều này chắc chắn sẽ đem lại mức độ kiểm soát chưa từng có cùng một kỷ nguyên uy quyền mới, khi quốc gia từ bỏ lề lối cũ và tiếp nhận những hình thức chính quyền mới mẻ, tiến bộ. Tương lai phía trước chỉ có thể ngày càng tươi sáng..."
+  reform_society.2.a: "Thời khắc của chúng ta đã đến."
+
+  reform_society.3.title: "Sự phản kháng từ nội bộ"
+  reform_society.3.desc: "Nhiều nhân vật có tiếng nói trong lãnh thổ đã công khai phản đối những cải cách tập quyền và lập pháp vừa được ban hành. Ngầm đe dọa không khác gì binh biến và nổi loạn chống lại quyền uy của chúng ta, họ đòi được xoa dịu nếu chúng ta muốn tiếp tục thông qua những khuôn khổ pháp lý thiết yếu để thực hiện mục tiêu của mình."
+  reform_society.3.a: "Chúng dám đe dọa chúng ta ư?"
+  reform_society.3.b: "Chúng ta có thể thương lượng và xoa dịu họ."
+  reform_society.3.c: "Đã đến lúc tiến hành cải cách!"
+  annex_all_altepetls_tt: "Tất cả nước phụ thuộc có chính thể [ShowGovernmentReformName('altepetl')] sẽ bị sáp nhập"
+
+  reform_society.4.title: "Lửa cháy giữa bầu trời đêm"
+  reform_society.4.desc: "Đêm nào cũng vậy, suốt hơn một năm trời, một ngọn lửa rực cháy lại bùng lên trên bầu trời đêm phía trên [target_location.GetName]. Đó là cảnh tượng khiến người xem kinh ngạc, với phần chân rộng dần thuôn lại thành một mũi nhọn, tựa như lửa đang tuôn trào khắp vòm trời. Có người mô tả hiện tượng thiên văn này giống một bắp ngô bốc cháy giữa tầng không. Phần lớn sử gia cho rằng đó là sự xuất hiện của một sao chổi. Ánh lửa kỳ dị ấy xuất hiện đúng lúc xã hội đang cân nhắc những cải cách triệt để; liệu đây có phải dấu hiệu thần linh bất bình? Khi ngước nhìn trời cao, người dân không khỏi cảm thấy bất an, tự hỏi biến cố vũ trụ này là điềm báo về những đổi thay sắp tới hay một dấu hiệu từ cõi trời, khơi lên những cuộc bàn luận sôi nổi về tương lai."
+  reform_society.4.a: "Chẳng lẽ chúng ta đã chọc giận các vị thần?"
+  reform_society.4.b: "Đừng nhìn lên trời!"
+  reform_society.4.c: "Các vị thần ắt phải được xoa dịu..."
+
+  reform_society.5.title: "Sự hủy diệt [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+  reform_society.5.desc: "Mọi chuyện khởi đầu bằng một tiếng thì thầm, rồi lá cây xào xạc khi bầu không khí quanh kinh đô trở nên nặng nề, tựa hồ ngón tay của thần linh đang đè xuống chúng ta. [target_location.GetName], thành thị từng phồn thịnh với những đền đài nguy nga và chợ búa tấp nập, giờ đây đang đứng trước ngày tận diệt. Dường như chính thiên giới cũng than khóc khi mưa như trút nước đổ xuống đô thành linh thiêng, biến đường phố thành dòng lũ cuồn cuộn không ngơi.\n\nSấm rền vang như tiếng giận dữ của Huītzilōpōchtli, trong khi lửa thiêu rụi các công trình như ngọn hỏa diệm của Xiuhtēcuhtli. Mặt đất rung chuyển dưới chân cư dân kinh hoàng, tựa hồ Tlaloc đang đòi báo ứng. Kết cục của [target_location.GetNameWithNoTooltip] như lời nguyền khủng khiếp từ các vị thần, một phán quyết cuối cùng xóa sổ dân tộc từng hùng mạnh của chúng ta và chỉ để lại cảnh điêu tàn."
+  reform_society.5.a: "Mau chạy thoát thân!"
+  reform_society.5.b: "Chúng ta có thể giảm bớt phần nào sự tàn phá..."
+  reform_society.5.c: "Sự thành kính và lòng mộ đạo sẽ cứu rỗi chúng ta."
+
+  reform_society.6.title: "Đại hỏa hoạn giữa ban ngày"
+  reform_society.6.desc: "Ngay giữa lòng [target_location.GetName], đại đền thờ Huītzilōpōchtli sừng sững đầy tôn nghiêm, biểu tượng cho lòng thành kính của chúng ta đối với thần linh. Thế nhưng vào một ngày định mệnh, một điềm lạ phủ bóng lên thành phố. Một vệt lửa bừng cháy trên trời giữa ban ngày rực rỡ, khởi nguồn từ chân trời xa phía tây. Tựa như được bàn tay thần linh dẫn dắt, vệt lửa ấy tách thành ba, mỗi mảnh kéo theo những tia sáng của nguồn năng lượng hoang dại. Người dân hoảng loạn khi chứng kiến cảnh tượng thiên giới, lo sợ đó là điềm dữ do chính Huītzilōpōchtli gửi đến.\n\nNhững lời đồn lan khắp phố phường, báo trước tai họa khi ngọn lửa thiêng trong đền chập chờn bất định. Dù đã cố gắng hết sức, chúng ta vẫn không thể dập tắt ngọn lửa bên trong đền; nơi thờ phụng vị thần đáng kính cuối cùng bị thiêu rụi bởi một trận hỏa hoạn không rõ nguyên do, để lại nỗi tang thương và câu hỏi về ý chí của vị thần mặt trời và chiến tranh."
+  reform_society.6.a: "Chẳng lẽ các vị thần bất bình trước cải cách của chúng ta?"
+  reform_society.6.b: "Chúng ta sẽ tin vào lời giải đoán của các tư tế."
+  reform_society.6.c: "Con đường duy nhất là tiến về phía trước!"
+
+  reform_society.7.title: "Tiếng than khóc trong bóng tối"
+  reform_society.7.desc: "Dưới ánh trăng thanh bình, một âm thanh ai oán vang lên, khiến đường phố [target_location.GetName] rùng mình kinh hãi. Đêm này qua đêm khác, giọng một người phụ nữ xé toạc màn đêm, tiếng khóc chất chứa lời khẩn cầu cấp thiết. Nàng van nài: 'Các con ơi, chúng ta phải rời đi', rồi lại than rằng: 'Các con ơi, các con sẽ đi đâu?' Những lời ám ảnh ấy vang vọng không ngừng, gieo nỗi sợ hãi và hoang mang trong lòng dân chúng. Họ nghi ngờ những toan tính và nỗ lực cải cách xã hội của chúng ta, như thể chính thần linh đang tỏ rõ sự bất bình. Vì vừa tò mò vừa khiếp sợ, họ tụ tập để giải mã thông điệp của giọng nói bí ẩn, cố tìm hiểu nguồn gốc khó lý giải của bóng hình ma quái chưa từng được nghe thấy.\n\nĐêm nối tiếp đêm, tiếng than khóc vẫn dai dẳng, ngày càng dữ dội và tuyệt vọng, khiến họ tin rằng đây là thông điệp thần thánh, một lời tiên tri đáng sợ không thể phớt lờ. Định mệnh của họ dần gắn liền với tiếng gọi ma quái ấy, buộc họ phải lựa chọn: nghe theo lời thúc giục của người phụ nữ huyền bí và dấn bước vào hành trình bất định, hay ở lại quê hương, đối diện bóng đen của tai họa đang rình rập trong đêm."
+  reform_society.7.a: "Bịt tai lại, chúng ta sẽ chịu đựng!"
+  reform_society.7.b: "Chúng ta đã tận số!"
+  reform_society.7.c: "Dân chúng sẽ chẳng tin chuyện truyền miệng nơi đô thị!"
+
+  reform_society.8.title: "Ảnh chiếu của tinh tú"
+  reform_society.8.desc: "Trong vùng đầm lầy quanh [target_location.GetName], tấm lưới của một thợ săn lành nghề đã bắt được một con chim xám kỳ lạ, bộ lông mang sắc màu ảm đạm của bầu trời u ám. Loài chim kỳ diệu này có một đặc điểm khác thường: vật trang sức sẫm màu như chiếc gương nằm giữa trán. Khi những người thợ săn cả gan nhìn vào tấm gương ma thuật ấy, họ kinh ngạc thấy bên trong phản chiếu những vì sao cùng khoảng không vô tận của bầu trời đêm.\n\nNhận thấy ý nghĩa sâu xa của phát hiện bí ẩn này, họ đem con chim dâng lên [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Khi [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] nhìn vào tấm gương, một cảnh tượng mê hoặc hiện ra trước mắt. [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe|U] trông thấy vô số chiến binh cưỡi những sinh vật tráng lệ tựa loài hươu khổng lồ, một cảnh tượng vừa khó hiểu vừa cuốn hút. Quyết tâm giải mã ý nghĩa ẩn giấu của cuộc gặp gỡ huyền bí này, [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] giao con chim cùng tấm gương cho các đại tư tế đáng kính, với trọng trách thiêng liêng là giải đáp bí ẩn thiên giới ấy.\n\nThế nhưng, khi các đại tư tế lần lượt nhìn vào tấm gương, mọi nỗ lực thành tâm của họ chỉ đem lại thất vọng và bối rối. Trái với kỳ vọng, tấm gương vẫn trống rỗng, không hé lộ khải tượng thiên giới từng khiến vị quân chủ say mê. Dù uyên bác sâu rộng và tận tụy không lay chuyển, các đại tư tế vẫn không thể đưa ra lời chỉ dẫn hay giải đáp bí ẩn đã chiếm trọn tâm trí [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip]. Họ cho rằng đó là điềm dữ gắn với những cải cách triệt để vừa bao trùm dân chúng ta."
+  reform_society.8.a: "Chẳng lẽ chúng ta đã mất quyền kiểm soát?"
+  reform_society.8.b: "Ắt hẳn đây là một điềm báo..."
+  reform_society.8.c: "Hãy chuẩn bị tinh thần!"
+  all_subjects_20_ld_tt: "Tất cả nước phụ thuộc [ShowGovernmentReformName('altepetl')] của chúng ta sẽ nhận thêm [ShowNamedValue('liberty_desire_severe_plus')|-=2] [liberty_desire|e]"
+  every_location_10_control_reduction_tt: "Mọi [location|e] thuộc quyền sở hữu sẽ mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"

@@ -1,0 +1,26 @@
+﻿l_english:
+ peasants_war.1.title: "Chiến tranh Nông dân"
+ peasants_war.1.desc: "Từ lâu, tầng lớp nông dân đã yêu cầu sửa đổi các chính sách kinh tế, tôn giáo và chính trị. Sự bất mãn của họ ngày càng sâu sắc, đến mức những cuộc nổi dậy bạo lực đã trở thành chuyện thường nhật. Dù không có sự lãnh đạo thống nhất và thiếu vũ khí thích hợp, nông dân vẫn đủ sức thách thức quyền uy của chính quyền. Nhiều công trình trọng yếu, cả tôn giáo lẫn thế tục, đã bị đốt phá và cướp bóc để phản đối."
+ peasants_war.1.a: "Những ngày tháng đen tối đang chờ đợi chúng ta"
+ peasants_war.1.a.tt: "[ShowPopTypeName('peasants')], [ShowPopTypeName('laborers')] và [ShowPopTypeName('soldiers')] của chúng ta tại [ROOT.GetCountry.GetCapital.GetRegion.GetName] sẽ gia nhập [target_rebel.GetName]"
+ 
+ peasants_war.2.title: "Nông dân biểu tình"
+ peasants_war.2.desc: "Các cuộc nổi dậy và biểu tình địa phương đang bùng phát khắp đất nước. Nông dân phẫn nộ đòi cải cách tức khắc trật tự xã hội và chính trị. Gánh nặng thuế khóa cùng sự tàn nhẫn của địa chủ cuối cùng đã đẩy họ đến giới hạn chịu đựng."
+ peasants_war.2.a: "Củng cố chế độ nông nô"
+ peasants_war.2.b: "Hạn chế chế độ nông nô"
+ 
+ peasants_war.3.title: "Nổi dậy tôn giáo"
+ peasants_war.3.desc: "Những tư tưởng của Phong trào Cải cách đã thu hút đông đảo nông dân bị áp bức. Sức hấp dẫn ấy trong nhiều trường hợp bắt nguồn từ động cơ xã hội; nhiều người tin rằng họ sẽ nhận được sự trợ giúp và cảnh khốn cùng sẽ vơi bớt. Nhưng điều đó chưa hẳn thành hiện thực: khi cuộc nổi dậy ngày càng lan rộng và những hành động tàn bạo do nông dân gây ra trở nên phổ biến hơn, những người cải cách bắt đầu chống lại đám 'nông dân sát nhân'."
+ peasants_war.3.a: "Đập tan chúng!"
+ peasants_war.3.b: "Để họ tự chọn đức tin của mình"
+ opinion_pope_religious_tolerance: "Sự khoan dung tôn giáo của Quốc gia đã khiến Giáo hoàng phẫn nộ"
+
+ 
+ peasants_war.5.title: "Đất nước phân quyền"
+ peasants_war.5.desc: "Trong giai đoạn đầu của Chiến tranh Nông dân, quân nổi loạn giành được ưu thế đơn giản nhờ áp đảo các lãnh chúa và hiệp sĩ. Do đất nước chúng ta vốn đã phân quyền về chính trị, những cuộc nổi dậy nhỏ lẻ ban đầu nhanh chóng vượt khỏi ranh giới các tỉnh và lan tràn trên một phần rộng lớn lãnh thổ."
+ peasants_war.5.a: "Đập tan quân nổi loạn"
+ peasants_war.5.b: "Chúng ta phải thương lượng để tìm giải pháp"
+ 
+ peasants_war.6.title: "Chiến tranh Nông dân chấm dứt"
+ peasants_war.6.desc: "Tình trạng bất ổn kéo dài suốt những năm qua cuối cùng dường như đã chấm dứt! Chúng ta không còn phải lo ngại nông dân tiếp tục đấu tranh đòi cải cách. Ý chí chiến đấu của họ đã cạn kiệt."
+ peasants_war.6.a: "Khôi phục trật tự"
