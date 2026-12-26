@@ -88,7 +88,7 @@
  turmoil_in_brandenburg.10.b: "Phá bỏ các trạm thu phí và khẳng định quyền của chúng ta."
 
  turmoil_in_brandenburg.11.title: "Gia tộc [target_dynasty_1.GetNameWithNoTooltip] thách thức gia tộc [target_dynasty_2.GetNameWithNoTooltip]"
- turmoil_in_brandenburg.11.desc: "Căng thẳng đã bùng phát giữa gia tộc [target_dynasty_1.GetName] và chính gia tộc [target_dynasty_2.GetName] của chúng ta. Trong các yến tiệc, những chuyến săn bắn, và giờ đây cả tại các hội đồng, những hậu duệ hàng đầu của họ công khai chất vấn phán đoán cùng huyết thống của [ROOT.GetCountry.GetGovernment.GetRulerTitle], ngầm ám chỉ rằng dòng máu của họ cũng xứng đáng cai trị [ROOT.GetCountry.GetName] chẳng kém gì."
+ turmoil_in_brandenburg.11.desc: "Căng thẳng đã bùng phát giữa gia tộc [target_dynasty_1.GetName] và chính gia tộc [target_dynasty_2.GetName] của chúng ta. Trong các yến tiệc, những chuyến săn bắn, và giờ đây cả tại các hội đồng, những hậu duệ hàng đầu của họ công khai chất vấn phán đoán cùng huyết thống của [ROOT.GetCountry.GetGovernment.GetRulerTitle], ngầm ám chỉ rằng dòng máu của họ cũng xứng đáng cai trị [ROOT.GetCountry.GetName] chẳng kém gì.\n\nNhững lời khinh miệt kín đáo ban đầu nay đã biến thành cuộc tranh đoạt công khai về uy vọng, người bảo trợ và ảnh hưởng tại triều đình. Nếu chúng ta không có lập trường cứng rắn, các lãnh chúa thứ cấp có thể đi đến kết luận rằng dòng tộc của chúng ta chẳng qua cũng chỉ là một gia tộc quý tộc giữa muôn gia tộc khác."
  turmoil_in_brandenburg.11.a: "Kiên quyết ủng hộ [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta."
  turmoil_in_brandenburg.11.b: "Mua lấy hòa khí bằng những nhượng bộ dành cho [target_dynasty_1.GetNameWithNoTooltip]."
 
