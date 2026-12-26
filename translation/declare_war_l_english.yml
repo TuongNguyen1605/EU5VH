@@ -28,7 +28,7 @@
  CANNOT_DECLARE_WAR_NO_CASSUS_BELLI: "@trigger_no! Chúng ta không có [casus_belli|e]."
  BREAKING_COBELLIGERENT_TRUCE: "Gọi [country|e] này tham chiến cùng phe với tư cách [cobelligerent|e] khi đang có [truce|e] với đối phương sẽ khiến [stability|e] giảm!"
  CANT_BREAK_COBELLIGERENT_TRUCE: "Không thể gọi [country|e] này tham chiến cùng phe khi đang có [truce|e] với đối phương."
- WILL_ACCEPT_PROMISE_LAND: "[Country.GetName] sẽ chấp nhận [call_to_arms] nếu bạn hứa nhường cho họ lãnh thổ trong [peace_treaty|e]."
+ WILL_ACCEPT_PROMISE_LAND: "[Country.GetName] sẽ chấp nhận [call_to_arms] nếu được hứa nhường đất trong [peace_treaty|e]."
  PRICE_ON_WAR_TRUST: "Tuyên chiến $PRICE_ON_WAR_TRUST_COMMON$"
  PRICE_ON_WAR_TRUST_JOIN: "Tham chiến trong cuộc chiến này $PRICE_ON_WAR_TRUST_COMMON$"
  PRICE_ON_WAR_TRUST_COMMON: "sẽ lập tức làm giảm [trust|e] của chúng ta với các bên phòng thủ đi [GetDefine('NDiplomacy', 'TRUST_CHANGE_DECLARE_WAR')|R], và giảm thêm [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_DEFENDER')|R] nếu chúng ta phá vỡ [truce|e] với họ. Phá vỡ đình chiến cũng làm giảm độ tin cậy của chúng ta với mọi quốc gia khác trong tầm ảnh hưởng đi [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_IN_RANGE')|R]."
