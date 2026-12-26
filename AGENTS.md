@@ -10,13 +10,27 @@ Việt hóa Europa Universalis V, ghi đè ngôn ngữ English.
 - `source/`: chỉ thay khi game cập nhật.
 - `tools/`, `.github/`: chỉ sửa khi chủ repo yêu cầu.
 
-## Cách dịch
-1. Đọc `glossary/glossary.tsv` và dùng đúng thuật ngữ.
-2. File bắt đầu bằng `l_english:`, mã hóa UTF-8 BOM, mỗi dòng: ` key: "bản dịch"`.
-3. Chỉ ghi key đã dịch và có trong file nguồn.
-4. Giữ nguyên key, `[...]`, `$...$`, `#...#!`, `@...!`, `\n`.
-5. Đọc file hiện có trước khi ghi. Không làm mất dòng đã dịch.
-6. Văn phong trang trọng, cổ điển, hợp thời Cận đại. Không dịch từng chữ.
+## Vai trò
+Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
+
+## Cú pháp (bắt buộc)
+1. File bắt đầu bằng `l_english:`, UTF-8 BOM. Mỗi dòng: ` key: "bản dịch"`.
+2. Giữ nguyên key (và số phiên bản nếu có), `[...]`, `$...$` kể cả phần sau `|`, `@...!`, `§`, `\n`, `\"`.
+3. Thẻ `#... #!` phải đủ cặp, giữ khoảng trắng sau mã mở.
+4. Mỗi chuỗi nằm trên một dòng và đóng đủ `"`. Không xuống dòng thật.
+5. Ngoặc kép bên trong chuỗi: `\"` hoặc `'...'`.
+6. Chỉ ghi key có trong file nguồn. Đọc file trước khi ghi, không làm mất dòng đã dịch.
+
+## Văn phong
+- Trang trọng, cổ điển, hợp thời Cận đại. Không từ lóng, không dịch từng chữ.
+- Xưng hô theo ngữ cảnh: Ta, Trẫm, Triều đình, Quốc gia. Tránh Tôi/Bạn, trừ hội thoại đời thường.
+- Sắp xếp trật tự từ tự nhiên quanh biến.
+
+## Thuật ngữ
+`glossary/glossary.tsv` là nguồn duy nhất. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
+
+## Quy trình
+Không đẩy thẳng lên `main`: tạo nhánh, mở PR, chỉ merge khi "Build mod" đạt.
 
 Nếu chạy được lệnh, kiểm tra bằng `python3 tools/build.py`, nhưng không commit thay đổi trong `main_menu/`.
 
