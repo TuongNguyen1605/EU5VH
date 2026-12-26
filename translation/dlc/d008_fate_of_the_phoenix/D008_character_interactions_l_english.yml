@@ -34,5 +34,5 @@
  blind_character_desc_specific: "Ra lệnh làm mù một [character|e], khiến người đó mang tình trạng [ShowTraitName('blind')]."
  blind_character_past: "[SCOPE.sCharacter('recipient').GetName] đã bị làm mù theo chiếu chỉ hoàng đế"
  blind_character_act_past: "[SCOPE.sCharacter('recipient').GetName] đã bị làm mù theo chiếu chỉ hoàng đế"
- blind_pretender_removed_tt: "[SCOPE.sCharacter('recipient').GetName] từ bỏ yêu sách ngai vàng của [SCOPE.sCharacter('recipient').GetHerHis], bởi một người thừa kế đã bị làm mù không thể trị vì"
+ blind_pretender_removed_tt: "[SCOPE.sCharacter('recipient').GetName] từ bỏ yêu sách ngai vàng của [SCOPE.sCharacter('recipient').GetHerHis], bởi một người kế vị đã bị làm mù không thể trị vì"
  blind_new_pretender_emerges_tt: "Phe âm mưu tập hợp quanh một người đòi ngôi mới: [SCOPE.sCharacter('new_pretender_scope').GetName]"
