@@ -21,7 +21,7 @@
  CANNOT_CONTEST_AMBITION: "@trigger_no! Không thể tranh giành [ambition|e] này."
  FROM_AMBITIONS: "Từ tham vọng"
  SAME_AMBITION_TYPE: "Cả hai đều có tham vọng [AMBITION_DEFINITION.GetName]"
- AMBITION_SUCCESS_DEADLINE: "Bạn đã sống sót qua hạn chót $DATE$ mà không ai tranh giành thành công."
+ AMBITION_SUCCESS_DEADLINE: "Đã trụ vững qua hạn chót $DATE$ mà không ai tranh đoạt thành công."
  AMBITION_FAILED_DEADLINE: "Hạn chót $DATE$ đã trôi qua."
  AMBITION_FAILED_CONTESTED: "$COUNTRIES$ đã tranh giành thành công [ambition|e]."
  MODIFIER_TYPE_NAME_ambition_slots: "Ô tham vọng"

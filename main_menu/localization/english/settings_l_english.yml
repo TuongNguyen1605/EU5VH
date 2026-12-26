@@ -154,7 +154,7 @@
 
  # Categories
  SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE: "Ghim thanh chế độ bản đồ yêu thích"
- SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE_TOOLTIP: "#T Ghim thanh chế độ bản đồ yêu thích#!\nKhi bật, thanh chế độ bản đồ yêu thích ở cạnh dưới giao diện luôn mở rộng khi bạn không sử dụng bộ chọn chế độ bản đồ."
+ SETTING_MAP_MODE_SELECTOR_FAVORITES_VISIBLE_TOOLTIP: "#T Luôn mở thanh chế độ bản đồ ưa thích#!\nKhi bật, dải chế độ bản đồ ưa thích ở cạnh dưới giao diện luôn mở rộng khi không dùng bộ chọn chế độ bản đồ."
  SETTINGS_CATEGORY_INTERFACE: "Giao diện"
  SETTINGS_CATEGORY_MULTIPLAYER: "Nhiều người chơi"
  SETTINGS_CATEGORY_MAP: "Bản đồ"

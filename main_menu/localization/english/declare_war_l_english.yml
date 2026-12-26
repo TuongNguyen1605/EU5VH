@@ -20,7 +20,7 @@
  DECLARE_WAR_CONFIRMATION_WARLEADER: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] sẽ trở thành lãnh đạo phe địch"
  DECLARE_WAR_CONFIRMATION_STABHIT: "Hệ quả tức thì:"
  INTERVENE_WAR_UNION_MEMBER_WARNING_TITLE: "Can thiệp chống lại thành viên liên hiệp"
- INTERVENE_WAR_UNION_MEMBER_WARNING_DESC: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] là thành viên liên hiệp của bạn và sẽ đứng ở phe đối địch trong cuộc chiến này. Can thiệp sẽ khiến liên hiệp tan rã! Bạn có chắc muốn can thiệp không?"
+ INTERVENE_WAR_UNION_MEMBER_WARNING_DESC: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] là thành viên trong liên hiệp của ta và sẽ đứng ở phe đối địch trong cuộc chiến này. Can thiệp sẽ khiến liên hiệp tan rã! Xác nhận can thiệp?"
  INTERVENE_IN_WAR_CONFIRM_ACCEPT: "Vẫn can thiệp"
  DECLARE_WAR_COST: "Cái giá phải trả khi tuyên chiến"
  DECLARE_WAR_NO_CASUS_BELLI_SELECTED: "Chưa chọn [casus_belli|e] nào."

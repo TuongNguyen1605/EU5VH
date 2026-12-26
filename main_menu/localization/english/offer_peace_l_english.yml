@@ -287,8 +287,8 @@
  dissolve_hanseatic_league_peace_deal_entry: "Giải tán Liên minh Hanseatic"
  dissolve_hanseatic_league_peace_deal_entry_short: "Giải tán Liên minh Hanseatic"
 
- FAVORS_GAIN_FROM_LAND_NOT_PROMISED: "[COUNTRY.GetName] được chia đất dù không được hứa trước. Dựa trên $CONT|%Y$ Đóng góp Chiến tranh của họ, cho họ $PERC|%Y$ trong đề nghị sẽ khiến họ nợ bạn $AMT|Y$ [favors|e]."
- FAVORS_GAIN_FROM_LAND: "[COUNTRY.GetName] được chia đất nhiều hơn mức họ kỳ vọng từ $CONT|%Y$ Đóng góp Chiến tranh. Cho họ $PERC|%Y$ trong đề nghị sẽ khiến họ nợ bạn $AMT|Y$ [favors|e]."
+ FAVORS_GAIN_FROM_LAND_NOT_PROMISED: "[COUNTRY.GetName] được chia đất dù không được hứa trước. Dựa trên $CONT|%Y$ Đóng góp Chiến tranh của họ, cho họ $PERC|%Y$ trong đề nghị sẽ khiến họ nợ ta $AMT|Y$ [favors|e]."
+ FAVORS_GAIN_FROM_LAND: "[COUNTRY.GetName] được chia đất nhiều hơn mức họ kỳ vọng từ $CONT|%Y$ Đóng góp Chiến tranh. Cho họ $PERC|%Y$ trong đề nghị sẽ khiến họ nợ ta $AMT|Y$ [favors|e]."
  TRUST_HIT_FROM_NO_LAND: "[COUNTRY.GetName] được chia ít đất hơn kỳ vọng từ Đóng góp Chiến tranh $CONT|%Y$ của họ, khiến [trust|e] giảm $AMT|-$ và [opinion|e] giảm $OPINION|+$."
  EXPECTS_BIGGER_DEAL: "[COUNTRY.GetName] tin rằng chúng ta có thể ép họ chấp nhận thỏa thuận tốt hơn."
  AI_WANTS_PROVINCES: "[COUNTRY.GetName] quan tâm đến các địa điểm sau: $LIST$."
