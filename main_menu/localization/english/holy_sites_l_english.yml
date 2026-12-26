@@ -101,10 +101,10 @@
  titikaka: "Titi'kaka"
 
 #Maya
- temple_kukulkan: "Temple of K'uk'ulkan"
- pyramid_magician: "Pyramid of the Magician"
+ temple_kukulkan: "Đền K'uk'ulkan"
+ pyramid_magician: "Kim tự tháp Pháp sư"
  bolon_yej_te_naah: "B'olon Yej Te' Naah"
- temple_jaguar: "Temple of the Great Jaguar"
+ temple_jaguar: "Đền Báo đốm Vĩ đại"
  ek_balam: "Ek' Balam"
  ich_kaan_ti_ho: "Ich Kaan Ti'Ho"
  mayapan_holy_site: "$mayapan$"
@@ -139,14 +139,14 @@
  antioch_holy_city_gnostic: "$antioch_holy_city$"
  constantinople_holy_city: "Constantinople"
  constantinople_holy_city_gnostic: "$constantinople_holy_city$"
- rome_holy_city: "Rome"
+ rome_holy_city: "Roma"
  rome_holy_city_gnostic: "$rome_holy_city$"
- ecumenical_patriarchate: "Ecumenical Patriarchate"
+ ecumenical_patriarchate: "Tòa Thượng phụ Đại kết"
 
- cholula_holy_city: "$cholollan$ Holy City"
- cholula_holy_city_desc: "The Great Pyramid of [ShowLocationName('cholollan')] was built in successive stages during hundreds of years. Dedicated to the deity [ShowGodName('quetzalcoatl_god')], it is the largest pyramid in the region. Even after the city's decline, it remained a sacred and cultural site for local inhabitants."
- teotihuacan_temple_holy_site: "Teōtīhuacān Holy City"
- tollan_holy_city: "Tōllān Holy City"
+ cholula_holy_city: "Thành thánh $cholollan$"
+ cholula_holy_city_desc: "Đại Kim tự tháp tại [ShowLocationName('cholollan')] được xây dựng qua nhiều giai đoạn trong suốt hàng trăm năm. Công trình được hiến dâng cho thần [ShowGodName('quetzalcoatl_god')], đồng thời là kim tự tháp lớn nhất trong vùng. Ngay cả sau khi thành phố suy tàn, nơi đây vẫn là một thánh địa và trung tâm văn hóa của cư dân bản địa."
+ teotihuacan_temple_holy_site: "Thành thánh Teōtīhuacān"
+ tollan_holy_city: "Thành thánh Tōllān"
 
  #-----Hinduism-------
  #General Hinduism
