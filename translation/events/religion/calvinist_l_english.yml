@@ -1,0 +1,72 @@
+﻿l_english:
+ lots_of_calvinists: "Nhiều [pops|e] tại [country|e] của chúng ta hiện đang theo [ShowReligionName('calvinist')]."
+
+ calvinist.1.title: "Nhu cầu cải cách"
+ calvinist.1.desc: "Những đại sảnh linh thiêng của Học viện Hoàng gia tại Paris vang lên bầu không khí mong đợi khi [john_calvin.GetName], một học giả trẻ tuổi đầy nhiệt huyết, chuẩn bị đọc bài diễn thuyết sẽ để lại dấu ấn không phai trong đời sống tôn giáo châu Âu. Ông không thể ngờ rằng lời nói của mình sẽ khơi lên cơn bão tranh luận, cuối cùng dẫn đến việc chính ông bị trục xuất khỏi thành phố từng là quê hương.
+
+Khi bài hùng biện đầy sức thuyết phục của Calvin vang vọng khắp giảng đường, những tín niệm nhiệt thành của ông va chạm với giáo lý đã ăn sâu của Giáo hội Công giáo. Những lập luận tao nhã, thấm đẫm viễn kiến cải cách tôn giáo, đã lay động cử tọa háo hức và khiến giới quyền thế bất an.
+
+Tin tức về bài diễn thuyết của Calvin lan đi nhanh chóng, truyền đến tai những nhân vật có ảnh hưởng trong hàng ngũ giáo phẩm. Các học giả đáng kính của Học viện Hoàng gia buộc phải lên án ông là kẻ dị giáo, một mối đe dọa nguy hiểm đối với trật tự hiện hữu."
+ calvinist.1.a: "Điều này không thể dung thứ tại [ROOT.GetCountry.GetLongNameWithNoTooltip]"
+
+ calvinist.2.title: "[john_calvin.GetNameWithNoTooltip] tại Basel"
+ calvinist.2.desc: "Trong những hành lang tĩnh lặng của [ShowLocationName('basel')], một công trình đột phá thành hình dưới ngòi bút cần mẫn của [john_calvin.GetName]. Những lời văn được trau chuốt tỉ mỉ và thấm đẫm tri thức thần học ấy sẽ định hình lại đời sống tôn giáo, thổi bùng ngọn lửa cải cách khắp châu Âu. Việc xuất bản #italic Institutio Christianae Religionis#! đánh dấu bước ngoặt trong cuộc đời Calvin cũng như phong trào Kháng Cách rộng lớn hơn.
+
+Trong những trang sách đồ sộ ấy là sự trình bày toàn diện về tín ngưỡng của Calvin và viễn kiến cải cách Kitô giáo của ông. #italic Institutio Christianae Religionis#! kết tinh tinh thần giáo huấn của Calvin, đưa ra một khuôn khổ có hệ thống để thấu hiểu bản chất đích thực của đức tin, sự cứu rỗi và mối liên hệ giữa Thiên Chúa với nhân loại.
+
+Tin tức về ấn phẩm lan đi nhanh chóng, thu hút trí tuệ của các học giả và lãnh đạo tôn giáo khắp châu Âu. Giáo hội Công giáo, vốn bám rễ sâu trong giáo lý truyền thống, nhìn công trình này với sự lo ngại, nhận ra đây là thách thức đáng gờm đối với uy quyền của mình.
+
+Kiệt tác của Calvin đến tay cả những người ủng hộ nhiệt thành lẫn những kẻ phản đối kiên quyết. Với một số người, nó trở thành ngọn hải đăng hy vọng, soi đường đến một hình thức đức tin Kitô giáo thuần khiết hơn. Với những người khác, đó là sự rời bỏ nguy hiểm khỏi chính thống đã được xác lập, một cuộc công kích dữ dội vào nền tảng của Giáo hội."
+ calvinist.2.a: "Ông có những lý do gì?"
+
+ calvinist.3.title: "Mục vụ của Calvin tại Genève"
+ calvinist.3.desc: "Tại thành phố thơ mộng [ShowLocationName('geneve')], một kỷ nguyên nhiệt thành tôn giáo mới mở ra khi [john_calvin.GetName] đảm nhận vai trò lãnh đạo tinh thần. Sự xuất hiện của ông khởi đầu một thời kỳ chuyển biến sâu sắc, định hình vận mệnh của thành phố và cuộc Cải cách Kháng Cách.
+
+Calvin, nổi tiếng bởi trí tuệ uyên bác và lòng tận tụy không lay chuyển với công cuộc cải cách, mang theo viễn kiến đổi mới tôn giáo. Được dẫn dắt bởi niềm tin vào thuyết tiền định và chủ quyền của Thiên Chúa, ông tìm cách thiết lập một cộng đồng tín hữu sùng đạo, cai quản theo các nguyên tắc Kinh Thánh và lối sống kỷ luật.
+
+Khi Calvin đảm nhận chức vụ mục sư, Genève trở thành lò luyện cải cách, thu hút những người cùng chí hướng và những ai tìm nơi nương náu trước sự bách hại tôn giáo. Phong trào Cải cách bén rễ, biến thành phố thành thành trì của tư tưởng và thực hành Kháng Cách.
+
+Dưới sự lãnh đạo của Calvin, một hệ thống quản trị Giáo hội được thiết lập, lấy Cơ mật viện làm trung tâm, gồm các mục sư và trưởng lão. Hội đồng này bảo đảm việc tuân thủ quy tắc đạo đức nghiêm khắc của Calvin, tạo ảnh hưởng sâu rộng đến mọi mặt đời sống thường nhật, từ hành vi cá nhân đến chính sách công.
+
+Genève trở thành trung tâm giáo dục thần học và điểm hội tụ của những mục sư tương lai, những người đổ về thành phố để học hỏi giáo huấn của Calvin. Các tác phẩm có ảnh hưởng của ông, như Giáo huấn Kitô giáo, trở thành kim chỉ nam cho tín hữu và khuôn mẫu cho thần học Kháng Cách.
+
+Ảnh hưởng từ mục vụ của Calvin lan xa khỏi biên giới Genève, truyền cảm hứng cho các phong trào cải cách khắp châu Âu. Trước tác và giáo huấn của ông được truyền bá rộng rãi, ngày càng thu hút những người tìm kiếm một hình thức đức tin thuần khiết hơn."
+ calvinist.3.a: "Với biết bao bài giảng về sách Đệ Nhị Luật!"
+
+ calvinist.4.title: "Tư tưởng Calvin tại [ROOT.GetCountry.GetLongNameWithNoTooltip]"
+ calvinist.4.desc: "Những luồng gió cải cách tôn giáo thổi qua miền đất phì nhiêu của [ROOT.GetCountry.GetLongName], khi dòng tư tưởng Calvin mạnh mẽ dâng trào khắp các thị trấn và làng mạc. Từ những khởi đầu khiêm nhường, hạt giống thuyết Calvin đã bén rễ, báo hiệu sự chuyển biến sâu sắc trong đời sống tôn giáo và kết cấu xã hội của quốc gia.
+
+Được thúc đẩy bởi khát vọng tìm kiếm một hình thức đức tin thuần khiết hơn và bác bỏ trật tự tôn giáo hiện hữu, quốc gia chúng ta trở thành mảnh đất màu mỡ cho tư tưởng Calvin lan truyền. Giáo huấn thần học của Calvin, xoay quanh thuyết tiền định, chủ quyền của Thiên Chúa và uy quyền của Kinh Thánh, vang vọng sâu sắc trong lòng những tín hữu vỡ mộng đang tìm kiếm trải nghiệm tôn giáo đổi thay.
+
+Khi những tư tưởng nhiệt thành này bén rễ, các nhóm tín hữu bắt đầu hình thành, bí mật tụ họp để thảo luận và nghiên cứu trước tác của Calvin, như cuốn Giáo huấn Kitô giáo đầy ảnh hưởng. Những buổi hội họp kín đáo ấy trở thành nơi nảy sinh các cuộc thảo luận sôi nổi, tranh luận thần học và tình đoàn kết giữa những người tiếp nhận giáo lý Calvin.
+
+Sự phổ biến ngày càng tăng của thuyết Calvin đặt ra thách thức sâu sắc đối với giới giáo quyền truyền thống. Giáo hội Công giáo, vốn bám rễ sâu trong giáo điều hàng thế kỷ, phải đối mặt với nhiệm vụ khó khăn là dung hòa uy quyền của mình với nhiệt huyết của phong trào Calvin."
+ calvinist.4.a: "Chúng sẽ bị tiêu diệt!"
+
+ calvinist.5.title: "Phái mục sư ra nước ngoài"
+ calvinist.5.desc: "Nhiều người trong Giáo hội cho rằng, với tư cách là một quốc gia [ShowReligionName('calvinist')] hàng đầu, chúng ta nên phái các mục sư ra nước ngoài để bảo đảm công cuộc Cải cách chân chính tiếp tục lan rộng."
+ calvinist.5.a: "Vì vinh quang của Thiên Chúa!"
+ calvinist.sent_reformed_ministers: "Chúng ta sẽ phái nhiều [ShowBuildingTypeName('calvinist_preachers')] đến [target_country.GetLongName]"
+ sent_reformed_ministers: "Đã phái các nhà truyền giáo Calvin"
+ calvinist.5.b: "Giữ họ trong biên cương"
+
+ calvinist.6.title: "Các mục sư ngoại quốc tại [ROOT.GetCountry.GetNameWithNoTooltip]"
+ calvinist.6.desc: "Có tin các mục sư truyền giảng đức tin Calvin đã xuất hiện tại [ROOT.GetCountry.GetName]. Họ dường như đến từ [from.GetLongName], nhằm khuyến khích dân chúng địa phương chống lại những nỗ lực diệt trừ dị giáo của chúng ta."
+ calvinist.6.a: "Thật quá quắt!"
+
+ calvinist.7.title: "Thuyết tiền định"
+ calvinist.7.desc: "Các nhà thần học Calvin tin rằng chỉ những ai đã được tiền định cứu rỗi mới có thể được cứu rỗi. Nhưng vì không thể biết ai đã được tiền định, một quan niệm dần hình thành rằng có thể nhận ra người được tiền định qua cách sống của họ. Vì cần cù lao động, tiết kiệm, thành đạt trong xã hội và giàu có được xem là những hệ quả quan trọng của sự tiền định, quan niệm này dường như khích lệ tín đồ Calvin phấn đấu đạt được những điều ấy, đồng thời thu hút cả những người vốn đã sở hữu chúng — như thị dân và thương nhân."
+ calvinist.7.a: "Khuyến khích những niềm tin này"
+ STATIC_MODIFIER_NAME_calvinist_work_ethic: "Đạo đức lao động Calvin"
+ STATIC_MODIFIER_DESC_calvinist_work_ethic: "Cần cù lao động, thành đạt trong xã hội và giàu có được xem là hệ quả của sự tiền định, từ đó thôi thúc người dân hướng tới những mục tiêu ấy."
+ calvinist.7.b: "Cứ để mặc"
+
+ calvinist.8.title: "Nhạc cụ trong nhà thờ"
+ calvinist.8.desc: "Các nhà thần học hàng đầu cho rằng không nên sử dụng âm nhạc trong những buổi giảng đạo. Họ tin rằng âm nhạc khiến tín hữu xao lãng khỏi điều hệ trọng — thờ phụng và tìm hiểu Thiên Chúa — do đó chủ trương cấm sử dụng nhạc cụ trong nhà thờ."
+ calvinist.8.a: "Ban hành lệnh cấm"
+ calvinist.8.b: "Bỏ ngoài tai ý kiến của họ"
+
+ calvinist.9.title: "Cơn cuồng nộ bài trừ thánh tượng"
+ calvinist.9.desc: "[ROOT.GetCountry.GetName|U] chứng kiến những đợt bạo lực tôn giáo khi đám đông tín đồ [ShowReligionName('calvinist')] phá hoại nhà thờ và hủy hoại các tác phẩm nghệ thuật tôn giáo [ShowReligionName('catholic')]. Đa số tín hữu Công giáo tại [ROOT.GetCountry.GetName] yêu cầu chính quyền lập tức hành động."
+ calvinist.9.a: "Điều quân đến ngăn chặn!"
+ calvinist.9.b: "Khuyến khích họ!"
