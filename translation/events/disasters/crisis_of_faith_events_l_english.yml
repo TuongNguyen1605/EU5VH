@@ -43,7 +43,7 @@
 
   crisis_of_faith.101.title: "Giáo lý ly giáo bén rễ"
   crisis_of_faith.101.desc: "Phe ly giáo đã giành phần thắng. Giáo lý cải cách bén rễ trong các giáo đường và triều đình của chúng ta, còn giáo lý cũ bị gạt bỏ. Trong suốt một thế hệ, vương quốc sẽ phải sống chung với đức tin chia rẽ và hàng giáo sĩ không còn hoàn toàn quy phục ngai vàng."
-  crisis_of_faith.101.desc.heresiarch: "Phe ly giáo đã thắng thế, và nay đã có một gương mặt đại diện. [crisis_of_faith_heresiarch_scope.GetName] đã rao giảng giáo lý cải cách cho đến khi không ai còn có thể bịt miệng người này, dù chính hàng giáo sĩ nổi loạn mới là lực lượng đánh đổ quyền uy của chúng ta trên chiến địa. Giờ đây, hàng giáo sĩ chiến thắng tuyên bố tôn người này lên địa vị tối cao, và chẳng còn ai trong giáo hội dám khước từ họ. Điều chúng ta từng bảo vệ như thiêng liêng nay lặng lẽ bị gạt bỏ."
+  crisis_of_faith.101.desc.heresiarch: "Phe ly giáo đã thắng thế, và nay đã có một gương mặt đại diện. [crisis_of_faith_heresiarch_scope.GetName] đã rao giảng giáo lý cải cách cho đến khi không ai còn có thể bịt miệng người này, dù chính hàng giáo sĩ nổi loạn mới là lực lượng đánh đổ quyền uy của chúng ta trên chiến địa. Giờ đây, hàng giáo sĩ chiến thắng tuyên bố tôn [crisis_of_faith_heresiarch_scope.GetHerHis] lên địa vị tối cao, và chẳng còn ai trong giáo hội dám khước từ họ. Điều chúng ta từng bảo vệ như thiêng liêng nay lặng lẽ bị gạt bỏ."
   crisis_of_faith.101.a: "Phe ly giáo đã thắng."
   crisis_of_faith.101.b: "Hãy để thủ lĩnh dị giáo lên ngôi."
 
@@ -67,7 +67,7 @@
   crisis_of_faith.6.a.tt: "Thủ lĩnh dị giáo đã bị nhận diện, mở khóa hành động Tố cáo Thủ lĩnh Dị giáo"
 
   crisis_of_faith.7.title: "Tố cáo Thủ lĩnh Dị giáo"
-  crisis_of_faith.7.desc.ready: "Vương quyền một lần nữa cất tiếng đầy uy quyền, và thời khắc sử dụng quyền lực ấy đã đến. Chúng ta sẽ nêu đích danh [crisis_of_faith_heresiarch_scope.GetName] trước toàn thể tín hữu, phơi bày mọi sai lầm của [crisis_of_faith_heresiarch_scope.GetHerHis], rồi tước bỏ địa vị đã khiến cuộc ly giáo có thể nảy sinh. Không còn tác giả, giáo lý cải cách cũng chỉ là lời đồn."
+  crisis_of_faith.7.desc.ready: "Vương quyền một lần nữa cất tiếng đầy uy quyền, và thời khắc sử dụng quyền lực ấy đã đến. Chúng ta sẽ nêu đích danh [crisis_of_faith_heresiarch_scope.GetName] trước toàn thể tín hữu, phơi bày mọi sai lầm của [crisis_of_faith_heresiarch_scope.GetHerHis], rồi tước bỏ địa vị của [crisis_of_faith_heresiarch_scope.GetHerHim], thứ đã khiến cuộc ly giáo có thể nảy sinh. Không còn tác giả, giáo lý cải cách cũng chỉ là lời đồn."
   crisis_of_faith.7.desc.not_ready: "Chúng ta muốn nêu đích danh [crisis_of_faith_heresiarch_scope.GetName] trước toàn thể tín hữu và chấm dứt cuộc ly giáo, nhưng vương quyền chưa đủ sức chi phối hội chúng. Hàng giáo sĩ che chở [crisis_of_faith_heresiarch_scope.GetHerHim] còn mạnh hơn ngai vàng muốn kết tội [crisis_of_faith_heresiarch_scope.GetHerHim], và một lời tố cáo thất bại sẽ bị ghi nhớ như một lời tố cáo đã bị khước từ."
   crisis_of_faith.7.a: "Kết tội thủ lĩnh dị giáo trước toàn thể tín hữu."
   crisis_of_faith.7.a.fail_tt: "Vương quyền không đủ uy thế để hành động chống lại thủ lĩnh dị giáo"
