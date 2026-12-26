@@ -1,0 +1,13 @@
+﻿l_english:
+ flavor_chb.1.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
+ flavor_chb.1.entry: "Cuộc nổi dậy của Hasan Kuchak"
+ flavor_chb.1.desc: "[GetCharacter('chb_chupan').GetName] từng là một trong những danh tướng trọng yếu của [GetCountry('MGE').GetName]. Dẫu dòng tộc của ông từng lâm vào cảnh thất thế, dòng dõi ấy vẫn chưa tuyệt diệt; nay, người cháu nội của ông là [target_character.GetName] đã quy tụ được đông đảo người ủng hộ. Trong số những người theo về có cả quan tổng trấn [target_location.GetName], nhờ đó ông ta chiếm quyền kiểm soát [target_location.GetRank.GetName] cùng toàn bộ vùng phụ cận, thậm chí còn bắt giữ và xử tử [GetCharacter('jal_muhammad_khan').GetName]."
+ flavor_chb.1.a: "Ta sẽ nghiền nát hắn cùng dòng dõi sâu bọ ấy."
+ flavor_chb.1.tt: "[target_character.GetName] đã chiếm được lãnh thổ quanh [target_location.GetName]"
+ flavor_chb.1.b: "Liệu sự trỗi dậy của hắn có mở đường cho thời kỳ huy hoàng?"
+ 
+ flavor_chb.2.title: "Di sản của một $rank_kingdom_horde_ruler_female$"
+ flavor_chb.2.entry: "$flavor_chb.2.title$"
+ flavor_chb.2.desc: "[target_khatun.GetName] từng là phối ngẫu của [GetCharacter('chb_chupan').GetName], đồng thời can dự sâu rộng vào chính sự của [GetUniqueInternationalOrganization('ilkhanate').GetName]. Xem chúng ta là cơ hội để đoạt lấy quyền kiểm soát ngai vàng, bà sẵn lòng quy thuận phe ta và dâng hiến sự hậu thuẫn. Ta có thể tận dụng quan hệ gia tộc cùng các mối liên hệ của bà, rồi đưa bà lên ngai vàng [GetUniqueInternationalOrganization('ilkhanate').GetNameWithNoTooltip] như một quân chủ bù nhìn. Tuy nhiên, tham vọng của bà có lẽ vượt quá khả năng kiềm chế; bởi vậy, gả bà cho một quân chủ bù nhìn dễ sai khiến hơn có thể là thượng sách."
+ flavor_chb.2.a: "Bà sẽ là một $rank_kingdom_horde_ruler_female$ xuất sắc."
+ flavor_chb.2.b: "Tốt hơn hết chớ trao cho bà quá nhiều quyền thế."
