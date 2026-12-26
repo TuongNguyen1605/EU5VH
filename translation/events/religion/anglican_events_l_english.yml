@@ -4,23 +4,13 @@
  anglican_events.1.a: "Hãy tự hào trưng bày Quốc huy Hoàng gia trong mọi nhà thờ."
 
  anglican_events.2.title: "Tội khước từ phụng sự"
- anglican_events.2.desc: "Việc tham dự các buổi lễ Anh giáo là nghĩa vụ bắt buộc trong [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] của [ROOT.GetCountry.GetName]. Tội khước từ phụng sự sẽ bị trừng phạt bằng những khoản phạt nặng nề. Người bị kết tội phải tịch biên toàn bộ hàng hóa và động sản, đất đai, điền sản, quyền thừa kế, cùng mọi khoản tô tức và niên kim của mình. Tuy nhiên, việc thi hành luật rất khó khăn bởi số người có thể phạm tội quá đông; vì thế, ta nên tập trung vào những kẻ vi phạm đáng lo ngại nhất.
-
-Theo đạo Giáo hoàng là trọng tội đặc biệt nghiêm trọng. Giáo hoàng phủ nhận tính chính danh của [ROOT.GetCountry.GetGovernment.GetRulerTitle], bởi vậy những người Công giáo trung thành cũng phải bị nghi ngờ; do đó, mọi tín đồ Công giáo đều có thể bị xem là phản nghịch quốc gia.
-
-Những kẻ bất tuân cực đoan như phái Thanh giáo cũng có thể bị nhắm tới theo các đạo luật này nếu họ đi quá xa khỏi giáo lý chính thống của Giáo hội.
-
-Luật pháp buộc [ROOT.GetCountry.GetName] phải thống nhất trong đức tin, song cũng có thể được dùng để ngăn chặn bè phái trong triều đình. Chỉ riêng lời cáo buộc khước từ phụng sự cũng đủ hủy hoại thanh danh một người nơi triều chính."
+ anglican_events.2.desc: "Việc tham dự các buổi lễ Anh giáo là nghĩa vụ bắt buộc trong [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] của [ROOT.GetCountry.GetName]. Tội khước từ phụng sự sẽ bị trừng phạt bằng những khoản phạt nặng nề. Người bị kết tội phải tịch biên toàn bộ hàng hóa và động sản, đất đai, điền sản, quyền thừa kế, cùng mọi khoản tô tức và niên kim của mình. Tuy nhiên, việc thi hành luật rất khó khăn bởi số người có thể phạm tội quá đông; vì thế, ta nên tập trung vào những kẻ vi phạm đáng lo ngại nhất.\n\nTheo đạo Giáo hoàng là trọng tội đặc biệt nghiêm trọng. Giáo hoàng phủ nhận tính chính danh của [ROOT.GetCountry.GetGovernment.GetRulerTitle], bởi vậy những người Công giáo trung thành cũng phải bị nghi ngờ; do đó, mọi tín đồ Công giáo đều có thể bị xem là phản nghịch quốc gia.\n\nNhững kẻ bất tuân cực đoan như phái Thanh giáo cũng có thể bị nhắm tới theo các đạo luật này nếu họ đi quá xa khỏi giáo lý chính thống của Giáo hội.\n\nLuật pháp buộc [ROOT.GetCountry.GetName] phải thống nhất trong đức tin, song cũng có thể được dùng để ngăn chặn bè phái trong triều đình. Chỉ riêng lời cáo buộc khước từ phụng sự cũng đủ hủy hoại thanh danh một người nơi triều chính."
  anglican_events.2.a: "Nhắm vào người Công giáo."
  anglican_events.2.b: "Nhắm vào phái Thanh giáo."
  anglican_events.2.a.tt: "Toàn bộ [pops|e] theo [ShowReligionName('catholic')] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
 
  anglican_events.3.title: "Thuyết giảng và diễn giảng"
- anglican_events.3.desc: "Giáo hội Anh giáo không đòi hỏi hàng giáo sĩ phải dành nhiều thời gian cho việc giảng đạo. Theo luật, một bài giảng mỗi tháng, thậm chí mỗi quý, đã là đủ; nội dung thường được trích nguyên từ Sách Bài giảng.
-
-Nhiều giáo dân mong muốn các buổi lễ tôn giáo gần gũi và có sự tham gia sâu sắc hơn, nên đã tự góp tiền thuê những nhà diễn giảng có học thức đến thuyết giảng tại thị trấn của họ. Tuy nhiên, quan điểm thần học của những người này không phải lúc nào cũng chính thống. Thường thì những người nhiệt thành thuyết giảng nhất lại là những kẻ mang tư tưởng cấp tiến nhất; bởi vậy, các buổi giảng tư nhân này ngày càng gắn liền với phong trào Thanh giáo.
-
-Một dân chúng am hiểu giáo lý hơn hẳn có những lợi ích riêng, song việc trấn áp chủ nghĩa Thanh giáo sẽ gia tăng quyền uy của Giáo hội."
+ anglican_events.3.desc: "Giáo hội Anh giáo không đòi hỏi hàng giáo sĩ phải dành nhiều thời gian cho việc giảng đạo. Theo luật, một bài giảng mỗi tháng, thậm chí mỗi quý, đã là đủ; nội dung thường được trích nguyên từ Sách Bài giảng.\n\nNhiều giáo dân mong muốn các buổi lễ tôn giáo gần gũi và có sự tham gia sâu sắc hơn, nên đã tự góp tiền thuê những nhà diễn giảng có học thức đến thuyết giảng tại thị trấn của họ. Tuy nhiên, quan điểm thần học của những người này không phải lúc nào cũng chính thống. Thường thì những người nhiệt thành thuyết giảng nhất lại là những kẻ mang tư tưởng cấp tiến nhất; bởi vậy, các buổi giảng tư nhân này ngày càng gắn liền với phong trào Thanh giáo.\n\nMột dân chúng am hiểu giáo lý hơn hẳn có những lợi ích riêng, song việc trấn áp chủ nghĩa Thanh giáo sẽ gia tăng quyền uy của Giáo hội."
  anglican_events.3.a: "Cấm những buổi giảng trái quy củ này."
  anglican_events.3.b: "Cứ để họ tự do thuyết giảng."
 
@@ -31,9 +21,7 @@ Một dân chúng am hiểu giáo lý hơn hẳn có những lợi ích riêng, 
  anglican_events.4.c: "Hạ viện đạt được điều mình mong muốn."
 
  anglican_events.5.title: "Các tập sách Marprelate"
- anglican_events.5.desc: "Bất mãn với giới lãnh đạo bảo thủ của Giáo hội Anh giáo, một nhóm người Thanh giáo dùng bút danh 'Martin Marprelate' đã bắt đầu xuất bản hàng loạt tập sách nhỏ gay gắt công kích hàng giáo phẩm. Theo lời những tác giả này, các giám mục của [ROOT.GetCountry.GetName] là những giáo chủ kiêu ngạo, thân Giáo hoàng, tự phụ, báng bổ, hèn mọn, tai ác và hiểm độc, tiếm đoạt quyền uy của Thiên Chúa.
-
-Các tập sách ấy đã thu hút sự chú ý của công chúng và có nguy cơ biến giới cầm quyền thành trò cười nếu không có biện pháp đối phó."
+ anglican_events.5.desc: "Bất mãn với giới lãnh đạo bảo thủ của Giáo hội Anh giáo, một nhóm người Thanh giáo dùng bút danh 'Martin Marprelate' đã bắt đầu xuất bản hàng loạt tập sách nhỏ gay gắt công kích hàng giáo phẩm. Theo lời những tác giả này, các giám mục của [ROOT.GetCountry.GetName] là những giáo chủ kiêu ngạo, thân Giáo hoàng, tự phụ, báng bổ, hèn mọn, tai ác và hiểm độc, tiếm đoạt quyền uy của Thiên Chúa.\n\nCác tập sách ấy đã thu hút sự chú ý của công chúng và có nguy cơ biến giới cầm quyền thành trò cười nếu không có biện pháp đối phó."
  anglican_events.5.a: "Phớt lờ những lời nhảm nhí ấy."
  anglican_events.5.b: "Đáp trả tương xứng; đây là cuộc chiến bằng sách mỏng!"
  anglican_events.5.c: "Truy tìm và bắt giữ các tác giả."
@@ -65,17 +53,13 @@ Các tập sách ấy đã thu hút sự chú ý của công chúng và có nguy
  anglican_events.10.b: "Sáp nhập họ vào một thuộc địa đã thành lập."
 
  anglican_events.11.title: "Tranh cãi về phẩm phục giáo sĩ"
- anglican_events.11.desc: "Vấn đề phẩm phục giáo sĩ vẫn là đề tài gây tranh cãi trong Giáo hội Anh giáo. Những bộ áo rách rưới xa hoa và mê tín của phái Giáo hoàng dĩ nhiên phải bị loại bỏ, nhưng mức độ giản dị mà hàng giáo sĩ cần tuân theo vẫn tiếp tục châm ngòi tranh luận và phản kháng.
-
-Những người Anh giáo bảo thủ muốn khôi phục một phần lễ phục cầu kỳ của hàng linh mục Công giáo xưa, trong khi phe ôn hòa cho rằng chỉ cần áo lễ trắng đơn giản là đủ. Các nhà cải cách cấp tiến khẳng định phẩm phục không những thiếu căn cứ trong Kinh Thánh mà còn làm hoen ố và băng hoại những nghi lễ do Thiên Chúa thiết lập."
+ anglican_events.11.desc: "Vấn đề phẩm phục giáo sĩ vẫn là đề tài gây tranh cãi trong Giáo hội Anh giáo. Những bộ áo rách rưới xa hoa và mê tín của phái Giáo hoàng dĩ nhiên phải bị loại bỏ, nhưng mức độ giản dị mà hàng giáo sĩ cần tuân theo vẫn tiếp tục châm ngòi tranh luận và phản kháng.\n\nNhững người Anh giáo bảo thủ muốn khôi phục một phần lễ phục cầu kỳ của hàng linh mục Công giáo xưa, trong khi phe ôn hòa cho rằng chỉ cần áo lễ trắng đơn giản là đủ. Các nhà cải cách cấp tiến khẳng định phẩm phục không những thiếu căn cứ trong Kinh Thánh mà còn làm hoen ố và băng hoại những nghi lễ do Thiên Chúa thiết lập."
  anglican_events.11.a: "Cho phép dùng phẩm phục truyền thống."
  anglican_events.11.b: "Chỉ cho phép áo lễ trắng."
  anglican_events.11.c: "Lên án mọi loại phẩm phục."
 
  anglican_events.12.title: "Đập phá bàn thờ"
- anglican_events.12.desc: "Những năm đầu của cuộc Cải cách Anh là thời kỳ bài trừ thánh tượng vô cùng cuồng nhiệt. Mọi vật trang hoàng hay thánh tích dù chỉ gợi đến phái Giáo hoàng, sự tồn tại của Luyện ngục hoặc thần tính của các Thánh đều bị lột bỏ không thương tiếc khỏi nhà thờ. Bất cứ thứ gì có thể dẫn dắt giáo dân lạc lối đều phải bị phá hủy: bàn thờ bị đập tan, tranh ảnh bị sơn phủ, đền thờ bị triệt hạ.
-
-Một vấn đề dai dẳng đối với Giáo hội Anh giáo mới là phải đẩy phong trào bài trừ thánh tượng đi xa đến đâu. Một số nhà cải cách cấp tiến hơn đòi loại bỏ cả tượng Thánh giá, chân nến và thánh giá chịu nạn, trong khi những người khác muốn khôi phục một số vật trang trí vốn ít gây hại."
+ anglican_events.12.desc: "Những năm đầu của cuộc Cải cách Anh là thời kỳ bài trừ thánh tượng vô cùng cuồng nhiệt. Mọi vật trang hoàng hay thánh tích dù chỉ gợi đến phái Giáo hoàng, sự tồn tại của Luyện ngục hoặc thần tính của các Thánh đều bị lột bỏ không thương tiếc khỏi nhà thờ. Bất cứ thứ gì có thể dẫn dắt giáo dân lạc lối đều phải bị phá hủy: bàn thờ bị đập tan, tranh ảnh bị sơn phủ, đền thờ bị triệt hạ.\n\nMột vấn đề dai dẳng đối với Giáo hội Anh giáo mới là phải đẩy phong trào bài trừ thánh tượng đi xa đến đâu. Một số nhà cải cách cấp tiến hơn đòi loại bỏ cả tượng Thánh giá, chân nến và thánh giá chịu nạn, trong khi những người khác muốn khôi phục một số vật trang trí vốn ít gây hại."
  anglican_events.12.a: "Đập phá bàn thờ và tống giam những kẻ phản đối theo phái Giáo hoàng!"
  anglican_events.12.a.tt: "Toàn bộ [pops|e] theo [ShowReligionName('catholic')] sẽ mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
  anglican_events.12.b: "Chỉ phá hủy những gì chắc chắn thuộc phái Giáo hoàng."
@@ -83,9 +67,7 @@ Một vấn đề dai dẳng đối với Giáo hội Anh giáo mới là phải
  anglican_events.12.c: "Chấm dứt phong trào bài trừ thánh tượng này."
 
  anglican_events.13.title: "Những kẻ Công giáo xúi giục"
- anglican_events.13.desc: "Dù [ROOT.GetCountry.GetName] đã chính thức đoạn tuyệt với La Mã, Giáo hoàng vẫn tiếp tục can thiệp vào công việc của chúng ta bằng cách dàn dựng những âm mưu chống lại [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Các tu sĩ Dòng Tên và linh mục nằm trong số tay sai của hắn, được những kẻ khước từ phụng sự phản quốc che chở.
-
-Những người Công giáo trá hình này dùng nhiều thủ đoạn tinh vi để giấu các mật vụ của phái Giáo hoàng khỏi pháp luật: chúng xảo quyệt xây những căn phòng bí mật sau tường, dưới sàn nhà, thậm chí cả lối đi ngầm được ngụy trang. Việc ẩn náu trong những 'hốc linh mục' ấy có thể khiến người bên trong bị thương hoặc ngạt thở; ít ra, một khi bị phát hiện, chúng khó lòng trốn thoát nhanh chóng."
+ anglican_events.13.desc: "Dù [ROOT.GetCountry.GetName] đã chính thức đoạn tuyệt với La Mã, Giáo hoàng vẫn tiếp tục can thiệp vào công việc của chúng ta bằng cách dàn dựng những âm mưu chống lại [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Các tu sĩ Dòng Tên và linh mục nằm trong số tay sai của hắn, được những kẻ khước từ phụng sự phản quốc che chở.\n\nNhững người Công giáo trá hình này dùng nhiều thủ đoạn tinh vi để giấu các mật vụ của phái Giáo hoàng khỏi pháp luật: chúng xảo quyệt xây những căn phòng bí mật sau tường, dưới sàn nhà, thậm chí cả lối đi ngầm được ngụy trang. Việc ẩn náu trong những 'hốc linh mục' ấy có thể khiến người bên trong bị thương hoặc ngạt thở; ít ra, một khi bị phát hiện, chúng khó lòng trốn thoát nhanh chóng."
  anglican_events.13.a: "Mở cuộc truy lùng linh mục trên toàn quốc. Lục soát từng ngôi nhà!"
  anglican_events.13.b: "Điều tra xem chúng xuất phát từ đâu."
 

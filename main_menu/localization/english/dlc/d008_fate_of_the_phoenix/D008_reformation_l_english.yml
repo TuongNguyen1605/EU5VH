@@ -1,0 +1,32 @@
+﻿l_english:
+
+ contact_patriarch_of_constantinople: "Liên lạc với Thượng phụ Constantinople"
+ contact_patriarch_of_constantinople_desc: "Cử Melanchthon đến Constantinople, mang theo Tuyên tín Đức tin của chúng ta, qua đó mở ra một kênh đối thoại với Tòa Thượng phụ [ShowReligionAdjective('orthodox')]."
+
+ reformation.17.title: "Thư của [GetCharacter('reformer_philip_melanchton').GetLastNameWithNoTooltip] gửi Constantinople"
+ reformation.17.desc: "[melanchthon.GetName], nhà thần học lỗi lạc nhất trong lãnh thổ chúng ta, đã đề xuất một kế sách táo bạo: phái sứ thần đến Constantinople, mang theo Tuyên tín Đức tin của chúng ta để trình lên Thượng phụ. Dù tín hữu [ShowReligionAdjective('orthodox')] và [ShowReligionAdjective('lutheran')] còn bất đồng trên nhiều phương diện, cả hai đều chung quan điểm bác bỏ quyền tối thượng của Giáo hoàng. Có lẽ Thượng phụ sẽ hoan nghênh lời thỉnh cầu từ những người cũng chống đối La Mã."
+ reformation.17.a: "Cử [GetCharacter('reformer_philip_melanchton').GetLastNameWithNoTooltip] mang Tuyên tín Đức tin của chúng ta lên đường."
+ reformation.17.b: "Đây chưa phải lúc để đưa ra lời đề nghị như vậy."
+ reformation.17.historical_info: "Philipp Melanchthon (1497–1560), cộng sự thân cận nhất của Luther và tác giả bản Tuyên tín Augsburg (1530), đặc biệt quan tâm đến Giáo hội Đông phương như một đồng minh tiềm năng chống lại La Mã. Thư từ trao đổi của ông với các học giả Hy Lạp đã đặt nền móng cho những nỗ lực tiếp cận Constantinople sau này của phái Luther. Năm 1573, các nhà thần học tại Tübingen gửi bản dịch tiếng Hy Lạp của Tuyên tín Augsburg đến Thượng phụ Jeremias II, khởi đầu một trong những cuộc trao đổi thần học bền bỉ nhất giữa phái Luther và Chính thống giáo trong thời kỳ Cải cách."
+
+ reformation.18.title: "Thư từ các nhà Cải cách Luther"
+ reformation.18.desc: "Một phái đoàn từ [lutheran_country.GetLongName] đã đến Constantinople, mang theo một trước tác thần học — bản Tuyên tín Đức tin của họ. Các nhà Cải cách [ShowReligionAdjective('lutheran')] dường như mong muốn đối thoại với Tòa Thượng phụ chúng ta, viện dẫn sự đồng thuận trong việc chống lại Giám mục thành La Mã. Ý định của họ thực lòng hay chỉ nhằm mưu lợi riêng, vẫn còn phải xem xét."
+ reformation.18.a: "Thận trọng tiến hành đối thoại thần học với các nhà Cải cách này."
+ reformation.18.b: "Chúng là những kẻ dị giáo. Hãy đuổi chúng đi."
+ reformation.18.historical_info: "Tòa Thượng phụ Đại kết Constantinople vẫn duy trì quyền uy tinh thần đối với tín hữu Chính thống giáo ngay cả sau cuộc chinh phục của Ottoman năm 1453. Thượng phụ Jeremias II (trị vì 1572–1595) nổi tiếng uyên bác về thần học và đã nghiêm túc xem xét thư từ của các nhà thần học Tübingen, đưa ra ba hồi đáp chi tiết trong các năm 1576–1581. Ngài bác bỏ giáo lý Luther về sự công chính hóa, ý chí tự do và thuyết filioque, song vẫn thừa nhận sự chân thành trong lời thỉnh cầu — thái độ khác biệt rõ rệt với việc đơn thuần khước từ."
+
+ reformation.19.title: "Thượng phụ hồi đáp với thiện chí"
+ reformation.19.desc: "Thượng phụ đã hồi đáp chuyến viếng thăm của sứ thần chúng ta bằng sự tò mò có chừng mực. Dù chưa đạt được đồng thuận về giáo lý, cuộc trao đổi đã mở ra một kênh liên lạc giữa Constantinople và Giáo hội Quốc gia của chúng ta — một bước tiến nhỏ nhưng có ý nghĩa hướng tới sự thấu hiểu giữa thế giới Kitô giáo [ShowReligionAdjective('lutheran')] và [ShowReligionAdjective('orthodox')]."
+ reformation.19.a: "Một nhịp cầu, dù hẹp đến đâu, vẫn hơn chẳng có gì."
+ reformation.19.historical_info: "Thư từ Tübingen được xem là dấu mốc quan trọng trong buổi đầu của đối thoại đại kết. Ba hồi đáp của Thượng phụ Jeremias II (1576, 1579, 1581) đã nghiêm túc luận bàn thần học Luther ngay cả khi bác bỏ những luận điểm cốt lõi của giáo phái này. Ngài viện dẫn các luận cứ giáo phụ chi tiết để bàn về sola fide, ý chí tự do và thuyết filioque, cho thấy sức sống trí tuệ của Tòa Thượng phụ dưới quyền cai trị Ottoman. Cả hai phía đều cẩn trọng lưu giữ thư từ trao đổi."
+
+ reformation.20.title: "Thượng phụ khước từ phái đoàn"
+ reformation.20.desc: "Phái đoàn của chúng ta đã được tiếp đón lạnh nhạt tại Constantinople. Thượng phụ bác bỏ bản Tuyên tín của chúng ta, xem đó là một dị giáo khác, rồi tiễn sứ thần về mà chẳng có nghi thức nào. Đây là lời nhắc nhở rằng [ShowReligionName('lutheran')] đứng riêng biệt — không chỉ với La Mã mà cả Constantinople."
+ reformation.20.a: "Đức tin của chúng ta chẳng cần bất kỳ tòa Thượng phụ nào chuẩn nhận."
+ reformation.20.historical_info: "Cuộc trao đổi thư từ Tübingen rốt cuộc không thể đem lại sự đồng thuận về giáo lý: ba hồi đáp của Thượng phụ Jeremias II (1576, 1579, 1581) bác bỏ các lập trường Luther về sola fide, sola scriptura và thuyết filioque, khẳng định Chính thống giáo không thể chấp nhận những điều mà họ xem là cải biến giáo lý. Sau cùng, các nhà thần học Luther kết luận rằng việc tiếp tục trao đổi thư từ sẽ chẳng đem lại kết quả và chấm dứt cuộc đối thoại vào năm 1581."
+
+ reformation.21.title: "Một học giả Chính thống giáo đến triều đình"
+ reformation.21.desc: "Tin tức về thư từ trao đổi với Constantinople đã đem lại kết quả ngoài dự liệu. Một học giả [ShowReligionAdjective('orthodox')], [orthodox_scholar.GetName], đã đến triều đình chúng ta, mong muốn tiếp tục cuộc trao đổi thần học mà sứ thần đã khởi xướng. Đây là chuyến viếng thăm tế nhị — tiếp đón quá nồng hậu có thể khiến hàng giáo sĩ của chúng ta bất bình, trong khi khước từ ông có thể phá hỏng thiện chí đã gây dựng tại Constantinople."
+ reformation.21.a: "Sắp xếp một cuộc trao đổi học thuật dài ngày."
+ reformation.21.b: "Trân trọng cảm tạ, nhưng khước từ việc trao đổi thêm."
+ reformation.21.historical_info: "Dù cuộc trao đổi thư từ Tübingen không đạt được sự hợp nhất về giáo lý, nó vẫn khơi dậy mối quan tâm học thuật đáng kể ở cả hai phía. Các trí thức Chính thống giáo Hy Lạp hiểu biết sâu hơn về thần học Luther, trong khi học giả Luther tiếp cận sâu rộng hơn với các Giáo phụ và truyền thống Kitô giáo Đông phương. Cuộc giao lưu xuyên hệ phái này góp phần hình thành chủ nghĩa nhân văn châu Âu rộng mở hơn, nhìn nhận Kitô giáo Hy Lạp cổ đại như một nguồn tri thức độc lập với La Mã."

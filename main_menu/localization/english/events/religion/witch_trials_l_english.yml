@@ -1,0 +1,31 @@
+﻿l_english:
+ witch_trials.1.title: "Tà thuật"
+ witch_trials.1.desc: "Dân chúng tại thành phố [target_location.GetName] bị chiến tranh tàn phá đang tìm kiếm nguyên do cho những tai ương giáng xuống đầu họ. May thay, họ chưa quy những điều ấy cho sự cai trị của chúng ta; song đáng tiếc, lời giải thích họ tìm được lại gây nên náo động lớn. Họ quả quyết rằng những hậu quả dai dẳng của chiến tranh, cùng việc chúng dường như giáng xuống một số người nặng nề hơn kẻ khác, chỉ có thể là do những kẻ hành nghề phù thủy và ma thuật gây ra.\n\nNhững lời buộc tội đã được đưa ra tràn lan, và có những nhà chức trách địa phương sẵn lòng tổ chức các phiên xét xử thích đáng đối với những tội trạng ấy. Dẫu sao, đó cũng là mức độ thích đáng có thể đạt được đối với những vụ xét xử ma thuật tại [ROOT.GetCountry.GetName]."
+ witch_trials.1.a: "Cho phép họ tiến hành các phiên xét xử địa phương."
+ witch_trials.1.b: "Điều tra viên của chúng ta có thể giải quyết những việc này một cách quy củ hơn."
+ witch_trials.1.c: "Những mê tín ngu xuẩn ấy không có chỗ đứng tại [ROOT.GetCountry.GetNameWithNoTooltip]!"
+
+ witch_trials.1000.title: "Các phiên tòa xét xử phù thủy tại [target_location.GetNameWithNoTooltip]"
+ witch_trials.1000.desc: "Dân chúng tại những tỉnh chịu cảnh đói kém, dịch bệnh và tai ương cho rằng ma thuật cùng phù phép là căn nguyên nỗi khốn khổ của họ. Phụ nữ, trẻ em và đàn ông bị buộc tội là phù thủy, thờ phụng Quỷ dữ và đe dọa thế giới Kitô giáo. Sự việc đã đi quá xa đến nỗi dân chúng tại [target_location.GetName] còn hành hình những kẻ bị tình nghi là phù thủy mà không qua xét xử!"
+ witch_trials.1000.a: "Ma thuật và phù thủy làm gì có thật!"
+ witch_trials.1000.b: "Chúng ta sẽ không can thiệp, ít nhất là lúc này."
+ witch_trials.1000.c: "Phái sứ giả đến [GetCountry('PAP').GetGovernment.GetRulerTitle] để xin lời chỉ giáo."
+ witch_trials.1000.d: "Tòa án Dị giáo Đa Minh sẽ xử lý chúng."
+
+ witch_trials.1001.title: "Lời thỉnh cầu cứu viện"
+ witch_trials.1001.desc: "[target_ruler.GetName] đang thỉnh ý [ROOT.GetCountry.GetGovernment.GetRulerTitle] về những cuộc săn lùng và xét xử phù thủy gần đây. Dân chúng trong nước [target_ruler.GetHerHis] quy mọi tai ương và khổ nạn của mình cho ma thuật và phù phép. Cơn phẫn nộ ấy đã khiến phụ nữ, trẻ em và đàn ông bị buộc tội thờ phụng Quỷ dữ, đe dọa thế giới Kitô giáo cũng như sự an nguy của các tín hữu. Liệu có nên cấm đoán những cuộc săn lùng và xét xử phù thủy này, hay để mặc dân chúng truy lùng, săn đuổi, quy tội và trừng phạt cả những người có thể vô tội hoặc chẳng hề liên quan đến phù phép?"
+ witch_trials.1001.a: "Lên án các cuộc săn lùng và xét xử phù thủy!"
+ witch_trials.1001.b: "Dân chúng nên được phép tiếp tục tập tục này."
+
+ witch_trials.1002.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] lên án các phiên tòa xét xử phù thủy"
+ witch_trials.1002.desc: "Sau khi thỉnh ý [GetCountry('PAP').GetGovernment.GetRuler.GetName] về việc có nên tiếp tục săn lùng và xét xử phù thủy hay không, chúng ta đã phải chờ đợi rất lâu mới nhận được hồi đáp. Cuối cùng, văn thư cũng đến, mang chữ ký của [GetCountry('PAP').GetGovernment.GetRulerTitle] ở cuối công văn chính thức: 'Hãy lập tức chấm dứt việc săn lùng và xét xử phù thủy!'"
+ witch_trials.1002.a: "Chúng ta tuân lệnh."
+ witch_trials.1002.b: "Chúng ta khước từ."
+ opinion_witchtrials_good: "Tuân theo Giáo huấn."
+ opinion_witchtrials_bad: "Bất tuân Giáo huấn."
+
+ witch_trials.1003.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] cho phép xét xử phù thủy"
+ witch_trials.1003.desc: "Thông điệp từ [GetCountry('PAP').GetGovernment.GetRuler.GetName] hết sức rõ ràng: phải truy lùng những kẻ hành nghề ma thuật và phù phép, đưa những kẻ bị cáo buộc ra xét xử, rồi trừng phạt những kẻ có tội vì hành vi tội lỗi của chúng. Tất cả những kẻ thờ phụng Quỷ dữ, tham dự hội họp của phù thủy và đe dọa thế giới Kitô giáo đều sẽ phải cháy trong địa ngục!"
+ witch_trials.1003.a: "Chúng ta đã rõ và xin tuân theo."
+ witch_trials.1003.b: "Không, chúng ta không để mê tín dị đoan xé nát đất nước!"
+ witch_trials.remove_modifiers.tt: "Các phiên tòa xét xử phù thủy đã bị đình chỉ!"

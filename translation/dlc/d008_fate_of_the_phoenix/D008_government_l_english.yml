@@ -1,0 +1,80 @@
+﻿l_english:
+
+ spread_philhellenism: "Lan tỏa tinh thần Philhellenism"
+ spread_philhellenism_desc: "Thông qua việc đề cao học thuật, nghệ thuật và triết học [ShowCultureGroupName('greek_group')], chúng ta muốn định hình cách lãnh thổ được nhìn nhận cả trong lẫn ngoài biên cương. Các học giả, nghệ sĩ và người ngưỡng mộ văn hóa [ShowCultureName('greek_culture')] sẽ tìm đến triều đình, làm tăng vẻ huy hoàng và ảnh hưởng của chúng ta bằng sự kính phục thay vì vũ lực."
+ spread_philhellenism_action: "$spread_philhellenism$"
+ spread_philhellenism_active: "Đang truyền bá chính sách Philhellenism"
+ spread_philhellenism_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('research_speed_modifier')]"
+ spread_philhellenism_action_progress_wordier: "[SCOPE.sCountry('actor').GetModifierValue('research_speed_modifier')]"
+ spread_philhellenism_action_progress_tooltip: "[research_progress|e]: [SCOPE.sCountry('actor').GetModifierValue('research_speed_modifier')] \n\n[cultural_influence|e]: [SCOPE.sCountry('actor').GetModifierValue('cultural_influence_modifier')]"
+spread_philhellenism_action_progress_long_wordier: "@research_progress! [SCOPE.sCountry('actor').GetModifierValue('research_speed_modifier')] \n\n@cultural_influence! [SCOPE.sCountry('actor').GetModifierValue('cultural_influence_modifier')]"
+
+ encourage_latin_militarism: "Khuyến khích chủ nghĩa quân phiệt [ShowLanguageNameWithNoTooltip('latin_language')]"
+ encourage_latin_militarism_desc: "Chúng ta sẽ gắn kết quốc gia với lý tưởng chiến tranh có trật tự của người [ShowLanguageName('latin_language')]: thi hành nghiêm khế ước, thống nhất thao luyện và biến nghĩa vụ binh bị thành nề nếp thường nhật. Kỷ luật ấy ắt sẽ giảm chi phí duy trì quân đội và vun đắp truyền thống phụng sự chuyên nghiệp."
+ encourage_latin_militarism_action: "Khuyến khích chủ nghĩa quân phiệt La-tinh"
+encourage_latin_militarism_active: "Đang khuyến khích chủ nghĩa quân phiệt La-tinh"
+encourage_latin_militarism_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('army_maintenance_efficiency')]"
+encourage_latin_militarism_action_progress_wordier: "[army_maintenance|e]: [SCOPE.sCountry('actor').GetModifierValue('army_maintenance_efficiency')]"
+encourage_latin_militarism_action_progress_long_wordier: "@army_maintenance! [SCOPE.sCountry('actor').GetModifierValue('army_maintenance_efficiency')] \n\n@army_tradition! [SCOPE.sCountry('actor').GetModifierValue('monthly_army_tradition')]"
+encourage_latin_militarism_action_progress_tooltip: "[army_maintenance|e]: [SCOPE.sCountry('actor').GetModifierValue('army_maintenance_efficiency')] \n\n[army_tradition|e]: [SCOPE.sCountry('actor').GetModifierValue('monthly_army_tradition')]"
+
+ AUTO_MODIFIER_NAME_bureaucracy_nomos_empsychos_high_legitimacy: "$nomos_empsychos_bureaucracy$"
+ AUTO_MODIFIER_NAME_bureaucracy_nomos_empsychos_low_legitimacy: "$nomos_empsychos_bureaucracy$"
+
+ cb_restore_roman_borders: "Khôi phục biên cương $ROM_ADJ$"
+ cb_restore_roman_borders_desc: "Vẻ huy hoàng của Đế quốc xưa đang vẫy gọi chúng ta. Đã đến lúc phượng hoàng tung cánh, giáng tai ương xuống mọi kẻ dám cản đường hoài bão khôi phục [ShowScriptedGeographyName('roman_borders_geography')] thuở trước."
+ roman_borders_geography: "Biên cương $ROM_ADJ$"
+
+ epic_hellenic_history: "Thiên sử thi về lịch sử Hy Lạp"
+ epic_hellenic_history_desc: "Bản thuật lại lịch sử huy hoàng của thế giới Hy Lạp cổ đại, được biên soạn trên những trang dát vàng và tô điểm bằng nghệ thuật thư pháp. Tác phẩm này là minh chứng cho sự phồn thịnh của chúng ta và những bậc vĩ nhân mà ta may mắn được nhận là tổ tiên. Biên niên sử tập hợp những câu chuyện như sự hủy diệt thành Troy, nơi Achilles vĩ đại bỏ mình; những chuyến phiêu lưu của Odysseus huyền thoại; và hành trình của Jason cùng các thủy thủ Argonaut, cùng nhiều chuyện khác."
+
+ nomos_empsychos_bureaucracy: "Nómos Émpsychos"
+ nomos_empsychos_bureaucracy_desc: "Dựa trên quan niệm pháp luật sống (#italic Nómos Émpsychos#!), Hoàng đế trở thành nền tảng cốt yếu của bộ máy hành chính và hiện thân của chính quyền lực tối cao. Được xác lập từ thời Justinianus, nguyên lý này gắn kết lập pháp, tư pháp và quyền chỉ huy với cá nhân quân chủ, đặt người trị vì vào trung tâm nhà nước La Mã."
+
+ honorary_titles_bureaucracy: "Tước hiệu danh dự"
+ honorary_titles_bureaucracy_desc: "Từ #italic Patrikios#! và #italic Anthypatos#! đến #italic Magistros#! và #italic Kouropalatēs#!, triều đình điều hòa tham vọng bằng phẩm hàm thay vì mệnh lệnh.\n\nHệ thống tinh vi này, xoay quanh việc ban tặng phẩm trật, gấm vóc và đặc quyền, giúp Hoàng đế ràng buộc các tướng lĩnh, nguyên lão và hào trưởng địa phương với ngai vàng bằng cách tưởng thưởng lòng trung thành, hóa giải tranh chấp và biến uy tín thành công cụ trị quốc."
+
+ court_eunuchs_bureaucracy: "Hoạn quan triều đình"
+ court_eunuchs_bureaucracy_desc: "Được giáo dưỡng, trung thành và không bị cuốn vào tham vọng tranh đoạt quyền kế vị, các hoạn quan triều đình tạo thành một tầng lớp hành chính đáng tin cậy. Nhờ ở gần Hoàng đế và không bị ràng buộc bởi thế lực gia tộc, họ là những người quản lý lý tưởng cho công việc nội đình, tài chính và thư từ đế quốc."
+
+ ritualistic_court_bureaucracy: "Triều đình lễ nghi"
+ ritualistic_court_bureaucracy_desc: "Nghi lễ là hình ảnh hữu hình của quyền trị quốc. Thông qua lễ tiết, thứ bậc và nghi trượng được quy định chặt chẽ, triều đình biến quyền uy thành một sân khấu thiêng liêng, củng cố tôn ti trong nước và khiến sứ thần ngoại bang choáng ngợp trước vẻ uy nghi của kinh đô vĩ đại, nơi được xem là trung tâm của thế giới văn minh."
+
+ sixty_books_of_the_basilika_bureaucracy: "Lục thập quyển Basiliká"
+ HAS_SIXTY_BOOKS_OF_THE_BASILIKA_TRIGGER: "Có thiết chế $sixty_books_of_the_basilika_bureaucracy$"
+ THIRD_HAS_SIXTY_BOOKS_OF_THE_BASILIKA_TRIGGER: "Có thiết chế $sixty_books_of_the_basilika_bureaucracy$"
+ FATE_OF_THE_PHOENIX_DISASTER_ACTIVE_TRIGGER: "[disaster|e] $fate_of_the_phoenix$ đang diễn ra"
+ THIRD_FATE_OF_THE_PHOENIX_DISASTER_ACTIVE_TRIGGER: "[disaster|e] $fate_of_the_phoenix$ đang diễn ra"
+ sixty_books_basilika_satisfaction_scale_tt: "Mức phạt [estate_satisfaction|e] của nông dân tăng giảm theo thanh duy trì $sixty_books_of_the_basilika_bureaucracy$. (#R -5%#! khi duy trì tối đa và #R -20%#! khi không duy trì)"
+ sixty_books_of_the_basilika_bureaucracy_desc: "Kế thừa công trình #italic Corpus Juris Civilis#! của Justinianus, $sixty_books_of_the_basilika_bureaucracy$ hệ thống hóa luật La Mã thành một bộ pháp điển [ShowLanguageName('greek_language')] mạch lạc. Bằng cách làm sáng tỏ, chuẩn hóa và hài hòa nhiều thế kỷ án lệ, bộ pháp điển khiến luật pháp của Hoàng đế trở nên tối thượng, có thẩm quyền và phổ quát."
+ variable_tt_reformed_imperial_code_flag_via_flavor_byz_52: "$flavor_byz.52.title$"
+ basilika_bigger_positive_tt: "Hiệu ứng #G tích cực#! của [bureaucracy|e] [ShowBureaucracyTypeName('sixty_books_of_the_basilika_bureaucracy')] sẽ tăng gấp đôi"
+
+ romanitas_bureaucracy: "Romanitas"
+ romanitas_bureaucracy_desc: "$romanitas_bureaucracy$ khẳng định tính liên tục của nhà nước La Mã. Hoàng đế trị vì không phải nhờ chinh phục hay huyết thống, mà với tư cách người thừa kế hợp pháp quyền uy, luật pháp và truyền thống có từ hơn một thiên niên kỷ. Bản sắc này gắn kết đế quốc với đức tin, trình bày quyền cai trị La Mã như điều được thần linh chuẩn nhận và có ưu thế về đạo lý."
+
+ imperial_senate_bureaucracy: "Viện Nguyên lão Đế quốc"
+ imperial_senate_bureaucracy_desc: "Gồm các đại thần cao cấp được bổ nhiệm bằng quyền lực đế quốc, Viện Nguyên lão giữ vai trò tán thành và cố vấn. Sự chuẩn thuận của viện hợp thức hóa các triều đại, việc kế vị và những quyết sách trọng đại, gìn giữ tính liên tục của La Mã trong khi bảo đảm chủ quyền vẫn nằm vững trong tay Hoàng đế."
+
+ kephalai_bureaucracy: "Kephalai"
+ kephalai_bureaucracy_desc: "#italic Kephalai#! là những bộ cẩm nang hành chính và pháp lý nhằm giúp việc cai trị đế quốc trở nên thiết thực. Thay thế các cơ cấu khu vực cũ như #italic Katepaníkion#!, chúng cô đọng luật pháp, thuế khóa và nghĩa vụ quân sự thành những chỉ thị thống nhất, bảo đảm quyền cai trị đồng đều trên khắp các tỉnh."
+ won_fate_of_the_phoenix_disaster_tt: "Chúng ta đã giành thắng lợi sau [disaster|e] [ShowDisasterName('fate_of_the_phoenix')]"
+ fop_renaissance_latin_merchants_tt: "Chúng ta đã ban đặc quyền cho thương nhân [ShowCultureGroupName('latin_group')]"
+
+ magister_militum_bureaucracy: "Strategarchia"
+ magister_militum_bureaucracy_desc: "#italic Strategarchia#! thể hiện cơ chế chỉ huy có tổ chức của quân đội đế quốc. Các tướng lĩnh được bổ nhiệm, luân chuyển và kiềm chế bằng bộ máy hành chính, bảo đảm sức mạnh quân sự phụng sự quốc gia thay vì tham vọng cá nhân. Nhờ đó, chiến tranh trở thành một chức năng hành chính, được điều hành bằng tôn ti thay vì quan hệ trung thành cá nhân, đồng thời chỉ những người ưu tú nhất mới có thể thăng tiến."
+
+ has_unlocked_bureaucracy_via_flavor_byz_31_tt: "Chúng ta đã mở khóa [bureaucracy|e] này thông qua [decision|e] [ShowDecisionName('byz_army_reform_decision')]"
+
+ themata_bureaucracy: "Thémata"
+ themata_bureaucracy_desc: "Ra đời trước sức ép sinh tồn, #italic Thémata#! chia đế quốc thành các khu quân sự-hành chính cấp tỉnh. Mỗi khu do một #italic Strategós#! cai quản, thống nhất quyền dân sự và quân sự, cho phép phòng thủ địa phương nhanh chóng trong khi vẫn chính thức lệ thuộc hệ thống thứ bậc của đế quốc."
+
+ allelengyon_bureaucracy: "Allelengyon"
+ allelengyon_bureaucracy_desc: "Được hình thành dưới triều Hoàng đế Basileios II, thường được biết đến với biệt hiệu #italic Kẻ diệt Bulgaria#!, và bắt nguồn từ từ [ShowLanguageName('greek_language')] #italic allilengýi#! (tương trợ), #italic $allelengyon_bureaucracy$#! là nghĩa vụ thuế nhằm phân bổ lại gánh nặng tài chính. Khi tiểu điền chủ không thể nộp đủ phần thuế phải đóng, trách nhiệm pháp lý được chuyển sang các địa chủ giàu có hơn trong khu vực, qua đó bảo đảm nguồn thu đế quốc đồng thời ngăn đất đai của nông dân bị tước đoạt và thâu tóm. Như vậy, sự tương trợ về tài chính trở thành công cụ duy trì ổn định và kiểm soát."
+
+ katepanata: "Katepanáta"
+ katepanata_desc: "Để đối phó những láng giềng hiếu chiến, cần củng cố các vùng đất mới chinh phục bằng quyền lực quân sự cương quyết. Bắt nguồn từ từ #italic katepánō#! — người đứng ở vị trí cao nhất — $katepanata$ đứng trên các quân khu thông thường, tập hợp nhiều tỉnh dưới quyền một chỉ huy duy nhất được trao cả quyền dân sự lẫn quân sự. Từng được sử dụng nổi bật trong thế kỷ X và XI, từ [ShowRegionName('italy_region')] với thủ phủ tại [ShowLocationName('bari')] đến những vùng biên viễn bất ổn của [ShowAreaNameWithNoTooltip('armenia_area')] dưới thời các Hoàng đế như Basileios II, những đại khu này bảo đảm các miền đất xa xôi và tranh chấp không bị bỏ mặc cho sự cai trị phân tán. Hãy để những thành trì quyền lực ấy trở thành ngọn cờ chống lại mọi kẻ muốn đoạt vương miện của chúng ta!"
+
+ mos_maiorum: "Mōs Maiōrum"
+ mos_maiorum_desc: "La Mã chưa bao giờ chỉ thuộc về người [ShowLanguageName('greek_language')]. Tước hiệu, luật pháp và ký ức về Thành đô Vĩnh hằng của chúng ta bắt nguồn từ truyền thống [ShowLanguageName('latin_language')] lâu đời hơn cả ngôn ngữ hiện tại. $mos_maiorum$ chính thức hóa di sản ấy: các chức vụ trong cung được sắp xếp lại theo tiền lệ La Mã cổ, ngôn ngữ triều đình chuyển sang [ShowLanguageName('latin_language')], và công việc của các nhà ngoại giao trở nên ít tốn kém hơn."
+ has_completed_fate_of_the_phoenix_disaster: "Chúng ta đã hoàn tất thắng lợi [disaster|e] [ShowDisasterName('fate_of_the_phoenix')]"

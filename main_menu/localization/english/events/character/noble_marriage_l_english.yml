@@ -1,0 +1,22 @@
+﻿l_english:
+ noble_marriage.1.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] cho [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
+ noble_marriage.1.desc: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta vẫn chưa thành hôn, giới quý tộc đã bày tỏ mối lo về sự kế tục của vương triều. Một trong những quý tộc quyền thế nhất, [target.GetDynasty.GetDynastyHead.GetName], đã đề nghị [ROOT.GetCountry.GetGovernment.GetRulerTitle] kết duyên cùng [target.GetName]."
+ noble_marriage.1.a: "Đây quả là một giải pháp thỏa đáng!"
+ noble_marriage.1.b: "Một quý tộc tầm thường sao có thể trở thành [ROOT.GetCountry.GetGovernment.GetConsortTitle]?"
+
+ noble_marriage.2.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] tương lai!"
+ noble_marriage.2.desc: "Vì [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta vẫn chưa thành hôn, giới quý tộc đã bày tỏ mối lo về sự kế tục của vương triều. Một trong những quý tộc quyền thế nhất, [target.GetDynasty.GetDynastyHead.GetName], đã đề nghị [ROOT.GetCountry.GetGovernment.GetHeirTitle] kết duyên cùng [target.GetName]."
+ noble_marriage.2.a: "Đây quả là một giải pháp thỏa đáng!"
+ noble_marriage.2.b: "Đây là một sự xúc phạm đối với [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta."
+
+ noble_marriage.3.title: "$noble_marriage.1.title$"
+ noble_marriage.3.desc: "$noble_marriage.1.desc$"
+ noble_marriage.3.a: "Chẳng còn lựa chọn nào khác!"
+ noble_marriage.3.b: "Chỉ người mang huyết thống vương thất mới xứng đáng!"
+ 
+ 
+ valid_female_of_ruler_dynasty: "Là [character|e] nữ hợp lệ thuộc [dynasty|e] của họ"
+ noble_marriage.4.title: "Thắt chặt quan hệ với gia tộc [male_target.GetDynasty.GetNameWithNoTooltip]"
+ noble_marriage.4.desc: "Nhằm gắn kết gia tộc mình với dòng họ [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], [male_target.GetDynasty.GetDynastyHead.GetName] đã đề nghị được thành hôn cùng [female_target.GetName]."
+ noble_marriage.4.a: "Điều này có lợi cho [ROOT.GetCountry.GetLongNameWithNoTooltip]!"
+ noble_marriage.4.b: "Thật là một sự xúc phạm!"
