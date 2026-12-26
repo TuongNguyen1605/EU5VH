@@ -198,3 +198,22 @@
  flavor_ara.30.desc: "Khi việc sử dụng thuốc súng lan rộng khắp [ShowContinentName('europe')], nhiều vương quốc nóng lòng sử dụng những loại vũ khí mới. Đặc biệt, [target_character.GetName] tỏ rõ nhiệt huyết với việc xây dựng một lực lượng pháo binh hùng mạnh, mong đánh bại các đối thủ của [target_character.GetHerHis] bằng cách phá hủy công sự của họ. Nhờ những cuộc trao đổi khôn khéo cùng lời hứa hẹn vinh quang, [target_character.GetSheHe] đã thu gom được một kho vũ khí công thành mới này, và nay sẵn sàng xuất quân chinh phạt."
  flavor_ara.30.a: "Không thành lũy nào có thể chống đỡ chúng ta."
  ara_gain_4_hounfince_in_capital: "Chúng ta sẽ nhận được 4 [regiments|e] [ShowUnitDefinitionName('a_houfnice')] tại [ROOT.GetCountry.GetCapital.GetName]"
+flavor_ara.40.entry: "$flavor_ara.40.title$"
+ flavor_ara.40.title: "Giáo dục bậc cao tại [ShowLocationNameWithNoTooltip('barcelona')]"
+ flavor_ara.40.desc: "[ShowLocationName('barcelona')] có lẽ là một trong những địa điểm thịnh vượng nhất trên khắp [ROOT.GetCountry.GetName]. Tuy nhiên, bất chấp sự phồn thịnh ấy, nơi đây vẫn thiếu những quyền bảo đảm việc thành lập và phát triển các cơ sở giáo dục. Trường y khoa vốn đang hưng thịnh ngay giữa trung tâm [target_location.GetRank.GetName] này, cùng các sinh viên của trường, đã bắt đầu vận động sự ủng hộ từ đông đảo phường hội dọc các phố phường, mong được công nhận để cơ sở ấy có thể tiếp tục phụng sự thường dân. Phong trào này đã lan đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], nơi nay lên tiếng ủng hộ những quyền ấy; ngay cả [target_character.GetName] cũng sẵn lòng ban cấp."
+ flavor_ara.40.a: "Điều này sẽ đem lại phồn thịnh cho [ShowLocationNameWithNoTooltip('barcelona')]."
+ 
+ flavor_ara.41.entry: "$flavor_ara.41.title$"
+ flavor_ara.41.title: "Đại học [ShowLocationNameWithNoTooltip('valencia')]"
+ flavor_ara.41.desc: "[ShowTownRightsName('studium_privileges')] tại [target_location.GetName] đã giúp tri thức nảy nở trong cả giới bình dân lẫn người giàu có. Dẫu vậy, chỉ những quyền ấy thôi chưa đủ bảo đảm một di sản học thuật lâu dài cho [target_location.GetRank.GetName]. Để khắc phục điều này, [ROOT.GetCountry.GetGovernment.GetCourtTitle], cùng với [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], đã tài trợ xây dựng một [ShowBuildingTypeName('university')] mới. Với kế hoạch giảng dạy bằng nhiều ngôn ngữ khác nhau của cả thế giới [ShowReligionGroupName('christian')] lẫn [ShowReligionGroupName('muslim')], công trình này sẽ góp phần bảo đảm sự thịnh vượng lâu dài cho cư dân [target_location.GetRank.GetNameWithNoTooltip]."
+ flavor_ara.41.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ flavor_ara.100.title: "Tirant lo Blanch"
+ flavor_ara.100.entry: "$flavor_ara.100.title$"
+ flavor_ara.100.desc: "#italic Tirant lo Blanch#!, tiểu thuyết hiệp sĩ xứ Valencia do [target_artist.GetName] sáng tác và xuất bản vào năm [GetCurrentYear], kể về những cuộc phiêu lưu của hiệp sĩ Tirant khi giải cứu [GetCountry('BYZ').GetName] khỏi [GetCountry('TUR').GetAdjective]. Tác phẩm đang ngày càng nổi danh và được ca tụng trong giới văn chương [ShowCultureName('catalan')|U]. Khác với những truyện hiệp sĩ truyền thống, cuốn sách đề cao tình yêu nồng nhiệt, lối châm biếm và cảm xúc con người, đồng thời miêu tả sinh động đời sống thường nhật, đem đến bức tranh chân thực, đôi khi cay đắng, về cuộc đời."
+ flavor_ara.100.a: "Văn hóa của chúng ta quả thật đã tiến bộ!"
+ 
+ flavor_ara.101.title: "Tập bản đồ Catalan"
+ flavor_ara.101.entry: "$flavor_ara.101.title$"
+ flavor_ara.101.desc: "#italic Tập bản đồ Catalan#!, được tạo tác vào năm [GetCurrentYear], sẽ được xem là đỉnh cao của nghệ thuật bản đồ thế giới trong thời đại chúng ta. Do trường phái bản đồ học Majorca thực hiện, tập bản đồ gồm sáu tờ giấy da được gấp lại và gắn trên các tấm gỗ. Bản đồ cung cấp thông tin vũ trụ học và thiên văn học, nhấn mạnh hình cầu của Trái Đất và chỉ dẫn cho những người đi biển. Nó mô tả thế giới đã được biết đến, với hình vẽ các thành thị, quan hệ lệ thuộc chính trị và đại dương. Phần phương Đông của bản đồ tích hợp tri thức thu thập từ nhiều nhà du hành, trong khi phần phương Tây bao gồm mọi thông tin cần thiết của một hải đồ portolan."
+ flavor_ara.101.a: "Trường phái này là báu vật quốc gia."
