@@ -1,0 +1,31 @@
+﻿l_english: 
+ witch_trials.1.title: "Phép thuật"
+ witch_trials.1.desc: "Người dân của thành phố [target_location.GetName] bị chiến tranh tàn phá đang tìm kiếm nguyên nhân cho những bất hạnh đã giáng xuống họ. May mắn thay, họ không tìm thấy nguyên nhân nào liên quan đến sự cai trị của chúng ta, nhưng không may thay, những gì họ tìm thấy đã gây ra khá nhiều xáo trộn. Họ cho rằng, những ảnh hưởng kéo dài của chiến tranh và việc nó dường như ảnh hưởng đến một số người nhiều hơn những người khác chỉ có thể là do những kẻ hành nghề phù thủy và ma thuật gây ra.\n\n Những lời buộc tội đã được đưa ra một cách rộng rãi, và có những nhà chức trách địa phương sẵn sàng tổ chức các phiên tòa thích hợp cho những tội ác này. Dù sao thì, các phiên tòa xét xử ma thuật cũng phải thích hợp ở [ROOT.GetCountry.GetName]."
+ witch_trials.1.a: "Hãy cho phép họ tiến hành các thử nghiệm tại địa phương."
+ witch_trials.1.b: "Quan tòa của chúng ta có thể giải quyết những vấn đề này một cách có hệ thống hơn."
+ witch_trials.1.c: "Những điều mê tín dị đoan ngớ ngẩn như vậy không có chỗ đứng trong [ROOT.GetCountry.GetNameWithNoTooltip]!"
+
+ witch_trials.1000.title: "Các phiên tòa xét xử phù thủy ở [target_location.GetNameWithNoTooltip]"
+ witch_trials.1000.desc: "Người dân ở các tỉnh đang phải chịu đựng nạn đói, bệnh tật và những sự kiện bất hạnh cho rằng phù phép và ma thuật là nguyên nhân gây ra nỗi khổ của họ. Phụ nữ, trẻ em và đàn ông bị buộc tội là phù thủy, thờ cúng quỷ dữ và là mối đe dọa đối với Cơ Đốc giáo. Tình hình đã đi xa đến mức người dân ở [target_location.GetName] đã hành hình những người bị cáo buộc là phù thủy mà không cần xét xử đúng cách!"
+ witch_trials.1000.a: "Không hề có phép thuật hay phù thủy nào cả!"
+ witch_trials.1000.b: "Chúng tôi sẽ không can thiệp, ít nhất là hiện tại."
+ witch_trials.1000.c: "Hãy cử người đưa tin đến [GetCountry('PAP').GetGovernment.GetRulerTitle] để xin lời khuyên."
+ witch_trials.1000.d: "Tòa án dị giáo dòng Dominican sẽ lo liệu cho họ."
+
+ witch_trials.1001.title: "Lời kêu cứu"
+ witch_trials.1001.desc: "[target_ruler.GetName] đang hỏi [ROOT.GetCountry.GetGovernment.GetRulerTitle] lời khuyên về các cuộc săn lùng và xét xử phù thủy gần đây. Người dân nước [target_ruler.GetHerHis] đang đổ lỗi cho ma thuật và phù thủy về những bất hạnh và đau khổ của họ. Sự tức giận của họ đã dẫn đến việc phụ nữ, trẻ em và đàn ông bị buộc tội thờ cúng quỷ dữ, là mối đe dọa đối với Cơ Đốc giáo và hạnh phúc của những người tín ngưỡng. Liệu các cuộc săn lùng và xét xử phù thủy này có nên bị cấm hay không, hay người dân nên được phép săn lùng, truy đuổi, đổ lỗi và trừng phạt những người có thể vô tội hoặc có liên quan đến phù thủy?"
+ witch_trials.1001.a: "Hãy lên án các cuộc săn lùng và xét xử phù thủy!"
+ witch_trials.1001.b: "Người dân nên được phép tiếp tục thực hiện tập tục này."
+
+ witch_trials.1002.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] lên án các phiên tòa xét xử phù thủy"
+ witch_trials.1002.desc: "Sau khi hỏi [GetCountry('PAP').GetGovernment.GetRuler.GetName] lời khuyên về toàn bộ tình hình phù thủy, về việc liệu chúng ta có nên tiếp tục các cuộc săn lùng và xét xử phù thủy hay không, chúng tôi đã chờ đợi rất lâu câu trả lời. Cuối cùng câu trả lời cũng đến, với chữ ký của [GetCountry('PAP').GetGovernment.GetRulerTitle] ở cuối văn bản chính thức. 'Hãy chấm dứt ngay lập tức các cuộc săn lùng và xét xử phù thủy!'"
+ witch_trials.1002.a: "Chúng tôi tuân lệnh."
+ witch_trials.1002.b: "Chúng tôi từ chối."
+ opinion_witchtrials_good: "Tuân theo giáo lý."
+ opinion_witchtrials_bad: "Vi phạm giáo lý."
+
+ witch_trials.1003.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] cho phép các phiên tòa xét xử phù thủy"
+ witch_trials.1003.desc: "Thông điệp từ [GetCountry('PAP').GetGovernment.GetRuler.GetName] rất rõ ràng, ma thuật và phù thủy cần phải bị truy tố, những kẻ bị buộc tội phải bị xét xử và những kẻ có tội phải bị trừng phạt vì những hành vi tội lỗi của chúng. Tất cả những ai thờ phượng quỷ dữ, tham dự các buổi lễ phù thủy và đe dọa Cơ Đốc giáo sẽ bị thiêu đốt trong Địa ngục!"
+ witch_trials.1003.a: "Chúng tôi hiểu và chấp nhận."
+ witch_trials.1003.b: "Không, chúng tôi kiên quyết không để mê tín dị đoan tàn phá đất nước chúng ta!"
+ witch_trials.remove_modifiers.tt: "Phiên tòa xét xử phù thủy bị gián đoạn!"

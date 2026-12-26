@@ -1,0 +1,92 @@
+﻿l_english: 
+ hussite_flavor.1.title: "Một người đàn ông của văn hóa"
+ hussite_flavor.1.desc: "Người ta thừa nhận rộng rãi rằng việc chúng ta tuân theo những lời dạy của [GetCharacter('boh_jan_hus').GetName] đã truyền cảm hứng cho những nơi thờ phượng và sùng kính mới, nơi khuyến khích những biểu hiện nghệ thuật mộ đạo và các cuộc tranh luận thần học, nhằm nỗ lực miêu tả thần thánh và nắm bắt bản chất của niềm tin và lời cầu nguyện.\n\n Một trong những cá nhân đó là [target_artist.GetName], người rất mong muốn cung cấp [target_artist.GetHerHis] dịch vụ để giúp nâng cao hơn nữa sự huy hoàng, uy tín và sự tinh thông của chúng ta về nghệ thuật."
+ hussite_flavor.1.a: "[target_artist.GetHerHis|U] các dịch vụ sẽ hữu ích."
+ hussite_flavor.1.b: "Chúng ta không có đủ tiền."
+
+ hussite_flavor.2.title: "Các thành viên nổi bật của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] không đồng ý với chính sách của chúng tôi"
+ hussite_flavor.2.desc: "Việc dẫn dắt người dân của chúng ta không phải là một nhiệm vụ dễ dàng. Do đó, nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã cố gắng leo lên hệ thống phân cấp hành chính của chúng ta để điều chỉnh hướng đi của chúng ta, theo như họ nói. Người ta tin rằng một số chính sách của chúng ta hoặc không được thực thi đúng cách hoặc hoàn toàn đi ngược lại các nguyên tắc của [ShowReligionAdjective('hussite')]."
+ hussite_flavor.2.a: "Chúng ta phải điều chỉnh lại hướng đi của mình."
+ hussite_flavor.2.b: "Họ sẽ im lặng."
+
+ hussite_flavor.3.title: "Những người bạn vượt biên giới"
+ hussite_flavor.3.desc: "Mặc dù chúng ta có những cuộc xung đột với các tín ngưỡng dị giáo, đôi khi đẫm máu và bao trùm tất cả, nhưng chúng ta không muốn làm hại những người duy trì quan hệ tốt với chúng ta và tôn trọng tín ngưỡng của chúng ta. Một trường hợp như vậy là [target_country.GetName], các nhà chức trách giáo sĩ của nước này gần đây đã tham gia vào các hoạt động trao đổi văn hóa và văn học xuyên biên giới của chúng ta. Nếu chúng ta tận dụng điều này một cách thông minh, đây có thể trở thành một cột mốc quan trọng trong nỗ lực ngoại giao của chúng ta ở nước ngoài và giúp chúng ta có được những đồng minh mới."
+ hussite_flavor.3.a: "Hãy liên lạc với họ."
+ hussite_flavor.3.b: "Sự cô độc là con đường chúng ta bước đi..."
+ trust_religious_comprehension: "Sự hiểu biết về tôn giáo"
+
+ hussite_flavor.4.title: "Không hòa hợp với thần thánh"
+ hussite_flavor.4.desc: "Gần đây chúng ta có cầu nguyện chưa đủ sao? Phải chăng lễ rước lễ đã trở thành một việc phù phiếm mà người dân chúng ta chỉ coi như một nghĩa vụ? Dường như chúng ta đã tầm thường hóa các nghi lễ xung quanh việc thực hành giáo lý của [GetCharacter('boh_jan_hus').GetName] và trong quá trình đó đã đánh mất bản chất của điều làm cho lòng mộ đạo của chúng ta trở thành một mối liên hệ mật thiết với thần thánh. Kết quả là, nhiều người dân thường ở [target_location.GetName] đã đứng lên chống lại sự suy đồi đang bao trùm các vấn đề giáo sĩ của chúng ta..."
+ hussite_flavor.4.a: "Chúng ta không có lỗi gì ngoài chính mình..."
+ hussite_flavor.4.b: "Đổ lỗi cho sự lãnh đạo yếu kém [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
+ target_character_dies_very_violently_tt: "[target_character.GetName] sẽ phải chịu cái chết bạo lực dưới tay đám đông"
+
+#New Events
+
+ hussite_flavor.5.title: "[target_location.GetNameWithNoTooltip] Lạc Lối"
+ hussite_flavor.5.desc: "Người dân của chúng ta nổi tiếng với việc pha trộn và thử nghiệm các tôn giáo nước ngoài. Có một sự thật trong niềm tin rằng các tín ngưỡng tương đồng có nhiều điểm chung. Tuy nhiên, những diễn biến gần đây ở [target_location.GetName] đã đưa vấn đề khiêm tốn này lên một tầm cao mới, với nhiều nông dân của chúng ta bắt đầu quan tâm đến các vấn đề phụng vụ nước ngoài và thử nghiệm kinh sách từ một tôn giáo khác!"
+ hussite_flavor.5.a: "Họ có thể tự do thể hiện lòng sùng đạo của mình!"
+ hussite_flavor.5.b: "Chúng ta cần can thiệp một cách khéo léo."
+ hussite_flavor.5.c: "Sao họ không thử nếm thử roi nhỉ?"
+ hussite_flavor.5.d: "Hãy để cho niềm tin của họ được phát triển."
+ hussite_flavor.5.e: "Chúng tôi sẽ không cho phép điều này xảy ra."
+
+ hussite_flavor.6.title: "Hợp tác liên tôn"
+ hussite_flavor.6.desc: "Đã có nhiều lời bàn tán và thảo luận khắp lãnh địa của chúng ta về việc tuyển dụng các cố vấn dị giáo, đặc biệt là ở những vị trí có ảnh hưởng trong nội các. Tuy nhiên, bất chấp những lời đồn thổi vô căn cứ, [target_character.GetName] đã nhiều lần chứng tỏ là một phần không thể thiếu của chính phủ chúng ta. Các chính sách của [target_character.GetHerHis|U] đã giúp chúng ta định hình lãnh địa và nắm giữ vững chắc cả trong các vấn đề đối nội và đối ngoại."
+ hussite_flavor.6.a: "[target_character.GetSheHe|U] phải bị cấm khỏi nội các!"
+ hussite_flavor.6.b: "Hãy để [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] than phiền về cuộc bổ nhiệm [target_character.GetHerHis]."
+ hussite_flavor.6.c: "Hợp tác là chìa khóa cho sự thịnh vượng của chúng ta!"
+
+ hussite_flavor.7.title: "Bài giảng ngân nga trong [target_location.GetNameWithNoTooltip]"
+ hussite_flavor.7.desc: "Hoàng hôn vàng rực trên một buổi sáng dịu nhẹ và những giọng nói thiên thần của bài giảng sớm vang vọng vui tươi khắp các khu phố ở [target_location.GetName]. Những bài hát cầu nguyện và sùng kính, một màn trình diễn tao nhã của thần thánh là điều thường thấy ở những nơi linh thiêng của chúng ta. Tuy nhiên, bài giảng hôm nay được truyền đạt với tình yêu và chuyên môn mới mẻ. Do đó, người dân địa phương muốn dành tặng nó như một dấu hiệu của sự ghi nhận tình yêu."
+ hussite_flavor.7.a: "Hãy để họ tận tâm với đức tin!"
+ hussite_flavor.7.b: "Họ sẽ ca ngợi [target_character.GetNameWithNoTooltip]."
+ hussite_flavor.7.c: "Hãy ca ngợi sự kiên cường và thịnh vượng của dân tộc ta."
+
+ hussite_flavor.8.title: "Sự phẫn nộ tôn giáo ở [target_location.GetNameWithNoTooltip]"
+ hussite_flavor.8.desc: "Các cuộc tranh luận xung quanh các vấn đề liên quan đến đức tin không hề xa lạ với những khoảnh khắc gay gắt và giận dữ. Một cuộc thảo luận gần đây giữa các nhóm thiểu số ở [target_location.GetName] và các đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã dẫn đến việc những người sau phải bỏ vị trí của mình vì sợ mất mạng. Kết quả là, chúng tôi đã nhận được những yêu cầu giận dữ thay mặt họ để can thiệp vào [target_location.GetNameWithNoTooltip] và chấm dứt một cuộc nổi loạn nguy hiểm có thể đang nảy sinh..."
+ hussite_flavor.8.a: "Chúng ta phải can thiệp."
+ hussite_flavor.8.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] những vấn đề đó không quan trọng với chúng ta."
+ 
+ hussite_flavor.9.title: "Giáo lý của Jan Hus lan rộng"
+ hussite_flavor.9.desc: "Một làn gió thay đổi quét qua các vùng đất, mang theo những lời dạy mang tính cách mạng của Jan Hus và đức tin Hussite. Những người bị áp bức và mất niềm tin tìm thấy sự an ủi và nguồn cảm hứng trong những niềm tin chuyển đổi này, khi họ tập hợp lại để thách thức trật tự đã được thiết lập. \n\nSự nhiệt huyết của phong trào Hussite lan rộng như cháy rừng, nhấn chìm trái tim và khối óc của người dân thường. Sự giản dị và trực tiếp trong những lời dạy của Hus gây được tiếng vang sâu sắc, mang đến một lựa chọn thay thế cho sự xa hoa và tham nhũng của Giáo hội Công giáo. Đây là thời kỳ biến động, khi các cá nhân gạt bỏ xiềng xích của truyền thống và đón nhận một tầm nhìn mới về tâm linh."
+ hussite_flavor.9.a: "Bên trong biên giới của chúng ta."
+ hussite_flavor.9.b: "Gửi đến những người hàng xóm của chúng ta."
+
+ hussite_flavor.10.title: "Xe chiến đấu và chiến thuật quân sự"
+ hussite_flavor.10.desc: "Trong [ShowSituationName('hussite_wars')], việc sử dụng xe chiến đã đóng vai trò quan trọng trong sự sống còn của quân đội [ShowReligionAdjective('hussite')]. Những công trình phòng thủ kiên cố và cơ động này cho phép bộ binh chủ yếu là nông dân đẩy lùi các cuộc tấn công kỵ binh tàn khốc của kẻ thù được trang bị tốt hơn. Sự đổi mới này không chỉ là phản ứng trước sự thiếu hụt kỵ binh truyền thống mà còn là sự thích nghi xuất sắc các nguồn lực sẵn có để khắc phục những bất lợi về công nghệ và chiến thuật.\n\nTuy nhiên, thời thế đã thay đổi và sự ra đời của thuốc súng, cùng với các chiến thuật mới đã thay đổi cục diện. Quân đội hiện nay phụ thuộc vào các đợt pháo kích mạnh mẽ và đội hình cơ động, đưa ra những yếu tố mới mà chúng ta phải nhận thức được. Nhiều nhà lý luận quân sự của chúng ta ủng hộ việc đưa các kỹ thuật tấn công mới vào quân đội, với cái giá phải trả là sự suy giảm của phòng thủ truyền thống."
+ hussite_flavor.10.a: "Chúng ta không thể phản bội truyền thống của mình!"
+ hussite_flavor.10.b: "Chúng ta không nên dựa dẫm vào những chiến thuật lỗi thời, chúng ta cần một cuộc cải cách!"
+ reform_hussite_army_tt: "Miễn là [ShowModifier('hussite_military_reform_modifier')] [modifier|e] còn hoạt động, chúng ta sẽ có quyền truy cập vào [ShowParliamentIssueType('hussite_army_reform')] [parliament_issue|e]"
+ stability_loss_depends_on_defensive_sv_tt: "Việc mất mát [stability|e] phụ thuộc vào [ShowSocietyDirectionName('defensive')] [societal_value|e] của chúng ta"
+ event_may_reoccur_after_20_years_tt: "Điều này [event|e] có thể tái diễn sau #Y 20#! năm nếu chúng ta vẫn làm theo [ShowReligionName('hussite')]"
+
+ hussite_flavor.12.title: "[ShowReligionAdjectiveWithNoTooltip('hussite')] Những kẻ cuồng tín ở [target_province.GetNameWithNoTooltip]"
+ hussite_flavor.12.desc: "Bất chấp những nỗ lực tốt nhất của chúng ta để cân bằng nhu cầu và yêu cầu của các tín hữu trong [ROOT.GetCountry.GetFlavorRank], luôn có những người đòi hỏi nhiều hơn, những người không ngừng khát khao đàn áp. Đó là trường hợp của những kẻ cuồng tín [ShowReligionAdjective('hussite')] ở [target_province.GetName], những người đòi hỏi đàn áp dị giáo đã không mang lại điều gì ngoài sự phạm thánh và bất ổn trong tỉnh. Yêu cầu của họ có thể dễ dàng được mô tả là vô lý, tuy nhiên chúng ta nên xử lý vấn đề này hết sức cẩn thận kẻo chúng ta biến họ thành những người tử đạo!"
+ hussite_flavor.12.a: "Tạm thời hãy đáp ứng yêu cầu của họ."
+ every_hussite_in_target_province_10_sat_tt: "Mỗi [ShowReligionAdjectiveWithNoTooltip('hussite')] [pop|e] trong [target_province.GetNameWithNoTooltip] sẽ nhận được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+ hussite_flavor.12.b: "Chúng ta không đàm phán với những kẻ ngốc!"
+
+ hussite_flavor.11.title: "Thánh ca của những người tín hữu"
+ hussite_flavor.11.desc: "Các tín đồ tụ họp để hát những bài thánh ca thể hiện tinh thần của phong trào [ShowReligionAdjective('hussite')] của chúng ta. Những bài hát này không chỉ truyền cảm hứng cho lòng sùng kính mà còn soi sáng văn hóa và tư tưởng của chúng ta cho đông đảo người dân. Giai điệu được lấy cảm hứng từ sức mạnh của niềm tin và ca ngợi sự kiên cường và tài năng của [ROOT.GetCountry.GetLongName]."
+ hussite_flavor.11.a: "Thật là tin vui!"
+
+ hussite_flavor.13.title: "Một nhà thuyết giáo mẫu mực"
+ hussite_flavor.13.desc: "Một nhà thuyết giáo lôi cuốn trong hàng ngũ [ShowReligionAdjective('hussite')] ở [target_location.GetName] đã bắt đầu truyền bá những quan điểm ngày càng khác xa so với giáo lý của chúng ta. Trong khi một số người coi [target_character.GetHerHim] là một người có tầm nhìn, những người khác lại lo sợ [target_character.GetSheHe] có thể gây ra sự chia rẽ trong hàng ngũ của chúng ta. Các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã lên tiếng khá mạnh mẽ về lập trường của họ đối với vấn đề đang diễn ra này, nhưng có những lo ngại chính đáng rằng người dân địa phương có thể gây bất mãn nếu chúng ta hành động chống lại một nhân vật có ảnh hưởng như vậy."
+ hussite_flavor.13.a: "[target_character.GetHerHis|U] Kỹ năng hùng biện có thể hữu ích cho chúng ta."
+ hussite_flavor.13.b: "Hãy làm cho [target_character.GetHerHim] biến mất."
+ hussite_flavor.13.c: "Đã đến lúc thanh trừng những kẻ dị giáo này ở [target_location.GetNameWithNoTooltip]"
+ target_character_disappears: "[target_character.GetName] sẽ biến mất"
+
+ hussite_flavor.14.title: "Kinh Thánh [ShowReligionAdjectiveWithNoTooltip('hussite')]"
+ hussite_flavor.14.desc: "Những nỗ lực đang được tiến hành để tạo ra phiên bản mới nhất của bản dịch Kinh Thánh hoàn chỉnh [ShowReligionAdjective('hussite')], được viết bằng ngôn ngữ bản địa để giúp mọi người dễ dàng tiếp cận kinh thánh. Công việc này đã nhận được sự hưởng ứng nhiệt tình từ những người tín hữu. Những nhân vật tôn giáo nổi tiếng, chẳng hạn như [target_character_1.GetName], [target_character_2.GetName] hoặc [target_character_3.GetName], đang đề nghị dịch ấn phẩm này, mỗi người với khả năng và phương pháp riêng của mình. Một dự án như vậy chắc chắn sẽ không hề rẻ, nhưng họ lập luận ủng hộ việc tài trợ cho những nỗ lực khai sáng như vậy."
+ hussite_flavor.14.a: "[target_character_1.GetShortNameWithNoTooltip] là [target_character_1.GetWomanMan] phù hợp cho công việc này."
+ hussite_flavor.14.b: "Giao nhiệm vụ cho [target_character_2.GetNameWithNoTooltip]."
+ hussite_flavor.14.c: "Hãy để [target_character_3.GetNameWithNoTooltip] giám sát việc dịch thuật."
+ hussite_flavor.14.d: "Hiện tại chúng tôi không đủ khả năng chi trả những khoản phí đó."
+
+ hussite_flavor.15.title: "Những người bảo vệ [ShowReligionAdjectiveWithNoTooltip('hussite')]"
+ hussite_flavor.15.desc: "Khi chiến tranh tiếp diễn và kẻ thù của đức tin [ShowReligionAdjective('hussite')] ngày càng tiến gần, lời kêu gọi bảo vệ niềm tin của chúng ta đã lay động trái tim của nhiều người trên khắp [ROOT.GetCountry.GetFlavorRank]. Được truyền cảm hứng từ các bài giảng và ký ức về [GetCharacter('boh_jan_hus').GetName], vô số nông dân, thợ thủ công và dân làng sẵn sàng cầm vũ khí để bảo vệ đức tin và quê hương của họ. Một số nhà lãnh đạo đề xuất tổ chức những người này thành các đội dân quân và gửi họ đến tăng viện cho quân đội của chúng ta ở tiền tuyến. Những người khác lập luận rằng họ sẽ phù hợp hơn để củng cố thị trấn của họ và chuẩn bị các rào chắn, đảm bảo phòng thủ kiên cường chống lại bất kỳ kẻ xâm lược nào."
+ hussite_flavor.15.a: "Họ sẽ thiết lập hòa bình bằng vũ lực!"
+ hussite_flavor.15.b: "Thay vào đó, hãy cử họ đến dựng rào chắn trên lãnh thổ của chúng ta."
+ scales_with_tolerance_own_tt: "[manpower|e] đã đạt được quy mô với [tolerance|e] của chúng tôi [ShowReligionAdjectiveWithNoTooltip('hussite')] [religion|e]"

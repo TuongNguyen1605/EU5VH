@@ -1,0 +1,44 @@
+﻿l_english: 
+ flavor_chi_mon.1.title: "Chiến thắng tại [target_location.GetNameWithNoTooltip]"
+ flavor_chi_mon.1.desc: "Tin vui đã đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta ở [ROOT.GetCountry.GetCapital.GetName]. Không chỉ giành chiến thắng trong trận chiến tại [target_location.GetName] như dự kiến, mà chiến thắng của chúng ta còn tuyệt đối đến mức chúng ta đã bắt được [captured_emperor.GetName], người lãnh đạo [GetInternationalOrganizationType('middle_kingdom').GetName]. Nếu tận dụng lợi thế này, chúng ta có thể giành được những nhượng bộ lớn từ [target_war.GetName]."
+ flavor_chi_mon.1.a: "Phát huy lợi thế của chúng ta."
+ flavor_chi_mon.1.b: "Đề nghị [target_country.GetNameWithNoTooltip] tiền chuộc cho [captured_emperor.GetNameWithNoTooltip]."
+ flavor_chi_mon.1.b.entry: "Hãy đề nghị trả tiền chuộc cho hắn."
+
+ mon_pushing_advantage: "[ShowModifier('chi_tumu_crisis_benefit')] sẽ tồn tại miễn là [captured_emperor.GetName] vẫn bị giam cầm ở [ROOT.GetCountry.GetName] và còn sống.\n Nếu chúng ta bắt được [location_for_capture.GetName], chúng ta sẽ nhận được những lợi ích sau:"
+ mon_offer_ransom: "Đề nghị [target_country.GetName] tiền chuộc cho [captured_emperor.GetName] với chi phí là [SCOPE.GetLocalVariable('ransom_value')|=+]"
+ 
+ flavor_chi_mon.2.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] đã bị bắt!"
+ flavor_chi_mon.2.desc: "Trận chiến ở [target_location.GetName] đã trở thành một thất bại thảm hại cho quân ta. Tệ hơn nữa, [captured_emperor.GetName], [ROOT.GetCountry.GetGovernment.GetRulerTitle] thân yêu của chúng ta, đã bị bắt giữ giữa lúc [capturing_country.GetAdjective] tan rã, khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta rơi vào hoảng loạn. Không chắc ai sẽ lãnh đạo [GetInternationalOrganizationType('middle_kingdom').GetName] từ bây giờ."
+ flavor_chi_mon.2.a: "Duy trì hiện trạng."
+ flavor_chi_mon.2.b: "[sibling_candidate.GetSisterBrother] của [captured_emperor.GetNameWithNoTooltip] có thể cai trị [ROOT.GetCountry.GetFlavorRank]."
+ flavor_chi_mon.2.b.entry: "Anh trai của hoàng đế có thể cai trị vương quốc."
+ flavor_chi_mon.2.c: "Một đứa trẻ của [ROOT.GetCountry.GetGovernment.GetRulerTitle] là lý tưởng."
+ flavor_chi_mon.2.c.entry: "Con của người cai trị là lựa chọn lý tưởng."
+ flavor_chi_mon.2.d: "[dynasty_candidate.GetNameWithNoTooltip] là một lựa chọn lý tưởng."
+ flavor_chi_mon.2.d.entry: "Ứng viên này là một lựa chọn lý tưởng."
+ chi_recapture_emperor_tt: "[captured_emperor.GetName] phải được chiếm lại thông qua [ShowPeaceTreatyTypeName('chi_recapture_emperor')] [peace_treaty|e]. Nếu [captured_emperor.GetName] chết trong khi bị giam giữ, chúng ta sẽ phải chịu những hình phạt sau:"
+
+ flavor_chi_mon.3.title: "[target.GetNameWithNoTooltip] Chết trong tù"
+ flavor_chi_mon.3.desc: "Tài sản quý giá nhất của chúng ta, [target.GetName], cựu lãnh chúa của [target_country.GetName], đã qua đời trong thời gian bị giam cầm. Chúng ta thực sự đã mất đi một [target.GetManWoman] vĩ đại, người sẽ mãi mãi được nhớ đến như là chìa khóa dẫn đến sự vĩ đại của chúng ta."
+ flavor_chi_mon.3.a: "Đáng nguyền rủa!"
+
+ flavor_chi_mon.4.title: "Cái chết của [target.GetNameWithNoTooltip]"
+ flavor_chi_mon.4.desc: "[ROOT.GetCountry.GetName|U] vừa gặp phải một tai họa. Vị vua kính yêu của chúng ta, [target.GetSonDaughter] của thiên đường, [target.GetName], được cho là đã chết trong cảnh bị giam cầm bởi [target.GetOwner.GetAdjective] quỷ dữ. Thật bi thảm khi [target.GetShortNameWithNoTooltip] không bao giờ sống để được giải cứu và trở về đất nước quý giá của mình."
+ flavor_chi_mon.4.a: "[target.GetShortNameWithNoTooltip] không đáng phải chết như vậy."
+ flavor_chi_mon.4.a.entry: "Nhân vật đó không đáng phải chết như vậy."
+ 
+ flavor_chi_mon.5.title: "Đề nghị chuộc lại"
+ flavor_chi_mon.5.desc: "Thật bất ngờ, lũ quỷ ở [capturing_country.GetName] đã đưa ra cho chúng ta một lời đề nghị chuộc mạng. Một khoản tiền vàng lớn để đổi lấy sự trở về an toàn của người thân yêu bị bắt giữ [captured_emperor.GetName]. Chúng ta cũng phải thừa nhận rằng, mặc dù chúng ta coi mạng sống [captured_emperor.GetHerHis] là vô giá, nhưng chúng ta rất vui khi biết rằng kẻ thù của chúng ta lại đánh giá thấp nó đến vậy."
+ flavor_chi_mon.5.a: "Chấp nhận đề xuất."
+ flavor_chi_mon.5.b: "Đây là một trò lừa! Đừng trả lời."
+
+ flavor_chi_mon.6.title: "Bắt giữ [target_location.GetNameWithNoTooltip]"
+ flavor_chi_mon.6.desc: "[target_location.GetRank.GetName] của [target_location.GetName] cuối cùng đã rơi vào tay chúng ta. Đồn trú suy sụp tinh thần không thể chống lại cuộc tấn công của lực lượng [ROOT.GetCountry.GetAdjective] và đã nhường quyền kiểm soát mục tiêu của chúng ta. Hơn nữa, [target_character.GetName] của họ vẫn đang nằm trong tay chúng ta, khiến [target_location.GetOwner.GetAdjective] [target_location.GetOwner.GetGovernment.GetCourtTitle] hoảng loạn."
+ flavor_chi_mon.6.a: "Sự kiện này sẽ được ghi vào sử sách."
+
+ flavor_chi_mon.7.title: "Trả lại [target_emperor.GetNameWithNoTooltip]"
+ flavor_chi_mon.7.desc: "[target_emperor.GetName], cựu lãnh chúa của [ROOT.GetCountry.GetName], cuối cùng đã được đưa trở lại [ROOT.GetCountry.GetFlavorRank]. Được người dân [ROOT.GetCountry.GetCapital.GetName] đón tiếp nồng nhiệt, không phải ai cũng hài lòng với sự trở lại của [target_emperor.GetHerHis]. Các phe phái đã hình thành ở [ROOT.GetCountry.GetGovernment.GetCourtTitle], một số người trong số họ muốn [target_emperor.GetNameWithNoTooltip] thoái vị."
+ flavor_chi_mon.7.a: "Vị vua hợp pháp đã trở lại."
+ flavor_chi_mon.7.b: "[ROOT.GetCountry.GetGovernment.GetRulerOrHeirIfRegent.GetNameWithNoTooltip] nên quyết định thay vào đó."
+ flavor_chi_mon.7.b.entry: "Thay vào đó, người cai trị nên cai trị."

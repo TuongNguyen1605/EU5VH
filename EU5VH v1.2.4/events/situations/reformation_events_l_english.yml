@@ -1,0 +1,41 @@
+﻿l_english: 
+ reformation.1.title: "Cuộc Cải cách Luther"
+ reformation.1.desc: "Những suy nghĩ phản đối Giáo hội La Mã [GetUniqueInternationalOrganization('catholic_church').GetName] đang lan rộng khắp [ShowContinentName('europe')] sau khi việc bán xá tội ngày càng gia tăng, làm dấy lên những câu hỏi liên quan đến lòng tham của Giáo hội.\n\nMặc dù hiện tại những cáo buộc này vẫn còn khá chung chung, nhưng một sự việc cụ thể ở [target_location.GetName] đã khiến một nhà sư khiêm tốn tên là [target_character.GetName] viết và xuất bản một luận văn về bản chất của sự thờ phượng đích thực và bản chất của đức tin chúng ta. [target_character.GetSheHe|U] đặc biệt nhắm vào việc bán xá tội, phỉ báng chúng là tham lam và không cần thiết, cũng như tranh cãi về thẩm quyền của [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] trong việc bán sự tha thứ mà chỉ có Chúa mới có thể ban."
+ reformation.1.a: "Chỉ thời gian mới có thể cho biết điều này sẽ dẫn đến điều gì."
+
+ reformation.2.title: "Kinh Thánh đã được dịch"
+ reformation.2.desc: "Một linh mục ở [ROOT.GetCountry.GetCapital.GetName] đã dịch Kinh Thánh sang ngôn ngữ [ROOT.GetCountry.GetDominantLanguage.GetName] và bắt đầu phân phát các bản sao cho các làng lân cận trên khắp [ROOT.GetCountry.GetName]. Họ tuyên bố rằng việc dịch Kinh Thánh sang các ngôn ngữ khác ngoài [ROOT.GetCountry.GetLiturgicalLanguage.GetName] sẽ cung cấp cho mọi người nguồn tài liệu tốt nhất để biết về Chúa bằng ngôn ngữ phù hợp với tâm trí và trái tim họ. Tuy nhiên, Giáo hội phản đối điều này, vì rõ ràng đây là hành động trái với ý muốn của Chúa!"
+ reformation.2.a: "Dị giáo! Hãy thiêu sống tên linh mục và sách vở của hắn!"
+ reformation.2.b: "Tin tuyệt vời! Hãy phân phát những cuốn Kinh Thánh này rộng rãi!"
+
+ reformation.3.title: "Người cải cách [target_character.GetNameWithNoTooltip]"
+ reformation.3.desc: "Cuộc Cải cách đã thổi bùng [ShowContinentName('europe')] ngọn lửa! Các nhà thần học ở mọi [ShowBuildingTypeName('university')] và mọi giáo hội không có chủ đề nào khác ngoài việc bình luận về công việc của [target_luther.GetName].\n\nTrong lãnh thổ của chúng ta, trong các thể chế của [target_location.GetName], một nhóm các nhà cải cách đã nổi lên, do [target_character.GetName] dẫn đầu. [target_character.GetSheHe|U] đang rao giảng về sự tha hóa của [ShowReligionName('catholic')] và về nhu cầu cải cách cấp thiết không chỉ ở [ROOT.GetCountry.GetName] mà còn ở [GetInternationalOrganization('catholic_church').GetName], có hoặc không có sự ủng hộ của toàn thể Giáo hội."
+ reformation.3.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ reformation.12.title: "Bản án của [target_character.GetNameWithNoTooltip]"
+ reformation.12.desc: "Những lời bàn tán xì xào trước đây trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] giờ đã được thể hiện thành lời thú nhận trực tiếp của [target_character.GetHerHim]. [target_character.GetSheHe|U] dường như không còn có thể tuyên bố [target_character.GetHerHis] đức tin vào [ROOT.GetCountry.GetReligion.GetGodName] chân chính duy nhất và thay vào đó lại thích thú với những điều dị giáo."
+ reformation.12.a: "[target_character.GetSheHe|U] được tự do lựa chọn [target_character.GetHerHis] lời thú tội."
+ reformation.12.b: "Chúng ta nên khuyên [target_character.GetHerHim] rời khỏi đất nước."
+
+ reformation.13.title: "Cuộc Xuất Hành của [target_location.GetNameWithNoTooltip]"
+ reformation.13.desc: "Người dân [target_location.GetName] không còn cảm thấy họ có tương lai ở đất nước chúng ta nữa, do sự khác biệt về tôn giáo. Lời rao giảng của linh mục địa phương ở [target_location.GetNameWithNoTooltip] không còn được đón nhận nữa, và một số người đã bắt đầu rời khỏi khu vực để tìm kiếm những nơi thuận lợi hơn."
+ reformation.13.a: "Thật đáng mừng khi những kẻ dị giáo này đã biến mất!"
+ reformation.13.b: "Hãy thay thế vị linh mục để làm hài lòng họ."
+
+ reformation.14.title: "Một kẻ dị giáo trong [ShowBuildingTypeNameWithNoTooltip('university')] của chúng ta"
+ reformation.14.desc: "[target_character.GetName], một thành viên khá quan trọng của [ShowBuildingTypeName('university')] chúng ta ở [target_location.GetName], đang công khai thực hành [target_character.GetReligion.GetName] và [target_character.GetHerHis] những lời dạy phản ánh những quan điểm khó có thể phù hợp với giáo lý [ROOT.GetCountry.GetReligion.GetAdjective]. Nếu chúng ta không loại bỏ [target_character.GetHerHim] khỏi vị trí [target_character.GetHerHis], điều này có thể đẩy [ShowBuildingTypeNameWithNoTooltip('university')] của [target_location.GetNameWithNoTooltip] trở thành một thành trì của dị giáo trong tương lai."
+ reformation.14.a: "[ShowBuildingTypeNameWithNoTooltip('university')] không có chỗ cho những kẻ dị giáo."
+ reformation.14.b: "[target_character.GetSheHe|U] không gây ra bất kỳ mối đe dọa nào đối với đức tin của chúng ta."
+
+ reformation.15.title: "[ShowBuildingTypeNameWithNoTooltip('monastery')] Tham gia cuộc Cải cách"
+ reformation.15.desc: "[ShowBuildingTypeName('monastery')] ở [target_location.GetName] đã tự nguyện tham gia Cải cách! Các tu sĩ từng sinh sống tại khu đất này đã cải tạo tòa nhà thành trung tâm giảng dạy [ShowReligionAdjective('lutheran')]. Những [ShowBuildingTypeName('lutheran_preachers')] này có thể phá vỡ sự thống nhất của đất nước chúng ta bằng những giáo điều dị giáo nếu không có biện pháp nào được thực hiện!"
+ reformation.15.a: "Chúng ta sẽ chỉ xây dựng một [ShowBuildingTypeNameWithNoTooltip('monastery')] mới."
+ reformation.15.b: "Chúng tôi không muốn làm phiền họ."
+ reformation.15.c: "Các tu sĩ Dòng Tên luôn tìm kiếm thêm việc làm!"
+
+ reformation.16.title: "Những nhu cầu thế tục của cuộc Cải cách"
+ reformation.16.desc: "Mặc dù chúng ta đã thực hiện những bước đi quyết liệt nhất để đón nhận những ý tưởng của [target_luther.GetName] và chúng ta tuyên bố nơi cư trú của một số nhà cải cách quan trọng nhất thời đại, nhưng công việc của chúng ta không thể dừng lại ở đó. Các nhà cải cách, giống như [target_luther.GetNameWithNoTooltip] [target_luther.GetHerselfHimself], thường phải vật lộn với vấn đề tài chính để tiếp tục công việc của họ. Chúng ta nên hỗ trợ họ nếu chúng ta thực sự quan tâm đến sự tồn tại của [ShowReligionName('lutheran')]."
+ reformation.16.a: "Hãy cho họ những gì họ yêu cầu."
+ reformation.16.b: "Chúa chắc chắn sẽ chu cấp cho họ."
+
+

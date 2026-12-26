@@ -1,0 +1,37 @@
+﻿l_english: 
+ great_pestilence.1.title: "[ShowSituationNameWithNoTooltip('great_pestilence')]"
+ great_pestilence.1.repeatedText: "Căn bệnh này khó lường và nguy hiểm, đôi khi gây sốt và phát ban, đôi khi nôn mửa hoặc mê sảng và hầu như luôn dẫn đến tử vong."
+ great_pestilence.1.desc: "Một bệnh dịch bí ẩn đang tàn phá người dân của chúng ta ở [diseased_location_scope.GetName]. Nó lây nhiễm cho tất cả mọi người, bất kể giai cấp, lòng mộ đạo hay sự bảo vệ tâm linh của họ. $great_pestilence.1.repeatedText$\n\nTất cả các phương thuốc đã biết đều thất bại khi áp dụng cho tình trạng ma quỷ này và dường như không có lời cầu nguyện hay lễ vật nào có tác dụng [ROOT.GetCountry.GetReligion.GetGodName] để mang lại sự bảo vệ cho người dân của chúng ta."
+ great_pestilence.1.descB: "Một bệnh dịch bí ẩn đang tàn phá người dân bản địa ở [diseased_location_scope.GetName]. Nó đang lây nhiễm cho dân bản địa với tốc độ đáng báo động, bất kể giai cấp hay tín ngưỡng của họ. $great_pestilence.1.repeatedText$\n\nTốc độ lây lan và mức độ nghiêm trọng của các triệu chứng đang khiến các bác sĩ của chúng ta bối rối và bất lực.\n\nChúng ta chẳng thể làm gì khác ngoài việc làm lễ tang và đào mộ."
+ great_pestilence.1.a: "Đây là ngày tận thế!"
+ great_pestilence.1.a2: "Những linh hồn đáng thương!"
+
+ great_pestilence.2.title: "Bên cửa tử"
+ great_pestilence.2.desc: "[ShowSituationName('great_pestilence')] đã diễn ra không bị cản trở. Nó đã mang đến cái chết và sự tàn phá cho cả một lục địa mà không hề quan tâm đến đạo đức hay biên giới.\n\n Giờ đây, nhiều thành phố từng tươi tốt và sôi động giờ đây hoang tàn và suy tàn, các vương quốc và đế chế đang sụp đổ trong thảm họa, sẵn sàng bị kẻ thù tiêu diệt, nếu như vẫn còn kẻ thù nào đứng vững."
+ great_pestilence.2.a: "Mọi chuyện sẽ không khá hơn cho chúng ta đâu..."
+ 
+ great_pestilence.3.title: "Phải có người chịu trách nhiệm!"
+ great_pestilence.3.desc: "Sự tàn ác của [ShowSituationName('great_pestilence')] đang giết hại người dân của chúng ta và đẩy những người còn sống vào điên loạn vì nỗi đau buồn tột cùng.\n\n Một nhóm nông dân sống sót từ [location_scope.GetName] đã hoàn toàn mất trí và tấn công, giết chết một nhóm thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chúng ta vì đã không ngăn chặn thảm họa này bằng cách xoa dịu [ROOT.GetCountry.GetReligion.GetGodName] kịp thời.\n\n Một nhóm khác gồm những người ngoan đạo nhất trong số những người hàng xóm của họ đã tấn công họ để trả thù, nhằm đảm bảo rằng chúng ta không gây ra sự phẫn nộ của [ROOT.GetCountry.GetReligion.GetGodName] với hành động bạo lực chống lại các sứ giả của họ và sự hỗn loạn đã xảy ra."
+ great_pestilence.3.a: "Hãy cử lính canh đến trừng phạt những kẻ tấn công."
+ great_pestilence.3.b: "Tốt nhất là chúng ta không nên can thiệp."
+
+ great_pestilence.4.title: "Sự thống nhất tan vỡ"
+ great_pestilence.4.desc: "Khi [ShowSituationName('great_pestilence')] lan rộng trong dân số của chúng ta ở [infected_location.GetName], những nỗ lực của chúng ta nhằm hạn chế sự lan rộng của nó đang tỏ ra vô ích và nhiều gia đình sợ hãi trên khắp đất nước đã quyết định bỏ lại các khu định cư và thị trấn, tự cô lập mình trong đồi núi và rừng rậm, bất chấp nghĩa vụ đối với ruộng đồng và chính phủ.\n\nSự lan rộng của nông dân này sẽ khiến các đại diện của chúng ta rất khó thực thi ý chí của nhà nước đối với họ."
+ great_pestilence.4.a: "Hãy ép họ quay lại làm việc!"
+ great_pestilence.4.b: "Hãy để họ làm những gì họ muốn."
+
+ great_pestilence.5.t: "Trong cuộc săn tìm lý do"
+ great_pestilence.5.desc: "Sự giận dữ và sợ hãi trong dân chúng của [target_location.GetName] đã lên đến mức không thể kiềm chế được nữa và phải được trút ra ngoài lên người khác. Ai đó cần phải trở thành nguyên nhân gây ra tai họa này, và người đó phải trả giá.\n\nCho dù đó là người nghèo, người xấu xí, hay bất kỳ nhóm thiểu số nào, quần chúng đều yêu cầu phải truy lùng và truy tố một nhóm người vì đã mang tai họa này đến cho chúng ta. Chúng ta có thể giúp tổ chức sự kiện này và kiểm soát nó, hoặc cố gắng ngăn chặn bạo lực giữa các tầng lớp xã hội chỉ để rồi bạo lực đó lại nhắm vào chúng ta."
+ great_pestilence.5.a: "Hãy tổ chức một cuộc săn bắn!"
+ great_pestilence.5.b: "Đừng đổ lỗi số phận của chúng ta cho người khác!"
+
+ great_pestilence.6.t: "Nhu cầu về tiền xu"
+ great_pestilence.6.desc: "Tình hình tàn khốc do [ShowSituationName('great_pestilence')] gây ra ở nhiều làng mạc tại [target_location.GetName] đã khiến họ ngừng nộp thuế.\n\nNhiều người đã thiệt mạng hoặc mắc bệnh, và những người chưa gục ngã trước dịch bệnh cũng phải vật lộn để đáp ứng nhu cầu của chính mình, chứ đừng nói đến những yêu cầu của [ROOT.GetCountry.GetFlavorRank].\n\nTuy nhiên, thiệt hại mà việc thiếu kinh phí có thể gây ra cho toàn dân vượt xa sự nghèo khó của một số ít làng mạc, vì vậy các nhân viên thu thuế của chúng tôi đã rất tích cực nhắc nhở người dân địa phương nộp thuế. Thật không may, điều này đã nhận được phản hồi tương tự."
+ great_pestilence.6.a: "Dù có đám đông giận dữ hay không, khoản thanh toán vẫn phải được thực hiện!"
+ great_pestilence.6.b: "Trong thời kỳ khó khăn, thuế nên được giảm..."
+ great_pestilence.6.c: "Không đóng thuế cho bất cứ ai đang chịu khổ!"
+
+ great_pestilence.7.t: "Mất mát mãi mãi"
+ great_pestilence.7.desc: "Cơn thịnh nộ của [ShowSituationName('great_pestilence')] đang tàn phá tất cả các tầng lớp ở [target_location.GetName], ngay cả những người thánh thiện của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chúng ta cũng không được bảo vệ khỏi căn bệnh này.\n\nSự mất mát của họ càng thêm nặng nề, vì nhiều làng không còn ai có thể thực hiện các nghi lễ chôn cất đúng cách, khiến những người mới chết phải lang thang lạc lối như những linh hồn báo thù và không thể siêu thoát sang thế giới bên kia."
+ great_pestilence.7.a: "Chúng tôi sẽ giúp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
+ great_pestilence.7.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"

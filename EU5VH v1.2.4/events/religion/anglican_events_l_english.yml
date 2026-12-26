@@ -1,0 +1,78 @@
+﻿l_english: 
+ anglican_events.1.title: "Trưng bày huy hiệu hoàng gia"
+ anglican_events.1.desc: "Sau khi các biểu tượng của Giáo hoàng bị phá hủy và loại bỏ, các nhà thờ Anh giáo trở nên khá trống trải về mặt trang trí. Người ta đã ra sắc lệnh rằng thay vì những biểu tượng báng bổ này, Huy hiệu Hoàng gia của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] sẽ được trưng bày. Sự hiện diện của Huy hiệu Hoàng gia củng cố trong nhận thức của công chúng về thực tế của trật tự mới; rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] được Chúa bổ nhiệm không chỉ với tư cách là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName], mà còn là Thống đốc Tối cao của Giáo hội."
+ anglican_events.1.a: "Hãy tự hào trưng bày Quốc huy Hoàng gia trong mọi nhà thờ."
+
+ anglican_events.2.title: "Từ chối"
+ anglican_events.2.desc: "Việc tham dự các buổi lễ của Giáo hội Anh giáo là bắt buộc ở [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] của [ROOT.GetCountry.GetName]. Tội bội giáo bị phạt nặng. Người bị kết tội phải tịch thu tất cả tài sản, đất đai, nhà cửa và tài sản thừa kế, cũng như tất cả tiền thuê nhà và tiền trợ cấp hàng năm. Tuy nhiên, việc thực thi rất khó khăn do số lượng người có khả năng bội giáo quá lớn, vì vậy chúng ta nên tập trung nỗ lực vào những người phạm tội đáng lo ngại nhất.\n\n Việc thờ Công giáo là một tội ác đặc biệt ghê tởm. Vì Giáo hoàng phủ nhận tính hợp pháp của [ROOT.GetCountry.GetGovernment.GetRulerTitle], nên những người Công giáo trung thành cũng phải làm như vậy, và do đó tất cả người Công giáo có thể bị coi là kẻ phản bội nhà nước.\n\n Những người bất tuân cực đoan như người Thanh giáo cũng có thể bị nhắm mục tiêu bởi những luật này nếu họ đi quá xa so với các giáo lý đã được thiết lập của Giáo hội.\n\n Luật này thực thi sự thống nhất về niềm tin tôn giáo ở [ROOT.GetCountry.GetName], nhưng nó cũng có thể được sử dụng để ngăn chặn sự bè phái trong triều đình. Chỉ cần gợi ý về việc không tuân thủ luật lệ cũng có thể hủy hoại danh tiếng của một người tại triều đình."
+ anglican_events.2.a: "Nhắm mục tiêu vào người Công giáo."
+ anglican_events.2.b: "Nhắm mục tiêu vào những người Thanh giáo."
+ anglican_events.2.a.tt: "Tất cả [ShowReligionName('catholic')] [pops|e] sẽ thua [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+ 
+ anglican_events.3.title: "Lời tiên tri và các bài giảng"
+ anglican_events.3.desc: "Giáo hội Anh giáo không yêu cầu các giáo sĩ của mình dành nhiều thời gian cho việc thuyết giảng. Một bài giảng hàng tháng hoặc thậm chí hàng quý là đủ theo luật, thường được trích dẫn trực tiếp từ Sách Bài giảng.\n\nNhiều giáo dân mong muốn một cách tiếp cận cá nhân và tham gia nhiều hơn vào các nghi lễ tôn giáo, và đã tự mình giải quyết vấn đề bằng cách góp tiền để trả cho các diễn giả có học thức đến thuyết giảng ở thị trấn của họ. Tuy nhiên, những diễn giả này không phải lúc nào cũng có quan điểm thần học chính thống nhất. Thường thì những người háo hức thuyết giảng nhất lại là những người có tư tưởng cấp tiến nhất, và vì vậy những bài giảng riêng tư này đã trở nên gắn liền với phong trào Thanh giáo.\n\nMặc dù có những lợi ích khi dân chúng có trình độ hiểu biết tôn giáo cao hơn, nhưng việc trấn áp chủ nghĩa Thanh giáo sẽ làm tăng quyền lực của Giáo hội."
+ anglican_events.3.a: "Hãy cấm những bài giảng không tuân thủ quy tắc này."
+ anglican_events.3.b: "Hãy để họ rao giảng theo ý muốn của họ."
+
+ anglican_events.4.title: "Thảo luận tại Quốc hội về học thuyết"
+ anglican_events.4.desc: "[ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetParliament.GetName] thường được yêu cầu tranh luận về các vấn đề tôn giáo. Thông thường, [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ đề xuất một làn sóng cải cách mới cho Giáo hội Anh giáo và [ROOT.GetCountry.GetGovernment.GetParliament.GetName] sẽ giữ lập trường theo các phe phái đã được thiết lập; các thành viên Hạ viện có nhiều khả năng ủng hộ các biện pháp cấp tiến hoặc thậm chí là Thanh giáo, trong khi các Thượng nghị sĩ thế tục có nhiều khả năng ủng hộ cách tiếp cận bảo thủ hơn. Hiếm khi [ROOT.GetCountry.GetGovernment.GetRulerTitle] đạt được [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] chính xác điều mình muốn, và khi [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đạt được điều đó, thường có sự can thiệp của các biện pháp cưỡng chế."
+ anglican_events.4.a: "Thông qua các cải cách chính xác như đề xuất của [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ anglican_events.4.b: "Các vị lãnh chúa đã giành chiến thắng."
+ anglican_events.4.c: "Hạ viện đã đạt được mục đích của họ."
+
+ anglican_events.5.title: "Các tập sách Marprelate"
+ anglican_events.5.desc: "Không hài lòng với giới cầm quyền bảo thủ của Giáo hội Anh giáo, một nhóm người Thanh giáo viết dưới bút danh 'Martin Marprelate' bắt đầu xuất bản một loạt các tập sách nhỏ chỉ trích gay gắt giới lãnh đạo Giáo hội. Theo những người viết này, các Giám mục của [ROOT.GetCountry.GetName] là những vị giáo sĩ kiêu ngạo, giáo điều, ngạo mạn, bất kính, nhỏ nhen, độc hại và nguy hiểm, những kẻ chiếm đoạt quyền lực từ Chúa.\n\n Những tập sách nhỏ này đã thu hút sự chú ý của công chúng và có nguy cơ biến giới cầm quyền thành trò cười nếu không có biện pháp nào được thực hiện đối với chúng."
+ anglican_events.5.a: "Hãy bỏ qua những điều vô nghĩa này."
+ anglican_events.5.b: "Hãy đáp trả tương tự, đây là cuộc chiến bằng những tờ rơi!"
+ anglican_events.5.c: "Tìm và bắt giữ các tác giả."
+  
+ anglican_events.6.title: "Những cuộc nổi loạn trong Sách Cầu nguyện"
+ anglican_events.6.desc: "Các giáo lý của Giáo hội Anh giáo được chứa đựng trong Sách Cầu nguyện Chung. Đây là một cuốn sách cần được sửa đổi định kỳ để phù hợp với những thay đổi trong tư tưởng Anh giáo, khi nó chuyển đổi giữa thần học cấp tiến hơn và thần học truyền thống hơn. Phiên bản gần đây nhất chứa đựng những nội dung đã khiến người dân [prayer_book_province.GetName] vô cùng tức giận, nhiều người trong số họ vẫn bám vào các giáo điều và thực hành của Công giáo. Họ đã nổi dậy, yêu cầu cuốn sách phải được khôi phục về phiên bản trước đó."
+ anglican_events.6.a: "Hãy bãi bỏ phiên bản mới và nhượng bộ theo hướng truyền thống."
+ anglican_events.6.b: "Chúng ta sẽ không dung thứ cho tội phản quốc của người Công giáo!"
+ 
+ anglican_events.7.title: "Crypto-[ShowReligionAdjectiveWithNoTooltip('catholic')] Statesman"
+ anglican_events.7.desc: "Cuộc Cải cách [ROOT.GetCountry.GetAdjective] đã không lay chuyển được trái tim và khối óc của toàn bộ dân chúng. Nhiều người vẫn tiếp tục nuôi dưỡng lòng cảm thông [ShowReligionAdjective('catholic')], ngay cả trong số [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Người ta đã phát hiện ra rằng [minister.GetName] đã bí mật tham dự một buổi lễ [ShowReligionAdjectiveWithNoTooltip('catholic')], một hành vi bị pháp luật nghiêm cấm. Nếu bị phát hiện, [minister.GetSheHe] sẽ mất toàn bộ đất đai và tài sản [minister.GetHerHis], và sẽ không còn đủ điều kiện để giữ chức vụ công."
+ anglican_events.7.a: "Hiện tại, chúng vẫn còn quá hữu ích."
+ anglican_events.7.b: "Không có [ShowReligionAdjectiveWithNoTooltip('catholic')] tín đồ nào tin vào [ROOT.GetCountry.GetGovernment.GetCourtTitle]!"
+ anglican_events.7.c: "Chặt đầu [minister.GetHerHis] đi!"
+ 
+ anglican_events.8.title: "Lời cầu nguyện với các Thánh"
+ anglican_events.8.desc: "Khi [ROOT.GetCountry.GetName] đoạn tuyệt với Rome, chúng ta đã loại bỏ quan niệm mê tín rằng lời cầu nguyện nên hướng đến các Thánh chứ không phải chính Chúa. Vì thần học mới của chúng ta không có chỗ cho khái niệm Luyện ngục của Giáo hoàng, nên không cần các Thánh cầu thay cho linh hồn chúng ta. Mặc dù vậy, nhiều người vẫn tiếp tục thực hành cầu nguyện với các Thánh, và nhiều nhà thờ dành sự tôn kính quá mức cho vị thánh bảo trợ của họ."
+ anglican_events.8.a: "Việc đó vô hại, chúng ta có thể cho phép điều này."
+ anglican_events.8.b: "Phải đảm bảo tính đồng nhất."
+ 
+ anglican_events.9.title: "Bãi bỏ các ngày lễ"
+ anglican_events.9.desc: "Lịch phụng vụ Công giáo có rất nhiều ngày lễ đóng vai trò là ngày nghỉ lễ và dịp ăn mừng. Không còn thuộc quyền quản lý của Giáo hoàng, Giáo hội chúng ta phải quyết định xem việc duy trì truyền thống này đến mức nào. Những người cải cách nhiệt thành nhất lập luận rằng những ngày lễ thừa thãi khuyến khích cám dỗ tội lỗi và làm xao nhãng công việc kiếm sống. Quan điểm này đã nhận được sự đồng thuận rộng rãi về mặt thần học, nhưng việc bãi bỏ các ngày lễ có thể sẽ làm phật lòng người dân, những người thỉnh thoảng được nghỉ một ngày."
+ anglican_events.9.a: "Bãi bỏ thêm các ngày lễ."
+ anglican_events.9.b: "Hãy để họ vui chơi thỏa thích."
+ 
+ anglican_events.10.title: "Những người Thanh giáo rời đi đến các thuộc địa"
+ anglican_events.10.desc: "Từ lâu, những người Thanh giáo đã chỉ trích hệ thống phẩm trật và giáo lý của Giáo hội [ROOT.GetCountry.GetName]. Theo họ, cuộc Cải cách chỉ đơn thuần thay thế Giáo hoàng bằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] và họ công khai lên án thái độ lười biếng của nhà nước đối với việc cải cách. Bên cạnh những tranh chấp thần học, những người Thanh giáo cũng bị bức hại vì bị coi là những người không tuân thủ, tùy thuộc vào khuynh hướng của [ROOT.GetCountry.GetGovernment.GetRulerTitle] đương thời. Cuối cùng, vì quá mệt mỏi với các vấn đề tôn giáo ở châu Âu, nhiều người Thanh giáo đã quyết định di cư đến Tân Thế giới. Họ đã tự tổ chức thành một công ty thuộc địa và yêu cầu một hiến chương để thành lập các khu định cư mới ở châu Mỹ."
+ anglican_events.10.a: "Hãy để họ tự xây dựng khu định cư của riêng mình."
+ anglican_events.10.b: "Hòa nhập chúng vào một thuộc địa đã được thiết lập."
+  
+ anglican_events.11.title: "Tranh cãi về lễ phục"
+ anglican_events.11.desc: "Vấn đề về lễ phục giáo sĩ vẫn là một vấn đề gây tranh cãi trong Giáo hội Anh giáo. Những bộ lễ phục xa hoa và mê tín dị đoan của người Công giáo La Mã chắc chắn cần phải được loại bỏ, nhưng mức độ giản dị cần thiết đối với giới giáo sĩ tiếp tục gây ra tranh luận và phản đối.\n\n Những người Anh giáo bảo thủ muốn khôi phục lại một số trang phục cầu kỳ của chức tư tế Công giáo cũ, trong khi những người ôn hòa lập luận rằng một chiếc áo lễ đơn giản là đủ. Những nhà cải cách cấp tiến khẳng định rằng lễ phục không chỉ thiếu sự hỗ trợ từ Kinh thánh mà còn làm biến dạng và làm sai lệch các nghi lễ mà Chúa đã thiết lập."
+ anglican_events.11.a: "Cho phép mặc lễ phục truyền thống."
+ anglican_events.11.b: "Chỉ được mặc áo lễ."
+ anglican_events.11.c: "Hãy bác bỏ mọi loại lễ phục."
+
+ anglican_events.12.title: "Phá hủy bàn thờ"
+ anglican_events.12.desc: "Những năm đầu của cuộc Cải cách Anh là thời kỳ bài trừ hình tượng một cách quyết liệt. Bất kỳ đồ trang trí hay di vật nào thậm chí chỉ gợi ý về Giáo hoàng, sự tồn tại của Luyện ngục, hoặc thần tính của các vị thánh đều bị tước bỏ một cách tàn nhẫn khỏi các nhà thờ. Bất cứ thứ gì có thể dẫn dắt giáo dân lạc lối đều phải bị phá hủy; bàn thờ bị đập vỡ, tranh vẽ bị sơn phủ lên, điện thờ bị phá hoại. Một vấn đề muôn thuở đối với Giáo hội Anh giáo mới là việc bài trừ hình tượng này nên được thực hiện đến mức nào. Một số nhà cải cách cấp tiến hơn thúc đẩy việc chấm dứt việc sử dụng thánh giá, chân đèn và tượng Chúa chịu nạn, trong khi những người khác tìm cách khôi phục một số đồ trang trí vô hại hơn."
+ anglican_events.12.a: "Hãy đập tan các bàn thờ và bỏ tù những người biểu tình theo đạo Công giáo!"
+ anglican_events.12.a.tt: "Tất cả [ShowReligionName('catholic')] [pops|e] sẽ thua [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+ anglican_events.12.b: "Chỉ phá hủy những gì rõ ràng là thuộc về Giáo hoàng."
+ anglican_events.12.b.tt: "Tất cả [ShowReligionName('catholic')] [pops|e] sẽ thua [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+ anglican_events.12.c: "Hãy chấm dứt hành động phá hoại biểu tượng này."
+ 
+ anglican_events.13.title: "Những kẻ xúi giục Công giáo"
+ anglican_events.13.desc: "Mặc dù [ROOT.GetCountry.GetName] đã chính thức tách khỏi Rome, Giáo hoàng vẫn tiếp tục can thiệp vào công việc của chúng ta bằng cách dàn dựng các âm mưu chống lại [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Các tu sĩ Dòng Tên và các linh mục nằm trong số những đặc vụ của ông ta, được che chở bởi những người Công giáo phản bội.\n\n Những người Công giáo bí mật này sử dụng các phương pháp xảo quyệt để che giấu các đặc vụ của Giáo hoàng khỏi pháp luật, bằng cách xây dựng các khu vực bí mật phía sau tường, dưới sàn nhà, và thậm chí cả trong các đường hầm ngầm được che giấu. Việc ẩn náu trong những 'hang linh mục' này có thể làm bị thương hoặc thậm chí làm ngạt thở người ở bên trong, vì vậy họ khó có thể nhanh chóng trốn thoát một khi bị phát hiện."
+ anglican_events.13.a: "Hãy tiến hành một cuộc truy lùng linh mục trên toàn quốc. Khám xét từng nhà!"
+ anglican_events.13.b: "Hãy tìm hiểu xem họ đến từ đâu."
+ 
+ anglican_events.15.title: "Vua không tuân thủ quy tắc"
+ anglican_events.15.desc: "[ROOT.GetCountry.GetGovernment.GetRuler.GetName] rơi vào tình thế khó xử khi vừa là người bất đồng chính kiến về tôn giáo, vừa là Thống đốc tối cao của Giáo hội [ROOT.GetCountry.GetName]. Những người theo Anh giáo ở [ROOT.GetCountry.GetName] phải vật lộn để chấp nhận tình trạng này, và tính hợp pháp của Giáo hội bị suy yếu nghiêm trọng."
+ anglican_events.15.a: "Đây sẽ là một sự điều chỉnh khó khăn."
+ anglican_events.15.b: "Quốc vương phải theo đạo Anh giáo."
+ 

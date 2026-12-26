@@ -1,0 +1,125 @@
+﻿l_english: 
+ catholic_flavor.1.title: "Nhà thuyết giáo có sức ảnh hưởng"
+ catholic_flavor.1.desc: "Một nhà thuyết giáo trẻ mộ đạo tên là [target_character.GetName] gần đây đã lên tiếng về việc chúng ta tuân thủ nghiêm túc những lời dạy của Đức Thánh Cha trong [pope_capital_scope.GetName] như thế nào. Điều này chỉ có thể tốt cho tương lai của chúng ta."
+ catholic_flavor.1.a: "Gửi anh ta đến [pope_capital_scope.GetNameWithNoTooltip]."
+ catholic_flavor.1.b: "Ông ấy sẽ trở thành một giám mục xuất sắc."
+
+ catholic_flavor.2.title: "Một [ShowBuildingTypeNameWithNoTooltip('monastery')] thịnh vượng"
+ catholic_flavor.2.desc: "[ShowBuildingTypeName('monastery')] ở [target_location.GetName] đã trải qua một thời kỳ thịnh vượng, trong đó họ cũng thu hút được các học giả [ShowReligionAdjective('catholic')] nổi tiếng. Thành công này ảnh hưởng đến phần còn lại của [target_location.GetNameWithNoTooltip] và đang giúp mang lại sự giàu có mới cho khu vực. Một chuyến thăm từ [target_ruler.GetName] có thể là điều nên làm và sẽ là một vinh dự lớn đối với [ShowBuildingTypeNameWithNoTooltip('monastery')]."
+ catholic_flavor.2.a: "[target_ruler.GetNameWithNoTooltip] nên ghé thăm [target_location.GetNameWithNoTooltip] [target_ruler.GetHerselfHimself]."
+ catholic_flavor.2.b: "Chúng ta sẽ để họ tự lo việc của mình."
+
+ catholic_flavor.3.title: "Một [ShowBuildingTypeNameWithNoTooltip('monastery')] gặp rắc rối"
+ catholic_flavor.3.desc: "Một tu viện [ShowBuildingTypeName('monastery')] do các nhà sư của chúng tôi sinh sống đang gặp khó khăn. Do thiếu cả kinh phí và tín đồ mới, tu viện đã xuống cấp trầm trọng so với trước đây. Các nhà sư hiện đang cầu xin chúng ta giúp đỡ dưới hình thức quyên góp hào phóng, nếu không họ sẽ không thể hỗ trợ người dân địa phương như trước kia."
+ catholic_flavor.3.a: "Chúng tôi sẽ quyên góp một số tiền."
+ catholic_flavor.3.b: "Đây không phải là vấn đề của chúng ta."
+
+ catholic_flavor.4.title: "Mua bán chức vụ?"
+ catholic_flavor.4.desc: "Chúng ta có một vị trí cấp cao còn trống trong ban quản lý Giáo hội của [ROOT.GetCountry.GetName]. Có một giáo sĩ xuất thân từ gia đình giàu có tên là [target_character.GetName] đã đưa ra một lời đề nghị hấp dẫn: Nếu chúng ta chấp thuận và ủng hộ việc bầu [target_character.GetHerHis] vào vị trí này, chúng ta sẽ nhận được một khoản đóng góp lớn vào ngân quỹ của mình. Một số người mộ đạo hơn cho rằng hành vi này là một tội gọi là mua bán chức sắc tôn giáo, nhưng họ biết gì chứ?"
+ catholic_flavor.4.a: "Chúng ta cần tiền!"
+ catholic_flavor.4.b: "Mua bán chức vụ là một tội lỗi!"
+
+ catholic_flavor.5.title: "Bán giấy xá tội"
+ catholic_flavor.5.desc: "$flavor_pap.1701.a$\n\nViệc hứa hẹn tha thứ tội lỗi trần gian để đổi lấy tiền bạc rất được ưa chuộng trong số những người theo [ShowReligionAdjective('catholic')], hoặc ít nhất là những người có tiền dư dả. Họ được tha thứ mọi tội lỗi và thậm chí không cần phải từ bỏ thói hư tật xấu! Tuy nhiên, việc làm này đã gây ra sự nghi ngờ trong số [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], những người cảm thấy không thoải mái với ý tưởng [GetCountry('PAP').GetGovernment.GetRulerTitle] làm giàu cho [GetInternationalOrganization('catholic_church').GetName] theo cách như vậy. Thay vào đó, họ cho rằng [ShowReligionGroupAdjective('christian')] phải thể hiện sự ăn năn thực sự nếu muốn được tha thứ tội lỗi.\n\nKhi [target_ruler.GetName] lớn tuổi hơn, các tranh chấp về vấn đề này trở nên mang tính cá nhân hơn. [target_ruler.GetSheHe|U] đã phạm tội, giống như mọi [ROOT.GetCountry.GetGovernment.GetRulerTitle] phải làm để giữ vững quyền cai trị của mình. Vậy thì, [target_ruler.GetSheHe] nên làm thế nào để được tha thứ một cách tốt nhất?"
+ catholic_flavor.5.a: "Sẽ sắp xếp việc quyên góp cho [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+ catholic_flavor.5.b: "Việc nhận xá tội là lựa chọn dễ dàng; ăn năn hối cải thì tốt hơn."
+ catholic_obstructing_church: "Từ chối trả tiền xá tội"
+
+ catholic_flavor.6.title: "Tôn kính thánh tích"
+ catholic_flavor.6.desc: "Từ tầng lớp quý tộc cao nhất đến người nông dân thấp nhất, mọi người đều tin rằng việc tôn kính thánh tích cho phép người cầu nguyện rút ngắn thời gian ở luyện ngục. Tuy nhiên, một luận văn phản đối thực hành này đã được tìm thấy trong [unrest_province.GetName] được đóng đinh trên cửa của một trong những nhà thờ của chúng ta, nơi có một bộ sưu tập thánh tích rất lớn. Liệu những lời phàn nàn trong luận văn này có đúng sự thật hay chúng chỉ là lời của những kẻ phản đối và dị giáo đang tìm cách làm tổn hại đến sự thống nhất của [GetInternationalOrganization('catholic_church').GetName], con đường cứu rỗi duy nhất của chúng ta?"
+ catholic_flavor.6.a: "Nhưng chúng ta vừa mới mua một lọ sữa của Đức Mẹ Maria!"
+ catholic_flavor.6.b: "Sự tha thứ chỉ có thể đến từ [ROOT.GetCountry.GetReligion.GetGodName]."
+ catholic_flavor.6.b.tt: "Điều này sẽ khiến người dân của chúng ta ở [unrest_province.GetName] sau [ShowReligionName('catholic')] không hài lòng."
+
+ catholic_flavor.7.title: "Tôn kính Đức Mẹ Maria"
+ catholic_flavor.7.desc: "Đức Mẹ Maria, Mẹ của Chúa Giêsu Kitô, là Nữ Vương Thiên Đàng và là Đấng trung gian ban phát nhiều ân sủng. Là người phụ nữ hoàn hảo nhất, thiên chức làm mẹ thánh thiện của Mẹ ban cho Mẹ một chỗ ngồi bên hữu [ROOT.GetCountry.GetReligion.GetGodName]. Nhưng liệu có đúng vậy không? Gần đây, các nhà thần học cấp tiến đã lập luận rằng không cần thiết phải có những lời cầu bầu như vậy. Liệu họ đúng hay Giáo Hội Mẹ đang gặp nguy hiểm bởi những lời lẽ gần như lạc giáo của họ?"
+ catholic_flavor.7.a: "Xin Đức Mẹ tha thứ cho họ."
+ catholic_flavor.7.b: "Cô ấy là một người phụ nữ đặc biệt, nhưng vẫn chỉ là một người phụ nữ bình thường."
+ opinion_denying_the_holy_mother: "Phủ nhận Đức Mẹ Maria"
+
+ catholic_flavor.8.title: "Học thuyết về phán đoán cụ thể"
+ catholic_flavor.8.desc: "Như chúng ta đã biết, khi chúng ta chết, [ROOT.GetCountry.GetReligion.GetGodName] sẽ phán xét chúng ta ngay lập tức và quyết định số phận của mỗi linh hồn khi nó chờ đợi phán xét cuối cùng.\n\nTuy nhiên, một tu sĩ ở [unrest_location_scope.GetName] đã bắt đầu một cuộc tranh luận giáo lý gần như dị giáo, tuyên bố rằng không có luyện ngục và nói rằng những lời cầu nguyện cho người chết không giúp họ lên thiên đường.\n\nNhững cuộc tranh luận này đang đe dọa chính sự thống nhất của [GetInternationalOrganization('catholic_church').GetName]."
+ catholic_flavor.8.a: "Có lẽ hắn là một kẻ dị giáo."
+ catholic_flavor.8.b: "Không thể cứu giúp người chết."
+
+ catholic_flavor.9.title: "Một Bản Tuyên Tín Mới"
+ catholic_flavor.9.desc: "Những người cải cách đã đưa ra một bản tuyên xưng đức tin mới có một số khác biệt nhỏ, nhưng vẫn nghiêm trọng, với giáo lý [ShowReligionAdjective('catholic')]. [GetInternationalOrganization('catholic_church').GetName] cho rằng nó gần như là dị giáo, trong khi có những người đề xuất rằng bản tuyên xưng mới này sẽ đưa [GetInternationalOrganization('catholic_church').GetNameWithNoTooltip] và bộ máy hành chính của nó vào sự kiểm soát chặt chẽ hơn."
+ catholic_flavor.9.a: "Hãy quảng bá nó, ngay cả khi một số chủ đề của chúng ta đi hơi xa so với thực tế."
+ catholic_flavor.9.b: "Không, nó sẽ hủy hoại tất cả mọi người."
+
+ catholic_flavor.10.title: "Lời hứa về một chuyến đi an toàn?"
+ catholic_flavor.10.desc: "Một nhóm các nhà sư được gọi là cải cách gần đây đã xuất hiện tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi với lời hứa long trọng nhất của chúng tôi về việc đảm bảo an toàn cho họ để họ có thể tranh luận về tính chính đáng của chính nghĩa của họ. Giống như [jan_hus_scope.GetName] trước họ, dị giáo của họ là rõ ràng, nhưng lời hứa của chúng tôi đã được đưa ra."
+ catholic_flavor.10.a: "Danh dự của chúng tôi nằm ở lời hứa."
+ catholic_flavor.10.b: "Chúng ta không bị ràng buộc bởi những lời hứa với những kẻ dị giáo này."
+
+ catholic_flavor.11.title: "Thánh được tuyên bố"
+ catholic_flavor.11.desc: "[pope_scope.GetName] vừa thông báo rằng một trong những tổ tiên được kính trọng và tôn sùng nhất của người cai trị chúng ta, [ancestor_saint.GetName], là một vị thánh của Giáo hội đáng kính của chúng ta, và cuối cùng thì thời điểm để tôn kính họ một cách thích đáng đã đến. Đây là một lý do để ăn mừng lớn!"
+ catholic_flavor.11.a: "Te Deum!"
+
+ catholic_flavor.12.title: "Sublimis Deus"
+ catholic_flavor.12.desc: "[pope_scope.GetName] ra sắc lệnh rằng người dân bản địa của các Thuộc địa sẽ không bị biến thành nô lệ. Niềm tin rằng họ là những loài thú thấp kém không có khả năng đón nhận ân sủng của [ROOT.GetCountry.GetReligion.GetGodName], [pope_scope.GetSheHe] viết, là một lời dối trá độc ác do chính kẻ thù của loài người lan truyền. Thay vào đó, Đức Thánh Cha khẳng định rằng, giống như tất cả những con người có linh hồn, những người này khao khát ánh sáng của [ROOT.GetCountry.GetReligion.GetGodName], và do đó tất cả các vị vua mộ đạo nên nhanh chóng truyền bá đức tin [ShowReligionAdjective('catholic')] giữa họ."
+ catholic_flavor.12.a: "Thi hành di chúc của [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+ opinion_sublimis_deus: "Sublimis Deus"
+ catholic_flavor.12.b: "Những gì [GetCountry('PAP').GetGovernment.GetRulerTitle] không biết sẽ không thể làm hại anh ta."
+
+ catholic_flavor.13.title: "[ShowBuildingTypeNameWithNoTooltip('scriptorium')] Truyền bá dị giáo"
+ catholic_flavor.13.desc: "[ShowBuildingTypeNameWithNoTooltip('scriptorium')] trong [target_location.GetName] đã phạm một sai lầm nghiêm trọng trong việc sao chép một số văn bản tôn giáo, hàm ý một cách giải thích hết sức lạc giáo. Nếu chúng ta không hành động nhanh chóng, những văn bản này có thể làm lung lay niềm tin của người dân vào đức tin chân chính."
+ catholic_flavor.13.a: "Ngăn chặn sự lây lan bằng mọi giá."
+ catholic_flavor.13.b: "Mọi chuyện rồi sẽ ổn thôi."
+
+ catholic_flavor.14.title: "[target_country.GetLongNameWithNoTooltip] Chữa Lành Sự Chia Rẽ"
+ catholic_flavor.14.desc: "Giám mục của [ShowLocationName('rome')], [target_character.GetName], đã tuyên bố Đại Ly giáo đã kết thúc, một tuyên bố được hỗ trợ bởi [target_character.GetHerHis] những con rối giáo hội mới ngoan ngoãn ở [ShowLocationName('constantinople')] và [ShowLocationName('moscow')]. Mặc dù chúng ta có thể tiếp tục theo cách cũ, nhưng những chiến thắng của [target_country.GetName] cho thấy rằng [ROOT.GetCountry.GetReligion.GetGodName] có thể thực sự đứng về phía [ShowReligionAdjective('catholic')]."
+ catholic_flavor.14.a: "Chúng ta sẽ ôm lấy [ShowReligionNameWithNoTooltip('catholic')]."
+ catholic_flavor.14.a.tt: "Một phần lớn dân số của chúng ta sẽ chuyển sang [ShowReligionName('catholic')]."
+ catholic_flavor.14.b: "Chừng nào họ còn nói 'Filioque', chúng ta sẽ tuân theo [ShowReligionNameWithNoTooltip('orthodox')]!"
+ catholic_flavor.14.b.tt: "Một phần nhỏ dân số của chúng ta sẽ chuyển sang [ShowReligionName('catholic')]."
+
+ catholic_flavor.15.title: "Lễ hội của những kẻ ngốc"
+ catholic_flavor.15.desc: "Lễ hội của những kẻ ngốc đã đến rồi! \n\n Mặc quần áo ma quỷ, một 'giám mục' mới đã được bầu chọn. Mọi người uống rượu, cười đùa và nhảy múa khi vị giám mục giả mạo chế giễu các nghi lễ giáo hội, một trò hề về [ShowReligionGroupName('christian')] thờ phượng được mọi người yêu thích ngoại trừ [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], những người khá khăng khăng rằng lễ hội nên bị đình chỉ ngay lập tức vì lợi ích của [ROOT.GetCountry.GetGovernment.GetRulerTitle] và đất nước."
+ catholic_flavor.15.a: "Hãy để các hoạt động lễ hội tiếp tục diễn ra."
+ catholic_flavor.15.b: "Không thể dung thứ cho việc chế nhạo các thể chế thiêng liêng của chúng ta!"
+ catholic_flavor.15.c: "Bổ nhiệm một con ngựa vào chức vụ Giáo hoàng để nói đùa."
+ catholic_flavor.15.d: "Bổ nhiệm người rung chuông của [ShowLocationNameWithNoTooltip('paris')]."
+
+ catholic_flavor.16.title: "Ca ngợi các thầy dạy luật"
+ catholic_flavor.16.desc: "Nghề chép lại văn bản là một công việc khó khăn và thường không được đánh giá cao. Tuy nhiên, [ShowBuildingTypeNameWithNoTooltip('scriptorium')] trong [target_location.GetName] đã nhận được lời khen ngợi từ một vị trụ trì, người đã ca ngợi những người chép sách với lời khen ngợi sau: #italic Người chép sách tận tụy, đối tượng của luận thuyết của chúng ta, sẽ không bao giờ thất bại trong việc ca ngợi Chúa, làm hài lòng các thiên thần, củng cố người công chính, cải hóa tội nhân, khen ngợi người khiêm nhường, xác nhận người tốt, làm xấu hổ kẻ kiêu ngạo và khiển trách kẻ cứng đầu.#!"
+ catholic_flavor.16.a: "Đây là một ví dụ tuyệt vời về lòng tận tâm của chúng ta."
+ catholic_flavor.16.b: "Các người ghi chép đã làm rất tốt và xứng đáng nhận được lời khen ngợi như vậy."
+
+ catholic_flavor.100.title: "Hồng y-Cháu trai"
+ catholic_flavor.100.desc: "Có một truyền thống lâu đời [ROOT.GetCountry.GetAdjective] bổ nhiệm người thân của [ROOT.GetCountry.GetGovernment.GetRulerTitle] vào Hồng y đoàn. Mặc dù một số người gọi đây là chủ nghĩa gia đình trị, nhưng các Hồng y cháu trai có một vị trí vững chắc trong Giáo triều."
+ catholic_flavor.100.desc.a: "$catholic_flavor.100.desc$ Giờ đây, khi đến lúc bổ nhiệm một hồng y mới ở [cardinal_nephew_country.GetName], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] phải quyết định xem một người thân có phù hợp để cư trú tại [cardinal_nephew_province.GetName] hay không."
+ catholic_flavor.100.desc.b: "$catholic_flavor.100.desc$ Giờ đây, khi đến lúc bổ nhiệm một hồng y mới ở [cardinal_nephew_country.GetName], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] phải quyết định xem liệu một người thân có phù hợp với những nhiệm vụ đặt ra hay không."
+ catholic_flavor.100.a: "Không, đây là một truyền thống mà chúng ta nên chấm dứt."
+ catholic_flavor.100.b: "Cháu trai của [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ trở thành một Hồng y xuất sắc."
+
+ catholic_flavor.101.title: "Một Hồng y cháu trai từ [GetCountry('PAP').GetGovernment.GetRulerTitle]"
+ catholic_flavor.101.desc: "[target_character.GetName] đang yêu cầu chúng tôi bổ nhiệm [target_character.GetHerHis] có quan hệ với [cardinal_nephew_province.GetName] làm Hồng y. Mặc dù đây là một thông lệ phổ biến, nhưng nhiều người coi đó là hành vi thiên vị trắng trợn."
+ catholic_flavor.101.a: "Chấp nhận Hồng y-Cháu trai của [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+ catholic_flavor.101.a.tt: "Mỗi quốc gia có [cardinal|e] đều nhận được [ShowBiasValue('opinion_popes_pet')|+=0] [opinion|e] của [cardinal_nephew_country.GetName]"
+ opinion_popes_pet: "Thú cưng của Giáo hoàng"
+ catholic_flavor.101.b: "Chúng tôi sẽ không dung túng cho nạn gia đình trị trong Giáo hội."
+
+ catholic_flavor.102.title: "Hồng y được chấp nhận - Cháu trai"
+ catholic_flavor.102.desc: "[cardinal_nephew_country.GetName] đã chấp nhận cháu trai của [ROOT.GetCountry.GetGovernment.GetRulerTitle] làm hồng y mới ở [cardinal_nephew_province.GetName]."
+ catholic_flavor.102.a: "Hoàn hảo!"
+ opinion_cardinal_nephew: "Hồng y cháu trai"
+
+ catholic_flavor.103.title: "Hồng y cháu trai bị từ chối"
+ catholic_flavor.103.desc: "[cardinal_nephew_country.GetName] đã từ chối bổ nhiệm cháu trai của [ROOT.GetCountry.GetGovernment.GetRulerTitle] làm Hồng y ở [cardinal_nephew_province.GetName]."
+ catholic_flavor.103.a: "[ROOT.GetCountry.Custom('common_string_disappointing')]"
+
+ catholic_flavor.1000.title: "Một [ShowBuildingTypeNameWithNoTooltip('seat_of_cardinal')] cho [SCOPE.sCountry('actor').GetNameWithNoTooltip]"
+ catholic_flavor.1000.desc: "[SCOPE.sCountry('actor').GetName] đã yêu cầu chúng tôi cấp cho họ một [ShowBuildingTypeName('seat_of_cardinal')] mới. Hồng y sẽ cư trú tại [target_location.GetName] nếu chúng tôi chấp nhận."
+ catholic_flavor.1000.a: "Hãy chấp thuận yêu cầu của họ."
+ catholic_flavor.1000.b: "Chúng ta phải bác bỏ chúng."
+
+ catholic_flavor.1001.desc: "[GetInternationalOrganization('catholic_church').GetLeaderTitle] đã vui lòng chấp thuận yêu cầu của chúng tôi về việc tiếp nhận một hồng y mới tại [target_location.GetName]. Việc xây dựng các cơ sở vật chất phù hợp cho vị trí này đã bắt đầu."
+ catholic_flavor.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ catholic_flavor.1002.desc: "[GetInternationalOrganization('catholic_church').GetLeaderTitle] không may đã từ chối yêu cầu của chúng tôi về việc cấp cho chúng tôi [ShowBuildingTypeName('seat_of_cardinal')]. Chúng tôi không thể làm gì khác ngoài việc hy vọng rằng họ sẽ dễ dàng chấp thuận hơn trong tương lai."
+ catholic_flavor.1002.a: "[ROOT.GetCountry.Custom('common_string_disappointing')]"
+
+ catholic_flavor.9000.title: "[ShowGovernmentReformNameWithNoTooltip('papacy_reform')]"
+ catholic_flavor.9000.desc: "Do những hoàn cảnh nằm ngoài tầm kiểm soát, chúng ta đã mất [ShowGovernmentReformName('papacy_reform')]. Tình huống này là không thể chấp nhận được và chúng ta phải ngay lập tức khôi phục [GetInternationalOrganization('catholic_church').GetLeaderTitle] làm người cai trị của chúng ta."
+ catholic_flavor.9000.a: "[ROOT.GetCountry.Custom('common_string_positive')]"

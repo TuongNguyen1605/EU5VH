@@ -1,0 +1,13 @@
+﻿l_english: 
+ flavor_chb.1.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
+ flavor_chb.1.entry: "Cuộc nổi dậy của Hasan Kuchak"
+ flavor_chb.1.desc: "[GetCharacter('chb_chupan').GetName] là một trong những vị tướng quan trọng nhất của [GetCountry('MGE').GetName]. Mặc dù dòng dõi của ông có phần sa sút, nhưng không bị diệt vong, và giờ đây cháu trai của ông [target_character.GetName] đã tập hợp được nhiều người ủng hộ xung quanh mình. Một trong những người ủng hộ ông là thống đốc của [target_location.GetName], cho phép ông nắm quyền kiểm soát [target_location.GetRank.GetName] và toàn bộ khu vực xung quanh, thậm chí ông còn bắt giữ và xử tử [GetCharacter('jal_muhammad_khan').GetName]."
+ flavor_chb.1.a: "Chúng ta sẽ nghiền nát hắn và phe của hắn như những con giòi vậy."
+ flavor_chb.1.tt: "[target_character.GetName] đã giành được lãnh thổ xung quanh [target_location.GetName]"
+ flavor_chb.1.b: "Liệu sự nổi lên của anh ấy sẽ mang lại vinh quang?"
+
+ flavor_chb.2.title: "Di sản của một $rank_kingdom_horde_ruler_female$"
+ flavor_chb.2.entry: "$flavor_chb.2.title$"
+ flavor_chb.2.desc: "[target_khatun.GetName] từng là vợ của [GetCharacter('chb_chupan').GetName] và rất tích cực tham gia vào chính trị của [GetUniqueInternationalOrganization('ilkhanate').GetName]. Coi chúng ta là cơ hội để giành quyền kiểm soát ngai vàng, bà ta sẵn sàng đào tẩu sang phe chúng ta và ủng hộ chúng ta. Chúng ta có thể lợi dụng mối quan hệ gia đình của bà ta để đưa bà ta lên ngôi, trở thành con rối của chúng ta tại [GetUniqueInternationalOrganization('ilkhanate').GetNameWithNoTooltip]. Tuy nhiên, bà ta có thể quá tham vọng, vì vậy có lẽ gả bà ta cho một con rối dễ sai khiến hơn sẽ là lựa chọn tốt nhất."
+ flavor_chb.2.a: "Cô ấy sẽ trở thành một $rank_kingdom_horde_ruler_female$ xuất sắc."
+ flavor_chb.2.b: "Tốt hơn hết là đừng để cô ấy có quá nhiều ảnh hưởng."

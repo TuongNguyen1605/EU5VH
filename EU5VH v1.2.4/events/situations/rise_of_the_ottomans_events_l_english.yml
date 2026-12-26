@@ -1,0 +1,199 @@
+﻿l_english: 
+
+ rise_of_the_ottomans.1.title: "Mối đe dọa [ShowCultureNameWithNoTooltip('turkish_culture')]"
+ rise_of_the_ottomans.1.desc: "Sinh ra từ đống tro tàn của Vương quốc Hồi giáo Seljuk đang hấp hối, lãnh thổ nhỏ bé [target_character.GetName] ban đầu bị lu mờ bởi những nước láng giềng hùng mạnh hơn. Tuy nhiên, tầm nhìn và tham vọng của [target_country.GetName] đã chứng tỏ tầm ảnh hưởng sâu rộng, khi họ gần đây đã bắt đầu con đường bành trướng và củng cố, tạo dựng vị thế của mình trong bức tranh hỗn loạn của một [ShowRegionNameWithNoTooltip('anatolia_region')] bị chia cắt. \n\n[target_character.GetShortNameWithNoTooltip] và những người kế nhiệm [target_character.GetHerHis] đã khéo léo tận dụng sự hỗn loạn và chia rẽ hiện hành trong khu vực. Với mỗi chiến thắng, công quốc [target_country.GetAdjectiveWithNoTooltip] càng trở nên mạnh mẽ hơn, thu hút các chiến binh, học giả và những người có tham vọng muốn tham gia vào sức mạnh đang lên này. Những cuộc hôn nhân chiến lược, liên minh khôn ngoan và tài năng quân sự của họ dần dần biến một quốc gia khiêm tốn thành một đế chế đang hình thành."
+ rise_of_the_ottomans.1.a: "Chúng phải bị ngăn chặn!"
+ rise_of_the_ottomans.2.title: "Sự trỗi dậy của [target_country.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.2.a: "Đó là định mệnh của chúng ta!"
+ 
+ rise_of_the_ottomans.3.title: "Sự kết thúc của người Thổ Nhĩ Kỳ"
+ rise_of_the_ottomans.3.desc: "Giấc mơ của các tiểu quốc còn sót lại ở [ShowRegionName('anatolia_region')] chưa bao giờ thành hiện thực, vì tiểu quốc đầu tiên trong số đó đã bị trì hoãn vô thời hạn sau khi sự bành trướng của họ không đáp ứng được tham vọng. Chắc chắn sẽ không có Đế chế nào có thể lấp đầy khoảng trống mà họ để lại..."
+ rise_of_the_ottomans.3.a: "Đây là điều tốt nhất!"
+ rise_of_the_ottomans.4.title: "Sự trỗi dậy của [target_country.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.4.desc: "Giấc mơ của [target_character.GetName] giờ đã thành hiện thực, và thế giới đang run sợ trước sức mạnh của [target_country.GetLongName]. Ai có thể chống lại họ được nữa?"
+ rise_of_the_ottomans.4.a: "$common_string_what_can_we_do$"
+ rise_of_the_ottomans.5.title: "Sự trỗi dậy của người Thổ Nhĩ Kỳ"
+ rise_of_the_ottomans.5.desc: "Chúng ta đã đạt được những thành tựu vượt xa cả những tham vọng và ước mơ táo bạo nhất của người sáng lập ra triều đại này. Vậy chúng ta sẽ đi đến đâu tiếp theo?"
+ rise_of_the_ottomans.5.a: "Điều này sẽ tồn tại mãi mãi!"
+ ability_to_form_rum_tt: "Giành được khả năng khôi phục Rûm"
+ history_rewritten_tt: "#italicVà như vậy, lịch sử được viết lại. Khi chúng ta đứng trước bình minh của một đất nước đang phát triển, chúng ta sẽ thừa hưởng di sản và vinh quang của những người đã mở đường cho sự trỗi dậy của chúng ta.#!"
+
+ rise_of_the_ottomans.6.title: "Sự trỗi dậy của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.6.desc: "Cuộc đấu tranh của chúng ta để vượt qua những mối nguy hiểm từ các nước láng giềng đã giúp chúng ta đạt được vị thế vững mạnh trong các vấn đề nội bộ và đối ngoại trên khắp [ShowRegionName('anatolia_region')]. Với tầm ảnh hưởng mới này, chắc chắn chúng ta sẽ có thể buộc ngay cả những kẻ thù lớn nhất của mình cũng phải quỳ gối!"
+ rise_of_the_ottomans.6.a: "Chúng ta sẽ nắm bắt cơ hội này!"
+ rise_of_the_ottomans.6.b: "Chúng ta hãy kiên nhẫn chờ đợi..."
+ tur_choose_reform_later_tt: "[government_reform|e] sẽ có sẵn để chúng ta lựa chọn miễn là chúng ta giữ được vị thế hàng đầu của mình trong [ShowSituationName('rise_of_the_ottomans')] [situation|e]"
+ 
+ rise_of_the_ottomans.100.title: "Chiến dịch chống lại [target_country.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.100.desc: "Trong khi [ROOT.GetCountry.GetGovernment.GetRulerTitle] đang cân nhắc bước đi tiếp theo trong kế hoạch vĩ đại của [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis], [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] quan sát những lá cờ [ROOT.GetCountry.GetAdjective] chiến thắng tung bay trong gió. Ngay cả bây giờ, các vùng lãnh thổ lân cận dường như đã sẵn sàng để sáp nhập vào [ROOT.GetCountry.GetFlavorRank] đang phát triển. \n\n Nếu chúng ta tuyên bố chủ quyền đối với [target.GetProvince.GetName], điều đó sẽ củng cố quyền kiểm soát của chúng ta đối với [target.GetArea.GetName] và mở rộng hơn nữa ảnh hưởng của chúng ta trong khu vực. Đã đến lúc bắt đầu một chiến dịch quân sự mới!"
+ rise_of_the_ottomans.100.a: "[target.GetNameWithNoTooltip] sẽ sớm thuộc về chúng ta!"
+ 
+ rise_of_the_ottomans.101.title: "[target_country.GetLongNameWithNoTooltip] & [target_country2.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.101.desc: "Không phải mọi sự mở rộng [ROOT.GetCountry.GetFlavorRank] của chúng ta đều cần đến một cuộc chinh phục quân sự. Đôi khi, một sứ giả có thể đàm phán một hiệp ước có lợi cho cả hai bên, mà không cần đổ máu sẽ mở rộng biên giới của chúng ta."
+ rise_of_the_ottomans.101.a: "Hãy đưa ra cho họ một lời đề nghị mà họ không thể từ chối..."
+ rise_of_the_ottomans.101.b: "Chúng tôi không quan tâm đến chuyện của họ!"
+ rise_of_the_ottomans.101.tt: "[target_country.GetName] có thể được thuyết phục để trở thành [ShowSubjectTypeName('vassal')] của chúng ta"
+
+ rise_of_the_ottomans.102.title: "Nhu cầu từ The [target_country2.GetName]"
+ rise_of_the_ottomans.102.desc: "[target_country2.GetAdjective] [target_country2.GetGovernment.GetFullRulerName] đã cử một sứ giả đến yêu cầu chúng ta quy phục họ, thực chất là tham gia [target_country2.GetFlavorRank] của họ với tư cách là [ShowSubjectTypeName('vassal')]."
+ rise_of_the_ottomans.102.a: "Hãy chấp nhận các yêu cầu."
+ rise_of_the_ottomans.102.b: "Chúng tôi sẽ không xem xét những lời đề nghị này."
+
+ rise_of_the_ottomans.103.title: "Phản hồi [target_country.GetAdjectiveWithNoTooltip]"
+ rise_of_the_ottomans.103.desc: "Một sứ giả đã trở về từ [target_country.GetCapital.GetName], mang theo tin tức rằng [target_country.GetLongName] đã đồng ý quy phục quyền lực của chúng ta và trở thành [ShowSubjectTypeName('vassal')] của chúng ta. Đối mặt với những mối đe dọa ngày càng tăng và nhận ra sức mạnh của [ROOT.GetCountry.GetFlavorRank] của chúng ta, các nhà cai trị [target_country.GetAdjectiveWithNoTooltip] đã chọn thề trung thành để đổi lấy sự bảo vệ của chúng ta. \n\n Điều này đánh dấu một bước tiến quyết định hướng tới việc thống nhất các Beylik bị chia cắt của [ShowRegionName('anatolia_region')] dưới ngọn cờ của chúng ta, khi ảnh hưởng của chúng ta lan rộng và vận mệnh của chúng ta với tư cách là thế lực thống trị trong khu vực ngày càng trở nên rõ ràng hơn."
+ rise_of_the_ottomans.103.a: "Rồi cuối cùng ai cũng sẽ phải quỳ gối!"
+
+ rise_of_the_ottomans.104.title: "[target_country.GetLongNameWithNoTooltip] Từ chối!"
+ rise_of_the_ottomans.104.desc: "Rõ ràng là bọn lưu manh ở [target_country.GetCapital.GetName] thiếu tầm nhìn xa. Chỉ có lòng thương xót của chúng ta mới buộc chúng ta phải cho chúng lựa chọn tự nguyện đầu hàng, một lựa chọn mà giờ đây chúng đã từ chối!"
+ rise_of_the_ottomans.104.a: "Chúng ta sẽ gặp họ trên chiến trường!"
+ 
+ rise_of_the_ottomans.105.title: "Sự tích hợp của [target_province.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.105.desc: "Với [target_province.GetName] hiện đã nằm dưới sự kiểm soát của chúng ta, Tòa án đang đứng trước một bước ngoặt quan trọng. Quá trình tinh tế của việc đồng hóa vùng đất bị chinh phục vào bức tranh rộng lớn của đế chế phải được thực hiện một cách chính xác và sáng suốt. Số phận của tỉnh đang bị đe dọa, có khả năng trở thành một phần không thể thiếu của [ROOT.GetCountry.GetLongName] hoặc là nguồn gốc của sự bất ổn và bất mãn. \n\n Tòa án tranh luận về cách tiếp cận tốt nhất để đảm bảo sự hội nhập thành công. Nhiều ý kiến khác nhau xuất hiện, đưa ra lời khuyên về con đường phía trước. Một số khuyên nên nhanh chóng áp đặt luật pháp và thể chế của Ottoman để thiết lập quyền kiểm soát tập trung, thúc đẩy tinh thần đoàn kết và lòng trung thành trong dân chúng. Những người khác lại lập luận cho một cách tiếp cận thận trọng hơn, kêu gọi tôn trọng phong tục và truyền thống địa phương để giành được lòng tin của người dân bị chinh phục."
+ rise_of_the_ottomans.105.a: "Thúc đẩy tinh thần đoàn kết và lòng trung thành."
+ rise_of_the_ottomans.105.b: "Hãy tiếp cận vấn đề một cách thận trọng hơn."
+
+ rise_of_the_ottomans.106.title: "[actor.GetNameWithNoTooltip] Yêu cầu thiết lập quan hệ ngoại giao"
+ rise_of_the_ottomans.106.desc: "Con đường đến quyền lực thường khác nhau đối với những người tìm cách nắm bắt và theo đuổi nó đến cùng. Đối với chúng tôi, nó đầy rẫy những trở ngại và những thủ đoạn ngoại giao khi chúng tôi đấu tranh để duy trì chủ quyền của mình. Vấn đề mới nhất được đưa ra trước sự chú ý của chúng tôi dưới hình thức một yêu cầu ngoại giao chính thức từ [actor.GetName].\n\nTheo bức thư được viết rất hay của họ, họ đề nghị trao cho chúng tôi quyền lực tối cao của dòng dõi [target_country1.GetGovernment.GetRuler.GetDynasty.GetName] của họ, để đổi lấy một số lãnh thổ trong biên giới chung của chúng ta. Việc có một nước láng giềng hùng mạnh như vậy đảm bảo nền độc lập của chúng ta và nhìn nhận chúng ta một cách thiện chí là một lợi thế lớn, nhưng còn sự toàn vẹn lãnh thổ của chúng ta thì sao...?"
+ rise_of_the_ottomans.106.a: "Chúng tôi sẽ chấp nhận đề xuất của họ."
+ rise_of_the_ottomans.106.b: "Hãy trục xuất nhà ngoại giao của họ và bác bỏ yêu cầu của họ!"
+
+ rise_of_the_ottomans.107.title: "Phản hồi [target_country2.GetAdjectiveWithNoTooltip]"
+ rise_of_the_ottomans.107.desc_a: "Bất chấp đề xuất hào phóng của chúng tôi gửi đến triều đình của [target_country2.GetName], họ đã từ chối một cách khó hiểu lời đề nghị tuyệt vời của chúng tôi! Điều này cho thấy khả năng ngoại giao của họ còn thiếu sót nghiêm trọng, vì họ không thể nhận ra ưu thế bẩm sinh của chúng tôi so với họ. Đây là một sự sỉ nhục mà chúng tôi không thể bỏ qua mà không trừng phạt!"
+ rise_of_the_ottomans.107.desc_b: "Cặp vợ chồng mới cưới đã trở về [target_location2.GetName] cùng với một dàn nhạc sĩ, cận thần và những âm thanh vui tươi mà người ta mong đợi từ một cuộc hôn nhân danh giá như vậy. Nhưng quan trọng hơn, họ cũng mang theo những giấy tờ chứng minh quyền sở hữu đối với [target_location.GetName] mà từ nay sẽ được coi là một phần lãnh thổ thống nhất của chúng ta."
+ rise_of_the_ottomans.107.a: "Tôi yêu thích ngoại giao!"
+ rise_of_the_ottomans.107.b: "Nhiều quốc gia đã phải chịu đựng những hậu quả nhẹ hơn thế."
+
+ rise_of_the_ottomans.207.desc: "Những cuộc chinh phục của chúng ta đã mang lại sự giàu có không tưởng cho người dân. Vì vậy, việc bảo vệ sự thịnh vượng này đã trở thành một ưu tiên sống còn. [target_location.GetName] là viên ngọc quý trên vương miện của chúng ta, một ví dụ sáng chói về sự thành công của chúng ta và là biểu tượng cho quyền lực ngày càng tăng của chúng ta trong khu vực. Việc hoàn thành [ShowBuildingTypeName('bey_fortress')] địa phương đã nâng tầm thành phố hơn nữa, với tầm quan trọng được nhấn mạnh qua các thời đại."
+ rise_of_the_ottomans.200.title: "Thủ đô của Đế chế cũ"
+ rise_of_the_ottomans.200.a: "Mong rằng điều này sẽ mở đường cho những thành công lớn hơn nữa!"
+ based_on_target_location_splendor_and_importance_tt: "Dựa trên [location_importance|e], [target_location.GetNameWithNoTooltip]:"
+
+ rise_of_the_ottomans.108.title: "Ngoại giao với [GetCountry('BYZ').GetNameWithNoTooltip]"
+ rise_of_the_ottomans.108.desc: "Trong phần lớn lịch sử của chúng ta, chúng ta đã tương tác ở một mức độ nào đó với [GetCountry('BYZ').GetLongName]. Mặc dù sự huy hoàng và quyền lực của họ có thể không còn như xưa, nhưng họ vẫn sở hữu một sự hiện diện mạnh mẽ trên khắp [ShowLocationName('bosphorus')]. Tuy nhiên, do sự mất cân bằng về sức mạnh giữa các tòa án của chúng ta, chúng ta đang ở một vị thế độc đáo để đưa ra yêu cầu đối với họ, và có khả năng giành được vị thế lớn hơn trong khu vực của chính mình..."
+ rise_of_the_ottomans.108.a: "Họ phải nhận ra tầm ảnh hưởng của chúng ta trong [ShowRegionNameWithNoTooltip('anatolia_region')]."
+ rise_of_the_ottomans.108.b: "Sự tương hỗ giữa hai bên sẽ đảm bảo mối quan hệ thịnh vượng."
+ rise_of_the_ottomans.108.c: "Chắc chắn họ có thể tặng những món quà hoàng gia!"
+ rise_of_the_ottomans.108.d: "Đừng bận tâm."
+ gain_recognition_tt: "Nếu họ chấp nhận và công nhận chủ quyền của chúng ta đối với khu vực này, chúng ta sẽ được hưởng [ShowModifier('sovereign_of_anatolia')] trong #Y 10#! năm"
+ gain_money_tt: "Nếu họ chấp nhận, chúng tôi sẽ nhận được một phần thu nhập của họ."
+ gain_court_official_tt: "Nếu họ chấp nhận, một trong những nhà quản lý có năng lực nhất của họ sẽ gia nhập tòa án của chúng ta."
+
+ rise_of_the_ottomans.109.title: "Yêu cầu từ [actor.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.109.desc: "Trong lúc cuộc tranh giành quyền lực đang làm đảo lộn toàn bộ [ShowRegionNameWithNoTooltip('anatolia_region')], các sứ giả từ [actor.GetLongName] đã đến, không lãng phí thời gian để chuyển lời thỉnh cầu từ lãnh chúa của họ..."
+ rise_of_the_ottomans.109.a: "Chúng ta phải chấp thuận."
+ rise_of_the_ottomans.109.b: "Họ nghĩ họ là ai chứ!?"
+
+ rise_of_the_ottomans.111.title: "$rise_of_the_ottomans.109.title$"
+ rise_of_the_ottomans.111.desc: "Trong bối cảnh căng thẳng đã đẩy toàn bộ [ShowRegionNameWithNoTooltip('anatolia_region')] vào tình trạng hỗn loạn, các sứ giả từ [actor.GetLongName] đến với một yêu cầu chính thức. [actor.GetGovernment.GetRulerTitle] của họ tìm kiếm sự công nhận, mong muốn chúng ta khẳng định quyền lực của họ đối với những vùng đất mà họ hiện tuyên bố là thuộc về họ một cách hợp pháp. Thông điệp có thể được cân nhắc kỹ lưỡng, nhưng ý định thì rõ ràng. Một thế lực mới trỗi dậy, phủ bóng lên khu vực và đây chỉ là sự thể hiện mới nhất về tầm ảnh hưởng mới giành được của họ."
+
+ rise_of_the_ottomans.112.title: "$rise_of_the_ottomans.109.title$"
+ rise_of_the_ottomans.112.desc: "Khi tình trạng hỗn loạn lan rộng khắp [ShowRegionNameWithNoTooltip('anatolia_region')], các đại diện của [actor.GetLongName] đưa ra một lời đề nghị. Để đổi lấy hòa bình, họ yêu cầu một khoản thanh toán đáng kể, khoản tiền này sẽ đảm bảo một thỏa thuận ngừng bắn và, có lẽ, câu giờ. Liệu đây là ngoại giao hay cưỡng ép thì tùy thuộc vào cách diễn giải. Việc nhượng bộ để đáp ứng yêu cầu trắng trợn như vậy chỉ càng củng cố thêm vị thế của [actor.GetAdjectiveWithNoTooltip]..."
+ 
+ rise_of_the_ottomans.113.title: "$rise_of_the_ottomans.109.title$"
+ rise_of_the_ottomans.113.desc: "Với [ShowRegionNameWithNoTooltip('anatolia_region')] bất ổn và quyền lực bị tranh chấp, các sứ giả của [actor.GetLongName] đưa ra một yêu cầu bất thường. [actor.GetGovernment.GetRulerTitle] của họ mong muốn nhận được những món quà tương xứng với vị thế đang lên của họ, không chỉ bằng vàng mà còn bằng những người có địa vị. Đó là một cử chỉ được ngụy trang như thiện chí, nhưng lại mang theo gánh nặng của nghĩa vụ. Rõ ràng là họ muốn tuyển dụng những nhà quản lý có năng lực để tạo điều kiện thuận lợi cho các kế hoạch bành trướng cao cả của họ!"
+
+ rise_of_the_ottomans.110.title: "Phản hồi [GetCountry('BYZ').GetAdjectiveWithNoTooltip]"
+ rise_of_the_ottomans.110.desc: "Không lâu sau khi chúng tôi phái sứ giả đến triều đình của [GetCountry('BYZ').GetAdjective], sứ giả của chúng tôi trở về, mang theo một bức thư mang dấu ấn của một Đế chế hùng mạnh một thời, đã bị lãng quên trong dòng chảy thời gian..."
+ rise_of_the_ottomans.110.a: "Rất tốt."
+ rise_of_the_ottomans.110.b: "Sao chúng dám chứ!?"
+ byz_accepted_proposal_tt: "Họ đã chấp nhận đề xuất của chúng tôi."
+ byz_declined_proposal_tt: "Họ đã từ chối đề xuất của chúng tôi."
+
+ rise_of_the_ottomans.201.title: "[target_location.GetNameWithNoTooltip] - Số phận và Lịch sử"
+ rise_of_the_ottomans.202.title: "[target_location.GetNameWithNoTooltip] - Bóng tối của người Seljuk"
+ rise_of_the_ottomans.203.title: "[target_location.GetNameWithNoTooltip] - Thành phố của cuộc đấu tranh"
+ rise_of_the_ottomans.204.title: "[target_location.GetNameWithNoTooltip] - Ngã tư văn hóa"
+ rise_of_the_ottomans.205.title: "[target_location.GetNameWithNoTooltip] - Ảnh hưởng ở phương Đông"
+ rise_of_the_ottomans.206.title: "[target_location.GetNameWithNoTooltip] của những kẻ ngoại đạo"
+
+ rise_of_the_ottomans.208.title: "Sự sụp đổ của [target.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.208.desc: "Nơi từng là viên ngọc quý đầy tự hào và là một trong những thành phố quan trọng nhất của chúng ta, [target.GetName] đã rơi vào tay kẻ thù. Quân địch đã thành công trong việc phá vỡ hàng phòng thủ và tiến vào trung tâm thành phố, gây ra sự tàn phá và tàn sát dân cư địa phương..."
+ rise_of_the_ottomans.208.a: "Đây đúng là một cơn ác mộng!"
+
+ rise_of_the_ottomans.209.title: "Cuộc chinh phục [location.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.209.desc: "Bất chấp những nỗ lực hết sức để bảo vệ lãnh thổ của chúng ta, thật đáng tiếc là chúng ta đã thất bại trong việc duy trì quyền kiểm soát [location.GetName], một trong những cứ điểm và thành phố quan trọng nhất của chúng ta. Đây là một ngày đen tối đối với người dân của chúng ta và càng làm suy yếu thêm vị thế vốn đã yếu kém của chúng ta trong khu vực..."
+ rise_of_the_ottomans.209.a: "Đây có phải là kết thúc?"
+ 
+ growing_influence_text: "Đây là minh chứng cho tầm ảnh hưởng và sự thịnh vượng ngày càng tăng của chúng ta!"
+ rise_of_the_ottomans.201.a: "$growing_influence_text$"
+ rise_of_the_ottomans.202.a: "$growing_influence_text$"
+ rise_of_the_ottomans.203.a: "$growing_influence_text$"
+ rise_of_the_ottomans.204.a: "$growing_influence_text$"
+ rise_of_the_ottomans.205.a: "$growing_influence_text$"
+ rise_of_the_ottomans.206.a: "$growing_influence_text$"
+
+ rise_of_the_ottomans.207.title: "Sức mạnh đang trỗi dậy"
+
+ #Historical Info for seats of Power
+ rise_of_the_ottomans.200.historical_info: "Izmit, một thành phố quan trọng từ thời La Mã, nằm bên bờ một vịnh giàu có, dần phát triển thành một trung tâm thương mại thịnh vượng và là ngã tư của nhiều nền văn hóa. Tầm quan trọng của nó lớn đến nỗi Diokletianus đã tự hào tuyên bố nó là thủ đô của vùng phía đông La Mã. Sau này, doanh trại của nó từng là nơi đóng quân của cả quân Thập tự chinh và người Auzāt, khi quyền sở hữu chuyển từ quân Thập tự chinh sang người Auzāt vào đầu thế kỷ 13. Cuối cùng, nó bị quân Ottoman bao vây chiếm đóng vào năm 1337."
+ rise_of_the_ottomans.201.historical_info: "Nổi tiếng với lịch sử phong phú và từng là kinh đô đầu tiên của Đế quốc Ottoman, Bursa tự hào sở hữu một bức tranh lịch sử được dệt nên một cách tuyệt đẹp. Trong lãnh thổ của mình, thành phố có những kỳ quan kiến trúc như Yeşil Türbe và Nhà thờ Hồi giáo Lớn, minh chứng cho một lịch sử huy hoàng."
+ rise_of_the_ottomans.202.historical_info: "Dưới thời Seljuk, Konya phát triển mạnh mẽ như một trung tâm văn hóa và chính trị, là cái nôi của nhiều nền văn minh. Các bậc cai trị đã sử dụng thành phố như một điểm giao thoa độc đáo của các nền văn hóa khác nhau, là nơi sản sinh ra nghệ thuật đặc sắc và những công trình kiến trúc vĩ đại như pháo đài bên ngoài, nhà thờ Hồi giáo Alaaddin, trường học Sirçali Madrasa, và nhiều nhà thờ Hồi giáo và lăng mộ nhỏ hơn, thể hiện sự thanh lịch về kiến trúc của thời kỳ Seljuk."
+ rise_of_the_ottomans.203.historical_info: "Trong suốt chiều dài lịch sử, Ankara đã là nơi diễn ra vô số trận chiến khi các đội quân tranh giành quyền kiểm soát. Vào thời La Mã, thành phố phát triển mạnh mẽ như một trung tâm văn hóa, thương mại và nghệ thuật. Sau đó, dưới sự cai trị của Ottoman, nó trở thành một điểm quan trọng trên các tuyến đường thương mại caravan phía đông. Ankara từng là kinh đô của một liên hiệp thương gia kiểu cộng hòa trong thế kỷ 14, một điều kỳ lạ thú vị trong một khu vực gồm các tiểu quốc (Beylik) đang tranh giành quyền lực."
+ rise_of_the_ottomans.204.historical_info: "Có nguồn gốc từ thời Hittite, Kayseri từng là một điểm quan trọng trên Con đường Tơ lụa nổi tiếng. Vào thời cổ đại, thành phố này là kinh đô của các vị vua Cappadocia, và dưới thời cai trị của Ba Tư, nó đã chứng kiến sức mạnh áp đảo của Alexander Đại đế. Thành phố đã trải qua ba thời kỳ hoàng kim: là một trạm giao thương giữa người Assyria và người Hittite khoảng năm 2000 trước Công nguyên, dưới thời La Mã từ thế kỷ 1 đến thế kỷ 11, và dưới thời Seljuk từ năm 1178 đến năm 1243. Bất chấp lịch sử đầy biến động với những cuộc vây hãm và chiến tranh, thành phố vẫn tự hào thể hiện sự tinh tế trong kiến trúc, với những công trình kiến trúc nổi bật như Hunad Hatun Külliyesi và nhà thờ Hồi giáo Kilij Arslan."
+ rise_of_the_ottomans.205.historical_info: "Theo nhiều nhà sử học thời đó, Sivas từng là một trong những khu định cư quan trọng nhất của vùng, là trung tâm của một nhà thờ Hồi giáo tuyệt đẹp và một bệnh viện nổi tiếng liền kề. Thành phố này cuối cùng đã rơi vào sự cai trị của Ottoman vào năm 1516, và trở thành một sanjak (đơn vị hành chính cấp huyện)."
+ rise_of_the_ottomans.206.historical_info: "Lịch sử Smyrna kéo dài hàng nghìn năm, với thành phố này từng là một trong những khu định cư quan trọng của người Hy Lạp cổ đại ở Tây Anatolia. Trong những thế kỷ gần đây, thành phố bị tàn phá bởi các cuộc vây hãm của quân Thổ Nhĩ Kỳ cho đến khi được xây dựng lại bởi một trong những hoàng đế của Nicea, John III Doukas Vatatzes, vào năm 1222. Smyrna trở thành mục tiêu của một cuộc thập tự chinh do Hiệp sĩ Rhodes và Vương quốc Síp dẫn đầu vào năm 1344, dẫn đến một chiến thắng khiến thành phố rơi vào tay quân thập tự chinh Rhodes. Chính tại đây, vào năm 1403, Hiệp sĩ Hospitaller đã phải chịu một thất bại nặng nề dưới tay Timur, khiến vị tướng chinh phục vĩ đại này gây ra thiệt hại lớn cho thành phố. Mặc dù vậy, ảnh hưởng của người Hy Lạp đối với thành phố vẫn đủ mạnh để người Ottoman gọi thành phố là "Smyrna của những kẻ ngoại đạo"."
+
+ rise_of_the_ottomans.300.title: "[target_location.GetNameWithNoTooltip] Xuống cấp"
+ rise_of_the_ottomans.300.desc: "Bất chấp những nỗ lực tốt nhất của quân đồn trú, dường như các công sự của chúng ta ở [target_location.GetName] đã xuống cấp do sự lơ là và thiếu chăm sóc. Người dân địa phương đã coi thường trách nhiệm tuần tra và kiểm tra tường thành, dẫn đến những lỗ hổng lớn trong hệ thống phòng thủ của chúng ta. Đây chắc chắn là một cảnh tượng rất đáng lo ngại đối với người dân [target_location.GetNameWithNoTooltip] và các khu định cư xung quanh..."
+ rise_of_the_ottomans.300.a: "Cần phải chấn chỉnh lại kỷ luật cho phù hợp!"
+
+ rise_of_the_ottomans.210.title: "Sự sụp đổ của [target_location.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.210.desc: "Sau nhiều tháng giao tranh và phòng thủ kéo dài của lực lượng bảo vệ tại [target_location.GetName], chúng tôi đã nhận được tin buồn rằng pháo đài đã rơi vào tay [target_country.GetAdjective]. Đây là một diễn biến tồi tệ khi sức mạnh của chúng ta trên khắp [ShowRegionName('anatolia_region')] đang suy yếu, những tiếng nói báo hiệu sự diệt vong của chúng ta ngày càng lớn hơn..."
+ rise_of_the_ottomans.210.a: "Quả là tin xấu."
+
+ rise_of_the_ottomans.211.desc: "Sau một cuộc giao tranh kéo dài trên các cây cầu, cổng thành và khu vực xung quanh pháo đài ở [target_location.GetName], binh lính của chúng ta cuối cùng đã đột nhập được vào pháo đài và chiếm giữ một trong những cứ điểm cuối cùng [target_country.GetAdjective] trong khu vực. Đây là dấu hiệu mới nhất cho thấy tầm ảnh hưởng và sức mạnh của chúng ta đã vượt trội hơn [target_country.GetNameWithNoTooltip]!"
+ rise_of_the_ottomans.211.a: "Chúng ta sẽ vùng lên!"
+
+ rise_of_the_ottomans.212.title: "Can thiệp vào [target_country.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.212.entry: "Can thiệp vào quốc gia mục tiêu"
+ rise_of_the_ottomans.212.desc: "Nhiều năm quản lý yếu kém gây thiệt hại cho người dân, [target_character2.GetName] đã dẫn [target_country.GetName] vào thời kỳ bất ổn và không chắc chắn. Nông dân khắp vùng quê trở thành nạn nhân của bọn cướp bóc, triều đình hỗn loạn, và chính quyền trung ương không thể tìm thấy ở đâu cả. May mắn thay, [target_character.GetName], một thành viên trong triều đình của chúng ta, có quyền thừa kế hợp pháp đối với ngai vàng [target_country.GetAdjectiveWithNoTooltip], nhờ đó chúng ta có thể khôi phục hòa bình và thịnh vượng cho người dân của họ..."
+ rise_of_the_ottomans.212.a: "Chúng ta là những người hòa giải về sự ổn định và hòa bình."
+ rise_of_the_ottomans.212.b: "Chúng ta đừng vội vàng."
+
+ rise_of_the_ottomans.213.title: "Đường chính dẫn đến [ShowLocationNameWithNoTooltip('erzurum')]"
+ rise_of_the_ottomans.213.desc: "Con đường cổ xưa nối liền [ShowLocationName('konya')], [ShowLocationName('erzurum')], [ShowLocationName('sivas')] và [ShowLocationName('tabriz')] từ lâu đã là huyết mạch cho thương mại và sự thống trị trên khắp [ShowRegionName('anatolia_region')]. Trải dài qua địa hình hiểm trở và những đồng bằng màu mỡ, con đường chính này đã tạo điều kiện thuận lợi cho dòng chảy hàng hóa, ý tưởng và quân đội trong nhiều thế kỷ. Tầm quan trọng chiến lược của nó không thể bị đánh giá thấp, vì các cố vấn của chúng ta thúc giục chúng ta kiểm soát tất cả các điểm quan trọng dọc theo nó.\n\n Khi các đoàn lữ hành chở đầy hàng hóa và kho báu khác đi qua tuyến đường này, con đường tiếp tục gắn kết khu vực lại với nhau, định hình vận mệnh của các đế chế. Trong khi thế kỷ trước chứng kiến việc xây dựng cơ sở hạ tầng quan trọng dọc theo phần phía đông của con đường, việc mở rộng mạng lưới đường bộ sẽ chỉ phục vụ cho việc nuôi dưỡng sự giàu có của người dân chúng ta, một khi nó nằm chắc trong tầm tay chúng ta."
+ rise_of_the_ottomans.213.historical_info: "Con đường chính Anatolia, nối liền Konya, Erzurum, Sivas và Tabrīz trong thế kỷ 13-14, là tuyến đường thương mại và quân sự quan trọng xuyên suốt Anatolia. Nó tạo điều kiện thuận lợi cho việc trao đổi hàng hóa như trà và thảm, và đóng vai trò chủ chốt trong chiến dịch năm 1243 của Sultan Kaykhusraw II, đỉnh điểm là trận chiến Köse Dağ. Việc xây dựng cầu Çobandede gần Erzurum vào năm 1289 càng làm tăng thêm tầm quan trọng của nó, củng cố vị thế của Erzurum như một trung tâm thương mại và hậu cần. Con đường này đã kết nối các đế chế, nền văn hóa và nền kinh tế, để lại một di sản lâu dài trong lịch sử Anatolia."
+ rise_of_the_ottomans.213.a: "Sự giàu có của [ShowRegionNameWithNoTooltip('anatolia_region')], nằm trong lòng bàn tay chúng ta?"
+ control_of_the_erzurum_trunk_road_tt: "Việc trực tiếp sở hữu [ShowLocationName('konya')], [ShowLocationName('erzurum')], [ShowLocationName('sivas')] hoặc [ShowLocationName('tabriz')] sẽ cho phép chúng ta truy cập vào [ShowEstatePrivilegeName('trunk_road_to_erzurum_privilege')] [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] [estate_privilege|e].\n\nMỗi [location|e] bổ sung trong số này mà chúng ta trực tiếp sở hữu sẽ củng cố thêm điều này [privilege|e]."
+
+ rise_of_the_ottomans.214.title: "Các xưởng đúc tiền của Vương quốc Hồi giáo cũ"
+ rise_of_the_ottomans.214.desc: "[ShowLocationName('konya')] và [ShowLocationName('sivas')] đều là nơi đặt một [ShowBuildingTypeName('seljuk_mint')] quan trọng. Là biểu tượng tuyệt vời của sự giàu có và quyền lực, các xưởng đúc tiền của chúng rộn ràng với những nhịp đập búa đều đặn, tạo hình quặng quý thành những đồng tiền lưu thông khắp khu vực. Họa tiết sư tử và mặt trời mang tính biểu tượng tô điểm cho những đồng tiền này nói lên sức mạnh, chủ quyền và các thế lực trên trời được cho là dẫn dắt các nhà cai trị và vương quốc của họ. Được đặt ở vị trí chiến lược tại trung tâm của [ShowRegionName('anatolia_region')], những xưởng đúc tiền này không chỉ đơn thuần là nơi buôn bán — chúng là công cụ kiểm soát, tiền tệ của chúng ràng buộc các tỉnh xa xôi vào ý chí của những người cai trị. Sở hữu những xưởng đúc tiền này đồng nghĩa với việc nắm giữ quyền lực kinh tế, tài trợ cho quân đội và thể hiện quyền lực, biến chúng thành nền tảng của bất kỳ tham vọng nào muốn cai trị khu vực."
+ rise_of_the_ottomans.214.a: "Chúng sẽ thuộc về chúng ta."
+ silver_dirhams_explanation_tt: "Cả hai [locations|e] đều là nơi cư trú của một [ShowBuildingTypeName('seljuk_mint')], điều này làm tăng đáng kể giá trị của những vùng đất này."
+ rise_of_the_ottomans.214.historical_info: "Các xưởng đúc tiền ở Sivas và Konya là trung tâm của sự đổi mới kinh tế và nghệ thuật, sản xuất những đồng dirham bạc tuyệt đẹp được trang trí bằng họa tiết sư tử và mặt trời. Mặc dù truyền thống Hồi giáo thường không khuyến khích việc miêu tả sinh vật sống, những đồng tiền này phản ánh sự pha trộn giữa các ảnh hưởng văn hóa và biểu tượng chính trị. Sư tử và mặt trời có thể tượng trưng cho sự kết nối trên bầu trời, chẳng hạn như chòm sao Sư Tử, hoặc tượng trưng cho sự kết hợp của một vị vua quyền lực và người phối ngẫu của ông ta. Ngoài giá trị nghệ thuật, những đồng tiền này còn là công cụ kiểm soát kinh tế, được lưu hành rộng rãi để củng cố quyền lực của Vương quốc Hồi giáo Seljuk. Các xưởng đúc tiền không chỉ thúc đẩy thương mại mà còn thể hiện quyền lực, khiến chúng trở nên thiết yếu đối với sự thịnh vượng và ổn định của khu vực."
+
+ rise_of_the_ottomans.215.title: "Cuộc di cư vĩ đại [ShowCultureGroupNameWithNoTooltip('turkic_group')]"
+ rise_of_the_ottomans.215.desc: "Với phần lớn [ShowRegionName('anatolia_region')] hiện nằm dưới sự cai trị của chúng ta, vùng đất này vẫn mang dấu ấn của quá khứ [GetCountry('BYZ').GetAdjective], với nhiều địa điểm ven biển quan trọng vẫn giữ nguyên văn hóa [ShowCultureName('greek_culture')]. Tuy nhiên, dòng chảy thay đổi không ngừng. Sự suy tàn của Vương quốc Hồi giáo Seljuk và hậu quả của các cuộc xâm lược [ShowCultureGroupName('mongolian_group')] đã đẩy những làn sóng người di cư [ShowCultureGroupName('turkic_group')] về phía tây, tìm kiếm vùng đất và cơ hội mới. Những người định cư này sẽ trông chờ vào [ROOT.GetCountry.GetFlavorRank] vĩ đại của chúng ta để được bảo vệ và lãnh đạo. \n\nNhận thấy cơ hội để định hình lại khu vực, chúng ta nên khuyến khích những cuộc di cư này, tái định cư các vùng ven biển [ShowRegionNameWithNoTooltip('anatolia_region')] và củng cố sự cai trị của chúng ta trên những vùng đất này. Với mỗi khu định cư mới, cấu trúc của khu vực thay đổi, biến nó thành trung tâm của [ROOT.GetCountry.GetFlavorRank] đang phát triển của chúng ta. Sự hiện diện [ShowCultureGroupNameWithNoTooltip('turkic_group')] này củng cố quân đội và chính quyền của chúng ta, đảm bảo rằng nền tảng của nhà nước chúng ta được xây dựng vững chắc trên một dân tộc trung thành cùng chia sẻ nguồn gốc của chúng ta."
+ rise_of_the_ottomans.215.historical_info: "Vào đầu thế kỷ 14, một làn sóng di cư lớn của người Turk vào lãnh thổ Ottoman đã diễn ra, chủ yếu do sự suy tàn của Đế chế Seljuk và sự bành trướng quyền lực của Ottoman. Khi Vương quốc Hồi giáo Seljuk của Rûm suy yếu sau các cuộc xâm lược của Mông Cổ vào cuối thế kỷ 13, nhiều bộ lạc Turk, đặc biệt là người Oghuz, bắt đầu di cư về phía tây vào Anatolia. Các bộ lạc này tìm kiếm vùng đất và cơ hội mới, thường định cư ở những vùng mà sau này trở thành một phần của Đế chế Ottoman."
+ rise_of_the_ottomans.215.a: "Chúng tôi sẽ chào đón họ bằng vòng tay rộng mở!"
+ enable_turkic_migration_tt: "Do tầm ảnh hưởng của chúng tôi trên khắp [ShowRegionNameWithNoTooltip('anatolia_region')] đã tăng lên đáng kể, giờ đây chúng tôi có quyền truy cập vào [ShowGenericActionName('invite_turkic_migration')] [action|e] trong [ShowSituationName('rise_of_the_ottomans')] [situation|e]"
+
+ rise_of_the_ottomans.216.title: "[target_culture.GetNameWithNoTooltip] Người di cư đổ xô đến [target_province_destination.GetNameWithNoTooltip]"
+ rise_of_the_ottomans.216.desc: "Tin đồn lan truyền trong cộng đồng [target_culture.GetName] của [target_province_origin.GetName] rằng một cơ hội mới đang chờ đợi ở [target_province_destination.GetName]. Các lãnh đạo tôn giáo và quan chức địa phương đã bắt đầu khuyến khích các gia đình thực hiện cuộc hành trình, hứa hẹn đất đai màu mỡ, sự thịnh vượng kinh tế và cơ hội củng cố sự hiện diện văn hóa của chúng ta trong tỉnh. Cuộc di cư này, nếu diễn ra, có thể định hình lại nhân khẩu học của cả hai tỉnh, thúc đẩy hơn nữa chương trình nghị sự của chúng ta và củng cố quyền kiểm soát đối với vùng đất của chúng ta."
+ rise_of_the_ottomans.216.a: "Chúng tôi sẽ chào đón họ bằng vòng tay rộng mở!"
+ target_province_destination_already_has_tt: "Vì [target_province_destination.GetName] đã có [ShowModifier('cultural_intermixing_modifier')] [modifier|e], nên tác dụng của nó sẽ tăng gấp đôi trong #Y 2 năm tiếp theo#!"
+
+ rise_of_the_ottomans.217.title: "Một cái mới [ShowSubjectTypeNameWithNoTooltip('uc_bey')]"
+ rise_of_the_ottomans.217.desc: "Để bảo vệ biên giới và che chở [ROOT.GetCountry.GetFlavorRank] khỏi các mối đe dọa từ bên ngoài, [target_character.GetName] đã được bổ nhiệm để giám sát [ShowSubjectTypeName('uc_bey')] của [target_subject.GetName]. Được giao nhiệm vụ bảo vệ biên giới, [target_character.GetShortNameWithNoTooltip] sẽ duy trì một đội quân thường trực, giám sát việc xây dựng và bảo trì các công sự, và đảm bảo an ninh cho vùng đất của chúng ta. Việc bổ nhiệm này đánh dấu một bước quan trọng trong việc tăng cường khả năng phòng thủ và khẳng định quyền lực của chúng ta trong khu vực. Mong [target_character.GetSheHe] phục vụ với sự cảnh giác và danh dự!"
+ rise_of_the_ottomans.217.a: "[target_subject.GetLongNameWithNoTooltip] đang được quản lý tốt."
+ uc_bey_spawns_tt: "[target_country.GetLongName] sẽ bảo vệ biên giới của chúng ta ở [target_province.GetName]"
+ create_uc_bey_tt: "Người được chỉ định [ShowSubjectTypeName('vassal')] sẽ trở thành [ShowSubjectTypeName('uc_bey')]"
+
+ rise_of_the_ottomans.218.title: "Ảnh hưởng thương mại của chúng ta ngày càng tăng ở [ShowRegionNameWithNoTooltip('anatolia_region')]"
+ rise_of_the_ottomans.218.desc: "Những cuộc chinh phục gần đây của chúng ta trên khắp [ShowRegionName('anatolia_region')] đã có ảnh hưởng to lớn trong việc thay đổi cán cân quyền lực trên toàn khu vực. Các chiến dịch gần đây nhất của chúng ta đã chứng kiến một phần của tuyến đường chính nổi tiếng đến [ShowLocationName('erzurum')], bao gồm cả một đầu mối quan trọng, nằm dưới quyền tài phán trực tiếp của chúng ta. Sự phát triển này chắc chắn sẽ củng cố [ROOT.GetCountry.GetFlavorRank] của chúng ta như một ứng cử viên nặng ký trong [ShowSituationName('rise_of_the_ottomans')] đang diễn ra và hy vọng sẽ bảo vệ người dân của chúng ta khỏi sự xâm lược của nước ngoài. \n\nNgoài ra, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng ta dường như đang thúc đẩy việc trao cho họ quyền kiểm soát các đầu mối thương mại quan trọng này trên tuyến đường chính, điều này sẽ cải thiện lợi nhuận của chúng ta nhưng lại làm giảm ảnh hưởng ngày càng tăng của họ. Đây là một vấn đề tế nhị, và [target_character.GetName] có thể không muốn mạo hiểm làm phật lòng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] vì sợ chúng ta sẽ mất ổn định và [target_character.GetHerHis] mất quyền lực."
+ rise_of_the_ottomans.218.b: "Chúng ta không thể mạo hiểm để tầm ảnh hưởng của chúng lan rộng!"
+
+ rise_of_the_ottomans.400.title: "Chiến tranh Balkan"
+ rise_of_the_ottomans.400.desc: "Sự thống trị của chúng ta trên khắp [ShowRegionName('anatolia_region')] đã trở nên không thể tranh cãi. Những kẻ từng cố gắng làm lu mờ quyền lực của chúng ta giờ đây run rẩy sau những bức tường của chúng.\n\nSự trỗi dậy nhanh chóng của chúng ta thường được cho là do ý chí thần thánh, tuy nhiên, sức mạnh quân sự và chiến thuật của chúng ta cũng không thể bị bỏ qua. Các cố vấn của chúng ta ủng hộ ý tưởng mở rộng các chiến dịch của chúng ta vào [ShowRegionName('balkan_region')], tận dụng đà phát triển hiện tại."
+ rise_of_the_ottomans.400.a: "Pháo của chúng ta sẽ che khuất mặt trời!"
+ tur_press_claims_expanded_tt: "Miễn là chúng ta trực tiếp sở hữu tổng cộng 120 #! [locations|e] và có sự hiện diện trong [ShowRegionNameWithNoTooltip('balkan_region')], thì [ShowGenericActionName('press_claims')] [action|e] trong [ShowSituationName('rise_of_the_ottomans')] [situation|e] sẽ #italic cũng #! cho phép chúng ta giành được [casus_bellis|e] trước [provinces|e] trong [ShowRegionNameWithNoTooltip('balkan_region')]"
+
+ rise_of_the_ottomans.500.title: "Sự trì trệ của người Thổ Nhĩ Kỳ"
+ rise_of_the_ottomans.500.desc: "Những mưu đồ chính trị và những trò chơi ngoại giao đã không thể thu hẹp khoảng cách giữa tham vọng bên ngoài và giấc mơ chinh phục của chúng ta. Sau nhiều thập kỷ trì trệ về lãnh thổ, bước tiến hùng mạnh một thời của quân đội [ShowRegionName('anatolia_region')] đã bị chặn đứng. Thông qua sự can thiệp của nước ngoài, sức mạnh của kẻ thù đã dập tắt ngọn lửa rực rỡ một thời, vị thế xứng đáng của chúng ta trong số các cường quốc. \n\n Thực tế tình hình đặt chúng ta vào một vị thế bấp bênh. Nỗ lực thất bại của chúng ta để vươn lên giờ đây mở ra cánh cửa bất ổn dưới con mắt luôn theo dõi của các đối thủ. Chỉ có thời gian mới cho biết liệu chúng ta có thể tồn tại hay trở thành một chú thích trong sách sử."
+ rise_of_the_ottomans.500.a: "Một diễn biến đáng tiếc."
+
+ rise_of_the_ottomans.600.title: "Thời kỳ cổ điển của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
+ rise_of_the_ottomans.600.desc: "Tiếng trống chinh phục vang lên đầy chiến thắng, và những lá cờ của [GetCountry('TUR').GetLongName] giờ đây trải dài khắp các lục địa. Từ đống tro tàn của [GetCountry('BYZ').GetName], xuyên qua các Beylik bị khuất phục của [ShowRegionName('anatolia_region')], và tiến vào các thành trì tan vỡ của [ShowReligionGroupName('christian')], sức mạnh của quân đội chúng ta đã định hình lại thế giới. [target_character.GetName] giờ đây đứng vững như người cai trị không thể tranh cãi của những vùng đất rộng lớn này, người bảo vệ [ShowReligionGroupName('muslim')], và người canh giữ những thành phố thiêng liêng nhất của đức tin chúng ta. \n\n Với gươm đao, chúng ta đã chinh phục. Với luật pháp, chúng ta sẽ cai trị. Khi [ROOT.GetCountry.GetFlavorRank] chuyển mình từ ngọn lửa bành trướng sang thời kỳ hoàng kim của chính quyền; các học giả, kiến trúc sư và chính khách tụ họp trong các đại sảnh của [target_location.GetName], háo hức tạo dựng một di sản trường tồn qua nhiều thế kỷ. Đã đến lúc tinh chỉnh quyền thống trị của chúng ta — không chỉ với tư cách là những kẻ chinh phục, mà còn là những kiến trúc sư của một di sản trường tồn."
+ rise_of_the_ottomans.600.historical_info: "Thời kỳ Cổ điển Ottoman kéo dài khoảng từ năm 1453 đến năm 1600. Đây là thời kỳ đỉnh cao của đế chế về quân sự, chính trị và văn hóa. Dưới thời các vị sultan như Mehmed II, Selim I và Süleyman 'Đại đế', người Ottoman đã bành trướng sang châu Âu, Trung Đông và Bắc Phi, đánh bại người Byzantine, Mamluk và Hungary. Chính quyền tập trung, hệ thống pháp luật Kanunname và những cải tiến quân sự như đội quân Janissary đã củng cố quyền cai trị của họ. Istanbul hưng thịnh như một kinh đô đế quốc, với những nhà thờ Hồi giáo tráng lệ và những tiến bộ văn hóa. Đế chế kiểm soát các tuyến đường thương mại quan trọng, thống trị Địa Trung Hải và tuyên bố chủ quyền Caliphate, khẳng định quyền lực tôn giáo và chính trị đối với thế giới Hồi giáo."
+ rise_of_the_ottomans.600.a: "#italic Chúng ta là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của đất liền và biển cả, là bóng của [ROOT.GetCountry.GetReligion.GetGodName] trên trái đất.#!"
+ we_are_now_empire_tt: "Chúng tôi sẽ áp dụng [country_rank|e] của [ShowCountryRankName('rank_empire')]"

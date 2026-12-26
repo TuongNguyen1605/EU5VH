@@ -1,0 +1,56 @@
+﻿l_english: 
+ nanbokuchou.1.title: "$nanbokuchou$"
+ nanbokuchou.1.desc.common: "Thời điểm bất ổn đang đến gần khi dòng dõi Hoàng gia bị chia rẽ. Cả [target_koumyou.GetName] của dòng [GetCountry('NTC').GetAdjective] ở [GetCountry('NTC').GetCapital.GetName] và [target_go_daigo.GetName] của dòng [GetCountry('STC').GetAdjective] ở [GetCountry('STC').GetCapital.GetName] đều tuyên bố mình là người cai trị hợp pháp của Ngai vàng Hoa cúc."
+ nanbokuchou.1.desc.north: "$nanbokuchou.1.desc.common$\n\nKể từ khi [target_go_daigo.GetNameWithNoTooltip] bỏ trốn khỏi [target_ashikaga.GetName] và ẩn náu [target_go_daigo.GetHerselfHimself] ở [ShowLocationNameWithNoTooltip('yoshino')], [target_go_daigo.GetSheHe] đã trở thành cái gai trong mắt chính quyền [GetUniqueInternationalOrganization('japanese_shogunate').GetName]."
+ nanbokuchou.1.desc.south: "$nanbokuchou.1.desc.common$\n\nHoàng đế, [target_go_daigo.GetNameWithNoTooltip], buộc phải chạy trốn khỏi [target_ashikaga.GetName] và [target_koumyou.GetNameWithNoTooltip] lên ngôi thay thế [target_go_daigo.GetHerHis]."
+ nanbokuchou.1.desc.neutral: "Cả hai Hoàng đế đều có những người ủng hộ riêng, và cuộc xung đột giữa hai bên là không thể tránh khỏi. Một vài thay đổi nhỏ trong lòng trung thành cũng đủ để nghiêng cán cân về phía này hoặc phía kia. Chúng ta đã duy trì lập trường trung lập, không thề trung thành với bất kỳ bên nào, nhưng chúng ta hoàn toàn có thể thay đổi điều đó."
+ nanbokuchou.1.a: "Chúng tôi giữ vững lập trường của mình."
+ nanbokuchou.1.b: "Thực tế, chúng có vẻ hứa hẹn hơn."
+ nanbokuchou.1.c: "Tốt hơn hết là không nên đứng về phe nào."
+ nanbokuchou.1.d: "Chúng tôi sẽ hỗ trợ [GetCountry('NTC').GetLongNameWithNoTooltip] trong [GetCountry('NTC').GetCapital.GetNameWithNoTooltip]."
+ nanbokuchou.1.e: "Chúng tôi sẽ hỗ trợ [GetCountry('STC').GetLongNameWithNoTooltip] trong [GetCountry('STC').GetCapital.GetNameWithNoTooltip]."
+ nanbokucho_neutrality: "Chúng tôi sẽ tuyên bố trung lập, không ủng hộ bất kỳ Tòa án nào."
+
+ nanbokuchou.2.title: "Kết thúc của $nanbokuchou$"
+ nanbokuchou.2.desc: "Thời kỳ hỗn loạn của một triều đình chia rẽ đã kết thúc. Những tranh chấp liên tục do [GetCharacter('jap_go_daigo_tenno').GetName] khởi xướng đã được giải quyết bằng sự thống nhất dưới sự lãnh đạo của [target_emperor.GetLongName]. Đất nước chúng ta sẽ không còn bị chia rẽ do nhiều lòng trung thành mâu thuẫn nữa. Tính hợp pháp của [target_character.GetName] là không thể nghi ngờ và người dân sẽ đoàn kết lại dưới quyền lực của [target_character.GetHerHis] và của [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]. Sẽ không còn đấu tranh nội bộ và chia rẽ nữa, và tất cả các phe phái sẽ thống nhất hướng tới một mục tiêu chung."
+ nanbokuchou.2.a: "Cuối cùng thì hòa bình và ổn định cũng đã được thiết lập."
+
+ nanbokuchou.3.title: "Cơ hội"
+ nanbokuchou.3.desc: "Cuộc xung đột hiện tại giữa [target_supported_court.GetLongName] và [target_enemy_court.GetLongName] đã làm rung chuyển [GetUniqueInternationalOrganization('japanese_shogunate').GetName] một thời gian. [target_shogun.GetGovernment.GetRulerOrRegent.GetName] và [GetCountry('NTC').GetGovernment.GetRulerOrRegent.GetName] tiếp tục phản đối yêu sách lên ngôi của [GetCountry('STC').GetGovernment.GetRulerOrHeirIfRegent.GetName]. Cho đến nay, chúng ta cũng đã trung thành ủng hộ [target_supported_court.GetLongNameWithNoTooltip], nhưng những cơn gió thay đổi đang đến gần.\n\n Mệt mỏi vì quá nhiều đấu tranh, cả hai bên dường như coi sự ủng hộ của mình là điều hiển nhiên, và điều đó không làm hài lòng nhiều người trong [ROOT.GetCountry.GetFlavorRank] của chúng ta. Các sứ giả từ [target_enemy_court.GetLongNameWithNoTooltip] đã tiếp cận chúng ta và họ hứa hẹn những phần thưởng tốt hơn nếu chúng ta thể hiện lòng trung thành với [target_enemy_emperor.GetNameWithNoTooltip]."
+ nanbokuchou.3.a: "Chúng tôi sẽ không bao giờ thất hứa."
+ nanbokuchou.3.b: "Chúng ta phải nắm bắt cơ hội này."
+ refused_changing_court_support: "Từ chối ủng hộ phe chúng tôi"
+ betrayed_court_support: "Họ đã phản bội lòng trung thành của mình đối với chúng ta."
+
+ nanbokuchou.4.title: "Sự phản bội"
+ nanbokuchou.4.desc: "Bọn chuột bẩn thỉu của [target_betrayer.GetLongName] chỉ là những con vật vô danh dự. Chứng kiến cuộc chiến không ngừng nghỉ của chúng ta với [target_enemy_court.GetLongName], chúng đã từ bỏ lòng trung thành với chúng ta và chạy về phe chúng, bị quyến rũ bởi những lời hứa hão huyền của triều đình [target_enemy_emperor.GetName]. Chắc chắn chúng thấy vị thế của chúng ta yếu và nghĩ rằng chúng có thể lợi dụng tình hình, nhưng chúng ta sẽ chứng minh điều ngược lại. Giờ đây, chúng ta sẽ gặp nhau trên chiến trường."
+ nanbokuchou.4.a: "Đồ phản bội!"
+
+ nanbokuchou.5.title: "Cái giá của chiến tranh"
+ nanbokuchou.5.desc: "Cuộc tranh chấp dai dẳng giữa [GetCountry('NTC').GetLongName] và [GetCountry('STC').GetLongName] đã nhấn chìm tất cả các gia tộc trong một thời gian dài. Máu đã đổ và những chiến binh tài giỏi đã mất đi, thế nhưng cuộc chiến vẫn tiếp diễn. Sự chia rẽ trong Dòng dõi Hoàng gia này là một vết sẹo trên quốc gia chúng ta, sẽ cần thời gian để lành lại, nếu như nó có thể lành được. Hiện tại, cuộc xung đột vẫn tiếp diễn, nhưng có lẽ sẽ có lợi hơn nếu chúng ta tìm ra một cách giải quyết khác."
+ nanbokuchou.5.a: "Thật vô lý, chúng ta tiếp tục chiến đấu!"
+ nanbokuchou.5.b: "Thận trọng là chiến lược tốt hơn."
+
+ nanbokuchou.6.title: "Thời kỳ xung đột"
+ nanbokuchou.6.desc: "Cả nước đang chìm trong xung đột do dòng dõi [GetCountry('NTC').GetName] và [GetCountry('STC').GetName] tranh giành Ngai vàng Đế quốc. Trong thời điểm hỗn loạn này, việc các gia tộc lợi dụng cơ hội để mở rộng lợi ích riêng của mình không phải là điều hiếm gặp. Một trong những kẻ thù của chúng ta, [target_enemy.GetLongName], chắc chắn sẽ là một cách để chúng ta mở rộng lợi ích của mình."
+ nanbokuchou.6.a: "Gia tộc của họ nên thuộc về chúng ta."
+
+ nanbokuchou.7.title: "Đã đến lúc tấn công"
+ nanbokuchou.7.desc: "[target_enemy.GetLongName] đã chống đối chúng ta quá lâu rồi, nhưng những cuộc đấu tranh không ngừng của $nanbokuchou$ mang đến cho chúng ta cơ hội tốt nhất để trả đũa. Đã đến lúc chúng ta hướng sự chú ý về phía họ và cho họ thấy hậu quả của việc thách thức gia tộc chúng ta, lợi dụng họ cho sự bành trướng của riêng chúng ta."
+ nanbokuchou.7.a: "Lãnh thổ của họ sẽ thuộc về chúng ta."
+ nanbokuchou.7.b: "Hiện tại chưa phải là thời điểm thích hợp."
+
+ nanbokuchou.8.title: "Một dòng dõi hoàng gia mới"
+ nanbokuchou.8.common: "Cuộc đấu tranh giữa các dòng [GetCountry('NTC').GetName] và [GetCountry('STC').GetName] đã bước sang một trang mới, khi một dòng mới xuất hiện."
+ nanbokuchou.8.imperial.desc: "$nanbokuchou.8.common$ Là [target_new_emperor_ruler.GetName] một phần của [target_new_emperor_ruler.GetDynasty.GetName], chúng tôi cũng là những người tranh giành Ngai vàng Hoa Cúc. Nếu chúng tôi nhận được đủ sự ủng hộ, chúng tôi có thể thúc đẩy yêu sách của mình đối với nó."
+ nanbokuchou.8.desc: "$nanbokuchou.8.common$ Một ứng cử viên mới rõ ràng cho Ngai vàng Hoa cúc, [target_new_emperor_ruler.GetName] của [target_new_emperor.GetLongName], có thể dễ dàng giành được ngai vàng nếu [target_new_emperor_ruler.GetSheHe] nhận được đủ sự ủng hộ."
+ nanbokuchou.8.a: "Chúng ta sẽ cùng nhau ủng hộ đường lối mới này."
+ nanbokuchou.8.b: "Chúng tôi thậm chí không nhận ra một đường kẻ nào khác."
+ nanbokuchou.8.tt: "Chúng tôi sẽ ủng hộ dòng dõi mới của Hoàng gia."
+
+ nanbokuchou.9.title: "$nanbokuchou$ Vô tận"
+ nanbokuchou.9.desc: "Cuộc đấu tranh giữa hai triều đình thuộc dòng dõi Hoàng gia đã kéo dài nhiều năm. Nó đang đe dọa chia cắt toàn bộ quốc gia thành hai phe, mà không có một giải pháp rõ ràng nào trong tầm mắt. Có nhiều người trong [ROOT.GetCountry.GetLongName] ủng hộ việc từ bỏ quyền lợi của chúng ta để ủng hộ [target_emperor.GetLongName], lập luận rằng sự hy sinh đó là xứng đáng để giữ gìn sự thống nhất của ngai vàng. Mặt khác, quyền cai trị thiêng liêng của chúng ta không phải là điều chúng ta có thể dễ dàng từ bỏ. Tuy nhiên, có những dấu hiệu đáng lo ngại cho tương lai của quốc gia, và chúng ta có thể thấy mình gặp rắc rối lớn hơn nếu dòng dõi bị chia rẽ."
+ nanbokuchou.9.a: "Chúng ta phải hy sinh tối cao vì sự đoàn kết."
+ nanbokuchou.9.b: "Trước hết, đường lối của chúng ta phải được chấp nhận là đường lối đúng đắn."
+ destroy_all_clan_buildings_tt: "Tất cả các công trình của gia tộc chúng ta sẽ bị phá hủy và chúng ta sẽ không còn tồn tại nữa."
+ 

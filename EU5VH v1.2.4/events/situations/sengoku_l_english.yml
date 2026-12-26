@@ -1,0 +1,107 @@
+﻿l_english: 
+ sengoku.1.title: "Chiến tranh Ōnin"
+ sengoku.1.desc.shogun: "Căng thẳng giữa các gia tộc khác nhau và chúng ta đã leo thang ngoài tầm kiểm soát, và giờ đây chiến tranh đã nổ ra. Hậu quả của điều này được cảm nhận khắp các hòn đảo Nhật Bản, khi các đồng minh của chúng ta $daimyo$ bắt đầu đứng về các phe phái và các liên minh được hình thành.\n\nTuy nhiên, bất kể ai thắng trong cuộc nội chiến hiện tại này, rõ ràng là [ROOT.GetCountry.GetLongName] hiện tại quá yếu để ngăn chặn nó. Chúng ta không phải là những người duy nhất nhận thấy điều này, và rất có thể cuộc chiến tranh lớn thời kỳ Ōnin này sẽ dẫn đến một thời kỳ xung đột và chiến tranh kéo dài giữa các tiểu quốc Nhật Bản khác nhau."
+ sengoku.1.desc: "[GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle] đã chứng tỏ không thể quản lý các gia tộc. Sự nới lỏng dần dần và việc ủy quyền cho các nhà cai trị địa phương đã trở thành nguyên nhân dẫn đến sự sụp đổ của chế độ Shogun, và nhiều xung đột đã âm ỉ trong nhiều thế kỷ nay đã bộc lộ ra ngoài. Hầu như độc lập khỏi bất kỳ chính quyền trung ương nào, nhiều $daimyo$ nắm quyền tối cao trong lãnh địa của riêng họ. Chúng ta không thể tụt hậu, nếu không sẽ có nguy cơ bị thiêu rụi bởi ngọn lửa chiến tranh sắp nhấn chìm toàn bộ đất nước."
+ sengoku.1.a: "Thời đại Sengoku Jidai sẽ chứng kiến chúng ta chiến thắng!"
+ sengoku.1.b: "Chúng ta sẽ chờ đợi thời cơ."
+ turn_japanese_clan_into_normal_tag.tt: "Chúng ta sẽ giành được quyền tự trị về mặt lãnh thổ $daimyo$ ở những [locations|e] nơi chúng ta chiếm đa số [foreign_buildings|e], và sẽ từ bỏ phần còn lại."
+
+ sengoku.2.title: "Sự kết thúc của thời kỳ Sengoku Jidai"
+ sengoku.2.desc.common: "Các cuộc xung đột của thời kỳ Sengoku Jidai đã là chuyện quá khứ. Sau nhiều năm chiến tranh liên miên, các đảo của [ShowRegionName('japan_region')] một lần nữa được thống nhất dưới"
+ sengoku.2.desc.absolute: "$sengoku.2.desc.common$ Ngọn cờ của chúng ta. Không một gia tộc nào có thể nghi ngờ sự lãnh đạo của chúng ta nữa, và chúng ta sẽ dẫn dắt đất nước bước vào một kỷ nguyên hòa bình và thịnh vượng chưa từng có. Tất cả [ShowRegionNameWithNoTooltip('japan_region')] đều cúi đầu trước chúng ta!"
+ sengoku.2.desc: "$sengoku.2.desc.common$ quyền lực của chính quyền trung ương [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]. Những cuộc đấu tranh nhỏ nhặt của các phe phái khác nhau sẽ không bao giờ làm suy yếu quyền cai trị của chính quyền trung ương nữa."
+ sengoku.2.a: "Chúng ta đã chiến thắng!"
+ sengoku.2.b: "Ngay cả Hoàng tộc cũng không thể thách thức quyền lực của chúng ta."
+
+ sengoku.3.title: "Mở rộng của [ROOT.GetCountry.GetFlavorRank]"
+ sengoku.3.desc: "Đất nước đang trong thời kỳ hỗn loạn. Nhiều gia tộc đã bắt đầu thiết lập quyền cai trị độc lập khỏi chính quyền của [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]. Rõ ràng là triều đình tại [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderCountry.GetCapital] không đủ quyền lực để buộc các gia tộc phải khuất phục. Chúng ta có thể tận dụng tình hình này và mở rộng quyền tự trị [ROOT.GetCountry.GetFlavorRank] của mình, thực chất trở thành chủ nhân của chính mình, nhưng chúng ta có nguy cơ chuốc lấy sự giận dữ của [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]."
+ sengoku.3.a: "Chúng ta sẽ tự vạch ra con đường riêng của mình."
+ sengoku.3.b: "Chúng ta không thể mạo hiểm chọc giận [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]."
+
+ sengoku.4.title: "Một khoảnh khắc yếu đuối"
+ sengoku.4.desc: "Đây là thời kỳ xung đột liên miên. [target_enemy.GetLongName] gần đây đã cố gắng mở rộng ảnh hưởng của mình bằng cách gây thiệt hại cho các gia tộc khác, nhưng họ cũng đã bộc lộ những điểm yếu của riêng mình. Chúng ta có thể tận dụng những điểm yếu đó và khai thác chúng để phục vụ lợi ích của mình trong khi mở rộng lãnh thổ. Trong thời điểm cả nước đang chiến tranh như thế này, ai sẽ phàn nàn nếu chúng ta lại gây ra một cuộc chiến khác?"
+ sengoku.4.a: "Chúng yếu đuối, và chúng nhất định sẽ thất bại."
+
+ sengoku.5.title: "Khoảnh khắc của sự thật"
+ sengoku.5.desc: "[target_enemy.GetLongName] đã chứng tỏ là một mối phiền toái hết lần này đến lần khác. Chúng ta nên xử lý chúng ngay bây giờ và mở rộng lãnh thổ của mình trên phần đất của chúng. Trong tình trạng chiến tranh liên miên của $sengoku$, việc kẻ yếu chết và kẻ mạnh được nuôi sống là điều tất yếu. Chỉ bằng cách chiến thắng tất cả, chúng ta mới có thể đảm bảo sự sống còn của mình, vì vậy chúng ta sẽ luôn tìm cách chèn ép kẻ yếu."
+ sengoku.5.a: "Chúng sẽ gục ngã trước chúng ta."
+ sengoku.5.b: "Chúng ta sẽ chẳng được lợi gì khi chống lại họ."
+
+ sengoku.6.title: "[actor.GetLongNameWithNoTooltip] Yêu cầu hòa bình"
+ sengoku.6.desc: "Cuộc xung đột của chúng tôi ở [target_war.GetName] đã thu hút sự chú ý của [actor.GetGovernment.GetRulerTitle] ở [actor.GetCapital.GetName]. Chúng tôi đã nhận được một bức thư chính thức [actor.GetGovernment.GetAdjective] thúc giục chúng tôi ngừng mọi cuộc chiến, lập luận rằng cần duy trì hòa bình và ổn định trong nước. Mặc dù quyền lực của [actor.GetGovernment.GetRulerTitle] là không thể nghi ngờ, chúng tôi vẫn hy vọng sẽ thu được lợi ích từ cuộc xung đột này."
+ sengoku.6.a: "Chúng tôi không còn cách nào khác ngoài việc đáp ứng yêu cầu."
+ sengoku.6.b: "Hãy nói với họ rằng chúng ta cần thời gian để xem xét đơn kiến nghị."
+
+ sengoku.7.title: "[target_country.GetLongNameWithNoTooltip] Đã chấp nhận đơn kiến nghị của chúng tôi"
+ sengoku.7.desc: "[target_country.GetLongName] đã chứng tỏ mình là những người bảo vệ [ROOT.GetCountry.GetGovernment.GetRulerTitle] thực sự bằng cách chấp nhận bức thư [ROOT.GetCountry.GetGovernment.GetAdjective] của chúng tôi và lắng nghe lời thỉnh cầu của chúng tôi về việc chấm dứt cuộc đổ máu vô nghĩa của họ."
+ sengoku.7.a: "Đúng như vậy."
+
+ sengoku.8.title: "[target_country.GetLongNameWithNoTooltip] Đã từ chối đơn kiến nghị của chúng tôi"
+ sengoku.8.desc: "[target_country.GetLongName] đã chứng tỏ mình là những kẻ phản bội chính quyền của [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Họ tuyên bố đang xem xét cẩn thận đơn kiến nghị [ROOT.GetCountry.GetGovernment.GetAdjective] của chúng tôi về việc chấm dứt xung đột của họ, nhưng rõ ràng đó chỉ là một mánh khóe để phớt lờ nó một cách trắng trợn."
+ sengoku.8.a: "Chúng ta đang bị bao vây bởi những kẻ phản bội."
+
+ sengoku.9.title: "Đơn kiến nghị cho [target_location.GetNameWithNoTooltip]"
+ sengoku.9.desc: "[actor.GetLongNameWithNoTooltip] đã đến với chúng tôi với một yêu cầu vô cùng táo bạo. Dựa trên quyền lực của họ với tư cách là những người cai trị [GetUniqueInternationalOrganization('japanese_shogunate').GetName], chúng tôi được yêu cầu trả lại quyền sở hữu đất đai [target_location.GetName] cho [actor.GetNameWithNoTooltip]. Rõ ràng đây là sự vượt quá thẩm quyền của [actor.GetGovernment.GetAdjective], và chúng ta nên cân nhắc kỹ cách trả lời."
+ sengoku.9.a: "Chúng ta phải tuân theo [actor.GetFlavorRank]."
+ sengoku.9.b: "Những vùng đất này thuộc về chúng ta một cách chính đáng!"
+
+ sengoku.10.title: "$sengoku.7.title$"
+ sengoku.10.desc: "[target_country.GetName] đã chứng tỏ có lý lẽ đúng đắn và đã chấp nhận yêu cầu của chúng tôi về việc trả lại một phần đất đai của họ cho chính quyền của chúng tôi, và họ cúi đầu trước sự lãnh đạo của chúng tôi."
+ sengoku.10.a: "Điều đó là hoàn toàn đúng đắn."
+
+ sengoku.11.title: "$sengoku.8.title$"
+ sengoku.11.desc: "Những kẻ trơ tráo [target_country.GetName] đã phản đối đơn xin đất của chúng tôi, cho rằng chúng có quyền hợp pháp đối với mảnh đất đó và từ chối giao lại. Sự thiếu tôn trọng rõ ràng đối với thẩm quyền của chúng tôi [ROOT.GetCountry.GetGovernment.GetAdjective] không thể bị bỏ qua."
+ sengoku.11.a: "Chúng ta sẽ phải dùng vũ lực để đưa họ vào vị trí."
+
+ sengoku.12.title: "[actor.GetLongNameWithNoTooltip] Yêu cầu khuất phục"
+ sengoku.12.desc: "Chính quyền của [actor.GetLongNameWithNoTooltip] đã đến gặp chúng tôi với một yêu cầu cực kỳ khắt khe. Chúng tôi phải từ bỏ quyền tự trị và tất cả đất đai của chúng tôi sẽ trở lại thuộc sở hữu trực tiếp của [actor.GetFlavorRank], với chúng tôi chỉ là những quan chức được họ bổ nhiệm dưới sự lãnh đạo của họ. Điều này sẽ hạn chế tất cả những thành tựu cá nhân của chúng tôi [ROOT.GetCountry.GetFlavorRank], nhưng chắc chắn sẽ góp phần vào sự ổn định của vùng đất."
+ sengoku.12.a: "$sengoku.9.a$"
+ sengoku.12.b: "$sengoku.9.b$"
+
+ sengoku.13.title: "Đề nghị trao đổi con tin"
+ sengoku.13.desc: "Sứ giả từ [actor.GetLongNameWithNoTooltip] đã tiếp cận chúng ta, đề nghị [target_character.GetName] làm con tin. Việc [target_character.GetHerHim] nằm trong sự chăm sóc của chúng ta sẽ giúp củng cố mối quan hệ và lòng tin giữa hai gia tộc chừng nào [target_character.GetSheHe] còn sống giữa chúng ta, nhưng cuối cùng điều đó cũng có thể trở thành con dao hai lưỡi."
+ sengoku.13.a: "[target_character.GetNameWithNoTooltip] sẽ được chúng tôi chăm sóc."
+ sengoku.13.b: "Rất tiếc, chúng tôi không thể tổ chức [target_character.GetHerHim]."
+
+ sengoku.14.title: "[target_country.GetNameWithNoTooltip] Chấp nhận [target_character.GetNameWithNoTooltip]"
+ sengoku.14.desc: "[target_country.GetLongName] đồng ý thúc đẩy mối quan hệ gắn bó hơn giữa các bộ tộc của chúng ta, và đã chấp nhận đón tiếp [target_character.GetName] ở lại với họ. Chừng nào [target_character.GetSheHe] còn được họ chăm sóc, cả hai bộ tộc sẽ duy trì mối quan hệ tin tưởng và hữu nghị thân thiết."
+ sengoku.14.a: "Một dịp vui vẻ."
+
+ sengoku.15.title: "[target_country.GetNameWithNoTooltip] Từ chối [target_character.GetNameWithNoTooltip]"
+ sengoku.15.desc: "Các phái viên [target_country.GetAdjective] trở về với chúng tôi với tin buồn, vì họ đã từ chối lời đề nghị đón tiếp [target_character.GetName] tại chỗ của họ. Họ viện lý do rằng hiện tại họ không có khả năng cung cấp chỗ ở cho [target_character.GetHerHim], điều này rõ ràng có nghĩa là họ không muốn thiết lập mối quan hệ thân thiết với chúng tôi."
+ sengoku.15.a: "Đó là thiệt thòi của họ."
+
+ sengoku.16.title: "Đơn thỉnh cầu con tin"
+ sengoku.16.desc: "Các sứ giả từ [actor.GetLongNameWithNoTooltip] đã tiếp cận chúng tôi, hỏi liệu họ có thể vinh dự tiếp đón [target_character.GetName] tại chỗ của họ hay không. Họ nói rằng họ muốn mời [target_character.GetHerHim] chúng tôi dùng bữa và chiêu đãi như một biểu hiện của sự tôn trọng và đánh giá cao [ROOT.GetCountry.GetFlavorRank] của chúng tôi. Tất nhiên, họ đảm bảo [target_character.GetHerHis] sự an toàn cho chúng tôi và khẳng định điều này sẽ giúp thiết lập mối quan hệ gần gũi hơn và xây dựng lòng tin giữa hai bộ tộc chúng ta."
+ sengoku.16.a: "Gửi [target_character.GetNameWithNoTooltip] cho họ."
+ sengoku.16.b: "Sao họ dám đòi hỏi điều đó từ chúng ta?"
+
+ sengoku.17.title: "[target_country.GetNameWithNoTooltip] Chấp nhận đơn kiến nghị của chúng tôi"
+ sengoku.17.desc: "[target_country.GetLongNameWithNoTooltip] đã chấp nhận thiết lập mối quan hệ gần gũi hơn giữa các gia tộc chúng ta, và do đó đã đồng ý gửi [target_character.GetName] đến để chúng ta chăm sóc. Điều này sẽ tăng cường lòng tin giữa các gia tộc và sẽ gắn kết chúng ta lại với nhau, miễn là [target_character.GetSheHe] được an toàn khi ở giữa chúng ta."
+ sengoku.17.a: "$sengoku.14.a$"
+
+ sengoku.18.title: "[target_country.GetNameWithNoTooltip] Từ chối đơn kiến nghị của chúng tôi"
+ sengoku.18.desc: "[target_country.GetLongName] đã nhận được đơn thỉnh cầu của chúng tôi về việc đón tiếp [target_character.GetName] tại [ROOT.GetCountry.GetFlavorRank] của chúng tôi và coi đó là một mưu mẹo của chúng tôi nhằm giành lợi thế trước họ. Than ôi, những nỗ lực chân thành của chúng tôi nhằm thúc đẩy mối quan hệ gần gũi hơn và lòng tin giữa các bộ tộc dường như đã gây hại nhiều hơn là có lợi."
+ sengoku.18.a: "$sengoku.15.a$"
+
+ sengoku.19.title: "[actor.GetGovernment.GetAdjective] [actor.GetGovernment.GetCourtTitle] Triệu tập"
+ sengoku.19.desc: "Rõ ràng là quyền lực của [actor.GetLongName] đối với vùng đất đang lung lay, khi ngày càng nhiều gia tộc hành động độc lập khỏi quyền lực của họ. Trong nỗ lực kiềm chế các gia tộc, [actor.GetFlavorRank] không còn lựa chọn nào khác ngoài việc triệu tập các thủ lĩnh gia tộc đến kinh đô để yêu cầu họ đưa ra lời giải thích cụ thể về hành động của mình. Lệnh triệu tập này hiện đã đến với [target_ruler.GetName], yêu cầu [target_ruler.GetHerHim] phải trình diện trước [actor.GetGovernment.GetAdjective] [actor.GetGovernment.GetCourtTitle]. Chúng ta có bổn phận phải tuân theo, nhưng điều đó chắc chắn sẽ làm tổn hại đến quyền lực của chính chúng ta."
+ sengoku.19.a: "Chúng ta không còn lựa chọn nào khác ngoài việc tuân lệnh."
+ sengoku.19.b: "Vâng... cuối cùng chúng ta sẽ đi..."
+
+ sengoku.20.title: "[target_country.GetNameWithNoTooltip] Chấp nhận giấy triệu tập"
+ sengoku.20.desc: "[target_ruler.GetName] của [target_country.GetLongName] đã đáp lại lời triệu tập của chúng tôi và đã đến trước mặt chúng tôi để giải thích hành động của [target_ruler.GetHerHis] [target_country.GetFlavorRank]. Điều này làm rõ rằng quyền lực của chúng tôi vẫn mở rộng đến các gia tộc, bất chấp việc họ cố gắng hành động độc lập."
+ sengoku.20.a: "Dù vậy, chúng ta vẫn là người cai trị của họ."
+
+ sengoku.21.title: "[target_country.GetNameWithNoTooltip] Từ chối giấy triệu tập"
+ sengoku.21.desc: "[target_ruler.GetName] của [target_country.GetLongName] đã chứng tỏ [target_ruler.GetHerHis] sự ngu ngốc và thái độ phản bội bằng cách từ chối tuân thủ lệnh triệu tập của chúng tôi để [target_ruler.GetHerHim] có mặt trước [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Mặc dù [target_ruler.GetSheHe] đảm bảo với chúng tôi rằng [target_ruler.GetSheHe] chắc chắn đang chuẩn bị cho chuyến đi nhưng việc chuẩn bị sẽ mất một chút thời gian, [target_ruler.GetHerHis] sự chậm trễ rõ ràng cho thấy [target_ruler.GetHerHis] sự không sẵn lòng và nổi loạn. Sự coi thường trắng trợn đối với quyền lực của chúng tôi như vậy không được phép."
+ sengoku.21.a: "Chúng ta sẽ phải đặt [target_country.GetNameWithNoTooltip] vào đúng vị trí của chúng."
+
+ sengoku.22.title: "Những kẻ nổi loạn [actor.GetLongNameWithNoTooltip] chống lại [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle]"
+ sengoku.22.desc: "Vai trò của [GetUniqueInternationalOrganization('japanese_shogunate').GetLeaderTitle] là cai trị vùng đất nhân danh [ShowSpecialStatusName('japanese_emperor')], giải phóng Ngai vàng Hoa Cúc khỏi những rắc rối của việc cai trị trực tiếp. Tuy nhiên, [actor.GetLongName] đã lợi dụng thời kỳ hỗn loạn này và tập hợp đủ sự ủng hộ để lên án quyền lực của chúng ta và cố gắng khôi phục quyền lực trực tiếp dưới dòng dõi Hoàng gia. Chúng ta đã bị gán mác là kẻ phản bội và nổi loạn chống lại người cai trị thực sự của [ShowRegionName('japan_region')]."
+ sengoku.22.a: "Phải chăng chúng ta mới là kẻ xấu xa?"
+ sengoku.22.tt: "Họ sẽ tuyên bố độc lập vùng đất của họ khỏi quyền lực của chúng ta ở những vùng [locations|e] mà họ nắm giữ đa số [foreign_buildings|e], và sẽ bỏ rơi phần còn lại."
+
+ sengoku.23.title: "$sengoku.22.title$"
+ sengoku.23.desc: "Đây thực sự là thời kỳ hỗn loạn. Mặc dù chúng ta được cho là ngọn hải đăng của trật tự cho tất cả [ShowRegionName('japan_region')], ngày càng nhiều bộ tộc nghi ngờ quyền lực của chúng ta. Sự xúc phạm mới nhất là của [actor.GetName], những kẻ đã công khai thách thức sự cai trị của chúng ta và tuyên bố vùng đất của chúng độc lập khỏi chúng ta. Điều này không thể dung thứ, vì chúng ta phải trừng trị bất kỳ bộ tộc nào nghĩ rằng họ không thuộc về chúng ta, nếu không chúng ta sẽ thấy bản thân và đất nước mình rơi vào tình trạng hỗn loạn hơn nữa."
+ sengoku.23.a: "Cái đinh nhô ra phải được đóng xuống."

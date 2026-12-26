@@ -1,0 +1,66 @@
+﻿l_english: 
+ flavor_byz_ven.1.title: "Trong tình thế nguy hiểm"
+ flavor_byz_ven.1.entry: "$flavor_byz_ven.1.title$"
+ flavor_byz_ven.1.desc: "Khi [ShowDisasterName('byzantine_succession_crisis')] tiếp diễn, ngân khố của chúng ta đang cạn kiệt, khiến vị thế của chúng ta ngày càng trở nên không thể duy trì được khi các cuộc xung đột tiếp tục. Nếu tình trạng hỗn loạn nội bộ của chúng ta kéo dài, sự tồn tại của [origin_country.GetLongName] sẽ gặp nguy hiểm.\n\nTrong hoàn cảnh khó khăn như vậy, một ý tưởng từng bị coi là không thể tin được đang được đưa ra - cầm cố [target_woa.GetName] làm tài sản thế chấp để vay tiền từ một trong những nước cộng hòa thương mại."
+ flavor_byz_ven.1.a: "Thời điểm khó khăn đòi hỏi những biện pháp quyết liệt tương xứng."
+ flavor_byz_ven.1.b: "Điều đó thật vô lý."
+
+ BYZ_crown_jewels_tt: "Nếu [THIS.GetCountry.GetName] chấp nhận, họ sẽ [loan|e] chúng ta [SCOPE.GetLocalVariable('loan_size').GetValue|+=] [gold_i|e] và chúng ta sẽ phải chịu đựng [ShowModifier('BYZ_lacking_jewels')] cho đến khi [work_of_art|e] của [target_woa.GetName] được trả lại"
+
+ flavor_byz_ven.2.title: "Cầm cố [origin_country.GetAdjectiveWithNoTooltip] Vương miện trang sức"
+ flavor_byz_ven.2.entry: "Cầm cố $BYZ_ADJ$ Vương miện trang sức"
+ flavor_byz_ven.2.desc: "[origin_country.GetLongName] đang trong tình thế vô cùng khó khăn. Bị ảnh hưởng bởi [ShowDisasterName('byzantine_succession_crisis')], họ đang tích cực tiêu hết ngân quỹ dự trữ và rất cần thêm tiền. Tình hình của họ dường như tồi tệ đến mức họ đã đưa ra cho chúng ta một lời đề nghị vô cùng bất ngờ: yêu cầu vay tiền, thế chấp [target_woa.GetName]. Điều này có thể được một số người coi là dấu hiệu của sự tin tưởng... hoặc là hành động tuyệt vọng đối với những người khác."
+ flavor_byz_ven.2.a: "Đây sẽ là một sự bổ sung tuyệt vời cho bộ sưu tập của chúng ta."
+ flavor_byz_ven.2.b: "Hãy để kẻ ác [origin_country.GetFlavorRank] sụp đổ."
+ flavor_byz_ven.2.b.entry: "Hãy để vương quốc tà ác sụp đổ."
+
+ pawning_of_crown_jewels: "Cầm cố bảo vật vương miện"
+ LOAN_SHORT_NAME_pawning_of_crown_jewels_L: "$pawning_of_crown_jewels$"
+ LOAN_SHORT_NAME_pawning_of_crown_jewels_B: "$pawning_of_crown_jewels$"
+ LOAN_TOOLTIP_pawning_of_crown_jewels: "Hai bên đã đạt được thỏa thuận chung, theo đó bên cho vay cấp khoản vay cho người đi vay dựa trên quyền sở hữu $byzantine_crown_jewels$. Khi khoản vay được trả hết, đồ trang sức đã cầm cố cũng sẽ được trả lại — ít nhất là về mặt lý thuyết."
+ LOAN_TITLE_pawning_of_crown_jewels: "$pawning_of_crown_jewels$"
+ LOAN_NAME_pawning_of_crown_jewels_L: "$pawning_of_crown_jewels$"
+ LOAN_NAME_pawning_of_crown_jewels_B: "$pawning_of_crown_jewels$"
+
+ flavor_byz_ven.3.title: "Khoản vay đã được trả"
+ flavor_byz_ven.3.entry: "$flavor_byz_ven.3.title$"
+ flavor_byz_ven.3.desc: "[origin_country.GetLongName] vừa trả lại khoản vay mà chúng tôi đã cấp cho họ, và giờ họ đang yêu cầu [target_woa.GetName] được trả lại cho họ. Theo thỏa thuận của chúng tôi, chúng tôi phải đáp ứng — nhưng làm như vậy sẽ khiến chúng tôi mất đi lợi thế mà chúng tôi đang có đối với họ.\n\nChắc chắn, nếu chúng tôi không trả lại đồ trang sức, sẽ chẳng có chuyện gì đáng kể xảy ra..."
+ flavor_byz_ven.3.a: "Chúng ta không thể mạo hiểm để danh tiếng của mình bị ảnh hưởng như vậy."
+ flavor_byz_ven.3.b: "Suy cho cùng, tại sao không? Tại sao chúng ta không nên giữ nó lại?"
+
+ flavor_byz_ven.4.title: "Vương miện hoàng gia đã được trả lại."
+ flavor_byz_ven.4.desc: "Theo thỏa thuận của chúng tôi, chúng tôi đã trả hết khoản vay cho [target_country.GetLongName] và [target_woa.GetName] sau đó đã được trả lại, khôi phục quyền sở hữu cho [origin_country.GetAdjective] tại [target_location.GetName].\n\n Thật là một niềm vui khi được làm ăn với người [ShowGovernmentReformName('merchant_republic')] điềm tĩnh nhất."
+ flavor_byz_ven.4.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_byz_ven.4.a.entry: "$common_string_brilliant$"
+
+ flavor_byz_ven.5.title: "Thỏa thuận bị phá vỡ"
+ flavor_byz_ven.5.desc: "Mặc dù đã trả hết khoản vay theo thỏa thuận, phía [target_country.GetAdjective] vẫn phớt lờ yêu cầu trả lại [target_woa.GetName] của chúng tôi. Chúng tôi chỉ có thể hiểu điều này theo một cách duy nhất — một vụ trộm lớn! \n\nHọ sẽ phải đối mặt với cơn thịnh nộ của [origin_country.GetLongName]..."
+ flavor_byz_ven.5.a: "Chúng ta không nên giao dịch với quỷ dữ."
+
+ flavor_byz_ven.6.title: "$flavor_byz_ven.4.title$"
+ flavor_byz_ven.6.desc: "[target_army.GetName] cuối cùng đã trả lại [target_woa.GetName] cho chúng ta. Tài sản của chúng ta đã được đưa trở lại [target.GetName], nơi nó được [ROOT.GetCountry.GetGovernment.GetCourtTitle] đón nhận nồng nhiệt. Kẻ thù của chúng ta không còn có thể sử dụng những viên ngọc quý này để gây áp lực lên chúng ta nữa!"
+ flavor_byz_ven.6.desc_recovered: "[target_woa.GetName] một lần nữa thuộc quyền sở hữu của chúng ta, được thu hồi cùng với [target.GetName]. Tài sản của chúng ta đã được đưa trở lại nơi nó thuộc về, được [ROOT.GetCountry.GetGovernment.GetCourtTitle] đón nhận nồng nhiệt. Kẻ thù của chúng ta không còn có thể sử dụng những viên ngọc quý này để gây áp lực lên chúng ta nữa!"
+ flavor_byz_ven.6.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_byz_ven.6.a.entry: "$common_string_brilliant$"
+
+ flavor_byz_ven.7.title: "[target_woa.GetNameWithNoTooltip]"
+ flavor_byz_ven.7.desc: "Việc chiếm đóng [location.GetName] gần đây là một thành công lớn đối với [ROOT.GetCountry.GetName]. Lực lượng của chúng ta, [target_army.GetName], đã tiến hành một cuộc 'khảo sát' toàn diện vùng đất, và trong quá trình đó đã thu được [target_woa.GetName], một tài sản quan trọng đối với các đồng minh của chúng ta ở [origin_country.GetName]. Chúng ta có thể trả lại nó cho họ... nhưng chẳng lẽ chúng ta không xứng đáng được chia đều chiến lợi phẩm sao?"
+ flavor_byz_ven.7.a: "Chúng ta sẽ trả lại chúng cho các đồng minh thân yêu của chúng ta."
+ flavor_byz_ven.7.b: "Nhưng nó thuộc về chúng ta một cách hợp pháp nhờ hành vi trộm cắp!"
+
+ flavor_byz_ven.8.title: "Đồ trang sức bị đánh cắp!"
+ flavor_byz_ven.8.desc: "Chúng tôi nhận được báo cáo về sự bất tài hoàn toàn của những người cho vay! Sau khi cho chúng tôi vay vàng với [target_woa.GetName] làm tài sản thế chấp, họ lại để mất chính những viên ngọc quý đó ngay trước mắt. Chúng tôi tha thiết hy vọng họ sẽ thu hồi lại được tài sản của chúng tôi. Nếu không, chúng tôi sẽ phải tự mình lấy lại chúng từ [target.GetName]..."
+ flavor_byz_ven.8.a: "Ngoài việc tích trữ vàng, họ còn có thể làm điều gì đúng đắn nữa không?"
+
+ byz_woa_was_moved: "[target_woa.GetName] đã được chuyển đến [target.GetName]"
+
+ flavor_byz_ven.9.title: "Một thỏa thuận đã được ký kết."
+ flavor_byz_ven.9.entry: "$flavor_byz_ven.9.title$"
+ flavor_byz_ven.9.desc: "Các sứ giả của chúng ta đã trở về từ [target_country.GetName] với tin tức vô cùng đáng mừng: các thương nhân [target_country.GetAdjective] đã đồng ý với đề nghị của chúng ta. Để đổi lấy [target_woa.GetName], chúng ta đã được cấp một khoản vay, giúp ngân khố của chúng ta có thêm không gian thở mà nó đang rất cần. Chúng ta hãy tận dụng tối đa cơ hội này."
+ flavor_byz_ven.9.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_byz_ven.9.a.entry: "$common_string_brilliant$"
+
+ flavor_byz_ven.10.title: "Bị Cộng hòa Serenissima từ chối"
+ flavor_byz_ven.10.entry: "$flavor_byz_ven.10.title$"
+ flavor_byz_ven.10.desc: "Các phái viên của chúng tôi đã trở về tay không. [target_country.GetLongName] đã từ chối lời đề nghị của chúng tôi, không muốn cho vay ngay cả khi có [target_woa.GetName] làm tài sản thế chấp. Sự sỉ nhục này gây tổn thương gần như tương đương với cú sốc về tài chính. Chúng ta phải tìm những phương tiện khác để vượt qua cuộc khủng hoảng này."
+ flavor_byz_ven.10.a: "Vậy thì cứ như thế đi."

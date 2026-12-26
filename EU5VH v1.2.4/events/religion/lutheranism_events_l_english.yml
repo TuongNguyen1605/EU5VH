@@ -1,0 +1,154 @@
+﻿l_english: 
+ lutheranism_events.1.title: "Nhà cải cách tìm nơi trú ẩn an toàn"
+ lutheranism_events.1.desc: "[reformer.GetName], một trong những nhà thần học vĩ đại của thời đại chúng ta, đã phải rời bỏ quê hương [reformer_fleeing_from_here.GetLongName] vì họ lo sợ cho sự an toàn của mình. Là một quốc gia [ShowReligionAdjective('lutheran')], nhiệm vụ của chúng ta là cung cấp nơi trú ẩn an toàn cho người đàn ông này, đồng thời việc làm đó chắc chắn sẽ củng cố vị thế của Giáo hội Nhà nước, ít nhất là miễn là nhà cải cách này đồng ý với các chính sách của chúng ta."
+ lutheranism_events.1.a: "Chúng ta hãy cùng chào đón người đàn ông vĩ đại này!"
+ lutheranism_events.1.a.tt: "Chừng nào nhà cải cách còn sống trong biên giới của chúng ta, ông ta có quyền lựa chọn chỉ trích hoặc tán thành các chính sách của Giáo hội Nhà nước chúng ta."
+ protected_reformer: "Đã che chở cho người cải cách"
+ lutheranism_events.1.b: "Hãy đuổi anh ta đi."
+ did_not_protect_reformer: "Từ chối che chở cho nhà cải cách"
+ 
+ lutheranism_events.2.title: "Nhà cải cách tìm nơi ẩn náu ở [from.GetLongNameWithNoTooltip]"
+ lutheranism_events.2.desc: "Một trong những người ủng hộ nổi bật nhất của cuộc Cải cách ở nước ta, [reformer.GetName], đã rời đi đến [from.GetLongName], tuyên bố sợ bị chính quyền [ShowReligionAdjective('catholic')] ở đây bức hại. Tuy nhiên, không bằng lòng với việc chỉ đơn giản là rời đi, người đàn ông này hiện dành thời gian sản xuất các tập sách nhỏ để chế giễu không chỉ Giáo hội Công giáo mà còn cả quê hương cũ của mình."
+ lutheranism_events.2.a: "Thật quá đáng!"
+ 
+ lutheranism_events.3.title: "[reformer.GetNameWithNoTooltip] được cho là chỉ trích Giáo hội Nhà nước"
+ lutheranism_events.3.desc: "Việc có một nhà cải cách mạnh mẽ như [reformer.GetName] trong biên giới của chúng ta đã gây ra một chút mâu thuẫn. Có vẻ như một người đã từ bỏ quê hương cũ của mình sẽ khá miễn cưỡng trong việc điều chỉnh quan điểm của mình để phù hợp với chính sách của quê hương mới."
+ lutheranism_events.3.a: "Sống dưới sự bảo hộ của chúng tôi có nghĩa là ủng hộ Giáo hội!"
+ lutheranism_events.3.b: "Nếu bạn thực sự quan tâm đến điều đó..."
+ 
+ lutheranism_events.6.title: "Nỗi sợ hãi về những người Công giáo bí mật"
+ lutheranism_events.6.desc: "Nỗi sợ hãi luôn hiện hữu trong tiểu bang của chúng ta rằng một số cá nhân tự xưng là tin tưởng vào mọi khía cạnh của Giáo hội nhà nước vẫn đang bí mật [ShowReligionName('catholic')] ủng hộ. Đặc biệt, một gia đình quý tộc, dù đã ăn sâu vào bộ máy nhà nước, được cho là có khuynh hướng Công giáo La Mã. Thời gian trôi qua, những tin đồn này vẫn không chịu biến mất và giờ đây dường như chúng ta không thể nào phớt lờ được nữa."
+ lutheranism_events.6.a: "Cấm gia đình này nắm giữ chức vụ."
+ lutheranism_events.6.b: "Họ phải bị đưa ra xét xử."
+ lutheranism_events.6.c: "Hãy bỏ qua những tin đồn thất thiệt này."
+ 
+ lutheranism_events.7.title: "Những ngày cuối cùng của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ lutheranism_events.7.desc: "Sự cuồng tín tôn giáo đã bao trùm [ROOT.GetCountry.GetName], khi người dân tin rằng ngày tận thế đang đến gần. Nông dân tuyên bố nhìn thấy những dấu hiệu trên bầu trời và, trái ngược với giáo lý của Giáo hội Nhà nước, các linh mục địa phương đang thuyết giảng về ngày tận thế. Khi chủ nghĩa Thiên niên kỷ lan rộng khắp tỉnh, người ta đổ lỗi cho Nhà nước và chính Giáo hội Nhà nước, vốn tự xưng là theo đạo Luther, nhưng rõ ràng là không sống đúng với tên gọi của mình.\n\nPhản ứng chính thức đối với tình trạng bất ổn này cho đến nay vẫn rất yếu ớt, thậm chí một số người trong giới giáo sĩ của [ROOT.GetCountry.GetCapital.GetName] cũng cảm thấy rằng những nỗi sợ hãi này là có cơ sở."
+ lutheranism_events.7.a: "Hãy cố gắng làm dịu tình hình."
+ lutheranism_events.7.b: "Hãy hành động quyết liệt."
+ lutheranism_events.7.c: "Họ có lý do để sợ hãi. Hãy ăn năn hối cải, vì ngày tận thế sắp đến rồi!"
+
+ lutheranism_events.9.title: "Thông điệp dành cho những người tín hữu"
+ lutheranism_events.9.desc: "Một trong những thế mạnh lớn nhất của việc có Giáo hội Nhà nước là khả năng tiếp cận tất cả các tín hữu trong cả nước cùng một lúc. Một ngày cầu nguyện toàn quốc sắp đến và theo thông lệ, bài giảng trong ngày này một phần do Giáo hội Nhà nước trung ương đề ra. Bài giảng nên tập trung vào điều gì, khi chúng ta hướng đến những năm tháng phía trước?"
+ lutheranism_events.9.a: "Lòng biết ơn đối với nền hòa bình mà chúng ta đang được hưởng."
+ lutheranism_events.9.b: "Lý do biện minh cho các cuộc chiến tranh của chúng ta."
+ lutheranism_events.9.c: "Sự thuần khiết trong đức tin."
+ lutheranism_events.9.d: "Sự thống nhất của chính Kitô giáo."
+ lutheranism_events.9.e: "Tránh can thiệp vào công việc ở cấp địa phương."
+ 
+ lutheranism_events.10.title: "Sự phản kháng đối với cuộc Cải cách ở [ROOT.GetCountry.GetNameWithNoTooltip]"
+ lutheranism_events.10.desc: "Vẫn còn những người, đặc biệt là ở vùng nông thôn, phản đối Giáo hội Nhà nước của [ROOT.GetCountry.GetLongName] và mong muốn trở lại vòng tay của Giáo hội La Mã. Tuy nhiên, có một sự khác biệt lớn giữa nghi ngờ tôn giáo và nổi loạn công khai, mặc dù cho đến nay mọi việc vẫn yên bình ở [ROOT.GetCountry.GetName]. Do đó, Giáo hội Nhà nước bằng lòng để yên cho hầu hết những người bất đồng chính kiến này, miễn là họ tiếp tục tham dự các buổi lễ và đóng thuế.\n\n Tuy nhiên, dường như nền hòa bình này không kéo dài. Việc chiếm đoạt bạc của Giáo hội trong khu vực gần đây đã được người dân địa phương coi là một lời tuyên chiến công khai và họ hiện đang cầm vũ khí để bảo vệ nhà thờ của mình khỏi bàn tay tham lam của [ROOT.GetCountry.GetCapital.GetName]."
+ lutheranism_events.10.a: "Đã đến lúc cần thuyết phục mạnh mẽ."
+ lutheranism_events.10.b: "Tạm thời miễn thu phí khu vực này."
+ 
+ lutheranism_events.11.title: "Các nhà thần học lên án Giáo hội của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ lutheranism_events.11.desc: "Nhiều nhà thần học đã có sự nghiệp đầy hứa hẹn từ rất lâu trước khi cuộc Cải cách lan đến đất nước chúng ta và Giáo hội Nhà nước của [ROOT.GetCountry.GetLongName] được thành lập. Là những người có tầm ảnh hưởng với những tư tưởng vững chắc, những cá nhân này rất khó bị thuyết phục để chấp nhận bản chất mới của Giáo hội. Sự kháng cự với sự thay đổi này chỉ ngày càng mạnh mẽ hơn qua nhiều năm và giờ đây những nhà thần học này bị coi là công khai chống đối Giáo hội. Người dân của chúng ta không thể công khai chống đối [ROOT.GetCountry.GetGovernment.GetRuler.GetName] như thế này; cần phải làm điều gì đó!"
+ lutheranism_events.11.a: "Hãy đuổi chúng đi!"
+ lutheranism_events.11.b: "Hãy xét xử chúng về tội báng bổ và ra lệnh tử hình."
+ lutheranism_events.11.c: "Thật không may..."
+ 
+ lutheranism_events.12.title: "Nhà tư tưởng Công giáo tại triều đình"
+ lutheranism_events.12.desc: "[target_character.GetName] nổi tiếng với trí tuệ sắc bén và sự hiện diện của họ trong triều đình chúng ta mang lại một vẻ uy nghiêm nhất định cho tên tuổi của chúng ta. Tuy nhiên, [target_character.GetNameWithNoTooltip] cũng là một người kiên cường [ShowReligionAdjective('catholic')] và đã được phép thực hành đức tin của họ theo ý muốn để giữ họ ở lại đây. Giáo hội của [ROOT.GetCountry.GetName] tự mình chỉ trích [ROOT.GetCountry.GetGovernment.GetRuler.GetName] là điều không thể tưởng tượng được, nhưng trên đường phố của [ROOT.GetCountry.GetCapital.GetName], người ta bàn tán về việc [target_character.GetNameWithNoTooltip] đang cố gắng gieo rắc những tư tưởng Công giáo mang tính lật đổ vào đầu [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]."
+ lutheranism_events.12.a: "Hãy để họ nói."
+ lutheranism_events.12.b: "Hãy bác bỏ đơn kiện của họ tại tòa."
+ 
+ lutheranism_events.13.title: "Ảnh hưởng của chủ nghĩa Calvin"
+ lutheranism_events.13.desc: "Có tin đồn rằng [minister.GetName], một cố vấn thân cận của [ROOT.GetCountry.GetGovernment.GetRuler.GetName], thực chất đang che giấu những niềm tin [ShowReligionAdjective('calvinist')]. Một số luật gần đây do cố vấn này đề xuất được cho là những nỗ lực bí mật nhằm đưa đất nước chúng ta gần hơn với lý tưởng của các giáo hội Cải cách."
+ lutheranism_events.13.a: "Hãy bác bỏ những tin đồn này vì chúng là chuyện vớ vẩn."
+ lutheranism_events.13.b: "Hãy công khai giữ khoảng cách với [minister.GetNameWithNoTooltip]"
+ 
+ lutheranism_events.14.title: "Giáo dục của [ROOT.GetCountry.GetGovernment.GetHeir.GetName]"
+ lutheranism_events.14.desc: "Các giáo viên của [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đều nhận thấy [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] là một người cai trị tương lai vô cùng triển vọng. Trong mọi việc liên quan đến chính trị, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đã thể hiện [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] là người vừa quan tâm vừa có tài năng. Tuy nhiên, các nhà chức trách tôn giáo đã bắt đầu lo ngại rằng [ROOT.GetCountry.GetGovernment.GetHeir.GetSheHe] đã quá quan tâm đến đức tin Công giáo mà chúng ta đã bỏ lại phía sau."
+ lutheranism_events.14.a: "Điều đó sẽ giúp [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] trở thành một người cai trị tốt hơn."
+ lutheranism_events.14.b: "Cấm mọi hoạt động nghiên cứu giáo lý Công giáo La Mã."
+
+
+ lutheranism_events.15.title: "Xu hướng Công giáo của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
+ lutheranism_events.15.desc: "Không có gì bí mật khi [ROOT.GetCountry.GetGovernment.GetRuler.GetName] có sự hiểu biết sâu sắc về đức tin Công giáo, có lẽ còn hơn cả những gì giới giáo sĩ trong Giáo hội Nhà nước của chúng ta mong muốn. Tuy nhiên, lễ đăng quang của [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] là một sự kiện được người dân ủng hộ và dường như họ đang đứng sau vị vua mới của chúng ta. Sự hiểu biết về các tín ngưỡng nước ngoài chắc chắn sẽ rất hữu ích cho một người cai trị một Vương quốc Tin Lành, và ít ai dám buộc tội [ROOT.GetCountry.GetGovernment.GetRuler.GetName] là người Công giáo bí mật."
+ lutheranism_events.15.a: "[ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] muôn năm!"
+ STATIC_MODIFIER_NAME_tolerant_monarch: "Vị vua khoan dung"
+ STATIC_MODIFIER_DESC_tolerant_monarch: "Vị lãnh đạo của chúng ta nổi tiếng với sự hiểu biết sâu sắc về các tín ngưỡng khác, và các nhóm thiểu số tôn giáo dưới sự cai trị của chúng ta được hưởng những đặc quyền mà lẽ ra họ không có được nhờ điều đó."
+ 
+ lutheranism_events.16.title: "Lương tâm của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
+ lutheranism_events.16.desc: "Nhiều năm đã trôi qua và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã chứng tỏ là một người cai trị công bằng và chính trực. Giới giáo sĩ không còn sợ một cuộc đảo chính bất ngờ của người Công giáo và lòng căm thù của họ đối với Giáo hoàng đã được xoa dịu bởi sự hiểu biết về tôn giáo của [ROOT.GetCountry.GetGovernment.GetRuler.GetName].\n\n[ROOT.GetCountry.GetGovernment.GetRuler.GetName] Tuy nhiên, [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] lại đang lo lắng. Theo thời gian, [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã nhận ra rằng đức tin cá nhân của [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] gần gũi hơn với đức tin của những người Công giáo mà [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã nỗ lực bảo vệ chứ không phải với Giáo hội Nhà nước giáo điều của [ROOT.GetCountry.GetName]."
+ lutheranism_events.16.a: "Thoái vị cá nhân là giải pháp duy nhất."
+ lutheranism_events.16.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] sẽ phải tiếp tục với một lương tâm bị dày vò."
+ STATIC_MODIFIER_NAME_plagued_conscience: "Lương tâm bị dày vò"
+ STATIC_MODIFIER_DESC_plagued_conscience: "Vị lãnh đạo của chúng ta không phải là một tín đồ nhiệt thành của Giáo hội Nhà nước. Mặc dù điều này không ảnh hưởng trực tiếp đến các chính sách của chúng ta, nhưng nó có nghĩa là việc điều hành Giáo hội đã trở thành một ưu tiên thấp."
+ 
+ lutheranism_events.17.title: "Ma sát giữa [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] và [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
+ lutheranism_events.17.desc: "Sự quan tâm của [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đối với Công giáo dường như chỉ ngày càng tăng lên theo thời gian và [ROOT.GetCountry.GetGovernment.GetHeir.GetSheHe] hiện đang vây quanh [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] bằng các triết gia, nhà khoa học và nghệ sĩ từ thế giới Công giáo. Điều này đã trở thành một điều đáng xấu hổ. Là người đứng đầu Giáo hội [ROOT.GetCountry.GetName], nhiệm vụ của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] là duy trì các giá trị của Cải cách. Trừ khi [ROOT.GetCountry.GetGovernment.GetHeir.GetName] có thể được thuyết phục để thay đổi, [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] quyền lực của mình đối với Giáo hội có thể bị tổn hại."
+ lutheranism_events.17.a: "Cố gắng ép buộc [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] thay đổi cách [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis]."
+ lutheranism_events.17.b: "Đồng ý rằng mỗi người có quan điểm khác nhau."
+ 
+ lutheranism_events.18.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] nhận thấy lỗi của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] cách"
+ lutheranism_events.18.desc: "Sau khi [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] được làm rõ hoàn toàn về những gì được mong đợi ở [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim], [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đã đồng ý giữ khoảng cách rõ ràng hơn [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] với người Công giáo và niềm tin của họ."
+ lutheranism_events.18.a: "Tạ ơn Chúa!"
+ 
+ 
+ lutheranism_events.20.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] Không muốn thỏa hiệp"
+ lutheranism_events.20.desc: "Mặc dù cố gắng làm rõ nhất có thể những kỳ vọng dành cho người thừa kế hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng duy trì [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] sự say mê tai hại đối với Giáo hội Công giáo. Tại kinh đô, các nhà tuyên truyền và nhà châm biếm đã bắt đầu phân phát các tờ rơi về việc [ROOT.GetCountry.GetGovernment.GetRuler.GetName] dường như không thể kiểm soát được người thân của mình, chứ đừng nói đến việc bảo vệ tín đồ của vương quốc."
+ lutheranism_events.20.a: "Không còn cách nào khác."
+ lutheranism_events.20.b: "Chúng ta không còn lựa chọn nào khác ngoài việc tước quyền thừa kế của [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip]!"
+ STATIC_MODIFIER_NAME_disinherited: "Bị tước quyền thừa kế"
+ 
+ lutheranism_events.22.title: "Niềm hy vọng mong manh về sự hòa giải"
+ lutheranism_events.22.desc: "Vẫn còn những người khao khát thời kỳ mà đức tin Kitô giáo được thống nhất. Mặc dù họ coi Cải cách và sự ra đời của Giáo hội Luther là cần thiết, nhưng họ cũng than thở rằng điều đó không thể thực hiện được nếu không có sự chia rẽ.\n\nMặc dù có ý tốt, nhưng những khuynh hướng này có thể rất có hại cho một Giáo hội Nhà nước như của chúng ta. Do đó, thật đáng lo ngại khi một số chức sắc trong Giáo hội của chúng ta cũng như một số người tại Chủng viện của chúng ta dường như đang có những ý tưởng như vậy."
+ lutheranism_events.22.a: "Một lời khiển trách là đủ."
+ STATIC_MODIFIER_NAME_phillipists: "Philippists"
+ lutheranism_events.22.b: "Hãy bắt giữ những kẻ có thế lực và đưa chúng ra xét xử về tội phản quốc."
+ 
+ 
+ lutheranism_events.23.title: "Cộng đồng người Luther hải ngoại"
+ lutheranism_events.23.desc: "Khi Cơ Đốc giáo ngày càng chia rẽ, dòng người tị nạn tôn giáo đổ vào đất nước chúng ta ngày càng nhiều. Các cuộc xung đột tôn giáo ở các quốc gia Công giáo lớn đã khiến nhiều người theo đạo Lutheran phải rời bỏ quê hương. Là một quốc gia theo đạo Lutheran với Giáo hội riêng, chúng ta có thể bảo vệ họ và cũng có thể tận dụng tốt các kỹ năng và tài sản của họ. Tuy nhiên, đạo Lutheran không phải là một đức tin thống nhất và không chắc rằng tất cả những người đến với chúng ta sẽ thấy Giáo hội [ROOT.GetCountry.GetName] hoàn toàn phù hợp với niềm tin của họ. Mặc dù việc tiếp nhận tất cả những người nhập cư theo đạo Lutheran là điều đáng ngưỡng mộ, nhưng có lẽ sẽ khôn ngoan hơn nếu chọn lọc những người có kỹ năng mà chúng ta có thể tận dụng tốt."
+ lutheranism_events.23.a: "Hãy mở cửa biên giới cho tất cả tín đồ đạo Tin Lành."
+ lutheranism_events.23.c: "Hãy đề nghị cho họ đất đai ở Tân Thế giới."
+ lutheranism_events.23.d: "Hãy đuổi họ đi."
+ welcomed_fleeing_lutherans: "Người tị nạn được chào đón"
+ turned_away_fleeing_lutherans: "Người tị nạn bị từ chối"
+ 
+ lutheranism_events.27.title: "Nhà thần học nghiêm khắc"
+ lutheranism_events.27.desc: "Một người đàn ông xuất chúng gần đây đã nổi lên từ hệ thống giáo dục của Giáo hội [ROOT.GetCountry.GetName]. Ông là một linh mục có sức hút và niềm tin đặc biệt, nhưng thay vì mong muốn thay đổi Giáo hội theo niềm tin của riêng mình, ông quyết tâm truyền đạt cho những người theo mình giá trị của việc giữ gìn truyền thống và giáo điều Luther của Giáo hội Nhà nước.\n\n Ông là một người đáng chú ý trong thời điểm như thế này, và chúng ta chắc chắn có thể sử dụng ông một cách hiệu quả."
+ lutheranism_events.27.a: "Hãy để ông ấy đào tạo các linh mục của chúng ta."
+ lutheranism_events.27.b: "Chúng ta hãy dùng ông ấy để chống lại dị giáo."
+ 
+ lutheranism_events.29.title: "Nhà cải cách ca ngợi Giáo hội của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ lutheranism_events.29.desc: "Một trong những nhà tư tưởng vĩ đại đi đầu trong cuộc Cải cách gần đây đã nêu gương đất nước chúng ta như một hình mẫu để các nước khác noi theo trong một ấn phẩm của ông cũng như trong một cuộc tranh luận. Điều này chắc chắn sẽ củng cố danh tiếng quốc tế của chúng ta và tăng thêm uy tín cho chính Giáo hội của chúng ta."
+ lutheranism_events.29.a: "Hãy tận dụng điều này trong công tác tuyên truyền nội bộ của chúng ta."
+ lutheranism_events.29.b: "Điều này sẽ giúp chúng ta xích lại gần hơn với những người theo đạo Luther khác."
+ beacon_of_lutheranism: "Vùng đất Luther lý tưởng"
+ lutheran_ideal: "Vùng đất Luther lý tưởng"
+ 
+ lutheranism_events.30.title: "Các phiên tòa xét xử phù thủy ở [witch_location.GetNameWithNoTooltip]"
+ lutheranism_events.30.desc: "Quá trình chuyển đổi từ việc là một phần của Giáo hội Công giáo La Mã rộng lớn hơn sang Giáo hội địa phương của [ROOT.GetCountry.GetLongName] nhìn chung đã diễn ra tốt đẹp, nhưng ở một số khu vực, chẳng hạn như [witch_location.GetName], quyền lực tôn giáo đã trở nên không rõ ràng. Ngày xưa, khi có nghi ngờ về phù thủy, Giáo hội Công giáo thường can thiệp và có thể làm giảm bớt sự phẫn nộ của người dân địa phương. Mặt khác, Cải cách đã góp phần củng cố niềm tin vào các phiên bản Cơ đốc giáo phổ biến bên ngoài Giáo hội La Mã. \n\n Một số phụ nữ bị buộc tội phù thủy ở [ROOT.GetCountry.GetNameWithNoTooltip] và một cuộc tìm kiếm đã bắt đầu để tìm thêm. Các linh mục và thẩm phán địa phương đã bị cuốn vào các phiên tòa, nhưng cho đến nay nhà nước vẫn chưa can thiệp. Khi số lượng phụ nữ chờ xét xử ngày càng tăng, có thể chúng ta sẽ cần phải hành động."
+ lutheranism_events.30.a: "Hãy dung túng cho các phiên tòa."
+ lutheranism_events.30.b: "Hãy bỏ qua các phiên tòa."
+ lutheranism_events.30.c: "Chúng ta phải chấm dứt những cuộc thử nghiệm này."
+
+ lutheranism_events.40.title: "Nhà nước được xem là bảo vệ phù thủy."
+ lutheranism_events.40.desc: "Những nỗ lực của chúng tôi nhằm xoa dịu cuộc săn phù thủy ngày càng trở nên hoang tưởng ở [witch_location.GetName] đã hoàn toàn bị người dân địa phương hiểu lầm. Chính các sứ giả của chúng tôi cũng bị buộc tội là phù thủy và một bộ phận dân chúng trở nên thù địch với bất kỳ thế lực bên ngoài nào được cho là đang bảo vệ những phù thủy được cho là đang ám ảnh vùng này."
+ lutheranism_events.40.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ lutheranism_events.31.title: "Lưu hành các ấn phẩm thù địch"
+ lutheranism_events.31.desc: "Rất nhiều tập sách nhỏ, tranh khắc gỗ và các ấn phẩm nhỏ khác đã bắt đầu lưu hành gần đây, chắc chắn là do kẻ thù của chúng ta tài trợ. Trong những văn bản độc ác này, người ta cho rằng nhiều khía cạnh của Giáo hội [ROOT.GetCountry.GetName] đã được thiết kế vì lợi ích của nhà nước.\n\nMặc dù khó có thể tin rằng lời chỉ trích này sẽ để lại dấu ấn lâu dài đối với danh tiếng của Giáo hội Nhà nước chúng ta, nhưng hình ảnh của nó đã bị tổn hại trong ngắn hạn."
+ lutheranism_events.31.a: "Đáng tiếc."
+
+ lutheranism_events.32.title: "Sáp nhập các vùng mới"
+ lutheranism_events.32.desc: "Khi đất nước chúng ta mở rộng sang các vùng lãnh thổ mới với dân cư theo đạo Tin Lành, chúng ta đã bắt đầu quá trình sáp nhập những người này vào Giáo hội Nhà nước. Việc giới thiệu sổ đăng ký giáo xứ vào một số vùng đất mới được mua lại đã mang đến một phát hiện đáng ngạc nhiên: Khu vực này có mật độ dân cư cao hơn nhiều so với những gì những người chủ cũ dường như đã nhận ra."
+ lutheranism_events.32.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ lutheranism_events.33.title: "Chủ nghĩa sùng đạo"
+ lutheranism_events.33.desc: "Một phong trào Tin Lành mới, được gọi là chủ nghĩa sùng đạo (Pietism), đã bắt đầu lan rộng ở nước ta. Những người theo chủ nghĩa sùng đạo quan tâm đến sự cứu rỗi nội tâm và ít quan tâm đến việc nghiên cứu thần học hay giáo điều của Giáo hội Nhà nước."
+ lutheranism_events.33.a: "Cố gắng hạn chế ảnh hưởng của nó."
+ lutheranism_events.33.b: "Chúng ta hãy tiếp cận phái Pietism với sự quan tâm."
+
+ lutheranism_events.34.title: "Các cuộc bạo loạn bài trừ hình tượng ở [target_province.GetNameWithNoTooltip]"
+ lutheranism_events.34.desc: "Sự căm ghét đối với các biểu tượng và hình ảnh của Giáo hội Công giáo cũ là điều mà nhiều người theo đạo Luther có chung và do đó, chính sách cho phép những hình ảnh này trong Giáo hội của [ROOT.GetOwner.GetLongName] chưa bao giờ hoàn toàn không có vấn đề gì.\n\n Tức giận trước những gì họ coi là thờ cúng thần tượng, người dân của [target_province.GetName] đã xông vào nhiều nhà thờ trong tỉnh, đập vỡ cửa sổ được sơn và phá hủy các biểu tượng và bàn thờ."
+ lutheranism_events.34.a: "Hãy trừng phạt thủ phạm."
+ lutheranism_events.34.b: "Sửa chữa và khôi phục các nhà thờ bị hư hại."
+ 
+ lutheranism_events.35.title: "Nhà thuyết giáo yêu nước lôi cuốn trong [target_province.GetNameWithNoTooltip]"
+ lutheranism_events.35.desc: "[target_province.GetName] là một vùng có nhiều nhà thờ Tin Lành nhỏ, tất cả đều bác bỏ ý tưởng về một Giáo hội tập trung, giáo điều.\n\n Một nhà thuyết giáo lôi cuốn đã nổi lên ở đây và trong khi những bài giảng của ông gắn kết các cộng đồng ở đây lại với nhau, chúng cũng khiến người dân quyết tâm giữ vững quyền tự chủ của họ khỏi Giáo hội của quê hương cũ."
+ lutheranism_events.35.a: "Việc đó tốn quá nhiều công sức."
+ lutheranism_events.35.b: "Chúng ta hãy làm những gì có thể để giảm bớt ảnh hưởng của ông ta."
+ 

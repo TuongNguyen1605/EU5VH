@@ -1,0 +1,123 @@
+﻿l_english: 
+ western_schism.1.title: "Sự ly giáo trong Giáo hội Công giáo"
+ western_schism.1.desc: "Một cuộc ly giáo đã xảy ra [ShowReligionName('catholic')] và đẩy $curia$ vào tình trạng bè phái nhỏ nhặt!\n\n Ngay cả khi Giáo hội đã từng bị chia rẽ trước đây, cuộc ly giáo này dường như có bản chất khác. Sau cái chết của vị [GetInternationalOrganization('catholic_church').GetLeaderTitle] cuối cùng, một phe [ShowCultureGroupName('italian_group')] các hồng y đang thúc đẩy việc Tòa Thánh trở lại dưới sự kiểm soát của họ, điều mà họ đã mong muốn kể từ khi Giáo hoàng rơi vào tay [ShowCultureGroupName('french_group')]. Đối lập với họ, phe [ShowCultureGroupNameWithNoTooltip('french_group')] khăng khăng đòi Tòa Thánh mới [GetInternationalOrganization('catholic_church').GetLeaderTitle] phải nằm dưới sự kiểm soát của họ. Yêu cầu của cả hai phe dường như không thể dung hòa và [ShowReligionAdjectiveWithNoTooltip('catholic')] thế giới đang nhanh chóng rơi vào tình trạng bè phái, khiến những người dân tốt lành [ShowReligionAdjectiveWithNoTooltip('catholic')] của [GetInternationalOrganization('catholic_church').GetName] mất đi những người chăn chiên của họ. Chừng nào sự chia rẽ này còn tồn tại, họ sẽ phải tự xoay xở trong một thế giới không có quyền lực thường lệ và tự quyết định ai là người đại diện thực sự cho ý chí thiêng liêng."
+ western_schism.1.a: "Điều này không tốt."
+
+ western_schism.3.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] Không hài lòng với sự chia rẽ"
+ western_schism.3.desc: "Chúng tôi vẫn chưa chọn phe nào trong cuộc ly giáo giữa [target_schism_pope_cardinal.GetName] và [target_schism_opponent_cardinal.GetName]. Các hồng y của chúng tôi đang thúc giục chúng tôi đưa ra quyết định chính thức về việc ủng hộ bên nào."
+ western_schism.3.a: "Quyết định này có thể chờ thêm một thời gian nữa..."
+ 
+ western_schism.4.title: "[jan_hus.GetNameWithNoTooltip]"
+ western_schism.4.desc: "Ở trung tâm của [ROOT.GetCountry.GetCapital.GetArea.GetName], một ngọn lửa bất đồng tôn giáo bùng lên, được thổi bùng bởi những cơn gió thay đổi mạnh mẽ. [jan_hus.GetName], một linh mục và học giả [ShowCultureName('czech')] đầy sức lôi cuốn, đã đứng lên chống lại sự tham nhũng được cho là của [GetInternationalOrganization('catholic_church').GetName]. Lời nói của [jan_hus.GetHerHis|U] vang vọng trong dân chúng, và một đức tin mới, đức tin [ShowReligionAdjective('hussite')], bắt đầu bén rễ. \n\n[jan_hus.GetNameWithNoTooltip] rao giảng chống lại sự xa hoa và thái quá của [GetInternationalOrganization('catholic_church').GetNameWithNoTooltip], kêu gọi trở lại sự giản dị và thuần khiết của Cơ đốc giáo sơ khai. Những người theo [jan_hus.GetHerHis|U], được gọi là [ShowReligionAdjectiveWithNoTooltip('hussite')], đón nhận những lời dạy của [jan_hus.GetHerHis], lòng nhiệt thành của họ ngày càng tăng lên. Trật tự hiện hành run sợ, vì lời nói của [jan_hus.GetLastNameWithNoTooltip] thách thức quyền lực của [GetInternationalOrganization('catholic_church').GetNameWithNoTooltip] và [GetInternationalOrganization('hre').GetName]."
+ western_schism.4.historical_info: "Jan Hus, hay còn gọi là Johannes Hus, là một nhà thần học và triết gia, một trong những nhà cải cách đầu tiên của Công giáo. Ông là người truyền cảm hứng cho tín ngưỡng Hussite, tiền thân của đạo Luther. Ông sinh ra trong một gia đình nghèo nhưng được đào tạo để trở thành linh mục nhằm thoát khỏi cảnh nghèo khó. Khi làm linh mục, ông phản đối nhiều khía cạnh của Giáo hội Công giáo ở Bohemia. Khi Alexander V được bầu làm Giáo hoàng, ông đã ban hành sắc lệnh vạ tuyệt thông và trong Công đồng Konstanz, khi cuộc ly giáo phương Tây kết thúc, Jan Hus đã tham dự để trình bày quan điểm của mình về sự bất đồng với Giáo hội nhưng ngay lập tức bị bắt và bỏ tù. Ông từ chối từ bỏ quan điểm của mình, và vào ngày 6 tháng 7 năm 1415, ông bị thiêu sống vì tội dị giáo. Những người theo ông đã thành lập một tôn giáo mới và chiến đấu chống lại năm cuộc thập tự chinh khác nhau trong vài thập kỷ tiếp theo. Tín ngưỡng Hussite tồn tại gần hai thế kỷ ở Bohemia."
+ western_schism.4.a: "Ông ấy có một số lời dạy thú vị..."
+
+ western_schism.5.title: "Sự xói mòn niềm tin"
+ western_schism.5.desc: "Sự hỗn loạn do cuộc xung đột giữa [target_schism_pope_cardinal.GetName] và [target_schism_opponent_cardinal.GetName] gây ra đã ảnh hưởng nghiêm trọng đến sự ổn định của [ROOT.GetCountry.GetFlavorRank] chúng ta. Sự không chắc chắn về việc chiếm đóng Tòa Thánh đang gieo rắc nghi ngờ về việc phụng sự Giáo hội đúng đắn và đang dần làm xói mòn đức tin của người dân."
+ western_schism.5.a: "Chúng ta sẽ cầu nguyện cho những tranh chấp của họ sớm chấm dứt."
+ western_schism.5.b: "Có lẽ người dân của chúng ta nên tìm hiểu một số giải pháp thay thế."
+
+ western_schism.6.title: "Cuộc đụng độ giữa [opponent_support_location.GetNameWithNoTooltip] và [pope_support_location.GetNameWithNoTooltip]"
+ western_schism.6.desc: "Người dân của [opponent_support_location.GetName], những người ủng hộ trung thành của [target_schism_opponent_cardinal.GetName], gần đây đã xung đột với [pope_support_location.GetName], những người theo dõi nhiệt thành của [target_schism_pope_cardinal.GetName]. Cả hai phe phái hiện đã kiến nghị [target_ruler.GetName] đưa ra lập trường rõ ràng về một trong hai phía."
+ western_schism.6.a: "[opponent_support_location.GetNameWithNoTooltip] rõ ràng là đúng."
+ western_schism.6.b: "Hãy ủng hộ người dân của [pope_support_location.GetNameWithNoTooltip]."
+ western_schism.6.c: "Họ có thể tự giải quyết những mâu thuẫn nhỏ nhặt này."
+ western_schism_resolution_impact_positive.tt: "Phe được chọn sẽ nhận được một số sự ủng hộ trong $western_schism$"
+ western_schism_resolution_impact_negative.tt: "Phe được chọn sẽ mất đi một số sự ủng hộ trong $western_schism$"
+
+ western_schism.7.title: "Thương mại thịnh vượng của [ShowRegionNameWithNoTooltip('italy_region')]"
+ western_schism.7.desc: "Nhờ những nỗ lực của [target_schism_pope_cardinal.GetName] ở [ShowRegionName('italy_region')], hoạt động thương mại với khu vực đang phát triển mạnh. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng tôi rất vui mừng với tình hình này và những lợi ích được đảm bảo của họ trong khu vực."
+ western_schism.7.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ italian_trade: "Liên hệ với [ShowRegionNameWithNoTooltip('italy_region')]"
+
+ western_schism_8_10_common_string: "Lập trường của chúng tôi tại [GetSituationByKey('western_schism').GetName] đã gây ra sự phẫn nộ trong dân chúng ở một số vùng của đất nước. Người dân [target_location.GetName] đã bắt đầu tự trang bị vũ khí và yêu cầu chúng tôi ủng hộ phe phái của"
+
+ western_schism.8.title: "Sự ủng hộ phổ biến dành cho [target_schism_opponent_cardinal.GetNameWithNoTooltip]"
+ western_schism.8.desc: "$western_schism_8_10_common_string$ [target_schism_opponent_cardinal.GetName] thay vào đó."
+ western_schism.8.a: "Chúng tôi sẽ không nhượng bộ trước những yêu cầu nhỏ nhặt như vậy."
+ western_schism.8.b: "[target_schism_opponent_cardinal.GetNameWithNoTooltip] có lẽ là lựa chọn tốt nhất cho chúng ta."
+
+ western_schism.9.title: "[target_schism_opponent_cardinal.GetNameWithNoTooltip] Phần thưởng dành cho khách hàng thân thiết"
+ western_schism.9.desc: "[target_schism_opponent_cardinal.GetName], người duy nhất và chân chính [GetInternationalOrganization('catholic_church').GetLeaderTitle] đã tưởng thưởng lòng trung thành của chúng ta bằng một khoản trợ cấp đặc biệt, cho phép chúng ta có nhiều quyền hơn trong [GetInternationalOrganization('catholic_church').GetName]."
+ western_schism.9.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ western_schism.10.title: "Sự ủng hộ phổ biến dành cho [target_schism_pope_cardinal.GetNameWithNoTooltip]"
+ western_schism.10.desc: "$western_schism_8_10_common_string$ [target_schism_pope_cardinal.GetName] thay vào đó."
+ western_schism.10.a: "Hãy để họ thử."
+ western_schism.10.b: "Họ đưa ra những lập luận rất thuyết phục."
+
+ western_schism_11_12_common_string: "Trong cuộc đấu tranh giành quyền lãnh đạo đang diễn ra của [GetInternationalOrganization('catholic_church').GetName], [target_country.GetName] đã ca ngợi người dân của chúng ta! Họ tán dương sự kiên cường của [ROOT.GetCountry.GetName] và niềm tin mạnh mẽ mà chúng ta thể hiện trong thời điểm bất ổn như vậy.\n\nMặc dù những lời ngọt ngào của họ rõ ràng là một mưu mẹo để đảm bảo sự ủng hộ của chúng ta, nhưng nó vẫn có thể mang lại lợi ích cho chúng ta, bất kể chúng ta có công khai thể hiện sự ủng hộ của mình hay không."
+
+ western_schism_11_12_common_string_2: "hoặc sử dụng lời khen này cho mục đích riêng của chúng ta trong [GetInternationalOrganization('catholic_church').GetNameWithNoTooltip]."
+
+ western_schism.11.title: "[target_country.GetNameWithNoTooltip] Ca ngợi niềm tin của chúng ta"
+ western_schism.11.desc: "Một người ủng hộ mạnh mẽ [target_schism_pope_cardinal.GetName], $western_schism_11_12_common_string$ [target_schism_pope_cardinal.GetNameWithNoTooltip], $western_schism_11_12_common_string_2$"
+ western_schism.11.a: "[target_schism_pope_cardinal.GetNameWithNoTooltip] là [GetInternationalOrganization('catholic_church').GetLeaderTitle] của chúng ta!"
+ western_schism.11.b: "Hãy tận dụng lời khen ngợi này trong Giáo hội."
+
+ western_schism.12.desc: "Một người ủng hộ mạnh mẽ [target_schism_opponent_cardinal.GetName], $western_schism_11_12_common_string$ [target_schism_opponent_cardinal.GetNameWithNoTooltip], $western_schism_11_12_common_string_2$"
+ western_schism.12.a: "[target_schism_opponent_cardinal.GetNameWithNoTooltip] là [GetInternationalOrganization('catholic_church').GetLeaderTitle] của chúng ta!"
+
+ western_schism_13_14_common_string: "và trái ngược với các tầng lớp còn lại. Sự chia rẽ nội bộ này, do sự chia rẽ diễn ra ngay trong [GetInternationalOrganization('catholic_church').GetName], đang đe dọa chia rẽ đất nước chúng ta thành nhiều phe phái nếu chúng ta không hành động cẩn thận."
+
+ western_schism.13.title: "Vượt qua mọi khó khăn"
+ western_schism.13.desc: "[target_estate.GetName], bao gồm những người sợ [ROOT.GetCountry.GetReligion.GetGodName], đã thấy mình đang hỗ trợ [target_schism_pope_cardinal.GetName] $western_schism_13_14_common_string$"
+ western_schism.13.a: "Hãy đứng về phía [target_estate.GetNameWithNoTooltip]."
+ western_schism.13.b: "Chúng tôi sẽ đứng về phía đa số."
+
+ western_schism.14.desc: "[target_estate.GetName], bao gồm những người sợ [ROOT.GetCountry.GetReligion.GetGodName], đã thấy mình đang hỗ trợ [target_schism_opponent_cardinal.GetName] $western_schism_13_14_common_string$"
+
+ western_schism.15.title: "Một nhà thuyết giáo du hành"
+ western_schism.15.desc: "Sự xói mòn niềm tin của chúng ta do [ShowSituationName('western_schism')] gây ra đã làm suy yếu sâu sắc lòng tin của người dân [unrest_location_scope.GetName]. Vào khoảng trống về niềm tin và sự ổn định này, [target_character.GetName] đã xuất hiện với những bài giảng [target_character.GetHerHis] về dị giáo và những lời buộc tội tham nhũng. Trong khi [target_character.GetSheHe] tự nhận là một [ROOT.GetCountry.GetReligion.GetAdjective] chân chính, những bài giảng [target_character.GetHerHis] đã khuyến khích một số người ở [unrest_location_scope.GetNameWithNoTooltip] chuyển sang những ý tưởng nguy hiểm và chúng ta có thể muốn hành động nhanh chóng để không để cho tà giáo này lan rộng hơn nữa."
+ western_schism.15.a: "[target_character.GetHerHis|U] Ý tưởng nghe không tệ lắm."
+ western_schism.15.b: "Chúng ta không thể cho phép [target_character.GetNameWithNoTooltip] tiếp tục."
+
+ western_schism.1000.title: "Cái giá của #italic Oboedientia#!"
+ western_schism_action_event_tt: "Chúng tôi sẽ đề nghị một trong các ứng viên hỗ trợ tài chính cho chúng tôi."
+ western_schism.1001.desc: "[target.GetName] đã đền đáp lòng trung thành của chúng tôi một cách xứng đáng với một [ROOT.GetCountry.GetFlavorRank] quan trọng và uy tín như chúng tôi. Với sự ủng hộ của chúng tôi, chắc chắn mọi người sẽ chấp nhận [target.GetNameWithNoTooltip] là [GetInternationalOrganization('catholic_church').GetLeaderTitle] đích thực."
+ western_schism.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ western_schism.1002.desc: "[target.GetName] đã coi thường sự ủng hộ của chúng tôi và từ chối đối xử với chúng tôi một cách tôn trọng. Sự xúc phạm trắng trợn này không thể chấp nhận được và chúng ta nên nghiêm túc xem xét lại lòng trung thành của mình, vì rõ ràng họ không coi trọng chúng ta."
+ western_schism.1002.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ western_schism.1100.title: "Sự hỗ trợ sai lầm của [target_country.GetNameWithNoTooltip]"
+ western_schism.1100.desc: "Mối quan hệ của chúng ta với [target_country.GetName] đang căng thẳng và càng trở nên tồi tệ hơn trong [ShowSituationName('western_schism')]. Mặc dù tầm ảnh hưởng của chúng ta trong [GetInternationalOrganization('catholic_church').GetName] không phải là vô hạn, nhưng chúng ta có thể tận dụng nó để xoay chuyển cán cân về phía mình."
+ western_schism.1100.a: "Chúng ta sẽ có được tầm ảnh hưởng mà chúng ta xứng đáng!"
+ western_schism.1100.b: "Chúng ta nên cố gắng không làm leo thang căng thẳng."
+
+ western_schism.1101.title: "Một sự sỉ nhục nghiêm trọng"
+ western_schism.1101.desc: "Các nhà ngoại giao tha hóa về mặt đạo đức của [origin_country.GetName] đã tìm cách làm giảm ảnh hưởng của chúng ta đối với [GetInternationalOrganization('catholic_church').GetName]. Sự xúc phạm này không thể chấp nhận được, và chúng ta nên coi đây là lý do chính đáng để cho họ thấy vị trí của mình."
+ western_schism.1101.a: "[ROOT.GetCountry.Custom('common_string_we_must_do_something')]"
+
+ western_schism.1200.title: "[target_country.GetNameWithNoTooltip] Gây nghi ngờ"
+ western_schism.1200.desc: "Sự việc đang diễn ra [ShowSituationName('western_schism')] đã gây ra sự bất ổn trong [GetInternationalOrganization('catholic_church').GetName] và sự tồn tại của một [GetInternationalOrganization('catholic_church').GetLeaderTitle] giả mạo đã mang lại sự không chắc chắn cho những người trung thành. Gần đây, [target_ruler.GetName] của [target_country.GetLongName] đã thu hút sự chú ý của chúng ta với một sự cố ngoại giao ngụ ý rằng [target_ruler.GetHerHis] lòng trung thành nằm ở kẻ giả mạo, chứ không phải ở chúng ta. Chúng ta nên cử một phái đoàn đến để chất vấn ý định của [target_ruler.GetHerHis] và đảm bảo [target_ruler.GetSheHe] đang đi trên con đường chính nghĩa."
+ western_schism.1200.a: "Gửi ủy quyền đến [target_country.GetNameWithNoTooltip]."
+ western_schism.1200.b: "Chúng ta còn nhiều việc quan trọng hơn phải làm."
+
+ western_schism.1201.title: "Một phái đoàn của Giáo hoàng"
+ western_schism.1201.desc: "Một nhà ngoại giao của [target_schism_pope_cardinal.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Mặc dù chúng ta chưa chắc chắn mục đích đã nêu của họ là gì, nhưng có khả năng họ muốn được đối xử như một phái đoàn chính thức của [GetInternationalOrganization('catholic_church').GetLeaderTitle] và muốn điều tra lòng trung thành của chúng ta trong [ShowSituationName('western_schism')]. Mặc dù chúng ta không thể từ chối họ trực tiếp, nhưng chúng ta vẫn có thể thể hiện lòng trung thành của mình một cách rõ ràng."
+ western_schism.1201.a: "Dĩ nhiên [target_schism_pope_cardinal.GetNameWithNoTooltip] là [GetInternationalOrganization('catholic_church').GetLeaderTitle] thực sự"
+ western_schism.1201.b: "Chúng tôi trung thành với [target_schism_opponent_cardinal.GetNameWithNoTooltip]."
+
+ western_schism.1300.title: "Lời kêu gọi thành lập Hội đồng"
+ western_schism.1300.desc: "Với vị thế thuận lợi hiện tại của chúng ta trong Giáo triều, chúng ta đã tập hợp đủ sự ủng hộ để kêu gọi một công đồng tại [target_location.GetName]. Mặc dù tính hợp pháp của công đồng chắc chắn sẽ bị nhiều người trong [GetInternationalOrganization('catholic_church').GetName] đặt câu hỏi, nhưng nó sẽ được những người ủng hộ chúng ta lắng nghe, chứng tỏ cả quyền lực và sự ủng hộ của đa số Hồng y. Mặc dù chúng ta không thể chấm dứt [ShowSituationName('western_schism')], nhưng chúng ta sẽ chứng minh quyền lực của [GetInternationalOrganization('catholic_church').GetLeaderTitle] và thực hiện một bước quan trọng để giải quyết cuộc xung đột này theo hướng có lợi cho chúng ta."
+ western_schism.1300.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ western_schism.1300.a.tt: "Mỗi thành viên của [THIS.GetReligion.GetName] tín ngưỡng đều thay đổi quan điểm của họ về [ROOT.GetCountry.GetName] bằng cách [ShowBiasValue('schism_called_council')|+=0]"
+
+ western_schism.1301.title: "Hội đồng [target_location.GetNameWithNoTooltip]"
+ western_schism.1301.desc: "Các nhà ngoại giao của [council_country.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi, triệu tập đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng tôi tham dự một hội đồng ở [target_location.GetName]. Mặc dù tính hợp pháp của hội đồng đã bị đối thủ đặt câu hỏi, nhưng nó có thể là một cột mốc quan trọng trong việc giải quyết [ShowSituationName('western_schism')]."
+ western_schism.1301.a: "Chúng ta hãy tham dự cuộc họp hội đồng để ủng hộ."
+ western_schism.1301.b: "Chúng ta phải công nhận thẩm quyền của hội đồng."
+ western_schism.1301.c: "Chúng tôi bác bỏ sự trơ tráo của những kẻ giả danh này."
+
+ western_schism.2000.title: "Giáo hội Công giáo lại thống nhất!"
+ western_schism.2000.desc: "Sau Công đồng, Giáo hội đã được thống nhất trở lại nhờ những nỗ lực của [winner_country.GetName], dưới sự lãnh đạo mới của [GetInternationalOrganization('catholic_church').GetLeaderTitle]. [GetInternationalOrganization('catholic_church').GetName] vẫn toàn vẹn và không bị chia cắt, nhưng quyền lực của [GetInternationalOrganization('catholic_church').GetLeaderTitle] đã suy yếu đáng kể trong giai đoạn này. Hy vọng điều này không làm tổn hại đến đức tin của chúng ta vĩnh viễn. Chúng ta hãy hy vọng rằng [target_character.GetName] là một [GetInternationalOrganization('catholic_church').GetLeaderTitle] có năng lực."
+ western_schism.2000.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ western_schism.2100.title: "Một [GetInternationalOrganization('catholic_church').GetLeaderTitle] mới cho Giáo hội"
+ western_schism.2100.desc.common: "Với những nỗ lực lặp đi lặp lại của chúng tôi nhằm giải quyết [ShowSituationName('western_schism')] trong một hội đồng, rõ ràng là ứng cử viên của chúng tôi thực sự là [GetInternationalOrganization('catholic_church').GetLeaderTitle] hợp pháp. Trong khi một số người vẫn bám víu vào kẻ mạo danh dị giáo, chúng tôi đã tập hợp được đa số áp đảo sự ủng hộ để tuyên bố [ShowSituationName('western_schism')] đã được khắc phục."
+ western_schism.2100.desc.a: "$western_schism.2100.desc.common$\n\nCùng với sự ủng hộ mà chúng ta đã tích lũy được, sẽ dễ dàng chọn ra một ứng cử viên phù hợp từ hàng ngũ của chúng ta, trả lại quyền lực giáo hoàng cho thành phố vĩnh cửu [ShowLocationName('rome')]."
+ western_schism.2100.desc.b: "$western_schism.2100.desc.common$\n\nNhờ ảnh hưởng của chúng tôi đối với giáo triều, chúng tôi sẽ có thể duy trì tập tục đã được thiết lập của Giáo hoàng. [ShowLocationName('avignon')]"
+ western_schism.2100.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ western_schism.2200.desc: "Với nỗ lực cuối cùng, chúng tôi đã tìm ra một giải pháp đơn giản nhưng tinh tế cho các vấn đề do [ShowSituationName('western_schism')] nêu ra. Bằng cách buộc cả hai bên từ bỏ yêu sách đối với Tòa Thánh và buộc phải tổ chức một cuộc bầu cử mới, chúng ta có thể thiết lập lại [GetInternationalOrganization('catholic_church').GetLeaderTitle] hợp pháp và tập trung vào việc hàn gắn những vết thương do thời kỳ xung đột này gây ra. [GetInternationalOrganization('catholic_church').GetLeaderTitle] mới chắc chắn sẽ hoàn thành xuất sắc nhiệm vụ, đoàn tụ các linh mục ly tán và khẳng định lại giáo lý chân chính của đức tin."

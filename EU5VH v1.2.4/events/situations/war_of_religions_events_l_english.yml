@@ -1,0 +1,107 @@
+﻿l_english: 
+ war_of_religions.generals.generic: "Một vị tướng đầy triển vọng, [target_character.GetName] đã phục vụ trong quân đội của chúng ta vài năm, thăng tiến qua các cấp bậc. Sinh ra ở [target_location.GetName], [target_character.GetSheHe] sẽ là ứng cử viên hoàn hảo để lãnh đạo quân đội của chúng ta trong cuộc chiến chống lại kẻ thù."
+ war_of_religions.1.a: "Chúng ta cần dịch vụ [target_character.GetHerHis]."
+ war_of_religions.1.c: "[target_character.GetHerHis|U] Kỹ năng không cần thiết ở đây."
+
+ war_of_religions.1.title: "[target_character.GetNameWithNoTooltip]"
+ war_of_religions.1.desc: "[target_character.GetNameWithNoTooltip] lớn lên ở [ShowRegionName('italy_region')] và gia nhập bộ tham mưu của chúng ta trong suốt cuộc chiến đang diễn ra. [target_character.GetSheHe|U] có vẻ tài năng, nhưng một người đầy tham vọng như [target_character.GetWomanMan] như [target_character.GetHerHim] cuối cùng có thể gây rắc rối cho chúng ta."
+ war_of_religions.1.b: "[target_character.GetSheHe|U] sẽ cạnh tranh với [target_wallenstein.GetNameWithNoTooltip]."
+
+ war_of_religions.2.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.3.desc: "Một vị tướng tài giỏi, nổi tiếng với khả năng làm mệt mỏi đối thủ, đã tạo dựng được tên tuổi cho và hiện đã sẵn sàng nắm quyền chỉ huy toàn bộ quân đội của chúng ta và dẫn dắt chúng ta trong cuộc chiến hiện tại."
+
+ war_of_religions.4.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.5.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.6.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.7.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.8.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.9.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.10.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.11.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.12.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.13.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.14.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.15.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.16.desc: "$war_of_religions.generals.generic$"
+
+ war_of_religions.17.title: "Vụ cướp [target_location.GetNameWithNoTooltip]"
+ war_of_religions.17.desc: "[target_location.GetRank.GetName] của [target_location.GetName] là một ổ kháng chiến chống lại chính nghĩa của chúng ta. Thành trì này của [ROOT.GetCountry.Custom('GetEnemyReligiousLeagueName')] và đức tin của họ cuối cùng đã đầu hàng trước cuộc bao vây của lực lượng chúng ta. Tướng của chúng ta đã ra lệnh quyết liệt là trừng phạt [target_location.GetRank.GetNameWithNoTooltip] để làm gương và cướp bóc nơi này mà không có bất kỳ hạn chế nào. Mặc dù tàn nhẫn, điều này có thể ngăn chặn nhiều người gia nhập [ROOT.GetCountry.Custom('GetEnemyReligiousLeagueName')] vì sợ bị chúng ta trả thù."
+ war_of_religions.17.a: "Một điều ác cần thiết."
+
+ war_of_religions.18.title: "Vụ cướp bóc [target_location.GetNameWithNoTooltip]"
+ war_of_religions.18.desc: "[target_location.GetRank.GetName] của [target_location.GetName] là nơi lưu giữ một [ShowBuildingTypeName('library')] tuyệt đẹp, bao gồm một số tác phẩm được coi là những tác phẩm hay nhất mà [target_location.GetOwner.GetCulture.GetLanguage] đã viết ra. Với [target_location.GetNameWithNoTooltip] hiện đang nằm trong tầm kiểm soát của chúng ta, chúng ta cũng có quyền đòi hỏi chiến lợi phẩm. Thật trùng hợp là những cuốn sách này sẽ là một sự bổ sung tuyệt vời cho [target_book_donation.GetOwner.GetCourtTitle] ở [target_book_donation.GetName]."
+ war_of_religions.18.a: "Các chiến binh có thể không đọc sách, nhưng họ hiểu giá trị của chúng."
+ opinion_gifted_heidelberg_books: "Những cuốn sách quý giá được tặng"
+
+ war_of_religions.19.title: "Cuộc tấn công cuối cùng của [target_ruler.GetNameWithNoTooltip]?"
+ war_of_religions.19.desc: "[target_ruler.GetName] đã dẫn [target_unit.GetName] vào trận chiến tại [target_location.GetName] với hy vọng giáng một đòn quyết định vào kẻ thù của chúng ta ở [ROOT.GetCountry.Custom('GetEnemyReligiousLeagueName')]. Tuy nhiên, ngay sau khi trận chiến bắt đầu, [target_ruler.GetSheHe] đã biến mất trong một màn sương mù dày đặc, khuất khỏi tầm nhìn của bất kỳ đơn vị đồng minh nào có thể hỗ trợ [target_ruler.GetHerHim]. Mặc dù số phận của [target_ruler.GetHerHis] hiện vẫn chưa rõ ràng, nhưng rất có thể [target_ruler.GetSheHe] sẽ không bao giờ xuất hiện trở lại."
+ war_of_religions.19.a: "Chúng ta cần phải tìm [target_ruler.GetHerHim] bằng mọi giá!"
+ war_of_religions.19.a.tt: "Trong trường hợp [target_ruler.GetNameWithNoTooltip] không xuất hiện trở lại, chúng ta sẽ có được sự đồng thuận từ anh chị em cùng đức tin, vì [target_ruler.GetSheHe] đã trả giá bằng mạng sống để bảo vệ đức tin của chúng ta."
+ defender_of_our_faith: "Người bảo vệ đức tin của chúng ta"
+
+ war_of_religions.1000.title: "Những rạn nứt trong hòa bình tôn giáo"
+ war_of_religions.1000.desc: "Kể từ khi cuộc Cải cách diễn ra ở [GetInternationalOrganization('hre').GetName], nền hòa bình tôn giáo đã trở nên bất ổn, nếu không muốn nói là bị các hoàng tử phá vỡ hoàn toàn. Tình hình hiện nay đã đến điểm bùng phát, và cả [ShowReligionAdjective('catholic')] lẫn các nước theo Cải cách đều bắt đầu thành lập các phe phái để bảo vệ đức tin của mình. Việc các hoàng tử ngày càng theo một giáo phái nhất định là một diễn biến đáng lo ngại, có thể nhanh chóng làm cho lập trường của họ trở nên cực đoan hơn. Trong thời điểm đầy nghi ngờ và lo lắng này, dường như không thể tránh khỏi một cuộc đối đầu giữa hai bên."
+ war_of_religions.1000.a: "Đế chế phải trường tồn!"
+ war_of_religions.1000.a.tt: "Trong [ShowSituationName('war_of_religions')] có thể liên kết với lợi ích của các thế lực [ShowReligionAdjective('catholic')] của [GetInternationalOrganization('hre').GetName] hoặc các thế lực Tin Lành đối lập."
+
+ war_of_religions.1001.title: "Liên hiệp và Liên đoàn"
+ war_of_religions.1001.desc: "Chúng tôi nhận thấy rõ ràng rằng [GetInternationalOrganization('hre').GetName] đã thất bại trong việc giải quyết các vấn đề tôn giáo của đế chế một cách thỏa đáng. Mỗi năm trôi qua, chúng tôi lại nghe những câu chuyện về các vị hoàng tử dị giáo lạm dụng quyền lực và đàn áp tín đồ, cả trong và ngoài biên giới. Chúng ta cần đảm bảo rằng họ không thể tiêu diệt tín đồ và tập hợp anh chị em cùng đức tin của chúng ta."
+ war_of_religions.1001.a: "Chúng ta phải bảo vệ đức tin của mình!"
+
+ war_of_religions.1002.title: "Xung đột ở [GetInternationalOrganization('hre').GetNameWithNoTooltip]"
+ war_of_religions.1002.desc: "Các hoàng tử của [GetInternationalOrganization('hre').GetName] đã tự xé nát mình trong tình trạng hỗn loạn sau cuộc Cải cách. Sự sa sút của họ vào các giáo phái và phe phái tôn giáo đã làm suy yếu toàn bộ đế chế và có thể mở ra cơ hội cho chúng ta... hoặc kéo chúng ta vào một cuộc xung đột với quy mô vượt xa trí tưởng tượng."
+ war_of_religions.1002.a: "Chúng tôi sẽ theo dõi sát sao tình hình."
+
+ war_of_religions.1200.title: "[target_character.GetLastNameWithNoTooltip]"
+ war_of_religions.1200.desc: "$war_of_religions.generals.generic$ [target_character.GetNameWithNoTooltip] đã cung cấp cho chúng tôi một khoản tiền hào phóng để thành lập một đội quân, nếu chúng tôi dự định phong cho [target_character.GetHerHim] chức vụ chỉ huy quân đội của chúng tôi."
+
+ war_of_religions.1201.title: "[target_character.GetNameWithNoTooltip], một kẻ phản bội?"
+ war_of_religions.1201.desc_generic: "đã cung cấp cho chúng tôi nhiều báo cáo liên quan đến lòng trung thành của [target_character.GetName], cho thấy rằng [target_character.GetSheHe] không còn trung thành với chính nghĩa của chúng ta và đã đàm phán các điều khoản hòa bình với kẻ thù của chúng ta. Phe ủng hộ thúc giục chúng ta cách chức [target_character.GetNameWithNoTooltip] khỏi vị trí [target_character.GetHisHer], tước bỏ mọi chức vụ chính thức của [target_character.GetHerHim] và ra lệnh xử tử [target_character.GetHerHis]."
+ war_of_religions.1201.desc.a: "[target_piccolomini.GetName] và [target_gallas.GetName] có $war_of_religions.1201.desc_generic$"
+ war_of_religions.1201.desc.b: "[target_piccolomini.GetName] có $war_of_religions.1201.desc_generic$"
+ war_of_religions.1201.desc.c: "[target_gallas.GetName] có $war_of_religions.1201.desc_generic$"
+ war_of_religions.1201.desc.d: "Một số nhân viên tổng hợp của chúng tôi có $war_of_religions.1201.desc_generic$"
+ war_of_religions.1201.a: "Họ nói đúng, [target_character.GetNameWithNoTooltip] là mối nguy hiểm cho sự nghiệp của chúng ta."
+ war_of_religions.1201.b: "[target_character.GetNameWithNoTooltip] là không thể thay thế!"
+
+ war_of_religions.1202.title: "Giải cứu [target_character.GetNameWithNoTooltip]"
+ war_of_religions.1202.desc: "[target_character.GetName], một trong những đối thủ đáng gờm nhất của chúng ta, dường như đã thất thế! Chúng ta đã nhận được báo cáo về việc [target_character.GetHerHis] bị giam giữ ở [target_location.GetName], nơi [target_character.GetSheHe] đang chờ [target_character.GetHerHis] bị hành quyết trong vòng sáu tháng. Nếu chúng ta hành động nhanh chóng và tiến về [target_location.GetNameWithNoTooltip], chúng ta có thể giải thoát [target_character.GetHerHim] và có khả năng thuyết phục [target_character.GetHerHim] gia nhập phe ta. Một nhiệm vụ nguy hiểm, nhưng một vị tướng [ShowReligionAdjective('catholic')] chiến đấu vì chính nghĩa của chúng ta có thể chứng tỏ là một tài sản quý giá."
+ war_of_religions.1202.a: "[target_character.GetSheHe|U] sẽ là một đồng minh đáng giá."
+ war_of_religions.1202.a.tt: "Nếu chúng ta chiếm dụng [target_location.GetName] trong vòng 6 tháng, chúng ta sẽ có cơ hội tự tuyển dụng [target_character.GetName]."
+
+ war_of_religions.1203.title: "[target_character.GetNameWithNoTooltip] Được giải phóng"
+ war_of_religions.1203.desc: "Chúng ta đã giải thoát vị tướng lừng danh [target_character.GetName]. Từng là kẻ thù của chúng ta và giờ đã mất đi vị thế, [target_character.GetSheHe] sẽ làm việc cho chúng ta và nhanh chóng kết thúc chiến tranh."
+ war_of_religions.1203.a: "Điều này chắc chắn sẽ xoay chuyển cục diện chiến tranh!"
+
+ war_of_religions.1204.title: "Việc thi hành [target_character.GetNameWithNoTooltip]"
+ war_of_religions.1204.desc: "[target_character.GetName] đã gặp [target_character.GetHerHis] kết cục là một con rắn phản bội, ô nhục ở [target_location.GetName]! Giờ đây, khi cuối cùng chúng ta đã thoát khỏi ảnh hưởng của [target_character.GetHerHis], chúng ta có thể tập trung hoàn toàn vào nỗ lực chiến tranh của mình một lần nữa."
+ war_of_religions.1204.a: "Cuối cùng thì chúng tôi cũng đã yên tâm."
+
+ war_of_religions.1205.desc: "Chúng ta đã thất bại trong việc giải cứu [target_character.GetName] khỏi nhà tù [target_character.GetHerHis] ở [target_location.GetName] kịp thời để ngăn chặn việc [target_character.GetHerHis] bị hành quyết. Chỉ có thời gian mới cho biết liệu việc từ bỏ cơ hội giải phóng [target_character.GetHerHim] có phải là quyết định đúng đắn hay không."
+ war_of_religions.1205.a: "Một kẻ thù đáng gờm đã chết theo cách tồi tệ nhất."
+
+ war_of_religions.1300.title: "Hiệp ước hòa bình Westphalia"
+ war_of_religions.1300.desc: "Sau một thời kỳ chiến tranh dài và mệt mỏi, các cuộc đàm phán hòa bình cuối cùng đã mang lại kết quả và kết thúc trong tình trạng chấp nhận được đối với tất cả các bên tham gia. Tin tức về hòa bình đang lan truyền nhanh chóng trong [GetInternationalOrganization('hre').GetName], khiến người dân đế chế cảm thấy nhẹ nhõm, vì các quốc gia bị chiến tranh tàn phá của họ cuối cùng cũng có thể bắt đầu phục hồi sau những cuộc cướp bóc và tàn phá của các đội quân thuộc bất kỳ phe phái nào. Các thành viên của cả [GetInternationalOrganization('protestant_union').GetName] và [GetInternationalOrganization('catholic_league').GetName] dường như hài lòng với sự thỏa hiệp, với sự nhiệt tình ban đầu hướng đến chiến thắng đã giảm bớt, đạt được ít nhất là hiện trạng và tự do tôn giáo cho cả lãnh thổ của họ và thần dân của đế chế theo tín ngưỡng của họ."
+ war_of_religions.1300.a: "Một chiến thắng cho ngoại giao!"
+
+ war_of_religions.1400.title: "[target_artist.GetNameWithNoTooltip]"
+ war_of_religions.1400.desc: "Số phận của những đứa trẻ bị chia cắt khỏi cha mẹ đã trở thành chuyện thường xuyên trong cuộc chiến hiện tại giữa [GetInternationalOrganization('protestant_union').GetName] và [GetInternationalOrganization('catholic_league').GetName]. [target_artist.GetName] là một trong những nạn nhân bất hạnh đó, vì [target_artist.GetSheHe] đã bị một đội quân cướp bóc bắt cóc và sống trong các trại quân lâu hơn ở quê nhà [ShowLocationName('hanau')] của [target_artist.GetHerHis]. [target_artist.GetSheHe|U] giờ đây đã tìm được đường vào đất nước chúng ta và bắt đầu trau dồi kỹ năng viết văn của mình. Có tin đồn rằng [target_artist.GetSheHe] đã xuất bản nhiều cuốn sách, nhưng chưa có cuốn sách nào mang tên [target_artist.GetHerHis] của chính mình."
+ war_of_religions.1400.a: "Hãy xem [target_artist.GetSheHe] sẽ xuất bản gì dưới tên [target_artist.GetHerHis]."
+ war_of_religions.1400.b: "[target_artist.GetSheHe|U] nên quay lại [target_artist.GetHerHis] cuộc sống lang thang!"
+
+ war_of_religions.1401.title: "$simplicius_simplicissimus$"
+ war_of_religions.1401.desc: "[target_artist.GetName] cuối cùng đã xuất bản cái mà [target_artist.GetSheHe] gọi là [target_artist.GetHerHis] kiệt tác, #italic Der Abentheuerliche Simplicissimus Teutsch#!, hay viết tắt là $simplicius_simplicissimus$.\n\n Mô tả chi tiết cuộc đời phiêu lưu của một người đàn ông, mất gia đình từ nhỏ, phục vụ trong cuộc chiến tranh tôn giáo của [GetInternationalOrganization('hre').GetName], nhiều chiến công của anh ta trong các chuyến du hành khắp [ShowContinentName('europe')], và cuối cùng là việc anh ta chọn cuộc sống ẩn dật. Cuốn tiểu thuyết của [target_artist.GetNameWithNoTooltip] là một tác phẩm châm biếm về các cuộc chiến tranh đã chia cắt đế chế trước đây và chúng ta nên trau chuốt [target_artist.GetHerHis] những nỗ lực cho [ShowLanguageName('german_language')] ngôn ngữ."
+ war_of_religions.1401.a: "Thật là một câu chuyện tuyệt vời và nực cười!"

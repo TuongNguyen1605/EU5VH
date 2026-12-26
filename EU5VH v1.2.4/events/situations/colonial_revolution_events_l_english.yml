@@ -1,0 +1,100 @@
+﻿l_english: 
+ colonial_revolution.1.title: "Không đánh thuế nếu không có sự đại diện"
+ colonial_revolution.1.desc: "Kể từ khi lãnh thổ của chúng ta được thành lập, chúng ta chỉ tồn tại để làm giàu cho [target_country.GetName] nước ngoài. Thật không may, chúng ta không nhận được sự đại diện bình đẳng nào cả trong các vấn đề [target_country.GetAdjectiveWithNoTooltip] lẫn các vấn đề của chính đất nước mình. Một số người đồng hương đáng kính nhất của chúng ta, được truyền cảm hứng bởi [ShowInstitutionName('enlightenment')], đang bàn về các lựa chọn khả thi để gây áp lực buộc quốc gia chủ quyền từ bỏ quyền lực, điều này có thể leo thang thành xung đột."
+ colonial_revolution.1.a: "Ý tưởng của [ShowInstitutionNameWithNoTooltip('enlightenment')] sẽ thắng thế!"
+ colonial_revolution.1.a.tt: "Trong tình huống này, một thuộc địa [subject|e] có thể thành lập một [international_organization|e] liên minh các thuộc địa cùng chí hướng, cố gắng gây áp lực buộc lãnh chúa của họ từ bỏ quyền kiểm soát hoặc giành độc lập trực tiếp."
+
+ colonial_revolution.2.title: "Những thuộc địa bất trị"
+ colonial_revolution.2.desc: "Với những ý tưởng của [ShowInstitutionName('enlightenment')] lan rộng như cháy rừng khắp thế giới, chúng ta đã nhận được những tin tức đáng lo ngại từ các thuộc địa của mình. Họ dường như đang thảo luận về những ý tưởng đáng lo ngại như quyền đại diện và quyền tự quyết. Mặc dù chúng ta không chắc những ý tưởng này bắt nguồn từ đâu, vì chúng ta luôn hành động vì lợi ích tốt nhất của họ, nhưng có vẻ như điều này sẽ không dễ dàng bỏ qua. Chúng ta nên lường trước sẽ gặp nhiều rắc rối hơn nữa trong việc giải quyết vấn đề với các thuộc địa của mình trong tương lai."
+ colonial_revolution.2.a: "Chúng ta chỉ có thể thương hại những người từ chối sự cai trị của chúng ta."
+
+ colonial_revolution.3.title: "Tìm kiếm tự do"
+ colonial_revolution.3.desc: "Sau một thời kỳ dài bị quản lý sai lầm dưới chế độ thuộc địa, chúng ta đã rơi vào tình trạng phân hóa. Sự khác biệt về văn hóa, xã hội và chính trị cùng với sự bóc lột liên tục đã khiến những người định cư mất niềm tin vào [target_overlord.GetName]. Sự khác biệt giữa các nhóm ủng hộ [target_overlord.Custom('GetMotherlandFatherland')] và những người định cư thích một chính quyền không bị ảnh hưởng bởi nước ngoài ngày càng trở nên rõ rệt và cố thủ hơn, và xung đột dường như là điều không thể tránh khỏi."
+ colonial_revolution.3.a: "Đây là một vấn đề nghiêm trọng."
+ colonial_revolution.3.b: "Lòng trung thành với [target_overlord.Custom('GetMotherlandFatherland')] sẽ giúp ích cho chúng ta rất nhiều."
+
+ colonial_revolution.4.title: "Hạn chế thương mại"
+ colonial_revolution.4.desc: "Mối quan hệ với các thuộc địa của chúng ta đã không ổn định trong một thời gian. Nhu cầu kinh tế của [ROOT.GetCountry.GetName] không thể bị bỏ qua và đòi hỏi một dòng chảy hàng hóa không ngừng từ nước ngoài. Tuy nhiên, nỗ lực của chúng ta nhằm thiết lập quyền kiểm soát kinh tế chặt chẽ đối với thần dân của mình đã gặp phải sự kháng cự dữ dội. Một số người dân thuộc địa đã thỉnh cầu chúng ta nới lỏng sự kiểm soát nghiêm ngặt đối với hàng hóa xuất nhập khẩu vào thị trường của họ và trao cho họ nhiều quyền kiểm soát hơn ở địa phương."
+ colonial_revolution.4.a: "Họ nên nêu vấn đề này lên trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
+ colonial_revolution.4.b: "Hãy nhượng bộ trước yêu cầu của họ."
+
+ colonial_revolution.5.title: "Tin đồn về cuộc nổi loạn"
+ colonial_revolution.5.desc: "Mặc dù có địa vị thấp hơn, các thuộc địa của chúng ta lại là nơi sinh sống của nhiều cá nhân tài năng và lôi cuốn. Chúng tôi vừa nhận được một số báo cáo về việc những người này họp mặt trong các cuộc họp được gọi là hội nghị thuộc địa, thảo luận về chính trị liên quan đến địa vị của họ và, theo lời đồn, khả năng tuyên bố độc lập mà không cần sự đồng ý của chúng tôi. Mặc dù đây chỉ là tin đồn, nhưng nếu không hành động ngay bây giờ, chúng ta có thể rơi vào thế yếu hơn sau này."
+ colonial_revolution.5.a: "Hãy cố gắng tìm một giải pháp ngoại giao."
+ colonial_revolution.5.b: "Họ không thể tự quyết định điều đó!"
+
+ colonial_revolution.6.title: "Giọng nói của [target_character.GetNameWithNoTooltip]"
+ colonial_revolution.6.desc: "[target_character.GetName], một diễn giả hùng hồn và nhân vật có tầm ảnh hưởng, đã bắt đầu khuấy động sự bất ổn ở [target_country.GetName]. Thông qua các bài phát biểu, thư từ và sự kích động công chúng đòi hỏi nhiều đại diện hơn, [target_character.GetSheHe] đặt câu hỏi về quyền lực của chúng ta và tập hợp những người khác tìm kiếm sự độc lập khỏi [target_overlord.GetLongName]. Mặc dù [target_character.GetSheHe] vẫn chưa công khai kêu gọi nổi dậy, nhưng tầm ảnh hưởng của [target_character.GetHerHis] ngày càng tăng lên."
+ colonial_revolution.6.a: "Yêu cầu [target_character.GetHerHis] dẫn độ từ chính quyền thuộc địa."
+ colonial_revolution.6.b: "Hãy để [target_character.GetHerHim] lên tiếng. Chỉ lời nói thôi không thể đánh bại chúng ta."
+ colonial_revolution.6.c: "Lên kế hoạch cho một vụ ám sát kín đáo."
+ assassination_of_target_character_tt: "Chúng tôi sẽ cố gắng ám sát [target_character.GetName]"
+
+ 
+ colonial_revolution.7.title: "[target_overlord.GetNameWithNoTooltip] Yêu cầu dẫn độ [target_character.GetLastNameWithNoTooltip]"
+ colonial_revolution.7.desc: "Một yêu cầu chính thức đã được gửi đến từ [target_overlord.GetName]. Họ yêu cầu dẫn độ ngay lập tức [target_character.GetName], viện dẫn tội phản loạn và kích động chống lại [target_overlord.GetFlavorRank]. Tin đồn cho rằng mục đích thực sự là để xử tử [target_character.GetHerHim] một cách nhanh chóng và công khai. Các cố vấn của chúng tôi đang chia rẽ, một số coi [target_character.GetHerHim] là một kẻ kích động nguy hiểm, số khác lại coi đó là tiếng nói của tự do."
+ colonial_revolution.7.a: "Hiện tại, chúng ta phải đồng ý."
+ colonial_revolution.7.b: "Không bao giờ!"
+ 
+ colonial_revolution.8.title: "[target_overlord.GetNameWithNoTooltip] Các hành vi chống lại chủ quyền của chúng ta"
+ colonial_revolution.8.desc: "[target_character.GetName] đã chết, bị hạ gục trong một vụ bạo lực thoạt đầu có vẻ ngẫu nhiên. Nhưng bằng chứng đã xuất hiện cho thấy âm mưu này có liên quan đến các đặc vụ theo lệnh của [target_overlord.GetName]. Sự tiết lộ này đã gây chấn động khắp [target_country.GetFlavorRank] của chúng ta, nơi [target_character.GetSheHe] đã trở thành biểu tượng nổi bật trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle|U]. Sự tử đạo giờ đây lại tiếp thêm sức mạnh cho chính phong trào mà họ muốn dập tắt."
+ colonial_revolution.8.a: "Những tên ngốc chết tiệt ở [target_overlord.GetNameWithNoTooltip]!"
+ 
+ colonial_revolution.9.title: "Vụ ám sát bất thành của [target_character.GetLastNameWithNoTooltip]"
+ colonial_revolution.9.desc: "Một âm mưu ám sát đã được thực hiện nhằm vào [target_character.GetName], nhưng [target_character.GetSheHe] đã thoát chết trong gang tấc. Kẻ ám sát bất thành đã bị bắt và trong quá trình thẩm vấn, hắn đã thú nhận có quan hệ với các đặc vụ của [target_overlord.GetName], lãnh chúa của chúng ta! Âm mưu này chỉ càng củng cố thêm ảnh hưởng của [target_character.GetShortNameWithNoTooltip], biến [target_character.GetHerHim] thành một huyền thoại sống trong khi biến [target_overlord.GetNameWithNoTooltip] thành kẻ phản diện trong mắt nhiều người trong [target_country.GetFlavorRank]."
+
+ colonial_revolution.10.title: "Yêu cầu loại bỏ"
+ colonial_revolution.10.desc: "Một phe phái ngày càng lớn mạnh trong [ROOT.GetCountry.GetFlavorRank] của chúng tôi đã kêu gọi loại bỏ [target_character.GetName], một thành viên của [ROOT.GetCountry.GetGovernment.GetCabinetTitle] bị coi là quá trung thành với [target_overlord.GetName] và thù địch với quyền tự trị địa phương. Các cáo buộc trải dài từ tham nhũng đến gián điệp trắng trợn. Yêu cầu rất rõ ràng: [target_character.GetSheHe] phải bị sa thải và giao cho [target_overlord.GetName]."
+ colonial_revolution.10.a: "Hãy gửi thư nêu rõ yêu cầu của chúng tôi."
+ colonial_revolution.10.b: "Chúng tôi sẽ giải quyết vấn đề này nội bộ."
+
+ colonial_revolution.11.title: "[target_country.GetNameWithNoTooltip] Yêu cầu dẫn độ [target_character.GetLastNameWithNoTooltip]"
+ colonial_revolution.11.desc: "Một yêu cầu chính thức đã được gửi đến từ [target_country.GetName]. Họ yêu cầu dẫn độ ngay lập tức [target_character.GetName], viện dẫn tội phản loạn và kích động chống lại [target_country.GetFlavorRank]. Tin đồn cho rằng mục đích thực sự là loại bỏ [target_character.GetHerHim] một cách nhanh chóng nhằm lan rộng tinh thần cách mạng. Các cố vấn của chúng ta đang chia rẽ, một số coi [target_character.GetHerHim] là một thống đốc quan trọng, số khác lại tìm cách xoa dịu thần dân thuộc địa của chúng ta."
+ colonial_revolution.11.a: "Đã dẫn độ [target_character.GetHerHim]."
+ colonial_revolution.11.b: "Chúng ta sẽ không chấp nhận những yêu sách của một thuộc địa tầm thường!"
+ scales_with_character_abilities_tt: "Sự mất mát của [government_power|e] sẽ tỷ lệ thuận với ảnh hưởng và [total_ability|e] của [target_character.GetName]"
+
+ colonial_revolution.12.title: "Luật dân chủ"
+ colonial_revolution.12.desc: "Trong khi thế giới đang bị cuốn hút bởi khát vọng ly khai của các thuộc địa khỏi ách thống trị, sự cai trị ổn định và vững chắc của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] không hề bị thần dân của chúng ta bỏ qua. Sự ngưỡng mộ mà [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHim] khơi dậy trong thần dân khiến nhiều người hài lòng với sự cai trị của chúng ta."
+ colonial_revolution.12.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ colonial_revolution.13.title: "Không có người lãnh đạo"
+ colonial_revolution.13.desc: "Thông thường, thần dân của chúng ta có thể đoàn kết dưới sự lãnh đạo của người đứng đầu. Thật không may, kể từ khi [ROOT.GetCountry.GetGovernment.GetPreviousRuler.GetName] qua đời, chúng ta đã thiếu đi một người lãnh đạo rõ ràng và thần dân của chúng ta có thể nảy sinh những ý tưởng nguy hiểm về tự do và chủ quyền."
+ colonial_revolution.13.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ colonial_revolution.14.title: "Một con đường hòa bình phía trước"
+ colonial_revolution.14.desc: "Trong thời đại của [ShowSituationName('colonial_revolution')], xung đột giữa kẻ thống trị và thần dân là điều phổ biến và luôn đe dọa gây ra đổ máu bất cứ khi nào có cơ hội. Một nhóm người, bao gồm cả những người định cư ở [target_colony.GetName] và trên chính vùng đất của chúng ta, đã đưa ra một đề xuất để cứu cả hai quốc gia khỏi tương lai khủng khiếp này. Bằng cách giải phóng [target_colony.GetNameWithNoTooltip] khỏi các nghĩa vụ của họ và ký một tuyên bố chính thức về liên minh, chúng ta có thể đảm bảo một tương lai thịnh vượng cho cả chúng ta và [target_colony.GetNameWithNoTooltip]."
+ colonial_revolution.14.a: "Chúng ta sẽ cùng nhau đối mặt với tương lai."
+ colonial_revolution.14.b: "Chúng tôi muốn duy trì mối quan hệ như hiện tại."
+
+ colonial_revolution.15.desc.generic: "Trong một cuộc họp gần đây của [ROOT.GetCountry.GetGovernment.GetCabinetTitle], một cuộc tranh cãi gay gắt đã nổ ra giữa [target_character.GetName] và [target_character_2.GetName]."
+ colonial_revolution.15.desc.generic_2: "Rõ ràng là chúng ta không thể tiếp tục ủng hộ cả hai trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] của mình và sẽ phải cam kết trừng phạt một trong hai."
+ colonial_revolution.15.title: "Sự bè phái trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle]"
+ colonial_revolution.15.desc.subject: "$colonial_revolution.15.desc.generic$ [target_character.GetNameWithNoTooltip], một người ủng hộ trung thành của lãnh chúa chúng ta, đã cáo buộc [target_character_2.GetNameWithNoTooltip] bất trung và phá hoại mối quan hệ chung của chúng ta. [target_character_2.GetNameWithNoTooltip] đáp trả bằng những cáo buộc về việc lợi dụng người dân thường của chúng ta vì lợi ích nước ngoài. $colonial_revolution.15.desc.generic_2$"
+ colonial_revolution.15.desc.overlord: "$colonial_revolution.15.desc.generic$ [target_character.GetNameWithNoTooltip] đã từng bày tỏ quan điểm rất hòa giải về các thuộc địa của chúng ta và lập luận rằng chúng ta nên thay đổi lập trường để bớt bóc lột hơn. Vì điều này, [target_character.GetSheHe] đã gặp phải sự phản đối mạnh mẽ từ [target_character_2.GetNameWithNoTooltip], người lập luận rằng việc bóc lột là cần thiết cho sự thịnh vượng của chính chúng ta. $colonial_revolution.15.desc.generic_2$"
+ colonial_revolution.15.a: "[target_character.GetNameWithNoTooltip] có lập luận tốt hơn."
+ colonial_revolution.15.b: "Chúng tôi tin tưởng vào quan điểm của [target_character_2.GetNameWithNoTooltip]."
+
+ colonial_revolution.1000.title: "Tự do cần sự hỗ trợ"
+ colonial_revolution.1000.desc: "Cuộc đấu tranh giành tự do của chúng ta không thể tự mình đạt được và cần nguồn kinh phí đáng kể. May mắn thay, những kẻ xấu xa [target_overlord.GetLongName] đã tự tạo ra nhiều kẻ thù. Một trong những kẻ thù của chúng, [target_rival.GetName], hy vọng sẵn sàng đầu tư vào sự sụp đổ của đối thủ. Chỉ cần một chút thuyết phục, chúng ta có thể nhận được nguồn kinh phí đáng kể cho mục đích của mình."
+ colonial_revolution.1000.a: "Tiền bạc là nguồn lực quan trọng nhất mà chúng ta cần."
+ colonial_revolution.1000.b: "Chúng ta cần thêm binh lính để chiến đấu bảo vệ tự do."
+ colonial_revolution.1000.c: "Họ nên tham gia vào nỗ lực chiến tranh của chúng ta."
+ colonial_revolution.1000.d: "Nghĩ lại thì, chúng ta không cần sự giúp đỡ của họ."
+ ar_gain_money_tt: "Nếu họ chấp nhận, chúng tôi sẽ nhận được một phần thu nhập của họ."
+ ar_gain_manpower_tt: "Nếu họ chấp nhận, chúng ta sẽ nhận được một phần nhân lực của họ."
+ ar_gain_alliance_tt: "Nếu họ chấp nhận, chúng ta sẽ liên minh với họ."
+
+ colonial_revolution.1001.title: "[target_colony.GetNameWithNoTooltip] Yêu cầu trợ giúp"
+ colonial_revolution.1001.desc: "Người dân nghèo ở [target_colony.GetName] đang phải chịu đựng sự cai trị độc đoán của [target_overlord.GetName]. Một phái đoàn ngoại giao của [target_colony.GetNameWithNoTooltip] hiện đã thỉnh cầu chúng tôi hỗ trợ nỗ lực giành độc lập của họ, nhưng họ yêu cầu một khoản đóng góp lớn và chúng tôi chưa chắc mình có thể hỗ trợ họ được hay không."
+ colonial_revolution.1001.a: "Mọi cách để làm suy yếu đối thủ."
+ colonial_revolution.1001.b: "Không, chúng ta không muốn những ý niệm về tự do của họ lan rộng đến chúng ta."
+
+ colonial_revolution.1002.title: "Phản hồi của [target_rival.GetNameWithNoTooltip]"
+ colonial_revolution.1002.desc.common: "Các nhà ngoại giao của [target_rival.GetNameWithNoTooltip] có câu trả lời cho chúng tôi về yêu cầu hỗ trợ của chúng tôi."
+ colonial_revolution.1002.accepted.desc: "$colonial_revolution.1002.desc.common$ Họ đã hứa sẽ sát cánh cùng chúng ta trong cuộc đấu tranh chống lại [target_overlord.GetName]. Cùng nhau, chúng ta sẽ phá hủy xiềng xích áp bức trói buộc chúng ta với kẻ thống trị."
+ colonial_revolution.1002.desc: "$colonial_revolution.1002.desc.common$ Những kẻ hèn nhát từ chối hỗ trợ chúng tôi và bỏ mặc chúng tôi tự xoay xở trong cuộc đấu tranh chống lại [target_overlord.GetAdjective] sự áp bức."
+ colonial_revolution.1002.a: "Họ là một đồng minh quý giá cho sự nghiệp của chúng ta."
+ colonial_revolution.1002.b: "Dù sao thì chúng ta cũng không cần đến chúng."
+ got_aid_tt: "Chúng tôi đã nhận được viện trợ"
+ not_got_aid_tt: "Chúng tôi không nhận được viện trợ"

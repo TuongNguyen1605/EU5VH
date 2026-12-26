@@ -1,0 +1,57 @@
+﻿l_english: 
+
+  italian_wars.1.title: "Các cuộc chiến tranh Ý"
+  italian_wars.1.desc.a: "Những thế lực ngầm sau cánh cửa đóng kín và những âm mưu không ngừng nghỉ của các quốc gia lớn khác xung quanh [ShowRegionName('italy_region')] đã dẫn đến một cuộc khủng hoảng ngoại giao chưa từng có. Kết quả là, quyền kiểm soát của chúng ta đối với bán đảo và ảnh hưởng của chúng ta trên đó đang bị đặt dấu hỏi. Trong thời điểm nguy hiểm này, chúng ta không được chùn bước. Chiến thắng ở [ShowRegionNameWithNoTooltip('italy_region')] chắc chắn sẽ đảm bảo vị thế của chúng ta trong số các cường quốc!"
+  italian_wars.1.desc.b: "Chiến tranh đã đến [ShowRegionName('italy_region')]. Cờ hiệu của những kẻ chinh phục ngoại quốc kéo đến để cướp đoạt sự giàu có to lớn nằm trong bán đảo của chúng ta. Chưa bao giờ khu vực của chúng ta lại rơi vào cuộc tranh giành quyền lực khốc liệt như vậy, khi các cường quốc vây quanh nhà chúng ta như những con kền kền đói khát. Đã đến lúc người dân chúng ta phải cầm gươm và khiên lên để bảo vệ tự do của mình, nếu không chúng ta sẽ trở thành nạn nhân của tham vọng bành trướng của ngoại quốc..."
+  italian_wars.1.a: "Số phận đã an bài."
+  italian_wars_explanation_tooltip1: "Trong thời gian này, các bang ở [ShowRegionNameWithNoTooltip('italy_region')] sẽ có thể tự vệ bằng cách tham gia một #italic Liên đoàn Ý#!.\n"
+  italian_wars_explanation_tooltip2: "Các nước ngoài có thể thành lập #italicLiên đoàn nước ngoài#! của riêng họ nhằm mục đích mở rộng ảnh hưởng của họ trong khu vực.\n"
+  italian_wars_explanation_tooltip3: "[rivals|e] và [enemies|e] của #italic các nhà lãnh đạo Liên minh nước ngoài#! có thể can thiệp để hỗ trợ #italic các Liên minh Ý#! thông qua chiến tranh hoặc viện trợ dưới hình thức tiền xu và binh lính\n"
+  italian_wars_explanation_tooltip4: "Lãnh đạo của mỗi Liên đoàn sẽ được quyền truy cập vào [ShowPeaceTreatyTypeName('dissolve_league_peace_deal')] [peace_treaty|e]"
+  italian_wars.1.historical_info: "Các cuộc chiến tranh Ý (1494-1559) là một loạt các cuộc xung đột bạo lực nhằm xác định quyền thống trị nước Ý, chủ yếu do Pháp và Tây Ban Nha tiến hành, với sự tham gia của phần lớn châu Âu trong cuộc đụng độ quyền lực này. Chúng bắt đầu khi Charles VIII của Pháp xâm lược Ý vào năm 1494, chiếm Naples, nhưng Maximilian I của Habsburg, Isabella của Castile và Ferdinand của Aragon, các vị vua Công giáo của Tây Ban Nha, đã nhanh chóng đến viện trợ Giáo hoàng để đánh đuổi ông ta. Vua Pháp sau đó chiếm lại Milan, Genoa và Naples vào năm 1499, nhưng Tây Ban Nha đã đánh đuổi họ khỏi Naples vào năm 1503, khẳng định quyền kiểm soát của mình đối với miền Nam nước Ý, và Giáo hoàng Julius II đã thành lập một liên minh để đẩy lùi quân Pháp khỏi miền Bắc nước Ý. Vài năm sau, Francis I của Pháp khôi phục lại yêu sách của Pháp đối với Milan, và chiếm được thành phố này vào năm 1515, nhưng vào năm 1525, ông đã thua một trận chiến quyết định ở Pavia trước Hoàng đế Charles V, cũng là Vua Charles I của Tây Ban Nha, và bị bắt làm tù binh. Francis I được trả tự do sau khi chính thức từ bỏ mọi yêu sách của Pháp tại Ý, nhưng sau đó ông đã liên minh với Anh, Giáo hoàng, Venice và Florence, dẫn đến việc quân lính Đức của Charles V cướp phá Rome năm 1527, một hiệp ước hòa bình với Giáo hoàng, và lễ đăng quang của Charles V tại Bologna năm 1529. Các cuộc chiến cuối cùng kết thúc vào năm 1559 với Hiệp ước Cateau-Cambrésis, để lại nhà Habsburg Tây Ban Nha làm thế lực thống trị ở Ý trong 150 năm."
+  italian_wars.2.title: "Chấm dứt chiến sự"
+  italian_wars.2.desc: "Dưới sự cai trị hà khắc của [target_character.GetName], lũ kền kền của [target.GetName] đã đồng ý ký hiệp ước hòa bình trắng dưới sự đe dọa xâm lược từ quân đội của [actor.GetName]..."
+  italian_wars.2.a: "Một kết quả thú vị."
+  iw_we_are_safe_for_now_tt: "Hiện tại chúng ta vẫn an toàn..."
+
+  italian_wars.4.title: "Lời mời tham gia một giải đấu"
+  italian_wars.4.desc: "Căng thẳng đang leo thang trong khu vực của chúng ta, và thực tế chiến tranh đã trở nên quá nghiệt ngã đối với người dân chúng ta. Để đáp trả cuộc tấn công khủng bố do quân xâm lược nước ngoài gây ra, [actor.GetName] đã quyết định thành lập [target_io.GetName]. Kể từ đó, họ đã gửi lời mời đến chúng ta, một vấn đề có tầm quan trọng ngoại giao tối cao..."
+  italian_wars.4.a: "Chúng tôi chấp nhận!"
+  italian_wars.4.b: "Chúng ta không thể mạo hiểm tính trung lập của mình."
+  italian_wars.4.c: "Chúng tôi trung thành với [target_country.GetNameWithNoTooltip]!"
+
+  italian_wars.5.title: "Sự can thiệp của nước ngoài"
+  italian_wars.5.desc: "Có vẻ như cuộc đấu tranh hiện tại của chúng ta chống lại một liên đoàn nước ngoài hùng mạnh đã thu hút sự chú ý của một thế lực lớn khác. Do đó, [target_character.GetName] đã đồng ý tham gia cuộc đấu tranh của chúng ta chống lại [target.GetName]."
+  italian_wars.5.a: "Một diễn biến thú vị!"
+
+  italian_wars.7.title: "[actor.GetNameWithNoTooltip] Can thiệp!"
+  italian_wars.7.desc: "Bọn chó đáng nguyền rủa tự xưng là [actor.GetLongName] đã gửi cho chúng ta một tối hậu thư. Rõ ràng, cuộc chiến của chúng ta chống lại [target_country.GetName] đã thúc đẩy chúng hành động chống lại chúng ta! Chúng yêu cầu một nền hòa bình trắng ngay lập tức nếu không chúng sẽ gia nhập phe kẻ thù của chúng ta!"
+  italian_wars.7.a: "Sẽ có đổ máu."
+  italian_wars.7.b: "Chúng tôi miễn cưỡng đồng ý..."
+
+  italian_wars.9.title: "Hỗ trợ từ [actor.GetNameWithNoTooltip]"
+  italian_wars.9.desc: "Một sứ giả từ [actor.GetName] đã đến triều đình của chúng ta, mang theo tin tức về sự giúp đỡ của họ đối với cuộc chiến phòng thủ đang diễn ra của chúng ta. Họ có vẻ quan tâm đến cán cân quyền lực và do đó họ sẵn lòng giúp đỡ chúng ta."
+  italian_wars.9.a: "Chúng ta tạm thời liên minh chống lại kẻ thù chung..."
+
+  italian_wars.10.title: "Cân bằng cán cân"
+  italian_wars.10.desc: "Cuộc chiến dai dẳng đang tàn phá vùng đất [target.GetName] đe dọa cán cân quyền lực ở [ShowRegionName('italy_region')]. Chúng ta không thể cho phép một Liên minh khác thiết lập cứ điểm trong khu vực, bằng cái giá của chúng ta. Do đó, chúng ta đã quyết định gửi viện trợ đến [target.GetLongNameWithNoTooltip], để củng cố chính nghĩa bảo vệ vùng đất của họ khỏi kẻ thù của chúng ta."
+  italian_wars.10.a: "Hãy gửi người đến cho quân đội của họ."
+  italian_wars.10.b: "Họ sẽ nhận được một đồng tiền có giá trị."
+
+  italian_wars.100.title: "Kết thúc các cuộc chiến tranh Ý"
+  italian_wars.100.desc: "Hàng thập kỷ đấu tranh và cuộc chiến không ngừng nghỉ để bảo vệ khu vực của chúng ta đã kết thúc dưới sự lãnh đạo của Liên minh hùng mạnh. Bóng ma của quân xâm lược nước ngoài không còn ám ảnh biên giới của chúng ta nữa, khi nhân dân ta hướng về tương lai, vạch ra con đường thịnh vượng cho muôn đời!"
+  italian_wars.100.a: "Fortius quo fidelius!"
+  iw_gain_5_trust_with_every_member_tt: "Chúng ta sẽ giành được #G 5#! [trust|e] với mỗi [member|e] đội #italic khác của chúng ta tại Giải vô địch Ý#!"
+  iw_send_aid_tt: "Chúng tôi sẽ lựa chọn hỗ trợ người được chọn [country|e] thông qua một mã thông báo [manpower|e] hoặc [gold|e]"
+
+  italian_wars.200.desc: "Cuộc chiến tranh Ý được mong đợi từ lâu cuối cùng đã kết thúc. Với sự tan rã của tất cả các liên minh nước ngoài tìm cách khuất phục đất nước chúng ta, hòa bình và thịnh vượng đã trở lại bán đảo của chúng ta. Con đường đã được mở ra cho sự vươn lên của chúng ta với tư cách là những người chủ thực sự của [ShowRegionName('italy_region')]."
+  italian_wars.200.a: "Kỷ nguyên của [target_country.GetNameWithNoTooltip] vừa mới bắt đầu!"
+
+  italian_wars.300.title: "Chiến thắng của [target_io.GetNameWithNoTooltip] trong [ShowRegionNameWithNoTooltip('italy_region')]"
+  italian_wars.300.desc: "Bất chấp sự kháng cự quyết liệt và không khoan nhượng trong nhiều thập kỷ, [ShowRegionName('italy_region')] giờ đây nằm vững chắc và phần lớn trong tầm kiểm soát của chúng ta. Những kẻ tìm cách can thiệp vào kế hoạch của chúng ta giờ đây co rúm lại sau những bức tường cao, chạy trốn trước sự tiến quân của các đạo quân hùng mạnh của chúng ta. Hôm nay đánh dấu một kỷ nguyên mới của khu vực và tuyên bố chủ quyền không thể chối cãi của chúng ta đối với nó!"
+  italian_wars.300.a: "[target_character.GetNameWithNoTooltip] muôn năm!"
+
+  italian_wars.400.title: "[ShowCultureGroupNameWithNoTooltip('italian_group')] Bế tắc"
+  italian_wars.400.desc: "Bất chấp những nỗ lực hết sức của chúng tôi nhằm thay đổi tình hình đang diễn ra ở [ShowSituationName('italian_wars')], dường như các quốc gia trong đó, cũng như bất kỳ thế lực xâm lược nước ngoài nào, đều thất bại trong việc thống nhất khu vực hoặc thậm chí thực sự gia tăng ảnh hưởng của họ..."
+  italian_wars.400.a: "Chiến tranh, nó có ích lợi gì?"
+  end_the_italian_wars_stalemate_tt: "[ShowSituationNameWithNoTooltip('italian_wars')] sẽ kết thúc trong bế tắc..."

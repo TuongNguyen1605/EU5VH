@@ -1,0 +1,44 @@
+﻿l_english: 
+ flavor_byz_ser.1.title: "Một bạo chúa quyền lực"
+ flavor_byz_ser.1.entry: "$flavor_byz_ser.1.title$"
+ flavor_byz_ser.1.desc: "Phần lớn [ROOT.GetCountry.GetAdjective] [ShowProvinceDefinitionName('vardar_province')] được cai trị bởi [target_character.GetName], một lãnh chúa quyền lực nổi tiếng, nắm giữ ảnh hưởng to lớn và gần như độc lập. Mặc dù [target_character.GetSheHe] hiện đang trung thành với [ROOT.GetCountry.GetFlavorRank], nhưng những người cai trị giàu có và có quyền lực như vậy hiếm khi tôn trọng sự cai trị của những kẻ thống trị họ trong thời gian dài. \n\n Có tin đồn rằng [target_character.GetNameWithNoTooltip] đang cân nhắc từ bỏ [target_character.GetHerHis] thân phận chư hầu để đổi lấy các tước hiệu ở [target_country2.GetLongName], hoặc thậm chí có thể ở [target_country3.GetLongName]."
+ flavor_byz_ser.1.a: "Sự bất đồng chính kiến như vậy là lý do tại sao chúng ta cần nhiều quyền lực hơn trong tay [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ flavor_byz_ser.1.a.entry: "Sự bất đồng chính kiến như vậy là lý do tại sao chúng ta cần nhiều quyền lực hơn trong tay người cầm quyền."
+ flavor_byz_ser.1.b: "Chúng ta phải đảm bảo lòng trung thành [target_character.GetHerHis]."
+ flavor_byz_ser.1.b.entry: "Chúng ta phải đảm bảo lòng trung thành của anh ta."
+
+ flavor_byz_ser.2.title: "$flavor_byz_ser.1.title$"
+ flavor_byz_ser.2.entry: "$flavor_byz_ser.2.title$"
+ flavor_byz_ser.2.desc: "Vùng đất [ShowProvinceDefinitionName('vardar_province')], từng thuộc sở hữu của [ROOT.GetCountry.GetLongName] hùng mạnh, từ lâu đã rơi vào tay man rợ. Giờ đây, sau nhiều thập kỷ, chúng ta có thể có cơ hội giành lại nó thông qua một đồng minh không ngờ tới. \n\n[target_character.GetName], một [target_country.GetAdjective] lãnh chúa cai trị [origin_country.GetName], dường như [target_character.GetHerHis] có những ưu tiên đúng đắn. Mặc dù trên danh nghĩa trung thành với [target_country.GetLongNameWithNoTooltip], nhưng gián điệp của chúng ta báo cáo rằng lòng trung thành [target_character.GetHerHis] rất dễ thay đổi và [target_character.GetSheHe] có thể bị lung lay về phía chúng ta bằng cách sử dụng một số thủ đoạn bất chính."
+ flavor_byz_ser.2.a: "Hãy tắm [target_character.GetHerHim] bằng vàng!"
+ flavor_byz_ser.2.a.entry: "Hãy tặng anh ấy thật nhiều vàng!"
+
+ flavor_byz_ser.3.title: "$flavor_byz_ser.1.title$"
+ flavor_byz_ser.3.entry: "$flavor_byz_ser.3.title$"
+ flavor_byz_ser.3.desc: "[target_character.GetName], sau khi đã thể hiện [target_character.GetHerselfHimself] xuất sắc trong một cuộc nội chiến đẫm máu [target_country2.GetAdjective], đã nắm giữ nhiều quyền lực và ảnh hưởng trong [ROOT.GetCountry.GetAdjective] [ShowProvinceDefinitionName('vardar_province')]. Mặc dù là một [ShowSubjectTypeName('vassal')] của [target_country.GetName], [target_character.GetHerHis] cai trị trên thực tế là độc lập nhờ [ShowSocietyDirectionName('decentralization')] của [target_country.GetNameWithNoTooltip]. [target_character.GetSheHe] sẵn sàng trở thành người quyết định ngôi vua trong khu vực."
+ flavor_byz_ser.3.a: "Quyền lực thường dẫn đến tha hóa, và quyền lực chuyên chế càng làm tha hóa một cách chuyên chế hơn."
+
+ SER_strumica_was_released: "[origin_country.GetName] đã được phát hành như là [ShowSubjectTypeName('vassal')] của chúng ta. Nếu chúng ta duy trì [subject_loyalty|e] của họ, chúng ta sẽ có thể ngay lập tức sáp nhập họ vào đầu #W 1341#!"
+ SER_threat_of_secession: "Nếu [origin_country.GetName] có ít hơn #Y 50.0%#! [subject_loyalty|e] vào đầu #W 1341#!, họ sẽ thay đổi lòng trung thành và trở thành [ShowSubjectTypeName('vassal')] của [target_country2.GetName]"
+ SMC_player: "Vì [origin_country.GetName] là người chơi, quyết định cuối cùng hoàn toàn phụ thuộc vào lựa chọn của họ trong [event|e] tương ứng."
+ BYZ_threat_of_secession: "Nếu [origin_country.GetName] có ít hơn #Y 50.0%#! [subject_loyalty|e] vào đầu #W 1341#!, họ sẽ thay đổi lòng trung thành và trở thành [ShowSubjectTypeName('vassal')] của [ROOT.GetCountry.GetName]"
+ SMC_threat_of_secession: "Vào năm #W 1341#!, chúng ta sẽ có thể lựa chọn trở thành một [ShowSubjectTypeName('vassal')] của [target_country2.GetName]. Tùy thuộc vào [subject_loyalty|e] của chúng ta, việc chọn cái này thay vì cái kia có thể tốn [stability|e]"
+
+ flavor_byz_ser.4.title: "Thời khắc phán xét"
+ flavor_byz_ser.4.desc: "Nhiều năm đã trôi qua và [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã được các sứ giả [target_country2.GetAdjective] đến thăm nhiều lần. Mục tiêu của họ là đẩy chúng ta ra xa [target_country.GetName] và hướng về [target_country2.GetFlavorRank] ở phía nam. Tuy nhiên, chúng ta có thể nhìn thấu sự can thiệp của họ và sẽ không dễ dàng bị lung lay bởi những lời hứa suông của họ. Đây cuối cùng là quyết định của chúng ta, và bất kể chúng ta đứng về phía quốc gia nào, điều này sẽ ảnh hưởng đến khu vực [ShowRegionName('balkan_region')] trong nhiều thập kỷ tới."
+ flavor_byz_ser.4.a: "Lòng trung thành của chúng tôi sẽ không bị nghi ngờ."
+ flavor_byz_ser.4.b: "Cần phải có sự thay đổi."
+
+ flavor_byz_ser.5.title: "Số phận của [origin_country.GetLongNameWithNoTooltip]"
+ flavor_byz_ser.5.desc: "Bất chấp tất cả những tin đồn về sự [origin_country.GetAdjective] bất trung, hóa ra mối [ShowCultureName('serbian_culture')] ràng buộc giữa các ông trùm và [target_country.GetAdjective] nhà nước còn sâu sắc hơn cả lòng tham của họ... Ngay cả khi [target_country2.GetAdjective] can thiệp, [origin_country.GetGovernment.GetRulerTitle] của [origin_country.GetNameWithNoTooltip] vẫn không hề lay chuyển — [origin_country.GetNameWithNoTooltip] sẽ vẫn là một phần của [target_country.GetLongNameWithNoTooltip]."
+ flavor_byz_ser.5.byz: "Than ôi, một ngày nào đó chúng ta sẽ tái chiếm nó..."
+ flavor_byz_ser.5.ser: "Đúng như dự đoán."
+ flavor_byz_ser.5.ser_annex: "Các vùng đất sẽ được tái hợp nhất."
+
+
+ flavor_byz_ser.6.title: "$flavor_byz_ser.5.title$"
+ flavor_byz_ser.6.desc: "Một cuộc xung đột ngoại giao đã xảy ra giữa [target_country.GetName] và [target_country2.GetLongName], và một sự kiện thực sự bất thường đã xảy ra! Các lãnh chúa của [origin_country.GetName] đã đứng về phía [target_country2.GetNameWithNoTooltip], đồng thời thề trung thành với kẻ thù của những người chủ cũ của họ. Hiếm khi các lãnh chúa lại có gan phản bội chủ nhân của mình! \n\n [origin_country.GetGovernment.GetRulerTitle] của [origin_country.GetNameWithNoTooltip] đã quyết định số phận của [ShowProvinceDefinitionName('vardar_province')] — [origin_country.GetNameWithNoTooltip] sẽ không còn cúi đầu trước [target_country.GetNameWithNoTooltip] nữa, vì tương lai của họ nằm trong tay [target_country2.GetNameWithNoTooltip]."
+ flavor_byz_ser.6.byz: "Họ đã lựa chọn đúng đắn."
+ flavor_byz_ser.6.ser: "Sẽ có người phải chịu trách nhiệm về việc này!"
+
+ SMC_remains_vassal_of_serbia: "[origin_country.GetName] vẫn là một [ShowSubjectTypeName('vassal')] của [target_country.GetName]"

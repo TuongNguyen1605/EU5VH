@@ -1,0 +1,145 @@
+﻿l_english: 
+ hussite_wars: "Chiến tranh Hussite"
+ hussite_wars_desc: "Một loạt các xung đột giữa những người theo [ShowReligionName('hussite')] và [ShowReligionName('catholic')] đã nhanh chóng leo thang thành một cuộc chiến tranh toàn diện vì chính bản sắc của đất nước."
+ recognized_hussites_tt: "Chúng ta đã giành chiến thắng trong #Y Chiến tranh Hussite#!"
+ has_not_had_this_situation_before_tt: "Điều này [situation|e] chưa từng xảy ra trước đây"
+ DEFENDERS_CATHOLICISM: "Phòng thủ [alliance|e] chống lại $BOH$"
+ DEFENDERS_HUSSITISM: "Phòng thủ [alliance|e] chống lại $PAP$"
+ bohemia_and_pope_at_war_with_both_being_leaders_tt: "[GetCountry('BOH').GetName] và [GetCountry('PAP').GetName] đang chiến tranh với nhau và mỗi bên [country|e] là [war_leader|e] của phe mình."
+ HERETICS_KILLED: "Các trường hợp tử vong tại tòa án"
+ HERETICS_CONVERTED: "Chuyển đổi Tòa án"
+ loc_key_desc_tribunal: "Trong [ShowSituationName('hussite_wars')] [situation|e], kẻ thù của [ShowReligionName('hussite')] có quyền truy cập vào [unit|e] [action|e] [ShowUnitAbilityName('hussite_tribunal')] độc nhất trên [locations|e] do [ShowReligionAdjective('catholic')] [enemy|e] điều khiển. Hành động này sẽ [convert|e] một số [ShowReligionAdjectiveWithNoTooltip('hussite')] [pops|e] trong khi tiêu diệt những người khác."
+
+ hussite_wars.1.title: "Hội thánh của [jan_zelivsky_scope.GetNameWithNoTooltip]"
+ hussite_wars.1.entry: "Hội thánh của Jan Želivský"
+ HUSSITE_WARS_SIDE_BOHEMIA: "[THIS.GetLocation.GetOwner.GetLongName|Y] đang hỗ trợ [GetCountry('BOH').GetLongName] trong [ShowSituationName('hussite_wars')]!"
+ HUSSITE_WARS_SIDE_POPE: "[THIS.GetLocation.GetOwner.GetLongName|Y] phản đối [GetCountry('BOH').GetLongName] trong [ShowSituationName('hussite_wars')]!"
+ pope_hw_tt: "Đây là [GetCountry('PAP').GetGovernment.GetRulerTitle], quyết tâm tiêu diệt [ShowReligionName('hussite')]!"
+ boh_hw_tt: "Đây là [GetCountry('BOH').GetLongName], những người bảo vệ [ShowReligionName('hussite')]!"
+ recent_tribunal_tt: "Một [ShowUnitAbilityName('hussite_tribunal')] đã được tổ chức ở đây trong #Y 5#! năm qua"
+
+ convert_heretics_hw_action: "Chuyển đổi lực"
+ convert_heretics_hw_action_desc: "Áp lực từ bên ngoài từ những kẻ thù dị giáo không thể không được đáp trả! Chúng ta phải bảo vệ truyền thống và đức tin của mình bằng cách thực thi kỷ luật và các hoạt động nghiêm ngặt trên khắp [actor.GetFlavorRank] của chúng ta."
+ 
+ demand_donation_key: "Thời kỳ chiến tranh và xung đột đang chờ đợi người dân chúng ta, khi chúng ta nỗ lực giành lấy vị thế và bảo vệ biên giới của mình. Vì mục đích đó, chúng ta sẽ yêu cầu sự đóng góp từ các thành viên giàu có nhất của..."
+ demand_noble_donations_hw_action: "Yêu cầu quyên góp cao quý"
+ demand_noble_donations_hw_action_desc: "$demand_donation_key$ giới quý tộc."
+ 
+ demand_clergy_donations_hw_action: "Yêu cầu quyên góp văn phòng phẩm"
+ demand_clergy_donations_hw_action_desc: "$demand_donation_key$ giáo sĩ."
+
+ demand_burgher_donations_hw_action: "Yêu cầu quyên góp từ các thương nhân"
+ demand_burgher_donations_hw_action_desc: "$demand_donation_key$ những người dân thành thị."
+
+ prepare_defenses_hw_action: "Chuẩn bị hệ thống phòng thủ"
+ prepare_defenses_hw_action_desc: "Bọn [ShowReligionName('catholic')] sẽ sớm tàn phá vùng đất của chúng ta trong cuộc truy tìm điên cuồng để thống trị tôn giáo. Sẽ là khôn ngoan nếu chúng ta đảm bảo mỗi tỉnh đều được bảo vệ bởi hệ thống phòng thủ vững chắc."
+
+ align_with_moderates_help_hw_action: "Hãy đồng hành cùng phe ôn hòa."
+ align_with_moderates_help_hw_action_desc: "Con đường ngoại giao và khoan dung chắc chắn sẽ thu hút được cái nhìn thiện cảm hơn đối với chính nghĩa của chúng ta, ngay cả từ những quốc gia quỳ gối trước [ShowReligionName('catholic')]."
+
+ align_with_radicals_help_hw_action: "Liên kết với phe cấp tiến"
+ align_with_radicals_help_hw_action_desc: "Chúng ta đơn độc chống lại một biển người dị giáo, hàm răng chúng đang ngấu nghiến gặm nhấm biên giới lãnh thổ của chúng ta. Nhân dân phải tự mình đứng vững và áp dụng chính sách không khoan nhượng và cuồng tín đối với kẻ thù."
+
+ join_the_papal_side_hw_action: "Đứng về phía [GetCountry('PAP').GetLongNameWithNoTooltip]"
+ join_the_papal_side_hw_action_desc: "Chúng ta có bổn phận tham gia cùng [GetCountry('PAP').GetLongName] trong cuộc đấu tranh của họ để xóa bỏ dị giáo khỏi mặt đất [ShowContinentName('europe')]!"
+
+ join_the_hussite_side_hw_action: "Đứng về phía [GetCountry('BOH').GetLongNameWithNoTooltip]"
+ join_the_hussite_side_hw_action_desc: "Chúng ta không nên đứng nhìn một cách thờ ơ khi [GetCountry('PAP').GetLongName] gây ra những hành động tàn bạo ghê tởm đối với những người kém may mắn hơn. Do đó, chúng ta phải bảo vệ [GetCountry('BOH').GetLongName] và ngăn chặn các cuộc thập tự chinh [GetCountry('PAP').GetAdjectiveWithNoTooltip] vô lý!"
+
+ hw_province_gains_hw_heretic_conversions_modifier_tt: "Người được chỉ định [province|e] sẽ được hưởng [ShowModifier('hw_heretic_conversions_modifier')] trong #Y 10#! năm"
+ prepare_defenses_hw_action_tt: "Mỗi [location|e] trong khu vực [province|e] được chỉ định sẽ được hưởng [ShowModifier('hw_prepared_defenses_modifier')] trong #Y 15#! năm và nếu có thể, một [ShowBuildingTypeName('castle')] sẽ được xây dựng trong [province_capital|e] với giá #G -90%#! của chi phí cơ bản"
+ countries_less_likely_to_join_against_us_tt: "Hàng xóm của chúng ta [countries|e] sẽ #G ít có khả năng #! tham gia chiến tranh chống lại chúng ta chừng nào [ShowModifier('promoted_moderates_modifier')] còn hoạt động"
+ countries_more_likely_to_join_against_us_tt: "Hàng xóm của chúng ta [countries|e] sẽ #R có nhiều khả năng #! tham gia chiến tranh chống lại chúng ta chừng nào [ShowModifier('promoted_radicals_modifier')] còn hoạt động"
+ catholic_victory_tt: "[ShowReligionAdjectiveWithNoTooltip('catholic')] Chiến thắng"
+ hussite_victory_tt: "[ShowReligionAdjectiveWithNoTooltip('hussite')] Chiến thắng"
+ reignite_the_fires_of_crusade_tt: "Quan hệ giữa [GetCountry('BOH').GetLongNameWithNoTooltip] và [ShowReligionAdjectiveWithNoTooltip('catholic')] [countries|e] sẽ xấu đi và nhiều người có thể sẽ tham gia vào phe của chúng ta trong thời gian tới."
+ income_depends_on_estate_power_tt: "Lợi ích [gold|e] đạt được phần lớn sẽ phụ thuộc vào [estate_power|e] của [estate|e] này"
+
+ join_current_war_against_papal_states_tt: "Chúng tôi sẽ tham gia vào [war|e] đang diễn ra của [GetCountry('BOH').GetLongName] chống lại [GetCountry('PAP').GetLongName]"
+ join_current_war_against_bohemia_tt: "Chúng tôi sẽ tham gia vào [war|e] đang diễn ra của [GetCountry('PAP').GetLongName] chống lại [GetCountry('BOH').GetLongName]"
+ HRE_EMPEROR_SUPPRESSES_HERESY_DESC: "Với tư cách là [GetUniqueInternationalOrganization('hre').GetLeaderTitle], chúng ta có nhiệm vụ trấn áp [ShowReligionName('hussite')] dị giáo trong [GetUniqueInternationalOrganization('hre').GetName]"
+ HRE_MEMBER_SUPPRESSES_HERESY_DESC: "Là thành viên của [GetUniqueInternationalOrganization('hre').GetName], chúng tôi có động lực để chống lại dị giáo trong [GetUniqueInternationalOrganization('hre').GetName]"
+ CATHOLIC_RELUCTANCE_JOIN_HERETICS_DESC: "Chúng tôi ngần ngại cầm vũ khí chiến đấu cùng những kẻ dị giáo [ShowReligionAdjective('hussite')] chống lại [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle]"
+
+
+
+
+
+
+#########
+
+
+ hussite_wars.1.desc.generic: "Đám đông giận dữ do [jan_zelivsky_scope.GetName] dẫn đầu đã tràn xuống đường phố [target_boh_capital_scope.GetName], kiến nghị mở rộng quyền lợi và yêu cầu hội đồng thành phố tha bổng cho một số tù nhân [ShowReligionAdjective('hussite')]."
+ hussite_wars.1.desc: "$hussite_wars.1.desc.generic$ Thật không may, thẩm phán và tùy tùng của ông đã từ chối các yêu cầu của người biểu tình, dẫn đến bạo lực bùng phát trong một vòng luẩn quẩn của việc cải cách bị đình trệ và các cuộc nổi dậy của đám đông. Có lẽ đã đến lúc chúng ta phá vỡ vòng luẩn quẩn này..."
+ hussite_wars.1.desc.other_heresy: "$hussite_wars.1.desc.generic$ Hội đồng phần lớn [ROOT.GetCountry.GetReligion.GetAdjective] rất thông cảm với [ShowReligionAdjectiveWithNoTooltip('hussite')] anh em của họ, nhưng [ShowReligionAdjective('catholic')] các đặc vụ lại cố gắng phá hoại để làm suy yếu lý tưởng của họ. Cho dù chúng ta quyết định trung thành với đức tin của mình hay ủng hộ [ShowReligionNameWithNoTooltip('hussite')], một điều chắc chắn là: [ShowReligionAdjectiveWithNoTooltip('catholic')] thế giới sẽ coi chúng ta là mối đe dọa dị giáo cần phải bị tiêu diệt..."
+ hussite_wars.1.a: "Chết cho [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle]!"
+ hussite_wars.1.b: "Chúng ta không thể để xảy ra sai sót [ShowReligionNameWithNoTooltip('catholic')]..."
+ hussite_wars.1.c: "Đã đến lúc chúng ta phải cầm kiếm chống lại những kẻ phản bội trong hàng ngũ của chúng ta!"
+ end_hussite_wars_situation_tt: "Điều này sẽ ngăn chặn [ShowSituationName('hussite_wars')] [situation|e]"
+ pap_gets_hussite_wars.2_tt: "Sự kiện '#Y Các cuộc biểu tình của người Hussite ở [target_boh_capital_scope.GetNameWithNoTooltip]#!' diễn ra vì [target_pope_country.GetName]"
+ boh_every_neighboring_country_tt: "Mọi [country|e] không phải đồng minh giáp biên giới với chúng ta hoặc bất kỳ [subjects|e] nào của chúng ta sẽ mất [ShowBiasValue('violated_congress_of_visegrad_modifier')|+=0] [opinion|e] về phía chúng ta"
+ hussite_rebellion_tooltip: "Mỗi [pop|e] tiếp theo [ShowReligionName('hussite')] sẽ tập hợp sức mạnh và hỗ trợ [hussite_rebel_scope.GetName]"
+ 
+ hussite_wars.2.title: "[ShowReligionAdjectiveWithNoTooltip('hussite')] Các cuộc biểu tình ở [target_boh_capital_scope.GetNameWithNoTooltip]"
+ hussite_wars.2.desc: "Tin tức đến từ [target_country.GetLongName] cho biết bạo loạn đã bao trùm toàn bộ lãnh thổ! Những tín đồ bất mãn của [ShowReligionName('hussite')] đã xuống đường, ném các quan chức của họ ra khỏi cửa sổ và đòi công lý cũng như sự công nhận thay mặt cho Tòa Thánh.\n\n Nếu không được kiểm soát, tình hình có thể vượt khỏi tầm kiểm soát và gây ra những ảnh hưởng lan rộng khắp [ShowReligionAdjective('catholic')] thế giới, chúng ta không thể tỏ ra yếu đuối khi cả thế giới đang theo dõi..."
+ hussite_wars.2.a: "Chúng ta sẽ thanh tẩy tà giáo của chúng!"
+ hussite_wars.2.b: "Chúng ta hãy nhận ra phong trào của họ..."
+ every_neighbor_of_bohemia_gets_hussite_wars.3_tt: "Sự kiện '#Y Lời kêu gọi chiến đấu mộ đạo#!' diễn ra cho mọi [ShowReligionAdjective('catholic')] quốc gia láng giềng không phải đồng minh của [target_country.GetName]"
+ hussite_wars.6_happens_for_catholic_champion_scope_tt: "Sự kiện '#Y Thanh kiếm của [ShowReligionName('catholic')]#!' diễn ra trong [catholic_champion_scope.GetName]"
+ hussite_supremacy_tt: "Người Hussite sẽ giành chiến thắng trong [ShowSituationName('hussite_wars')] [situation|e]"
+
+ hussite_wars.3.title: "Lời kêu gọi chiến đấu đầy lòng thành kính"
+ hussite_wars.3.desc: "Trong nỗ lực diệt trừ dị giáo, [GetCountry('PAP').GetGovernment.GetRulerTitle] đã cầm vũ khí chống lại người dân [target_country.GetName]. Ông ta yêu cầu chúng ta làm tròn bổn phận [ShowReligionAdjective('catholic')] của mình và cầm vũ khí chống lại dị giáo ghê tởm này. Dù chúng ta quyết định thế nào, chúng ta cũng phải thận trọng để không tạo ra kẻ thù mạnh mẽ trong cuộc theo đuổi vinh quang mộ đạo vô ích."
+ hussite_wars.3.a: "Cầm vũ khí lên!"
+ hussite_wars.3.b: "Chúng ta đừng vội vàng hành động."
+
+ hussite_wars.4.title.hussite_victory: "[ShowReligionAdjectiveWithNoTooltip('hussite')] Chiến thắng trong [ShowSituationNameWithNoTooltip('hussite_wars')]"
+ hussite_wars.4.title.catholic_victory: "[ShowReligionAdjectiveWithNoTooltip('catholic')] Chiến thắng trong [ShowSituationNameWithNoTooltip('hussite_wars')]"
+ hussite_wars.4.a.desc: "Cuộc đấu tranh của chúng tôi để được đối xử bình đẳng và công nhận từ các nhà chức trách [ShowReligionAdjective('catholic')] đã thành công. Việc bảo vệ người dân và đức tin của chúng tôi đã đạt được kết quả và giờ đây chúng tôi đòi được chỗ ngồi bình đẳng tại bàn đàm phán châu Âu."
+ hussite_wars.4.b.desc: "Vị đắng của thất bại vẫn còn vương trên môi chúng ta, khi chúng ta buộc phải thừa nhận quyền lực tối cao của Giáo hội [ShowReligionAdjective('catholic')]. Chúng ta đã có một giấc mơ mà chúng ta biết là chính nghĩa nhưng trước sự tham nhũng và cái ác, chúng ta đã chùn bước, than ôi, điều đó đã không thành hiện thực..."
+ hussite_wars.4.c.desc: "Cuộc thập tự chinh chống lại dị giáo của chúng ta đã được đền đáp bằng thành công thiêng liêng. Ngọn lửa của [ShowReligionName('hussite')] đã bị dập tắt trong [GetCountry('BOH').GetLongName], và quyền uy chính trực của [ShowReligionName('catholic')] đã được khôi phục trên khắp các vùng đất trung tín. Hãy để thế giới thấy rằng quyết tâm của Giáo hội là không thể lay chuyển."
+ hussite_wars.4.d.desc: "Bất chấp sự chính nghĩa của chúng ta, những người theo [ShowReligionName('hussite')] đã thắng thế ở [target_capital.GetNameWithNoTooltip]. [GetCountry('BOH').GetLongName] nổi lên từ cuộc xung đột này với sự tự tin, niềm tin dị giáo của họ được mọi người công nhận. Chúng ta phải chấp nhận nền hòa bình cay đắng này và tìm một con đường khác để khôi phục sự thống nhất của [ShowReligionName('catholic')]."
+ hussite_wars.4.e.desc: "Bóng tối của thất bại bao trùm lên sự nghiệp [ShowReligionAdjectiveWithNoTooltip('hussite')] của chúng ta. Mặc dù đã sát cánh cùng anh em chúng ta ở [GetCountry('BOH').GetLongName], nhưng lực lượng [ShowReligionName('catholic')] đã thắng thế và trật tự cũ đã được khôi phục. Tuy nhiên, niềm tin của chúng ta vẫn vững vàng, và những lý tưởng mà chúng ta đã chiến đấu vì chúng không thể dễ dàng bị dập tắt."
+ hussite_wars.4.a: "Đức tin chân chính của chúng ta sẽ chiến thắng!"
+ hussite_wars.4.b: "Trong tín ngưỡng và chiến tranh, mọi thứ đều công bằng..."
+ hussite_wars.4.c: "Giáo hội đã chiến thắng!"
+ hussite_wars.4.d: "Tà giáo vẫn còn tồn tại..."
+ hussite_wars.4.e: "Niềm tin của chúng ta vẫn vững vàng, ngay cả khi thất bại."
+
+ hussite_wars.5.title: "Người một mắt [target_character.GetLastNameWithNoTooltip]"
+ hussite_wars.5.entry: "Žižka một mắt"
+ hussite_wars.5.desc: "Một trong những thủ lĩnh nổi bật nhất của chúng ta trên chiến trường, [target_character.GetName] có lịch sử phục vụ nhân dân ta trong những thời điểm khó khăn này. Tin đồn trong doanh trại cho biết [target_character.GetHerHim] bị mất một mắt do mũi tên của binh lính đối phương. Theo lời kể của nhân chứng, thay vì rút lui hoặc đầu hàng, [target_character.GetSheHe] chỉ đơn giản là rút mũi tên ra và tiếp tục chiến đấu.\n\n Bất chấp những thương tích, [target_character.GetSheHe] đã trở thành một vị chỉ huy tài ba và hiện mong muốn được thăng chức và dẫn dắt nhiều binh lính hơn nữa giành được những chiến thắng vĩ đại. Nếu chúng ta muốn giáng một đòn mạnh mẽ vào kẻ thù, chúng ta phải nghiêm túc xem xét việc tôn vinh [target_character.GetHerHim] như một anh hùng dân tộc, một biểu tượng cho sự kháng cự của chúng ta chống lại [ShowReligionName('catholic')]."
+ hussite_wars.5.a: "Một người hùng vĩ đại trong lúc chúng ta cần nhất."
+ hussite_wars.5.historical_info: "Còn được biết đến với tên Jan Žižka z Trocnova a Kalicha, ông là một nhà lãnh đạo quân sự nổi bật trong thế kỷ 15, được ca ngợi là một trong những nhân vật quan trọng nhất của phong trào Hussite. Ông đã dẫn dắt quân Hussite giành được nhiều chiến thắng bằng các chiến thuật quân sự sáng tạo, bao gồm cả việc sử dụng xe chiến để phòng thủ cơ động. Tài năng chiến lược và khả năng lãnh đạo lôi cuốn của ông là chìa khóa dẫn đến thành công của họ trong các cuộc thập tự chinh do Giáo hội Công giáo phát động."
+ 
+ hussite_wars.6.title: "Thanh kiếm của [ShowReligionNameWithNoTooltip('catholic')]"
+ hussite_wars.6.desc: "Trong những thời điểm khó khăn, khi đức tin của chúng ta bị đe dọa bởi những kẻ dị giáo bên ngoài, gánh nặng của một cuộc thập tự chinh mới chống lại những kẻ muốn làm hại dân chúng ngoan đạo của chúng ta lại đặt lên vai chúng ta.\n\nDo đó, người đứng đầu [ShowReligionName('catholic')] đã yêu cầu chúng ta giương cao ngọn cờ của cuộc chiến nhiệt thành và chính nghĩa trong cuộc đấu tranh của họ chống lại [GetCountry('BOH').GetLongName]."
+ hussite_wars.6.a: "Chúng ta sẽ tiêu diệt những kẻ dị giáo này!"
+ hussite_wars.6.b: "Chúng tôi không phải là chó săn của Giáo hoàng!"
+
+ hussite_wars.7.title: "Hoàn cảnh khốn khổ của những người [ShowReligionAdjectiveWithNoTooltip('hussite')] trung thành"
+ hussite_wars.7.desc: "Một sứ giả đầy thương tích đã đến được triều đình của chúng ta. Anh ta mang đến tin tức về cuộc thập tự chinh tàn bạo của [GetCountry('PAP').GetName] chống lại [GetCountry('BOH').GetName]. Những câu chuyện về sự tàn bạo, đất đai bị thiêu rụi và giao tranh không ngừng nghỉ đã tràn ngập các đường phố khi binh lính và nông dân đụng độ lẫn nhau.\n\nSứ giả ca ngợi mối liên kết giữa hai quốc gia chúng ta, mối liên kết anh em, khi anh ta yêu cầu chúng ta đến giúp đỡ người dân đang đẫm máu của anh ta. [GetCountry('BOH').GetNameWithNoTooltip] kêu gọi giúp đỡ!"
+ hussite_wars.7.a: "Và [GetCountry('POL').GetNameWithNoTooltip] sẽ trả lời. Tập hợp kỵ binh!"
+ hussite_wars.7.b: "Đây là một quyết định không khôn ngoan..."
+ teutons_hussite_wars_tt: "Sự kiện '#Y Lời kêu gọi chiến đấu đầy lòng mộ đạo#!' diễn ra vì [GetCountry('TEU').GetLongName]"
+
+ hussite_wars.8.title: "Kẻ thù chung"
+ hussite_wars.8.desc: "Đồng bào ta đang tuyệt vọng. Khi quân đội dị giáo đang tấn công dữ dội vào thành trì, nhiều mối thù hằn cay đắng xưa giữa các nhân vật nổi bật đã được gác lại khi chúng ta đoàn kết chống lại lòng tham và sự thiển cận của kẻ thù. Sức mạnh của quyết tâm và lòng mộ đạo sẽ đảm bảo rằng chúng ta sẽ vượt qua được trở ngại nguy hiểm này, đánh bại những kẻ muốn làm hại nhân dân và đức tin của chúng ta, đồng thời giành chiến thắng và lấy lại vinh quang xưa và sự tôn trọng xứng đáng."
+ hussite_wars.8.a: "Hãy chiến đấu lên, hỡi những người con trai và con gái của [GetCountry('BOH').GetNameWithNoTooltip]!"
+ boh_clergy_donation_tt: "Khoản quyên góp này của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] nhằm mục đích nâng cao tinh thần của người dân chúng ta."
+ hussite_wars.8.b: "Chúng tôi sẽ tăng cường truyền bá giáo lý của mình chống lại [ShowReligionNameWithNoTooltip('catholic')]."
+ hussite_wars.8.c: "Hãy hướng tới [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] trong những thời điểm khó khăn này..."
+
+ hussite_wars.9.title: "Cuộc thập tự chinh mới chống lại [ShowReligionNameWithNoTooltip('hussite')]"
+ hussite_wars.9.desc: "Tai họa mang tên [ShowReligionName('hussite')] là một sự xúc phạm đến thế giới thiêng liêng và thánh thiện của chúng ta, một tai họa nguy hiểm đe dọa sự thống nhất của đức tin và trật tự thiêng liêng. Những giáo lý dị giáo của chúng gieo rắc sự bất hòa và làm ô uế những giáo lý thiêng liêng được [ShowReligionName('catholic')] gìn giữ qua nhiều thế hệ. Sự thách thức như vậy không thể dung thứ. Nhiệm vụ thiêng liêng của chúng ta là tập hợp quân đội của [ShowReligionNameWithNoTooltip('catholic')] ngay lập tức, tiến lên với quyết tâm không lay chuyển để dập tắt tà giáo này trước khi nó lan rộng hơn nữa. Bằng cách loại bỏ ảnh hưởng của chúng, chúng ta sẽ bảo tồn sự thuần khiết của niềm tin và khôi phục sự hài hòa thiêng liêng cho những vùng đất dưới sự chăm sóc thiêng liêng của chúng ta."
+ hussite_wars.9.a: "Ra trận!"
+ hussite_wars.9.b: "Chúng ta có thể chờ đợi thêm một thời gian nữa."
+ explain_situation_peace_treaty_tt: "Trong [war|e] này, chúng ta có thể loại bỏ [ShowReligionName('hussite')] thông qua [ShowPeaceTreatyTypeName('force_convert')] và [ShowPeaceTreatyTypeName('supress_hussite_faith')] [peace_treaties|e] và chấm dứt [ShowSituationName('hussite_wars')]"
+
+ hussite_wars.10.title: "[ShowSituationNameWithNoTooltip('hussite_wars')]"
+ hussite_wars.10.desc: "Sự trỗi dậy của [ShowReligionName('hussite')] đã đẩy [target_bohemia.GetName] trở thành kẻ bị ruồng bỏ của thế giới [ShowReligionAdjective('catholic')], khi nó đang chênh vênh trên bờ vực. Việc hành quyết [GetCharacter('boh_jan_hus').GetName] không những không dập tắt được sự bất đồng mà còn làm cho nó thêm mạnh mẽ. Những nhà thuyết giáo dị giáo giờ đây tập hợp cả [GetCountry('BOH').GetGovernment.GetEstateName('peasants_estate')] và [GetCountry('BOH').GetGovernment.GetEstateName('nobles_estate')], kêu gọi một Giáo hội mới thoát khỏi quyền lực của [target_location1.GetName]. \n\n [GetCountry('BOH').GetFlavorRank] rơi vào tình trạng bất ổn khi [target_location2.GetName] bùng cháy với lòng nhiệt thành cải cách. Đối với các thành viên của [GetUniqueInternationalOrganization('hre').GetName], đây không chỉ là một cuộc nổi loạn đơn thuần. Đó là một dị giáo có quân đội, một cuộc nổi dậy có mục đích. Nếu [target_bohemia.GetNameWithNoTooltip] thắng thế, sự lây nhiễm có thể lan rộng ra ngoài biên giới của nó, đe dọa chính sự thống nhất của [ShowReligionGroupName('christian')]."
+ hussite_wars.10.a: "Hãy cầm vũ khí lên, hỡi những người có đức tin!"
+ hussite_wars.10.historical_info: "Các cuộc chiến tranh Hussite (1419-1434) là một loạt các cuộc xung đột tôn giáo và dân sự ở Bohemia, bắt nguồn từ việc hành quyết Jan Hus, một nhà cải cách người Séc đã chỉ trích Giáo hội Công giáo. Những người theo ông, được gọi là người Hussite, yêu cầu cải cách, bao gồm việc cho phép tất cả mọi người được hiệp thông và một Giáo hội quốc gia độc lập khỏi Rome. Cuộc chiến đã đẩy các phe phái Hussite cực đoan chống lại những người trung thành với Công giáo và các đội quân thập tự chinh do Hoàng đế La Mã Thần thánh và Giáo hoàng phái đến. Mặc dù bị áp đảo về số lượng, người Hussite đã sử dụng các chiến thuật sáng tạo và sự đoàn kết nội bộ để liên tục đánh bại kẻ thù, buộc Giáo hội cuối cùng phải đàm phán và nhượng bộ một số điều khoản nhất định."
+
+ #Rebels
+ hussite_rebellion: "Cuộc nổi dậy Hussite"

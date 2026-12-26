@@ -1,0 +1,12 @@
+﻿l_english: 
+ movements.10.title: "Latinitas"
+ movements.10.desc: "Để kỷ niệm sự trở lại của Đế chế La Mã vĩ đại, những công dân trung thành nói tiếng [ShowLanguageFamilyName('romance_language_family')] của [target_location.GetName] đã được tiếp thêm sức sống với những ý tưởng về ngôn ngữ [ShowLanguageName('latin_language')] và nền văn hóa [ShowCultureName('roman_culture')] cổ đại.\n\n Những người La Mã mới này tìm cách khôi phục lại vinh quang của Đế chế La Mã. Họ tự hào về di sản của mình và mong muốn lan tỏa văn hóa và tầm ảnh hưởng của họ trên khắp thế giới."
+ movements.10.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ movements.10.b: "Chúng tôi cũng vậy [ShowCultureNameWithNoTooltip('roman_culture')]!"
+ movements.10.tt: "[ShowMovementDefinitionName('roman_culture_movement')] xuất hiện trong [target_location.GetName]"
+
+ movements.20.title: "Sự phát ra của Đấng Duy Nhất"
+ movements.20.desc: "Một nhóm các học giả và triết gia của [ShowMovementDefinitionName('hellenism_religion_movement')] đã bắt đầu giảng dạy rằng chân lý tối cao không nằm ở kinh sách mà ở lý trí: tất cả sự tồn tại đều bắt nguồn từ Đấng Duy Nhất, thông qua sự phát ra của trí tuệ thần thánh, xuống thế giới vật chất của chúng ta.\n\nDựa trên Plato, Plotinus và Proclus, những nhà tư tưởng này cẩn thận lưu ý những điểm tương đồng với [ShowReligionGroupName('christian')]. Họ nói rằng Đấng Duy Nhất không khác biệt nhiều so với Chúa: vĩnh hằng, vượt ra ngoài mọi sự quy chiếu, là nguồn gốc của mọi sự tồn tại.\n\nTuy nhiên, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lại trở nên cảnh giác, lên án nó là chủ nghĩa [ShowReligionAdjective('hellenism_religion')] ngoại giáo thấp hèn.\n\nLiệu chúng ta sẽ cho phép sự phục hưng triết học này phát triển mạnh mẽ, hay sẽ tìm cách dập tắt nó?"
+ movements.20.a: "Việc tìm kiếm Đấng Duy Nhất dẫn đến chân lý."
+ movements.20.b: "Triết lý này dẫn dắt linh hồn con người lạc lối."
+ movements.20.tt: "[ShowMovementDefinitionName('hellenism_religion_movement')] lan rộng trong [ROOT.GetCountry.GetCapital.GetName]"

@@ -1,0 +1,27 @@
+﻿l_english: 
+ council_of_trent.2.title: "$council_of_trent$ Kết thúc"
+ council_of_trent.2.desc: "Công đồng $council_of_trent$ được triệu tập với hy vọng hòa giải các giáo hội ly khai khác nhau đã nổi lên sau cuộc Cải cách [ShowReligionAdjective('lutheran')], nhưng sau một loạt các cuộc tranh luận và đàm phán dường như vô tận, kết quả vẫn không đi đến kết luận. Cuối cùng, quyết định đã được đưa ra là giải tán Công đồng. Cầu xin Chúa thương xót linh hồn những người không được trở lại Giáo hội."
+ council_of_trent.2.a: "Hòa giải chỉ là ảo tưởng."
+ council_of_trent.2.b: "Sự hoán cải tự nó đã là một sự hòa giải."
+ council_of_trent.2.c: "Rốt cuộc thì chúng ta cũng không khác nhau là mấy."
+
+ council_of_trent.3.title: "Số phận của Lễ hội những kẻ ngốc"
+ council_of_trent.3.desc: "Tục lệ truyền thống của Lễ hội của những kẻ ngốc, nơi người dân thường bầu ra một giám mục giả để diễu hành trên đường phố, đã bị [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chỉ trích nặng nề. Họ cáo buộc đó là sự phá hoại quyền lực của chúng ta và cho rằng việc lạm dụng hoán đổi vai trò đang tràn lan. Kỳ lạ thay, đây cũng là quan điểm của một số nhà cải cách [ShowReligionAdjective('lutheran')]. Nếu chúng ta lên án tục lệ này bằng một sắc lệnh chính thức do [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] ký, chúng ta có thể thể hiện sự sẵn sàng thích ứng với phong trào cải cách đang diễn ra [ShowContinentName('europe')], đồng thời xoa dịu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] của chính mình."
+ council_of_trent.3.a: "Cấm hành vi đó."
+ disables_feast_of_fools: "Điều này vô hiệu hóa sự kiện 'Lễ hội của những kẻ ngốc' cho [ShowReligionAdjective('catholic')] [countries|e]"
+ council_of_trent.3.b: "Đây chỉ là trò đùa vô hại thôi, cứ để nó tiếp diễn!"
+
+ council_of_trent.1000.title: "Cuộc Cải cách Đức tin [ShowReligionAdjectiveWithNoTooltip('catholic')]"
+ council_of_trent.1000.desc: "Những thành công của phong trào [ShowReligionAdjective('lutheran')] không thể tiếp tục không bị thách thức. [target_character.GetHeSheFormal|U] đã giao nhiệm vụ cho một ủy ban gồm các hồng y giải quyết những thách thức do phong trào này đặt ra - trong khi [ShowReligionAdjective('catholic')] đức tin không được thỏa hiệp, [target_character.GetHeSheFormal] và hầu hết các hồng y đều sẵn lòng thừa nhận rằng một số [ShowReligionAdjectiveWithNoTooltip('lutheran')] lời phàn nàn là có cơ sở. Ví dụ, không thể phủ nhận rằng việc các giám mục thường xuyên vắng mặt và sự sa đọa trần tục của giới giáo sĩ là một vết nhơ đối với danh tiếng của Giáo hội. Do đó, một Công đồng sẽ được triệu tập tại Trent để thảo luận về cách tốt nhất để cải cách Giáo hội nhằm đáp ứng thách thức của những người cải cách và bắt đầu quá trình Phản Cải cách."
+ council_of_trent.1000.a: "Triệu tập $council_of_trent$"
+ council_of_trent.1000.tt: "Thư mời sẽ được gửi đến tất cả [ShowReligionAdjectiveWithNoTooltip('catholic')] [countries|e]"
+ allow_law_changes_tt: "[laws|e] của [THIS.GetInternationalOrganization.GetName] giờ đây có thể được thay đổi và mọi [member|e] đều có thể đề xuất [ShowResolutionName('policy_vote')]"
+
+ council_of_trent.1001.title: "$council_of_trent$"
+ council_of_trent.1001.desc: "[target_character.GetHeSheFormal|U] đã mời chúng tôi tham dự $council_of_trent$ để thảo luận về những cải cách cần thiết nhằm khắc phục sự tham nhũng và những tai ương khác của Giáo hội. Công đồng sẽ thảo luận về những gì cấu thành [ShowReligionAdjective('lutheran')] dị giáo và xem xét định nghĩa về giáo huấn của Giáo hội trong các lĩnh vực Kinh thánh và Truyền thống, Tội nguyên tổ, Sự công chính hóa, Các bí tích, Thánh Thể trong Thánh lễ và việc tôn kính các thánh. Công đồng cũng sẽ cố gắng giải đáp [ShowReligionAdjectiveWithNoTooltip('lutheran')] các tranh chấp bằng cách xem xét các biện pháp hạn chế những hành vi đã làm hoen ố danh tiếng của Giáo hội, chẳng hạn như việc các giám mục thường xuyên vắng mặt và nhiều hành vi trụy lạc thế tục khác nhau của giáo sĩ."
+ council_of_trent.1001.a: "Chúng ta cần cân nhắc kỹ lập trường của mình."
+
+ council_of_trent.1002.title: "Một Hội đồng [ShowReligionAdjectiveWithNoTooltip('catholic')]"
+ council_of_trent.1002.desc: "[GetCountry('PAP').GetGovernment.GetRulerTitle] đã triệu tập một hội đồng nhằm giải quyết các vấn đề được phơi bày bởi cuộc Cải cách. Mặc dù ý định cải cách [GetInternationalOrganization('catholic_church').GetName] của một số thành viên [ShowReligionAdjective('catholic')] có vẻ chân thành, nhưng vẫn có nghi ngờ liệu họ có xem xét nghiêm túc những lo ngại của chúng ta và ngăn chặn sự chia rẽ vĩnh viễn của Giáo hội hay không."
+ council_of_trent.1002.a: "Chúng ta sẽ phải chờ xem những nỗ lực của họ sẽ đi đến đâu."
+ council_of_trent.1002.b: "Một nỗ lực hòa giải đáng thương."

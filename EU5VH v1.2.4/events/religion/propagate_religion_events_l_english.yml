@@ -1,0 +1,57 @@
+﻿l_english: 
+ propagate_religion_events.1.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Các nhà giao dịch tại [target_location.GetNameWithNoTooltip]"
+ propagate_religion_events.1.desc: "[target_country.GetAdjective] [ShowReligionGroupAdjective('muslim')] Các thương nhân ngày càng trở nên phổ biến ở các cảng của chúng ta, và chúng ta đã quen với họ và tôn giáo của họ. Đặc biệt ở [target_location.GetName], những thương nhân này đã trở nên phổ biến đến mức họ đã cảm thấy như một phần không thể thiếu của dân cư địa phương.\n\nGần đây, một số thương nhân này đã tiếp cận [ROOT.GetCountry.GetGovernment.GetCourtTitle], yêu cầu được phép xây dựng một khu định cư riêng của họ, ngay bên ngoài [target_location.GetNameWithNoTooltip] chính quyền."
+ propagate_religion_events.1.a: "Điều này chỉ mang lại kết quả tốt đẹp."
+ propagate_religion_events.1.b: "Không, chúng phải ở lại nơi chúng ta có thể kiểm soát được."
+
+ propagate_religion_events.2.title: "[target_country.GetReligion.GetAdjectiveWithNoTooltip] Các nhà truyền giáo"
+ propagate_religion_events.2.desc: "Một nhóm [target_country.GetReligion.GetAdjective] nhà truyền giáo từ [target_country.GetName] đã đến gặp chúng tôi, muốn định cư tại [target_location.GetName] để thành lập một cộng đồng mới ở đó cho bản thân họ và những người cải đạo. Họ đang hợp tác với chính quyền địa phương và không chống lại sự cai trị của chúng tôi, nhưng sự hiện diện của họ có thể sẽ dẫn đến việc tôn giáo của họ lan rộng nhanh chóng hơn ra toàn bộ khu vực."
+ propagate_religion_events.2.a: "Chúng ta không thể để quyền lực rơi vào tay các nhóm bên ngoài như thế này."
+ propagate_religion_events.2.b: "Họ sẽ là sự bổ sung đáng hoan nghênh cho xã hội của chúng ta."
+ location_pops_convert_to_muslim.tt: "#Y 1%#! trong số [pops|e] ở [target_location.GetName] sẽ [convert|e] tới [target_country.GetReligion.GetName]"
+
+ propagate_religion_events.3.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Thủy thủ"
+ propagate_religion_events.3.desc: "Từ những vùng biển phía đông nhất đến những vùng nước ấm hơn theo gió mùa, có rất nhiều tàu thuyền liên tục di chuyển giữa nhiều cảng, từ những chiếc thuyền buồm nhỏ đến những chiếc thuyền galley lớn. Nhìn chung, mạng lưới thương mại này cung cấp hàng hóa và vật tư cho hơn một nửa dân số thế giới. Điểm chung của nhiều chiếc thuyền galley này là chúng được điều khiển bởi [ShowReligionGroupAdjective('muslim')] thủy thủ đến từ [ShowContinentName('africa')] hoặc [ShowSubContinentName('middle_east')] cùng với những người dân địa phương cải đạo."
+ propagate_religion_events.3.a: "Chúng ta hãy khuyến khích những thủy thủ này tìm đến các cảng của chúng ta!"
+ propagate_religion_events.3.b: "Chúng tôi không cần các tín ngưỡng ngoại lai trên tàu của mình."
+
+ propagate_religion_events.4.title: "Phép lạ"
+ propagate_religion_events.4.desc: "Một học giả [target_character.GetWomanMan] từ [target_country.GetName] được cho là đã chữa khỏi một căn bệnh hiểm nghèo cho một số người dân ở [target_location.GetName]. Người dân địa phương đều rất ấn tượng và đã chọn theo tín ngưỡng của vị hiền triết này để [target_character.GetHerHis] Thượng đế có thể bảo vệ họ trong tương lai."
+ propagate_religion_events.4.a: "Đây là một dấu hiệu tốt."
+ propagate_religion_events.4.b: "Chúng ta hãy mời [target_character.GetWomanMan] này đến [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]."
+
+ propagate_religion_events.5.title: "Nhà thờ Hồi giáo được thành lập vào năm [target_location.GetNameWithNoTooltip]"
+ propagate_religion_events.5.desc: "Những tín đồ [target_location.GetDominantReligion.GetAdjective] của [target_location.GetName] đã thiết lập một nơi mới để làm nhà thờ Hồi giáo của họ. Nhà thờ Hồi giáo là trung tâm mới rõ ràng của cộng đồng và có khả năng sẽ thu hút nhiều người hơn đến định cư ở đây. Nó cũng sẽ tạo điều kiện thuận lợi cho việc cải đạo người dân địa phương trong toàn khu vực. \n\n Có dấu hiệu rõ ràng cho thấy nhà thờ Hồi giáo mới này một phần được tài trợ bởi nhiều thương nhân [target_country.GetAdjective] đang hoạt động trong khu vực, và trong chính phủ của chúng ta, một số người lo ngại rằng điều này có thể dẫn đến ảnh hưởng không đáng có đối với họ và tôn giáo của họ."
+ propagate_religion_events.5.a: "Chúng ta không thể cho phép điều này xảy ra."
+ propagate_religion_events.5.b: "Chúng ta hãy hỗ trợ họ những gì họ cần để xây dựng một cộng đồng tốt đẹp hơn."
+ propagate_religion.5.b.tt: "Mỗi [location|e] trong [target_location.GetArea.GetName] sẽ mất [ShowNamedValue('control_severe_penalty')|+=2%] [control|e] và được [ShowModifier('mosque_of_x')] trong #Y 10#! năm"
+
+ propagate_religion_events.6.title: "$rank_kingdom_muslim$ của [ROOT.GetCountry.GetNameWithNoTooltip]?"
+ propagate_religion_events.6.desc: "Với [ShowReligionGroupName('muslim')] ngày càng trở thành tôn giáo chủ đạo của [ROOT.GetCountry.GetFlavorRank] chúng ta, nhiều quan chức chính phủ, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và những nhân vật nổi bật khác đã bắt đầu áp dụng các quan niệm về vương quyền, tên gọi và tước hiệu theo Hồi giáo và [ShowLanguageName('arabic_language')]. Trên thực tế, nhiều người đã bắt đầu gọi [ROOT.GetCountry.GetFlavorRank] là $rank_kingdom_muslim$, mặc dù tôn giáo chính thức của nhà nước chúng ta vẫn là [ROOT.GetCountry.GetReligion.GetName]. Một số cố vấn của [target_ruler.GetName] hiện cho rằng có lẽ nên làm theo điều này. Nếu chúng ta bắt đầu gọi đất nước mình là $rank_kingdom_muslim$, điều đó có thể giúp cải thiện quan hệ với nhiều quốc gia [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] trên thế giới."
+ propagate_religion_events.6.a: "Đó là một ý tưởng hay."
+ sultan_titles_for_non_muslims_tooltip: "Chúng tôi sẽ áp dụng [ShowReligionGroupAdjective('muslim')] danh xưng, cải thiện mối quan hệ của chúng tôi bằng #G 75#! với tất cả những người đã biết [ShowReligionGroupAdjective('muslim')] [countries|e]."
+ propagate_religion_events.6.b: "Không, chúng ta phải bảo vệ các giá trị truyền thống của [ROOT.GetCountry.GetLongNameWithNoTooltip]!"
+
+ propagate_religion_events.7.title: "Gia nhập cộng đồng tín hữu"
+ propagate_religion_events.7.desc: "Vì [ROOT.GetCountry.GetReligion.GetName] hiện là tôn giáo chính thức của [ROOT.GetCountry.GetName], chúng tôi đã gia nhập cộng đồng những người tín ngưỡng. Mặc dù một số người theo truyền thống còn lại tiếc nuối về sự thay đổi này, nhưng phần lớn dân chúng [ShowReligionGroupAdjective('muslim')] của chúng tôi giờ đây lại vui mừng trước sự cai trị công bằng của [ROOT.GetCountry.GetFlavorRank] chúng tôi."
+ propagate_religion_events.7.a: "[ROOT.GetCountry.GetLongNameWithNoTooltip] sẽ chiến thắng!"
+ sultan_conversion_tooltip: "Mối quan hệ của chúng ta sẽ được cải thiện thêm 50% đối với tất cả những người đã biết [ShowReligionGroupAdjective('muslim')] [countries|e]."
+
+ propagate_religion_events.8.title: "Học giả du lịch"
+ propagate_religion_events.8.desc: "Một học giả [target_character.GetWomanMan] đến từ vùng đất [target_country.GetName] đã đến [ROOT.GetCountry.GetCapital.GetName]. [target_character.GetSheHe|U] tuyên bố đã học tập dưới sự hướng dẫn của các học giả ở nhiều thành phố nổi tiếng, và [target_character.GetSheHe] am hiểu về chính trị của thế giới rộng lớn [ShowReligionGroupAdjective('muslim')] cũng như các vấn đề phức tạp của thần học."
+ propagate_religion_events.8.a: "Hãy để chúng tôi mời [target_character.GetHerHim] một chỗ tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi!"
+ propagate_religion_events.8.b: "Chúng ta hãy tìm hiểu càng nhiều càng tốt về tình hình đất nước."
+
+ propagate_religion_events.9.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Thủ lĩnh"
+ propagate_religion_events.9.desc: "Ở vùng sâu vùng xa [ROOT.GetCountry.GetAdjective], nhiều thủ lĩnh cai trị các lãnh địa nhỏ của riêng họ mà ít bị chính quyền trung ương can thiệp. Tuy nhiên, mặc dù họ thiếu khả năng thể hiện nhiều quyền lực, một số người vẫn có tham vọng lớn hơn. Một số thủ lĩnh địa phương ở [target_location.GetName] đã đặt tên cho những tham vọng lớn hơn bằng cách bắt đầu tự xưng là sultan và cố gắng giành lấy tính hợp pháp bằng cách cải đạo dân chúng của họ sang [ShowReligionGroupName('muslim')]."
+ propagate_religion_events.9.a: "Lố bịch."
+
+ propagate_religion_events.10.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Sự pha trộn"
+ propagate_religion_events.10.desc: "Một cảnh tượng ngày càng phổ biến ở vùng nông thôn [ROOT.GetCountry.GetAdjective] là các học giả Sufi du hành, những nhà truyền giáo thần bí của đức tin [ShowReligionGroupAdjective('muslim')]. Họ thường được đón tiếp nồng nhiệt không chỉ bởi những người anh em cùng đức tin mà còn bởi người dân nông thôn, những người đã tìm ra cách để tích hợp tín ngưỡng [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] vào truyền thống và thần thoại của riêng họ. Kết quả là điều này không phù hợp với [ShowLocationName('mecca')] hay [ShowLocationName('cairo')], nhưng nó đã khiến nhiều người có khuynh hướng hướng tới [ShowReligionGroupNameWithNoTooltip('muslim')] nói chung hơn."
+ propagate_religion_events.10.a: "Chúng ta phải bảo vệ đức tin của tổ tiên!"
+ propagate_religion_events.10.b: "Những người này có thể gây ra tác hại gì chứ?"
+
+ propagate_religion_events.11.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Người tị nạn"
+ propagate_religion_events.11.desc: "Một số người tị nạn từ một cuộc chiến tranh xa xôi ở [target_country.GetName] đã đến biên giới của chúng ta. Họ được dẫn dắt bởi [ShowReligionGroupAdjective('muslim')] $rank_county_arabic_ruler_male$ và tuyên bố rằng nếu chúng ta chỉ cần cho họ một số vùng đất chưa có chủ sở hữu, họ sẽ tạo dựng một khu định cư thịnh vượng cho riêng mình và sống cuộc sống sản xuất với tư cách là thần dân của chúng ta."
+ propagate_religion_events.11.a: "Chúng tôi có thể có địa điểm hoàn hảo dành cho họ."
+ propagate_religion_events.11.b: "Họ cần phải tìm được nơi trú ẩn an toàn ở một nơi khác."
