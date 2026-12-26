@@ -41,7 +41,7 @@
  sc_ask_help_from_the_burghers_desc: "Những bậc thầy tiền bạc nắm giữ ảnh hưởng to lớn phải được kêu gọi hỗ trợ nỗ lực quân sự, nếu bọn đòi ngôi mưu mô đẩy [actor.GetFlavorRank] của chúng ta vào nội chiến. Những túi tiền đầy ắp của họ sẽ là sự bổ sung tuyệt vời cho kho bạc của chúng ta..."
  choose_writer: "Chọn một [ShowArtistTypeNameWithNoTooltip('writer')]"
  selected_writer_will_compile_and_grant_legitimacy_based_on_woa_quality_tt: "[ShowArtistTypeName('writer')] được chọn sẽ biên soạn một [ShowWorkOfArtTypeName('chronicle')] cho [dynasty|e] [actor.GetGovernment.GetRulerOrRegent.GetDynasty.GetName]. Chúng ta sẽ nhận [legitimacy|e] tùy thuộc rất lớn vào chất lượng của [work_of_art|e]"
- target_character_will_compile_a_history_of_our_dynasty_tt: "[target_character.GetName] will be selected to compile a [ShowWorkOfArtTypeName('chronicle')] for the [actor GetGovernment.GetRulerOrRegent.GetDynasty.GetName] [dynasty|e]"
+ target_character_will_compile_a_history_of_our_dynasty_tt: "[target_character.GetName] sẽ được chọn để biên soạn một [ShowWorkOfArtTypeName('chronicle')] cho [dynasty|e] [actor GetGovernment.GetRulerOrRegent.GetDynasty.GetName]"
  DISASTERS_MODIFIERS_TT: "Điều chỉnh Thảm họa"
 
 
@@ -138,7 +138,7 @@
  #Disaster
  horde_civil_war: "Nội chiến Hãn quốc"
  horde_civil_war_desc: "Một lần nữa uy quyền của quân chủ chúng ta bị đặt dấu hỏi! Một lãnh chúa chiến tranh đối địch đe dọa Hãn quốc bằng nội chiến, thèm khát chiếm ngai vàng. Hãn quốc phải hành quân chống lại chính những chiến binh phản loạn của mình..."
- horde_civil_war_end_trigger_no_rebels: "Not a single [rebel|e] is a #Y Pretender#! rebel"
+ horde_civil_war_end_trigger_no_rebels: "Không một [rebel|e] nào là phiến quân #Y Tiếm ngôi#!"
  horde_civil_war_capital_has_neighbor_province_tt: "Kinh đô có kết nối với một tỉnh láng giềng"
  horde_civil_war_crown_supporters: "Trung thành Hãn quốc"
  horde_civil_war_pretender_supporters: "Phản loạn Hãn quốc"
@@ -165,30 +165,30 @@
  #Disaster
  sinicization_disaster: "Ảnh hưởng của Trung Hoa"
  sinicization_disaster_desc: "Ảnh hưởng của [GetCountry('CHI').GetName] đã mang lại nhiều lợi ích cho xã hội chúng ta. Tuy nhiên, mối quan hệ với gã khổng lồ văn hóa này đã dệt nhiều sợi chỉ ngoại lai vào tấm thảm xã hội, cắt đứt chúng ta khỏi truyền thống và đe dọa độc lập. Nếu muốn giữ gìn bản sắc văn hóa độc đáo, chúng ta phải chống lại sự xâm thực thêm."
- has_opted_to_side_with_china_in_events_tt: "Has sufficiently #G promoted#! the influence of [GetCountry('CHI').GetNameWithNoTooltip] in our court through [events|e] ([THIS.GetVariable('china_side').GetValue]/30)"
- has_opted_to_stay_sovereign_from_china_in_events_tt: "Has sufficiently #G curbed#! the influence of [GetCountry('CHI').GetNameWithNoTooltip] in our court through [events|e] ([THIS.GetVariable('sovereign_side').GetValue]/30)"
+ has_opted_to_side_with_china_in_events_tt: "Đã đủ sức #G thúc đẩy#! ảnh hưởng của [GetCountry('CHI').GetNameWithNoTooltip] tại triều đình ta thông qua [events|e] ([THIS.GetVariable('china_side').GetValue]/30)"
+ has_opted_to_stay_sovereign_from_china_in_events_tt: "Đã đủ sức #G kiềm chế#! ảnh hưởng của [GetCountry('CHI').GetNameWithNoTooltip] tại triều đình ta thông qua [events|e] ([THIS.GetVariable('sovereign_side').GetValue]/30)"
 
 #Crisis of the Chinese Dynasty
  #Disaster
- crisis_of_the_chinese_dynasty: "Crisis of the [GetCountry('CHI').GetLongNameWithNoTooltip]"
+ crisis_of_the_chinese_dynasty: "Khủng hoảng của [GetCountry('CHI').GetLongNameWithNoTooltip]"
  crisis_of_the_chinese_dynasty_desc: "Thiên mệnh trở nên tối tăm và ảm đạm. Chúng ta đang trên bờ vực mất đi sự ưu ái thần thánh! Áp lực nội bộ và bên ngoài gia tăng; bộ máy quan liêu sụp đổ và thất bại nông nghiệp đã nghiêng cán cân chống lại chúng ta. Dân chúng không còn công nhận chúng ta là những người cai trị chính danh của [GetCountry('CHI').GetFlavorRank]!"
- ccd_celestial_authority_trigger: "Our [celestial_authority_gc|e] is at least #Y 90#! (currently: #Y [GetUniqueInternationalOrganization('middle_kingdom').MakeScope.GetVariable('celestial_authority').GetValue|V1]#!)" 
+ ccd_celestial_authority_trigger: "[celestial_authority_gc|e] của chúng ta ít nhất là #Y 90#! (hiện tại: #Y [GetUniqueInternationalOrganization('middle_kingdom').MakeScope.GetVariable('celestial_authority').GetValue|V1]#!)" 
 
  #Triggers
- cmd_has_reformed_cabinet_tt: "Has enacted the [ShowGenericActionName('cmd_reform_the_cabinet')] [action|e]"
- cmd_has_restored_stability_tt: "Has enacted the [ShowGenericActionName('cmd_restore_stability')] [action|e]"
- cmd_has_strenthened_crown_tt: "Has enacted the [ShowGenericActionName('cmd_strengthen_crown')] [action|e]"
+ cmd_has_reformed_cabinet_tt: "Đã ban hành [ShowGenericActionName('cmd_reform_the_cabinet')] [action|e]"
+ cmd_has_restored_stability_tt: "Đã ban hành [ShowGenericActionName('cmd_restore_stability')] [action|e]"
+ cmd_has_strenthened_crown_tt: "Đã ban hành [ShowGenericActionName('cmd_strengthen_crown')] [action|e]"
 
  #Monthly Pulse
- fire_event_4_tt: "An [event|e] about [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] refusing to pay taxes may occur"
- fire_event_5_tt: "An [event|e] about [prosperity|e] decreasing throughout our [provinces|e] may occur"
+ fire_event_4_tt: "Một [event|e] về việc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] từ chối nộp thuế có thể sẽ xảy ra"
+ fire_event_5_tt: "Một [event|e] về việc [prosperity|e] suy giảm trên khắp các [provinces|e] của chúng ta có thể sẽ xảy ra"
 
 # Decline of Majapahit
  #Disaster
- decline_of_majapahit: "The Decline of $MAJ$"
+ decline_of_majapahit: "Sự suy tàn của $MAJ$"
  decline_of_majapahit_desc: "[GetCountry('MAJ').GetFlavorRank] của chúng ta không còn thịnh vượng như xưa. Bị bao vây bởi xung đột vương triều nội bộ, thời kỳ yếu kém này từ lâu đã được đối thủ dự đoán, những kẻ háo hức chờ mọi cơ hội xâm lấn biên giới. Giờ đây, với sự trỗi dậy của [ShowReligionGroupName('muslim')] tại [ShowRegionName('indonesia_region')], chúng ta dễ dàng rơi khỏi tầm quan trọng và vào ngục tối của những đế quốc bị lãng quên..."
 
- demak_progress: "[ShowReligionAdjectiveWithNoTooltip('sunni')] Dominance"
+ demak_progress: "Sự thống trị của [ShowReligionAdjectiveWithNoTooltip('sunni')]"
 
  SUNNI_POPS: "Pops Sunni"
  HINDU_POPS: "Pops Ấn Độ giáo"
@@ -250,16 +250,16 @@
  pw_push_for_plutocracy_desc: "Sự giàu có, không phải dòng dõi, trở thành con đường đến ảnh hưởng. [SCOPE.sCountry('actor').GetGovernment.GetEstateName('burghers_estate')], giới tài chính và tầng lớp tinh hoa doanh nghiệp sẽ được ưu ái, tái định hình các định chế hiện tại thành đền thờ thương mại và lợi nhuận. Động thái như vậy chắc chắn sẽ làm phẫn nộ những thành viên mạnh nhất trong [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')]..."
  
  #Tooltips
- given_more_estate_power_nobles_estate_power_tt: "We have given more [estate_power|e] to the [GetCountry('POL').GetGovernment.GetEstateName('nobles_estate')] [estate|e]"
- given_more_estate_power_burghers_estate_power_tt: "We have given more [estate_power|e] to the [GetCountry('POL').GetGovernment.GetEstateName('burghers_estate')] [estate|e]"
- given_more_estate_power_crown_estate_power_tt: "We have secured more [estate_power|e] for the [GetCountry('POL').GetGovernment.GetEstateName('crown_estate')] [estate|e]"
+ given_more_estate_power_nobles_estate_power_tt: "Chúng ta đã trao thêm [estate_power|e] cho [estate|e] [GetCountry('POL').GetGovernment.GetEstateName('nobles_estate')]"
+ given_more_estate_power_burghers_estate_power_tt: "Chúng ta đã trao thêm [estate_power|e] cho [estate|e] [GetCountry('POL').GetGovernment.GetEstateName('burghers_estate')]"
+ given_more_estate_power_crown_estate_power_tt: "Chúng ta đã bảo đảm thêm [estate_power|e] cho [estate|e] [GetCountry('POL').GetGovernment.GetEstateName('crown_estate')]"
 
 #Death of Hayam Wuruk
  #Disaster
- death_of_hayan_wuruk: "Death of [GetCharacter('maj_hayam_wuruk').GetNameWithNoTooltip]"
+ death_of_hayan_wuruk: "Cái chết của [GetCharacter('maj_hayam_wuruk').GetNameWithNoTooltip]"
  death_of_hayan_wuruk_desc: "Sự ra đi của lãnh tụ vĩ đại [GetCharacter('maj_hayam_wuruk').GetName] đã đẩy [GetCountry('MAJ').GetFlavorRank] của chúng ta vào hỗn loạn lớn. Thời kỳ hỗn loạn này có thể kéo dài nhiều năm, khi những kẻ từng cúi đầu trước chúng ta nổi dậy chống lại uy quyền. Tranh chấp kế vị và sự suy tàn quyền lực [GetCountry('MAJ').GetAdjective] là hai vấn đề cấp bách phải giải quyết ngay lập tức nếu muốn sống sót qua thảm họa này."
- hayan_wuruk_has_passed_tt: "[GetCharacter('maj_hayam_wuruk').GetName] has died in the last #Y 10#! years"
- death_of_hayan_wuruk_time_limit_tt: "If the [disaster|e] lasts #Y 20#! years or more, ending it will cause all of our [subjects|e] to break free (#Y [THIS.GetVariable('maj_death_of_hayan_wuruk_timer').GetValue]#!/#Y 240#! months)"
+ hayan_wuruk_has_passed_tt: "[GetCharacter('maj_hayam_wuruk').GetName] đã qua đời trong vòng #Y 10#! năm qua"
+ death_of_hayan_wuruk_time_limit_tt: "Nếu [disaster|e] kéo dài từ #Y 20#! năm trở lên, việc kết thúc nó sẽ khiến toàn bộ [subjects|e] của chúng ta thoát khỏi ách thống trị (#Y [THIS.GetVariable('maj_death_of_hayan_wuruk_timer').GetValue]#!/#Y 240#! tháng)"
 
 #Curse of Stefan Uros III
  #Disaster
@@ -280,9 +280,9 @@
  french_wars_religion: "Chiến tranh Tôn giáo Pháp"
  french_wars_religion_desc: "Khi các nhánh mới của đức tin [ShowReligionGroupAdjective('christian')] xuất hiện khắp [ShowContinentName('europe')], ma sát tôn giáo phát sinh trong xã hội chúng ta đã đến điểm sôi. Giờ đây chúng ta bị bao vây bởi những kẻ cuồng tín có vũ trang — dị giáo và người bảo vệ đức tin chân chính như nhau — đe dọa kéo toàn bộ vương quốc vào xung đột nội bộ ác liệt."
  had_fwr_before_definitive_ending_tt: "Chưa từng kết thúc thảm họa này bằng cách đạt [religious_unity|e], hoặc bằng cách ký [policy|e] [ShowPolicyName('edict_of_nantes')]"
- lutheran_huguenots: "$lutheran_ADJ$ Huguenots"
+ lutheran_huguenots: "Người Huguenot $lutheran_ADJ$"
  calvinist_huguenots: "Huguenot $calvinist_ADJ$"
- catholic_huguenots: "$catholic_ADJ$ Huguenots"
+ catholic_huguenots: "Người Huguenot $catholic_ADJ$"
  #Actions
  reach_compromise_with_huguenots: "Thỏa hiệp với Huguenot"
  reach_compromise_with_huguenots_desc: "Chúng ta không thể duy trì sự chia rẽ đang diễn ra trên khắp đất đai. Do đó, thỏa hiệp và đoàn kết sẽ mở đường thoát khỏi thảm họa này."
@@ -296,8 +296,8 @@
  #Disaster
  decline_of_empire: "Suy tàn Đế quốc"
  decline_of_empire_desc: "Từng hùng mạnh và vững chắc, lãnh thổ của chúng ta giờ đây lung lay bên bờ sụp đổ. Tham nhũng hoành hành trong các định chế, các tỉnh trở nên bất an dưới gánh nặng bỏ bê, và các cường quốc ngoại bang vây quanh như kền kền, háo hức xẻ thịt phần còn lại của vinh quang. Thời kỳ hoàng kim từng định nghĩa chúng ta đã phai nhạt thành ký ức, và những vết nứt trong nền móng ngày càng rộng theo từng ngày. Nếu không hành động nhanh chóng để xử lý sự mục nát bên trong và khôi phục kiểm soát, đế quốc sẽ sụp đổ, chỉ còn lại đổ nát và hối tiếc, bóng ma của vinh quang xưa..."
- has_not_had_decline_of_empire_last_25_years: "Has not had this [disaster|e] in the last #Y 25#! years"
- not_recently_become_empire_tt: "Has had the [ShowCountryRankName('rank_empire')] [country_rank|e] for at least #Y 15#! years"
+ has_not_had_decline_of_empire_last_25_years: "Chưa trải qua [disaster|e] này trong #Y 25#! năm qua"
+ not_recently_become_empire_tt: "Đã giữ [country_rank|e] [ShowCountryRankName('rank_empire')] được ít nhất #Y 15#! năm"
  decline_of_empire_actions_price: "Giá Hành động $decline_of_empire$"
 
  cd_inspect_area: "Thanh tra Khu vực"

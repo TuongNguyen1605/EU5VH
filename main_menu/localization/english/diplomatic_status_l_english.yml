@@ -183,7 +183,7 @@
  diplomatic_status_crusade_tooltip: "#T $crusade$#!\nQuốc gia này đang tham gia Thập tự chinh."
  crusade_list_who_tt: "$WHO$ nằm trong $crusade$ cùng $LIST$"
  diplomatic_status_jihad_name: "$jihad$"
- diplomatic_status_jihad_tooltip: "#T $jihad$#!\nThis country is fighting a $jihad$."
+ diplomatic_status_jihad_tooltip: "#T $jihad$#!\nQuốc gia này đang tiến hành $jihad$."
  jihad_list_who_tt: "$WHO$ nằm trong $jihad$ cùng $LIST$"
 
  diplomatic_status_jurchen_confederation_name: "$jurchen_confederation$"
