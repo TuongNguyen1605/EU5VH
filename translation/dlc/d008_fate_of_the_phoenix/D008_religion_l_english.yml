@@ -210,76 +210,52 @@
  riots_destroy_temple_desc: "Đám đông trở nên hung bạo và ngôi đền trở thành mục tiêu. Đến rạng đông, nơi ấy chỉ còn lại những phiến đá cháy đen."
 riots_cause_minimal_damage_desc: "Đường phố vang tiếng la ó và náo động, song tai họa lớn nhất đã được ngăn chặn."
 hellenism_religion.15.title: "Điềm bói tranh chấp"
-hellenism_religion.15.desc: "Nhân danh bộ râu oai nghiêm của [ShowGodName('zeus_god')], các thầy bói đang tranh cãi kịch liệt! Cùng một dấu hiệu mà có hai lời giải đoán, hai lời cảnh báo hoàn toàn trái ngược, song cả hai bên đều quả quyết như nhau.
-
-[ROOT.GetCountry.GetGovernment.GetCourtTitle] lâm vào thế tiến thoái lưỡng nan. Dân chúng sẽ nghĩ sao khi [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng ta chia rẽ sâu sắc đến vậy? Phải chăng chúng ta đã lạc mất chính đạo? Dù những dấu hiệu này được giải đoán ra sao, chắc chắn chúng ta cũng sẽ phải gánh chịu hậu quả..."
+hellenism_religion.15.desc: "Nhân danh bộ râu oai nghiêm của [ShowGodName('zeus_god')], các thầy bói đang tranh cãi kịch liệt! Cùng một dấu hiệu mà có hai lời giải đoán, hai lời cảnh báo hoàn toàn trái ngược, song cả hai bên đều quả quyết như nhau.\n\n[ROOT.GetCountry.GetGovernment.GetCourtTitle] lâm vào thế tiến thoái lưỡng nan. Dân chúng sẽ nghĩ sao khi [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng ta chia rẽ sâu sắc đến vậy? Phải chăng chúng ta đã lạc mất chính đạo? Dù những dấu hiệu này được giải đoán ra sao, chắc chắn chúng ta cũng sẽ phải gánh chịu hậu quả..."
 hellenism_religion.15.a: "Ta đã chán ngấy lời lải nhải của đám lão nhân!"
 hellenism_religion.16.title: "Cơn thịnh nộ của chư thần"
-hellenism_religion.16.desc: "Một cuộc tranh cãi đã bùng lên trong cung điện, và các tư tế khăng khăng rằng chư thần đang dõi mắt quan sát. Họ chỉ vào những miền đất phân tán, quyền kiểm soát lỏng lẻo của chúng ta tại những nơi xa xôi, rồi thì thầm rằng lòng kiêu ngạo ắt chuốc lấy sự trừng phạt của thần linh.
-
-Nếu chư thần muốn nhắc nhở chúng ta về sự mong manh của mình, họ sẽ chẳng gửi một bức thư nhã nhặn. Họ sẽ giáng xuống thời tiết khắc nghiệt, hỏa hoạn và kinh hoàng, và sẽ chọn đúng nơi khiến chúng ta đau đớn nhất."
+hellenism_religion.16.desc: "Một cuộc tranh cãi đã bùng lên trong cung điện, và các tư tế khăng khăng rằng chư thần đang dõi mắt quan sát. Họ chỉ vào những miền đất phân tán, quyền kiểm soát lỏng lẻo của chúng ta tại những nơi xa xôi, rồi thì thầm rằng lòng kiêu ngạo ắt chuốc lấy sự trừng phạt của thần linh.\n\nNếu chư thần muốn nhắc nhở chúng ta về sự mong manh của mình, họ sẽ chẳng gửi một bức thư nhã nhặn. Họ sẽ giáng xuống thời tiết khắc nghiệt, hỏa hoạn và kinh hoàng, và sẽ chọn đúng nơi khiến chúng ta đau đớn nhất."
 hellenism_religion.16.a: "Cầu mong cơn bão sớm qua đi."
 hellenism_religion.17.title: "Chiếc hộp Pandora"
-hellenism_religion.17.desc: "Một vật kỳ lạ đã đến [target_province.GetName], chuyền từ tay người này sang tay người khác cùng những nụ cười ẩn ý và lời thách thức dại dột. Kẻ quả quyết nó vô hại, người lại khăng khăng nó mang điềm gở, là thứ dụ dỗ kẻ nhẹ dạ và trừng phạt kẻ ngạo mạn.
-
-Dẫu thực sự bị nguyền rủa hay chỉ là mồi lửa châm ngòi hoảng loạn, tai ương thường trở thành hiện thực một khi đủ nhiều người tin vào nó. Một số tư tế địa phương thậm chí còn tâu rằng chiếc hộp mang hình thù kỳ dị tựa gương mặt đang quằn quại trong đau đớn, phủ đầy máu đỏ."
+hellenism_religion.17.desc: "Một vật kỳ lạ đã đến [target_province.GetName], chuyền từ tay người này sang tay người khác cùng những nụ cười ẩn ý và lời thách thức dại dột. Kẻ quả quyết nó vô hại, người lại khăng khăng nó mang điềm gở, là thứ dụ dỗ kẻ nhẹ dạ và trừng phạt kẻ ngạo mạn.\n\nDẫu thực sự bị nguyền rủa hay chỉ là mồi lửa châm ngòi hoảng loạn, tai ương thường trở thành hiện thực một khi đủ nhiều người tin vào nó. Một số tư tế địa phương thậm chí còn tâu rằng chiếc hộp mang hình thù kỳ dị tựa gương mặt đang quằn quại trong đau đớn, phủ đầy máu đỏ."
 hellenism_religion.17.a: "Ta chẳng bận tâm đến những điều mê tín."
 hellenism_religion.17.b: "Chi tiền để niêm phong và cất giữ nó."
 locations_and_pops_in_target_province_suffer_minimal_damage_tt: "[target_province.GetName] cùng cư dân nơi đây sẽ thoát khỏi sự trừng phạt của thần linh"
 hellenism_religion.18.title: "Trong đêm tối tăm nhất"
-hellenism_religion.18.desc: "Đêm dường như dài hơn thường lệ. Khắp mọi ngóc ngách trong [ROOT.GetCountry.GetFlavorRank], người ta bàn tán về cảnh suy vong, đói kém, thất bại và việc chư thần ngoảnh mặt. Rõ ràng chúng ta đang trải qua thời kỳ biến động, dù nguyên do là những thiếu sót của chính mình hay vì đã chọc giận các vị thần Olympus.
-
-[ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] không thể thoát khỏi những lời đồn đại ấy. Khi nền móng quốc gia lung lay, ngay cả vương miện vững chắc nhất cũng trở nên nặng nề."
+hellenism_religion.18.desc: "Đêm dường như dài hơn thường lệ. Khắp mọi ngóc ngách trong [ROOT.GetCountry.GetFlavorRank], người ta bàn tán về cảnh suy vong, đói kém, thất bại và việc chư thần ngoảnh mặt. Rõ ràng chúng ta đang trải qua thời kỳ biến động, dù nguyên do là những thiếu sót của chính mình hay vì đã chọc giận các vị thần Olympus.\n\n[ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] không thể thoát khỏi những lời đồn đại ấy. Khi nền móng quốc gia lung lay, ngay cả vương miện vững chắc nhất cũng trở nên nặng nề."
 hellenism_religion.18.a: "Chúng ta đã chìm trong tuyệt vọng."
 hellenism_religion.18.b: "Vậy hãy hiến tế. Cầu mong chư thần lắng nghe."
 hellenism_religion.19.title: "Sợ hãi và đói khát"
-hellenism_religion.19.desc: "Nỗi hoảng loạn lan nhanh hơn mọi dịch bệnh. Nơi này mất mùa, nơi kia gặp tai ương bất thường, và chẳng mấy chốc, mọi láng giềng đều hóa thành thầy bói với những câu chuyện u ám. Dù đã hết sức trấn an cư dân, dường như chỉ cần một loạt điềm gở được đồn đoán cũng đủ đẩy cả cộng đồng vào cơn hoảng loạn.
-
-Các tư tế cho rằng nỗi sợ phải được dẫn dắt, kẻo nó biến thành sự chống đối. Cư dân [target_province.GetName] hướng mắt về chúng ta, mong tìm được sự quả quyết, dẫu sự quả quyết ấy phải mua bằng vàng bạc."
+hellenism_religion.19.desc: "Nỗi hoảng loạn lan nhanh hơn mọi dịch bệnh. Nơi này mất mùa, nơi kia gặp tai ương bất thường, và chẳng mấy chốc, mọi láng giềng đều hóa thành thầy bói với những câu chuyện u ám. Dù đã hết sức trấn an cư dân, dường như chỉ cần một loạt điềm gở được đồn đoán cũng đủ đẩy cả cộng đồng vào cơn hoảng loạn.\n\nCác tư tế cho rằng nỗi sợ phải được dẫn dắt, kẻo nó biến thành sự chống đối. Cư dân [target_province.GetName] hướng mắt về chúng ta, mong tìm được sự quả quyết, dẫu sự quả quyết ấy phải mua bằng vàng bạc."
 hellenism_religion.19.a: "Hãy để đất đai gánh chịu tổn thất."
 hellenism_religion.19.b: "Dâng lễ tạ tội để giảm nhẹ tai ương."
 sacrifice_to_the_gods: "Lễ vật xoa dịu chư thần"
 hellenism_religion.20.title: "Chư thần bất tán thành chiến tranh"
-hellenism_religion.20.desc: "Không phải vị thần nào cũng vui thích cảnh đổ máu. Khi [target_war.GetName] kéo dài, các tư tế cảnh báo rằng thiên giới ngày càng lạnh nhạt với chính nghĩa của chúng ta. Khác với [ShowGodName('ares_god')], những vị thần khác không tán thành mọi cuộc xung đột, bất kể nguyên cớ là gì.
-
-Binh sĩ có thể reo hò dưới quân kỳ, song dân chúng đã mỏi mệt, và mọi gian khó giờ đây đều bị quy cho sự bất mãn của thần linh. Trong thời buổi ấy, ngay cả chiến thắng cũng có thể tựa một hình phạt, là đích đến dài lâu và đầy bất trắc..."
+hellenism_religion.20.desc: "Không phải vị thần nào cũng vui thích cảnh đổ máu. Khi [target_war.GetName] kéo dài, các tư tế cảnh báo rằng thiên giới ngày càng lạnh nhạt với chính nghĩa của chúng ta. Khác với [ShowGodName('ares_god')], những vị thần khác không tán thành mọi cuộc xung đột, bất kể nguyên cớ là gì.\n\nBinh sĩ có thể reo hò dưới quân kỳ, song dân chúng đã mỏi mệt, và mọi gian khó giờ đây đều bị quy cho sự bất mãn của thần linh. Trong thời buổi ấy, ngay cả chiến thắng cũng có thể tựa một hình phạt, là đích đến dài lâu và đầy bất trắc..."
 hellenism_religion.20.a: "Chúng ta sẽ chịu đựng sự ghẻ lạnh của họ."
 hellenism_religion.21.title: "[target_location.GetNameWithNoTooltip] sao nhãng nghi lễ"
-hellenism_religion.21.desc: "Người đời quên đi bổn phận đối với chư thần cũng là điều dễ hiểu, nhất là trong những thời kỳ thái bình hoặc thịnh vượng. Tại [target_location.GetName], các nghi lễ ngày càng thưa thớt và hời hợt. Đoàn rước nhỏ đi, lễ vật ít dần, những khúc thánh ca xưa được cất lên mà chẳng còn chút thành tâm.
-
-Các tư tế yêu cầu chúng ta phải nêu gương trừng phạt một ai đó. Nếu thành thị không tự nguyện tôn kính chư thần, có lẽ nỗi sợ sẽ dạy họ lòng thành kính. Dù bằng cách nào, chúng ta cũng không thể để đức tin suy tàn."
+hellenism_religion.21.desc: "Người đời quên đi bổn phận đối với chư thần cũng là điều dễ hiểu, nhất là trong những thời kỳ thái bình hoặc thịnh vượng. Tại [target_location.GetName], các nghi lễ ngày càng thưa thớt và hời hợt. Đoàn rước nhỏ đi, lễ vật ít dần, những khúc thánh ca xưa được cất lên mà chẳng còn chút thành tâm.\n\nCác tư tế yêu cầu chúng ta phải nêu gương trừng phạt một ai đó. Nếu thành thị không tự nguyện tôn kính chư thần, có lẽ nỗi sợ sẽ dạy họ lòng thành kính. Dù bằng cách nào, chúng ta cũng không thể để đức tin suy tàn."
 hellenism_religion.21.a: "Hãy khiến thường dân ghi nhớ bổn phận."
 hellenism_religion.21.b: "Giới tinh hoa đã quá buông thả."
 hellenism_religion.21.c: "Cứ để mặc họ và chấp nhận rủi ro."
 pops_go_unpunished_gods_angry_tt: "Việc không trừng phạt ắt sẽ khiến chư thần nổi giận"
 hellenism_religion.22.title: "Thuật bói chim tại kinh đô"
-hellenism_religion.22.desc: "[target_character.GetName] đã trở thành đề tài bàn tán khắp kinh đô. Bất chấp y phục lập dị của [target_character.GetHerHis], [target_character.GetSheHe] vẫn phô trương khả năng tiên đoán phi thường. Quả vậy, bằng chim chóc, xương cốt và lời quả quyết không chút ngập ngừng, [target_character.GetSheHe] tuyên bố có thể đọc được ý chỉ của chư thần, dù là điềm lành hay dữ.
-
-Một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] bật cười. Kẻ khác âm thầm trả tiền, hy vọng rằng ngay cả một điềm báo ngớ ngẩn cũng có thể hữu ích; quả là một điều mới lạ hết sức đáng chú ý."
+hellenism_religion.22.desc: "[target_character.GetName] đã trở thành đề tài bàn tán khắp kinh đô. Bất chấp y phục lập dị của [target_character.GetHerHis], [target_character.GetSheHe] vẫn phô trương khả năng tiên đoán phi thường. Quả vậy, bằng chim chóc, xương cốt và lời quả quyết không chút ngập ngừng, [target_character.GetSheHe] tuyên bố có thể đọc được ý chỉ của chư thần, dù là điềm lành hay dữ.\n\nMột số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] bật cười. Kẻ khác âm thầm trả tiền, hy vọng rằng ngay cả một điềm báo ngớ ngẩn cũng có thể hữu ích; quả là một điều mới lạ hết sức đáng chú ý."
 hellenism_religion.22.a: "Cứ kêu quang quác đi, [target_character.GetShortNameWithNoTooltip]!"
 hellenism_religion.22.b: "Thật là nỗi ô nhục."
 birds_divinations_come_true_desc: "Các dấu hiệu ứng nghiệm, vận may cũng theo đó mà đến. [ROOT.GetCountry.GetGovernment.GetCourtTitle] xem đây là bằng chứng."
 the_divinations_lie_desc: "Chẳng có gì xảy ra. Chim vẫn chỉ là chim, còn [ROOT.GetCountry.GetGovernment.GetCourtTitle] thì vẫn bực bội."
 hellenism_religion.23.title: "Mở rộng khu thánh địa"
-hellenism_religion.23.desc: "Các tư tế đã đệ trình một đề án đầy tham vọng, có thể làm thay đổi diện mạo chính vùng đất thiêng. Những ngôi đền, chẳng hạn ngôi đền tại [target_location.GetName], sẽ được mở rộng, đại sảnh được nới rộng và sân trong được trang hoàng, để tín đồ một lần nữa cảm nhận được vẻ uy nghi của chư thần phủ xuống vai mình.
-
-Song đá chẳng thể tự dịch chuyển, và thợ thủ công không thể làm việc chỉ vì lời cầu nguyện. Dù chúng ta tài trợ công cuộc mở rộng bằng ngân khố hay cưỡng ép dân chúng đóng góp, cái giá vẫn sẽ được cảm nhận, và chư thần chắc chắn sẽ lưu tâm đến cách thức chúng ta chi trả."
+hellenism_religion.23.desc: "Các tư tế đã đệ trình một đề án đầy tham vọng, có thể làm thay đổi diện mạo chính vùng đất thiêng. Những ngôi đền, chẳng hạn ngôi đền tại [target_location.GetName], sẽ được mở rộng, đại sảnh được nới rộng và sân trong được trang hoàng, để tín đồ một lần nữa cảm nhận được vẻ uy nghi của chư thần phủ xuống vai mình.\n\nSong đá chẳng thể tự dịch chuyển, và thợ thủ công không thể làm việc chỉ vì lời cầu nguyện. Dù chúng ta tài trợ công cuộc mở rộng bằng ngân khố hay cưỡng ép dân chúng đóng góp, cái giá vẫn sẽ được cảm nhận, và chư thần chắc chắn sẽ lưu tâm đến cách thức chúng ta chi trả."
 hellenism_religion.23.a: "Cấp đủ ngân khoản cho công cuộc mở rộng."
 hellenism_religion.23.b: "Để dân chúng gánh vác phí tổn."
 hellenism_religion.24.title: "Deisidaimonia"
-hellenism_religion.24.desc: "Nỗi bất an ngày càng lớn bao trùm [ROOT.GetCountry.GetGovernment.GetCourtTitle], và nó bám riết lấy [target_character.GetName] hơn cả. Điềm báo nhỏ hóa thành đại họa, giấc mơ trở thành lời cảnh cáo, và ngay cả những sự trùng hợp vô hại cũng bị xem là thông điệp từ cõi trên.
-
-Nỗi sợ ấy có thể hữu ích nếu khiến người ta thận trọng, nhưng cũng có thể làm ý chí hành động mục ruỗng. Nếu [target_character.GetShortNameWithNoTooltip] không thể gạt bỏ những ý nghĩ này, nền cai trị của chúng ta chẳng mấy chốc sẽ bị dẫn dắt bởi mê tín thay vì lý trí."
+hellenism_religion.24.desc: "Nỗi bất an ngày càng lớn bao trùm [ROOT.GetCountry.GetGovernment.GetCourtTitle], và nó bám riết lấy [target_character.GetName] hơn cả. Điềm báo nhỏ hóa thành đại họa, giấc mơ trở thành lời cảnh cáo, và ngay cả những sự trùng hợp vô hại cũng bị xem là thông điệp từ cõi trên.\n\nNỗi sợ ấy có thể hữu ích nếu khiến người ta thận trọng, nhưng cũng có thể làm ý chí hành động mục ruỗng. Nếu [target_character.GetShortNameWithNoTooltip] không thể gạt bỏ những ý nghĩ này, nền cai trị của chúng ta chẳng mấy chốc sẽ bị dẫn dắt bởi mê tín thay vì lý trí."
 hellenism_religion.24.a: "Thà thận trọng còn hơn khinh suất."
 hellenism_religion.24.b: "Chúng ta phải suy xét vượt lên trên mê tín."
 hellenism_religion.25.title: "Hiến tế cầu thắng trận"
-hellenism_religion.25.desc: "Chiến tranh có cách nuốt chửng mọi thứ, và ngay cả những binh sĩ dày dạn nhất cũng bắt đầu ngước nhìn thiên giới khi vận mệnh trở nên bất định. Các tư tế quả quyết rằng cuộc chiến của chúng ta trong [target_war.GetName] sẽ không chỉ được định đoạt bằng thép, và chư thần phải được tôn kính nếu chúng ta muốn vượt qua những thử thách phía trước.
-
-Một lễ hiến tế tốn kém được đề xuất nhằm làm đẹp lòng thần linh và củng cố tinh thần dân chúng. Nếu khước từ, chúng ta có thể giữ lại ngân khoản, nhưng sẽ để mặc ngờ vực âm ỉ trong hàng ngũ, đồng thời khiến chư thần chỉ nghe thấy sự im lặng của chúng ta."
+hellenism_religion.25.desc: "Chiến tranh có cách nuốt chửng mọi thứ, và ngay cả những binh sĩ dày dạn nhất cũng bắt đầu ngước nhìn thiên giới khi vận mệnh trở nên bất định. Các tư tế quả quyết rằng cuộc chiến của chúng ta trong [target_war.GetName] sẽ không chỉ được định đoạt bằng thép, và chư thần phải được tôn kính nếu chúng ta muốn vượt qua những thử thách phía trước.\n\nMột lễ hiến tế tốn kém được đề xuất nhằm làm đẹp lòng thần linh và củng cố tinh thần dân chúng. Nếu khước từ, chúng ta có thể giữ lại ngân khoản, nhưng sẽ để mặc ngờ vực âm ỉ trong hàng ngũ, đồng thời khiến chư thần chỉ nghe thấy sự im lặng của chúng ta."
 hellenism_religion.25.a: "Đừng tiếc bất cứ khoản chi nào."
 hellenism_religion.25.b: "Chúng ta sẽ chiến thắng mà chẳng cần trò phô trương ấy."
 we_will_win_the_ongoing_conflict_without_gods_tt: "Chúng ta sẽ không dựa vào mê tín thần linh để giành thắng lợi trong cuộc xung đột hiện tại"
 hellenism_religion.26.title: "Lời khẩn cầu tới [target_god.GetNameWithNoTooltip]"
-hellenism_religion.26.desc: "Khói hương nghi ngút, thánh ca vang lừng, bàn thờ chưa từng thiếu lễ vật. Các tư tế tuyên bố lòng thành kính của chúng ta đã thấu đến Olympus, và nhờ những nỗ lực ấy, chư thần giờ đây ở gần đến mức có thể đáp lời.
-
-Song thần linh chẳng bao giờ ban ân huệ mà không kèm điều kiện. Nếu giờ đây chúng ta cầu xin một phúc lành, phải chấp nhận rằng [target_god.GetName] có thể đòi hỏi một cái giá, và lời đáp có thể làm đổi thay vận mệnh [ROOT.GetCountry.GetFlavorRank] của chúng ta theo những cách không thể lường trước."
+hellenism_religion.26.desc: "Khói hương nghi ngút, thánh ca vang lừng, bàn thờ chưa từng thiếu lễ vật. Các tư tế tuyên bố lòng thành kính của chúng ta đã thấu đến Olympus, và nhờ những nỗ lực ấy, chư thần giờ đây ở gần đến mức có thể đáp lời.\n\nSong thần linh chẳng bao giờ ban ân huệ mà không kèm điều kiện. Nếu giờ đây chúng ta cầu xin một phúc lành, phải chấp nhận rằng [target_god.GetName] có thể đòi hỏi một cái giá, và lời đáp có thể làm đổi thay vận mệnh [ROOT.GetCountry.GetFlavorRank] của chúng ta theo những cách không thể lường trước."
