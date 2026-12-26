@@ -33,3 +33,38 @@
  turmoil_in_brandenburg.2.title: "Chấm dứt thời kỳ $bra_wittelsbach_hyperlink_no_tt$"
  turmoil_in_brandenburg.2.desc: "Khi không còn thành viên nào của dòng tộc $bra_wittelsbach_hyperlink$ nắm giữ quyền lực quân chủ tại [ROOT.GetCountry.GetName], thời kỳ đình trệ kinh tế và sao nhãng triền miên cuối cùng cũng đi đến hồi kết. Giờ đây, vận mệnh đưa đất nước đến phồn vinh nằm trong tay những vị quân chủ mới."
  turmoil_in_brandenburg.2.a: "Mong rằng đây sẽ là khởi đầu của một Thời đại Hoàng kim."
+
+ turmoil_in_brandenburg.2.a.tt: "Các biến $bra_wittelsbacher_investment_var$ và $bra_wittelsbacher_neglect_var$ sẽ bị vô hiệu hóa."
+
+ turmoil_in_brandenburg.3.title: "Kẻ mạo danh $name_waldemar$"
+ turmoil_in_brandenburg.3.entry: "$turmoil_in_brandenburg.3.title$"
+ turmoil_in_brandenburg.3.desc: "Thoạt đầu, câu chuyện của [target_character.GetHisHer] nghe có vẻ đáng tin, dù đôi chút kỳ lạ: một vị quân chủ đã dàn dựng tang lễ của chính mình để âm thầm hành hương, rồi sau đó trở về. Nhưng khi cuộc tranh đoạt ngai vị mới của [target_character.GetHisHer] tiếp diễn, câu chuyện ấy dần bộc lộ những kẽ hở. Những người từng biết [GetCharacter('bra_waldemar_askanier').GetName] trước năm 1320 cũng nhận thấy những thay đổi tính cách khó lý giải của [target_character.GetHisHer]...\n\nThế nhưng, trước sự kinh ngạc của tất cả mọi người, cuối cùng sự thật đã được phơi bày: [target_character.GetName] chẳng qua chỉ là một kẻ mạo danh, giả làm vị Phiên hầu được kính trọng bậc nhất!\n\nChỉ trong chốc lát, mọi sự ủng hộ dành cho kẻ tiếm vị đều tan biến, và quyền cai trị của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] một lần nữa không còn bị tranh chấp."
+ turmoil_in_brandenburg.3.a: "Kẻ mạo danh ở giữa chúng ta... nào ai ngờ được?"
+ false_waldemar_imposter_protection_tt: "Waldemar đang tập hợp sự ủng hộ"
+
+ turmoil_in_brandenburg.4.title: "Bạo quyền của các lãnh chúa cướp bóc"
+ turmoil_in_brandenburg.4.desc: "Được che chở bởi địa vị pháp lý của thái ấp, các lãnh chúa cướp bóc tại [ROOT.GetCountry.GetName] là những thành viên thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], chuyên áp đặt những khoản phí qua đường và thuế khóa nặng nề lên cư dân địa phương. Dẫu nguyên do có thể xuất phát từ cảnh túng quẫn, hành động của họ vẫn cản trở sự phát triển của vùng đất [ROOT.GetCountry.GetAdjectiveWithNoTooltip] nếu chúng ta để tình trạng này tiếp diễn..."
+ turmoil_in_brandenburg.4.a: "Trấn áp các lãnh chúa cướp bóc."
+ turmoil_in_brandenburg.4.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+ bra_peasants_revolt: "Cuộc nổi dậy của nông dân"
+ PRU_robber_barons_active_tt: "Các lãnh chúa cướp bóc đang hoành hành"
+
+ turmoil_in_brandenburg.5.title: "Cuộc nổi dậy của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]"
+ turmoil_in_brandenburg.5.desc: "Đà suy thoái kinh tế tại [ROOT.GetCountry.GetName] đã khiến nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] trở nên cay đắng và bất mãn. Họ từ chối canh tác đồng ruộng, trừ phi những đòi hỏi nhằm cải thiện cảnh sống dưới ách áp bức của các hiệp sĩ cướp bóc tư lợi được đáp ứng..."
+ turmoil_in_brandenburg.5.a: "Cải thiện cảnh sống của họ."
+ turmoil_in_brandenburg.5.b: "Chẳng qua chỉ là nông dân. Họ không thể gây ra rắc rối gì."
+
+ turmoil_in_brandenburg.6.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] nắm quyền kiểm soát"
+ turmoil_in_brandenburg.6.desc: "Dẫu quyền uy của dòng tộc $bra_wittelsbach_hyperlink$ chỉ hiện hữu trên danh nghĩa, quyền lực thực sự đối với dân chúng lại nằm trong tay những người được quần chúng lựa chọn để đi theo. Tại các khu định cư nông thôn, đó chính là [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')]. Nếu muốn duy trì quyền uy trên chính lãnh thổ của mình, chúng ta phải thu hồi quyền lực của giới giáo sĩ..."
+ turmoil_in_brandenburg.6.a: "Thu hồi quyền lực của họ."
+ turmoil_in_brandenburg.6.b: "Chúng ta không nên can thiệp vào [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
+
+ turmoil_in_brandenburg.7.title: "Thành thị từ chối nộp thuế"
+ turmoil_in_brandenburg.7.desc: "[ROOT.GetCountry.GetName|U] đang trong tình trạng suy yếu. Lãnh thổ thưa thớt dân cư, lại càng kém phát triển. Phần lớn những cải thiện đối với các định chế [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đều được trang trải bằng thuế đánh lên thị trấn và thành thị. Tuy nhiên, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] từ chối nộp phần nghĩa vụ của mình, bởi họ chẳng thấy có lý do gì để thừa nhận dòng tộc $bra_wittelsbach_hyperlink$ là quân chủ của mình..."
+ turmoil_in_brandenburg.7.a: "Buộc [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] phải phục tùng."
+ turmoil_in_brandenburg.7.b: "$common_string_leave_them_be$"
+
+ turmoil_in_brandenburg.8.title: "Lãnh địa riêng của [target_character.GetShortNameWithNoTooltip]"
+ turmoil_in_brandenburg.8.desc: "Tin tức từ [target_location.GetName] cho hay [target_character.GetName] cai quản thái ấp của [target_character.GetHisHer] chẳng khác nào một [ROOT.GetCountry.GetFlavorRank] riêng biệt. Tường thành lâu đài ngày càng cao, hào lũy ngày càng rộng, và binh sĩ chỉ tuân lệnh [target_character.GetHerHim]. Những thỉnh nguyện vốn phải được trình lên [ROOT.GetCountry.GetGovernment.GetCourtTitle] lại được phán quyết ngay tại đại sảnh của [target_character.GetHisHer], còn các khoản phí và tô thuế từng nộp cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] nay lại chảy vào kho bạc của [target_character.GetHerHis]. Đối với nhiều người, ranh giới giữa lãnh thổ [ROOT.GetCountry.GetName] và lãnh địa riêng của [target_character.GetShortNameWithNoTooltip] đang trở nên mờ nhạt đến mức đáng báo động…"
+ turmoil_in_brandenburg.8.a: "Trước mắt, chúng ta sẽ dung thứ việc này."
+ turmoil_in_brandenburg.8.b: "Không lãnh chúa nào được đứng trên [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
