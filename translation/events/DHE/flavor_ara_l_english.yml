@@ -198,7 +198,7 @@
  flavor_ara.30.desc: "Khi việc sử dụng thuốc súng lan rộng khắp [ShowContinentName('europe')], nhiều vương quốc nóng lòng sử dụng những loại vũ khí mới. Đặc biệt, [target_character.GetName] tỏ rõ nhiệt huyết với việc xây dựng một lực lượng pháo binh hùng mạnh, mong đánh bại các đối thủ của [target_character.GetHerHis] bằng cách phá hủy công sự của họ. Nhờ những cuộc trao đổi khôn khéo cùng lời hứa hẹn vinh quang, [target_character.GetSheHe] đã thu gom được một kho vũ khí công thành mới này, và nay sẵn sàng xuất quân chinh phạt."
  flavor_ara.30.a: "Không thành lũy nào có thể chống đỡ chúng ta."
  ara_gain_4_hounfince_in_capital: "Chúng ta sẽ nhận được 4 [regiments|e] [ShowUnitDefinitionName('a_houfnice')] tại [ROOT.GetCountry.GetCapital.GetName]"
-flavor_ara.40.entry: "$flavor_ara.40.title$"
+ flavor_ara.40.entry: "$flavor_ara.40.title$"
  flavor_ara.40.title: "Giáo dục bậc cao tại [ShowLocationNameWithNoTooltip('barcelona')]"
  flavor_ara.40.desc: "[ShowLocationName('barcelona')] có lẽ là một trong những địa điểm thịnh vượng nhất trên khắp [ROOT.GetCountry.GetName]. Tuy nhiên, bất chấp sự phồn thịnh ấy, nơi đây vẫn thiếu những quyền bảo đảm việc thành lập và phát triển các cơ sở giáo dục. Trường y khoa vốn đang hưng thịnh ngay giữa trung tâm [target_location.GetRank.GetName] này, cùng các sinh viên của trường, đã bắt đầu vận động sự ủng hộ từ đông đảo phường hội dọc các phố phường, mong được công nhận để cơ sở ấy có thể tiếp tục phụng sự thường dân. Phong trào này đã lan đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], nơi nay lên tiếng ủng hộ những quyền ấy; ngay cả [target_character.GetName] cũng sẵn lòng ban cấp."
  flavor_ara.40.a: "Điều này sẽ đem lại phồn thịnh cho [ShowLocationNameWithNoTooltip('barcelona')]."
