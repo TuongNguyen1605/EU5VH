@@ -1,0 +1,7 @@
+﻿l_english:
+ flavor_bei.1.title: "Quốc vương Brunei"
+ flavor_bei.1.entry: "$flavor_bei.1.title$"
+ flavor_bei.1.desc: "Khi các tín đồ [ShowReligionGroupAdjective('muslim')] truyền bá đức tin khắp Đông Nam Á, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đầy tham vọng ngày càng bất mãn trước những giới hạn ngoại giao do tín ngưỡng [ROOT.GetCountry.GetGovernment.GetRuler.GetReligion.GetAdjective] truyền thống của mình đặt ra.\n\n[ROOT.GetCountry.GetGovernment.GetRuler.GetHeSheFormal|U] đã bắt đầu khẩn khoản đề nghị chúng ta tiếp nhận giáo lý của [ShowReligionGroupName('muslim')], bởi điều đó sẽ mở ra những cơ hội ngoại giao mới, thậm chí cho phép kết thân hôn nhân với các quân chủ cùng đức tin.\n\nDĩ nhiên, thần dân trung thành trong nước đều không khỏi phấn khởi, nhưng liệu cải đạo có thực sự là con đường đúng đắn?"
+ flavor_bei.1.a: "Chúng ta sẽ tuyên đọc shahada."
+ flavor_bei.1.b: "Phải tôn trọng những tập tục xưa."
+ flavor_bei.1.historical_info: "Vào thập niên 1360, Awang Alak Betatar, vị Raja theo đạo Hindu của Brunei, đã cải sang Hồi giáo. Ông làm vậy để đủ điều kiện kết hôn với một công chúa ngoại quốc, thường được cho là con gái của Quốc vương Johor. Sau khi cải đạo, vị Raja trước kia được biết đến với tước hiệu Sultan Muhammad Shah. Vương triều của ông vẫn cai trị Brunei cho đến ngày nay, khiến đây trở thành một trong những dòng quân chủ lâu đời đáng kính nhất lịch sử."
