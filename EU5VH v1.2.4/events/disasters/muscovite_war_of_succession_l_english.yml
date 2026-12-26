@@ -1,0 +1,31 @@
+﻿l_english: 
+
+ muscovite_succession_war.17.title: "Chiến tranh kế vị Muscovite"
+ muscovite_succession_war.17.desc: "Trong một cuộc tấn công bất ngờ, một đội quân trung thành với [pretender.GetName] tiến vào cổng [target_location.GetName] mà không gặp phải sự kháng cự nào và chiếm quyền kiểm soát các công sự của nó. Giờ đây, chúng ta phải đối mặt với thách thức chiếm lại nó trong khi chống lại các cuộc nổi loạn khác, những kẻ chắc chắn đã trở nên táo bạo hơn sau sai lầm này. \n\n[pretender.GetSheHe|U] đã tự xưng là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName] và xử tử bất kỳ binh lính bất trung nào còn lại trong thành phố."
+ muscovite_succession_war.17.a: "Một thảm họa kinh hoàng!"
+ STATIC_MODIFIER_NAME_demoralised_by_loss_of_capital: "Mất tinh thần vì thua lỗ vốn"
+ muscovite_succession_war.17.b: "Đề nghị trả tiền xu để đổi lấy việc từ bỏ quyền kiểm soát."
+ muscovite_succession_war.17.c: "Hạ thấp giá trị chiến lược của nó."
+ muscovite_succession_war.17.tt1: "Kỹ năng võ thuật và sự dũng cảm mà [target_root_country.GetGovernment.GetRuler.GetName] thể hiện đã khích lệ quân đội."
+ muscovite_succession_war.17.historical_info: "Việc Moscow bị lực lượng trung thành với Yury Dmitrievich, chú của Thái tử Vasily II, chiếm đóng là một đòn giáng mạnh vào vị vua trẻ, người đã bị bắt trong cuộc tấn công bất ngờ. Tuy nhiên, vị thái tử mới không chứng tỏ được mình là một người cai trị hiệu quả và nhanh chóng mất đi sự ủng hộ của cả các thành viên trong gia đình lẫn giới quý tộc."
+
+ muscovite_succession_war.18.title: "Một trải nghiệm gây choáng ngợp"
+ muscovite_succession_war.18.desc_captured_during_siege: "Nỗ lực tiếp tục chiếm lại [target_location.GetName] đã dẫn đến việc [ROOT.GetCountry.GetGovernment.GetRuler.GetName] bị một vị tướng đương nhiệm bắt giữ, mặc dù ông ta đã tuyên thệ trung thành. Trước khi được thả tự do, [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] đã bị chọc mù cả hai mắt và bị bỏ mặc lang thang trở lại trại."
+ muscovite_succession_war.18.desc_captured_by_cousin: "Trong một chuyến thăm tu viện gần đó, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] bị người anh họ [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer], [target_cousin.GetName], bắt giữ. Trước khi được thả, [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] bị chọc mù cả hai mắt và sau đó được đưa trở lại [target_location.GetName]."
+ muscovite_succession_war.18.a: "Một hành động dã man."
+ muscovite_succession_war.18.historical_info: "Vasily II bị người anh họ Dmitry Shemyaka, con trai của Yury Dmitrievich, bắt giữ trong một chuyến viếng thăm tu viện Trinity Lavra của Thánh Sergius. Ông bị đưa đến Moscow, nơi ông bị chọc mù mắt và lưu đày trong khi người anh họ của ông nắm quyền cai trị công quốc trong một thời gian ngắn."
+
+ muscovite_succession_war.19.title: "Sự phản bội"
+ muscovite_succession_war.19.desc_common: "Sự hỗ trợ bổ sung sẽ giúp củng cố tuyên bố của [ROOT.GetCountry.GetGovernment.GetRuler.GetName], hoặc ít nhất là gieo mầm bất hòa giữa kẻ thù của chúng ta."
+ muscovite_succession_war.19.desc_child_defecting: "Có thông tin về mâu thuẫn nội bộ trong gia đình [pretender.GetName] do bất mãn với ban lãnh đạo hiện tại. Đây có thể là cơ hội để thuyết phục [target_child.GetName] gia nhập hàng ngũ của chúng ta, đổi lại một khoản tiền lớn và một số đảm bảo nhất định.\n\n$muscovite_succession_war.19.desc_common$"
+ muscovite_succession_war.19.desc_sibling_defecting: "Có thông tin về mâu thuẫn nội bộ trong gia đình [pretender.GetName] do sự ganh đua giữa anh em và thiếu người lãnh đạo mạnh mẽ. Đây có thể là cơ hội để thuyết phục [target_sibling.GetName], anh trai của [pretender.GetNameWithNoTooltip], gia nhập hàng ngũ của chúng ta, đổi lại một khoản tiền lớn và một số đảm bảo nhất định.\n\n$muscovite_succession_war.19.desc_common$"
+ muscovite_succession_war.19.a: "Tất nhiên rồi!"
+ muscovite_succession_war.19.b: "Không có cách nào chuộc lại được kho báu ấy."
+ muscovite_succession_war.19.tt1: "[pops|e] của [target_location.GetName], vốn đã quen với sự cai trị của quân nổi dậy, bắt đầu đứng về phía [pretender.GetNameWithNoTooltip]"
+ muscovite_succession_war.19.historical_info: "Sau cái chết của Yury Dmitrievich, con trai ông, Vasily Yuryevich, tiếp tục tuyên bố mình là Hoàng tử của Muscovy. Tuy nhiên, hai người anh em của ông đã đoán trước được rằng ông sẽ không thể giữ vững quyền kiểm soát Moscow, và đã đứng về phía Vasily II để đổi lấy những nhượng bộ về lãnh thổ. Vasily Yuryevich bị trục xuất khỏi Moscow và buộc phải chạy trốn khỏi công quốc."
+
+ muscovite_succession_war.20.title: "Kết luận"
+ muscovite_succession_war.20.desc: "Cuộc xung đột nội bộ đã gây ra nhiều thiệt hại cho đất nước chúng ta cuối cùng đã chấm dứt với việc tái chiếm các cứ điểm của phiến quân cùng với cái chết của bất kỳ thành viên nào trong gia tộc đã công khai chống lại chúng ta. Chúng ta hãy cầu nguyện rằng chuỗi sự kiện này sẽ không bao giờ lặp lại."
+ muscovite_succession_war.20.a: "Xin thứ lỗi cho bất kỳ ai vẫn còn cảm thông."
+ muscovite_succession_war.20.b: "Hãy công khai chỉ trích những kẻ dám chống đối chúng ta."
+ muscovite_succession_war.20.historical_info: "Cuộc chiến tranh kế vị Muscovite kết thúc khi người con trai cuối cùng của Yury Dmitrievich bị đánh bại trong trận chiến và sau đó bị đầu độc theo lệnh của Vasily II. Tỷ lệ tử vong cao trong gia tộc cầm quyền khiến triều đại này gặp khó khăn trong việc duy trì quyền lực, nhưng cuối cùng họ vẫn giữ vững quyền lực và cai trị nước Nga cho đến cuối thế kỷ XVI."

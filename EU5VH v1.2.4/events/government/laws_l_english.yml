@@ -1,0 +1,151 @@
+﻿l_english: 
+ laws.0001.t: "Nghệ thuật phê bình"
+ laws.0001.desc: "Một nghệ sĩ thô lỗ và hoàn toàn đáng ghét tên là [critical_artist.GetName] đã làm hoen ố danh tiếng của đất nước chúng ta bằng cách tạo ra một bài phê bình nghệ thuật gay gắt về [ROOT.GetCountry.GetFlavorRank]!\n\nTrong cái gọi là luận văn có tựa đề #italic [critical_art.GetName]#!, [critical_artist.GetSheHe] tuyên bố không hài lòng với sự quản lý và tình hình đất nước, thốt ra những câu vô nghĩa như \"quân đội bất lực\", \"chính sách kinh tế yếu đuối\" và \"sự suy thoái xã hội\". Xã hội của chúng ta có thể là một xã hội tự do, nhưng việc cho phép một nghệ sĩ nổi tiếng chỉ trích [ROOT.GetCountry.GetFlavorRank] theo cách như vậy chắc chắn sẽ dẫn đến một con dốc trơn trượt của bạo loạn và lang thang!"
+ laws.0001.a: "[ROOT.GetCountry.GetFlavorRank] có thể chịu đựng được một chút chỉ trích."
+ laws.0001.b: "Thực thi [critical_artist.GetHerHim] ngay bây giờ!"
+
+ laws.0002.t: "Tự do và Nghệ thuật"
+ laws.0002.desc: "Điều này khiến một số thành phần chính phủ và xã hội không hài lòng, [ROOT.GetCountry.GetFlavorRank] hiện tại của chúng ta được hưởng rất nhiều tự do trong lĩnh vực tín ngưỡng và nghệ thuật. Gần đây, cam kết của chúng ta đối với nghệ thuật tự do đã dẫn đến việc xuất bản một luận văn ca ngợi giá trị của bất kỳ [ROOT.GetCountry.GetFlavorRank] nào không bị kiểm duyệt, vì một trạng thái như vậy nuôi dưỡng và thúc đẩy tư tưởng thần học có năng lực và những nỗ lực nghệ thuật. \n\nLuận văn #italic [non_critical_art.GetName]#! của [non_critical_artist.GetName] chắc chắn sẽ được nhiều người trên khắp đất nước chúng ta đọc, dẫn đến nhận thức và sự ủng hộ ngày càng tăng đối với lý tưởng tự do nghệ thuật, và mở rộng ra, tự do trong các yếu tố khác của [ROOT.GetCountry.GetFlavorRank]."
+ laws.0002.a: "Tự do cần được tôn vinh!"
+ laws.0002.b: "Thật kinh khủng! Hãy tiêu hủy luận văn đó đi!"
+
+ laws.0003.t: "Sự thoát khỏi tự do"
+ laws.0003.desc: "Lập trường chống kiểm duyệt của [ROOT.GetCountry.GetFlavorRank] đã cho phép nhiều nghệ sĩ ít tên tuổi hơn thử nghiệm nhiều hơn và vượt qua ranh giới của nghệ thuật. Kết quả là, một trong số nhiều nghệ sĩ mới vào nghề, vô danh ngày nay đã trở thành một cái tên quen thuộc và là một người nổi tiếng thực sự trong giới nghệ sĩ trẻ địa phương. Chúng ta có thể kỳ vọng nhiều điều từ [new_artist.GetName]."
+ laws.0003.a: "Thêm một nghệ sĩ nữa gia nhập đội ngũ."
+
+ laws.0004.t: "Tư duy tự do dẫn đến sự chia rẽ về thần học."
+ laws.0004.desc: "Cho đến nay, các tổ chức tôn giáo của chúng ta khá im lặng về mong muốn tăng cường kiểm duyệt tôn giáo. Tuy nhiên, một loạt các cuộc tranh cãi nhỏ gần đây tại nhiều địa điểm khác nhau về những khác biệt thần học đơn giản nhưng quan trọng đã dẫn đến sự gia tăng các yêu cầu từ cả cá nhân lẫn tổ chức nhằm áp đặt sự kiểm soát chặt chẽ hơn đối với câu chuyện tôn giáo. \n\n Việc tự suy ngẫm và tìm kiếm câu trả lời cho những câu hỏi có thể đưa tín đồ đến gần hơn với thần thánh là điều lành mạnh, nhưng việc một linh mục dùng nồi đánh linh mục khác vì giáo lý tôn giáo thì không lành mạnh."
+ laws.0004.a: "Chúng tôi sẽ xem xét những khiếu nại của họ."
+ laws.0004.b: "Chúng ta sẽ tìm ra và trừng phạt những kẻ vi phạm pháp luật."
+
+ laws.0005.t: "Thảo luận tự do dẫn đến những bước đột phá"
+ laws.0005.desc: "Cuối cùng thì, những cuộc tranh luận triết học dai dẳng và những lời nói ba hoa khó chịu của giới trí thức và triết gia được dung túng bởi việc thiếu luật kiểm duyệt đã thực sự dẫn đến một bước đột phá khoa học trong các lĩnh vực mà chúng ta đang nghiên cứu!"
+ laws.0005.a: "Tâm trí không bị ràng buộc sẽ suy nghĩ tốt nhất."
+ laws.0005.b: "Chúng ta nên tài trợ cho những người có tư tưởng tự do này!"
+
+ laws.0006.t: "Nghệ sĩ tự lưu vong"
+ laws.0006.desc: "Chính sách kiểm duyệt tôn giáo của chúng ta đã khiến nghệ sĩ nổi tiếng [artist_to_exile.GetName] phải lưu vong [artist_to_exile.GetHerselfHimself] và rời bỏ đất nước để đến [exile_location.GetName]. [artist_to_exile.GetSheHe|U] tìm cách suy nghĩ, nói chuyện và sáng tạo mà không sợ bị trừng phạt, điều mà các chính sách hiện tại của chúng ta không thể cung cấp.\n\n Điều này rất có thể là tốt nhất, vì một nghệ sĩ ngang bướng, dù tài năng đến đâu [artist_to_exile.GetSheHe] cũng chỉ là cái gai trong mắt quốc gia thuần khiết của chúng ta, một quốc gia cần được tự do khỏi nghệ thuật phê phán và nguy hiểm."
+ laws.0006.a: "Hãy đi đi, và đừng bao giờ quay lại!"
+
+ laws.0007.t: "Tác phẩm dị giáo được tha thứ"
+ laws.0007.desc: "[work_to_damage.GetName] gần đây đã bị hư hại trong một cuộc tranh chấp mà các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã cố gắng đốt nó theo luật kiểm duyệt của chúng tôi, tuyên bố rằng tác phẩm này là dị giáo.\n\nCuối cùng tác phẩm đã được cứu nhờ sự phản đối mạnh mẽ từ những người khác, nhưng nó không thể hoàn toàn tránh khỏi bị hư hại."
+ laws.0007.a: "Việc đã rồi thì thôi."
+
+ laws.0008.t: "Những Anh Hùng Tống"
+ laws.0008.desc: "Chính sách kiểm duyệt của chúng tôi đã ngăn chặn những quan điểm và ý kiến tiêu cực lan rộng quá mức trong những khó khăn của chiến tranh.\n\nDo đó, người dân của chúng ta vẫn mạnh mẽ, tin rằng chiến thắng là điều tất yếu, vì mỗi tờ rơi và mẩu tin đều chỉ chứa đựng những lời ca ngợi cao nhất dành cho cuộc đấu tranh cao cả của dân tộc ta."
+ laws.0008.a: "Hoan hô cho (bị kiểm duyệt)!"
+
+ laws.0009.t: "Kiểm duyệt bảo vệ đồng minh"
+ laws.0009.desc: "Gần đây, nhiều thành viên thẳng thắn trong xã hội chúng ta, một số người có phương tiện sản xuất và phân phát các tờ rơi tai tiếng khắp vương quốc, đã bắt đầu chỉ trích đồng minh của chúng ta, [ally_to_protect.GetName]. Tuy nhiên, chính sách kiểm duyệt của chúng ta cho phép chúng ta nhanh chóng tịch thu và tiêu hủy tất cả những tác phẩm gây hại này, bảo vệ đồng minh của chúng ta khỏi phải phản ứng trước ý kiến của người dân."
+ laws.0009.a: "Họ nên biết ơn đấy!"
+ laws.0009.b: "Họ có thể cảm ơn chúng ta bằng... những cách khác."
+
+ laws.0010.t: "Vụ bê bối đã được ngăn chặn!"
+ laws.0010.desc: "Gần đây, một sự việc hết sức tai tiếng đã xảy ra trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Nếu tin tức bị lộ ra ngoài, nó sẽ là một thảm họa xã hội với quy mô khủng khiếp. May mắn thay, chính sách kiểm duyệt của chúng tôi đã đảm bảo rằng toàn bộ sự việc này đã được che giấu trước khi phần còn lại của xã hội biết được."
+ laws.0010.a: "Hãy giữ kín những bí mật đó!"
+ laws.0010.b: "Có lẽ điều này nên được công khai..."
+
+ laws.0011.t: "Nghệ sĩ bị hành quyết"
+ laws.0011.desc: "Hôm nay, một nghệ sĩ tên là [dead_artist.GetName] đã bị hành quyết theo lệnh của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] vì những bình luận và tác phẩm nghệ thuật dị giáo của họ, theo luật kiểm duyệt của chúng ta. [ROOT.GetCountry.GetFlavorRank] của chúng ta đã mất đi một nghệ sĩ tài năng và quý giá, và phải đánh đổi điều đó để đổi lấy sự ổn định và sức mạnh của sự hòa hợp đạo đức."
+ laws.0011.a: "Tuy nhiên, đây là một mất mát khủng khiếp."
+
+ laws.0012.t: "Kiểm soát thông tin"
+ laws.0012.desc: "Luật kiểm duyệt nghiêm ngặt của chúng tôi đảm bảo rằng những ý tưởng tiêu cực và có hại không lan truyền từ trung tâm dân cư này sang trung tâm dân cư khác. Do đó, toàn bộ [ROOT.GetCountry.GetFlavorRank] hài hòa hơn nhiều. Một thảm họa nhỏ hay một vụ bê bối không nhất thiết phải ảnh hưởng đến những người nằm ngoài tầm ảnh hưởng trực tiếp của nó, cũng như những suy nghĩ lệch lạc không nên đầu độc những người trước đây được hưởng sự ngu dốt."
+ laws.0012.a: "Cuối cùng thì cũng có sự hòa thuận."
+ laws.0012.b: "Việc hạn chế thông tin chỉ làm chậm tiến độ của chúng ta."
+
+ laws.0013.t: "Sự hài hòa về giáo lý"
+ laws.0013.desc: "Việc chúng tôi thực thi kiểm duyệt tôn giáo nghiêm ngặt đã làm hài lòng các tổ chức tôn giáo. Họ biết ơn vì chúng tôi đã duy trì sự hòa hợp và đảm bảo rằng dị giáo không bị lan rộng."
+ laws.0013.a: "Làm bất cứ điều gì để xoa dịu họ."
+ laws.0013.b: "Có lẽ việc đặt câu hỏi chính là con đường dẫn đến sự thiêng liêng?"
+
+ laws.0014.t: "Báo cáo bị kiểm duyệt"
+ laws.0014.desc: "Các biện pháp kiểm duyệt nghiêm ngặt của chúng ta đã dẫn đến một sự cố vô cùng đáng tiếc, gây ra hỗn loạn trong quân đội. Các báo cáo chiến trường chứa đựng thông tin quan trọng nhưng tiêu cực về tình hình chiến tranh đang bị các quan chức và nhân vật tôn giáo kiểm duyệt để đảm bảo rằng những ý tưởng báng bổ về việc rút lui hoặc sự bất lực về quân sự bị loại bỏ, thay vào đó là một bức tranh tích cực hơn về cuộc xung đột. \n\n Kết quả là, một trong các đạo quân của chúng ta đã trở nên mất tổ chức, vì các báo cáo mà họ gửi đi không phải là những báo cáo mà kinh đô nhận được và dựa vào đó để ban hành mệnh lệnh."
+ laws.0014.a: "Thật là một thảm họa!"
+ laws.0014.b: "Các mệnh lệnh cưỡng chế nhằm bỏ qua sự giám sát."
+
+ laws.0015.t: "Tác phẩm dị giáo bị phá hủy"
+ laws.0015.desc: "#italic [work_to_destroy.GetName]#! đã bị tiêu hủy, theo chính sách kiểm duyệt nghiêm ngặt của chúng tôi, sau khi bị cáo buộc là một tác phẩm dị giáo và tìm cách lật đổ tất cả những gì tốt đẹp và thiêng liêng.\n\nSự phản đối của các nghệ sĩ và thậm chí cả các thành viên khác của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] cũng không đủ để cứu tác phẩm độc ác này khỏi bị thiêu rụi trong ngọn lửa chính nghĩa. Chúng ta có thể đã mất đi một tác phẩm nghệ thuật vô giá, nhưng chúng ta đã bảo đảm được sự thiêng liêng về mặt tinh thần."
+ laws.0015.a: "Hãy thiêu rụi tất cả những gì bất kính!"
+
+ laws.0016.t: "Bức chân dung gây tranh cãi"
+ laws.0016.desc: "Một nghệ sĩ địa phương tên là [random_artist.GetName] đã tiếp cận [glorious_leader.GetName], đề nghị vẽ chân dung miêu tả họ như một \"vị thần\" và \"vị cứu tinh của quốc gia\".\n\nViệc thiếu luật kiểm duyệt khiến vấn đề này trở nên mơ hồ về mặt đạo đức: Một mặt, về mặt kỹ thuật, không có gì ngăn cản điều này xảy ra, và một tác phẩm như vậy có lẽ sẽ mang lại uy tín cho quốc gia, nhưng mặt khác, chủ đề này khá không phù hợp và bất kính, bất kể luật pháp. Một đơn đặt hàng như vậy chắc chắn sẽ làm [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] và những người tín đồ của họ khó chịu."
+ laws.0016.a: "Hãy để [glorious_leader.GetNameWithNoTooltip] trở nên vĩ đại hơn cả cuộc sống!"
+ laws.0016.b: "Điều này thật là phản cảm!"
+ art_key_holy_leader_portrait: "Chân dung một vị vua thánh thiện"
+
+ laws.0017.t: "Nghệ sĩ di cư"
+ laws.0017.desc: "[artist_to_exile.GetName] từ vùng đất [exile_location.GetName] đã đến trước cửa nhà chúng ta, tìm kiếm sự bảo vệ và những lợi ích từ việc chúng ta không có luật kiểm duyệt.\n\n Một nghệ sĩ tài năng khác lại đến đất nước chúng ta, làm giàu thêm cho nền văn hóa của chúng ta mãi mãi! Tuy nhiên, nếu chúng ta ban hành luật kiểm duyệt tôn giáo nghiêm ngặt hơn, [artist_to_exile.GetSheHe] có thể sẽ rời bỏ vùng đất của chúng ta giống như [artist_to_exile.GetSheHe] đã rời bỏ [exile_location.GetNameWithNoTooltip]..."
+ laws.0017.a: "Chào mừng!"
+
+ laws.0018.t: "Nghệ thuật ngầm"
+ laws.0018.desc: "Các quan chức nhà nước gần đây đã phát hiện ra nơi gặp gỡ của một phong trào nghệ thuật ngầm. Các quan chức của chúng tôi không thể bắt được thủ phạm, nhưng đã thu giữ được ba tác phẩm nghệ thuật đáng lẽ phải bị tiêu hủy theo chính sách kiểm duyệt tôn giáo của chúng tôi.\n\n Tất nhiên, việc tiêu hủy một lượng lớn tác phẩm nghệ thuật mà lẽ ra có thể được sử dụng vì lợi ích của [ROOT.GetCountry.GetFlavorRank] dường như phản tác dụng. Có lẽ nên bỏ qua những lời phàn nàn của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] và giữ lại các tác phẩm nghệ thuật cho riêng mình."
+ laws.0018.a: "Chúng ta phải tiêu diệt những thứ tà ác này!"
+ laws.0018.b: "Có lẽ tác phẩm nghệ thuật đó được để lại cho chúng ta giữ lại chăng?"
+
+ laws.0019.t: "Sách bị cấm"
+ laws.0019.desc: "Các quan chức nhà nước gần đây đã phát hiện ra một kho sách bị cấm. [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang yêu cầu chúng tôi nhanh chóng tiêu hủy chúng, nhưng những văn bản này dường như chứa đựng kiến thức có thể có lợi cho [ROOT.GetCountry.GetFlavorRank]..."
+ laws.0019.a: "Đốt chúng đi!"
+ laws.0019.b: "Xem trộm một chút cũng không sao..."
+
+ laws.0020.t: "Tài trợ nghệ thuật tôn giáo"
+ laws.0020.desc: "Được khích lệ bởi luật kiểm duyệt tôn giáo của chúng ta, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã bắt đầu tài trợ cho việc sáng tạo nghệ thuật trên khắp đất nước. Như một dấu hiệu của sự đoàn kết giữa [ROOT.GetCountry.GetLongName] và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] của nó, họ đã tặng một tác phẩm trực tiếp cho bộ sưu tập của [ROOT.GetCountry.GetFlavorRank]."
+ laws.0020.a: "Rất tử tế!"
+
+ laws.0021.t: "Bộ sưu tập tư nhân bất hợp pháp"
+ laws.0021.desc: "Một số gia đình của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã bị bắt quả tang tài trợ cho việc tạo ra các tác phẩm nghệ thuật bất hợp pháp, rõ ràng vi phạm các quy định do luật kiểm duyệt tôn giáo của chúng ta đặt ra.\n\n [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] rất tức giận và yêu cầu tịch thu và tiêu hủy các bộ sưu tập. Mặt khác, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] lại cầu xin sự khoan dung, vì các bộ sưu tập của họ là riêng tư và được giữ kín khỏi tầm mắt công chúng. Họ thậm chí còn đề nghị quyên góp tiền cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] để tạo ra các tác phẩm nghệ thuật hợp lệ nhằm xoa dịu họ."
+ laws.0021.a: "Tịch thu bộ sưu tập của họ."
+ laws.0021.b: "Hãy thể hiện lòng thương xót vô điều kiện."
+ laws.0021.c: "Thể hiện lòng thương xót để đổi lấy tiền bạc."
+
+ laws.0022.t: "Phá hoại biểu tượng"
+ laws.0022.desc: "Được thúc đẩy bởi lòng nhiệt thành tôn giáo, các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang yêu cầu [ROOT.GetCountry.GetFlavorRank] đốt tác phẩm nghệ thuật được gọi là #italic [icono_target.GetName]# để thể hiện lòng mộ đạo.\n\nTuy nhiên, không có gì bất kính về tác phẩm nghệ thuật mà họ đang cố gắng đốt, và do đó chúng ta có quyền từ chối. Tuy nhiên, việc chứng minh cam kết của chúng ta với đức tin có thể có lợi hơn cho mục tiêu của chúng ta..."
+ laws.0022.a: "Cháy lên, cháy lên, cháy lên!"
+ laws.0022.b: "Hãy từ chối việc đốt phá tác phẩm nghệ thuật."
+
+ laws.0023.t: "Đốt sách"
+ laws.0023.desc: "Sau khi nghi ngờ được xác nhận rằng sách dị giáo đang được lưu trữ bên trong một thư viện tại [loc_heretic_book_town.GetName], [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã bắt đầu một cuộc tuần hành mà đỉnh điểm là việc đốt cháy thư viện.\n\nHành động của họ phù hợp với chính sách kiểm duyệt của chúng tôi, nhưng thư viện chứa những cuốn sách rất quan trọng đối với nỗ lực nghiên cứu của chúng tôi, và chúng sẽ bị đốt cùng với tài liệu dị giáo trừ khi chúng tôi ngăn chặn điều này."
+ laws.0023.a: "Việc đốt phá này là vì lợi ích chung lớn hơn."
+ laws.0023.b: "Không ngọn lửa nào của đuốc được phép chạm vào nghiên cứu của chúng ta!"
+
+ laws.0024.t: "Tượng tôn giáo bất hợp pháp"
+ laws.0024.desc: "Các thương nhân tại chợ ở [loc_market.GetName] đã bị bắt quả tang bán những bức tượng nhỏ bằng gốm và đất sét có tính chất tôn giáo. Những bức tượng này rõ ràng vi phạm chính sách kiểm duyệt tôn giáo của chúng ta, nhưng việc tiêu hủy chúng sẽ rất tốn kém, vì chúng đã trở nên khá phổ biến ở [loc_market.GetNameWithNoTooltip]. \n\n [ROOT.GetCountry.GetFlavorRank] Người dân sẽ cảm thấy mất mát những mặt hàng này, nhưng có lẽ đây là cái giá chúng ta phải trả để duy trì sự thuần khiết của đức tin?"
+ laws.0024.a: "Đập vỡ những bức tượng nhỏ!"
+ laws.0024.b: "Hãy làm ngơ trước thị trường tượng nhỏ."
+
+ laws.0025.t: "Những kẻ dị giáo đòi hỏi sự thương lượng"
+ laws.0025.desc: "Một \"Hội Thần học ngầm\" tự xưng yêu cầu chúng ta cho phép công bố lý thuyết sáng tạo của họ. Họ tuyên bố rằng thế giới là pho mát và các vị thần không hơn gì những con giun xử lý pho mát. Không chỉ vậy, chính những con giun đó còn sinh ra từ pho mát.\n\nTất nhiên, ngay cả việc xem xét những suy nghĩ như vậy cũng sẽ khiến [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] rất khó chịu, nhưng việc chúng ta không có kiểm duyệt tôn giáo về mặt kỹ thuật có nghĩa là quyết định thuộc về [ROOT.GetCountry.GetFlavorRank]."
+ laws.0025.a: "Tại sao không? Hãy để họ xuất bản!"
+ laws.0025.b: "Thật nực cười! Hãy bác bỏ lý thuyết này!"
+
+ laws.0026.t: "Những nhà truyền giáo không được phép"
+ laws.0026.desc: "Những nhà truyền giáo tự xưng đến từ quốc gia [mis_origin.GetName] gần đây đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chúng tôi vì đã đạt được quá nhiều tiến bộ trong việc cải đạo dân chúng tôi.\n\nChúng tôi không có luật kiểm duyệt tôn giáo, và do đó các nhà truyền giáo có quyền làm những gì họ muốn, nhưng việc không hành động sẽ làm [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] chúng tôi khó chịu, những người đang kêu gọi bỏ tù ngay lập tức những \"tiên tri giả\" này."
+ laws.0026.a: "Hãy ngăn cản các nhà truyền giáo."
+ laws.0026.b: "Hãy khoan dung với những người truyền giáo."
+ laws.0026.c: "Hãy bắt giữ các nhà truyền giáo."
+
+ laws.0027.t: "Văn bản lỗi thời"
+ laws.0027.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] tìm kiếm sự giúp đỡ của chúng tôi, tuyên bố rằng, theo luật kiểm duyệt của chúng tôi, chúng tôi nên loại bỏ tất cả các văn bản tôn giáo lỗi thời đang lưu hành.\n\nGần đây, người ta phát hiện ra rằng hàng thập kỷ những chỉnh sửa và sai lệch nhỏ trong các phiên bản mới hơn của các văn bản thiêng liêng của chúng tôi đã dẫn đến sự chia rẽ giữa những người rao giảng lời cũ và lời mới. Sự rạn nứt này là tối thiểu, nhưng chính ý tưởng về việc các văn bản thiêng liêng khác biệt nhau lại khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] ghê tởm. Do đó, họ đã yêu cầu chúng tôi loại bỏ tất cả các bản sao cũ hơn, điều này có thể dẫn đến sự bất ổn do phải phá hủy các bản sao cũ và được trân trọng của các đền thờ địa phương."
+ laws.0027.a: "Không được phép có bất kỳ hành vi sai trái nào!"
+ laws.0027.b: "Hãy để những cuốn sách cũ được loại bỏ một cách tự nhiên."
+
+ laws.0028.t: "Tín hiệu sai"
+ laws.0028.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã yêu cầu chúng tôi can thiệp vào một cuộc hôn nhân giữa hai gia đình của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Vấn đề nằm ở chỗ cô dâu có tín ngưỡng khác với tín ngưỡng mà [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] chúng tôi ủng hộ. [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Hôn nhân thường là chuyện công khai, vì vậy lễ hội sau đó sẽ thu hút rất nhiều sự chú ý và gửi đi một thông điệp không phù hợp về cách [ROOT.GetCountry.GetFlavorRank] chúng tôi cảm nhận về các tín ngưỡng khác. \n\n Luật kiểm duyệt tôn giáo của chúng tôi không nhằm mục đích can thiệp vào việc này, bất kể điều này sẽ làm tổn hại đến mối quan hệ của chúng tôi với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] như thế nào, nhưng đây là một cơ hội tuyệt vời để [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] mang ơn chúng tôi."
+ laws.0028.a: "Ngăn cản cuộc hôn nhân trên cơ sở \"đạo đức\"."
+ laws.0028.b: "Tình yêu là miễn phí! Ngoài ra, chúng ta không muốn giận dữ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]!"
+
+ laws.0029.t: "Các giáo phái do nước ngoài tài trợ"
+ laws.0029.desc: "Trong khi thực hiện nhiệm vụ kiểm duyệt tôn giáo thường lệ, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng tôi đã phát hiện và tiêu diệt một giáo phái nhỏ mà sau đó được chứng minh là thuộc về một thực thể nước ngoài. Giáo phái này được một quốc gia khác tài trợ để đổi lấy thông tin, hoạt động như một mạng lưới gián điệp. Việc tiêu diệt giáo phái này đã gây thiệt hại nghiêm trọng đến khả năng thu thập thông tin của chúng."
+ laws.0029.a: "Hãy tiếp tục nhổ tận gốc chúng!"
+
+ laws.0030.t: "Khu vực tôn giáo được củng cố"
+ laws.0030.desc: "Tại khu định cư [random_town.GetName], các nhóm thiểu số tôn giáo địa phương đã củng cố khu vực tôn giáo của họ vì lo sợ rằng luật kiểm duyệt của chúng ta có thể dẫn đến bạo loạn.\n\nViệc cho phép họ tiếp tục ẩn náu trong các rào chắn sẽ gây bất ổn, nhưng những công sự tạm bợ này có thể trở nên khá hữu ích nếu địa điểm này bị bao vây."
+ laws.0030.a: "Hãy dỡ bỏ các rào chắn."
+ laws.0030.b: "Hãy cho phép họ ở lại."
+
+ laws.0040.title: "Một cái mới [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
+ laws.0040.desc: "Với việc [target_character.GetName] hiện đang nắm quyền, [target_character.GetSheHe] đã lên kế hoạch di dời [ROOT.GetCountry.GetGovernment.GetCourtTitle] đến một địa điểm khác, theo thông lệ trong [ROOT.GetCountry.GetName]. Các lựa chọn là [target_location.GetName], [target_location2.GetName] và [target_location3.GetName]. Bạn sẽ chọn cái nào?"
+ laws.0040.a: "[target_location.GetNameWithNoTooltip] là lựa chọn tốt nhất."
+ laws.0040.b: "[target_location2.GetNameWithNoTooltip] là một vị trí tốt."
+ laws.0040.c: "Kẻ yếu thế [target_location3.GetRank.GetNameWithNoTooltip] của [target_location3.GetNameWithNoTooltip] là lựa chọn tốt nhất."
+ laws.0040.d: "Chúng ta hãy giữ [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] làm thủ đô."

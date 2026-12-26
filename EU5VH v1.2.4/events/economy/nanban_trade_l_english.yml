@@ -1,0 +1,64 @@
+﻿l_english: 
+
+ nanban_trade.1.title: "Nanban Bōeki"
+ nanban_trade.1.desc: "Những người nước ngoài với thái độ thô lỗ, thiếu vệ sinh và không có khả năng hiểu chữ viết [ROOT.GetCountry.GetCulture.GetLanguage.GetName] đã đổ bộ vào vùng đất [ROOT.GetCountry.GetName] từ những nơi mà họ cho là có những cái tên nực cười như [target_nanban.GetName]. Những người nước ngoài này mang theo các nhà thám hiểm, nhà truyền giáo và thương nhân, và sự hiện diện của họ đã bắt đầu ảnh hưởng đến người dân của chúng ta."
+ nanban_trade.1.a: "Chào mừng các thương nhân này."
+ nanban_trade.1.b: "Ai biết được sự hiện diện của họ sẽ mang lại điều gì."
+ enable_kirishitan_monks.tt: "Hiện tại chúng tôi đã có quyền truy cập vào $kirishitan_monks$ [religious_faction|e]"
+
+ nanban_trade.2.title: "$nanban_trade.1.title$"
+ nanban_trade.2.desc: "Chúng tôi nhận được tin rằng một số người nước ngoài lạ mặt đã đổ bộ lên bờ biển của [target_country.GetName]. Họ tự xưng đến từ vùng đất [target_nanban.GetName], và dường như hứa hẹn giao thương sinh lợi cho tất cả những ai giao dịch với họ. Tuy nhiên, cách cư xử và văn hóa của họ rõ ràng là thiếu sót, và họ có thể gây ảnh hưởng xấu đến toàn bộ [GetUniqueInternationalOrganization('japanese_shogunate').GetName]."
+ nanban_trade.2.a: "$nanban_trade.1.a$"
+ nanban_trade.2.b: "$nanban_trade.1.b$"
+
+ nanban_trade.3.title: "Sự xuất hiện của các thương nhân châu Âu"
+ nanban_trade.3.desc: "Với sự xuất hiện của các tàu thuyền từ phương Tây, chúng ta đang chứng kiến ​​sự đổ bộ của các mặt hàng được săn đón nồng nhiệt, không chỉ từ [ShowContinentName('europe')] mà còn từ nhiều góc khác nhau của [ShowContinentName('asia')] mà các thương nhân phương Tây thường lui tới. Những con tàu lớn đang trở nên ngày càng phổ biến dọc theo bờ biển của chúng ta và, đối với bất kỳ ai chào đón chúng, chúng hứa hẹn sự giàu có lớn.\n\nThuyền trưởng của một con tàu như vậy gần đây đã đến [nanban_traders_here.GetName], yêu cầu chúng tôi cho phép họ cập bến định kỳ tại một cảng gần đó để buôn bán hàng hóa phương Tây."
+ nanban_trade.3.a: "Khuyến khích họ biến nơi này thành điểm dừng chân thường xuyên."
+ nanban_trade.3.b: "Chúng tôi sẽ chấp nhận hàng hóa của họ nhưng không đảm bảo chất lượng trong tương lai."
+ nanban_trade.3.c: "Chúng tôi sẽ áp dụng các quy định nghiêm ngặt về việc họ được phép gặp gỡ hoặc giao dịch với ai."
+
+ nanban_trade.4.title: "Sự gian dối giữa các thương nhân châu Âu"
+ nanban_trade.4.desc: "Kể từ khi người phương Tây đến, một số người đã nhìn họ với sự nghi ngờ. Họ giàu có, vũ khí mạnh mẽ và đối với một số người, văn hóa của họ có vẻ hấp dẫn. Tuy nhiên, những người giao dịch với những thương nhân này báo cáo rằng người châu Âu liên tục âm mưu chống lại nhau. Hầu như không có cuộc gặp nào với các phái viên nước ngoài mà họ không cảnh báo chúng ta về một âm mưu hoặc kế hoạch nào đó của kẻ thù. Rõ ràng là chúng ta không giao dịch với những người có thể tin tưởng được.\n\nKhi một nhóm thương nhân mới yêu cầu chúng ta tăng đặc quyền cho họ, các cố vấn của chúng ta cảnh báo chúng ta nên xem xét lời đề nghị một cách cẩn thận."
+ nanban_trade.4.a: "Chúng tôi sẽ cho phép họ mở rộng phạm vi hoạt động."
+ nanban_trade.4.b: "Hạn chế tầm ảnh hưởng của họ chỉ còn ở một vài cảng nữa."
+ nanban_trade.4.c: "Việc kinh doanh của họ phải được giới hạn trong [nanban_traders_here.GetNameWithNoTooltip]."
+
+ nanban_trade.5.title: "Kiến thức phương Tây"
+ nanban_trade.5.desc: "Sau khi người phương Tây đến, cảng ở [nanban_traders_here.GetName] bắt đầu thu hút không chỉ các thương nhân mà còn cả các học giả và trí thức. Đối với những người này, những cuốn sách mà người nước ngoài mang đến có giá trị hơn nhiều so với hàng hóa mà họ muốn bán. Việc nghiên cứu khoa học và văn hóa phương Tây đang phát triển thành một ngành học riêng biệt, và theo những người theo ngành này, chúng ta còn nhiều điều phải học hỏi. Tuy nhiên, nhiều người trong số [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lại hoài nghi, cũng như một số học giả theo chủ nghĩa truyền thống."
+ nanban_trade.5.a: "Chúng ta phải nỗ lực hết sức để khuyến khích việc phổ biến khoa học phương Tây."
+ nanban_trade.5.b: "Chúng ta chẳng học được gì từ họ cả."
+
+ nanban_trade.6.title: "Ảnh hưởng nước ngoài"
+ nanban_trade.6.desc: "Một số người cho rằng chúng ta đang tự làm cho mình quá phụ thuộc vào các thương nhân nước ngoài. Các nghệ nhân của chúng ta chắc chắn không kém phần tài năng so với những người ở nước ngoài, và thay vì chi một khoản tiền khổng lồ để nhập khẩu hàng hóa sản xuất từ ​​thế giới bên ngoài, chúng ta có thể tự sản xuất nhiều mặt hàng đó. Sau đó, chúng ta có thể thu lợi nhuận từ việc bán lại chúng. \n\nThời điểm hiện tại chưa thích hợp để chấm dứt hoàn toàn hoạt động thương mại, nhưng nếu chúng ta tạo việc làm cho những nghệ nhân giỏi nhất của mình, thì theo thời gian, chúng ta có thể không còn cần phải chờ đợi sự xuất hiện của con tàu thương mại tiếp theo một cách lo lắng như vậy nữa."
+ nanban_trade.6.a: "Không cần thiết phải cố gắng làm những việc mà người khác làm tốt hơn."
+ nanban_trade.6.b: "Một khoản đầu tư tuyệt vời!"
+
+ nanban_trade.7.title: "Tanegashima Teppō"
+ nanban_trade.7.desc: "Những người nước ngoài đến vùng đất của chúng ta mang theo một số vũ khí kỳ lạ. Gần đây, khi hai nhà thám hiểm phương Tây trên một con tàu [ShowCultureGroupName('chinese_group')] bị bão buộc phải neo đậu trên đảo Tanegashima ở [target_location.GetName], ngư dân địa phương đã giật mình khi một trong những người phương Tây bắn súng lên không trung vì ngạc nhiên khi nhìn thấy họ. Chính quyền địa phương đã mua được những vũ khí đó từ những người phương Tây trước khi họ quay trở lại, và các thợ rèn đã bắt đầu nghiên cứu việc sản xuất chúng.\n\nMặc dù thuốc súng và súng ống đã được chúng ta biết đến từ lâu, nhưng cơ chế bắn bằng dây diêm của thiết kế phương Tây này là một cải tiến lớn so với súng cầm tay [ShowCultureGroupNameWithNoTooltip('chinese_group')], và nó sẽ chứng tỏ thuận tiện hơn nhiều khi sử dụng."
+ nanban_trade.7.a: "Chúng ta hãy thử tái tạo lại nó."
+
+ nanban_trade.8.title: "$nanban_trade.7.title$"
+ nanban_trade.8.desc: "$nanban_trade.7.desc$"
+ nanban_trade.8.a: "Chúng ta cũng phải cố gắng để có được chúng."
+ nanban_trade.8.b: "Chắc chắn chúng không tốt bằng vũ khí của chúng ta."
+
+ nanban_trade.9.title: "Tiếp cận vũ khí"
+ nanban_trade.9.desc: "Với sự xuất hiện của các thương nhân phương Tây, súng hỏa mai của họ đã đến với chúng ta [ROOT.GetCountry.GetFlavorRank]. Những vũ khí này là một sự cải tiến lớn so với các loại vũ khí dùng thuốc súng trước đây, và chúng hứa hẹn sẽ cách mạng hóa chiến tranh nếu được sử dụng rộng rãi. Tuy nhiên, việc có đủ số lượng súng hỏa mai không hề đơn giản như người ta tưởng. Súng hỏa mai rất được ưa chuộng trong số những người đã chứng kiến ​​sức mạnh của chúng, nhưng viễn cảnh những gì chúng có thể gây ra trong tay kẻ thù của chúng ta, hoặc thậm chí là một cộng đồng nông dân nổi loạn, cũng khá đáng lo ngại.\n\nKhi chúng ta bắt đầu sản xuất và huấn luyện binh lính sử dụng những vũ khí này, chúng ta sẽ cần phải quyết định ai sẽ được tiếp cận chúng và chúng ta sẽ sản xuất bao nhiêu."
+ nanban_trade.9.a: "Sức mạnh nằm ở số đông! Hãy sản xuất càng nhiều càng tốt."
+ nanban_trade.9.b: "Chúng ta sẽ chỉ làm đủ cho một nhóm nhỏ những người đáng tin cậy."
+
+ nanban_trade.10.title: "Phân phối vũ khí"
+ nanban_trade.10.desc: "Những khẩu súng hỏa mai do người nước ngoài mang đến cho chúng ta đã chứng tỏ dễ sản xuất hàng loạt hơn chúng ta tưởng. Khi ngày càng nhiều binh lính của chúng ta được trang bị loại súng này, rõ ràng là chúng ta sẽ không thể hạn chế sự lan rộng của chúng đến cả kẻ thù lẫn người dân thường một cách hiệu quả. Nếu thực sự muốn giảm số lượng súng ống đang lưu hành, chúng ta sẽ phải hành động quyết liệt trong thời gian tới."
+ nanban_trade.10.a: "Làm như vậy chỉ làm suy yếu quân đội của chúng ta mà thôi."
+ nanban_trade.10.b: "Cấm hoàn toàn việc sử dụng súng đối với thường dân."
+
+ nanban_trade.11.title: "Sự tiến hóa của vũ khí"
+ nanban_trade.11.desc: "Với việc súng ống ngày càng được sử dụng rộng rãi, rõ ràng là cần phải liên tục cải tiến nếu chúng ta muốn duy trì vị thế dẫn đầu. Thông qua huấn luyện, chúng ta chắc chắn có thể nâng cao hiệu quả của chúng, và một số thợ rèn của chúng ta cũng đã đề xuất các cách để cải thiện chính bản thân vũ khí. Những người khác lại cho rằng chúng ta nên dành thời gian của cả thợ rèn và binh lính cho việc huấn luyện các loại vũ khí truyền thống hơn. Giáo và cung tên vẫn chưa hoàn toàn biến mất khỏi chiến trường, và có lẽ chúng ta nên tiếp tục huấn luyện binh lính sử dụng chúng một cách bài bản."
+ nanban_trade.11.a: "Chúng ta cần những khẩu súng tốt hơn!"
+ nanban_trade.11.b: "Quân đội của chúng ta vẫn rất hiệu quả khi sử dụng giáo mác."
+
+ nanban_trade.12.title: "Một cuộc cách mạng quân sự"
+ nanban_trade.12.desc: "Kể từ khi những khẩu súng hỏa mai đầu tiên xuất hiện trên vùng đất của chúng ta, chúng đã từ một thứ mới lạ trở thành một trong những loại vũ khí phổ biến hơn được sử dụng. Thậm chí có người còn cho rằng chúng ta sản xuất nhiều vũ khí tốt hơn so với các quốc gia xuất xứ của chúng. Điều này đã đặt một loại vũ khí nguy hiểm vào tay bất kỳ ai chống lại sự cai trị của chúng ta, nhưng việc nhanh chóng áp dụng súng cũng đã khiến quân đội của chúng ta trở thành một lực lượng được tôn trọng hơn nhiều so với các lực lượng khác. Một số chiến thuật mới cũng bắt đầu được thực hiện, chẳng hạn như kết hợp cung thủ và xạ thủ súng hỏa mai trong cùng một trung đoàn để họ có thể bảo vệ lẫn nhau và hoạt động ở các tầm bắn khác nhau."
+ nanban_trade.12.a: "Quân đội của chúng ta sẽ không thể bị đánh bại!"
+
+

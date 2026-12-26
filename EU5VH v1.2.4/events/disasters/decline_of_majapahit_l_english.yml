@@ -1,0 +1,56 @@
+﻿l_english: 
+ decline_of_majapahit.1.title: "Sự suy tàn của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ decline_of_majapahit.1.desc: "[ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetFlavorRank] đang trong cơn hấp hối. Từng là trung tâm của một mạng lưới rộng lớn các [ShowSubjectTypeName('vassal')] vương quốc và [ShowSubjectTypeName('tributary')] quốc gia, [ROOT.GetCountry.GetNameWithNoTooltip] giờ đây chỉ còn rất ít quyền lực ngoài [ROOT.GetCountry.GetCapital.GetName]. Các thương nhân ngày càng đến thăm các [ShowReligionAdjective('sunni')] đối thủ của chúng ta và tôn giáo đang dần củng cố vị thế của mình ở phía bắc [ShowAreaName('java_area')]. Tệ hơn nữa, các cuộc đấu tranh nội bộ về quyền kế vị đe dọa xé tan tàn dư của [ROOT.GetCountry.GetFlavorRank] từ bên trong."
+ decline_of_majapahit.1.a: "Đây là thời kỳ đen tối."
+ maj_disaster_tt: "Nếu chúng ta không ngăn chặn sự lan rộng của [ShowReligionGroupName('muslim')] trong nước, những người [locations|e] đã cải đạo cuối cùng có thể nổi dậy như $DEM$."
+
+ decline_of_majapahit.2.title: "Sự bất trung với [ROOT.GetCountry.GetNameWithNoTooltip]"
+ decline_of_majapahit.2.desc: "Những người cai trị [maj_tributary_country.GetName] ngày càng phớt lờ luật lệ của [ROOT.GetCountry.GetAdjective]. Giờ đây họ đã vượt quá giới hạn và công khai thách thức, không cống nạp và thiếu tôn trọng các sứ giả của chúng tôi."
+ decline_of_majapahit.2.a: "Họ sẽ phải hối hận về điều này."
+ decline_of_majapahit.2.b: "Hãy nhượng bộ để khôi phục lòng trung thành của họ."
+
+ decline_of_majapahit.3.title: "Nhật thực của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ decline_of_majapahit.3.desc: "Trong quá khứ không xa, [ROOT.GetCountry.GetLongName] từng là bá chủ duy nhất của [ShowRegionName('indonesia_region')]. Thật không may, những ngày vinh quang đó đã qua lâu rồi và hiện có rất nhiều quốc gia được tôn trọng hơn trong vùng biển của chúng ta. Một trong những quốc gia đó là [target_country.GetLongName], một quốc gia đang đưa ra một thách thức không chính thức đối với chúng ta."
+ decline_of_majapahit.3.a: "Hãy biện minh cho một chiến dịch trả thù."
+ decline_of_majapahit.3.b: "Hãy tập trung vào các vấn đề nội bộ của chúng ta."
+
+ decline_of_majapahit.4.title: "Bất mãn địa phương"
+ decline_of_majapahit.4.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] ở [target_province.GetName] đang nổi dậy, xung đột với lực lượng của Adipati địa phương. Đồn trú địa phương không thể kiềm chế cuộc nổi loạn và tỉnh đang trong tình trạng hỗn loạn."
+ decline_of_majapahit.4.a: "Hãy kiên nhẫn chờ đợi."
+ decline_of_majapahit.4.b: "Hãy xoa dịu quân nổi dậy bằng vàng."
+
+ decline_of_majapahit.5.title: "Kẻ mạo danh thách thức ngai vàng"
+ decline_of_majapahit.5.desc: "Tranh giành quyền kế vị đã trở nên phổ biến ở [ROOT.GetCountry.GetName]. Nhân dịp này, một vị Hoàng tử tên là [target_character.GetName] đã tập hợp một đội quân và bắt đầu [target_character.GetHerHis] hành quân đến kinh đô để lật đổ [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ decline_of_majapahit.5.a: "Chúng ta sẽ đập tan tên tân binh này."
+
+ maj_every_pop_in_capital_province: "Mỗi [pop|e] trong [capital|e] [province|e], [ROOT.GetCountry.GetCapital.GetProvince.GetName]:"
+
+ decline_of_majapahit.6.title: "[target_religion.GetAdjectiveWithNoTooltip] Chuyến bay đến [target_province.GetNameWithNoTooltip]"
+ decline_of_majapahit.6.desc: "Cơ sở [target_religion.GetAdjective] đang dần bị xóa sổ bởi sự xâm lấn của các thương nhân [target_religion2.GetAdjective]. Mỗi ngày, ngày càng nhiều người dân thường chuyển sang [target_religion2.GetGroup.GetName] và trong [ROOT.GetCountry.GetName], [target_religion.GetNameWithNoTooltip] không còn chiếm đa số nữa. Quá trình này đã có tác động chưa từng có đối với [ROOT.GetCountry.GetFlavorRank] và xã hội của nó, gây ra sự lo lắng lan rộng trong [target_religion.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Nhiều người [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] gọi đây là sự kết thúc của chế độ [ROOT.GetCountry.GetAdjectiveWithNoTooltip] và đang chạy trốn đến [target_province.GetName]."
+ decline_of_majapahit.6.a: "Phải chăng đây là sự sụp đổ của đế chế?"
+
+ decline_of_majapahit.7.title: "Adipati của [target_location.GetNameWithNoTooltip] cải đạo"
+ decline_of_majapahit.7.desc: "Thống đốc địa phương của chúng tôi ở [target_location.GetName] đã chọn cải đạo sang [ShowReligionName('sunni')]. Người ta tin rằng động lực cho quyết định vội vàng này là một phép lạ do một vị thánh địa phương [ShowReligionGroupAdjective('muslim')] thực hiện. Tuy nhiên, chúng tôi tin rằng đó chỉ là một quyết định chính trị khôn ngoan để lấy lòng các thương gia [ShowReligionAdjectiveWithNoTooltip('sunni')]."
+ decline_of_majapahit.7.a: "Chúng ta hãy hy vọng thống đốc sẽ không thử bất cứ điều gì cực đoan hơn nữa."
+
+ decline_of_majapahit.8.title: "Một lời đề nghị giúp đỡ"
+ decline_of_majapahit.8.desc: "Tình hình ở [ROOT.GetCountry.GetName] rất tồi tệ, nhưng dường như mọi thứ vẫn chưa mất hết. Một nhóm thương gia giàu có [ShowReligionGroupAdjective('muslim')] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle] với một lời đề nghị. Họ sẽ trả cho chúng ta một khoản tiền hậu hĩnh để đổi lấy đặc quyền buôn bán tại các cảng của chúng ta và đảm bảo quyền tự do thực hành tôn giáo của họ với [ROOT.GetCountry.GetName]. Bhattara Saptaprabhu cảnh báo rằng sự bất ổn của đế chế có thể thu hút người dân của chúng ta đến với tín ngưỡng ngoại lai của các thương gia, từ bỏ các truyền thống sáng lập của đế chế [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Tuy nhiên, bạc lại tự chứng minh luận điểm phản bác của nó."
+ decline_of_majapahit.8.a: "Sự giúp đỡ của họ rất đáng hoan nghênh."
+ decline_of_majapahit.8.b: "Chúng ta không cần phải nhận viện trợ từ những kẻ ngoại đạo!"
+ maj_muslim_aid_impact: "Trong khi [ShowModifier('maj_muslim_aid')], '$death_of_hayan_wuruk.6.title$' [event|e] sẽ kích hoạt thường xuyên gấp ba lần."
+
+ decline_of_majapahit.100.title: "Một bình minh mới cho [ROOT.GetCountry.GetNameWithNoTooltip]"
+ decline_of_majapahit.100.desc: "Bất chấp mọi khó khăn, [ROOT.GetCountry.GetName] đã nổi lên từ nhiều thập kỷ hỗn loạn và suy thoái như một cường quốc mới trỗi dậy. Một [ROOT.GetCountry.GetGovernment.GetCourtTitle] ổn định, thần dân trung thành và một niềm tin [ROOT.GetCountry.GetReligion.GetAdjective] chung củng cố quyết tâm của chúng ta khi chúng ta nhớ lời thề của [target_character.GetName]: rằng một ngày nào đó [ROOT.GetCountry.GetNameWithNoTooltip] sẽ cai trị toàn bộ Nusantara."
+ decline_of_majapahit.100.a: "Chúng ta đã thoát khỏi bờ vực thẳm."
+ decline_of_majapahit_timer_tt: "Ít nhất 10950 ngày đã trôi qua kể từ khi bắt đầu [ShowDisasterName('decline_of_majapahit')] [disaster|e]. Còn [ROOT.GetCountry.MakeScope.VarRemaining('decline_of_majapahit_timer')] ngày nữa."
+
+ decline_of_majapahit.101.title: "Sự trỗi dậy của $MTM$"
+ decline_of_majapahit.101.desc: "[target_religion.GetAdjective] [ROOT.GetCountry.GetLongName] đã chứng tỏ mình không thể quản lý ngay cả những vùng đất thuộc sở hữu của mình trên [ShowAreaName('java_area')]. Bị gây áp lực từ mọi phía và với những lợi ích của việc chuyển đổi, những người ra quyết định [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đã chọn chuyển đổi sang [ROOT.GetCountry.GetReligion.GetName]. Mặc dù điều này có thể giúp chấm dứt [ShowDisasterName('decline_of_majapahit')], nhưng chắc chắn nó cũng sẽ làm hoen ố uy tín của [ROOT.GetCountry.GetName] mãi mãi."
+ decline_of_majapahit.101.a: "Chúng tôi buộc phải làm những gì cần phải làm."
+
+ decline_of_majapahit.102.title: "Sự trỗi dậy của [target_country.GetNameWithNoTooltip]"
+ decline_of_majapahit.102.desc: "Cộng đồng [ShowReligionGroupAdjective('muslim')] ngày càng tự trị đã tìm thấy một người lãnh đạo trong vị hoàng tử nổi loạn [target_character.GetName], người được cho là có quan hệ họ hàng xa với gia tộc cầm quyền [ROOT.GetCountry.GetAdjective]. [target_character.GetNameWithNoTooltip] không chỉ tuyên bố độc lập cho [target_country.GetAdjective] [target_country.GetFlavorRank], mà còn tìm cách chiếm đoạt ngai vàng của [ROOT.GetCountry.GetNameWithNoTooltip] cho riêng mình. Bị ràng buộc bởi nhiều cuộc đấu tranh, chúng ta chẳng thể làm gì nhiều trong khi [target_country.GetNameWithNoTooltip] đang tập hợp lực lượng."
+ decline_of_majapahit.102.a: "Bọn phản bội! Hãy đối đầu với chúng trên chiến trường!"
+ decline_of_majapahit.102.b: "Chúng ta sẽ tái chiếm những vùng lãnh thổ đó vào thời điểm thích hợp."
+
+ demak_progress_less_than_50: "#W $demak_progress$#! nhỏ hơn #W 50.0%#!"

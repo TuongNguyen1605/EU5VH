@@ -1,0 +1,133 @@
+﻿l_english: 
+ parliaments.1.title: "[target_city.GetRank.GetNameWithNoTooltip] Yêu cầu chỗ ngồi trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]"
+ parliaments.1.desc: "[target_city.GetRank.GetName] của [target_city.GetName] đã trở nên giàu có và thịnh vượng, và người dân ở đó thất vọng vì họ không được chọn làm trụ sở của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] hiện tại. Các đại diện của [target_city.GetNameWithNoTooltip] yêu cầu chúng tôi bồi thường và đảm bảo quyền lợi của họ trong tương lai. Họ đe dọa sẽ rời đi nếu yêu cầu của họ không được đáp ứng."
+ parliaments.1.a: "Hãy ban cho họ!"
+ parliaments.1.b: "Hãy từ chối họ!"
+
+ parliaments.2.title: "Các quận thối nát"
+ parliaments.2.desc: "Do vị trí quan trọng của nó trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName], [target_location.GetName] có thể tự hào rằng nó có ảnh hưởng khá lớn đến chính trị của đất nước chúng ta. Tuy nhiên, người dân của [envious.GetName] cảm thấy không được đại diện đầy đủ trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Người dân của [envious.GetNameWithNoTooltip] mong muốn có [ShowBuildingTypeName('urban_parliament_seat')] của riêng họ, với tất cả các quyền đi kèm. Mặc dù yêu cầu của họ xét riêng lẻ có vẻ hợp lý, nhưng nó cũng đi kèm với việc thu hồi ghế của [target_location.GetNameWithNoTooltip], điều mà [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta chắc chắn sẽ coi là một sự xúc phạm nghiêm trọng."
+ parliaments.2.a: "Dù công bằng hay không, chỗ ngồi đó là quyền của [target_location.GetNameWithNoTooltip]!"
+ parliaments.2.b: "Chúng ta phải sắp xếp lại chỗ ngồi."
+
+ parliaments.3.desc_generic: "Ngoài việc là một thành viên quan trọng của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], [target_location.GetName] còn là trung tâm của một số doanh nghiệp có tầm ảnh hưởng với cổ phần trong thương mại quốc tế."
+ parliaments.3.title: "Sức mạnh kinh tế của [target_location.GetNameWithNoTooltip]"
+ parliaments.3.desc: "$parliaments.3.desc_generic$ Có vẻ như nhiều doanh nghiệp trong số này đã quyết định rằng họ sẽ không được hưởng lợi từ việc thực hiện đề xuất đang được tranh luận và đã gây áp lực lên các thành viên của họ trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] để làm suy yếu đề xuất."
+ parliaments.3.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ parliaments.3.b: "Nếu họ muốn tiền, thì họ có thể có được nó."
+
+ parliaments.4.title: "Tham nhũng trong bầu cử"
+ parliaments.4.desc: "Các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của các quận thối nát ở [target_location.GetName] đã chọn phản đối đề xuất của chúng tôi ở [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Có vẻ như chủ đất kiểm soát khu vực đã bị thuyết phục rằng đề xuất này không có lợi cho ông ta."
+ parliaments.4.a: "Thật là xui xẻo!"
+ parliaments.4.b: "Vậy thì chúng ta phải hối lộ chủ đất thôi."
+
+ parliaments.5.title: "[target_location.GetNameWithNoTooltip] Thắng cuộc tranh luận"
+ parliaments.5.desc: "Người có tầm ảnh hưởng [ShowBuildingTypeName('university')] của [target_location.GetName] đã thuyết phục được các thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [ROOT.GetCountry.GetName] ủng hộ việc tăng ngân sách [ShowBuildingTypeNameWithNoTooltip('university')]."
+ parliaments.5.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ parliaments.5.b: "Họ nên tập trung hoàn toàn vào nghiên cứu của mình."
+
+ parliaments.6.desc: "$parliaments.3.desc_generic$ Có vẻ như nhiều doanh nghiệp trong số này đã quyết định rằng họ sẽ được hưởng lợi từ việc thực hiện đề xuất đang được tranh luận hiện nay và đã gây áp lực lên các thành viên của họ trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] để đề xuất này được thông qua."
+ parliaments.6.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ parliaments.7.title: "Hỗ trợ quân sự trong [target_location.GetNameWithNoTooltip]"
+ parliaments.7.desc: "Quân đội, xét trên nhiều khía cạnh, là lực lượng nội bộ có ảnh hưởng nhất trong [target_location.GetName] và các thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] đến từ và trung thành với tổ chức có ảnh hưởng này đã bị thuyết phục bỏ phiếu ủng hộ đề xuất hiện tại."
+ parliaments.7.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ parliaments.7.b: "Chỉ riêng sự ủng hộ của họ thôi cũng đã là đủ đối với chúng tôi rồi."
+
+ parliaments.8.title: "Ảnh hưởng của [target_location.GetNameWithNoTooltip]"
+ parliaments.8.desc: "Cuộc tranh luận hiện tại ở [ROOT.GetCountry.GetGovernment.GetParliament.GetName] về cách tốt nhất để bảo vệ sản xuất trong nước đã thu hút sự chú ý của nhiều người ở [target_location.GetName]. Quan điểm quan trọng này ở [ROOT.GetCountry.GetGovernment.GetParliament.GetName] đã đến để ủng hộ chúng tôi trong cuộc tranh luận, với hy vọng rằng nó sẽ mang lại lợi ích từ chính sách được đề xuất."
+ parliaments.8.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ parliaments.8.b: "Chúng ta nên đầu tư vào [target_location.GetNameWithNoTooltip] bất kể kết quả ra sao."
+
+ parliaments.9.title: "Sức mạnh của [target_location.GetNameWithNoTooltip]"
+ parliaments.9.desc: "Là nơi đặt thủ đô của chúng ta, [target_location.GetName] sẽ được hưởng lợi rất nhiều từ các cải cách được đề xuất hiện nay. May mắn thay, đủ người đã nhận ra điều này để đảm bảo rằng đại diện của họ hiện đang bỏ phiếu ủng hộ chúng ta."
+ parliaments.9.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ parliaments.10.title: "[target_location.GetNameWithNoTooltip] Thay đổi quan điểm trong cuộc tranh luận!"
+ parliaments.10.desc: "Có vẻ như các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [target_location.GetName] cuối cùng đã nhận ra đề xuất đang được tranh luận hiện nay sẽ có lợi như thế nào cho họ nếu nó được thông qua. Sự ủng hộ của họ dành cho mục tiêu của chúng ta rất đáng hoan nghênh."
+ parliaments.10.desc_b: "Có vẻ như các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [target_location.GetName] đã nhận ra đề xuất đang được tranh luận hiện nay sẽ gây bất lợi như thế nào cho họ nếu nó được thông qua. Sự ủng hộ của họ dành cho phe đối lập của chúng ta là rất có giá trị."
+ parliaments.10.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ parliaments.11.desc: "Có vẻ như các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [target_location.GetName], dù chỉ mới đây còn là những người ủng hộ nhiệt thành cho sự nghiệp của chúng ta, đã hoàn toàn thay đổi lập trường về vấn đề đang được tranh luận hiện nay. Chúng ta không thể biết chắc chắn chuyện này xảy ra như thế nào, nhưng rõ ràng là chúng ta không thể dựa vào phiếu bầu của họ nữa."
+ parliaments.11.a: "Có lẽ lòng tham đã lấn át lý trí của họ..."
+
+ parliaments.12.title: "Không có sự hỗ trợ nào cho nông dân"
+ parliaments.12.desc: "Mặc dù chúng tôi cho phép [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] kiến nghị [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của chúng tôi, nhưng quyền này không đồng nghĩa với quyền lực tương tự mà các tầng lớp khác có đối với thể chế này. Trong một cuộc thảo luận gần đây, rõ ràng là người dân thường của [ROOT.GetCountry.GetName] không được hưởng những đặc quyền giống như tầng lớp thượng lưu thống trị, những người tình cờ phản đối đề xuất của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]."
+ parliaments.12.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ parliaments.12.b: "Thật là một sự bất công khủng khiếp!"
+
+ parliaments.13.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] Thống trị cuộc tranh luận"
+ parliaments.13.desc: "Một chiến dịch kiên quyết của các thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã thuyết phục [ROOT.GetCountry.GetGovernment.GetParliament.GetName] ủng hộ vấn đề đang được tranh luận hiện nay. Mặc dù có địa vị xã hội thấp hơn, tiếng nói của họ vẫn được coi là ngang bằng trong các cuộc thảo luận về nhà nước."
+ parliaments.13.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ parliaments.13.b: "Những yêu cầu của người dân sẽ được lắng nghe."
+
+ parliaments.14.desc_common: "Các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [target_location.GetName] nắm giữ một vị trí có ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName], vì họ đại diện cho một trong những trung tâm kinh tế của chúng ta."
+ parliaments.14.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] của [target_location.GetNameWithNoTooltip]"
+ parliaments.14.desc: "$parliaments.14.desc_common$ Sự giàu có của họ có ảnh hưởng rất lớn trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName], nhưng may mắn thay cho chúng ta, đề xuất đang được thảo luận sẽ có lợi cho họ nếu được thông qua, vì vậy tiền của họ đang được dùng để mua sự ủng hộ thay vì cản trở nó."
+ parliaments.14.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ parliaments.15.title: "Gánh nặng của [target_location.GetNameWithNoTooltip]"
+ parliaments.15.desc: "Nhiều người ở [target_location.GetName] khá thất vọng với đề xuất tăng cường tập trung vào cơ sở hạ tầng hàng hải. Họ cảm thấy khu vực của họ đã đóng góp rất nhiều cho lực lượng vũ trang của đất nước và mong đợi [ROOT.GetCountry.GetGovernment.GetParliament.GetName] sẽ phê duyệt thêm kinh phí cho mục đích riêng của họ, thay vì yêu cầu thêm tiền cho hải quân."
+ parliaments.15.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ parliaments.15.a.tt: "[pops|e] của chúng ta ở [target_location.GetName] sẽ thua [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+
+ parliaments.16.title: "Sự thống trị trên biển ở [target_location.GetNameWithNoTooltip]"
+ parliaments.16.desc: "Sự thống trị của hải quân ở [target_location.GetName] đã khiến cho đề xuất tăng chi tiêu cho quân đội ở [ROOT.GetCountry.GetGovernment.GetParliament.GetName] bị đón nhận khá lạnh nhạt ở đó. Mặc dù ban đầu có vẻ đồng ý với đề xuất này, nhưng các thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] từ khu vực này hiện không còn lựa chọn nào khác ngoài việc bỏ phiếu chống lại nó."
+ parliaments.16.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ parliaments.17.desc_common: "Người dân của [target_location.GetName] có xu hướng theo một tín ngưỡng khác với chúng ta, và các thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] chịu trách nhiệm về [target_location.GetNameWithNoTooltip] đã bị cáo buộc đại diện cho lợi ích của họ hơn là lợi ích của tín ngưỡng của chúng ta."
+ parliaments.17.title: "Đức Tin của [target_location.GetNameWithNoTooltip]"
+ parliaments.17.desc_tolerance: "$parliaments.17.desc_common$ Tuy nhiên, những lời buộc tội này thường chỉ gây ra tiếng cười từ những người còn lại [ROOT.GetCountry.GetGovernment.GetParliament.GetName], vì chúng tôi thường coi trọng những người theo một tôn giáo khác với tôn giáo của nhà nước chúng tôi."
+ parliaments.17.desc_intolerance: "$parliaments.17.desc_common$ Những cáo buộc gay gắt này đã làm tổn hại danh tiếng của [target_location.GetNameWithNoTooltip] và làm suy yếu sự ủng hộ đối với đề xuất hiện tại trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
+ parliaments.17.a: "Đó là ý muốn của [ROOT.GetCountry.GetReligion.GetGodName]."
+
+ parliaments.18.title: "Những kỳ vọng của [target_location.GetNameWithNoTooltip]"
+ parliaments.18.desc: "Các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [target_location.GetName] tỏ ra đón nhận đề xuất của chúng tôi một cách đáng ngạc nhiên trong cuộc tranh luận tại quốc hội. Có vẻ như trường đại học ở [target_location.GetNameWithNoTooltip] tin rằng họ sẽ tham gia vào việc thống kê và đo lường mà đề xuất hiện tại đòi hỏi, và các học giả rất vui mừng trước cơ hội được tham gia vào việc thu thập dữ liệu thô mới về đất nước chúng ta."
+ parliaments.18.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ parliaments.19.title: "Sự bất tài của [target_character.GetNameWithNoTooltip]"
+ parliaments.19.desc: "Trong cuộc tranh luận hiện tại của chúng ta về [ROOT.GetCountry.GetGovernment.GetParliament.GetName], tập trung vào thành phần của [ROOT.GetCountry.GetGovernment.GetCabinetTitle], một sai lầm nghiêm trọng do [target_character.GetName] gây ra đã được phát hiện. Trong suốt nhiệm kỳ [target_character.GetHerHis], kỹ năng của [target_character.GetHerHis] dường như đã suy giảm nhanh chóng và chúng ta có thể cần phải xem xét việc thay thế hoàn toàn [target_character.GetHerHim]."
+ parliaments.19.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ parliaments.20.title: "Cuộc sống ở [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+ parliaments.20.desc: "Là đại diện cho những khu vực đôi khi khá xa [ROOT.GetCountry.GetCapital.GetName], nhiều thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] thường thấy cuộc sống ở [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] trong những chuyến thăm của họ rất khác so với những gì họ đã quen. Một số người thấy nó vừa chật chội vừa bẩn thỉu, và nhiều người dường như khá nhẹ nhõm khi được trở về nhà.\n\nNăm nay thậm chí còn khó khăn hơn bình thường đối với sự nhạy cảm của các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của chúng ta. Những tháng nóng thì nóng bất thường, những tháng mưa thì mưa bất thường, và những tháng lạnh thì lạnh bất thường. Một số thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] hiện đã quyết định rằng họ đã chịu đựng đủ và đã liên hệ với chúng tôi để yêu cầu giúp đỡ nhằm làm cho kỳ nghỉ của họ dễ chịu hơn."
+ parliaments.20.a: "Chúng ta phải làm những gì có thể."
+ parliaments.20.b: "Họ cũng sẽ phải chịu đựng như những người khác."
+
+ parliaments.21.title: "[ROOT.GetCountry.GetGovernment.GetParliament.GetName] Các thành viên trong vụ bê bối"
+ parliaments.21.desc: "Một vụ bê bối nhỏ đã xảy ra ở [ROOT.GetCountry.GetCapital.GetName] trong cuộc tranh luận hiện tại. Có vẻ như thay vì tham dự các phiên họp trực tiếp, một số thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] đã ra ngoài gây rối trật tự và quấy rối đồng bào của họ. Sự phẫn nộ rất lớn, cả trong số các đồng nghiệp của họ và trên đường phố, và sự việc này có thể sẽ ám ảnh các nghị viện tương lai trong nhiều năm."
+ parliaments.21.a: "$common_string_let_it_slide$"
+ parliaments.21.b: "Bắt giữ các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
+
+ parliaments.22.title: "Vắng mặt"
+ parliaments.22.desc: "Với tầm ảnh hưởng lớn lao đối với chính trị đất nước, người ta dễ dàng cho rằng tất cả các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] đều tham dự các phiên họp quốc hội với sự nhiệt tình, háo hức làm hết sức mình với quyền lực được giao phó. Tuy nhiên, thực tế lại hoàn toàn khác. Trong bất kỳ [ROOT.GetCountry.GetGovernment.GetParliament.GetName] nào, cũng sẽ có một số người không bao giờ xuất hiện, hoặc vì họ vẫn đang tận hưởng cuộc sống tại điền trang ở vùng nông thôn, hoặc vì họ quyết định tham gia vào những thú vui ở thủ đô. Vấn đề này ngày càng trở nên nghiêm trọng hơn trong thời gian gần đây, và chúng tôi lo ngại rằng các quan chức nước ngoài đang cười nhạo chúng tôi sau lưng. Chúng tôi có thể phạt những người vắng mặt trong các cuộc tranh luận để tăng tỷ lệ tham dự, nhưng tất nhiên các thành viên [ROOT.GetCountry.GetGovernment.GetParliament.GetName] sẽ không hài lòng với điều đó."
+ parliaments.22.a: "Phạt tiền những người vi phạm nghiêm trọng nhất."
+ parliaments.22.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+
+ parliaments.23.title: "Yêu cầu đại diện"
+ parliaments.23.desc: "Một số ấn phẩm thù địch đã bắt đầu lan truyền ở các thành phố của [ROOT.GetCountry.GetName]. Các tác giả ẩn danh, nhưng rất chỉ trích, tuyên bố rằng chính phủ của chúng ta là độc đoán và không cai trị một cách công bằng, xem xét đến hoàn cảnh của tất cả [ROOT.GetCountry.GetAdjectiveWithNoTooltip] người dân, cùng với những cáo buộc lố bịch khác. Họ yêu cầu cả một hiến pháp bằng văn bản và một quốc hội nơi các vùng miền khác nhau của đất nước có thể được đại diện."
+ parliaments.23.a: "Cấm xuất bản các ấn phẩm đó."
+ parliaments.23.b: "Đưa ra những lời hứa cải cách mơ hồ."
+
+ parliaments.24.title: "Hỗ trợ tài chính"
+ parliaments.24.desc: "Dường như tình hình tài chính eo hẹp hiện tại của chính phủ và những nỗ lực tuyệt vọng của chúng ta trong việc tìm kiếm bất kỳ nguồn kinh phí nào đã trở thành chuyện công khai. Mặc dù điều này chắc chắn sẽ làm tổn hại đến danh tiếng của chúng ta cả trong và ngoài nước, nhưng nó cũng mang lại một số lợi ích, vì một số thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], đại diện cho [target_location.GetName], đã tiếp cận chúng tôi và đề nghị giúp đỡ. Tuy nhiên, cái giá họ phải trả là sự đại diện lớn hơn trong chính phủ nói chung cũng như các kênh chính thức mà qua đó nhà nước có thể yêu cầu sự giúp đỡ của họ trong tương lai."
+ parliaments.24.a: "Hãy trao cho họ quyền đại diện lớn hơn."
+ parliaments.24.b: "Hãy từ chối nhận tiền của họ."
+ parliaments.24.c: "Hứa sẽ xem xét ý kiến của họ."
+
+ parliaments.25.desc: "$parliaments.14.desc_common$ Sự giàu có của họ có ảnh hưởng rất lớn trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] và, thật không may, họ sử dụng nó để vận động hành lang chống lại những nỗ lực hiện tại của chúng ta."
+ parliaments.25.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ parliaments.27.title: "Truyền thống nghị viện"
+ parliaments.27.desc: "Một trong những điều khó khăn hơn khi làm nghị sĩ không phải là những cuộc tranh luận ở [ROOT.GetCountry.GetCapital.GetName], mà là làm thế nào để thuyết phục người dân ở quê nhà chấp nhận những cuộc tranh luận và thỏa hiệp đó. Tuy nhiên, một nghị sĩ địa phương [ROOT.GetCountry.GetGovernment.GetParliament.GetName] thường sẽ dễ dàng giải thích một loại thuế mới hơn so với một người thu thuế do chính phủ trung ương cử đến trong các hệ thống ít đại diện hơn.\n\nCó vẻ như các nghị sĩ [ROOT.GetCountry.GetGovernment.GetParliament.GetName] nói chung, và những người đến từ [target_location.GetName] nói riêng, đã trở nên rất thành thạo trong việc bảo vệ các chính sách đến nỗi chúng ta đã thấy sự gia tăng ủng hộ đối với chính phủ trung ương nói chung."
+ parliaments.27.a: "Cuối cùng thì họ cũng hiểu chúng ta rồi!"
+
+ parliaments.26.title: "Một người đồng ý [ROOT.GetCountry.GetGovernment.GetParliament.GetName]"
+ parliaments.26.desc: "Các thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của chúng ta gần đây đặc biệt dễ chịu. Với khuynh hướng trung thành của họ, chúng ta có thể dễ dàng thuyết phục họ về phía mình hoặc thu được thêm một số tài nguyên từ khu vực của họ."
+ parliaments.26.a: "Việc tận dụng lòng trung thành của họ là điều quan trọng nhất."
+ parliaments.26.b: "Chúng ta cần ngoại tệ mạnh!"
+
+ parliaments.28.title: "Sự xung đột quyền lực"
+ parliaments.28.desc: "Một cảnh tượng hiếm hoi và bất ngờ đã xuất hiện ở [ROOT.GetCountry.GetCapital.GetName], khi [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và các thành viên khác thuộc tầng lớp trung và hạ lưu đã triệu tập cuộc họp [ROOT.GetCountry.GetGovernment.GetParliament.GetName] tự phát của riêng họ. Đoàn kết trong sự bất mãn, họ đang thúc đẩy cuộc tranh luận [target_debate.GetName], yêu cầu những thay đổi trực tiếp thách thức ý chí của [target_character.GetName]. Nhiều thành viên của họ, được thúc đẩy bởi sự thất vọng với giai cấp thống trị, đã quyết định rằng họ không thể chịu đựng hiện trạng nữa và đang lên tiếng, bất chấp sự phản đối mạnh mẽ của [target_character.GetShortNameWithNoTooltip]."
+ parliaments.28.a: "Roi của chúng ta đã trở nên vô dụng!"
+
+

@@ -1,0 +1,193 @@
+﻿l_english: 
+ exploration_monthly.1.title: "Thử thách trong [ROOT.GetExploration.GetArea.GetNameWithNoTooltip]"
+ exploration_monthly.1.desc: "Trong nhiệm vụ tìm kiếm các tỉnh khả thi để thuộc địa hóa, chúng tôi tình cờ phát hiện ra [ROOT.GetExploration.GetLocation.GetName]. Người dân bản địa ở đây phần lớn thù địch, nhưng vùng đất này rất trù phú. Chúng tôi sẽ thu được nhiều lợi ích từ việc giao thương với tỉnh này. Mặc dù chúng tôi có thể cần phải hối lộ một hoặc hai thủ lĩnh..."
+ exploration_monthly.1.a: "Hãy đưa ra một thỏa thuận công bằng với họ."
+ exploration_monthly.1.b: "Hãy đưa ra cho họ một thỏa thuận không trung thực."
+
+ exploration_monthly.2.title: "Người bản địa thù địch"
+ exploration_monthly.2.desc: "Đoàn thám hiểm của chúng tôi đã gặp phải thổ dân thù địch từ [ROOT.GetExploration.GetLocation.GetName] khiến họ phải bỏ chạy khỏi địa điểm đó.\n\n Một vài thủy thủ đã xuống tàu để tìm nước ngọt và đang quay trở lại tàu thì năm [pop.GetCulture.GetName] chiếc xuồng với những người đàn ông có vũ trang xuất hiện.\n\n Thủy thủ đoàn [ROOT.GetExploration.GetOwner.GetAdjective] đã quay thuyền lại và chạy đua trở lại tàu với những chiếc xuồng ngay phía sau. Một trong những chiếc xuồng gần như đuổi kịp tàu, nhưng khi những người đàn ông chuẩn bị chiến đấu, chiếc xuồng đã giảm tốc độ để chờ những người khác.\n\n Con tàu đã thoát hiểm, nhưng một số thủy thủ đoàn bị thương. Một mũi tên tẩm độc đã bắn trúng chân một người đàn ông, và mặc dù vết thương đã được khử trùng bằng nước tiểu và dầu ô liu, chúng tôi không biết liệu người đàn ông đó có sống sót hay không."
+ exploration_monthly.2.a: "Hãy xem liệu vài món đồ trang sức rẻ tiền có thể xoa dịu người dân bản địa hay không."
+ exploration_monthly.2.b: "Hãy quay lại đó, giết hết bọn thổ dân và cướp vàng của chúng!"
+
+ exploration_monthly.3.title: "Người lạ ở vùng đất xa lạ"
+ exploration_monthly.3.desc: "Khi tàu của chúng tôi tiến đến [ROOT.GetExploration.GetLocation.GetName], rất nhiều thuyền độc mộc chở đầy quà tặng bắt đầu đi theo. Những người trên thuyền đã dũng cảm lên tàu và hai người có vẻ quan trọng đang cố gắng thuyết phục [ROOT.GetExploration.GetCharacter.GetName] đi theo họ đến [tribal_nation.GetCapital.GetName].\n\nÝ định của họ có vẻ vô hại, và người phiên dịch của chúng tôi có thể nhận ra rằng chúng tôi đã đến đúng lúc diễn ra một lễ hội địa phương nào đó.\n\nCấu trúc cột buồm, cánh buồm và dây buộc của tàu chúng tôi giống với một số hiện vật quan trọng của người bản địa, và tuyến đường đi theo chiều kim đồng hồ quanh đảo của chúng tôi phản ánh con đường mà các đám rước của họ đi trong lễ hội này. Điều này đã thuyết phục người bản địa rằng chúng tôi thân thiện—nhưng chỉ cần một bước đi sai lầm và mọi chuyện có thể thay đổi…"
+ exploration_monthly.3.a: "Hãy chấp nhận những truyền thống nguyên thủy của họ."
+ opinion_good_first_impression: "Ấn tượng đầu tiên tốt đẹp"
+ exploration_monthly.3.b: "Hãy tránh xa chúng và đừng để chúng đổ bộ lên bờ!"
+ 
+ exploration_monthly.4.title: "Đường Vinh Quang"
+ exploration_monthly.4.desc: "Người canh gác đã báo cáo về những ngôi nhà rải rác, nhưng không thấy người bản địa nào, cho đến khi cuối cùng một ngôi làng ven biển ở [ROOT.GetExploration.GetLocation.GetName] được phát hiện.\n\n Một lực lượng nhỏ đã đổ bộ và được dân làng [native_pop.GetCulture.GetName] đón tiếp nồng hậu, điều này được cho là do họ rất thích thú với ba thủy thủ [explorers_pop.GetCulture.GetName] có râu và cao lớn. Người bản địa không có râu, và với một chút khó khăn, họ đã truyền đạt được rằng thần thoại và truyền thuyết của họ đã tiên tri về một thời điểm khi các vị thần có râu của họ sẽ đến từ biển để thăm họ.\n\n Người bản địa đã tặng thức ăn và kho báu, điều này cho [target_character.GetName] thấy rằng tỉnh này thịnh vượng và sẽ có giá trị lớn đối với chúng ta."
+ exploration_monthly.4.a: "Đây là một vùng đất đầy hứa hẹn!"
+
+ exploration_monthly.5.title: "Con tàu ra khơi mùa hè"
+ exploration_monthly.5.desc: "Những lời của Christopher Columbus mô tả bộ lạc mà chúng tôi tìm thấy một cách hoàn hảo: 'Họ buôn bán với chúng tôi và cho chúng tôi tất cả những gì họ có, với thiện chí... họ rất vui khi làm hài lòng chúng tôi... Họ rất hiền lành và không biết đến điều ác, họ không giết người hay trộm cắp... Bệ hạ có thể tin rằng trên khắp thế giới này không thể có những người tốt hơn họ... Họ yêu thương người lân cận như chính mình, và họ có lời nói ngọt ngào nhất trên thế giới, và họ hiền lành và luôn luôn vui vẻ.'"
+ exploration_monthly.5.a: "Hãy tận dụng chúng!"
+ angry_natives: "Bị khai thác!"
+ exploration_monthly.5.b: "Hãy tận dụng tốt những phẩm chất dịu dàng của chúng."
+ friendly_natives: "Cuộc gặp gỡ thân thiện"
+
+ exploration_monthly.6.title: "Hành khách không được chào đón"
+ exploration_monthly.6.desc: "Ngôi làng gần [ROOT.GetExploration.GetLocation.GetName] đã bị bỏ hoang một thời gian, mùa màng thất bát cho thấy một trận hạn hán đã hoành hành khu vực này trong một thời gian dài.\n\n Khi đoàn thám hiểm trở về tàu, họ đã bị một cú sốc kinh hoàng—một trong những con gấu lớn nhất mà họ từng thấy đang cố gắng leo lên tàu!\n\n Các thủy thủ quyết định bắt con thú đói khát với hy vọng mang nó trở lại [ROOT.GetExploration.GetOwner.GetLongName].\n\n Nó được buộc dây và đưa lên tàu, nhưng con gấu đã vùng vẫy thoát khỏi dây thừng và thủy thủ đoàn buộc phải giết nó. Cuộc tấn công này và tình trạng bị tàn phá của [ROOT.GetExploration.GetLocation.GetProvince.GetName] đã khiến [target_character.GetName] nhận ra rằng việc tìm kiếm ở phần này của [ROOT.GetExploration.GetArea.GetName] là vô ích."
+ exploration_monthly.6.a: "Thật đáng tiếc."
+
+ exploration_monthly.7.title: "Những ngọn đồi xanh của [ROOT.GetExploration.GetLocation.GetNameWithNoTooltip]"
+ exploration_monthly.7.desc: "Người dân bản địa ở [ROOT.GetExploration.GetLocation.GetName] rất thích thú với những hạt cườm thủy tinh, chuông đồng thau và vải vóc mà [target_character.GetName] trao đổi để lấy cá tươi và thịt nai. Người dân ở đây rất nghèo và có vẻ hiền hòa.\n\n Họ bỏ nhà cửa vào một đêm nọ, để lại ngôi làng cho các thành viên của đoàn thám hiểm khám phá. Không tìm thấy nhiều đồ đạc, nhưng một cái lục lạc nhỏ bằng vàng được chôn giữa một số lưới đánh cá cho thấy rằng [ROOT.GetExploration.GetArea.GetName] có thể mang lại một số vận may cho chúng ta."
+ exploration_monthly.7.a: "Tuyệt vời!"
+
+ exploration_monthly.8.title: "Vượt ra ngoài chân trời này"
+ exploration_monthly.8.desc: "Khi tàu thám hiểm của chúng tôi neo đậu ngoài khơi bờ biển [ROOT.GetExploration.GetLocation.GetName], một vài người bản địa [ROOT.GetExploration.GetLocation.GetDominantCulture.GetName] tò mò trên những chiếc xuồng đã chèo ra phía tàu.\n\nThủy thủ đoàn đã mời họ lên tàu sau khi trao đổi những cử chỉ thể hiện ý định hòa bình. Thức ăn và đồ uống được chia sẻ với người bản địa trước khi họ quay trở lại xuồng và trở về bờ.\n\nĐược khích lệ bởi báo cáo về cuộc gặp gỡ đầu tiên ở Thái Bình Dương, sáu chiếc xuồng nữa đã chèo ra phía tàu caravel."
+ exploration_monthly.8.a: "Họ đã truyền đạt cho chúng tôi rất nhiều kiến ​​thức bổ ích!"
+
+ exploration_monthly.9.title: "Mối đe dọa từ [ROOT.GetExploration.GetLocation.GetNameWithNoTooltip]"
+ exploration_monthly.9.desc: "Sau một khởi đầu khá hỗn loạn với người bản địa của [ROOT.GetExploration.GetLocation.GetName], cuối cùng chúng tôi cũng thuyết phục được họ về thiện chí của mình.\n\n Khi chúng tôi cập bến, hai người đàn ông, một già và một trẻ, tiến đến gần tàu của chúng tôi. Họ không quan tâm đến quà tặng của chúng tôi, và khi chúng tôi bắn một phát súng cảnh cáo lên trên đầu họ, người đàn ông lớn tuổi bị thương nhẹ. [ROOT.GetExploration.GetCharacter.GetHeShe|U] chạy về lều của họ và dẫn người đến ném giáo vào thủy thủ đoàn của chúng tôi cho đến khi họ bị đuổi đi sau khi bắn thêm hai loạt đạn nữa.\n\n Những người lớn bỏ chạy vào rừng, bỏ lại con cái của họ. Như một cử chỉ thân thiện, một số thành viên của đoàn thám hiểm đã để lại một số đồ vật nhỏ cho bọn trẻ trước khi quay trở lại tàu."
+ exploration_monthly.9.a: "Hãy cho họ hiểu rằng chúng ta không hề có ý định làm hại họ."
+
+ exploration_monthly.10.title: "Những con thú [ROOT.GetExploration.GetLocation.GetNameWithNoTooltip]"
+ exploration_monthly.10.desc: "Trước khi [ROOT.GetExploration.GetCharacter.GetName] bắt đầu cuộc thám hiểm, [ROOT.GetExploration.GetCharacter.GetHeShe] đã nghe kể về một nhà thám hiểm người Carthage tên là Hanno, người đã tìm thấy một hòn đảo có dân cư là một 'người rậm lông và hung dữ'.\n\nHanno đã cố gắng bắt giữ những người đàn ông nhưng không thành công, tuy nhiên ba người phụ nữ đã bị bắt. Bản chất hung dữ của họ đã buộc nhà thám hiểm phải giết họ. Để mang bằng chứng về những con thú này, da của chúng đã được bảo quản để vận chuyển. Những người này được các thông dịch viên đi cùng Hanno gọi là 'Korillae'.\n\nChúng tôi cho rằng loài giống vượn mà chúng tôi tìm thấy ở [ROOT.GetExploration.GetLocation.GetName] chắc hẳn là những người Gorillae mà Hanno đã nói đến."
+ exploration_monthly.10.a: "Hãy vơ lấy những gì bạn có thể và rời đi ngay!"
+
+ exploration_monthly.11.title: "[ROOT.GetExploration.GetNameWithNoTooltip]"
+ exploration_monthly.11.desc: "Trong nhiều tháng dài khảo sát cảnh quan xung quanh [marriage_location.GetName], nhà thám hiểm của chúng ta [ROOT.GetExploration.GetCharacter.GetName] đã trở nên thân thiết với một gia đình nông dân [bride_pop.GetCulture.GetName], và đặc biệt là cô con gái chưa chồng của họ, [bride.GetName].\n\nViệc trở thành một phần của gia đình địa phương chắc chắn sẽ giúp ích cho cuộc thám hiểm."
+ exploration_monthly.11.a: "Vị linh mục của đoàn thám hiểm chủ trì lễ cưới."
+ exploration_monthly.11.b: "Hãy tuân theo phong tục cưới hỏi địa phương."
+ exploration_monthly.11.c: "Đây không phải là lúc để lãng mạn."
+
+ exploration_monthly.12.title: "Nhà thám hiểm say xỉn"
+ exploration_monthly.12.desc: "Một trong những thành viên đoàn thám hiểm của chúng tôi—[target_character.GetName], lại là người đó!—đã khiến [target_character.GetHerselfHimself] rơi vào tình huống vô cùng khó xử khi [target_character.GetHeShe] đánh giá quá cao [target_character.GetHisHer] khả năng xử lý loại rượu trái cây mà người bản địa của [ROOT.GetExploration.GetLocation.GetName] nấu.\n\nNhững chi tiết kinh tởm sẽ không được đưa vào báo cáo này, nhưng [target_character.GetHeShe] đã ốm nặng một thời gian dài. Người bản địa thấy điều đó thật buồn cười, cười nhạo nỗi khổ của [target_character.GetHisHer], nhưng tin đồn về sự kiện này đã đến tai những người thuộc tầng lớp thượng lưu ở [ROOT.GetExploration.GetOwner.GetName], những người không tán thành hành vi như vậy."
+ exploration_monthly.12.a: "Rượu trái cây à? Anh/chị có mang về không?"
+ STATIC_MODIFIER_NAME_drunken_explorer: "Nhà thám hiểm say xỉn"
+
+ 
+ exploration_monthly.16.title: "Kẻ đột kích đền thờ"
+ exploration_monthly.16.desc: "Sau khi được mời đến một địa điểm tôn giáo địa phương ở [ROOT.GetExploration.GetLocation.GetName], lòng tham của [target_character.GetName] đã lấn át [target_character.GetHimHer].\n\nKhoảnh khắc các vị linh mục [pop.GetReligion.GetName] quay mặt đi, [target_character.GetHeShe] đã lén bỏ vật phẩm quý giá của họ vào áo khoác của [target_character.GetHisHer] và vội vã rời đi trước khi họ kịp nhận ra [target_character.GetHeShe] đã đi mất."
+ exploration_monthly.16.a: "$common_string_it_belongs_in_a_museum$"
+
+ 
+ exploration_monthly.17.title: "Đi thuyền trên sông"
+ exploration_monthly.17.desc: "Một nhóm thợ săn tốt bụng [pop.GetCulture.GetName] đã giúp đỡ đoàn thám hiểm của [target_character.GetName] [ROOT.GetExploration.GetArea.GetName] bằng cách chở đoàn [target_character.GetHisHer] đi khắp các con sông và bờ biển bằng những chiếc thuyền chèo kỳ lạ."
+ exploration_monthly.17.a: "Tham quan ngắm cảnh cùng người dân địa phương luôn là trải nghiệm tuyệt vời nhất!"
+
+ 
+ exploration_monthly.18.title: "Yên lặng"
+ exploration_monthly.18.desc: "Sau vài ngày gió lặng, đoàn thám hiểm hầu như không tiến được chút nào qua [ROOT.GetExploration.GetArea.GetName]. [target_character.GetName] cầu mong gió sẽ sớm mạnh lên trở lại."
+ exploration_monthly.18.a: "Chúng ta đã lãng phí rất nhiều thời gian..."
+
+ 
+ exploration_monthly.19.title: "Khám phá tự nhiên"
+ exploration_monthly.19.desc: "Trong khi đi qua [ROOT.GetExploration.GetArea.GetName], nhà thám hiểm của chúng ta—nhà khoa học tự nhiên [target_character.GetName]—tuyên bố [target_character.GetHeShe] đã có một khám phá quan trọng liên quan đến hệ thực vật bản địa.\n\nHiện tại vẫn chưa rõ chính xác đó là gì, nhưng chắc chắn một điều là [target_character.GetHeShe] cần nhiều thời gian hơn để viết một báo cáo đầy đủ."
+ exploration_monthly.19.a: "Điều này chắc chắn sẽ thúc đẩy sự phát triển của khoa học tự nhiên."
+ exploration_monthly.19.b: "Chúng tôi phải tuân thủ các yêu cầu của dịch vụ."
+
+ exploration_monthly.20.title: "Những Tiếng Nói Trong Đêm"
+ exploration_monthly.20.desc: "Trong khi di chuyển qua [ROOT.GetExploration.GetArea.GetName], các thành viên đoàn thám hiểm đã nghi ngờ về khả năng của nhà thám hiểm [target_character.GetName] trong việc tìm đường [target_character.GetHisHer] một cách chính xác. Ngay cả người bản địa [pop.GetCulture.GetName] ở [ROOT.GetExploration.GetLocation.GetName] cũng tuyên bố rằng linh hồn tổ tiên của họ đã cảnh báo họ không nên đi theo hướng hiện tại của [target_character.GetNameWithNoTooltip]. \n\n[target_character.GetHeShe|U] rõ ràng đã bác bỏ những tuyên bố vô lý đó lúc đầu, nhưng [target_character.GetHeShe] thức dậy sau đêm hôm trước và nói rằng chính các linh hồn đã đến thăm [target_character.GetHimHer] trong đêm, vì [target_character.GetHeShe] đã nghe thấy những giọng nói hướng dẫn [target_character.GetHimHer] thay đổi lộ trình hiện tại [target_character.GetHisHer]. [target_character.GetHeShe|U] nói rằng [target_character.GetHeShe] không thể phủ nhận những dấu hiệu đó nữa, nhưng cho rằng sẽ cần thêm kinh phí để theo đuổi con đường đó, vì nó khó khăn hơn và sẽ cần thêm vật tư và thiết bị."
+ exploration_monthly.20.a: "[target_character.GetHisHer|U] Bản năng chưa bao giờ làm chúng ta thất vọng."
+ exploration_monthly.20.b: "Giọng nói của linh hồn? Thật vô lý."
+
+ exploration_monthly.21.title: "Người dịch tài năng"
+ exploration_monthly.21.desc: "Việc tìm kiếm ở [ROOT.GetExploration.GetArea.GetName] đã bị đình trệ một thời gian, nhưng gần đây trại của [ROOT.GetExploration.GetCharacter.GetName] đã được một thành viên của [pop.GetCulture.GetName] tiếp cận, nói bằng một thứ tiếng [ROOT.GetExploration.GetOwner.GetCulture.GetLanguage.GetName] hơi khó hiểu nhưng vẫn có thể nắm bắt được. [translator.GetHeShe|U] nói rằng một người [ROOT.GetExploration.GetOwner.GetCulture.GetName] đã đến thăm làng [translator.GetHisHer] nhiều năm trước khi [translator.GetHeShe] còn nhỏ, và đã học được ngôn ngữ này. [translator.GetHeShe|U] đề nghị giúp thiết lập thêm liên lạc với người dân [translator.GetHisHer], và nói thêm rằng [translator.GetHeShe] cũng có thể giúp tạo ra một từ điển ngôn ngữ [translator.GetHisHer], khẳng định rằng đó sẽ là một công cụ rất hữu ích."
+ exploration_monthly.21.a: "Hãy gây quỹ cho từ điển."
+ exploration_monthly.21.b: "Không cần thiết."
+ exploration_monthly.21.c: "Máy phiên dịch đó có thể hữu ích ở nhà."
+ exploration_monthly.21.b.tt: "[translator.GetName] sẽ tham gia tòa án của chúng tôi"
+
+ exploration_monthly.22.title: "Bão thuận lợi"
+ exploration_monthly.22.desc: "Trong khi đang đi thuyền qua [ROOT.GetExploration.GetArea.GetName], các tàu của [target_character.GetName] đã gặp phải một cơn bão dữ dội. Điều lẽ ra có thể kết thúc bằng thảm kịch lại trở thành một điều may mắn kỳ diệu, vì khi bầu trời quang đãng, họ phát hiện ra rằng không những không có tàu nào bị mất mà gió còn đẩy họ đi xa hơn dự kiến. Toàn bộ buồm bị rách nát và họ buộc phải sử dụng buồm thay thế, nhưng sự tiến bộ so với kế hoạch ban đầu chắc chắn là xứng đáng."
+ exploration_monthly.22.a: "Chuẩn bị ra khơi!"
+
+ exploration_monthly.23.title: "Đồi Gió"
+ exploration_monthly.23.desc: "Trong khi khám phá [ROOT.GetExploration.GetArea.GetName], [target_leader.GetName] đã tìm thấy một ngọn đồi đẹp ở [target_location.GetName] với đỉnh hình nón, hơi bằng phẳng ở đỉnh. Từ trên đỉnh, [target_leader.GetHeShe] nói rằng có tầm nhìn rất thuận lợi bao quát toàn bộ khu vực xung quanh. Đó sẽ là một địa điểm tốt để thiết lập một căn cứ cắm trại và vừa là điểm quan sát thuận lợi vừa là một địa danh dễ nhận biết. [target_leader.GetNameWithNoTooltip] đã lưu ý với chúng tôi rằng nếu chúng tôi cung cấp cho [target_leader.GetHimHer] các nguồn lực cần thiết, [target_leader.GetHeShe] sẽ xây dựng một công trình kiên cố hơn ở đó để làm tháp canh. [target_leader.GetHeShe|U] khẳng định rằng khả năng nhìn rõ những nơi xa xôi từ đó sẽ cải thiện đáng kể [target_leader.GetHisHer] công tác hậu cần."
+ exploration_monthly.23.a: "Chúng ta hãy xây tháp canh."
+ exploration_monthly.23.b: "Không cần thiết."
+
+ exploration_monthly.24.title: "Một chú chó thân thiện"
+ exploration_monthly.24.desc: "[explorer.GetName] đã có một bất ngờ thú vị khi khám phá [ROOT.GetExploration.GetArea.GetName]. Gần đây, một con chó bắt đầu xuất hiện quanh trại [explorer.GetHisHer] và có vẻ khá thân thiện. Con chó sủa liên tục nhưng dường như là để thu hút sự chú ý của [explorer.GetNameWithNoTooltip] hơn là để đe dọa, vì bất cứ ai cũng có thể đến gần nó mà không gặp vấn đề gì. Có vẻ như nó đang cố gắng dẫn đoàn thám hiểm đi theo một con đường nhất định, nhưng cuối cùng thì nó cũng chỉ là một con chó thôi, phải không?"
+ exploration_monthly.24.a: "Những lời đồn thổi của con chó lai rất quan trọng."
+ exploration_monthly.24.a.tt: "[explorer.GetNameWithNoTooltip] sẽ nuôi chó làm thú cưng và làm theo chỉ dẫn của nó."
+ exploration_monthly.24.b: "Ai là cậu bé ngoan nào?"
+ exploration_monthly.24.b.tt: "[explorer.GetNameWithNoTooltip] sẽ vuốt ve con chó. Có lẽ hơi quá mức một chút."
+ STATIC_MODIFIER_NAME_friendly_dog: "Chú chó thân thiện"
+
+ exploration_monthly.25.title: "Biển lặng nhất"
+ exploration_monthly.25.desc: "Tàu [target_explorer.GetName] và [target_explorer.GetHerHis] đã bị mắc kẹt trên biển khơi [ROOT.GetExploration.GetArea.GetName] một thời gian, không có gió hay dòng chảy nào để đẩy chúng đi. Nguồn cung cấp đang bắt đầu cạn kiệt, và thủy thủ đoàn ngày càng trở nên kích động. Một số động vật mà họ mang theo đã bị ăn thịt hoặc bị ném xuống biển để giảm bớt áp lực lên nguồn nước và lương thực. Nếu không có biện pháp gì được thực hiện, ai biết họ có thể sống sót được bao lâu nữa."
+ exploration_monthly.25.a: "Việc này vượt quá khả năng của con người, chúng ta phải tin tưởng vào một sức mạnh cao hơn."
+ exploration_monthly.25.b: "Chắc chắn phải có cách nào đó, chúng ta phải thử mọi cách."
+ 
+ exploration_monthly.26.title: "Một con chim dẫn đường"
+ exploration_monthly.26.desc: "Hành trình đơn điệu của con tàu [target_explorer.GetName] và [target_explorer.GetHerHis] ở [ROOT.GetExploration.GetArea.GetName] đã không thay đổi trong một thời gian. Thời tiết không thay đổi cũng như cảnh quan biển xung quanh không có gì biến đổi, khiến thủy thủ đoàn bắt đầu tự hỏi liệu họ có thực sự đang di chuyển hay không. Trong buổi bình minh cuối cùng, những người trên boong tàu đã rất ngạc nhiên khi thấy một con mòng biển bay lượn trên tàu, dường như đang cố gắng dẫn đường cho họ đến vùng đất liền gần nhất. Một số thành viên thủy thủ đoàn cho rằng đó là dấu hiệu rõ ràng của sự hiện diện của đất liền gần đó, và muốn thay đổi hướng đi của tàu để theo nó đến đó, ít nhất là để giải tỏa sự nhàm chán nếu không phải để tiếp tế."
+ exploration_monthly.26.a: "Tốt nhất là chúng ta nên làm theo."
+ exploration_monthly.26.b: "Chim mòng biển chỉ ra khơi để chết thôi, đúng không?"
+
+ exploration_monthly.27.title: "Nổi loạn!"
+ exploration_monthly.27.desc: "Căng thẳng giữa thủy thủ đoàn [target_explorer.GetName] và [target_explorer.GetHerHis] gần đây ngày càng leo thang. Sự bất mãn chung đối với sự lãnh đạo của [target_explorer.GetShortNameWithNoTooltip] ngày càng gia tăng, thể hiện qua những cuộc trò chuyện lén lút dưới boong tàu và những cái nhìn sắc bén. Sự thờ ơ rõ ràng của [target_explorer.GetHerHis|U] đối với tình hình đã dẫn đến sự sụp đổ của [target_explorer.GetHerHis], khi thủy thủ đoàn cuối cùng đã tự tổ chức và tiến hành một cuộc nổi loạn quy mô lớn."
+ exploration_monthly.27.a: "Đúng là tấm ván dành cho bạn!"
+ exploration_monthly.27.b: "Cải thiện điều kiện làm việc của thủy thủ đoàn."
+ exploration_monthly.27.c: "Hãy giải quyết tình huống một cách khéo léo."
+ exploration_monthly.27.d: "Nếu các người muốn một cuộc tắm máu, các người sẽ có được nó."
+
+ exploration_monthly.28.title: "Trò chơi câu cá"
+ exploration_monthly.28.desc: "Thủy thủ đoàn trên tàu [ROOT.GetExploration.GetArea.GetName] gần đây đã nảy sinh một thú vui rất lạ lẫm. Việc các thủy thủ câu cá khi ra khơi để bổ sung thêm thức ăn là khá phổ biến, nhưng những người đi cùng [target_explorer.GetName] đã phát triển thú vui này đến mức nghĩ ra cả một trò chơi xoay quanh hoạt động đó.\n\n Họ tính điểm không chỉ dựa trên số lượng cá mỗi người bắt được, mà còn dựa trên kích thước và thậm chí cả loại cá cụ thể. Các loài cá khác nhau mang lại số điểm khác nhau, mặc dù không phải lúc nào cá lớn hơn cũng là cá có giá trị nhất. Họ giữ một bảng trên boong để theo dõi điểm số của từng người chơi và tổng kết lại vào cuối tuần. Ngư dân có điểm cao nhất sẽ được ưu tiên khi chọn khẩu phần ăn trong tuần tiếp theo.\n\n Mặc dù việc giữ tinh thần của thủy thủ đoàn luôn cao là rất quan trọng, nhưng không thể phủ nhận rằng họ đang dành nhiều thời gian hơn mức cần thiết cho những hoạt động phù phiếm như vậy, và hoạt động tổng thể của chuyến thám hiểm có thể bị ảnh hưởng."
+ exploration_monthly.28.a: "Hãy để họ vui chơi thỏa thích."
+ exploration_monthly.28.b: "Miễn là họ vẫn đang làm công việc của mình."
+ exploration_monthly.28.c: "Tuyệt đối cấm mọi hình thức câu cá."
+
+ exploration_monthly.29.title: "Các lớp học bơi"
+ exploration_monthly.29.desc: "Trong khi khám phá đường bờ biển ở [ROOT.GetExploration.GetArea.GetName], một vấn đề đã được nêu lên với [target_explorer.GetName]. Mặc dù thường xuyên ở trên biển, nhưng không phải hiếm thủy thủ không biết bơi, và ngược lại, họ thường khá quen thuộc với cảnh tượng kinh tởm của những xác chết đuối. Do đó, nỗi sợ chết đuối hầu như luôn hiện hữu trong bất kỳ thủy thủ nào.\n\n Để có thể giải quyết vấn đề này, và xét rằng các bãi biển của [ROOT.GetExploration.GetArea.GetNameWithNoTooltip] mang đến cơ hội tuyệt vời để luyện tập bơi lội an toàn, một trong những thành viên thủy thủ đoàn biết bơi đã đề xuất [target_explorer.GetShortNameWithNoTooltip] khả năng tổ chức các lớp học bơi cho thủy thủ đoàn. Mặc dù điều này rõ ràng và được dự đoán trước sẽ gây ra sự chậm trễ trong tiến trình của chuyến thám hiểm, nhưng những bài học đó sẽ đảm bảo sự an toàn, ít nhất là về mặt tinh thần, cho thủy thủ đoàn."
+ exploration_monthly.29.a: "Hãy tham gia các buổi học đó."
+ exploration_monthly.29.b: "Thật lãng phí thời gian."
+
+ exploration_monthly.30.title: "Cá heo ở [ROOT.GetExploration.GetArea.GetNameWithNoTooltip]"
+ exploration_monthly.30.desc: "Đoàn thám hiểm [ROOT.GetExploration.GetArea.GetName] đã nhận được một bất ngờ thú vị. Một đàn cá heo bắt đầu bơi theo vệt nước của con tàu, đồng hành cùng nó khi nó di chuyển. Mặc dù việc cá heo bơi theo tàu không phải là hiếm, nhưng đàn cá heo này đã theo dõi đoàn thám hiểm trong một khoảng thời gian bất thường, ở xung quanh tàu suốt nhiều ngày liền. Các thủy thủ thậm chí còn bắt đầu có thể nhận dạng từng con trong đàn và đặt tên cho chúng."
+ exploration_monthly.30.a: "Chúng chắc chắn sẽ mang lại may mắn cho chúng ta."
+ exploration_monthly.30.b: "Việc săn bắt chúng để lấy thịt sẽ rất dễ dàng."
+
+ exploration_monthly.31.title: "Bài hát của nàng tiên cá"
+ exploration_monthly.31.desc: "Những tin đồn kỳ lạ đã ám ảnh thủy thủ đoàn của [target_explorer.GetName] trong vài ngày qua, các thủy thủ thề rằng gần đây họ đã nghe thấy những bài hát vọng lại từ xa vào ban đêm. Mặc dù đang ở ngoài khơi xa bờ, những báo cáo này vẫn tiếp tục xuất hiện đêm này qua đêm khác, và ngay cả những thủy thủ chưa từng uống một giọt rượu nào cũng nói rằng họ đã nghe thấy những bài hát đó. Theo họ, đó là một giai điệu cao vút, liên tục, không có lời nào rõ ràng nhưng chắc chắn là có nguồn gốc nữ tính. Họ khẳng định đó là do những nàng tiên cá đang bám theo con tàu với hy vọng dụ dỗ thủy thủ đoàn đến cái chết chắc chắn của họ. Vì vậy, họ đề nghị quay trở lại cảng trước khi chúng có thể bắt được con tàu."
+ exploration_monthly.31.a: "Còi báo động? Thật là vô lý."
+ exploration_monthly.31.b: "Chúng ta phải cẩn thận với những sinh vật biển đó."
+ exploration_monthly.31.c: "Chúng ta phải điều tra nguồn gốc vấn đề."
+ exploration_monthly.31.d: "Chắc đó chỉ là vài con cá voi thôi, hãy săn chúng đi."
+
+ exploration_monthly.32.title: "Đêm nhiều mây"
+ exploration_monthly.32.desc: "Đoàn thám hiểm của [target_explorer.GetName] ở [ROOT.GetExploration.GetArea.GetName] đã gặp một số khó khăn trong vài ngày qua. Những đêm gần đây, bầu trời hoàn toàn bị bao phủ bởi một lớp mây dày, khiến việc quan sát bất kỳ ngôi sao nào, thậm chí cả mặt trăng, trở nên bất khả thi. Mặc dù đây là hiện tượng khá phổ biến, nhưng việc nhiều đêm liên tiếp xảy ra tình trạng này khiến thủy thủ đoàn khó có thể xác định chắc chắn vị trí của họ có đúng như họ nghĩ hay không. Con tàu được trang bị công nghệ định vị tiên tiến nhất, nhưng ngay cả với công nghệ đó, việc đi thuyền trong đêm mà không có sự trợ giúp và dẫn đường của các vì sao cũng không phải là một nhiệm vụ đơn giản."
+ exploration_monthly.32.a: "Chúng ta hãy cùng cầu nguyện để con đường mình vẫn đang đi đúng hướng."
+ exploration_monthly.32.b: "[target_explorer.GetNameWithNoTooltip] biết chính xác chúng ta đang ở đâu."
+
+ exploration_monthly.33.title: "Nhà lập bản đồ trên tàu"
+ exploration_monthly.33.desc: "Cuộc thám hiểm của [target_explorer.GetName] ở [ROOT.GetExploration.GetArea.GetName] đang diễn ra theo kế hoạch, nhưng [target_explorer.GetSheHe] cho rằng năng khiếu lập bản đồ của [target_explorer.GetHerHis] chưa được tận dụng hết. [target_explorer.GetSheHe|U] đã gửi cho chúng tôi một bản kiến ​​nghị để cải thiện [target_explorer.GetHerHis] kinh phí, để [target_explorer.GetSheHe] có thể cung cấp cho chúng tôi những bản đồ tốt hơn và chi tiết hơn."
+ exploration_monthly.33.a: "Chúng tôi rất hoan nghênh những bản đồ tốt hơn."
+ exploration_monthly.33.b: "Nó quá đắt."
+
+ exploration_monthly.34.title: "Đá nguy hiểm"
+ exploration_monthly.34.desc: "Trong khi khám phá [ROOT.GetExploration.GetArea.GetName], tàu của [target_explorer.GetName] đã tìm thấy một đoạn bờ biển đầy những tảng đá sắc nhọn thấp. Mặc dù có thể dễ dàng tránh chúng, nhưng điều đó sẽ dẫn đến việc phải chuyển hướng khá nhiều để đi vòng qua chúng, do đó làm chậm chuyến thám hiểm. Tuy nhiên, rất khó có khả năng con tàu có thể thoát khỏi nguy hiểm nếu buộc phải đi qua vùng biển nguy hiểm như vậy."
+ exploration_monthly.34.a: "Tốt nhất là nên đi vòng qua chúng."
+ exploration_monthly.34.b: "Chúng ta sẽ vượt qua nó, và có thể khắc phục mọi thiệt hại sau đó."
+
+ exploration_monthly.35.title: "Con tàu cũ"
+ exploration_monthly.35.desc: "Một cảnh tượng bất ngờ đã xuất hiện trước con tàu của [target_explorer.GetName] ở [ROOT.GetExploration.GetArea.GetName]. Những mảnh vỡ của một con tàu cũ nằm rải rác trên bãi biển, minh chứng cho sự tàn khốc của biển cả. Một số bộ phận của thân tàu dường như vẫn còn nguyên vẹn, và một số thành viên thủy thủ đoàn cho rằng cần phải kiểm tra kỹ hơn để trục vớt bất kỳ hàng hóa nào có thể chứa đựng bên trong. Tuy nhiên, rất có thể nó không có bất cứ thứ gì có giá trị thực sự, và việc trì hoãn toàn bộ chuyến thám hiểm vì điều đó có thể chỉ dẫn đến sự lãng phí thời gian khổng lồ."
+ exploration_monthly.35.a: "Ai biết được chúng ta có thể tìm thấy gì ở đó, tốt hơn hết là nên điều tra."
+ exploration_monthly.35.b: "Chúng ta không có thời gian cho việc này."
+
+ exploration_monthly.36.title: "Khói trên bờ biển"
+ exploration_monthly.36.desc: "Bờ biển dọc theo [ROOT.GetExploration.GetArea.GetName] trông không có gì đặc biệt khi tàu [target_explorer.GetName] đang đi dọc theo đó, nhưng có điều gì đó đã thu hút sự chú ý của thủy thủ đoàn. Trên một bờ biển được cho là không có người ở, bỗng xuất hiện khói bốc lên rõ rệt. Nơi nào có khói, nơi đó có lửa, vì vậy rõ ràng bờ biển này không hoang vắng như người ta tưởng. Quan sát nhanh bãi biển cho thấy đó chỉ là một người sống sót sau vụ đắm tàu ​​của một cuộc thám hiểm trước đó và đang cố gắng sống sót một mình trên bãi biển này, cố gắng nhìn thấy bất kỳ con tàu nào khác đi qua, và rõ ràng là đã cảnh báo họ bằng khói khi điều đó cuối cùng xảy ra."
+ exploration_monthly.36.a: "Hãy lên bờ và đưa người sống sót lên tàu."
+ exploration_monthly.36.b: "Không phải lỗi của chúng tôi, không phải vấn đề của chúng tôi."
+
+ exploration_monthly.37.title: "Con tàu ma"
+ exploration_monthly.37.desc: "Những câu chuyện về tàu ma luôn hiện hữu trong tâm trí và lời kể của các thủy thủ. Những câu chuyện về những bóng ma xuất hiện giữa biển khơi, những con tàu vẫn nổi ngay cả khi không có gió, dù thân tàu bị xé toạc, thủy thủ đoàn toàn là xương và xác chết trương phình. Trí tưởng tượng bay bổng trong những câu chuyện đó, nhưng có rất nhiều thủy thủ thề rằng họ đã từng bắt gặp những con tàu đến từ thế giới khác như vậy.\n\nNhững câu chuyện như vậy vẫn hiện diện ngay cả trong chuyến thám hiểm của [target_explorer.GetName] ở [ROOT.GetExploration.GetArea.GetName]. Một số thành viên thủy thủ đoàn đề cập đến việc nhìn thấy bóng ma của một con tàu đi theo vệt sóng của chính họ, lúc ẩn lúc hiện và họ không thể nhìn rõ nó. Sự lo lắng đang lan tràn trong thủy thủ đoàn, họ bắt đầu sợ rằng Thần Chết đang đến với họ."
+ exploration_monthly.37.a: "Chuyện ma chỉ là chuyện nhảm nhí."
+ exploration_monthly.37.b: "Chúng ta hãy cẩn thận đề phòng trường hợp xấu nhất."
+
+ exploration_monthly.38.title: "Khám phá một thế giới mới!"
+ exploration_monthly.38.desc: "Sau một hành trình dài và khó khăn, một trong những đoàn thám hiểm của chúng ta đã trở về [target_root_country.GetName] với một thông điệp kỳ diệu. Họ đã đổ bộ lên một hòn đảo nhỏ, nơi họ gặp những người đeo đồ trang sức bằng vàng và nói một thứ ngôn ngữ lạ. Theo báo cáo của họ, đây có thể là một tuyến đường thay thế đến Ấn Độ, nhưng một số người bắt đầu bàn luận rằng đó có thể là một lục địa hoàn toàn chưa được biết đến. Chúng ta có thể bắt đầu thiết lập các tiền đồn trên những hòn đảo này để tạo bước đầu tiên hướng tới một thuộc địa và các cuộc thám hiểm sâu hơn trong khu vực."
+ exploration_monthly.38.a: "[target_root_country.Custom('common_string_positive')]"
+
+ exploration_monthly.39.title: "Côn trùng địa ngục"
+ exploration_monthly.39.desc: "Cuộc tấn công không ngừng nghỉ của một đàn ruồi đen đã buộc đoàn thám hiểm dũng cảm của chúng tôi phải quay trở lại từ [ROOT.GetExploration.GetLocation.GetName].\n\nCác nhà thám hiểm của chúng tôi đã tìm thấy một vùng đất thấp rộng lớn với nhiều sông và kênh rạch đổ nước vào một vịnh nước mặn rộng lớn.\n\nĐiều khiến họ kinh hoàng là khi đến gần bờ biển, họ bị tấn công bởi một đàn ruồi đen nhỏ không ngừng cắn và hút máu. Sau nhiều vết cắn đau đớn, họ buộc phải rút lui và hiện đang yêu cầu chúng tôi cho phép họ tìm kiếm một con đường khác để tiếp tục hành trình."
+ exploration_monthly.39.a: "[target_root_country.Custom('common_string_positive')]"
+ exploration_monthly.39.b: "Quay lại đó ngay!"
+
+ exploration_monthly.40.desc: "Được thúc đẩy bởi khát vọng khám phá những vùng đất chưa được khai phá và những bí ẩn chưa được biết đến, các nhà thám hiểm từ [target_root_country.GetName] đã đặt chân lên những bờ biển xa xôi. Những vùng đất này là nơi sinh sống của các dân tộc bản địa, nói những ngôn ngữ xa lạ và được trang trí bằng những họa tiết nổi bật. Khám phá này đặt ra nhiều câu hỏi hơn là câu trả lời và có thể thay đổi tiến trình lịch sử theo những cách mà chúng ta chưa thể lường trước. Một thế giới mới đang chờ đợi, tiềm năng và thách thức của nó vẫn còn chìm trong bí ẩn."
+ exploration_monthly.40.a: "Thật là một thời đại tuyệt vời để sống!"
+ exploration_monthly.40.historical_info: "Năm 1492, Christopher Columbus ra khơi với hy vọng tìm được một tuyến đường mới đến châu Á. Thay vào đó, ông tình cờ phát hiện ra châu Mỹ, một vùng đất vốn đã là quê hương của hàng triệu người bản địa. Khoảnh khắc này đánh dấu sự khởi đầu của việc châu Âu khám phá và thuộc địa hóa #italic Tân Thế Giới#!, từ đó thay đổi lịch sử mãi mãi. Nó mang đến những cơ hội mới, nhưng cũng gây ra sự tàn phá, khi các cộng đồng bản địa phải đối mặt với sự chinh phục, bệnh tật và biến động văn hóa. Khám phá này được cho là sẽ kết nối hai thế giới, định hình lại xã hội và cán cân quyền lực toàn cầu theo những cách chưa từng có."
+
+ 

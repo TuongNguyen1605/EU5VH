@@ -1,0 +1,58 @@
+﻿l_english: 
+ 
+  decline_of_empire.1.title: "Sự suy giảm của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
+  decline_of_empire.1.desc: "Khi [ROOT.GetCountry.GetLongName] trở nên mỏng manh, những vết nứt bắt đầu xuất hiện. [ROOT.GetCountry.GetGovernment.GetCourtTitle] bị tê liệt dưới sự lãnh đạo yếu kém, các hội trường đầy rẫy tham nhũng và sự thiếu quyết đoán. Các tỉnh xa xôi, ngay cả ở [target_region.GetName], cũng bị bỏ bê, trong khi sự bất mãn lan rộng khắp các vùng trung tâm. Những lời thì thầm nổi loạn vang vọng trên đường phố, và bộ máy quan liêu từng hùng mạnh dưới thời [target_character.GetName] đang phải vật lộn để duy trì quyền kiểm soát. \n\n [ROOT.GetCountry.GetFlavorRank] đang chênh vênh trên bờ vực. Người dân trở nên bất an, nạn đói và suy thoái kinh tế càng làm tăng thêm sự tức giận của họ, và các đối thủ đầy tham vọng nhìn thấy điểm yếu. Nếu trật tự không được lập lại, sự sụp đổ là điều không thể tránh khỏi. Những năm tới sẽ thử thách khả năng phục hồi của chúng ta hơn bao giờ hết. Những gì được xây dựng bằng máu và mồ hôi giờ đây phải đối mặt với sự hủy diệt hoàn toàn, khi thời gian lại chống lại một [ROOT.GetCountry.GetFlavorRank] khác."
+  decline_of_empire.1.a: "Những vì sao rơi xuống, cùng với cả trái tim ta."
+  during_decline_of_empire_explanation_tt: "Trong thời gian này [disaster|e], [provinces|e] với [non_accepted_culture|e] [pops|e] hoặc [control|e] thấp có thể tìm kiếm độc lập. Trong khi đó, các đối thủ nước ngoài có thể lợi dụng điểm yếu của chúng ta để mở rộng biên giới của họ."
+
+  decline_of_empire.2.title: "Kết thúc giai đoạn suy thoái"
+  decline_of_empire.2.desc: "Khi ngọn lửa khủng hoảng lắng xuống, [ROOT.GetCountry.GetLongName] bắt đầu xây dựng lại. Trật tự đã được khôi phục, và những rạn nứt từng đe dọa xé tan [ROOT.GetCountry.GetFlavorRank] đã được hàn gắn. Cho dù bằng cách tăng cường kiểm soát hay trân trọng sự thống nhất văn hóa, sự hỗn loạn từng bao trùm người dân chúng ta đã được chế ngự. \n\n Những lời thì thầm nổi loạn dần im bặt, các tỉnh từng bất ổn nay trở lại với vòng tay, và [ROOT.GetCountry.GetGovernment.GetCourtTitle] tái khẳng định quyền lực của mình. Mặc dù vẫn còn những vết sẹo, nhưng điều tồi tệ nhất đã qua. Chúng ta đã vượt qua cơn bão thành công và nổi lên, nếu không hoàn toàn lành lặn, thì ít nhất cũng không bị tan vỡ."
+  decline_of_empire.2.a: "Điều tồi tệ nhất đã qua rồi!"
+  pops_accepted_or_primary_culture_gain_10_satisfaction_home_region_tt: "Mỗi [pop|e] trong số [primary_culture|e] hoặc [accepted_culture|e] trong [target_region.GetName] [region|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+
+  decline_of_empire.3.title: "Ngọn lửa độc lập"
+  decline_of_empire.3.desc: "Sự hỗn loạn đã bao trùm [ROOT.GetCountry.GetLongName] cuối cùng đã dẫn đến hậu quả không thể tránh khỏi; [target_country.GetName] đã thoát khỏi ách thống trị. Suy yếu bởi xung đột nội bộ, quyền kiểm soát của chúng ta đối với khu vực đã bị nới lỏng, và các nhà cai trị địa phương đã nắm lấy cơ hội để lật đổ sự cai trị của chúng ta. Cờ của họ tung bay phấp phới, các nhà lãnh đạo của họ nói về chủ quyền, và quân đội của họ sẵn sàng bảo vệ nền tự do mới giành được. \n\n Giờ đây, chúng ta phải đối mặt với một sự lựa chọn; tập hợp sức mạnh còn lại để đè bẹp cuộc nổi loạn này và giành lại những gì thuộc về chúng ta, hoặc chấp nhận mất mát và tập trung vào nội bộ, đảm bảo rằng phần còn lại của [ROOT.GetCountry.GetFlavorRank] không làm theo."
+  decline_of_empire.3.a: "Hãy nghiền nát chúng!"
+  decline_of_empire.3.b: "Hãy cho họ tự do, ít nhất là lúc này."
+  target_country_allowed_to_slip_from_grasp_tt: "[target_country.GetNameWithNoTooltip] sẽ tuyên bố nền độc lập không đổ máu.\n Chúng ta sẽ #R mất #! [cores|e] của mình trong [locations|e] của họ"
+
+  decline_of_empire.4.desc: "Giữa sự hỗn loạn đang bao trùm vùng đất của chúng ta, [target_country.GetName] đã nắm bắt thời cơ và tuyên bố độc lập. Chính quyền suy yếu của chúng ta đã tỏ ra không đủ sức để giữ vững các tỉnh thành bất trị của họ, và giờ đây cuộc nổi dậy đang thách thức. Lực lượng của họ tập hợp dưới ngọn cờ riêng, và các nhà lãnh đạo của họ mạnh dạn tuyên bố quyền tự trị, từ bỏ sự cai trị của chúng ta mãi mãi.\n\nVấn đề trao cho họ độc lập là một chủ đề khó khăn do tình thế khó khăn hiện tại của chúng ta. Nhượng bộ trước yêu cầu của họ có thể khiến yêu sách của chúng ta đối với vùng đất của họ biến mất, nhưng điều đó cũng sẽ đảm bảo rằng sự chú ý của chúng ta có thể tập trung vào những vấn đề cấp bách hơn ở nơi khác."
+  decline_of_empire.4.a: "Họ đã quên mất mình phục vụ ai, hãy cầm vũ khí lên!"
+  decline_of_empire.4.b: "Chúng tôi không quan tâm đến những tranh cãi nhỏ nhặt ở xa [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]."
+
+  decline_of_empire.5.title: "Một người sắp chết [target_country.GetFlavorRank]"
+  decline_of_empire.5.desc: "Những người hàng xóm của chúng ta ở [target_country.GetName] đang bị tê liệt bởi khủng hoảng và suy thoái, [target_country.GetFlavorRank] của họ đang sụp đổ dưới sự nổi loạn và hỗn loạn. Quân đội của họ bị dàn trải mỏng manh, các tỉnh thành tuột khỏi tầm kiểm soát, và các nhà lãnh đạo của họ đang phải vật lộn để giữ [target_country.GetGovernment.GetCourtTitle] lại với nhau. Với lực lượng bị chia rẽ và sự chú ý của họ hướng về nơi khác, chúng ta có một cơ hội hiếm có. Một chiến dịch nhanh chóng có thể đảm bảo các vùng lãnh thổ quan trọng trước khi họ phục hồi — nhưng nếu chúng ta hành động quá muộn, chúng ta có thể phải đối mặt với một cuộc chiến tốn kém."
+  decline_of_empire.5.a: "Hãy nắm bắt cơ hội khi còn nóng hổi!"
+  decline_of_empire.5.b: "Hiện tại, chúng ta sẽ chờ đợi thời cơ."
+
+  decline_of_empire.6.title: "Những Yêu Cầu của Nhân Dân"
+  decline_of_empire.6.desc: "Sau những biến động, người dân [target_culture.GetName] đã bắt đầu lên tiếng đòi quyền tự trị lớn hơn. Tình trạng bất ổn lan rộng khắp [ROOT.GetCountry.GetFlavorRank] đã thúc đẩy mong muốn kiểm soát nhiều hơn các vấn đề của chính họ, và giờ đây họ kêu gọi cải cách để mang lại cho họ sự độc lập lớn hơn khỏi sự cai trị tập trung của chúng ta. \n\nTừ chối yêu cầu của họ có thể rất nguy hiểm! Sự bất mãn đang gia tăng, và mầm mống nổi loạn đang được gieo rắc. Nếu chúng ta phớt lờ lời kêu gọi của họ, chúng ta có nguy cơ làm mất lòng một bộ phận dân chúng và gây ra thêm nhiều bất ổn trên khắp [ROOT.GetCountry.GetFlavorRank]. Mặt khác, việc nhượng bộ có thể làm giảm căng thẳng và duy trì ổn định, nhưng điều đó có thể phải trả giá bằng việc làm suy yếu quyền kiểm soát của chúng ta."
+  decline_of_empire.6.a: "Hãy cho họ một mức độ tự chủ nhất định."
+  decline_of_empire.6.b: "Họ quên mất vị trí của mình!"
+  explain_decline_of_empires_events.6_tt: "Việc giảm [control|e] của chúng ta trên những [locations|e] này sẽ làm tổn hại đến khả năng kiểm soát tổng thể của chúng ta trong ngắn hạn. Tuy nhiên, việc tăng [pop_satisfaction|e] của [target_culture.GetNameWithNoTooltip] [pops|e] có thể dẫn đến lợi ích [control|e] dài hạn."
+  
+  show_num_pops_affected_a_tt: "Khoảng [ROOT.GetVariable('pop_size_variable').GetValue|V0]#Y K#! [pops|e] trong số [target_culture.GetNameWithNoTooltip] [culture|e] sẽ đạt được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+  showcase_affected_locations_num_tt: "Khoảng #Y [ROOT.GetVariable('num_locations_affected_variable').GetValue]#! [locations|e] với [target_culture.GetNameWithNoTooltip] [pops|e] sẽ thua [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
+  show_num_pops_affected_b_tt: "Khoảng [ROOT.GetVariable('pop_size_variable').GetValue|V0]#Y K#! [pops|e] trong số [target_culture.GetNameWithNoTooltip] [culture|e] sẽ thua [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+
+  decline_of_empire.7.title: "Kiểm tra khu vực tại [target_area.GetNameWithNoTooltip]"
+  decline_of_empire.7.desc: "Một chương trình kiểm tra quy mô lớn đã được triển khai để khôi phục quyền lực trên khắp [target_area.GetName]. Bằng cách tăng cường giám sát và thực thi các đạo luật hiện hành, chúng tôi đã thành công trong việc củng cố quyền kiểm soát và đưa người dân đến gần hơn với quyền lực của [ROOT.GetCountry.GetCapital.GetName]."
+  decline_of_empire.7.a: "Hãy cử các thanh tra viên đi."
+  area_size_and_legislative_efficiency_tt: "Hiệu ứng tỷ lệ thuận với [target_area.GetName] [population|e] và [legislative_efficiency|e] của chúng tôi."
+  amount_of_provinces_receive_bonus_depends_legislative_efficiency_tt: "Số lượng [provinces|e] nhận được [ShowModifier('recent_inspection_modifier')] [modifier|e] thay đổi dựa trên [ShowModifierTypeName('legislative_efficiency')] của chúng tôi"
+  removal_of_head_of_cabinet_takes_stab_tt: "Do [target_character.GetShortName] đóng vai trò là [head_of_the_cabinet|e] của chúng ta, điều này [action|e] sẽ khiến chúng ta tốn thêm chi phí [ShowNamedValue('stability_mild_penalty')|+=2] [stability|e] đồng thời gây ra tổn thất lớn hơn là [complacency|e]"
+
+  decline_of_empire.8.title: "Cuộc thanh trừng của [target_character.GetNameWithNoTooltip]"
+  decline_of_empire.8.desc: "[target_character.GetName] đã nắm giữ vị trí [target_character.GetHerHis] quá lâu, cho phép tham nhũng và trì trệ bén rễ. Nhân danh sự đổi mới và ổn định trong [ROOT.GetCountry.GetFlavorRank], đã đến lúc phải loại bỏ những kẻ chống lại nhân dân và chính quyền của [target_character2.GetName]."
+  decline_of_empire.8.a: "Một bước cần thiết."
+
+  target_character_banned_tt: "Phương pháp loại bỏ này không gây chảy máu nhưng vẫn hiệu quả."
+  target_character_violently_purged_tt: "Cuộc thanh trừng trở nên bạo lực."
+  purging_entrenched_cabinet_member_tt: "Vì [target_character.GetName] là một [ShowModifier('entrenched_cabinet_member')], nên lượng [complacency|e] bị mất đi sẽ lớn hơn đáng kể."
+
+  decline_of_empire.9.title: "Sức mạnh ngày càng tăng của [target_character.GetNameWithNoTooltip]"
+  decline_of_empire.9.desc: "Qua một nhiệm kỳ dài và bề ngoài thành công trong chính phủ, [target_character.GetName] đã củng cố ảnh hưởng vượt xa giới hạn của chức vụ [target_character.GetHerHis]. Một mạng lưới những người ủng hộ trung thành và các quan chức tuân phục hiện chủ yếu chịu sự chỉ đạo của [target_character.GetHerHim], làm méo mó quyền lực trung ương. Trong một thời đại vốn đã bất ổn, sự tập trung quyền lực cá nhân này đe dọa làm trầm trọng thêm tình trạng hỗn loạn, gây tổn hại đến [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+  decline_of_empire.9.a: "Điều này không thể bị phớt lờ."
+  character_can_only_be_removed_via_purge_action_tt: "Ảnh hưởng ngày càng tăng của [target_character.GetShortName] chỉ có thể được loại bỏ thông qua [ShowGenericActionName('cd_purge_cabinet_member')] [action|e] trong bảng [disaster|e]"
+
+ 

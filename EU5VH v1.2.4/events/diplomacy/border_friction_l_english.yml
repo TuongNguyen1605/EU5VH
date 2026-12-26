@@ -1,0 +1,12 @@
+﻿l_english: 
+ border_friction.1.title: "Ma sát biên giới"
+ border_friction.1.desc: "Không phải ai cũng vui mừng vì chúng ta đã liên minh với [border_claim_country.GetLongName]. Một phe phái có ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta đang thúc đẩy việc chấm dứt liên minh, tập trung vào tỉnh [border_claim_province.GetName], nơi do [border_claim_country.GetNameWithNoTooltip] nắm giữ nhưng nhiều người coi là thuộc về chúng ta một cách hợp pháp. Họ đã khuấy động được sự phẫn nộ rộng khắp về tình hình này!"
+ border_friction.1.a: "Có lẽ cần phải thay đổi chính sách..."
+ border_friction_from_event: "Bực bội vì những lời khiếu nại"
+ border_friction.1.b: "Hãy nhìn mọi việc theo hướng tích cực!"
+ border_friction.1.c: "Hãy bác bỏ yêu sách của chúng tôi."
+ border_friction.2.title: "$border_friction.1.title$"
+ border_friction.2.desc: "[border_claim_province.GetName], lãnh thổ hợp pháp của chúng ta, đang bị các quốc gia khác chiếm giữ và chính phủ của chúng ta dường như không nỗ lực để giành lại nó! Chúng có ích gì chứ?' tờ rơi tuyên bố, kêu gọi chiến tranh với [border_claim_country.GetLongName].\n\nBị kích động bởi những lời lẽ công kích này, sự bất mãn lan rộng khắp cả nước về việc chúng ta không giành lại được các tỉnh mà chúng ta đã tuyên bố chủ quyền."
+ border_friction.2.a: "$border_friction.1.a$"
+ border_friction.2.b: "$border_friction.1.b$"
+ border_friction.2.c: "Hủy bỏ yêu cầu bồi thường."

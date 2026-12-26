@@ -1,0 +1,191 @@
+﻿l_english: 
+ subject_interaction_events.1.title: "Kẻ giả mạo trỗi dậy"
+ subject_interaction_events.1.desc: "Vị vua tiền nhiệm của [ROOT.GetCountry.GetName] có [target_previous_ruler.GetHerHis] người ủng hộ, và nhiều người trong số họ tin rằng họ có quyền претен на ngai vàng của [ROOT.GetCountry.GetName] hơn [target_ruler.GetName]. Họ đã tập hợp được một lực lượng khá lớn và đang tiến về [ROOT.GetCountry.GetCapital.GetName], với ý định đưa người cai trị 'thực sự' lên ngai vàng."
+ subject_interaction_events.1.a: "Hãy yêu cầu sự giúp đỡ từ The [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetLongNameWithNoTooltip]."
+ subject_interaction_events.ask_overlord_for_help: "Chúng ta sẽ cử một sứ giả đến gặp lãnh chúa để cầu xin sự giúp đỡ!"
+ subject_interaction_events.1.b: "Chúng ta tự giải quyết thôi."
+
+ subject_interaction_events.2.title: "[subject_in_need.GetName] yêu cầu giúp đỡ"
+ subject_interaction_events.2.desc: "Một đội quân nổi dậy do một kẻ tiếm quyền dẫn đầu đang tiến về thủ đô [subject_in_need.GetCapital.GetName] của [subject_in_need.GetName]! Các thành viên gia đình của vị vua bị phế truất của [subject_in_need.GetName] đã tập hợp được một lực lượng khá lớn và hiện đang cố gắng lật đổ [subject_in_need.GetGovernment.GetFullRulerName]."
+ subject_interaction_events.2.a: "Hãy gửi cho họ vàng và binh lính."
+ opinion_sent_help: "Đã gửi trợ giúp"
+ subject_interaction_events.2.b: "Họ sẽ phải tự mình giải quyết vấn đề đó."
+ opinion_refused_send_help: "Họ từ chối gửi viện trợ trong lúc chúng tôi cần giúp đỡ."
+
+ subject_interaction_events.3.title: "Đã có người đến giúp chưa?"
+ subject_interaction_events.3.desc: "Bọn phiến quân giả danh đang tiến sát chúng ta, và sứ giả được cử đến [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetName] sẽ sớm trở về. Nếu may mắn, có lẽ sứ giả sẽ mang theo binh lính và vàng từ [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetName] để giúp chúng ta đẩy lùi bọn phiến quân khốn kiếp đó!"
+ subject_interaction_events.3.a: "[ROOT.GetCountry.GetDiplomacy.GetOverlord.GetGovernment.GetFullRulerName] đã gửi vàng và binh lính cho chúng tôi!"
+ subject_interaction_events.3.b: "[ROOT.GetCountry.GetDiplomacy.GetOverlord.GetGovernment.GetFullRulerName] đã từ chối gửi viện trợ cho chúng tôi!"
+
+ subject_interaction_events.4.title: "Người thân không đủ năng lực"
+ subject_interaction_events.4.desc: "[subject_target.GetGovernment.GetFullRulerName] thân yêu của chúng ta, người cai trị thần dân [subject_target.GetName] của chúng ta, đã chứng tỏ là một tên hề bất tài, một kẻ không thể và không nên cai trị bất kỳ quốc gia nào."
+  subject_interaction_events.4.a: "Thay thế chúng bằng [better_ruler.GetNameWithNoTooltip]"
+ subject_interaction_events.4.b: "Việc này chỉ mang lại sự hỗn loạn cho đất nước. Hãy để yên như vậy."
+
+ subject_interaction_events.5.title: "Người thân có năng lực"
+ subject_interaction_events.5.desc: "Các cuộc cải cách đã được thực hiện, các bộ trưởng và cố vấn vô dụng đã bị sa thải, quân đội và hải quân chưa bao giờ tốt hơn thế... Có vẻ như [subject_target.GetGovernment.GetFullRulerName] của chúng ta đang phục vụ tốt cho thần dân [subject_target.GetName] của chúng ta, cai trị bằng bàn tay sắt và đưa ra những quyết định sáng suốt."
+ subject_interaction_events.5.a: "Nếu trước đây chúng ta từng có chút nghi ngờ, thì giờ đây chúng đã hoàn toàn tan biến."
+
+ subject_interaction_events.7.title: "Hỗ trợ quân sự bị lạm dụng."
+ subject_interaction_events.7.desc: "Sự hỗ trợ mà chúng tôi gửi đến quốc gia mục tiêu đã được sử dụng theo những cách mà chúng tôi không thể nào lường trước được! Những người lính bị buộc phải xây dựng đường sá và nhà cửa, dọn dẹp rác thải ở quảng trường thị trấn và chưa một lần được tham gia chiến đấu. Mặc dù đường sá rộng hơn và tốt hơn trước, các tòa nhà kiên cố hơn và quảng trường thị trấn sạch sẽ hơn, nhưng chắc chắn đây không phải là cách mà những người lính này được sử dụng?"
+ subject_interaction_events.7.a: "Hãy hướng dẫn họ cách sử dụng chúng đúng cách!"
+ opinion_reprimanded: "Bị khiển trách vì sử dụng hỗ trợ sai cách."
+ subject_interaction_events.7.b: "Họ thật tháo vát, thật đáng khen!"
+ opinion_resourceful: "Đã sử dụng sự hỗ trợ một cách hiệu quả."
+
+ subject_interaction_events.8.title: "Tháo vát hay bị khiển trách"
+ subject_interaction_events.8.desc: "[our_overlord.GetGovernment.GetFullRulerName] của [our_overlord.GetName] đã gửi cho chúng tôi nguồn lực để cải thiện quân đội, nhưng trong thời bình này, chúng tôi không cần đến binh lính. Thay vì chỉ ngồi không làm gì ngoài huấn luyện, ăn uống và ngủ nghỉ, chúng tôi đã sử dụng họ. Họ đã xây dựng đường sá và các công trình, dọn dẹp rác thải ở quảng trường thị trấn và thực hiện các công việc có ý nghĩa khác mà nếu không sẽ tốn nhiều thời gian và tiền bạc hơn [ROOT.GetCountry.GetName] đã không làm."
+ subject_interaction_events.8.a: "[our_overlord.GetGovernment.GetFullRulerName] nghĩ rằng chúng ta đã lãng phí nhân lực."
+ subject_interaction_events.8.b: "[our_overlord.GetGovernment.GetFullRulerName] đã khen ngợi chúng tôi vì sự tháo vát."
+
+ subject_interaction_events.9.title: "Mối đe dọa quân sự"
+ subject_interaction_events.9.desc: "Từ khi lãnh chúa bắt đầu trợ cấp cho quân đội, chúng ta không thiếu nhân lực, nhưng đã có rất nhiều rắc rối giữa các binh lính kể từ khi những binh lính mới đến. Văn hóa, ngôn ngữ, truyền thống và đôi khi cả tôn giáo của họ khác với binh lính của chúng ta, và điều này gây ra rất nhiều khó khăn cho chúng ta. Họ kém kỷ luật hơn, hoặc đơn giản là từ chối nhận lệnh từ các tướng lĩnh của chúng ta."
+ subject_interaction_events.9.a: "Hãy đưa họ trở về nơi họ đến."
+ opinion_purged_manpower: "Thanh trừng những binh lính hữu dụng nhưng thiếu kỷ luật."
+ subject_interaction_events.9.b: "Hãy cố gắng dạy cho chúng cư xử đúng mực."
+
+ subject_interaction_events.10.title: "Những người lính gây rối trong [subject_target.GetName]"
+ subject_interaction_events.10.desc: "Luôn có rắc rối khi những người đến từ các nền văn hóa khác nhau, với ngôn ngữ, truyền thống và đôi khi cả tôn giáo khác nhau cùng nhau làm việc và phải hợp tác với nhau, ngay cả khi có rất nhiều điểm khác biệt. Lực lượng lao động mà chúng tôi gửi đến [subject_target.GetName] đã gây ra nhiều rắc rối hơn mức [subject_target.GetGovernment.GetFullRulerName] sẵn sàng giải quyết, vì vậy một số người đã được gửi trả lại cho chúng tôi."
+ subject_interaction_events.10.a: "Người của chúng ta có thể nhận lệnh, nhưng họ đã không cố gắng hết sức!"
+
+ subject_interaction_events.14.title: "Cấm vận và buôn lậu"
+ subject_interaction_events.14.desc: "Các lệnh cấm vận gần đây đối với các đối thủ của cấp trên có thể là dấu chấm hết cho chúng ta về mặt tài chính. May mắn thay, có những cá nhân đáng kính ở [ROOT.GetCountry.GetName] sẵn lòng giúp đỡ chúng ta giải quyết vấn đề thương mại. Mặc dù gọi hoạt động nhỏ này là 'buôn lậu' có vẻ ngớ ngẩn, nhưng thực chất nó chính là buôn lậu và vì chúng ta có thể đang vi phạm một số lệnh cấm vận mà cấp trên yêu cầu, nên họ có lẽ sẽ không hài lòng với hành vi sai trái của chúng ta."
+ subject_interaction_events.14.a: "Cơ hội như thế này hiếm khi xuất hiện, chúng ta phải nắm lấy!"
+ subject_interaction_events.14.ct: "Có một chút khả năng là lãnh chúa của chúng ta sẽ để ý đến điều này."
+ subject_interaction_events.14.b: "Không đáng để mạo hiểm chọc giận lãnh chúa của chúng ta vì chuyện này."
+
+ subject_interaction_events.15.title: "Những kẻ buôn lậu của chư hầu chúng ta"
+ subject_interaction_events.15.desc: "Các lệnh cấm vận của chúng ta đối với các đối thủ không hiệu quả như chúng ta mong đợi, và một lý do có thể là một trong những chư hầu của chúng ta vẫn đang giao dịch với họ! Họ đang buôn lậu hàng hóa qua lại và do đó can thiệp vào mục tiêu của chúng ta và khiến chúng ta trông yếu thế. Việc buôn lậu rất nhỏ, nhưng có thể gây thiệt hại rất lớn cho chúng ta. Mặt khác, các lợi ích kinh doanh mạnh mẽ sẽ sẵn lòng trả tiền để bỏ qua việc buôn lậu."
+ subject_interaction_events.15.a: "Hãy buộc chúng ngừng buôn lậu ngay lập tức!"
+ opinion_smuggling_hindered: "Bị ngăn chặn buôn lậu"
+ subject_interaction_events.15.b: "Họ có thể tiếp tục nỗ lực nhỏ này."
+ opinion_small_smuggling_ok: "Buôn lậu quy mô nhỏ được phép."
+
+ subject_interaction_events.16.title: "Bị bắt quả tang rồi!"
+ subject_interaction_events.16.desc: "Hoạt động buôn lậu của chúng ta đã bị [From.Country.GetName] phát hiện, bọn buôn lậu bị bắt quả tang khi đang dỡ hàng để đưa cho một trong những đối thủ của [From.Country.GetName]. Bọn hèn nhát đã thú nhận tất cả, thậm chí cả thời gian hoạt động này diễn ra."
+ subject_interaction_events.16.a: "Họ đang ép chúng ta phải ngừng hoạt động buôn lậu này!"
+ subject_interaction_events.16.b: "Chừng nào chúng ta còn giữ quy mô nhỏ, chúng ta có thể tiếp tục."
+
+ subject_interaction_events.17.title: "Chiến tranh không bao giờ thay đổi"
+ subject_interaction_events.17.desc: "Để đổi lấy sự bình yên và ổn định, các chư hầu của chúng ta buộc phải đóng góp nhiều thu nhập hơn cho chúng ta, lãnh chúa của họ. Họ không bị gọi vào bất kỳ cuộc chiến nào của chúng ta, điều mà chúng ta tin là một sự đánh đổi tuyệt vời - đổi lấy một ít vàng, họ được miễn tham gia hầu hết các cuộc chiến. Một trong những chư hầu của chúng ta tự hỏi liệu sẽ tốt hơn nếu họ bị gọi vào chiến tranh thay vì phải trả những khoản tiền - theo cách hiểu của họ - là "những khoản tiền vô lý"."
+ subject_interaction_events.17.a: "Đồ ngu ngốc vô ơn!"
+
+ subject_interaction_events.18.title: "Lợi ích của Scutage"
+ subject_interaction_events.18.desc: "Khi vùng đất bị tàn phá bởi chiến tranh của chúng ta đang dần được tái thiết, chúng ta nhận thấy một ánh nhìn trong mắt vị đại sứ của chư hầu, một ánh nhìn thấu hiểu và sợ hãi xen lẫn chút nhẹ nhõm vì vùng đất họ đang nhìn không phải là của họ. "Giờ đây," họ nói, "số vàng chúng ta phải trả để tránh bị gọi vào chiến tranh dường như là một khoản nhỏ, thứ mà chúng ta có thể dễ dàng từ bỏ để đổi lấy hòa bình.""
+ subject_interaction_events.18.a: "Chúng tôi đã nói với họ rằng cách này sẽ hiệu quả!"
+ opinion_scutage_benefits: "Lợi ích Scutage"
+
+ subject_interaction_events.20.title: "Những người trung thành phung phí"
+ subject_interaction_events.20.desc: "Chúng ta trả tiền cho những người trung thành để giữ cho khát vọng tự do ở nước đối tác nhỏ của chúng ta ở mức thấp và dễ kiểm soát, nhưng những báo cáo gần đây cho thấy họ ngày càng tuyệt vọng hơn trong những lời cầu xin tiền bạc. Số tiền mà họ chắc hẳn đang phung phí, chứ không phải sử dụng nó để đảm bảo mối quan hệ giữa nước ta và nước họ vẫn được duy trì!"
+ subject_interaction_events.20.a: "Hãy thuyết phục họ lập kế hoạch chi tiêu hàng tháng tốt hơn."
+ subject_interaction_events.20.b: "Hãy gửi cho họ một khoản tiền nhỏ để đảm bảo lòng trung thành của họ."
+
+ subject_interaction_events.21.title: "Sự xấu hổ của phe trung thành"
+ subject_interaction_events.21.desc: "Mặc dù tất cả chúng ta đều trân trọng những người yêu nước, những người trung thành, những người yêu Tổ quốc và sẽ bảo vệ nó bằng mọi giá, nhưng khi họ làm chúng ta xấu hổ trước toàn thể triều đình, sự đáng mến của họ giảm đi đáng kể. Đây không phải là điều chúng ta trả tiền, khoản tiền lớn mà mỗi tháng đều biến mất vào túi tham lam của họ! Mối quan hệ mà chúng ta cố gắng bảo vệ đáng giá hơn những cái đầu đầy chấy rận của họ."
+ subject_interaction_events.21.a: "Hãy chặt đầu chúng và treo lên tường của [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]!"
+ opinion_embarrasing_loyalists: "Sai lầm của người trung thành"
+ subject_interaction_events.21.b: "Chắc chắn chúng ta có thể làm điều gì đó để quên đi và tha thứ cho sự việc đáng tiếc này chứ?"
+
+ subject_interaction_events.22.title: "Những người trung thành thành công"
+ subject_interaction_events.22.desc: "Số tiền gửi cho những người trung thành ở một trong những quốc gia thuộc quyền cai trị của chúng ta đã được sử dụng hiệu quả, vượt xa mọi tưởng tượng và dự đoán của chúng ta. Khát vọng tự do của người dân họ đã giảm xuống mức thấp hơn nhiều so với những gì chúng ta nghĩ là có thể."
+ subject_interaction_events.22.a: "Thật là một bất ngờ thú vị!"
+
+ subject_interaction_events.24.title: "Hành vi tàn nhẫn của những sĩ quan vô văn minh"
+ subject_interaction_events.24.desc: ""Nhiều dòng suối nhỏ hợp thành lũ lớn" - một câu tục ngữ không may đã trở thành sự thật ở vùng bảo hộ của chúng ta. Những sự việc nhỏ nhặt, hầu như không đáng chú ý đối với chúng ta nhưng lại là sự sỉ nhục lớn đối với những người chứng kiến ​​hoặc phải chịu đựng chúng, cùng với những lời phàn nàn cũ và những ký ức cay đắng từ khi đất nước trở thành vùng bảo hộ của chúng ta, đã trở thành giọt nước tràn ly. Hành vi đáng trách, không, phải nói là tàn nhẫn của các sĩ quan mà chúng ta cử đến, đã dẫn đến sự rạn nứt và mối quan hệ xấu giữa chúng ta và vùng bảo hộ."
+ subject_interaction_events.24.a: "Chúng ta cần dạy cho các sĩ quan của mình cách trở thành những người lịch thiệp!"
+ opinion_cruel_officers: "Những viên cảnh sát tàn ác"
+
+ subject_interaction_events.25.title: "Một quý ông và một sĩ quan"
+ subject_interaction_events.25.desc: "Những quy tắc ứng xử mà chúng tôi cố gắng khắc sâu vào tâm trí mỗi sĩ quan trước khi họ rời đất nước để làm huấn luyện viên quân đội tại một trong những vùng lãnh thổ bảo hộ của chúng tôi có lẽ đã không hề phí thời gian. Chúng tôi đã nhận được những lời khen ngợi và bày tỏ sự ngưỡng mộ về hành vi và kỷ luật nghiêm khắc mà các sĩ quan này thể hiện, và cả đất nước chúng ta nên tự hào rằng chúng ta đã biến các sĩ quan của mình thành những người đàn ông lịch lãm."
+ subject_interaction_events.25.a: "Chúng tôi vô cùng tự hào."
+ opinion_excellent_officers: "Sĩ quan xuất sắc"
+
+ subject_interaction_events.26.title: "Càng bán được nhiều, chúng ta càng gieo trồng được nhiều, sản lượng càng cao."
+ subject_interaction_events.26.desc: "Chúng ta kiểm soát hoạt động thương mại của vùng lãnh thổ bảo hộ, và càng xuất khẩu được nhiều hàng hóa họ trồng trọt và sản xuất, thì sản lượng càng cao! Bằng cách nào đó, chúng ta đã nâng cao cả chất lượng và số lượng sản phẩm của họ, đồng thời tăng cường sức mạnh thương mại của mình."
+ subject_interaction_events.26.a: "Số lượng và chất lượng, đó mới là điều quan trọng."
+ opinion_export_good: "Tăng sản lượng thông qua xuất khẩu"
+
+ subject_interaction_events.27.title: "Tác động xuất khẩu gia tăng"
+ subject_interaction_events.27.desc: "Các thương nhân và người buôn bán ở các vùng bảo hộ của chúng ta đã chịu một cú sốc lớn đối với hoạt động thương mại khi chúng ta quyết định nắm quyền kiểm soát sức mạnh thương mại của đất nước họ. Những lời phàn nàn của họ về những "khó khăn" mà chính sách thương mại này mang lại đã đến tai người cai trị vùng bảo hộ, người này đồng tình với họ và đã nói rõ rằng mối quan hệ của chúng ta với họ đang bị ảnh hưởng vì điều này."
+ subject_interaction_events.27.a: "Chỉ cần họ biết than phiền, chúng ta không quan tâm."
+ opinion_export_bad: "Nền kinh tế chịu thiệt hại do chuyển hướng thương mại"
+
+ subject_interaction_events.29.title: "Tính hợp pháp bị đặt dấu hỏi"
+ subject_interaction_events.29.desc: "Mặc dù quyền lực của chúng ta trên ngai vàng của [ROOT.GetCountry.GetName] có thể đang lung lay và tính hợp pháp của chúng ta bị đặt dấu hỏi, nhưng niềm tự hào và uy tín của chúng ta đã bị tổn hại khi một trong những thần dân của chúng ta lên tiếng chống lại chúng ta trước công chúng. Họ tuyên bố rằng chúng ta không có quyền cố gắng cai trị họ vì chúng ta hầu như không thể quản lý nổi đất nước của chính mình."
+ subject_interaction_events.29.a: "Hãy khiển trách họ vì đã công khai chống đối chúng ta."
+ opinion_low_legitimacy: "Tính hợp pháp thấp"
+ subject_interaction_events.29.b: "Có thể họ đúng, và điều đó không nên ảnh hưởng đến quan điểm của họ về chúng ta."
+
+ subject_interaction_events.30.title: "Cái hố mang tên phá sản"
+ subject_interaction_events.30.desc: "Một nhà cai trị chỉ muốn những gì tốt nhất mà đất nước có thể cung cấp, một ngân khố bị điều hành bởi những kẻ tham lam và bất tài, những khoản đầu tư thất bại và quá nhiều khoản vay... Đó là cách bạn tự đào hố phá sản, và có thể tất cả những điều đó hoặc chỉ một trong số đó đã khiến một người dân của chúng ta vấp ngã xuống vực sâu. Chúng ta có thể giúp họ thoát khỏi hố sâu đó một phần bằng cách quyên góp tiền, hoặc bỏ mặc họ và để họ tự xoay xở."
+ subject_interaction_events.30.a: "Hãy can thiệp, gửi cho họ tiền và một cái thang!"
+ opinion_money_sent: "Gửi tiền cho chúng tôi trong lúc chúng tôi cần."
+ subject_interaction_events.30.b: "Họ chỉ có thể tự trách mình!"
+ opinion_no_money: "Không gửi tiền trong lúc chúng tôi cần giúp đỡ."
+
+ subject_interaction_events.32.title: "Đối tượng quay lưng lại với chúng ta"
+ subject_interaction_events.32.desc: "Họ nói rằng, chủ nghĩa hiếu chiến của chúng ta đã gây ra sự phẫn nộ trong dân chúng. Theo lời đồn, họ nghĩ rằng chúng ta ít quan tâm đến việc cai trị công bằng mà chỉ muốn chinh phục như những kẻ man rợ. Dù những lời đồn đó sai sự thật và thô lỗ đến đâu, cũng không nên bỏ qua chuyện này."
+ subject_interaction_events.32.a: "Hãy lấy chúng làm gương."
+ opinion_tyrant_overlord: "Chúa tể bạo chúa"
+ subject_interaction_events.32.b: "Chúng tôi tin chắc mình có thể giải quyết ổn thỏa mọi việc."
+
+ subject_interaction_events.33.title: "Liege lấy chúng ta làm gương"
+ subject_interaction_events.33.desc: "Do sự bất mãn, lãnh chúa của chúng ta đã quyết định trừng phạt cả dân tộc để làm gương. Đó là một sự ô nhục."
+ subject_interaction_events.33.a: "Mắt đền mắt..."
+
+ subject_interaction_events.34.title: "Thần dân trung thành"
+ subject_interaction_events.34.desc: "Ai cũng biết rằng thần dân của chúng ta là một trong những người dân hài lòng và trung thành nhất trên thế giới. Thật may mắn là việc chia rẽ chúng ta với họ gần như là điều không thể, và do đó điều này phản ánh tốt hình ảnh của quốc gia chúng ta."
+ subject_interaction_events.34.a: "Thời khắc này sẽ được ghi nhớ."
+ subject_interaction_events.34.b: "Điều này cần được khai thác."
+
+ subject_interaction_events.35.title: "Thần dân bất trung"
+ subject_interaction_events.35.desc: "Ai cũng biết rằng mối thù hận giữa chúng ta và thần dân là vô cùng nghiêm trọng. Trong triều đình, các hành lang nhuốm đỏ máu và đen kịt những bí mật khi lòng thù hận ngày càng lan rộng. Tất nhiên, điều này cần phải được giải quyết."
+ subject_interaction_events.35.a: "Hãy để mọi chuyện diễn ra tự nhiên."
+ subject_interaction_events.35.b: "Hãy đối mặt với nó."
+
+ subject_interaction_events.36.title: "Lính quèn"
+ subject_interaction_events.36.desc: "Dường như đất nước chúng ta đang trở nên khá trống trải và thiếu một nguồn lực rất quan trọng: Lính bộ binh. Đừng lo lắng! Mặc dù chúng ta có thể thiếu nguồn lực này, nhưng thần dân của chúng ta lại có rất nhiều "thịt tươi" cho chiến trường. Nếu chúng ta ép buộc họ phục tùng, họ sẽ không hài lòng, nhưng đó là quy luật của cuộc sống."
+ subject_interaction_events.36.a: "Súng cần người để bắn."
+ subject_interaction_events.36.b: "Chúng ta không thể mạo hiểm gây thù địch với thần dân của mình."
+
+ subject_interaction_events.37.title: "Lính quèn"
+ subject_interaction_events.37.desc: "Dường như lãnh chúa của chúng ta đã quyết định ép buộc thần dân phải phục tùng để bù đắp cho sự lãnh đạo ngu ngốc. Ruộng đồng của chúng ta ngày càng trống trải và có lẽ sẽ mãi như vậy."
+ subject_interaction_events.37.a: "Đây là một sự xúc phạm!"
+
+ subject_interaction_events.38.title: "Thuế bổ sung"
+ subject_interaction_events.38.desc: "Nói rằng nền kinh tế của chúng ta đang hoạt động "kém" thì vẫn còn là nói giảm nói tránh, trên thực tế, một số người sẽ cho rằng đây là một thảm họa. Trong khi chúng ta đang chật vật để kiếm sống, người dân, trong số tất cả mọi người, lại đang sống rất sung túc. Có lẽ chúng ta chưa đánh thuế họ đủ mạnh."
+ subject_interaction_events.38.a: "Một khoản thuế bổ sung có thể hữu ích."
+ subject_interaction_events.38.b: "Chúng ta không cần đến chúng."
+
+ subject_interaction_events.39.title: "Thuế bổ sung"
+ subject_interaction_events.39.desc: "Lãnh chúa của chúng tôi yêu cầu chúng tôi phải trả một khoản tiền vàng lớn để giúp vực dậy nền kinh tế đang suy yếu của họ."
+ subject_interaction_events.39.a: "Đáng ghét thật!"
+
+ subject_interaction_events.43.title: "Đối tượng: Mệt mỏi vì chiến tranh"
+ subject_interaction_events.43.desc: "Dường như các cuộc chiến tranh của chúng ta đã khiến một trong những thuộc địa của chúng ta bị bất ổn khá nhiều. Tất nhiên, chúng ta có thể để họ tự giải quyết, nhưng sẽ là một hành động thể hiện thiện chí nếu chúng ta giúp đỡ họ."
+ subject_interaction_events.43.a: "Gửi viện trợ"
+ opinion_benevolent_overlord: "Chúa tể nhân từ"
+ subject_interaction_events.43.b: "$common_string_let_them_fend_for_themselves$"
+
+ subject_interaction_events.44.title: "Liege gửi viện trợ"
+ subject_interaction_events.44.desc: "Đức vua của chúng ta đã thấy cần thiết phải gửi viện trợ để chúng ta có thể xây dựng lại đất nước sau chiến tranh."
+ subject_interaction_events.44.a: "Gửi lời cảm ơn"
+
+ subject_interaction_events.45.title: "Tự do kinh tế"
+ subject_interaction_events.45.desc: "Giờ đây, khi không còn phải phụ thuộc vào ý muốn của bất kỳ quốc gia nào khác, chúng ta có thể tự hoạch định chính sách thương mại của riêng mình và không còn phải sống bằng cách lách luật thương mại và buôn lậu nữa."
+ subject_interaction_events.45.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ subject_interaction_events.46.title: "Địa vị bình đẳng"
+ subject_interaction_events.46.desc: "Đại diện từ [target.GetName] đã gửi cho chúng tôi một dự thảo đề xuất về sự hợp nhất của hai quốc gia chúng ta.\n\nHọ sẵn sàng hợp nhất ngay lập tức với [ROOT.GetCountry.GetLongName] với điều kiện chúng ta dành cho người dân [target.GetCulture.GetName] và truyền thống của họ sự bảo vệ tương tự như chúng ta dành cho chính mình."
+ subject_interaction_events.46.a: "Vậy thì cứ như thế đi."
+ subject_interaction_events.46.b: "Rồi họ cũng sẽ gia nhập cùng chúng ta, nhưng không phải với tư cách ngang hàng!"
+
+ subject_interaction_events.47.title: "Các nhà ngoại giao tham nhũng"
+ subject_interaction_events.47.desc: "Các phái viên của chúng tôi tại [target.GetCapital.GetName] đã phát hiện ra rằng một số nhà ngoại giao chủ chốt [target.GetAdjective] sẵn sàng thúc đẩy việc sáp nhập các quốc gia của chúng ta ngay lập tức—với một cái giá nhất định."
+ subject_interaction_events.47.a: "Chỉ là chuyện kinh doanh thôi."
+ subject_interaction_events.47.b: "Chúng ta phải làm điều này một cách trung thực, hoặc là không làm gì cả!"
+
+ subject_interaction_events.48.title: "[target.GetAdjectiveWithNoTooltip] Người khiếu nại"
+ subject_interaction_events.48.desc: "Sau nhiều nghiên cứu các bản thảo cổ, [target.GetAdjective] những người đưa tin ở [target.GetCapital.GetName] đã bắt đầu tuyên bố rằng [target.GetGovernment.GetRulerTitle], [new_king.GetName] của họ có một tuyên bố xa vời nhưng rõ ràng về [ROOT.GetCountry.GetAdjective] ngai vàng.\n\nHọ nói rằng nếu chúng ta đồng ý đưa [new_king.GetHimHer] lên ngôi, thì các quốc gia của chúng ta cuối cùng sẽ gần như thống nhất."
+ subject_interaction_events.48.a: "Vấn đề đã được giải quyết!"
+ subject_interaction_events.48.b: "Bằng chứng này rất thiếu chắc chắn..."

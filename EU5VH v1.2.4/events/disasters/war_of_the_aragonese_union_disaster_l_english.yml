@@ -1,0 +1,47 @@
+﻿l_english: 
+ war_of_the_aragonese_union_disaster.1.title: "Công đoàn bùng cháy trở lại"
+ war_of_the_aragonese_union_disaster.1.desc: "[ruler_brother.GetName] đã bị trục xuất khỏi [target_location.GetName] và bị cấm vào [ShowAreaName('catalonia_area')] và [ShowLocationName('zaragoza')] để ngăn chặn sự lây lan chất độc của hắn sang các quý tộc khác. Thay vào đó, hắn đã chế giễu mệnh lệnh của Nhà vua và triệu tập những kẻ đồng mưu đến gặp hắn bên ngoài thành phố [ShowLocationNameWithNoTooltip('zaragoza')] và cùng nhau họ đã khơi lại cuộc nổi loạn đã làm nhục [scope_alfons_iii.GetName], Liên minh Aragon #italic #!. \n\n Những lời dối trá của [ruler_brother.GetNameWithNoTooltip] đang hòa lẫn với những mối bất bình cũ mà giới quý tộc và các thành phố [GetCountry('ARA').GetAdjective] dành cho Hoàng gia để tạo thành một ngọn lửa đang nhanh chóng lan rộng khắp [ShowLocationNameWithNoTooltip('zaragoza')]."
+ war_of_the_aragonese_union_disaster.1.a: "Chúng tôi sẽ không lắng nghe bất cứ ai thuộc phe nổi loạn và phản bội."
+ war_of_the_aragonese_union_disaster.1.a.tt: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('zaragoza_province')] sẽ tham gia [union_of_aragon.GetName]"
+ war_of_the_aragonese_union_disaster.1.b: "Hãy lắng nghe yêu cầu của họ, có lẽ vấn đề có thể được giải quyết một cách hòa bình."
+
+ union_of_aragon_name: "Liên hiệp Aragon"
+ war_of_the_aragonese_union_disaster.2.title: "Những yêu cầu cũ"
+ war_of_the_aragonese_union_disaster.2.desc: "Các nhà lãnh đạo của Liên minh Aragon#italic đã đáp lại lời mời của Nhà vua và đến triều đình một cách hòa bình. Họ đã từ bỏ mọi yêu sách về việc kế vị vương quốc nhưng hoàn toàn không chịu nhượng bộ trong cuộc đấu tranh giành quyền lợi mở rộng. Chỉ bằng cách chấp nhận những yêu sách còn lại của họ, chúng ta mới chấm dứt được cuộc xung đột."
+ war_of_the_aragonese_union_disaster.2.a: "Sao chúng dám xúc phạm Hoàng gia như vậy?; hãy đuổi chúng ra ngoài!"
+ war_of_the_aragonese_union_disaster.2.b: "Không còn cách nào khác để kết thúc chuyện này, tôi chấp nhận yêu cầu của họ."
+
+ war_of_the_aragonese_union_disaster.3.title.a: "Người bị sỉ nhục [GetCountry('ARA').GetGovernment.GetRulerTitle]"
+ war_of_the_aragonese_union_disaster.3.desc.a: "Cuộc nổi dậy của các Liên minh đã kết thúc, [aragon_ruler.GetName] đã buộc phải thừa nhận rằng [aragon_ruler.GetHisHer] các chư hầu khi đoàn kết dưới cùng một ngọn cờ sẽ mạnh hơn chính [GetCountry('ARA').GetFlavorRank] bản thân \n\n. Đặc quyền mới sẽ bảo vệ quyền lợi của giới quý tộc và thị dân khỏi sự tùy hứng của [GetCountry('ARA').GetFlavorRank] và củng cố mối quan hệ bình đẳng của họ mãi mãi."
+ war_of_the_aragonese_union_disaster.3.title.b: "Cầm vũ khí lên!"
+ war_of_the_aragonese_union_disaster.3.desc.b: "Ngoại giao đã thất bại. Những kẻ phản bội của Liên minh Aragon#italic đã nổi dậy vũ trang và đang chiếm giữ các thành phố và pháo đài của chúng ta, phản bội lời thề và giết hại những thần dân trung thành của chúng ta. Lựa chọn duy nhất còn lại của chúng ta là đối đầu với chúng trên chiến trường và trừng phạt sự phản bội của chúng bằng gươm đao."
+ war_of_the_aragonese_union_disaster.3.title.c: "Người khôn ngoan [GetCountry('ARA').GetGovernment.GetRulerTitle]"
+ war_of_the_aragonese_union_disaster.3.desc.c: "Ngoại giao đã thắng thế. Bất chấp mọi khó khăn, vị lãnh chúa tài ba của chúng ta đã xoay xở xử lý được những kẻ nổi loạn của Liên minh Aragon#italic mà không nhượng bộ bất kỳ quyền lợi nào, đồng thời cân bằng các phe phái và những kẻ претендент để tránh bùng nổ Nội chiến."
+ war_of_the_aragonese_union_disaster.3.a: "Đây là những ngày đen tối đối với [GetCountry('ARA').GetFlavorRank]."
+ war_of_the_aragonese_union_disaster.3.b: "Muôn năm [GetCountry('ARA').GetGovernment.GetRulerTitle]."
+
+ war_of_the_aragonese_union_disaster.4.title: "Một cơ hội cho hòa bình"
+ war_of_the_aragonese_union_disaster.4.desc: "Một sứ giả do lực lượng nổi dậy của Liên minh Aragon#! phái đến đã đến cổng thành của chúng ta. Trước khi tình hình leo thang hơn nữa, họ sẵn sàng diện kiến [GetCountry('ARA').GetGovernment.GetRulerTitle] và thảo luận về những bất bình của họ, với điều kiện [GetCountry('ARA').GetGovernment.GetRuler.GetHeShe] sẵn lòng mời họ đến triều đình [GetCountry('ARA').GetGovernment.GetRuler.GetHisHer] và đảm bảo an toàn cho họ trong suốt cuộc đàm phán này."
+ war_of_the_aragonese_union_disaster.4.a: "Hãy để họ đến trong hòa bình và nói chuyện."
+ war_of_the_aragonese_union_disaster.4.b: "Hãy đuổi tên này đi. Chúng ta sẽ đối mặt với bọn phản bội trên chiến trường."
+ war_of_the_aragonese_union_disaster.4.b.tt: "Sự bất mãn ngày càng lan rộng"
+
+ war_of_the_aragonese_union_disaster.5.title: "Liên minh mở rộng"
+ war_of_the_aragonese_union_disaster.5.desc: "Liên minh Aragon #italic tiếp tục vươn vòi bạch tuộc của mình trên vùng đất [ShowAreaName('aragon')] và [ShowAreaName('valencia_area')] khi những lời buộc tội của những người theo chủ nghĩa liên minh đào sâu vào quá khứ của mọi thành phố và thị trấn, đưa ra ánh sáng những bất bình và ghen tị cũ chống lại [GetCountry('ARA').GetFlavorRank]."
+ war_of_the_aragonese_union_disaster.5.a: "Hãy cử người đưa tin. Chúng ta sẽ đàm phán với các lãnh đạo của họ."
+ war_of_the_aragonese_union_disaster.5.b: "Còn nhiều việc quan trọng hơn cần phải giải quyết."
+
+ war_of_the_aragonese_union_disaster.6.title: "Hang Sư Tử"
+ war_of_the_aragonese_union_disaster.6.desc: "Các nhà lãnh đạo của Liên minh Aragon#italic#! đã cử một sứ giả đến gặp chúng tôi, mạnh mẽ đề nghị [GetCountry('ARA').GetGovernment.GetRulerTitle] tổ chức một nghị viện bất thường tại thủ đô lâu đời của [ShowLocationName('zaragoza')]. Họ bày tỏ niềm tin rằng có thể đạt được sự đồng thuận và giải quyết được những bất bình chung, nhưng thành phố này trên thực tế nằm dưới sự kiểm soát của họ và chỉ có Chúa mới biết điều gì sẽ xảy ra nếu cuộc đàm phán không diễn ra tốt đẹp."
+ war_of_the_aragonese_union_disaster.6.a: "Họ sẽ không dám lên tiếng chống lại [GetCountry('ARA').GetGovernment.GetRulerTitle]"
+ war_of_the_aragonese_union_disaster.6.b: "Đó rõ ràng là một cái bẫy, tốt hơn hết là nên tránh thành phố đó."
+
+ war_of_the_aragonese_union_disaster.7.title: "Một Nghị viện của những lời đe dọa"
+ war_of_the_aragonese_union_disaster.7.desc: "Lực lượng của Liên minh Aragon#italic và [GetCountry('ARA').GetGovernment.GetRulerTitle] duy trì một nền hòa bình căng thẳng trên đường phố của thành phố cổ [ShowLocationName('zaragoza')] trong khi sự hỗn loạn ngự trị tại Nghị viện.\n\nNgay từ đầu các cuộc thảo luận, phe liên minh đã nắm quyền kiểm soát và hung hăng yêu cầu [GetCountry('ARA').GetGovernment.GetRulerTitle] phải tuyên thệ đưa ra danh sách dài các quyền và đặc quyền mới thành luật. Tình hình vô cùng nguy hiểm vì nhiều lãnh chúa đã được trang bị vũ khí và mối đe dọa về việc bầu ra một [GetCountry('ARA').GetGovernment.GetRulerTitle] mới đang lơ lửng trên đầu chúng ta."
+ war_of_the_aragonese_union_disaster.7.a: "Vì sợ hãi cho tính mạng của mình, chúng ta chấp thuận đặc quyền bất công này."
+ war_of_the_aragonese_union_disaster.7.b: "Chúng tôi sẽ không khuất phục cũng không chịu nhượng bộ."
+ war_of_the_aragonese_union_disaster.7.c: "Người bảo vệ ơi, hãy mở đường cho chúng tôi thoát khỏi cái bẫy này."
+
+ war_of_the_aragonese_union_disaster.8.title: "[ShowAreaNameWithNoTooltip('valencia_area')] Tăng lên"
+ war_of_the_aragonese_union_disaster.8.desc: "Ngọn lửa của cuộc nổi dậy lan rộng đến vùng đất sông Turia và thắp lại #italic Liên minh Valencia#!. Sự khác biệt về địa vị và quyền lợi giữa các Vương miện đã thúc đẩy người dân [ShowAreaName('valencia_area')] tham gia cuộc nổi dậy với hy vọng giành được những đặc quyền mong muốn."
+ war_of_the_aragonese_union_disaster.8.a: "Đáng nguyền rủa!"

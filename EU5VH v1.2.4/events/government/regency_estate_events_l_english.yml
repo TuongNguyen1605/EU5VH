@@ -1,0 +1,27 @@
+﻿l_english: 
+ regency_estate_events.1.title: "Ban lãnh đạo của khu bất động sản gặp thách thức."
+ regency_estate_events.1.desc: "Trong vài tháng qua, một phe phái trong vương quốc của chúng ta đang ngày càng lớn mạnh, và họ tin rằng họ nên nắm quyền cai trị trong thời kỳ nhiếp chính.\n\n Những yêu sách của họ bắt đầu từ những lời đồn đại; người này thì thầm rằng người kia không hài lòng với hướng đi của đất nước, người khác lại nói rằng phe phái lãnh đạo không mạnh bằng phe phái khác, hoặc họ không được đại diện đầy đủ trong thời kỳ nhiếp chính như lẽ ra phải vậy, vân vân.\n\n[target_regent.GetName] lo lắng, vì những lý do hiển nhiên, và thấy rằng [target_regent.GetHerHis] quyền lực của phe mình đã suy yếu đến mức nghi ngờ liệu mình có thể phản kháng hay không. Đây là thời điểm để đưa ra một quyết định sẽ thay đổi đất nước chúng ta."
+ regency_estate_events.1.a: "Chấp nhận sự thay đổi lãnh đạo."
+ regency_estate_events.1.b: "Hãy ủng hộ người nhiếp chính."
+
+
+ regency_estate_events.3.title: "Nhiếp chính bạo chúa"
+ regency_estate_events.3.desc: "Mối thù truyền kiếp là loại chuyện khiến các vương quốc sụp đổ, nhưng chúng đã tồn tại từ thuở sơ khai của loài người. [ROOT.GetCountry.GetGovernment.GetActiveRegentTitle], [target_regent.GetName] của chúng ta nghĩ rằng nắm quyền là cơ hội vàng để loại bỏ một số đối thủ chính trị. \n\n[target_regent.GetSheHe|U] đang sử dụng ảnh hưởng của [target_regent.GetHerHis] với tư cách là nhiếp chính để tấn công không thương tiếc bất kỳ tiếng nói nào chống lại [target_regent.GetHerHim] ngay cả khi họ không hề làm vậy, chỉ vì [target_regent.GetSheHe] có thể. \n\n Tất nhiên, các phe phái khác không mấy hài lòng với cách mọi việc đang diễn ra và có thể sẽ tìm cách trả đũa. Chúng ta đang đứng trước ngã ba đường, phải quyết định xem nên làm gì: liệu chúng ta có nên can thiệp không?"
+ regency_estate_events.3.a: "Chúng ta phải tin tưởng vào [ROOT.GetCountry.GetGovernment.GetActiveRegent.GetShortNameWithNoTooltip]."
+ regency_estate_events.3.b: "Chúng ta không được phép dung túng cho chế độ chuyên chế."
+
+
+ regency_estate_events.5.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] Gây ra vấn đề"
+ regency_estate_events.5.desc: "Người ta nói rằng [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] chỉ quan tâm đến tiền bạc. Chỉ cần tiền bạc dồi dào, họ sẽ hạnh phúc và sẽ không gây ra nhiều rắc rối. Ít nhất, đó là những gì chúng ta đã nghĩ. Phe \n\n[target_regent.GetName] và [target_regent.GetHerHis] đã lợi dụng quyền lực để thúc đẩy một số hoạt động kinh doanh mờ ám trong thời gian nắm quyền. Đây không phải là lần đầu tiên chúng ta làm ngơ trước nạn buôn lậu, nhưng những hành động bất hợp pháp này đã chọc giận một quốc gia khác và họ có thể lợi dụng sự việc này để tuyên chiến với chúng ta và đòi bồi thường. Thật không may, họ không sẵn lòng đàm phán."
+ regency_estate_events.5.a: "Chúng ta chỉ có thể chờ đợi."
+
+
+ regency_estate_events.6.title: "Sự bất dung thứ gia tăng"
+ regency_estate_events.6.desc: "Sẽ chẳng ai ngạc nhiên nếu nói rằng mọi thế lực tôn giáo đều luôn cố gắng duy trì quyền lực hoặc khẳng định sự thống trị của mình đối với những thế lực khác khi họ nắm quyền. Và đây chính xác là tình huống mà [ROOT.GetCountry.GetLongName] đang phải đối mặt.\n\n [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang sử dụng quyền lực của họ để loại bỏ ảnh hưởng của các tôn giáo khác trong lãnh địa của chúng ta, và quyền lực của họ quá lớn để có thể từ chối. Một cuộc phản đối yếu ớt là tất cả những gì chúng ta có thể làm được. Chắc chắn chúng ta sẽ thay đổi chính sách này trong tương lai, nhưng hiện tại chúng ta cần phải sống chung với nó."
+ regency_estate_events.6.a: "Giải quyết từng vấn đề một."
+
+
+ regency_estate_events.9.title: "Nhiếp chính là một người có ảnh hưởng tốt."
+ regency_estate_events.9.desc: "Khi những người đàn ông và phụ nữ tốt tận tâm với lợi ích quốc gia hơn là lợi ích cá nhân, những điều tuyệt vời sẽ xảy ra. Trong nhiều tháng, [target_regent.GetName] đã dành nhiều thời gian để chia sẻ [target_regent.GetHerHis] sự khôn ngoan với [target_heir.GetName], và cả hai đều rất thích khoảng thời gian này. \n\n Việc chuẩn bị để trở thành người cai trị không bao giờ dễ dàng, nhưng [target_regent.GetShortNameWithNoTooltip] đã làm rất tốt. Những bài học về khoa học, nghi thức, lịch sử và chiến thuật quân sự đã được truyền đạt khắp cung điện, theo chân nhiếp chính và người thừa kế đến bất cứ nơi nào họ đến."
+ regency_estate_events.9.a: "[target_heir.GetShortNameWithNoTooltip] đã học được rất nhiều điều!"
+ 

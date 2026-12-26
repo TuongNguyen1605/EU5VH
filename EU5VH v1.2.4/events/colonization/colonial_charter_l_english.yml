@@ -1,0 +1,61 @@
+﻿l_english: 
+ colonial_charter.1.title: "Công ty [SCOPE.sLocation('new_colony').GetNameWithNoTooltip]"
+ colonial_charter.1.desc: "Quốc gia chúng ta bị bao quanh bởi những vùng lãnh thổ chưa bị bất kỳ đối thủ nào tuyên bố chủ quyền. Tham vọng mở rộng đất đai thuộc về vương miện đã bén rễ trong nhân dân ta như một lòng nhiệt huyết dân tộc, và một công ty tư nhân mới đã tự thành lập với ý định đưa người định cư đến vùng đất [SCOPE.sLocation('new_colony').GetName] để tuyên bố chủ quyền lãnh thổ cho Vinh quang, Vàng, [ROOT.GetCountry.GetGovernment.GetRulerTitle] và Công ty của họ. Nếu chúng ta cho phép họ bành trướng, họ sẽ đưa rất nhiều người định cư đến tỉnh và nhanh chóng mở rộng [ROOT.GetCountry.GetAdjective] ảnh hưởng trong khu vực."
+ colonial_charter.1.a: "Điều này chỉ có lợi cho chúng ta thôi. Hãy để họ yên."
+ colonial_charter.1.b: "Hãy tính thêm phí cho họ!"
+ 
+ colonial_charter.3.title: "Làn sóng nhập cư"
+ colonial_charter.3.desc: "Một trong những thuộc địa của chúng ta, [target.GetName], đã đón nhận một làn sóng người nhập cư tìm kiếm vận may tại các thuộc địa của chúng ta. Nó sẽ sớm trở thành một thành phố tự cung tự cấp, mang lại nhiều của cải cho vương quốc của chúng ta."
+ colonial_charter.3.a: "Thật vui khi thấy điều này."
+
+ colonial_charter.4.title: "Thảm họa thuộc địa"
+ colonial_charter.4.desc: "Một thảm họa đã ập đến một trong những thuộc địa của chúng ta. Nhiều người định cư đã thiệt mạng và nhiều người khác đã trở về nhà. Đây là một thảm họa và chúng ta thậm chí có thể mất đi thuộc địa này."
+ colonial_charter.4.a: "Không thể tránh khỏi."
+ colonial_charter.4.b: "Hãy nỗ lực hết mình để giúp đỡ thuộc địa."
+
+
+ colonial_charter.5.title: "Tình hữu nghị với người bản địa"
+ colonial_charter.5.desc: "Những người thực dân của chúng ta đã tìm cách tiếp cận người bản địa và đạt được sự hiểu biết với họ. Thỏa thuận này đã cho phép [SCOPE.sColonialCharter('target').GetName] có phạm vi phát triển lớn hơn mà không khiến người bản địa tức giận."
+ colonial_charter.5.a: "Đây quả là một dịp đáng để tạ ơn!"
+ 
+ colonial_charter.6.title: "Đưa phụ nữ đến tuổi kết hôn vào cuộc sống hôn nhân."
+ colonial_charter.6.desc: "Một thuộc địa tiên phong chủ yếu là nơi dành cho đàn ông, nhưng khi thuộc địa phát triển, chúng ta tìm cách phát triển ít hơn bằng cách di cư và nhiều hơn bằng cách sinh con. Công ty thuộc địa chịu trách nhiệm về [SCOPE.sColonialCharter('target').GetName] đã sắp xếp cho một số phụ nữ đến tuổi kết hôn, chủ yếu là góa phụ, đến thuộc địa để đảm bảo rằng các gia đình được bắt đầu."
+ colonial_charter.6.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ colonial_charter.7.title: "Khuyến khích hệ thống Encomienda"
+ colonial_charter.7.desc: "Vấn đề dân bản địa là mối quan tâm hàng đầu của chúng ta. Chúng ta phải đảm bảo rằng người bản địa dưới sự chăm sóc của chúng ta được bảo vệ khỏi những người hàng xóm thù địch, được văn minh hóa đúng đắn và thực hành đức tin chân chính. Kế hoạch của chúng ta là giao nhiệm vụ này cho những người định cư, trong đó mỗi người định cư sẽ được giao một số người bản địa để dạy dỗ và bảo vệ. Rõ ràng đây không phải là việc mà mọi người sẽ làm miễn phí, vì vậy người bản địa sẽ cung cấp một số ngày lao động cho những người định cư của chúng ta để đáp lại."
+ colonial_charter.7.a: "Đây là một bước tiến tuyệt vời!"
+ STATIC_MODIFIER_NAME_encomienda_system: "Hệ thống Encomienda"
+ STATIC_MODIFIER_DESC_encomienda_system: "Hệ thống Encomienda giao cho mỗi người định cư một số lượng thổ dân để dạy dỗ và bảo vệ, đổi lại, thổ dân sẽ cung cấp một số ngày lao động cho người định cư."
+ 
+ colonial_charter.8.title: "Sứ mệnh Tin Lành"
+ colonial_charter.8.desc: "Với mong muốn làm những việc thiện, những người có đức tin đã truyền bá đức tin chân chính trong dân chúng của [SCOPE.sLocation('missionary_location').GetName]. Sự đầu tư của chúng tôi vào sứ mệnh ở đó thực sự đã mang lại kết quả tốt đẹp."
+ colonial_charter.8.a: "Hãy lan tỏa tin vui"
+ 
+ colonial_charter.9.title: "Thuộc địa gặp rắc rối!"
+ colonial_charter.9.desc: "Nỗ lực thuộc địa của chúng ta đang bị dàn trải mỏng. Một trong những thuộc địa của chúng ta đang gặp khó khăn, vì lương thực ngày càng khan hiếm. Nhiều người đã chết và nhiều người khác đã rời bỏ thuộc địa và trở về quê hương."
+ colonial_charter.9.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ colonial_charter.9.b: "Chúng ta phải giúp họ!"
+ 
+ colonial_charter.10.title: "Mùa màng thất bát"
+ colonial_charter.10.desc: "[SCOPE.sColonialCharter('target').GetName] đã phải chịu đựng một loạt vụ mùa thất bát, dẫn đến tình trạng thiếu lương thực. Thuộc địa này trở nên kém hấp dẫn hơn đối với những người nhập cư mới trong khi những người khác đang rời đi để trở về quê hương. Điều này đang gây tổn hại đến triển vọng của thuộc địa."
+ colonial_charter.10.a: "Chúng ta không thể bỏ rơi họ."
+ colonial_charter.10.b: "Họ có thể tự xoay xở được."
+
+
+ #
+ colonial_charter.100.title: "Thuộc địa của [SCOPE.sProvince('target').GetNameWithNoTooltip]"
+ colonial_charter.100.desc: "Hiến chương mà chúng ta lập ra để thuộc địa hóa [SCOPE.sProvince('target').GetName] giờ đã hoàn thành vai trò của nó, và nó đã trở thành một thuộc địa hoạt động đầy đủ. Giờ chúng ta cần quyết định xem chúng ta muốn quản lý lãnh thổ này như thế nào!"
+ colonial_charter.100.a: "Thành lập một quốc gia thuộc địa mới."
+ colonial_charter.100.b: "Hãy để nó tham gia [SCOPE.sCountry('first_neighboring_country').GetNameWithNoTooltip]."
+ colonial_charter.100.c: "Hãy để nó tham gia [SCOPE.sCountry('second_neighboring_country').GetNameWithNoTooltip]."
+ colonial_charter.100.d: "Tạm thời cứ để nó là một phần của [ROOT.GetCountry.GetNameWithNoTooltip]!"
+ colonial_charter.100.e: "Sao không bắt đầu một cuộc sống mới ở thuộc địa?"
+ colonial_charter.100.f: "Hãy để nó tham gia [SCOPE.sCountry('regional_subject').GetNameWithNoTooltip]."
+ colonial_charter.100.g: "Hãy để nó tham gia [SCOPE.sCountry('scope_adjacent_area_subject').GetNameWithNoTooltip]."
+ colonial_charter.100.h: "Hãy để nó tham gia [SCOPE.sCountry('scope_area_subject').GetNameWithNoTooltip]."
+ colonial_charter.100.e.tt: "#R Chuyển sang chơi với tư cách là Thần dân thuộc địa mới.#!"
+
+ colonial_charter.200.title: "Thuộc địa thất bại của [target.GetNameWithNoTooltip]"
+ colonial_charter.200.desc: "Hiến chương mà chúng ta lập ra để thuộc địa hóa [target.GetNameWithNoTooltip] đã hoàn toàn thất bại; [attacker.GetLongName] đã thành công hơn và đánh bại tất cả các nỗ lực của chúng ta!"
+ colonial_charter.200.a: "Đây là một thảm họa!"

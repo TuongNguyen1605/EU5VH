@@ -1,0 +1,20 @@
+﻿l_english: 
+ haudenosaunee.1.title: "Một sự sỉ nhục không thể tha thứ"
+ haudenosaunee.1.desc: "Họ đến vào ban đêm. Khuôn mặt họ hầu như không được ánh trăng chiếu sáng, vũ khí của họ sáng rực gần những ngọn đuốc. Họ đến trong im lặng. Bước chân của họ nhẹ nhàng và nhanh nhẹn như một làn gió mùa hè, gần như không thể nghe thấy. Rồi, sự im lặng kết thúc, và màn đêm cũng kết thúc. \n\nHọ cướp phá làng chúng tôi, đốt lều, cướp lương thực và bắt người làm tù binh. Nhiều chiến binh của chúng tôi lập tức thức dậy và cố gắng ngăn chặn họ, nhưng họ không chuẩn bị cho cuộc tấn công, vì vậy nhiều người đã chết trong trận chiến. Họ đã giết chúng tôi. Cha, anh em, con cái. Họ đã giết tất cả chúng tôi. \nCầu mong họ không được yên nghỉ chừng nào chúng tôi còn sống."
+ haudenosaunee.1.a: "Chúng ta sẽ mãi mãi thương tiếc sự mất mát của họ."
+ opinion_haudenosaunee_affront: "Một sự sỉ nhục không thể tha thứ"
+ 
+ haudenosaunee.2.title: "Cuộc chiến tang thương"
+ haudenosaunee.2.desc: "Theo truyền thống, người dân chúng tôi thường cướp phá các làng lân cận để bắt tù binh thay thế những người đã ra đi. Các bà mẹ tộc trưởng đã yêu cầu một cuộc "chiến tranh tang lễ" để an ủi những đứa con vừa qua đời của họ, và nhiệm vụ của chúng tôi là chấp nhận lời thỉnh cầu hợp lý này.\n\nĐêm nay. Một đêm xanh. Đêm sau phần này của đêm. Các chiến binh của chúng tôi đã tấn công thành công [target_location.GetName] và, giữa sự hỗn loạn, đã phục kích được khá nhiều người dân địa phương."
+ haudenosaunee.2.a: "Chúng ta nên bắt giữ một số tù binh."
+ haudenosaunee.2.b: "Hãy cho họ biết là chúng ta hoàn toàn có thể bắt được họ."
+ 
+ haudenosaunee.3.title: "Một tù nhân mới"
+ haudenosaunee.3.desc: "Các chiến binh của chúng ta đã trở về với một số tù binh từ cuộc đột kích trước đó ở [target_location.GetName]. Trong chiến thắng, họ đã đến gặp [target_character.GetName] và đặt thi thể một đứa trẻ trước mặt [target_character.GetHerHim]. "Để đền bù cho sự mất mát của ngươi," có thể được nghe thấy, và nước mắt lại trào ra."
+ haudenosaunee.3.a: "Hãy từ chối anh ta."
+ haudenosaunee.3.b: "Hãy nhận nuôi cậu ấy."
+
+ haudenosaunee.4.title: "Sự nuôi dạy của [target_child_character.GetNameWithNoTooltip]"
+ haudenosaunee.4.desc: "Dường như mới hôm qua [target_child_character.GetName] được đưa đến với cha [target_child_character.GetHerHis] từ một vùng đất xa lạ. [target_child_character.GetSheHe|U] khi đó chỉ là một đứa bé, nhưng kể từ đó [target_child_character.GetSheHe] đã lớn lên như một thành viên khác của [ROOT.GetCountry.GetFlavorRank] chúng ta. [target_child_character.GetSheHe|U] hầu như không nhớ [target_child_character.GetHerHis] [target_child_character.GetCulture.GetName] nguồn gốc của mình, nhưng những ký ức mơ hồ vẫn còn và khiến [target_child_character.GetHerHim] muốn đặt câu hỏi."
+ haudenosaunee.4.a: "[target_child_character.GetSheHe|U] là một trong số chúng ta và không thể gọi [target_child_character.GetHerselfHimself] [target_child_character.GetCulture.GetNameWithNoTooltip] nữa."
+ haudenosaunee.4.b: "[target_child_character.GetSheHe|U] sẽ là một trong số chúng ta hoặc [target_child_character.GetSheHe] sẽ chết."

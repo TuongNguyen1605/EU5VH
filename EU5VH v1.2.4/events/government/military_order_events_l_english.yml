@@ -1,0 +1,54 @@
+﻿l_english: 
+ 
+#Military Order Events
+
+  military_order_events.1.title: "Yêu cầu đối với [GetCountry('PAP').GetGovernment.GetRulerTitle]"
+  military_order_events.1.desc: "Trong cuộc chiến bảo vệ đức tin của chúng ta chống lại những kẻ vô thần, dị giáo và tà đạo, chúng ta không đơn độc. Những người có đức tin chân chính tập hợp dưới ngọn cờ của chúng ta, đáp lại lời kêu gọi cao cả hơn để chống lại sự chuyên chế và tàn phá do kẻ thù tôn giáo của chúng ta gây ra. Vào thời chiến và khi cần thiết, chúng ta sẽ tìm đến [ShowReligionAdjective('catholic')] anh em và [GetCountry('PAP').GetGovernment.GetRulerTitle] để được giúp đỡ trong chính nghĩa của chúng ta."
+  military_order_events.1.a: "Chúng tôi cần sự hỗ trợ về cơ sở hạ tầng."
+  military_order_events.1.b: "Hãy tập hợp binh lính, chúng ta cần người cho cuộc chiến tranh thánh thiện của mình!"
+  military_order_events.1.c: "Chúng tôi cần sự giúp đỡ để bổ sung nguồn quỹ."
+  gain_a_tt: "Nếu Đức Thánh Cha chấp thuận, chúng ta sẽ đạt được [ShowModifier('infrastructure_funds_modifier')] [modifier|e]"
+  gain_b_tt: "Nếu Đức Thánh Cha chấp thuận, chúng ta sẽ đạt được [ShowModifier('warrior_banners_modifier')] [modifier|e]"
+  gain_c_tt: "Nếu Đức Thánh Cha chấp thuận, chúng ta sẽ đạt được [ShowModifier('foreign_donations_modifier')] [modifier|e]"
+
+  military_order_events.2.title: "Một lá thư từ [target_order.GetNameWithNoTooltip]"
+  military_order_events.2.title_fallback: "Thư từ Dòng Thánh"
+  military_order_events.2.desc: "Chúng tôi được biết rằng [target_order.GetName] đã trở thành một thành trì của đức tin chúng ta và là biểu tượng sáng ngời của sức mạnh bền bỉ bên trong [ShowReligionName('catholic')]. Trong nỗ lực bảo vệ những người tín hữu, họ đã yêu cầu sự trợ giúp từ ngân quỹ của chúng ta."
+  military_order_events.2.a: "Chấp thuận yêu cầu."
+  military_order_events.2.b: "Họ phải tự lo liệu..."
+
+  military_order_events.3.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Chấp thuận Yêu cầu của chúng tôi"
+  military_order_events.3.desc: "Người đưa thư trao cho các cố vấn của chúng tôi một lá thư từ [GetCountry('PAP').GetGovernment.GetRulerTitle]. Theo Đức Thánh Cha, cuộc đấu tranh của chúng tôi được công nhận và là chân thực, một biểu tượng sáng ngời về sự kiên cường mà người dân chúng tôi đã thể hiện. Ngài đã đồng ý quyên góp cho sự nghiệp của chúng tôi!"
+  military_order_events.3.a: "Hân hoan!"
+
+  military_order_events.4.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Từ chối yêu cầu của chúng tôi"
+  military_order_events.4.desc: "Không khí trong các hành lang trở nên ảm đạm và u ám khi người đưa tin buột miệng nói rằng Đức Thánh Cha đã từ chối viện trợ cho sự nghiệp của chúng ta. Dường như chúng ta bị bỏ rơi một mình trước sự tấn công dữ dội của kẻ thù hung hãn trước cổng. Tòa Thánh đã từ chối yêu cầu viện trợ của chúng ta và quyết định không bảo vệ đức tin mà họ tuyên bố đại diện, một tình trạng đáng thương…"
+  military_order_events.4.a: "Chúa phù hộ chúng ta..."
+
+  military_order_events.5.title: "Cuộc chinh phục [ShowLocationNameWithNoTooltip('antioch')]"
+  military_order_events.5.desc: "Đã rất lâu rồi kể từ khi những đôi ủng của quân Thập tự chinh đặt chân lên Đất Thánh. Các hiệp sĩ của chúng ta, kiên quyết và bất khuất, đã kết thúc một chiến dịch vô cùng vẻ vang, đó là việc giành lại thành phố cổ [ShowLocationName('antioch')]. Thành phố lừng lẫy này, nằm nép mình bên bờ Địa Trung Hải, là minh chứng cho hàng thế kỷ của các nền văn hóa đa dạng và lịch sử đầy biến động. Những con phố hẹp, quanh co của nó thì thầm những câu chuyện về các đế chế trỗi dậy và sụp đổ, từ Seleucid đến Byzantine. Tầm quan trọng chiến lược của [ShowLocationNameWithNoTooltip('antioch')] là không thể lay chuyển, vì nó bảo vệ cửa ngõ phía đông của Địa Trung Hải và là một trung tâm quan trọng cho thương mại và kiểm soát quân sự. \n\n Là một Dòng Hiệp sĩ, chúng ta được thúc đẩy bởi lòng tận tụy không ngừng nghỉ trong việc bảo vệ Cơ Đốc giáo, quyết tâm khôi phục thành phố về tay những người chủ sở hữu hợp pháp. Ngay lúc này, dưới bầu trời Syria trong xanh, những người lính của chúng ta đang hành quân, những lá cờ thập tự giá màu đỏ thẫm tung bay trong gió, kiên quyết trong nhiệm vụ giành lại phần còn lại của Đất Thánh khỏi vòng kìm kẹp của thời gian, những kẻ ngoại đạo và sự hỗn loạn."
+  military_order_events.5.a: "Những lá cờ của chúng ta lại tung bay kiêu hãnh trên thành phố."
+
+  military_order_events.6.title: "Cuộc chinh phục [ShowLocationNameWithNoTooltip('urfa')]"
+  military_order_events.6.desc: "Các bậc trưởng lão của chúng ta không còn nhớ lần cuối cùng họ được nhìn thấy một thành phố xinh đẹp như vậy. [ShowLocationName('urfa')], dưới sự chỉ huy của quân Thập tự chinh, thể hiện lòng nhiệt thành và sự kiên cường của dòng tu chúng ta. Nằm giữa những đồng bằng khô cằn của Mesopotamia, nó tự hào có một lịch sử phong phú vang vọng những âm hưởng của Cuộc Thập tự chinh thứ nhất, là quốc gia Thập tự chinh đầu tiên được thành lập ở phương Đông. Tổ tiên của chúng ta đã củng cố các bức tường thành và dệt nên một tấm thảm của lòng sùng đạo Kitô giáo vào chính mảnh đất cổ xưa này. Những con phố của nó mang dấu vết của vô số trận chiến, nhưng chúng vẫn là minh chứng cho tinh thần bất khuất của tổ tiên chúng ta.\n\nNgày nay, chúng ta đứng vững, được thúc đẩy bởi cam kết kiên định bảo vệ thành phố khỏi các thế lực xâm lược đang đe dọa anh em Kitô giáo của chúng ta. Dưới ánh mặt trời chói chang, những lá cờ thập tự giá màu đỏ thẫm của chúng ta tung bay cao khi chúng ta tiến lên, quyết tâm khôi phục toàn bộ khu vực về vị trí xứng đáng của nó trong biên niên sử lịch sử Thập tự chinh."
+  military_order_events.6.a: "Đừng để nó rơi vào tay kẻ ngoại đạo một lần nữa!"
+
+  military_order_events.7.title: "Cuộc chinh phục [ShowLocationNameWithNoTooltip('damascus')]"
+  military_order_events.7.desc: "Một trong những thành phố quý giá nhất ở Levant, [ShowLocationName('damascus')] hiện nằm dưới sự chỉ huy của quân Thập tự chinh, đứng vững như một viên ngọc quý giữa lòng Đất Thánh. Những bức tường cổ kính và những khu chợ nhộn nhịp phản ánh di sản của cả sự cai trị Hồi giáo và Kitô giáo. Dưới sự giám sát của chúng ta, [ShowLocationNameWithNoTooltip('damascus')] sẽ thịnh vượng như một ngọn hải đăng của chiến thắng vĩ đại và lòng thương xót của chúng ta, nơi các cộng đồng Kitô giáo và Hồi giáo cùng tồn tại trong sự hòa thuận tương đối. \n\nChống lại những kẻ muốn thấy thành phố rơi vào tay ngoại đạo, chúng ta sẽ giương kiếm và bảo vệ nó cùng cư dân của nó, để chúng không làm hoen ố di sản của khu định cư tráng lệ này. Quyết tâm của chúng ta không lay chuyển, đức tin của chúng ta vững vàng, khi chúng ta tiến bước với những cây thánh giá đỏ thắm được khắc trên áo giáp, quyết tâm bảo vệ thành trì ảnh hưởng của Kitô giáo này và đảm bảo rằng lịch sử rực rỡ của [ShowLocationNameWithNoTooltip('damascus')] tiếp tục phát triển mạnh mẽ dưới sự cai trị của quân Thập tự chinh."
+  military_order_events.7.a: "Một cột mốc quan trọng trong các chiến dịch quân sự của chúng ta."
+
+  military_order_events.8.title: "Cuộc chinh phục [ShowLocationNameWithNoTooltip('jerusalem')]"
+  military_order_events.8.desc: "Nhiều người trong các hội trường của [ShowReligionName('catholic')] quốc gia đã bày tỏ lo ngại về khả năng của chúng ta trong việc giành lại thành phố quý giá nhất của Đất Thánh, [ShowLocationName('jerusalem')]. Hãy để chiến thắng của chúng ta dập tắt tất cả những tiếng nói đó khi nhiệm vụ trọng đại giành lại thành phố linh thiêng này được tuyên bố là một thành công tuyệt đối. Dưới sự chỉ huy của chúng ta, thành phố sẽ nở rộ thành một minh chứng cho lòng sùng kính Kitô giáo, một nơi mà lịch sử và đức tin đan xen. Những bức tường thành hùng vĩ bao quanh một thành phố thấm đẫm ý nghĩa thiêng liêng, nơi tiếng vọng bước chân của Chúa Kitô vang vọng khắp những con phố lát đá cuội.\n\nBên trong những bức tường cổ kính này, sự tráng lệ của Nhà thờ Mộ Thánh đứng sừng sững như một ngọn hải đăng của đức tin kiên định, thu hút những người hành hương từ khắp mọi nơi trên thế giới. Tuy nhiên, mối nguy hiểm lớn lao không bao giờ chấm dứt, khi các thế lực thù địch tìm cách xóa sổ sự hiện diện của Kitô giáo bên trong những giới hạn được trân trọng này. Với quyết tâm không lay chuyển và biểu tượng chữ thập đỏ thẫm được khắc trên áo giáp của chúng tôi, chúng tôi tiến lên, bị ràng buộc bởi một nhiệm vụ thiêng liêng là bảo vệ trái tim của Cơ Đốc giáo và đảm bảo rằng [ShowLocationNameWithNoTooltip('jerusalem')] vẫn là một biểu tượng vượt thời gian của lòng tôn kính Cơ Đốc giáo cho các thế hệ mai sau."
+  military_order_events.8.a: "Hãy biến nơi đó thành thủ đô mới của chúng ta!"
+  military_order_events.8.b: "Hân hoan!"
+
+  military_order_events.9.title: "Những lá cờ của Outremer"
+  military_order_events.9.desc: "Vương quốc Outremer, dưới sự chỉ huy nghiêm ngặt của quân Thập tự chinh, đại diện cho một thành trì của ảnh hưởng Kitô giáo ở phương Đông. Những thành phố sôi động của nó, như [ShowLocationName('jerusalem')] và [ShowLocationName('antioch')], phát triển mạnh mẽ như những trung tâm thương mại và văn hóa nhộn nhịp, nơi các cộng đồng đa dạng cùng tồn tại, tạo nên một bức tranh độc đáo về sự khoan dung tôn giáo. Bên trong những bức tường này, các nhà thờ và pháo đài là minh chứng cho đức tin bền vững của chúng ta, với mỗi viên đá là một minh chứng cho sự tận tâm không lay chuyển của chúng ta.\n\nTuy nhiên, bóng ma của nghịch cảnh đang hiện hữu, khi các thế lực thù địch đe dọa phá vỡ chính nền tảng những gì chúng ta đã đạt được. Những chiến thắng liên tiếp của chúng ta trên khắp Levant đã khiến nhiều kẻ ngoại đạo chết lặng trong kinh hoàng, khi những lá cờ của chúng ta tiến đến biên giới của chúng, háo hức khôi phục lại những gì thuộc về chúng ta một cách chính đáng."
+  military_order_events.9.a: "Chúng ta đã chiến thắng!"
+  forming_koj_easier_tt: "Việc thành lập Vương quốc Jerusalem sẽ gia tăng [stability|e], [government_power|e] của chúng ta và ban cho chúng ta [ShowModifier('jerusalem_resurgent_modifier')] trong #Y 20#! năm"
+  military_order_events.9.b: "Vùng đất này thuộc về Dòng tu của chúng ta!"
+  military_order_events.9.c: "Khôi phục lãnh thổ của [ShowLocationNameWithNoTooltip('jerusalem')] cho chủ sở hữu hợp pháp."
+
+#Tooltips
+
+  because_we_opted_inwards_tt: "Vì chúng ta đã chọn '#italic Nhìn vào bên trong, chúng ta phải phát triển thành trì của mình.#!' trong sự kiện '#Y Hậu quả của Kỷ nguyên Thập tự chinh#!', nên lựa chọn này đã được khuếch đại"

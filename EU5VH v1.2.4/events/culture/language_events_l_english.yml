@@ -1,0 +1,30 @@
+﻿l_english: 
+ language.1.title: "Lưỡi của kẻ thù"
+ language.1.desc: "Việc chúng tôi tiếp tục sử dụng [enemy_dialect.GetLanguage.GetName] làm ngôn ngữ ưu tiên trong tòa án của chúng tôi đã gây ra một số thắc mắc do mâu thuẫn hiện tại với [enemy_country.GetLongName]. Các cố vấn của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã đề xuất chúng tôi đưa ra giải pháp cho sự mâu thuẫn rõ ràng này."
+ language.1.a: "Thúc đẩy việc sử dụng tiếng mẹ đẻ trong các hoạt động chính thức."
+ language.1.a.subject: "[subjects|E] của chúng ta có thể chọn làm theo sự dẫn dắt của chúng ta."
+ language.1.b: "Hãy sử dụng ngôn ngữ phụng vụ của chúng tôi."
+ language.1.c: "Hãy áp dụng ngôn ngữ của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] [ruler_language.GetNameWithNoTooltip]."
+ language.1.d: "Việc chúng tôi sử dụng [enemy_dialect.GetNameWithNoTooltip] đã có từ trước cuộc tranh cãi nhỏ nhặt này."
+ language.1.e: "Chúng ta nên tiếp tục cai trị bằng ngôn ngữ của Kinh Thánh."
+
+ language.2.title: "$language.1.title$"
+ language.2.desc: "Việc [overlord.GetLongName] tiếp tục sử dụng [enemy_dialect.GetName] làm ngôn ngữ ưu tiên trong tòa án của họ đã gây ra một số tranh cãi do xung đột hiện tại với [enemy_country.GetLongName].\n\n Để giải quyết vấn đề, thay vào đó họ đã quyết định áp dụng [new_language.GetName] làm Ngôn ngữ Tòa án của họ. Chúng ta có nên làm theo họ không?"
+ language.2.a: "Chúng ta cũng nên thúc đẩy việc sử dụng chính thức ngôn ngữ mẹ đẻ của mình."
+ language.2.b: "Chúng ta cũng nên áp dụng [new_language.GetNameWithNoTooltip]."
+ language.2.c: "Không, nhưng đã đến lúc chúng ta tự mình áp dụng bài phát biểu [common_dialect.GetNameWithNoTooltip]."
+ language.2.d: "Không, không có gì sai với [enemy_dialect.GetNameWithNoTooltip]."
+
+ language.10.title: "Bài phát biểu của [country.GetGovernment.GetRulerTitle|U]"
+ language.10.desc: "Lại thêm một cuộc họp hội đồng, lại thêm một văn bản chính thức, và rõ ràng là [ruler.GetShortName] không thể xử lý [ruler.GetHerselfHimself] một cách đúng đắn tại tòa án.\n\nDo [ruler.GetHisHer] [ruler_culture.GetName] giáo dục, [ruler.GetHisHer] khả năng [court_language.GetName] thành thạo còn nhiều thiếu sót. [ruler.GetHisHer|U] giọng nước ngoài khó nghe đối với người bản xứ và là lời nhắc nhở thường xuyên rằng [ruler.GetSheHe] không thực sự là người nên phụ trách [court_language.GetNameWithNoTooltip] tòa án."
+ language.10.a: "Chúng ta nên áp dụng ngôn ngữ [ruler.GetHisHer] [ruler_language.GetNameWithNoTooltip]."
+ language.10.b: "[ruler.GetHisHer|U] Việc thiếu hiểu biết có thể có lợi."
+ 
+ language.20.title: "Việc biện hộ trong Đạo luật [common_language.GetNameWithNoTooltip]"
+ language.20.desc: "Người dân bình thường [primary_culture.GetName] đang bị buộc phải tham gia các phiên tòa xét xử bằng [court_language.GetName] một ngôn ngữ mà họ không hiểu.\n\n Ngày càng có nhiều lời kêu gọi hệ thống tư pháp áp dụng ngôn ngữ chung [common_language.GetNameWithNoTooltip], để các lời bào chữa và bản án được hiểu rộng rãi hơn."
+ language.20.desc_ENG: "Kể từ cuộc chinh phục của người Norman năm 1066, người dân thường [primary_culture.GetName] đã bị buộc phải tham gia các phiên tòa xét xử bằng [court_language.GetName] một ngôn ngữ mà họ không hiểu.\n\n Ngày càng có nhiều lời kêu gọi hệ thống tư pháp áp dụng [common_language.GetNameWithNoTooltip] ngôn ngữ chung, để các lời bào chữa và bản án được hiểu rộng rãi hơn."
+ language.20.desc_IRE: "Cuộc chinh phục Cambro-Norman nhiều thế hệ trước đã mang ngôn ngữ [court_language.GetName] đến [ireland_region.GetName], nhưng ảnh hưởng trực tiếp [norman_culture.GetName] đã suy yếu ở [ROOT.GetCountry.GetLongName] kể từ đó. Giờ đây, các quan chức [primary_culture.GetName] chiếm giữ các lâu đài và xây dựng các thị trấn.\n\nTuy nhiên, người dân thường vẫn bị buộc phải tham gia các phiên tòa xét xử bằng [court_language.GetNameWithNoTooltip], một ngôn ngữ mà họ không hiểu.\n\nNgày càng có nhiều lời kêu gọi hệ thống tư pháp áp dụng ngôn ngữ [common_language.GetNameWithNoTooltip] chung, để các lời bào chữa và bản án được hiểu rộng rãi hơn."
+ language.20.a: "Hoàn toàn bãi bỏ việc sử dụng [court_language.GetNameWithNoTooltip] trong chính phủ của chúng ta."
+ language.20.b: "Cho phép [common_language.GetNameWithNoTooltip] được sử dụng trong các tòa án thông thường."
+ language.20.c: "Giữ [court_language.GetNameWithNoTooltip] làm ngôn ngữ pháp lý phổ quát."
+

@@ -1,0 +1,159 @@
+﻿l_english: 
+
+ STATIC_MODIFIER_NAME_arrested_character: "Bị giam cầm"
+
+ court_flavor_events.1.title: "Cố vấn liên lạc"
+ court_flavor_events.1.desc: "[advisor.GetName] đã gây ấn tượng với nhiều người trong nước bằng [advisor.GetHerHis] sự chủ động và kỹ năng lãnh đạo xuất sắc, cũng như [advisor.GetHerHis] những nỗ lực hòa nhập vào [ROOT.GetCountry.GetAdjective] tòa án. Tuy nhiên, có vẻ như [advisor.GetSheHe] vẫn chưa cắt đứt hoàn toàn mối quan hệ với [advisor.GetHerHis] đồng hương ở [advisor_liaisons_target_country.GetLongName]. [advisor.GetSheHe|U] đã thúc đẩy quan hệ tốt hơn với [advisor.GetHerHis] quê hương, [advisor_liaisons_target_country.GetLongNameWithNoTooltip], và đã đề nghị tận dụng [advisor.GetHerHis] các mối quan hệ trong [advisor_liaisons_target_country.GetAdjectiveWithNoTooltip] tòa án để thúc đẩy [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] có lập trường thân thiện hơn với chúng ta."
+ court_flavor_events.1.a: "Chúng ta hãy làm thôi."
+ court_flavor_events.1.A.tooltip: "[advisor.GetName] sẽ tiếp cận [advisor_liaisons_target_country.GetLongName] để tìm kiếm mối quan hệ tốt hơn."
+ court_flavor_events.1.b: "Chúng ta không cần có quan hệ tốt hơn với họ."
+
+ court_flavor_events.2.title: "Hòa giải với [from.GetLongNameWithNoTooltip]?"
+ court_flavor_events.2.desc: "[advisor.GetName], một người [advisor.GetCulture.GetName] [from.GetGovernment.GetCabinetMemberTitle] lành nghề đang làm việc tại [from.GetAdjective] [from.GetGovernment.GetCourtTitle], đã tiếp cận [advisor.GetHerHis] những cộng sự cũ ở nước ta với một kế hoạch thúc đẩy mối quan hệ tốt đẹp hơn giữa [from.GetLongNameWithNoTooltip] và [ROOT.GetCountry.GetLongName]. Một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRuler.GetName] với thông điệp [from.GetAdjectiveWithNoTooltip], bày tỏ mong muốn về tình hữu nghị giữa nhân dân hai nước."
+ court_flavor_events.2.a: "Việc cải thiện quan hệ quả thực có thể mang lại lợi ích cho chúng ta."
+ opinion_court_events_accept: "Hòa giải"
+ court_flavor_events.2.b: "Việc cải thiện quan hệ không nằm trong lợi ích của chúng ta."
+ opinion_court_events_rebuke_1: "Nỗ lực hòa giải bị bác bỏ"
+ court_flavor_events.2.c: "Tình bạn ư? Biến khỏi tầm mắt tôi đi!"
+ opinion_court_events_rebuke: "Nỗ lực hòa giải bị bác bỏ"
+ 
+ court_flavor_events.3.title: "Hòa giải thành công"
+ court_flavor_events.3.desc: "Các mối liên hệ của [advisor.GetName] tại [advisor_liaisons_target_country.GetLongName] đã trình bày trường hợp của chúng tôi với [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] [advisor_liaisons_target_country.GetGovernment.GetRuler.GetName] và đã nhận được phản hồi tích cực. [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] cho biết [advisor_liaisons_target_country.GetGovernment.GetRuler.GetSheHe] mong chờ một kỷ nguyên mới của tình hữu nghị giữa hai nước chúng ta."
+ court_flavor_events.3.a: "$common_string_good$"
+ 
+ court_flavor_events.4.title: "Hòa giải không thành công"
+ court_flavor_events.4.desc: "Các mối liên hệ của [advisor.GetName] dường như không đạt được nhiều tiến triển tại tòa án [advisor_liaisons_target_country.GetAdjectiveWithNoTooltip]. [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] [advisor_liaisons_target_country.GetGovernment.GetRuler.GetName] đã thông báo với họ rằng [advisor_liaisons_target_country.GetLongName] không quan tâm đến việc cải thiện quan hệ với [ROOT.GetCountry.GetLongName]."
+ court_flavor_events.4.a: "$common_string_this_is_not_good$"
+ 
+ court_flavor_events.5.title: "Nỗ lực hòa giải bị bác bỏ mạnh mẽ"
+ court_flavor_events.5.desc: "Các mối liên hệ của [advisor.GetName] không thể tạo được ảnh hưởng tại tòa án [advisor_liaisons_target_country.GetAdjective]. Thực tế, phản hồi họ nhận được lại vô cùng thù địch. Họ không chỉ được thông báo rõ ràng rằng [advisor_liaisons_target_country.GetLongName] không quan tâm đến việc cải thiện quan hệ với [advisor_liaisons_target_country.GetLongName], mà [advisor.GetName] còn được cho biết rằng [advisor.GetSheHe] từ nay về sau không được chào đón tại [advisor_liaisons_target_country.GetLongName]. Giữa bầu không khí chống [ROOT.GetCountry.GetAdjective], [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] [advisor_liaisons_target_country.GetGovernment.GetRuler.GetName] thậm chí còn đi xa đến mức trục xuất một số cộng sự của cố vấn chúng tôi khỏi tòa án [advisor_liaisons_target_country.GetGovernment.GetRuler.GetHerHis]."
+ court_flavor_events.5.a: "Vậy thì cứ như thế đi."
+ 
+ court_flavor_events.10.title: "Cáo buộc bất trung"
+ court_flavor_events.10.desc: "Không phải ai cũng hài lòng với kế hoạch giao cho [advisor.GetName] nhiệm vụ tìm kiếm mối quan hệ tốt hơn với [advisor_liaisons_target_country.GetLongName]. Khi sự bất đồng ngày càng gia tăng trong tòa án [ROOT.GetCountry.GetAdjective], một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] khác, người trước đây duy trì mối quan hệ cạnh tranh thân thiện với [advisor.GetHerHim] để giành lấy sự chú ý của [ROOT.GetCountry.GetGovernment.GetRuler.GetName], đã đứng ra cáo buộc sự bất trung. Anh ta tuyên bố đã điều tra các hoạt động của [advisor.GetNameWithNoTooltip] và phát hiện ra rằng chúng chẳng khác gì việc [advisor.GetHerHim] moi móc bí mật nhà nước cho [advisor_liaisons_target_country.GetLongNameWithNoTooltip] dưới vỏ bọc tìm kiếm sự hòa giải. \n\nVề phần [advisor.GetHerHis], [advisor.GetNameWithNoTooltip] phản đối rằng bằng chứng chống lại [advisor.GetHerHim] là bịa đặt do sự ghen tị của đối thủ trước thành công của [advisor.GetHerHis]. [advisor.GetSheHe|U] thề rằng [advisor.GetSheHe] trung thành và sẽ mang lại kết quả tích cực nếu [advisor.GetSheHe] được chúng ta hoàn toàn tin tưởng."
+ court_flavor_events.10.a: "[advisor.GetSheHe|U] nhận được sự tin tưởng hoàn toàn của chúng tôi."
+ court_flavor_events.10.A.tt1: "[advisor.GetName] vẫn trung thành."
+ court_flavor_events.10.A.tt2: "[advisor.GetName] phản bội lòng tin của chúng ta."
+ court_flavor_events.10.b: "Tốt nhất là đừng mạo hiểm. Hãy bắt giữ chúng!"
+ court_flavor_events.10.B.tt: "[advisor_liaisons_target_country.GetLongName] có thể phản đối hành động này."
+ 
+ court_flavor_events.11.title: "Sự phản bội"
+ court_flavor_events.11.desc: "[advisor.GetName] đã phản bội chúng ta! Một trong những đối thủ của hắn đã phát hiện ra bằng chứng không thể chối cãi rằng [advisor.GetSheHe] đã tiết lộ nhiều bí mật quốc gia cho [advisor_liaisons_target_country.GetLongName] trong khi giả vờ đại diện cho lợi ích của chúng ta. Thật không may, [advisor.GetSheHe] đã trốn sang bên kia biên giới trước khi chúng ta có thể bắt giữ [advisor.GetHerHim]."
+ court_flavor_events.11.a: "$common_string_this_is_not_good$"
+ 
+ court_flavor_events.12.title: "[from.GetAdjectiveWithNoTooltip] Kẻ đào ngũ!"
+ court_flavor_events.12.desc: "Một cá nhân đã đến trước [ROOT.GetCountry.GetGovernment.GetRulerTitle], khăng khăng rằng anh ta phải được lắng nghe. Theo anh ta, anh ta được tuyển dụng để phục vụ [from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] và đã nắm được thông tin vô cùng quan trọng đối với cả chúng tôi và [from.GetLongName]. Tự xưng là một người yêu nước [ROOT.GetCountry.GetAdjective], anh ta hiện đang cung cấp cho chúng tôi dịch vụ của mình cùng với thông tin mà theo anh ta là được thu thập một cách chuyên nghiệp từ các vòng tròn nội bộ nhất của [from.GetAdjectiveWithNoTooltip] triều đình và mang đến cho chúng tôi với rủi ro đáng kể đến tính mạng của anh ta."
+ court_flavor_events.12.a: "Những cống hiến của ông sẽ được ghi nhớ và tưởng thưởng."
+ opinion_court_events_annoyed: "Đã tiếp nhận kẻ phản bội"
+ court_flavor_events.12.b: "Chúng ta không cần những kẻ phản bội."
+ opinion_court_events_grateful: "Kẻ phản bội bị ruồng bỏ"
+ 
+ court_flavor_events.13.title: "Bị bắt quả tang"
+ court_flavor_events.13.desc: "Đại sứ [advisor_liaisons_target_country.GetAdjective] báo cáo rằng chính quyền [advisor_liaisons_target_country.GetAdjective] đã bắt giữ tên tội phạm [advisor.GetName], vì [advisor.GetSheHe] đã tìm cách phản bội lòng tin của chúng ta và đào tẩu sang [advisor_liaisons_target_country.GetLongName]. Ông ấy đảm bảo với chúng ta rằng bí mật của chúng ta được an toàn, và [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] của chúng ta đã hành động mà không có sự biết hoặc chấp thuận của [advisor_liaisons_target_country.GetAdjective]."
+ court_flavor_events.13.a: "Lòng biết ơn của chúng ta sẽ mãi trường tồn."
+ 
+ court_flavor_events.15.title: "Người nông dân bị giam cầm ở [from.GetLongNameWithNoTooltip]"
+ court_flavor_events.15.desc: "Chúng tôi được biết rằng [advisor.GetName], một người đồng hương của chúng ta từng làm việc tại tòa án [from.GetAdjective], đang bị giam giữ vì bị cáo buộc âm mưu tiết lộ bí mật nhà nước cho chúng ta. Mặc dù những cáo buộc này có vẻ đúng, nhưng một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] đã đứng ra bảo vệ họ và đang kiến ​​nghị [ROOT.GetCountry.GetGovernment.GetRulerTitle]:. [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] hỏi: 'Tại sao một thần dân trung thành lại bị giam cầm ở nước ngoài?' 'Chúng ta phải phản đối hành động này một cách mạnh mẽ và yêu cầu họ được trả tự do cho chúng ta.'"
+ court_flavor_events.15.a: "Chúng ta không thể bỏ rơi họ."
+ opinion_court_events_interfered: "Can thiệp vào công việc của chúng tôi"
+ court_flavor_events.15.b: "Chúng tôi sẽ không can thiệp."
+ 
+ court_flavor_events.16.title: "[advisor_liaisons_target_country.GetAdjectiveWithNoTooltip] Yêu cầu"
+ court_flavor_events.16.desc: "[advisor_liaisons_target_country.GetAdjective] [advisor_liaisons_target_country.GetGovernment.GetRulerTitle] đã gửi cho chúng tôi một bức thư giận dữ yêu cầu giải thích về việc bắt giữ kẻ phản bội: 'Chúng tôi nghe nói rằng các ông đang giam giữ một người đồng hương của chúng tôi vì bị cáo buộc phản bội lợi ích của các ông theo lệnh của chúng tôi. Chúng tôi có thể đảm bảo với các ông rằng điều này không đúng sự thật. Chúng tôi yêu cầu các ông thả [advisor.GetHerHim] ngay lập tức!'"
+ court_flavor_events.16.a: "Được thôi. Vậy thì cứ thế đi."
+ opinion_court_events_released_compatriot: "Đồng hương được thả"
+ court_flavor_events.16.b: "Chúng ta không được hành động trái với công lý."
+ opinion_court_events_held_compatriot: "Giam giữ đồng hương làm tù binh"
+ 
+ court_flavor_events.17.title: "Phản hồi [from.GetAdjective]"
+ court_flavor_events.17.desc: "[from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] đã đáp lại yêu cầu của chúng tôi: 'Để thể hiện thiện chí, bất chấp những bằng chứng buộc tội đáng kể chống lại họ, chúng tôi đã thả [advisor.GetName]. Chúng tôi hy vọng rằng các bạn sẽ nhìn nhận chúng tôi một cách thiện chí vì hành động này.'"
+ court_flavor_events.17.a: "Vừa kịp lúc."
+ 
+ court_flavor_events.18.title: "Phản hồi [from.GetAdjective]"
+ court_flavor_events.18.desc: "[from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] đã đáp lại yêu cầu của chúng tôi: 'Chúng tôi không thả những kẻ phạm tội phản quốc. [advisor.GetName] sẽ tiếp tục bị giam giữ.'"
+ court_flavor_events.18.a: "Bạn sẽ hối hận đấy."
+ 
+ court_flavor_events.20.title: "Các hoạt động chi tiêu đáng ngờ"
+ court_flavor_events.20.desc: "Thói quen chi tiêu của [advisor.GetName] đã gây ra một số nghi ngờ. [advisor.GetSheHe|U] đã chi tiêu một lượng tiền lớn - lớn hơn nhiều so với số tiền mà một người ở vị trí [advisor.GetHerHis] nên có - để phân phát quà tặng cho người dân địa phương [advisor.GetEstateType.GetName] ở khu vực [advisor.GetHerHis] quê hương và cải thiện cơ sở hạ tầng địa phương. Một cuộc điều tra đã tiết lộ sự thật: Thay vì phục vụ [ROOT.GetCountry.GetGovernment.GetRulerTitle] một cách tốt nhất [advisor.GetHerHis], [advisor.GetNameWithNoTooltip] đã chuyển hướng quỹ nhà nước đến [corrupt_advisor_location.GetName] để tăng cường sự nổi tiếng [advisor.GetHerHis] ở đó. Mặc dù điều này đã mang lại lợi ích cho nền kinh tế địa phương, nhưng những hành vi như vậy có thể gây tổn hại cho toàn tiểu bang nếu được dung túng."
+ court_flavor_events.20.a: "Làm ngơ."
+ court_flavor_events.20.b: "Bắt giữ [advisor.GetHerHim]!"
+ 
+ court_flavor_events.21.title: "Sự rời bỏ lương tâm"
+ court_flavor_events.21.desc: "Một bức thư từ [advisor.GetName] đã được tìm thấy trong số giấy tờ của [ROOT.GetCountry.GetGovernment.GetRulerTitle].\n\n#F Kính gửi [ROOT.GetCountry.GetGovernment.GetRulerTitle],\nTôi luôn phục vụ ngài và [ROOT.GetCountry.GetLongName] hết khả năng của mình. Tuy nhiên, với một trái tim nặng trĩu, tôi phải thông báo về việc từ chức của mình với tư cách là [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] của ngài. Việc tuyên chiến với [religious_enemy_country.GetLongName] đã vượt quá giới hạn - tôi không thể im lặng trước những tội ác của ngài đối với những người anh em tôn giáo của tôi nữa.\n\nTrân trọng,\n[advisor.GetNameWithNoTooltip]#!\n\n\nNhững nỗ lực tìm kiếm [advisor.GetHerHim] cho đến nay vẫn chưa thành công. Có vẻ như [advisor.GetSheHe] đã trốn khỏi đất nước."
+ court_flavor_events.21.a: "$common_string_this_is_not_good$"
+ 
+ court_flavor_events.22.title: "Trí tuệ ngoại quốc"
+ court_flavor_events.22.desc: "Trong khi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] có phần băn khoăn về ý tưởng một người nước ngoài làm việc cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] của họ, [advisor.GetCulture.GetName] [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle], [advisor.GetName] của chúng ta đã được ca ngợi rộng rãi vì đã mang đến những ý tưởng và phương pháp mới mẻ cho triều đình. Có vẻ như chúng ta vẫn có thể học hỏi được một vài điều từ nền văn hóa nước ngoài!"
+ court_flavor_events.22.a: "$common_string_good$"
+ 
+ court_flavor_events.25.title: "Máu mủ ruột thịt còn hơn cả nước lã?"
+ court_flavor_events.25.desc: "Cuộc chiến hiện tại với [advisor_enemy_country.GetLongName] đã gây ra một loạt âm mưu trong triều đình [ROOT.GetCountry.GetAdjective]. Một mặt, [advisor.GetName], [advisor.GetCulture.GetName] [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] của chúng ta, đã đề nghị lấy thông tin từ mạng lưới liên lạc của [advisor.GetHerHis] ở [advisor_enemy_country.GetLongNameWithNoTooltip] - một mạng lưới đáng kể, [advisor.GetSheHe] tuyên bố, bao gồm một số liên lạc thân cận với [advisor_enemy_country.GetGovernment.GetRulerTitle] - để hỗ trợ nỗ lực chiến tranh.\n\n Mặt khác, [advisor.GetHerHis] các đối thủ chính trị đã đặt ra nghi ngờ về lòng trung thành của [advisor.GetHerHis]. Họ lập luận rằng, bất chấp [advisor.GetHerHis] những cống hiến gương mẫu trước đây, chúng ta đơn giản là không thể tin tưởng một [advisor.GetCulture.GetNameWithNoTooltip] tham gia vào các cuộc thảo luận quan trọng của quốc gia vào thời điểm này. Do đó, họ yêu cầu [advisor.GetSheHe] bị trục xuất khỏi triều đình."
+ court_flavor_events.25.a: "Họ đúng rồi - hãy trục xuất [advisor.GetHerHim]!"
+ court_flavor_events.25.b: "Giữ lại thông tin [advisor.GetHerHim] - [advisor.GetHerHis] sẽ hữu ích."
+ 
+ court_flavor_events.26.title: "Báo cáo về [advisor_enemy_country.GetAdjectiveWithNoTooltip] Kế hoạch chiến tranh"
+ court_flavor_events.26.desc: "Bất chấp những nghi vấn xung quanh lòng trung thành [advisor.GetHerHis], [advisor.GetName] dường như đã giữ đúng lời hứa [advisor.GetHerHis]. Những báo cáo đầu tiên từ mạng lưới liên lạc [advisor.GetHerHis] đã được gửi đến, cung cấp cho chúng ta thông tin đáng kể về kế hoạch chiến tranh [advisor_enemy_country.GetAdjective]."
+ court_flavor_events.26.a: "$common_string_good$"
+ 
+ court_flavor_events.27.title: "[from.GetAdjectiveWithNoTooltip] Kẻ đào ngũ!"
+ court_flavor_events.27.desc: "Một cá nhân đã đến trước [ROOT.GetCountry.GetGovernment.GetRulerTitle], khăng khăng rằng ông ta phải được lắng nghe. Ông ta tuyên bố đã từng làm việc cho [from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] và đã biết được chi tiết về các kế hoạch chiến tranh [from.GetAdjective] chống lại [ROOT.GetCountry.GetLongName], quê hương của ông ta. Là một người tự xưng là [ROOT.GetCountry.GetAdjectiveWithNoTooltip] yêu nước, giờ đây ông ta đề nghị cung cấp cho chúng tôi những dịch vụ của mình cùng với thông tin này, mà theo ông ta là được thu thập một cách chuyên nghiệp từ các vòng tròn thân cận nhất của [from.GetAdjectiveWithNoTooltip] triều đình và được mang đến cho chúng tôi với rủi ro đáng kể đến tính mạng của ông ta."
+ court_flavor_events.27.a: "Những cống hiến của ông sẽ được ghi nhớ và tưởng thưởng."
+
+ court_flavor_events.28.title: "Sự phản bội"
+ court_flavor_events.28.desc: "[advisor.GetName] đã phản bội chúng ta! Bất chấp sự giám sát chặt chẽ của kẻ thù [advisor.GetHerHis], [advisor.GetSheHe] đã có thể vượt biên với những bản sao tài liệu quan trọng liên quan đến kế hoạch chiến tranh của chúng ta!"
+ court_flavor_events.28.a: "$common_string_this_is_not_good$"
+
+ court_flavor_events.30.title: "Thay đổi chính sách?"
+ court_flavor_events.30.desc: "[advisor.GetName] đã có được nhiều bạn bè trong triều đình [ROOT.GetCountry.GetAdjective] nhờ sự phục vụ tận tụy của [advisor.GetHerHis] với tư cách là [ROOT.GetCountry.GetGovernment.GetRulerTitle] [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] của [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Tuy nhiên, dường như điều ngược lại cũng xảy ra trong số những người đồng hương [advisor.GetHerHis] đang phục vụ [advisor_antiliaisons_target_country.GetAdjective]. [advisor_antiliaisons_target_country.GetGovernment.GetGovernmentType.GetName]: Ghen tị với vị thế của [advisor.GetHerHis], họ trách móc [advisor.GetHerHim] vì đã nhận việc làm trong số kẻ thù của [advisor.GetHerHis] và bắt đầu lan truyền tin đồn nghi ngờ về sự đáng tin cậy của [advisor.GetHerHis]. \n Lo lắng về vị thế của [advisor.GetHerHis] trong triều đình [ROOT.GetCountry.GetAdjectiveWithNoTooltip], [advisor.GetNameWithNoTooltip] đã trở thành một đối thủ gay gắt của [advisor_antiliaisons_target_country.GetAdjectiveWithNoTooltip]. [advisor_antiliaisons_target_country.GetGovernment.GetRulerTitle] [advisor.GetSheHe|U] đã liên minh với một số cá nhân cùng chí hướng để kêu gọi lập trường cứng rắn hơn chống lại [advisor_antiliaisons_target_country.GetLongNameWithNoTooltip]."
+ court_flavor_events.30.a: "[advisor.GetSheHe|U] nói đúng - cần phải thay đổi chính sách."
+ advisor_antiliaisons: "Lập trường cứng rắn"
+ advisor_spurious_accusations: "Những cáo buộc sai sự thật"
+ court_flavor_events.30.b: "Quan hệ xấu đi sẽ không có lợi cho chúng ta."
+ 
+ court_flavor_events.31.title: "Cố vấn hay can thiệp"
+ court_flavor_events.31.desc: "Tai mắt của chúng tôi ở [from.GetLongName] báo cáo rằng [from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] gần đây đã có lập trường cứng rắn hơn đối với [ROOT.GetCountry.GetLongName]. Có vẻ như sự thay đổi chính sách này phần lớn là do [advisor.GetName], một [from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetCabinetMemberTitle], người lo lắng về việc [advisor.GetHerHis] phải ra hầu tòa [from.GetAdjectiveWithNoTooltip], đã đưa ra nhiều cáo buộc khác nhau chống lại chúng tôi và kích động một phản ứng mạnh mẽ đối với những hành động gây hấn được cho là của chúng tôi."
+ court_flavor_events.31.a: "Sao lại nhỏ thế...!"
+ 
+ court_flavor_events.32.title: "Cố vấn hay can thiệp"
+ court_flavor_events.32.desc: "Mặc dù chúng tôi không ủng hộ dự án [advisor.GetHerHis] nhằm gieo rắc bất hòa giữa chúng tôi và [advisor_antiliaisons_target_country.GetLongName], [advisor.GetName] vẫn không từ bỏ nỗ lực [advisor.GetHerHis]. Có vẻ như [advisor.GetSheHe] đã thu hút được một lượng lớn những cá nhân có ảnh hưởng ủng hộ lập trường của [advisor.GetHerHis] và đang khẩn thiết kêu gọi thay đổi chính sách. Họ đang lan truyền thông điệp của mình, dường như nhận được sự hưởng ứng mạnh mẽ từ người dân, bằng mọi cách trong khả năng của họ. Đi ngược lại ý muốn của họ có thể gặp rủi ro."
+ court_flavor_events.32.a: "Có lẽ [advisor.GetSheHe] nói đúng."
+ court_flavor_events.32.b: "Không có nghĩa là không."
+ 
+ court_flavor_events.35.title: "[exile_country.GetAdjectiveWithNoTooltip] Lưu đày"
+ court_flavor_events.35.desc: "[advisor.GetName], một người lưu vong chính trị từ [exile_country.GetLongName], đã xuất hiện tại triều đình của chúng ta. Anh ta đề nghị phục vụ [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetNameWithNoTooltip] để đổi lấy sự bảo vệ khỏi [exile_country.GetAdjectiveWithNoTooltip] [exile_country.GetGovernment.GetRulerTitle]. Chúng ta có nên tiếp nhận anh ta không?"
+ court_flavor_events.35.a: "Những dịch vụ của anh ấy sẽ rất hữu ích."
+ opinion_took_in_exiles: "Đã tiếp nhận những người lưu vong"
+ court_flavor_events.35.b: "Chúng tôi không có chỗ cho anh ta."
+ opinion_turned_away_exiles: "Những người bị trục xuất"
+ 
+ court_flavor_events.36.title: "[exile_country.GetAdjectiveWithNoTooltip] Những kẻ lưu vong"
+ court_flavor_events.36.desc: "[advisor.GetName] biết ơn vì được cấp tị nạn tại tòa án [ROOT.GetCountry.GetAdjective]. Tuy nhiên, [advisor.GetSheHe] gần đây đã lưu ý rằng có rất nhiều nhân vật [exile_country.GetAdjective] nổi tiếng khác đang nắm giữ vị trí [advisor.GetHerHis] - những người có trí tuệ và tầm ảnh hưởng lớn, [advisor.GetSheHe] khẳng định. Sẽ rất hữu ích nếu cho phép họ tham gia vào tòa án của chúng ta, nếu chúng ta muốn tăng cường sự phản đối đối với tham vọng của [exile_country.GetAdjectiveWithNoTooltip]."
+ court_flavor_events.36.a: "Chúng tôi sẽ tiếp nhận họ."
+ court_flavor_events.36.b: "Chúng tôi không còn chỗ cho thêm người bị lưu đày nữa."
+ 
+ court_flavor_events.37.title: "Những người lưu vong ở [from.GetLongNameWithNoTooltip]"
+ court_flavor_events.37.desc: "Tai mắt của chúng tôi ở [from.GetLongName] báo cáo rằng họ đã tiếp nhận nhiều kẻ thù chính trị của chúng tôi, những người trước đây đã bị trục xuất khỏi triều đình [ROOT.GetCountry.GetAdjective] hoặc chọn tìm kiếm cơ hội ở nơi khác. Hiện tại, họ đang thúc đẩy hành động mạnh mẽ chống lại chế độ [ROOT.GetCountry.GetAdjectiveWithNoTooltip] " hiện tại " và đang tích cực hỗ trợ [from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] để đạt được mục tiêu đó."
+ court_flavor_events.37.a: "Sao chúng dám chứ!"
+ opinion_hosting_exiles: "Nơi trú ẩn cho người lưu vong"
+ 
+ 
+ court_flavor_events.39.title: "Dị giáo trong [heathen_advisor_country.GetLongNameWithNoTooltip]"
+ court_flavor_events.39.desc: "Chúng tôi được biết rằng [heathen_advisor_country.GetAdjective] [heathen_advisor_country.GetGovernment.GetRulerTitle] đang che chở một kẻ dị giáo trong [heathen_advisor_country.GetGovernment.GetRuler.GetHerHis] triều đình. [heathen_advisor_country.GetGovernment.GetRuler.GetHerHis|U] [heathen_advisor_country.GetGovernment.GetCabinetMemberTitle], [advisor.GetName] đã quay lưng lại với giáo huấn của Giáo hoàng và công khai tuyên bố tuân theo đức tin [advisor.GetReligion.GetName] - trong quá trình đó lan truyền những lời dối trá độc ác chống lại Đức Thánh Cha."
+ court_flavor_events.39.a: "Không thể chấp nhận được! Chúng ta phải phản đối."
+ opinion_interfering_pope: "Giáo hoàng can thiệp"
+ court_flavor_events.39.b: "Chúng ta sẽ làm ngơ."
+ 
+ court_flavor_events.40.title: "Những yêu cầu của Giáo hoàng"
+ court_flavor_events.40.desc: "Một phái đoàn [GetCountry('PAP').GetAdjective] đã đến. Với vẻ mặt nghiêm nghị, họ thông báo với chúng tôi rằng [target_pope.GetHisHerFormal] [target_pope.GetName] đã biết được rằng chúng tôi đang che chở một kẻ dị giáo trong [ROOT.GetCountry.GetGovernment.GetFlavorRank] của mình. Họ yêu cầu chúng tôi giao [advisor.GetHerHim] cho tòa án dị giáo. Nếu không, [target_pope.GetShortNameWithNoTooltip] sẽ coi chúng tôi đã từ bỏ Con đường Chân chính và sẽ buộc phải thực hiện mọi biện pháp cần thiết chống lại chúng tôi."
+ court_flavor_events.40.a: "Đưa [advisor.GetHerHim] đây."
+ opinion_bowed_to_papal_demand_advisor: "Tuân phục trước yêu cầu của Giáo hoàng"
+ court_flavor_events.40.b: "Chúng tôi sẽ không khuất phục trước áp lực của Giáo hoàng."
+ 
+ opinion_rejected_papal_demand_advisor: "Chứa chấp một kẻ dị giáo"
+ court_flavor_events.41.title: "[heathen_advisor_country.GetLongNameWithNoTooltip] Tuân thủ"
+ court_flavor_events.41.desc: "[heathen_advisor_country.GetAdjective] [heathen_advisor_country.GetGovernment.GetRulerTitle] xin lỗi vì đã thuê tên dị giáo, hắn sẽ bị dẫn đến đây trong xiềng xích, những lời dối trá của hắn sẽ bị dập tắt mãi mãi!"
+ court_flavor_events.41.a: "$common_string_good$"
+ 
+ court_flavor_events.42.title: "[heathen_advisor_country.GetLongNameWithNoTooltip] Thách thức quyền lực của chúng tôi"
+ court_flavor_events.42.desc: "[heathen_advisor_country.GetAdjective] [heathen_advisor_country.GetGovernment.GetRulerTitle] bày tỏ sự tức giận trước yêu cầu của chúng tôi, mà [heathen_advisor_country.GetGovernment.GetRuler.GetSheHe] lại cả gan tuyên bố là vượt quá thẩm quyền của chúng tôi - như thể Giáo hoàng không phải là người phân xử mọi vấn đề tâm linh trong thế giới Kitô giáo. Cái ác thực sự đã chiếm lấy [heathen_advisor_country.GetLongName]."
+ court_flavor_events.42.a: "Họ đã bị dẫn dắt sai đường."

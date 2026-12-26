@@ -1,0 +1,77 @@
+﻿l_english: 
+ 
+  coup_attempt.1.title: "Sắt và Sự phản bội"
+  coup_attempt.1.desc: "Không khí đặc quánh những lời thì thầm phản bội. Một âm mưu đã bén rễ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, nhằm lật đổ sự cai trị của [target_character.GetName]. Các cận thần thì thầm sau cánh cửa đóng kín, và chính nền tảng của [ROOT.GetCountry.GetFlavorRank] chúng ta đang lung lay. Chúng ta phải hành động nhanh chóng và dứt khoát trước khi tội phản quốc biến thành đổ máu. Nếu chúng ta không huy động những người được ủy thác, những kẻ âm mưu sẽ càng táo bạo hơn, tấn công khi chúng ta dễ bị tổn thương nhất, gây ra sự bất ổn kéo dài."
+  coup_attempt.1.a: "Hãy truy quét và tiêu diệt những kẻ âm mưu!"
+  explain_coup_attempt_tt: "Cấp quyền truy cập vào [ShowGenericActionName('conduct_investigation')], [ShowGenericActionName('call_private_council')], và [ShowGenericActionName('execute_court_member')] [disaster|e] [actions|e]\n"
+  explain_coup_attempt_2tt: "Chúng ta có thể giành chiến thắng trong [disaster|e] này bằng cách tăng cường [legitimacy|e] hoặc loại bỏ tất cả những kẻ âm mưu trong vòng #Y 5#! năm hoặc trước khi chúng thành công trong việc ám sát [target_character.GetNameWithNoTooltip]"
+
+  coup_attempt.2.title: "Âm mưu ngày càng lan rộng"
+  coup_attempt.2.desc: "Các báo cáo về tội phản quốc ngày càng nhiều, và [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đang trở thành một ổ rắn độc. Mỗi ngày đều xuất hiện những tin đồn về những kẻ đào ngũ mới và những liên minh bí mật. Những kẻ từng thề trung thành giờ đây đang âm mưu trong những hành lang tối tăm. Cuộc khủng hoảng đang ngày càng trầm trọng, và chẳng mấy chốc nó có thể vượt khỏi tầm kiểm soát của chúng ta. Đã đến lúc phải hành động và loại bỏ những kẻ đang tìm cách gieo rắc chất độc!"
+  coup_attempt.2.a: "Bọn kền kền đang lượn lờ quanh ngai vàng."
+  conspiracy_grows_tt: "Một trong số [characters|e] của chúng ta đã gia nhập [ShowDisasterName('coup_attempt')] chống lại chúng ta."
+
+  coup_attempt.3.title: "Kẻ chủ mưu bị vạch trần"
+  coup_attempt.3.desc: "Một gián điệp trong hàng ngũ của chúng ta đã phát hiện ra một nhân vật chủ chốt trong âm mưu chống lại [target_character_2.GetName]. Kẻ phản bội, [target_character_1.GetName], đã bí mật hoạt động để phá hoại sự cai trị của chúng ta, nhưng [target_character_1.GetHerHis] số phận giờ đây nằm trong tay chúng ta. Chúng ta có nên trừng trị [target_character_1.GetHerHim] để răn đe những người khác, hay nên moi thêm thông tin? Chúng ta có thể sẽ khám phá ra nguồn gốc sâu xa hơn của tội phản quốc này."
+  coup_attempt.3.a: "Thực thi [target_character_1.GetHerHim]!"
+  coup_attempt.3.b: "Hãy tha mạng sống cho [target_character_1.GetHerHis]."
+  coup_attempt.3.c: "Buộc [target_character_1.GetHerHim] phải tiết lộ những kẻ đồng mưu tiềm năng!"
+  coup_attempts_3_b_tt: "[target_character_1.GetShortNameWithNoTooltip] sẽ ngừng [target_character_1.GetHerHis] hỗ trợ cho cuộc đảo chính và sẽ dẫn đến việc xử tử hai #Y kẻ đồng mưu tiềm năng #! [characters|e] trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta"
+  conspirators_exposed_tt: "Một cuộc điều tra sẽ được tiến hành để tìm ra những kẻ đồng mưu tiềm năng."
+  target_character_1_flees: "[target_character_1.GetSheHe|U] trốn ra nước ngoài"
+  cease_activities_and_stay: "\n[target_character_1.GetSheHe|U] vẫn ở trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi và chấm dứt [target_character_1.GetHerHis] các hoạt động âm mưu"
+
+  coup_attempt.4.title: "Điều tra tại [SCOPE.sCountry('actor').GetGovernment.GetCourtTitle]"
+  coup_attempt.4.desc: "Các đặc vụ của chúng ta, dưới sự giám sát chặt chẽ của [target_character_2.GetName], đã bắt đầu một cuộc điều tra sâu rộng và nguy hiểm. Họ lùng sục khắp các hành lang một cách lịch sự, lắng nghe những bí mật thì thầm và theo dõi từng lời nói hớ hênh nhỏ nhất. Mọi tương tác đều bị xem xét kỹ lưỡng, và không ai thoát khỏi sự nghi ngờ. Nhưng càng đào sâu, chúng ta càng tạo ra nhiều kẻ thù. Những phát hiện mới nhất của họ thực sự đáng kinh ngạc, cho thấy [target_character_1.GetName] là một thành viên quan trọng của âm mưu!"
+  target_character_1_ends_support_tt: "[target_character_1.GetNameWithNoTooltip] sẽ ngừng [target_character_1.GetHerHis] hỗ trợ cuộc đảo chính một cách hòa bình"
+
+  coup_attempt.5.title: "[ROOT.GetCountry.GetGovernment.GetAdjective|U] Sự phản bội"
+  coup_attempt.5.desc: "Một tiết lộ gây sốc đã làm rung chuyển [ROOT.GetCountry.GetGovernment.GetCourtTitle]! Có vẻ như [target_character_2.GetName] của chúng ta nằm trong số những kẻ âm mưu. Dòng máu của chúng ta đã bị đầu độc bởi tội phản quốc. Liệu chúng ta có dám mạo hiểm vạch trần những giao dịch mờ ám của [target_character_2.GetHerHis], hay việc [target_character_2.GetHerHis] bị xử tử sẽ xé tan [ROOT.GetCountry.GetFlavorRank] ra?"
+  coup_attempt.5.a: "Phơi bày các kế hoạch [target_character_2.GetHerHis]."
+  coup_attempt.5.b: "Chặt đầu [target_character_2.GetHerHis] đi!"
+  coup_attempt.5.c: "Chúng ta không thể mạo hiểm với đường [ROOT.GetCountry.GetGovernment.GetAdjective]."
+
+
+  coup_attempt.6.title: "Hội đồng tư nhân của [GetCurrentYear]"
+  coup_attempt.6.desc: "Một cuộc họp bí mật của các thành viên có ảnh hưởng nhất trong các điền trang đã được sắp xếp, nơi các thỏa thuận bí mật và các cuộc đàm phán thì thầm có thể quyết định số phận của chúng ta [ROOT.GetCountry.GetFlavorRank]. Một số người đòi tiền và đặc quyền, những người khác đề nghị thỏa hiệp. Dù chúng ta đưa ra quyết định nào, chúng ta cũng phải cân bằng giữa sự ổn định nội bộ và quyền lực của mình. Việc lựa chọn dựa vào hội đồng này chắc chắn sẽ làm lộ ra tên của một số kẻ âm mưu đồng thời củng cố quyền lực của các điền trang về lâu dài."
+  coup_attempt.6.a: "Tuyệt vời, mức giá đó hoàn toàn xứng đáng."
+  coup_attempt.6.b: "Nghĩ lại thì..."
+  conspirator_names_exposed_tt: "Tên của một số kẻ âm mưu sẽ được tiết lộ trong phần tiếp theo [event|e]"
+
+  coup_attempt.7.title: "Danh tính những kẻ chủ mưu bị vạch trần"
+  coup_attempt.7.desc: "Thông qua những mưu đồ của hội đồng tư nhân, kết hợp với hối lộ và điều tra kỹ lưỡng, chúng ta đã có được tên của những kẻ âm mưu chống lại chúng ta. Số phận của chúng giờ đây do chúng ta quyết định. Một số cố vấn của chúng ta ủng hộ ý tưởng thanh trừng nhanh chóng những kẻ âm mưu như [target_character_2.GetName] và [target_character_2.GetHerHis]. Tuy nhiên, những người khác lại đề xuất con đường khoan hồng, giữ những nhân vật nguy hiểm này ở gần để thao túng họ sau này?"
+  coup_attempt.7.desc_b: "Nhờ nỗ lực của hội đồng tư nhân, chúng ta đã phát hiện ra danh tính của một kẻ phản bội đang âm mưu chống lại chúng ta. [target_character_2.GetName] hiện đang nằm trong tay chúng ta. Một số cố vấn thúc giục xử tử ngay lập tức, lập luận rằng để một mối đe dọa như vậy còn sống là quá nguy hiểm. Tuy nhiên, những người khác đề xuất một cách tiếp cận thận trọng hơn, tin rằng tha mạng cho [target_character_2.GetHisHer] có thể cho phép chúng ta thao túng [target_character_2.GetHerHim] theo hướng có lợi cho mình."
+  coup_attempt.7.a: "Giết chúng đi. Giết hết chúng đi!"
+  coup_attempt.7.b: "Hãy khoan hồng cho họ, chúng ta cần họ."
+  coup_attempt.7.c: "Giết [target_character_2.GetHerHim]!"
+  coup_attempt.7.d: "Ban ân xá [target_character_2.GetHerHim]."
+  conspirators_will_stick_around_absolved_tt: "Những kẻ chủ mưu nói trên sẽ được tha bổng, đầu của chúng sẽ vẫn còn trên vai, ít nhất là hiện tại..."
+  conspirators_will_stick_around_absolved_2_tt: "[target_character_2.GetNameWithNoTooltip] sẽ được tha tội [target_character_2.GetHisHer], [target_character_2.GetHisHer] đầu sẽ vẫn còn trên vai [target_character_2.GetHisHer], ít nhất là hiện tại..."
+
+  coup_attempt.8.title: "Âm mưu ám sát"
+  coup_attempt.8.desc: "Một nhóm sát thủ, chắc chắn được tài trợ bởi những kẻ âm mưu bí ẩn, đã thực hiện một âm mưu táo bạo nhằm ám sát [target_character_1.GetName]! Hành động này là đỉnh điểm của nhiều tháng nỗ lực, nhằm mục đích làm suy yếu sự cai trị của chúng ta và chấm dứt triều đại của [target_character_1.GetShortNameWithNoTooltip]!"
+  coup_attempt.8.a: "Bọn lưu manh!"
+  this_will_end_the_coup_disaster_tt: "Điều này sẽ kết thúc [ShowDisasterName('coup_attempt')] [disaster|e] #R một cách tiêu cực#!"
+
+
+  coup_attempt.9.title: "Thi hành án tử hình đối với kẻ âm mưu?"
+  coup_attempt.9.desc.conspirator: "[target_character_2.GetName] đã bị xử tử. Người dân vui mừng trước sự trừng phạt dành cho kẻ phản bội khét tiếng, và [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta giờ đây thở phào nhẹ nhõm vì công lý đã được thực thi. Có lẽ đây không phải là cái đầu cuối cùng phải rơi xuống để ngai vàng được an toàn dưới thời [target_character.GetName], nhưng dù sao đây cũng là một bước tiến đúng hướng."
+  coup_attempt.9.desc.innocent: "Than ôi! Đao phủ quá vui mừng khi giáng lưỡi rìu xuống cổ một người vô tội và do đó một sai lầm nghiêm trọng đã xảy ra! Dường như [target_character_2.GetName] vô tội, nhưng đầu của [target_character_2.GetHerHis] giờ nằm dưới chân chúng ta. [ROOT.GetCountry.GetGovernment.GetCourtTitle] thì thầm trong sợ hãi, và niềm tin vào sự cai trị của [target_character.GetName] bị lung lay."
+  coup_attempt.9.a: "Chúng ta đã làm gì vậy? [target_character_2.GetSheHe|U] vô tội!"
+  coup_attempt.9.b: "Đầu của kẻ phản bội sẽ được treo trên tường nhà ta!"
+  because_they_are_consort_or_heir_tt: "Do tầm quan trọng của người vô tội [target_character_2.GetShortNameWithNoTooltip]:"
+
+  coup_attempt.100.title: "Những bóng hình còn vương lại"
+  coup_attempt.100.desc: "Cuộc đảo chính chưa bị dập tắt, và sự bất mãn tiếp tục lan rộng và âm ỉ trong bóng tối. Những kẻ chủ mưu có thể đang ngủ yên, nhưng tư tưởng của chúng vẫn còn đó, đầu độc tâm trí những người còn lại. Nếu chúng ta không cảnh giác, lịch sử có thể sẽ lặp lại."
+  coup_attempt.100.a: "Chúng ta sẽ phải chuẩn bị cho nỗ lực tiếp theo của họ."
+  inconclusive_end_5_years_tt: "Những kẻ âm mưu không bị loại bỏ kịp thời, nhưng chúng cũng không hành động chống lại [target_character.GetName]. [disaster|e] kết thúc #R không có kết luận#! và có thể kích hoạt lại sau #Y 5#! năm"
+  murdered_ending_tt: "Những kẻ âm mưu đã thành công trong việc ám sát [target_character_2.GetName]. Chỉ có thời gian mới cho biết liệu [target_character.GetName] có phải là con rối của những kẻ âm mưu hay không."
+  conspirator_crowned_tt: "Một trong những kẻ âm mưu, [ROOT.GetCountry.GetGovernment.GetRuler.GetName], đã được phong vương [ruler|e]"
+
+  coup_attempt.101.title: "Kết thúc âm mưu"
+  coup_attempt.101.desc: "Với việc khôi phục tính hợp pháp, sự cai trị của [target_character.GetName] vẫn vững chắc. Nhân dân ủng hộ chúng ta, và không ai dám thách thức quyền lực của chúng ta. Chúng ta đã thoát khỏi bóng tối và trở nên mạnh mẽ hơn trước!"
+  coup_attempt.101.a: "Không ai dám thách thức danh tiếng của chúng tôi!"
+
+  coup_attempt.200.title: "Bình minh của một kỷ nguyên mới"
+  coup_attempt.200.desc: "Trật tự cũ đã sụp đổ, và từ đống tro tàn trỗi dậy một tầm nhìn mới cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Âm mưu, dù đẫm máu, đã định hình lại con đường phía trước, tước bỏ quyền lực và ảnh hưởng của chế độ quân chủ cũ. Giờ đây, chúng ta phải nắm bắt thời cơ này và vạch ra con đường của mình vào một tương lai bất định, dù nó có vẻ bất ngờ và hấp dẫn đến đâu!"
+  coup_attempt.200.a: "Tương lai là điều chưa thể đoán trước!"

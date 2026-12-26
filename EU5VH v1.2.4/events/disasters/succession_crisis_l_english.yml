@@ -1,0 +1,76 @@
+﻿l_english: 
+
+#Events
+ succession_crisis.1.title: "Cuộc tranh giành vương miện [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
+ succession_crisis.1.desc: "Nhiều năm quản lý yếu kém, mưu đồ triều đình và sự cai trị bất ổn đã gieo mầm cho sự sụp đổ của chúng ta! Như những bóng ma trong hoàng hôn, nhiều cá nhân nổi bật với tham vọng [ROOT.GetCountry.GetGovernment.GetAdjective] đã tập hợp lại trong một nỗ lực nhỏ nhen nhằm nâng [scope_pretender.GetName] lên làm người cai trị hợp pháp của [ROOT.GetCountry.GetLongName]."
+ succession_crisis.1.a: "Mang cho tôi cái đầu [scope_pretender.GetHerHis] cắm trên cọc!"
+ succession_crisis.1.tt: "Một số [provinces|e] người không hài lòng với quy tắc của chúng tôi sẽ tham gia vào sự nghiệp của [scope_pretender.GetNameWithNoTooltip]"
+ 
+ succession_crisis.2.title: "Phe đối lập địa phương"
+ succession_crisis.2.desc: "Mặc dù việc cai trị ở [target_ruler.GetName] còn nhiều điều đáng bàn, nhưng tình hình ở những nơi như [target_province.GetName] đã xuống đến mức thấp chưa từng thấy. Gia súc gầy trơ xương, nạn đói và sự suy đồi hoành hành trên đường phố của một tỉnh từng hùng mạnh. Vì vậy, nông dân đã cầm vũ khí đòi bồi thường trực tiếp từ chính vương triều!"
+ succession_crisis.2.a: "Bọn phản bội khốn kiếp!"
+ succession_crisis.2.b: "Chúng ta phải nhượng bộ trước yêu cầu của họ..."
+ every_location_loses_sat_and_joins_rebel_tt: "Mọi tài sản [location|e] trong [target_province.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e] và ủng hộ tuyên bố của [scope_pretender.GetName] về ngai vàng của chúng ta"
+ 
+ succession_crisis.3.title: "Một vị bộ trưởng tháo vát"
+ succession_crisis.3.desc: "Có thể nói rằng, bất chấp những nỗ lực tốt nhất của nhà lãnh đạo, phần lớn các chính sách có lợi đều đến từ những người như các cố vấn của chúng ta. Những cá nhân như [target_character.GetName] đã tự mình gánh vác trách nhiệm dẫn dắt [ROOT.GetCountry.GetLongName] vượt qua thời kỳ khó khăn này..."
+ succession_crisis.3.a: "[target_character.GetHerHis|U] nỗ lực sẽ củng cố [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]!"
+ succession_crisis.3.b: "Hãy cho phép [target_character.GetShortNameWithNoTooltip] tiếp tục làm việc tại các tỉnh của chúng tôi."
+ 
+ succession_crisis.4.title: "Thử thách bản lĩnh"
+ succession_crisis.4.desc: "Con người quả thực là sản phẩm của bản chất và sự giáo dục. Vì vậy, tình hình gần đây ở biên giới đã gây ra nhiều khó khăn khi các cuộc nổi dậy lan rộng trong nhân dân ta. Tuy nhiên, hy vọng vẫn còn đó, bởi từ trong ngọn lửa bùng lên một gương mặt mới đầy năng lực, sẵn sàng phục vụ và hỗ trợ chúng ta trong thời điểm khó khăn này."
+ succession_crisis.4.a: "Grant [target_character.GetHerHim] một vị trí trong chính quyền của chúng tôi."
+ succession_crisis.4.b: "[target_character.GetSheHe|U] sẽ làm tốt hơn trong quân đội."
+  
+ succession_crisis.5.title: "Ủng hộ Chính quyền của chúng ta"
+ succession_crisis.5.desc: "Bất chấp những nỗ lực hết sức của chính quyền trung ương nhằm phá hoại những gì còn lại của danh tiếng của chúng ta trên khắp các tỉnh thành, nhiều thay đổi chính sách gần đây của chúng ta đã không bị bỏ ngoài tai. Người dân, đặc biệt là trên khắp lãnh thổ [target_province.GetName], đã chú ý và gửi thư phản hồi, cảm ơn chúng ta vì đã lắng nghe lời thỉnh cầu của họ và chăm sóc họ cùng gia đình, đồng thời bày tỏ lòng trung thành của họ với [ROOT.GetCountry.GetGovernment.GetRuler.GetName]."
+ succession_crisis.5.a: "Họ hoàn toàn có lý khi tin tưởng chúng ta!"
+ succession_crisis.5.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] là người xứng đáng nắm giữ vương miện của chúng ta!"
+ every_location_gains_sat_and_loses_rebel_tt: "Mọi địa điểm thuộc sở hữu tại [target_province.GetName] sẽ nhận được [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction|e] và lên án sự ủng hộ của họ đối với [target_character.GetName] trên ngai vàng của chúng ta"
+ 
+ succession_crisis.6.title: "Yêu cầu gửi tới [target_country.GetNameWithNoTooltip]"
+ succession_crisis.6.desc: "[ROOT.GetCountry.GetLongName] hiện đang trải qua một thời kỳ rất hỗn loạn, khi [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ShowDisasterName('succession_crisis')] của chúng ta đe dọa xé nát [ROOT.GetCountry.GetFlavorRank]. Những kẻ giả mạo ngày càng mạnh lên, và chẳng bao lâu nữa chúng có thể tấn công vào trung tâm [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] của chúng ta. Thời điểm tuyệt vọng cần có đồng minh, vì vậy chúng ta có thể cử một sứ giả đến [target_country.GetName], cầu xin sự giúp đỡ. Nếu [ROOT.GetCountry.GetFlavorRank] của chúng ta sụp đổ, điều đó sẽ đồng nghĩa với sự hủy diệt và diệt vong cho [target_character1.GetName] và [target_character1.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
+ succession_crisis.6.a: "Hãy yêu cầu một khoản vay cạnh tranh."
+ succession_crisis.6.b: "Hãy đề nghị đổi lãnh thổ của chúng tôi lấy lãnh thổ của bạn."
+ succession_crisis.6.c: "Chúng tôi không cần sự giúp đỡ."
+ if_they_accept_a_tt: "Nếu họ chấp nhận, những điều sau đây sẽ xảy ra:"
+ sc_seek_foreign_aid_tt: "Người được chọn [country|e] có thể đề nghị hỗ trợ có điều kiện hoặc một thỏa thuận ngừng bắn để đổi lấy điều gì đó"
+ 
+ succession_crisis.7.title: "Yêu cầu hỗ trợ"
+ succession_crisis.7.desc: "Một phái viên từ [target_character1.GetName] đã đến, yêu cầu hỗ trợ trong nỗ lực của [target_character1.GetHerHis] nhằm dập tắt cuộc [ShowDisasterName('succession_crisis')] đang diễn ra ở [target_country2.GetName]. Trong thời kỳ khó khăn và bất ổn, việc thiết lập và duy trì mối quan hệ vững chắc với các nước láng giềng có ảnh hưởng là vô cùng quan trọng. Thông qua phái viên [target_character1.GetHerHis], [target_character1.GetShortNameWithNoTooltip] đã đề xuất các điều khoản mà theo đó [target_character1.GetSheHe] có thể nhận được một số viện trợ rất cần thiết."
+ succession_crisis.7.a: "Ký vào bản đề xuất."
+ succession_crisis.7.c: "Chúng ta không thể chấp nhận điều đó."
+ 
+ succession_crisis.8.title: "Cuốn hút lịch sử triều đại của chúng ta"
+ succession_crisis.8.desc: "Làm việc không ngừng nghỉ ngày đêm, [target_character2.GetName] đã tạo ra một thành tựu văn học tuyệt vời kể một câu chuyện huy hoàng về những khoảnh khắc vĩ đại nhất của triều đại [target_dynasty.GetName]. Phản ánh sự vĩ đại, huy hoàng và năng khiếu nghệ thuật của chúng ta, đây chỉ là biểu hiện mới nhất của nền văn hóa ưu việt của chúng ta, để ghi nhớ lịch sử và bảo vệ tương lai của chúng ta trước tất cả những kẻ muốn lật đổ [target_character1.GetName]."
+ succession_crisis.8.a: "Chúng ta hãy hy vọng điều này sẽ củng cố thêm quyền lực của chúng ta."
+ scales_with_art_quality_tt: "Lượng [legitimacy|e] thu được phụ thuộc rất nhiều vào chất lượng của [work_of_art|e] do [target_character.GetNameWithNoTooltip] tạo ra."
+ 
+ succession_crisis.9.title: "Trợ giúp từ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+ succession_crisis.9.desc: "Phong trào của [succession_crisis_pretender_scope.GetName] đã thu hút được sự ủng hộ trong [ROOT.GetCountry.GetFlavorRank] của chúng ta, vốn đang đứng trên bờ vực sụp đổ. Những [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] từng ủng hộ ngai vàng của chúng ta giờ đây buộc phải đối mặt với những nguy hiểm do cuộc nổi dậy ngày càng lớn mạnh gây ra. Nhiều người trong [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nhận ra rằng đất đai và đặc quyền của họ gắn liền với sự tiếp nối dòng dõi [ROOT.GetCountry.GetGovernment.GetAdjective] của chúng ta, và do đó, một phe phái đã tập hợp lại để bảo vệ chúng ta. Với tùy tùng cá nhân và những người ủng hộ trung thành, họ hỗ trợ chống lại lực lượng của những kẻ tiếm quyền. Tuy nhiên, đổi lại, họ mong muốn có ảnh hưởng lớn hơn đối với việc cai trị của chúng ta."
+ succession_crisis.9.a: "Chúng ta cần họ."
+ succession_crisis.9.b: "Đừng đổi mối nguy này lấy mối nguy khác!"
+ succession_crisis_9_tt: "Nhiều thành viên của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')] $shared_conditional_support_key$"
+ shared_conditional_support_key: "[pops|e] những người ủng hộ kẻ giả mạo sẽ thay đổi lòng trung thành của họ để đổi lấy một [estate_privilege|e] mới cho [estate|e] của họ"
+ 
+ succession_crisis.10.title: "Trợ giúp từ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
+ succession_crisis.10.desc: "Ngay cả khi người dân của chúng ta bị chia rẽ về sự ủng hộ dành cho [succession_crisis_pretender_scope.GetName], những người trung thành vẫn trông cậy vào [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] để được hướng dẫn. Nhận thấy mối nguy hiểm do [ROOT.GetCountry.GetFlavorRank] bị chia rẽ gây ra, các nhà lãnh đạo của họ giờ đây đã bước ra, bày tỏ sự ủng hộ của mình. \n\n Để đổi lấy một đặc quyền mới, các nhà thuyết giáo của họ sẽ tố cáo kẻ mạo danh là kẻ tiếm quyền, kêu gọi người dân khẳng định lại lòng trung thành của họ với [target_character1.GetName]. Họ lập luận rằng chỉ thông qua đức tin thì [ROOT.GetCountry.GetFlavorRank] mới có thể được bảo tồn và phục hồi."
+ succession_crisis.10.a: "Chúng ta còn lựa chọn nào khác?"
+ succession_crisis.10.b: "Chúng ta không thể chấp nhận những nhượng bộ này!"
+ succession_crisis_10_tt: "Nhiều thành viên của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('clergy_estate')] $shared_conditional_support_key$"
+ 
+ succession_crisis.11.title: "Trợ giúp từ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]"
+ succession_crisis.11.desc: "Trong khi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] mài dao găm và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] rao giảng về trật tự thần thánh, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] lại có cách tiếp cận thực dụng hơn. Coi cuộc khủng hoảng là mối đe dọa đối với thương mại và sự thịnh vượng, họ đề xuất một giải pháp. \n\n Theo các thành viên có ảnh hưởng và nổi loạn nhất của họ, họ có thể dễ dàng bị xoa dịu để chuyển phe. Đổi lại, họ yêu cầu những đặc quyền mới, thiết lập một cơ sở hỗ trợ vững chắc ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [target_character1.GetName]. Một lời đề nghị hấp dẫn, nhưng về lâu dài có thể làm suy yếu chính quyền trung ương."
+ succession_crisis.11.a: "Chúng ta sẽ nhượng bộ."
+ succession_crisis.11.b: "Họ quên mất vị trí của mình!"
+ succession_crisis_11_tt: "Nhiều thành viên của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('burghers_estate')] $shared_conditional_support_key$"
+ 
+ succession_crisis.100.title: "Kết thúc cuộc khủng hoảng kế vị"
+ succession_crisis.100.desc.a: "Cuộc xung đột trên khắp [ROOT.GetCountry.GetLongName] vừa kết thúc, nhưng rồi một cuộc nội chiến leo thang lại nổ ra. Các bà mẹ, trẻ em và những người vô tội tràn ngập đường phố với những tiếng la hét kinh hoàng khi lửa và kim loại bao trùm toàn bộ lãnh thổ..."
+ succession_crisis.100.desc.b: "Sau một thời kỳ bất ổn, sự ra đi của vị lãnh đạo cũ đã mở đường cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName] tuyên bố quyền thừa kế ngai vàng. Dù tốt hay xấu, đây là con đường chúng ta phải bước đi..."
+ succession_crisis.100.desc.c: "Than ôi, thần thánh đã ban cho chúng ta một ân huệ. Kẻ cầm đầu cuộc nổi loạn đang âm ỉ đe dọa đẩy toàn bộ [ROOT.GetCountry.GetFlavorRank] đất nước vào nội chiến đã chết. Đó là dấu hiệu của sự can thiệp hay chỉ là sự may rủi? Dù tốt hay xấu, chúng ta đã giành lại quyền kiểm soát các vấn đề nội bộ, nhưng liệu điều đó sẽ kéo dài bao lâu?"
+ succession_crisis.100.desc.d: "Xung đột dân sự, các cuộc nổi loạn công khai và vô số tai họa khác đã giáng xuống dân tộc chúng ta. Tuy nhiên, không gì có thể phá vỡ tinh thần của chúng ta và dưới sự dẫn dắt của [ROOT.GetCountry.GetGovernment.GetRuler.GetName], chúng ta đã cứu [ROOT.GetCountry.GetLongName] vĩ đại khỏi số phận diệt vong chắc chắn!"
+ succession_crisis.100.a: "Chúng tôi sẽ dựa vào các thành viên nổi bật trong tòa án của chúng tôi."
+ succession_crisis.100.b: "Chúng ta có thể tự xoay xở được!"
+ succession_crisis.100.c: "Liệu có bao giờ có sự nghi ngờ nào không?"
+ based_on_our_crownpower_and_prestige_tt: "Dựa trên [crown_power|e] và [prestige|e] của chúng tôi, chúng ta sẽ đạt được những điều sau:"

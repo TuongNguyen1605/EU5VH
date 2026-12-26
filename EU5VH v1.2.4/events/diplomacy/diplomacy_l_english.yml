@@ -1,0 +1,19 @@
+﻿l_english: 
+ diplomatic_annex.1.title: "Sáp nhập [target.GetNameWithNoTooltip]"
+ diplomatic_annex.1.desc: "Việc hợp nhất [target.GetLongName] của chúng tôi đã mất khá nhiều thời gian, nhưng giờ đây khi [target.GetCapital.GetName] đã là một [ROOT.GetCountry.GetAdjective] [target.GetCapital.GetRank.GetNameWithNoTooltip], nó sẽ phát huy hết tiềm năng và giúp quốc gia chúng ta thịnh vượng hơn nữa.\n\nTuy nhiên, có những quốc gia khác không đánh giá cao sự mở rộng lãnh thổ này của chúng ta."
+ diplomatic_annex.1.a: "Oderint dum metuant!"
+ every_subject_hates_us_tt: "Chúng tôi [subjects|e] thay đổi [opinion|e] của [ROOT.GetCountry.GetLongName] bằng [ShowBiasValue('opinion_annexed_other_subject')|+=0]"
+ every_annex_target_neighbor_hates_us_tt: "Mỗi người hàng xóm [country|e] của [target.GetName] thay đổi [opinion|e] của họ về [ROOT.GetCountry.GetLongName] bằng [ShowBiasValue('opinion_annexed_neighbor')|+=0]"
+
+ opinion_annexed_neighbor: "Hàng xóm bị sáp nhập"
+ opinion_annexed_other_subject: "Đã thêm một [subject|e] khác"
+
+ historical_rival_events.1.title: "[rivalling_country.GetAdjectiveWithNoTooltip]-[target_country.GetAdjectiveWithNoTooltip] Sự cạnh tranh"
+ historical_rival_events.1.desc: "Nhiều năm xung đột, ganh đua và cạnh tranh thù địch đã dẫn đến sự phát triển không thể tránh khỏi của mối thù dai dẳng giữa [rivalling_country.GetLongName] và [target_country.GetName]. Chỉ có thời gian mới cho biết liệu mối quan hệ [rivalling_country.GetAdjectiveWithNoTooltip]-[target_country.GetAdjectiveWithNoTooltip] có bao giờ được hàn gắn hay sẽ xấu đi trên chiến trường..."
+ historical_rival_events.1.a: "Mắt đền mắt, răng đền răng!"
+ historical_rival_events.1.b: "Một diễn biến không may..."
+
+ historical_rival_events.2.title: "Kết thúc cuộc cạnh tranh [rivalling_country.GetAdjectiveWithNoTooltip]-[target_country.GetAdjectiveWithNoTooltip]"
+ historical_rival_events.2.desc: "Nhiều năm trước, những người cai trị [rivalling_country.GetAdjective] và [target_country.GetAdjective] chỉ có thể giao tiếp với nhau bằng những lời lăng mạ và đe dọa trong khi các quốc gia tương ứng của họ xung đột trên chiến trường, chợ búa, đại sứ quán, và những nơi khác. Tuy nhiên, ngày nay, những xung đột này đã mất đi tầm quan trọng, và [rivalling_country.GetNameWithNoTooltip] đã bỏ đi những mối thù cũ với chúng ta."
+ historical_rival_events.2.a: "Đã đến lúc phải bước tiếp."
+ historical_rival_events.2.b: "Đừng bao giờ quên. Đừng bao giờ tha thứ."

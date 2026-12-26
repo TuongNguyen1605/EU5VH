@@ -1,0 +1,12 @@
+﻿l_english: 
+ banking.1.title: "Sự trỗi dậy của những kẻ lừa đảo"
+ banking.1.desc: "Gia đình Fugger, xuất thân từ tầng lớp thương gia quý tộc của Augsburg, đã trở thành một trong những nhóm chủ ngân hàng nổi bật nhất châu Âu trong thế kỷ 15 và 16. Họ kiểm soát phần lớn nền kinh tế châu Âu và gần như độc quyền thị trường đồng. Về mặt lịch sử, họ có mối quan hệ rất mật thiết với nhà Habsburg, và họ đã tài trợ cho sự trỗi dậy của nhà Habsburg trở thành cường quốc thế giới."
+ banking.1.a: "Đây là một tin tốt lành cho Augsburg!"
+ banking.2.a: "Điều này có thể mang lại lợi ích cho... chúng ta?"
+ the_fuggers_appear_in_augsburg_tt: "[the_fuggers.GetName] hiện đã mở cửa kinh doanh tại [ShowLocationName('augsburg')]"
+ banking.3.title: "Gia đình Welser"
+ banking.3.desc: "Welser là một gia đình thương gia và ngân hàng người Đức đến từ Nuremberg và Augsburg, tự nhận mình là hậu duệ của tướng Belisarius của Đế chế Byzantine. Họ đã cung cấp rất nhiều dịch vụ ngân hàng cho sự phát triển của Đế chế Habsburg, giúp họ trở nên vô cùng giàu có. Vào thời kỳ Khám phá, họ đã có các trạm giao dịch ở Antwerp, Madrid, Lisbon, Rome, Lyon và nhiều thành phố khác."
+ banking.3.a: "Điều này sẽ đưa Nuremberg lên bản đồ thế giới!"
+ banking.4.a: "Điều này có thể mang lại lợi ích cho... chúng ta?"
+ the_welsers_appear_in_augsburg_tt: "[the_welsers.GetName] hiện đã mở cửa kinh doanh tại [ShowLocationName('nuremberg')]"
+

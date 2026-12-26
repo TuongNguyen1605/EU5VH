@@ -1,0 +1,25 @@
+﻿l_english: 
+ character_estates.1.title: "[target_character.GetNameWithNoTooltip] Mất hết tài sản"
+ character_estates.1.desc: "Sau một loạt các khoản đầu tư thua lỗ, [target_character.GetName] đã trở nên trắng tay. Là một thành viên của tòa án chúng tôi, [target_character.GetHeShe] đã gửi cho chúng tôi một lời cầu xin tuyệt vọng rằng chúng tôi hãy hỗ trợ tài chính cho [target_character.GetHimHer] để giúp [target_character.GetHimHer] vực dậy, nếu không [target_character.GetHeShe] sẽ phải sống những ngày [target_character.GetHisHer] lang thang trên đường phố."
+ character_estates.1.a: "Tài sản cá nhân không phải là mối quan tâm của chúng tôi."
+ character_estates.1.b: "Chúng ta phải giải cứu [target_character.GetHimHer]."
+ 
+ character_estates.2.title: "Một người thừa kế không ngờ tới"
+ character_estates.2.desc: "Một thành viên có đất đai của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã qua đời mà không có người thừa kế trực tiếp. Các sứ giả của chúng tôi đã xác định rằng, theo luật [ROOT.GetCountry.GetAdjectiveWithNoTooltip], tước hiệu hiện có sẽ được chuyển cho [target_character.GetName] thấp kém, một người họ hàng rất xa.\n\nMặc dù có quan hệ huyết thống [target_character.GetHisHer], [target_character.GetHeShe] rõ ràng không có địa vị quý tộc, vì vậy có lẽ nên sáp nhập tước hiệu vào [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] thì hơn."
+ character_estates.2.a: "Đầu tư vào vị quý tộc mới."
+ character_estates.2.b: "Chiếm lấy danh hiệu đó cho chính mình."
+ 
+ character_estates.3.title: "Một người nông dân may mắn"
+ character_estates.3.desc: "Nhờ những mối quan hệ mà [target_character.GetHeShe] đã tạo dựng được trong triều đình chúng ta, cũng như một số quyết định kinh doanh khôn ngoan, người nông dân [target_character.GetName] đã tích lũy được một khối tài sản đáng kể, thậm chí còn sánh ngang với những người thành đạt trong số [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng ta. \n\nHầu hết mọi người đều cho rằng [target_character.GetHeShe] thuộc về nơi này, nhưng liệu đó có thực sự là thông điệp mà chúng ta nên gửi đi?"
+ character_estates.3.a: "Hãy gửi lời chúc mừng."
+ character_estates.3.b: "Một người nông dân giàu có vẫn chỉ là một người nông dân."
+ 
+ character_estates.4.title: "Tiếng gọi của Chúa"
+ character_estates.4.desc: "Giống như nhiều người mộ đạo tìm kiếm một lối sống tâm linh, cận thần của chúng ta [target_character.GetName] đã quyết định gia nhập một [ROOT.GetCountry.GetReligion.GetAdjective] dòng tu.\n\n Tất nhiên, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ rất vui mừng khi có một người có địa vị chính trị như vậy được gia nhập dòng tu của họ, nhưng chúng ta có thể ngăn chặn quá trình này nếu nó không nằm trong kế hoạch của chúng ta."
+ character_estates.4.a: "Cho phép [target_character.GetHimHer]."
+ character_estates.4.b: "Cấm điều đó."
+ 
+ character_estates.5.title: "Thăng cấp trong quân đội"
+ character_estates.5.desc: "Mọi người, bất kể địa vị cao hay thấp, đều đồng ý rằng [target_character.GetName] đã phục vụ xuất sắc trong [target_character.GetUnitPointer.GetName]. Điều đặc biệt là [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] rất muốn được gắn liền với chủ nghĩa anh hùng của [target_character.GetHisHer], và đã đề nghị chúng ta trao tặng cho [target_character.GetHimHer] những danh hiệu quý tộc cao quý nhất."
+ character_estates.5.a: "Hãy phong cho anh ta một tước hiệu."
+ character_estates.5.b: "Chúng ta không nên dễ dàng khen thưởng binh lính."

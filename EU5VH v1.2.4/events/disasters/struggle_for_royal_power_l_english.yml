@@ -1,0 +1,17 @@
+﻿l_english: 
+ struggle_for_royal_power.1.title: "Cuộc đấu tranh giành quyền lực hoàng gia"
+ struggle_for_royal_power.1.desc: "Căng thẳng giữa [ROOT.GetCountry.GetGovernment.GetRulerTitle] và Sejm đã lên đến đỉnh điểm. [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã hoàn toàn không thể chịu đựng được việc liên tục phải thỏa hiệp với Szlachta để hoàn thành ngay cả những hành động quản trị nhỏ nhất, với việc các quý tộc này luôn tìm cớ để chống lại nhà vua trong mọi hoàn cảnh. [ROOT.GetCountry.GetGovernment.GetRulerTitle] tin rằng cuối cùng đã đến lúc chấm dứt quyền lực của Sejm ở [ROOT.GetCountry.GetName]."
+ struggle_for_royal_power.1.a: "Phát động chiến tranh chống lại tầng lớp Szlachta."
+ 
+ 
+ struggle_for_royal_power.100.title: "Cuộc tranh giành quyền lực hoàng gia kết thúc"
+ struggle_for_royal_power.100.desc: "Sau một cuộc đấu tranh kéo dài bao gồm cả xung đột chính trị và quân sự, cuộc khủng hoảng ở [ROOT.GetCountry.GetName] đã kết thúc. Không còn nghi ngờ gì nữa về việc quyền lực thực sự ở [ROOT.GetCountry.GetName] nằm ở đâu."
+ struggle_for_royal_power.100.a: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] là tuyệt vời nhất!"
+ struggle_for_royal_power.100.b: "Quốc hội là tối cao!"
+ struggle_for_royal_power.100.c: "Cuộc nội chiến này sẽ là kết thúc của [ROOT.GetCountry.GetNameWithNoTooltip]"
+
+ struggle_for_royal_power.10.title: "Konfederacja"
+ struggle_for_royal_power.10.desc: "Cũng giống như [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã quyết định tước bỏ quyền lực khỏi Sejm, Sejm cũng đã đưa ra những yêu cầu riêng của mình đối với [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Mikolaj Zebrzydowski, Jan Szczesny Herburt, Stanislaw Stadnicki, Aleksander Józef Lisowski và Janusz Radziwill đã thành lập một rokosz, hay cuộc nổi dậy bán hợp pháp, ở Stezyca và Lublin. Các quý tộc đã tập hợp tại rokosz và thành lập một Konfederacja, trong đó nêu ra 67 điều khoản yêu cầu, đòi phế truất [ROOT.GetCountry.GetGovernment.GetRuler.GetName] vì đã vi phạm các Điều khoản Henrician, và quyền cho Sejm bổ nhiệm các quan chức nhà nước thay vì [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ struggle_for_royal_power.10.a: "Cố gắng thương lượng với konfederacja."
+ struggle_for_royal_power.10.b: "Hãy bác bỏ yêu cầu của họ."
+ 

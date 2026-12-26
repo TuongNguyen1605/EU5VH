@@ -1,0 +1,25 @@
+﻿l_english: 
+
+  #Events for the disaster
+  aspiration_for_liberty.1.title: "Khát vọng tự do"
+  aspiration_for_liberty.1.desc: "Sự cai trị đáng ngờ của [target_character.GetName], khát vọng tự do của người dân và mong muốn hiện thực hóa những lý tưởng khai sáng đã thúc đẩy một cuộc cách mạng dường như không thể tránh khỏi. Người dân đã đoàn kết và cầm vũ khí để lật đổ [ROOT.GetCountry.GetFlavorRank], từ đó khởi xướng một trong những cuộc cách mạng đẫm máu nhất thời đại chúng ta."
+  aspiration_for_liberty.1.a: "Những thời khắc khó khăn đang ở phía trước."
+  pops_lose_satisfaction_based_on_literacy_tt: "[pops|e] thuộc về [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] hoặc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] sẽ mất [pop_satisfaction|e] tùy thuộc vào [literacy|e] của họ"
+
+  aspiration_for_liberty.2.title: "Trật tự đã được lập lại."
+  aspiration_for_liberty.2.desc.a: "Sự phẫn nộ do [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] gây ra ngày càng gia tăng dưới quyền lực không bị kiểm soát của [target_character.GetName]. Khi thuế tăng và tự do cá nhân bị thu hẹp, người dân yêu cầu khôi phục [ROOT.GetCountry.GetGovernment.GetParliament.GetName] để đại diện cho lợi ích của họ. Họ coi đó là một biện pháp bảo vệ chống lại sự cai trị độc đoán, bảo vệ quyền và tài sản của họ khỏi sự lạm dụng. Quyền lực chính trị của họ đã buộc [target_character.GetShortNameWithNoTooltip] phải hành động, thực chất là khôi phục lại [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
+  aspiration_for_liberty.2.desc.b: "Để đáp trả các cuộc nổi dậy của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], [target_character.GetName] đã bám chặt vào chế độ chuyên chế, quyết tâm ngăn chặn bất kỳ sự xói mòn nào của quyền lực [target_character.GetHerHis].\n\n Coi [target_character.GetHerselfHimself] là do thần thánh bổ nhiệm, bất kỳ sự nhượng bộ nào đối với quyền lực nghị viện đều là mối đe dọa đối với quyền lực [target_character.GetHerHis] và sự ổn định của [target_character.GetHerHis] cai trị. Bằng cách thực thi các biện pháp nghiêm ngặt và đàn áp nhiều cuộc nổi dậy, chúng tôi đã bảo vệ được hòa bình một lần nữa ở [ROOT.GetCountry.GetFlavorRank] của chúng tôi."
+  aspiration_for_liberty.2.a: "Người dân đã mong muốn điều đó."
+  aspiration_for_liberty.2.b: "Không được phép có bất đồng chính kiến!"
+
+  aspiration_for_liberty.3.title: "Những trận chiến trên đất nước xa lạ"
+  aspiration_for_liberty.3.desc: "Triển vọng thành công về tài chính của chúng ta trong vài năm qua vô cùng ảm đạm. Những khoản đầu tư không ngừng nghỉ của [target_character.GetName] vào các cuộc chiến tốn kém trên đất nước ngoài đã làm cạn kiệt ngân khố quốc gia, chỉ còn lại rất ít để hỗ trợ các nhu cầu thiết yếu trong nước. Kết hợp với sự quản lý yếu kém tràn lan của chính phủ, sự bỏ bê tài chính và tình trạng bất ổn chính trị leo thang, những hành động này đã tàn phá nền kinh tế, làm xói mòn lòng tin của công chúng vào chính quyền.\n\n Giờ đây, chúng ta đang đứng trên bờ vực phá sản, với tình trạng bất ổn ngày càng gia tăng trong dân chúng, những người ngày càng đặt câu hỏi về các ưu tiên của [target_character.GetShortNameWithNoTooltip]. Tình hình trở nên tồi tệ hơn khi nợ nần chồng chất và nhà nước phải vật lộn để duy trì ngay cả những chức năng cơ bản nhất trong bối cảnh sụp đổ tài chính đang rình rập."
+  aspiration_for_liberty.3.a: "Ngân khố vẫn còn rất nhiều tiền!"
+  aspiration_for_liberty.3.b: "Cắt giảm chi phí chiến tranh."
+
+  aspiration_for_liberty.4.title: "Sự bất tài của chính phủ"
+  aspiration_for_liberty.4.desc: "Sự bất tài của chính phủ trong việc quản lý đất nước trong suốt cuộc cách mạng của nhân dân [ShowDisasterName('aspiration_for_liberty')] đã dẫn đến sự bất mãn lan rộng, cho phép các cuộc nổi dậy mới nổi lên trên khắp đất nước, chẳng hạn như [target_rebel.GetName]. Sự thất vọng của công chúng đã lên đến đỉnh điểm, khi nhiều người biểu tình chống lại các nhà lãnh đạo mà họ cho là tham nhũng và không hiệu quả. \n\nNhu cầu cách mạng ngày càng lớn hơn, với người dân từ mọi tầng lớp xã hội tham gia phong trào. Quyết tâm giành lại quyền kiểm soát tương lai của mình, họ sẵn sàng chiến đấu cho các yêu cầu của mình bằng mọi giá, làm rõ rằng họ sẽ không chấp nhận bất cứ điều gì ngoài sự đầu hàng hoàn toàn đối với các yêu cầu của họ."
+  aspiration_for_liberty.4.a: "Không có gì đáng lo ngại cả."
+  aspiration_for_liberty.4.b: "Hãy nhượng bộ một số điều cho [target_rebel.GetNameWithNoTooltip]."
+  lose_10_control_in_affected_locations_tt: "[locations|e] hiện đang hỗ trợ [target_rebel.GetNameWithNoTooltip] [rebellion|e] sẽ mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
+  every_supporter_pop_gains_5_satisfaction_tt: "Mỗi [pop|e] người ủng hộ [target_rebel.GetNameWithNoTooltip] [rebellion|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"

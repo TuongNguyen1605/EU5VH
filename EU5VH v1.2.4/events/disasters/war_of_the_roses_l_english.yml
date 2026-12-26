@@ -1,0 +1,114 @@
+﻿l_english: 
+ war_of_the_roses.1.title: "Chiến tranh Hoa hồng"
+ war_of_the_roses.1.desc: "Hai nhánh nhỏ của Nhà Plantagenet, Nhà Lancaster và Nhà York, đều tuyên bố là người thừa kế hợp pháp ngai vàng nước Anh. Các cuộc giao tranh lẻ tẻ giữa những người ủng hộ họ đã nổ ra ở một số tỉnh thành trên khắp đất nước.\n\nBiểu tượng huy hiệu của họ, một bông hồng đỏ và một bông hồng trắng, đã trở thành đồng nghĩa với cuộc xung đột hiện được biết đến rộng rãi với tên gọi Chiến tranh Hoa hồng."
+ war_of_the_roses.1.a: "Hãy ủng hộ Nhà Lancaster."
+ york_rebels_joining: "Tất cả [pops|e] ở [ShowProvinceDefinitionName('north_riding_province')] và [ShowProvinceDefinitionName('west_riding_province')] sẽ tham gia cuộc nổi dậy của [target_york_head.GetName]"
+ war_of_the_roses.1.b: "Hãy ủng hộ Nhà York."
+ york_rebel_name: "Những kẻ giả mạo York"
+ lancaster_rebel_name: "Những kẻ giả mạo Lancaster"
+ lancaster_rebels_joining: "Tất cả [pops|e] ở [ShowProvinceDefinitionName('lancashire_province')] và [ShowProvinceDefinitionName('cheshire_province')] sẽ tham gia cuộc nổi dậy của [target_lancaster_head.GetName]"
+ ensuing_chaos_distabilizes_peasants_estate_tt: "Tình trạng hỗn loạn đang lan rộng, gây thiệt hại cho [estate_satisfaction|e] của chúng ta [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]"
+
+ war_of_the_roses.2.title: "Ủng hộ Hoàng gia"
+ war_of_the_roses.2.desc: "Sự ủng hộ của người dân địa phương dành cho Hoàng gia trong Chiến tranh Hoa hồng ngày càng tăng lên khi [target_pop.GetName] tập hợp dưới ngọn cờ của chúng ta!"
+ war_of_the_roses.2.a: "Điều này rất đáng hoan nghênh."
+ 
+ 
+ wotr_support_for_pretenders: "Tuyên bố dành cho những kẻ giả mạo"
+ 
+ war_of_the_roses.3.title: "Tuyên ngôn cho những kẻ giả danh Lancaster!"
+ war_of_the_roses.3.desc: "Giới quý tộc của [disloyal_target.GetName] từ lâu đã chia rẽ về Chiến tranh Hoa hồng, nhưng giờ đây phe ủng hộ Nhà Lancaster đã thắng thế và công khai tuyên bố ủng hộ phe nổi dậy."
+ war_of_the_roses.3.a: "Tin xấu."
+ 
+ war_of_the_roses.4.title: "Tuyên ngôn ủng hộ những kẻ mạo danh York!"
+ war_of_the_roses.4.desc: "Giới quý tộc của [disloyal_target.GetName] từ lâu đã chia rẽ về Chiến tranh Hoa hồng, nhưng giờ đây phe ủng hộ Nhà York đã thắng thế và công khai tuyên bố ủng hộ phe nổi dậy."
+ war_of_the_roses.4.a: "Tin xấu."
+ 
+ war_of_the_roses.5.title: "Các quý tộc bất mãn"
+ war_of_the_roses.5.desc: "Giới quý tộc cho đến nay vẫn luôn trung thành với vương quyền trong suốt Chiến tranh Hoa hồng, với hy vọng được tưởng thưởng hậu hĩnh. Nhưng ngày càng có nhiều người trong số họ cho rằng lòng trung thành của họ đến nay vẫn chưa được ghi nhận đầy đủ."
+ war_of_the_roses.5.a: "Những món quà này nên thể hiện lòng biết ơn của chúng ta."
+ war_of_the_roses.5.b: "Đó chỉ đơn thuần là nghĩa vụ của họ."
+ 
+ war_of_the_roses.6.title: "Người tạo ra vua"
+ war_of_the_roses.6.desc: "Các quý tộc quyền lực đóng vai trò quan trọng trong Chiến tranh Hoa hồng, ủng hộ Nhà [ShowDynastyName('york_dynasty')] hoặc Nhà [ShowDynastyName('lancaster_dynasty')] vào những thời điểm khác nhau. Giờ đây, [kingmaker.GetName] đang cố gắng đóng vai trò người tạo ra vua, có khả năng làm thay đổi cán cân quyền lực ở Anh."
+ war_of_the_roses.6.a: "Hắn là một kẻ phản bội đáng khinh!"
+ war_of_the_roses.6.b: "Ông ta là một người hầu trung thành của hoàng gia!"
+
+ war_of_the_roses.8.title: "Tính hợp pháp bị đặt dấu hỏi"
+ war_of_the_roses.8.desc: "Ngay cả các chỉ huy và binh lính của chúng ta cũng bắt đầu nghi ngờ tính hợp pháp của chính quyền hiện tại."
+ war_of_the_roses.8.a: "Hãy mua sự ủng hộ liên tục của họ."
+ war_of_the_roses.8.b: "Sao chúng dám chất vấn tôi?"
+ 
+ 
+ war_of_the_roses.9.title: "Tin đồn về cuộc nổi dậy lớn trên lục địa"
+ war_of_the_roses.9.desc: "Nhiều người buộc phải chạy trốn khỏi đất nước trong Chiến tranh Hoa hồng đã tìm nơi trú ẩn ở lục địa và chính quyền địa phương báo cáo những tin đồn rằng một cuộc nổi dậy vũ trang có thể sắp xảy ra. Nếu chúng ta không ngăn chặn điều này, họ sẽ có thể xây dựng một cứ điểm ở đó để hỗ trợ cho các cuộc nổi dậy tiếp theo."
+ war_of_the_roses.9.a: "Hãy gửi tiền để giúp đỡ chính quyền địa phương."
+ war_of_the_roses.9.b: "Số tiền đó cần thiết hơn ở những nơi gần nhà."
+ 
+ 
+ wotr_foreign_power_intervenes: "Một [country|e] nước ngoài can thiệp"
+ 
+ wotr_lan_rebels_will_progress: "[lancaster_rebel.GetName] sẽ đạt được [ShowNamedValue('rebel_progress_weak_bonus')|-=2%] tiến bộ"
+ wotr_yor_rebels_will_progress: "[york_rebel.GetName] sẽ đạt được [ShowNamedValue('rebel_progress_weak_bonus')|-=2%] tiến bộ"
+ 
+ war_of_the_roses.12.title: "Ủng hộ Nhà Lancaster"
+ war_of_the_roses.12.desc: "Một cuộc nội chiến tranh giành quyền kế vị ngai vàng đang diễn ra ở Anh, cuộc xung đột này được biết đến với tên gọi Chiến tranh Hoa hồng. Gia tộc Lancaster nổi dậy đang tìm kiếm sự giúp đỡ từ nước ngoài và đã cử một phái viên đến yêu cầu quân đội. Nếu họ thành công trong việc giành lấy ngai vàng, sự giúp đỡ của chúng ta chắc chắn sẽ được ghi nhớ, giúp cải thiện quan hệ của chúng ta với Anh."
+ war_of_the_roses.12.a: "Hãy gửi cho họ một lực lượng tượng trưng."
+ war_of_the_roses.12.b: "Hãy gửi cho họ một ít tiền."
+ war_of_the_roses.12.c: "Chúng tôi sẽ không ủng hộ phiến quân."
+ 
+ war_of_the_roses.13.title: "Ủng hộ Nhà York"
+ war_of_the_roses.13.desc: "Một cuộc nội chiến tranh giành quyền kế vị ngai vàng đang diễn ra ở Anh, cuộc xung đột này được biết đến với tên gọi Chiến tranh Hoa hồng. Phe nổi dậy thuộc dòng họ York đang tìm kiếm sự giúp đỡ từ nước ngoài và đã cử một phái viên đến yêu cầu quân đội. Một chút hỗ trợ có thể giúp ngăn chặn một nước Anh hùng mạnh và thống nhất gây chiến với chúng ta, và nếu quân nổi dậy thành công trong việc chiếm đoạt ngai vàng, sự giúp đỡ của chúng ta chắc chắn sẽ được ghi nhớ, cải thiện quan hệ của chúng ta với Anh."
+ war_of_the_roses.13.a: "Hãy gửi cho họ một lực lượng tượng trưng."
+ war_of_the_roses.13.b: "Hãy gửi cho họ một ít tiền."
+ war_of_the_roses.13.c: "Chúng tôi sẽ không ủng hộ phiến quân."
+ 
+ war_of_the_roses.14.title: "[from.GetNameWithNoTooltip] Can thiệp!"
+ war_of_the_roses.14.desc: "Những kẻ nổi loạn đã tìm kiếm sự hỗ trợ từ nước ngoài cho cuộc nổi dậy của họ và đã thuyết phục được [from.GetLongName] giúp đỡ họ!\n\n Điều này không lý tưởng, nhưng chúng ta sẽ chiến thắng!"
+ war_of_the_roses.14.a: "Sao chúng dám chứ!"
+ 
+ 
+ wotr_support_for_pretender_deeepens: "Sự ủng hộ dành cho Pretenders ngày càng tăng."
+ 
+ war_of_the_roses.15.title: "Lancaster Support phát triển mạnh mẽ tại [disloyal_target.GetNameWithNoTooltip]!"
+ war_of_the_roses.15.title.fallback: "Sự ủng hộ dành cho Lancaster ngày càng tăng!"
+ war_of_the_roses.15.desc: "Toàn bộ dân số của [disloyal_target.GetName] hiện đã đứng ra ủng hộ [lancaster_rebel.GetName].\n\nQuân đội hoàng gia chắc chắn sẽ cần được mở rộng!"
+ war_of_the_roses.15.a: "Tin xấu."
+
+ war_of_the_roses.16.title: "York Support phát triển mạnh mẽ tại [disloyal_target.GetNameWithNoTooltip]!"
+ war_of_the_roses.16.title.fallback: "Sự ủng hộ dành cho York ngày càng tăng!"
+ war_of_the_roses.16.desc: "Toàn bộ dân số của [disloyal_target.GetName] hiện đã đứng ra ủng hộ [york_rebel.GetName].\n\nQuân đội hoàng gia chắc chắn sẽ cần được mở rộng!"
+ war_of_the_roses.16.a: "Tin xấu."
+ 
+ war_of_the_roses.17.title: "Những người bảo vệ [target_siege.GetNameWithNoTooltip]"
+ war_of_the_roses.17.desc: "Sự tàn phá của cuộc nội chiến đang diễn ra đã gây thiệt hại nặng nề cho [ROOT.GetCountry.GetFlavorRank] của chúng ta. Những con phố hoang vắng, nạn đói và sự tàn phá đã trở thành những người bạn đồng hành thân thiết của người dân ở [target_siege.GetName]. Sau những cuộc đàm phán cẩn thận, quân đồn trú đã chấp nhận các điều khoản của chúng ta và dự định rút lui, bỏ lại pháo đài địa phương không có người canh giữ cho quân đội của chúng ta chiếm đóng."
+ war_of_the_roses.17.a: "Thêm một bước tiến nữa."
+
+ war_of_the_roses.18.title: "Cuộc xung đột của [ShowDisasterNameWithNoTooltip('war_of_the_roses')]"
+ war_of_the_roses.18.desc: "Những kẻ mạo danh đã chờ đợi thời cơ từ lâu, tập hợp sự ủng hộ trên khắp các tỉnh bất trung trong [ROOT.GetCountry.GetFlavorRank]. Than ôi, giờ đây chúng đã công khai nổi loạn chống lại chính quyền của chúng ta, phủ nhận tính hợp pháp của [target_character.GetName], gây ra mối đe dọa cho dòng [target_dynasty.GetName]."
+ war_of_the_roses.18.a: "Hãy nghiền nát chúng!"
+ wotr_explain_action_tt: "Trong giai đoạn [civil_war|e] của [ShowDisasterName('war_of_the_roses')], chúng ta sẽ có quyền truy cập vào [ShowGenericActionName('wotr_bribe_garrison')] [disaster|e] [action|e]"
+ 
+ war_of_the_roses.100.title: "Kết thúc Chiến tranh Hoa hồng"
+ war_of_the_roses.100.desc: "Cuộc xung đột vũ trang tranh giành quyền kế vị ngai vàng nước Anh cuối cùng đã kết thúc khi [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName] đánh bại các đối thủ!"
+ war_of_the_roses.100.a: "Trật tự cuối cùng đã được lập lại."
+ 
+ 
+ war_of_the_roses.103.title: "Cải thiện quan hệ với [GetCountry('ENG').GetNameWithNoTooltip]"
+ war_of_the_roses.103.desc: "Vị vua mới của nước Anh, [GetCountry('ENG').GetGovernment.GetRuler.GetName], đã không quên sự giúp đỡ của chúng ta trong Chiến tranh Hoa hồng. Đúng như dự đoán, quan hệ giữa hai nước đã được cải thiện đáng kể."
+ war_of_the_roses.103.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ eng_support_during_war_of_the_roses: "Sự hỗ trợ trong Chiến tranh Hoa hồng"
+ 
+ war_of_the_roses.104.title: "Quan hệ với Anh xấu đi."
+ war_of_the_roses.104.desc: "Sau khi cuộc nổi loạn của Nhà Lancaster cuối cùng bị dập tắt, [GetCountry('ENG').GetGovernment.GetRuler.GetName] giờ đây đã chuyển sự chú ý của mình sang những người ủng hộ cuộc nổi loạn, cả bên trong lẫn bên ngoài."
+ war_of_the_roses.104.a: "Ồ..."
+ eng_supported_rebels_during_war_of_the_roses: "Ủng hộ phe nổi dậy trong Chiến tranh Hoa hồng"
+ war_of_the_roses.104.b: "May mà chúng ta đã không làm thế!"
+ eng_didnt_support_rebels: "Không ủng hộ phe nổi dậy trong Chiến tranh Hoa hồng."
+ war_of_the_roses.105.title: "Quan hệ với Anh xấu đi."
+ war_of_the_roses.105.desc: "Sau khi cuộc nổi loạn của Nhà York cuối cùng bị dập tắt, [GetCountry('ENG').GetGovernment.GetRuler.GetName] giờ đây đã chuyển sự chú ý của mình sang những người ủng hộ cuộc nổi loạn, cả bên trong lẫn bên ngoài."
+ war_of_the_roses.105.a: "Ồ..."
+ war_of_the_roses.105.b: "May mà chúng ta đã không làm thế!"
+
+ 
+ 

@@ -1,0 +1,54 @@
+﻿l_english: 
+ grand_embassy.1.title: "Đại sứ quán"
+ grand_embassy.1.desc: "Một ý tưởng đã được đưa ra tại triều đình là cử [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đi một chuyến du hành qua châu Âu cùng với một phái đoàn lớn - một Đại sứ quán - để tìm kiếm mối quan hệ tốt hơn với các nhà lãnh đạo châu Âu khác - đặc biệt là những người có chung kẻ thù với chúng ta. Một lợi ích khác có thể là cơ hội nghiên cứu những tiến bộ công nghệ đạt được ở [ShowSubContinentName('western_europe')] để giúp chúng ta hiện đại hóa."
+ grand_embassy.1.a: "Bắt đầu cuộc hành trình khám phá châu Âu"
+ grand_embassy.1.b: "Đất nước chúng ta nắm giữ tri thức mà chúng ta cần."
+ 
+ grand_embassy.2.title: "Đại sứ quán đến [ROOT.GetCountry.GetCapital.GetName]"
+ grand_embassy.2.desc: "Một phái đoàn ngoại giao lớn đã đến từ [from.GetName] do [from.GetGovernment.GetRuler.GetName] [from.GetGovernment.GetRuler.GetHerselfHimself] dẫn đầu. [from.GetGovernment.GetRuler.GetSheHeCap] đang đi khắp lục địa để đảm bảo quan hệ tốt hơn với các quốc gia châu Âu khác - đặc biệt là những quốc gia có chung kẻ thù. Chúng ta nên chào đón [from.GetGovernment.GetRuler.GetHerHim] như thế nào?"
+ grand_embassy.2.a: "Mời [from.GetGovernment.GetRuler.GetHerHim] ở lại"
+ received_grand_embassy: "Được Đại sứ quán tiếp đón"
+ grand_embassy.2.b: "Hãy lịch sự từ chối [from.GetGovernment.GetRuler.GetHerHim]"
+ rejected_grand_embassy: "Đại sứ quán bị từ chối"
+ grand_embassy.2.c: "Đuổi [from.GetGovernment.GetRuler.GetHerHim] đi!"
+ 
+ 
+ grand_embassy.3.title: "Đại sứ quán tại [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+ grand_embassy.3.desc: "Vô cùng xúc động trước sự đón tiếp nồng nhiệt của chúng tôi, [from.GetGovernment.GetRuler.GetName] đã thông báo rằng ông ấy muốn kéo dài chuyến thăm của mình tại [ROOT.GetCountry.GetCapital.GetName]. Trong nỗ lực hiện đại hóa [from.GetLongName], [from.GetGovernment.GetRuler.GetSheHe] rất mong muốn có cơ hội nghiên cứu những tiến bộ công nghệ của [ShowSubContinentName('western_europe')]."
+ grand_embassy.3.a: "Mời [from.GetGovernment.GetRuler.GetHerHim] ở lại và nghiên cứu các cơ quan chính phủ của chúng tôi"
+ grand_embassy.3.a.tt: "[from.GetGovernment.GetRuler.GetName] sẽ tìm hiểu về các thể chế chính phủ của chúng ta"
+ invited_to_study_institutions: "Được mời đến học tập tại các cơ sở giáo dục"
+ grand_embassy.3.b: "Mời [from.GetGovernment.GetRuler.GetHerHim] ở lại và nghiên cứu quân đội của chúng tôi"
+ grand_embassy.3.b.tt: "[from.GetGovernment.GetRuler.GetName] sẽ tìm hiểu về tổ chức quân đội của chúng ta"
+ grand_embassy.3.c: "Mời [from.GetGovernment.GetRuler.GetHerHim] ở lại và nghiên cứu hải quân của chúng tôi"
+ grand_embassy.3.c.tt: "[from.GetGovernment.GetRuler.GetName] sẽ tìm hiểu về tổ chức hải quân của chúng ta"
+ grand_embassy.3.d: "[from.GetGovernment.GetRuler.GetSheHe|U] đã ở lại quá lâu [from.GetGovernment.GetRuler.GetHerHis] được chào đón..."
+ 
+ 
+ 
+ grand_embassy.4.title: "Lời đề nghị lưu trú hào phóng"
+ grand_embassy.4.desc: "Nghe tin về những cải cách của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] nhằm hiện đại hóa [ROOT.GetCountry.GetLongName], [embassy_country.GetName] đã vui vẻ mời chúng tôi kéo dài thời gian lưu trú tại [embassy_country.GetCapital.GetName] để có cơ hội nghiên cứu những tiến bộ công nghệ của họ."
+ grand_embassy.4.a: "Chúng ta hãy ở lại và học tập [target_institution.GetNameWithNoTooltip]"
+ grand_embassy.4.b: "Chúng ta hãy ở lại và nghiên cứu quân đội của họ."
+ grand_embassy.4.c: "Chúng ta hãy ở lại và nghiên cứu hải quân của họ."
+ grand_embassy.4.d: "Không, chúng tôi còn có những quốc gia khác để đến thăm."
+ grand_embassy.4.e: "Đã đến lúc trở về nhà."
+ 
+ 
+ grand_embassy.5.title: "Yêu cầu ở lại bị từ chối."
+ grand_embassy.5.desc: "Trong nỗ lực hiện đại hóa [ROOT.GetCountry.GetName], việc nghiên cứu những tiến bộ công nghệ ở [ShowSubContinentName('western_europe')] có thể rất hữu ích. Thật không may, yêu cầu kéo dài thời gian lưu trú của chúng tôi tại [embassy_country.GetCapital.GetName] để làm điều đó đã bị từ chối."
+ grand_embassy.5.a: "Được rồi, chúng ta còn nhiều quốc gia khác để tham quan."
+ grand_embassy.5.b: "Đã đến lúc trở về nhà."
+ 
+ 
+ grand_embassy.6.title: "Chuyến thăm kéo dài mang lại kết quả tốt."
+ grand_embassy.6.desc: "Chuyến thăm kéo dài của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] tới [embassy_country.GetCapital.GetName] để trực tiếp nghiên cứu những tiến bộ công nghệ của họ dường như rất đáng giá."
+ grand_embassy.6.a: "Các cơ quan chính phủ của chúng ta sẽ được hưởng lợi từ điều này!"
+ grand_embassy.6.b: "Lực lượng vũ trang của chúng ta sẽ được hưởng lợi từ điều này!"
+ grand_embassy.6.c: "Hải quân của chúng ta sẽ được hưởng lợi từ điều này!"
+ 
+ 
+ grand_embassy.7.title: "Đại sứ quán thành công"
+ grand_embassy.7.desc: "Chuyến thăm [embassy_country.GetCapital.GetCapitalName] của chúng tôi đã thành công nhưng đã đến lúc phải tiếp tục hành trình. Câu hỏi đặt ra là chúng ta sẽ đi đâu?"
+ grand_embassy.7.a: "Chúng ta vẫn còn nhiều quốc gia khác để ghé thăm."
+ grand_embassy.7.b: "Đã đến lúc trở về nhà."

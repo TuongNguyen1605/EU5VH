@@ -1,0 +1,122 @@
+﻿l_english: 
+ prices.1.title: "Thương mại tam giác"
+ prices.1.desc: "Khi các quốc gia châu Âu bắt đầu xâm chiếm Bắc và Nam Mỹ, họ đã lập ra những đồn điền rộng lớn để sản xuất bông, thuốc lá và đường. Ban đầu, họ cố gắng sử dụng dân bản địa làm nô lệ, nhưng dân số nhanh chóng tuyệt chủng ở những nơi thử nghiệm phương án này. Sau đó, nô lệ được nhập khẩu từ châu Phi, tạo ra một hệ thống thương mại tam giác. Châu Âu bán hàng dệt may, rượu rum và hàng hóa sản xuất cho châu Phi, châu Phi bán nô lệ cho châu Mỹ, và châu Mỹ bán bông, đường và thuốc lá cho châu Âu."
+ prices.1.a: "Điều này sẽ làm tăng nhu cầu về nô lệ."
+ triangle_trade_africa: "Thương mại tam giác"
+ triangle_trade_america: "Thương mại tam giác"
+ triangle_trade_europe: "Thương mại tam giác"
+ 
+ prices.2.title: "Các thương nhân châu Âu tại Trung Quốc"
+ prices.2.desc: "Với một lượng lớn thương nhân châu Âu tại Trung Quốc, nhu cầu về đồ sứ Trung Quốc đã tăng vọt. Đồ sứ Trung Quốc được ưa chuộng khắp châu Âu, và người Trung Quốc chỉ chấp nhận bạc hoặc vàng làm phương thức thanh toán."
+ prices.2.a: "Điều này sẽ làm tăng nhu cầu về đồ sứ."
+ porcelain_from_china: "Đồ sứ Trung Quốc ở châu Âu"
+ 
+ prices.3.title: "Đồ sứ Meissen"
+ prices.3.desc: "Các nhà phát minh của chúng tôi đã dành thời gian nghiên cứu các mẫu sứ mà các thương nhân của chúng tôi mang về từ Trung Quốc. Họ tuyên bố đã khám phá ra bí quyết sản xuất của nó. Các mẫu mà họ đã trình bày cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName] chắc chắn rất tinh xảo và sẽ mang lại lợi nhuận đáng kể nếu được sản xuất với số lượng lớn. Giờ đây, họ yêu cầu chúng tôi đầu tư để thành lập một nhà máy sản xuất sứ, điều mà họ nói sẽ cho phép họ chiếm lĩnh thị trường đồ sứ Đức."
+ prices.3.a: "Đồ sứ sẽ là con đường dẫn chúng ta đến sự giàu có."
+ STATIC_MODIFIER_NAME_johan_friedrich_bottger: "Các phương pháp của Johan Friedrich Bottger"
+ 
+ prices.4.title: "Đạo Tin Lành đã ăn sâu bám rễ."
+ prices.4.desc: "Với việc đạo Tin Lành ngày càng chiếm ưu thế ở nhiều quốc gia Công giáo, số người giữ Mùa Chay đang giảm dần. Thiếu đi 40 ngày mà người Công giáo chân chính không được ăn thịt và buộc phải ăn cá, nhu cầu về cá đang giảm mạnh."
+ prices.4.a: "Điều này sẽ làm giảm nhu cầu về cá."
+ lutheran_dont_eat_fish: "Người theo đạo Luther không ăn cá."
+ 
+ prices.5.title: "Sự bùng nổ của cà phê"
+ prices.5.desc: "Vốn là thức uống chủ yếu gắn liền với thế giới Hồi giáo, cà phê ngày càng trở nên phổ biến ngay cả trong cộng đồng Kitô giáo ở châu Âu. Trong một thế giới ngày càng kết nối, việc mua bất cứ thứ gì, kể cả cà phê, không còn khó khăn như trước nữa. Kết quả là, các quán cà phê ngày càng mọc lên ở châu Âu và nhu cầu về các loại hạt cà phê độc đáo này ngày càng tăng."
+ prices.5.a: "Điều này sẽ làm tăng giá cà phê."
+ coffee_boom_happened: "Sự bùng nổ của cà phê"
+ 
+ prices.6.title: "Nhập khẩu bông"
+ prices.6.entry: "$prices.6.title$"
+ prices.6.desc: "Trong thời kỳ Phục Hưng, vải bông Ấn Độ ngày càng trở nên phổ biến ở châu Âu. Cuối cùng, ngành công nghiệp len [ROOT.GetCountry.GetAdjective] chịu áp lực mạnh mẽ và yêu cầu cấm nhập khẩu bông."
+ prices.6.a: "Chúng tôi sẽ không hạn chế thương mại tự do."
+ prices.6.b: "Cấm nhập khẩu bông!"
+ STATIC_MODIFIER_NAME_cotton_imports_banned: "Cấm nhập khẩu bông"
+ 
+ prices.7.title: "Về trà và đường"
+ prices.7.entry: "$prices.7.title$"
+ prices.7.desc: "Vốn là một loại đồ uống của Trung Quốc, trà nhanh chóng trở thành thức uống quốc dân mới sau khi được du nhập vào [ROOT.GetCountry.GetName]. Được pha với đường, nó được người giàu, người nghèo và thậm chí [ROOT.GetCountry.GetGovernment.GetRuler.GetName] tiêu thụ."
+ prices.7.a: "Điều này sẽ làm tăng nhu cầu về trà và đường."
+ tea_and_sugar_for_britain: "Những thứ cần thiết cho giờ uống trà!"
+ 
+ prices.8.title: "Thương mại gia vị"
+ prices.8.desc: "Việc phát hiện ra Tuyến đường thương mại Đông Ấn đã mở ra kỷ nguyên của buôn bán gia vị. Với các tuyến đường thương mại mới, việc kiểm soát dòng chảy của các loại gia vị như tiêu hoặc quế trở nên quan trọng hơn bao giờ hết."
+ prices.8.a: "Điều này sẽ làm tăng giá các loại gia vị."
+ spice_trade: "Thương mại gia vị"
+ 
+ prices.10.title: "Vụ phun trào của Huaynaputina"
+ prices.10.desc: "Vào tháng 2 năm 1600, núi lửa Huaynaputina ở Peru phun trào dữ dội. Hậu quả của vụ phun trào lan rộng khắp thế giới, gây ra nạn đói cướp đi sinh mạng của hàng triệu người và khiến hoạt động buôn bán ngũ cốc và rượu vang sụp đổ."
+ prices.10.a: "Điều này sẽ gây hại cho toàn thế giới."
+ STATIC_MODIFIER_NAME_eruption_of_huaynaputina: "Vụ phun trào của Huaynaputina"
+ STATIC_MODIFIER_DESC_eruption_of_huaynaputina: "Vụ phun trào núi lửa lớn nhất từng được ghi nhận ở Nam Mỹ đã gây ra một mùa đông núi lửa toàn cầu."
+ 
+ prices.11.title: "Thời kỳ lạnh nhất của Tiểu Kỷ Băng Hà."
+ prices.11.desc: "Mùa đông năm nay ngày càng dài và lạnh hơn. Khi băng tuyết lại một lần nữa lan xuống phía nam, mùa màng bị tàn phá, rượu vang bị hỏng và cá bắt đầu di cư đến vùng nước ấm hơn."
+ prices.11.a: "Lạnh buốt."
+ STATIC_MODIFIER_NAME_the_little_ice_age: "Kỷ băng hà nhỏ"
+ 
+ prices.15.title: "Ngư trường Grand Banks"
+ prices.15.desc: "Các nhà thám hiểm của chúng tôi báo cáo rằng tại vùng biển Grand Banks của Newfoundland, họ đã tìm thấy những vùng nước đầy ắp hàng ngàn con cá đang chờ được đánh bắt! Các đoàn thám hiểm đánh bắt cá đang đổ xô đến những vùng biển này với số lượng ngày càng tăng và các chợ đang tràn ngập nguồn cung cá khổng lồ."
+ prices.15.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ grand_bank_fisheries: "Ngư trường Grand Bank"
+ 
+ prices.16.title: "Vải Calico và các loại vải cotton khác"
+ prices.16.desc: "Nguồn cung bông ổn định từ Ấn Độ đã bắt đầu dẫn đến một số thay đổi lớn trong tiêu thụ vải ở châu Âu. Vải muslin, vải calico và các loại vải bông khác đang được bán với giá ngày càng cao trên thị trường châu Âu."
+ prices.16.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ calicoes: "Vải hoa văn"
+ 
+ prices.18.title: "Mũ nỉ"
+ prices.18.desc: "Lông hải ly là một chất liệu tuyệt vời để làm mũ. Nó giữ ấm tốt và có thể giữ dáng ngay cả trong thời tiết khắc nghiệt và trong thời gian dài. Nhu cầu ngày càng tăng đối với mũ nỉ cùng với quy trình sản xuất phức tạp đã dẫn đến sự phát triển mạnh mẽ của ngành sản xuất mũ trong nền kinh tế của chúng ta."
+ prices.18.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ felt_hats: "Mũ nỉ"
+ 
+ prices.19.title: "Hải quân thường trực"
+ prices.19.desc: "Các lực lượng hải quân thường trực đã từ chỗ là những trường hợp ngoại lệ trở thành thông lệ. Các tổ chức chuyên trách việc kiểm soát các lực lượng hải quân mới này đang bắt đầu tham gia tích cực hơn vào việc thu mua vật tư cho việc đóng mới, phân phối và bảo trì tàu chiến của họ."
+ prices.19.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ professional_navies: "Hải quân chuyên nghiệp"
+ 
+ prices.20.title: "Pháo đồng"
+ prices.20.desc: "Pháo đồng đã xuất hiện trên chiến trường và sẽ tiếp tục hiện diện. Nguyên liệu cần thiết để phục vụ ngành công nghiệp sản xuất pháo đang phát triển đã dẫn đến sự bùng nổ nhu cầu về đồng trong vài năm qua và giá cả đã tăng cao."
+ prices.20.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ bronze_cannons: "Pháo đồng"
+ 
+ prices.21.title: "Văn hóa trà Nhật Bản"
+ prices.21.desc: "Uống trà không phải là một yếu tố mới trong văn hóa Nhật Bản. Tuy nhiên, sự phát triển không ngừng của Trà đạo Nhật Bản trong suốt thế kỷ 16 đã khiến thức uống này trở nên phổ biến rộng rãi trong xã hội Nhật Bản ngày nay."
+ prices.21.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ japanese_tea_ceremonies: "Lễ trà đạo"
+ 
+ prices.22.title: "Sự suy tàn của thương mại gia vị"
+ prices.22.desc: "Với số lượng đối thủ cạnh tranh ngày càng tăng trên thị trường gia vị, nguồn cung các loại gia vị từng cực kỳ quý hiếm ở phương Đông đã tăng lên đáng kể ở phương Tây. Mặc dù một số người đã cố gắng ổn định giá gia vị bằng cách đốt bỏ sản lượng hoặc áp đặt các quy định nghiêm ngặt hơn đối với việc xuất khẩu, nhưng hiện nay dường như rõ ràng là lợi nhuận của ngành kinh doanh này đã suy giảm vĩnh viễn."
+ prices.22.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ decline_of_spices: "Sự suy giảm của gia vị"
+  
+ prices.23.title: "Thay đổi mô hình tiêu dùng"
+ prices.23.desc: "Đường từng là một mặt hàng xa xỉ hiếm hoi, phải nhập khẩu từ vùng Maghreb hoặc Trung Đông. Khi thế giới mở cửa và sức mua của tầng lớp thành thị tăng lên, đường vẫn có thể được coi là một mặt hàng xa xỉ, nhưng lại khá phải chăng."
+ prices.23.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ popularization_of_sugar: "Sự phổ biến của đường"
+ 
+ prices.24.title: "Sự phổ biến của vải lụa"
+ prices.24.desc: "Trong nhiều thế kỷ, [ShowGoodsName('silk')] đã là biểu tượng của sự giàu có và tinh tế, được giới thượng lưu trên khắp [ShowContinentName('asia')], [ShowSubContinentName('middle_east')] và [ShowContinentName('europe')] thèm muốn. Sức hấp dẫn của nó đóng vai trò quan trọng trong việc định hình các tuyến đường thương mại và khám phá toàn cầu, đặc biệt là trong thời kỳ [ShowAgeName('age_3_discovery')]. Giờ đây, nhờ những cải tiến trong sản xuất và thương mại, cả tơ thô và vải dệt đều trở nên dễ tiếp cận hơn bao giờ hết. Sự sẵn có mới này đã thúc đẩy nhu cầu tăng vọt trên nhiều thị trường mới, nơi tơ lụa đang nhanh chóng chuyển từ một mặt hàng xa xỉ thành một mặt hàng thời trang trong tầng lớp trung lưu thành thị đang phát triển."
+ prices.24.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ popularization_of_silk: "Sự phổ biến của lụa"
+
+ prices.27.title: "Số lượng voi ở Đông Nam Á đang giảm sút."
+ prices.27.desc: "Sau nhiều năm suy giảm chậm, số lượng voi ở Đông Nam Á hiện đang ở mức thấp nhất mọi thời đại. Tuy nhiên, nhu cầu về voi và các sản phẩm từ ngà voi ở cả Đông Nam Á và Trung Quốc chưa bao giờ giảm sút, và kết quả là giá voi và ngà voi đang tăng lên."
+ prices.27.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ 
+ prices.28.title: "Sự phát triển của ngành luyện sắt"
+ prices.28.desc: "Những tiến bộ trong lĩnh vực luyện sắt đã giúp cho pháo sắt hiện nay hiệu quả và đáng tin cậy hơn so với pháo đồng cũ. Do các sản phẩm sắt cũng ngày càng thay thế đồng trong các lĩnh vực khác, chẳng hạn như đồ dùng ăn uống, giá đồng đã giảm trong khi nhu cầu về sắt lại tăng lên."
+ prices.28.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ iron_cannons: "Pháo sắt"
+ 
+ 
+ prices.29.title: "Sô cô la nóng"
+ prices.29.desc: "Việc sử dụng ca cao để pha chế đồ uống nóng là một phong tục được kế thừa từ người bản địa châu Mỹ. Mặc dù thức uống mới này nhanh chóng được ưa chuộng ở một số vùng của xã hội châu Âu, nhưng phải mất một thời gian, và cần một lượng đường lớn, trước khi nó được chấp nhận rộng rãi hơn. Tuy nhiên, hiện nay, nhu cầu về sô cô la đang tăng đều đặn ở châu Âu."
+ prices.29.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ hot_chocolate: "Sô cô la nóng"
+  
+ prices.30.title: "Sự phổ biến ngày càng tăng của thuốc lá"
+ prices.30.desc: "Ban đầu được quảng bá như một loại cây thuốc, thuốc lá ngày càng trở nên phổ biến trong cả thế giới Kitô giáo và Hồi giáo vì mục đích giải trí. Từ Paris đến Bengal, thói quen này đã phát triển đến mức ngành kinh doanh thuốc lá đang trở nên khá sinh lợi."
+ prices.30.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ popularization_of_tobacco: "Sự phổ biến của thuốc lá"
+

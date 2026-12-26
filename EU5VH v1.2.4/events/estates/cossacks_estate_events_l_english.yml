@@ -1,0 +1,77 @@
+﻿l_english: 
+ cossack_estate_events.1.title: "Sự xâm chiếm thảo nguyên"
+ cossack_estate_events.1.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] phàn nàn rằng ngày càng nhiều nông nô bỏ nhà cửa an toàn được cung cấp cho họ để tìm kiếm vận may giữa [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] của thảo nguyên. Họ cảm thấy chúng ta phải chịu trách nhiệm vì đã để cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] trở nên quá mạnh và điều đó đang khiến nông nô bỏ rơi những người chủ hợp pháp của họ. \n\n Đại diện của các gia tộc lớn của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] hiện yêu cầu chúng ta hạn chế quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] để [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] có thể tự mình mở rộng lãnh địa của họ ở các vùng giáp thảo nguyên. Bằng cách này, họ lập luận, những cánh đồng hoang dã có thể được thuần hóa và luật pháp của vương quốc được duy trì."
+ cossack_estate_events.1.a: "Phải đưa những nông nô này trở về."
+ cossack_estate_events.1.b: "Chúng ta không thể để [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] chọc giận [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]."
+
+ cossack_estate_events.2.title: "Sự tăng trưởng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Sức mạnh"
+ cossack_estate_events.2.desc: "Mặc dù ít ai tranh cãi về ảnh hưởng của họ trên thảo nguyên, [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] gặp nhiều bất lợi khi muốn giành ảnh hưởng trong các cơ quan quyền lực. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] khinh miệt họ và muốn bắt tất cả họ làm nông nô trên các lãnh địa rộng lớn của mình, và thái độ của họ cũng không mang lại cho họ nhiều bạn bè ở [ROOT.GetCountry.GetCapital.GetName].\n\nTuy nhiên, gần đây, mọi việc đang diễn ra theo hướng có lợi cho họ. Họ đã bảo vệ được các khu định cư của mình và những đóng góp của họ cho nhà nước với tư cách là những kẻ cướp bóc là không thể phủ nhận."
+ cossack_estate_events.2.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ cossack_estate_events.3.title: "Sự suy giảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Quyền lực"
+ cossack_estate_events.3.desc: "Bản chất tự do của [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] và khoảng cách giữa họ với các trung tâm quyền lực ở [ROOT.GetCountry.GetCapital.GetName] luôn là một vấn đề đối với họ. Thiếu đặc quyền cha truyền con nối, số lượng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] có đủ ảnh hưởng để tác động đến các sự kiện của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang giảm dần."
+ cossack_estate_events.3.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+
+ cossack_estate_events.4.title: "Đơn xin đặc quyền"
+ cossack_estate_events.4.desc: "Không phải tất cả [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] đều được nhà nước ban cho những đặc quyền như nhau. Theo truyền thống, quyền lợi được trao cho những [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] cụ thể sẵn sàng cống hiến hết mình cho nhà nước trong thời chiến. Vì những quyền này không thể chuyển nhượng khi chết, điều này có nghĩa là tầm ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] có thể thay đổi rất nhiều theo thời gian. Theo [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')], đã đến lúc chúng ta cần trao cho họ thêm nhiều đặc quyền để củng cố lực lượng của chúng ta."
+ cossack_estate_events.4.a: "Chúng ta cần thêm [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] trong quân đội!"
+ cossack_estate_events.4.b: "Chúng ta cần thêm người đăng ký [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]!"
+ cossack_estate_events.4.c: "Hãy để họ chăm sóc thảo nguyên của mình."
+
+ cossack_estate_events.5.title: "Vật tư cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]"
+ cossack_estate_events.5.desc: "Cuộc sống ở vùng biên giới có thể khắc nghiệt và trong khi [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] đã quen với việc tự mình chiến đấu, một chút trợ giúp từ ngân khố trung ương có lẽ sẽ rất hữu ích. Mùa trước đặc biệt khắc nghiệt và cùng với số lượng ngày càng tăng của những kẻ cướp bóc và các cuộc xâm nhập của bọn cướp, nhiều [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] hiện đang thiếu lương thực trầm trọng trong những tháng tới. Nếu chúng ta cung cấp cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] lương thực cũng như vật tư quân sự như vũ khí và đồng phục, chúng ta không chỉ trực tiếp củng cố lực lượng phòng thủ của mình trên thảo nguyên mà còn có thể gắn kết họ chặt chẽ hơn với nhà nước của chúng ta."
+ cossack_estate_events.5.a: "Hãy gửi cho họ những gì họ cần."
+ cossack_estate_events.5.b: "Họ sẽ phải tự xoay xở."
+
+ cossack_estate_events.6.title: "Rối loạn thương mại"
+ cossack_estate_events.6.desc: "Luôn có sự căng thẳng giữa [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] và các điền trang khác, nếu không nói là do phong tục khác thường và xuất thân khác nhau của họ. Tuy nhiên, gần đây, sự căng thẳng này đã gia tăng đáng kể. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] lo ngại về các cuộc đột kích của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] và cho rằng chúng đang nhắm vào các chuyến hàng của họ. Bản thân [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] lại khẳng định rằng họ chỉ đang tấn công bọn cướp và kẻ trộm trong khu vực và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] chỉ đơn giản là nhầm lẫn. \n\n Vì có rất ít đại diện của chính phủ trong khu vực, nên rất khó để xác định sự thật, nhưng rõ ràng là có sự ma sát giữa hai nhóm này và chúng ta được yêu cầu phải khiển trách hoặc trừng phạt một bên trong cuộc xung đột này."
+ cossack_estate_events.6.a: "Hỗ trợ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]."
+ cossack_estate_events.6.b: "Hỗ trợ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
+
+ cossack_estate_events.7.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Những người định cư ở [target_cossacks_destination.GetNameWithNoTooltip]"
+ cossack_estate_events.7.desc: "Cuộc sống trên thảo nguyên đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] quen với cuộc sống nơi biên giới. Những mối đe dọa thường trực từ cả khí hậu khắc nghiệt ở vùng đất chưa được khai phá và những kẻ cướp bóc nước ngoài đã khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] vừa là những chiến binh đáng sợ vừa là những người định cư kiên cường.\n\nKhi chúng ta hướng tầm nhìn đến vùng đất [target_cossacks_destination.GetName], rõ ràng là cuộc sống nơi biên giới không khác nhiều so với cuộc sống trên thảo nguyên mà chúng ta đã kiểm soát."
+ cossack_estate_events.7.a: "Tuyển mộ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Người định cư."
+ cossack_estate_events.7.b: "Chúng ta không thể tin tưởng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]."
+
+ cossack_estate_events.8.title: "Bất ổn trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]"
+ cossack_estate_events.8.desc: "Sự ngờ vực sâu sắc của [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] đối với nhà nước nói chung và [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta nói riêng đã lên đến đỉnh điểm là sự sụp đổ hoàn toàn quyền lực trên lãnh thổ của họ. Các cộng đồng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] công khai thù địch với các phái viên của chúng ta và trên thực tế hiện đang hành động hoàn toàn độc lập với chính quyền trung ương."
+ cossack_estate_events.8.a: "Hãy để họ yên, mối quan hệ sẽ cải thiện theo thời gian."
+ cossack_estate_events.8.b: "Hãy đàn áp những kẻ bất đồng chính kiến."
+
+ cossack_estate_events.9.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Mở rộng trong [target_location.GetNameWithNoTooltip]"
+ cossack_estate_events.9.desc: "Biên giới thường chỉ là những khái niệm lý thuyết, đặc biệt là ở những vùng hoang dã. Có vẻ như [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] đã mở rộng nhanh chóng vào [target_location.GetName], và giờ đây quyền lực của họ ở đó được tôn trọng hơn quyền lực của chúng ta. Chúng ta có thể cố gắng đảo ngược sự phát triển này nhưng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] có lẽ sẽ không dễ dàng chấp nhận việc bị đuổi khỏi vùng đất mà họ đã vất vả khai phá."
+ cossack_estate_events.9.a: "Hãy chấp nhận hiện trạng mới."
+ cossack_estate_events.9.b: "Giành lại đất từ ​​[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')]."
+
+ cossack_estate_events.10.title: "Yêu cầu mở rộng đặc quyền"
+ cossack_estate_events.10.desc: "Ước mơ xưa cũ của [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] luôn là được chấp nhận ngang hàng với các tầng lớp đã được thiết lập như [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] hoặc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')]. Chưa bao giờ ước mơ này lại gần thành hiện thực như bây giờ. [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] đã đạt được ảnh hưởng lớn trong tiểu bang của chúng ta và chúng ta dựa vào sự hỗ trợ của họ theo nhiều cách. \n\nVới những hoàn cảnh thuận lợi, nhiều người trong [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] hiện đang lên tiếng đòi hỏi sự công nhận và đặc quyền chính thức từ lâu."
+ cossack_estate_events.10.a: "Thật vô lý."
+ cossack_estate_events.10.b: "Hãy nhượng bộ trước yêu cầu của họ."
+
+ cossack_estate_events.11.title: "Người dân di cư đến vùng thảo nguyên"
+ cossack_estate_events.11.desc: "Với vùng thảo nguyên rộng lớn nằm trong biên giới của chúng ta, nhiều người dân đang nghĩ về những cơ hội mà vùng đất đó có thể mang lại. Tất nhiên, người [ShowCultureGroupName('tatar_group')] đã sống ở đó từ khi họ đến từ phương Đông, nhưng lối sống của họ khá khác biệt so với dân cư của chúng ta. Tuy nhiên, khu vực xung quanh [target_migration_province.GetName] dường như đã thu hút sự chú ý của nhiều người, vì đã có một lượng người đáng kể trong [ROOT.GetCountry.GetFlavorRank] của chúng ta quyết tâm di cư đến đó và tìm kiếm vận may ở vùng đất mới này."
+ cossack_estate_events.11.a: "Một bước đi táo bạo quả thật."
+ cossack_estate_events.11.b: "Vớ vẩn, không ai được phép di chuyển trừ khi chúng ta cho phép."
+
+ cossack_estate_events.12.title: "Sự xuất hiện của Văn hóa [ShowCultureNameWithNoTooltip('cossack_culture')]"
+ cossack_estate_events.12.desc: "Kể từ khi người dân của chúng ta định cư ở các vùng thảo nguyên trong biên giới của chúng ta, họ đã phải thích nghi với những điều kiện khắc nghiệt ở đó. Kế thừa từ [ShowCultureGroupName('tatar_group')] những người từng lang thang trên những vùng đất đó, họ đã dần dần thay đổi truyền thống và lối sống của mình, đến mức trở thành một điều gì đó mới mẻ và khác biệt. Do đó, người dân ở [target_cossack_conversion.GetName] đã bắt đầu tự gọi mình là [ShowCultureName('cossack_culture')]"
+ cossack_estate_events.12.a: "Một diễn biến thú vị."
+ cossack_estate_events.12.tt: "Nhiều người trong số chúng ta [pops|e] ở [target_cossack_conversion.GetName] sẽ trở thành [ShowCultureName('cossack_culture')] [ShowPopTypeName('tribesmen')]"
+
+ cossack_estate_events.1000.title: "[cossack_origin_country.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] Sự hung hăng"
+ cossack_estate_events.1000.desc: "Di chuyển nhanh chóng bằng thuyền hoặc ngựa, [cossack_origin_country.GetGovernment.GetEstateName('cossacks_estate')] của thảo nguyên là những kẻ cướp bóc rất giỏi. Một số cuộc đột kích như vậy gần đây đã tàn phá vùng nông thôn của chúng ta và thậm chí cả các khu định cư cách xa biên giới của chúng ta, tàn phá [cossack_target_location.GetRank.GetName] của [cossack_target_location.GetName]. Sau khi các cuộc đột kích được thực hiện, những kẻ cướp bóc này rút lui về phía sau biên giới của [cossack_origin_country.GetName] nhanh chóng như khi chúng đến. \n\nCả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đều có lợi ích ở các khu vực bị ảnh hưởng và cả hai nhóm hiện đều yêu cầu chúng ta phải làm điều gì đó."
+ cossack_estate_events.1000.a: "Hãy yêu cầu đưa những kẻ [cossack_origin_country.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] này ra trước công lý!"
+ cossack_estate_events.1000.b: "Chúng ta đành phải bỏ qua chuyện này thôi."
+
+ cossack_estate_events.1001.title: "$cossack_estate_events.1000.title$"
+ cossack_estate_events.1001.desc: "Không có gì bí mật khi [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] của chúng ta tự do đi lại và đã áp dụng một số chiến thuật cướp bóc và tàn phá. Gần đây có một số báo cáo cho rằng một số cuộc đột kích này đã vượt ra ngoài biên giới của chúng ta và chúng đã tàn phá vùng nông thôn [target_root_country.GetAdjective] ở [cossack_target_location.GetName]. \n\n Vì những [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] chịu trách nhiệm đang cư trú bên trong biên giới của chúng ta, [target_root_country.GetLongNameWithNoTooltip] hiện đã yêu cầu cả việc bồi thường và việc đưa những kẻ phạm tội ra trước công lý."
+ cossack_estate_events.1001.a: "Vấn đề này nằm ngoài tầm kiểm soát của chúng tôi."
+ cossack_estate_events.1001.b: "Hãy trừng trị chúng!"
+
+ cossack_estate_events.1002.title: "Phản hồi [cossack_origin_country.GetAdjectiveWithNoTooltip]"
+ cossack_estate_events.1002.desc: "Phản hồi [cossack_origin_country.GetAdjective] là họ từ chối chịu trách nhiệm về các cuộc tấn công vào đất nước chúng ta, cho rằng họ không thể tự mình kiểm soát [cossack_origin_country.GetGovernment.GetEstateName('cossacks_estate')]."
+ cossack_estate_events.1002.a: "Chúng tôi chẳng mấy quan tâm đến những lời bào chữa như vậy."
+
+ cossack_estate_events.1003.title: "$cossack_estate_events.1002.title$"
+ cossack_estate_events.1003.desc: "Phản hồi của [cossack_origin_country.GetAdjective] là gửi một khoản bồi thường bằng tiền cho các cuộc đột kích vào [cossack_origin_country.GetGovernment.GetEstateName('cossacks_estate')] của họ, bù đắp cho thiệt hại về tài sản. Họ cũng tuyên bố rằng họ đã đưa những kẻ phạm tội ra trước công lý."
+ cossack_estate_events.1003.a: "Giá mà ta có thể tin điều đó."

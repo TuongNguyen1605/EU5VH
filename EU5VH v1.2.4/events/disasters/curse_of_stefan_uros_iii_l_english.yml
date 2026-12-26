@@ -1,0 +1,28 @@
+﻿l_english: 
+  curse_of_stefan_uros_iii.1.title: "Lời nguyền của [GetCountry('SER').GetNameWithNoTooltip]"
+  curse_of_stefan_uros_iii.1.desc: "Thời khắc nghiệt đang ập đến! Lời nguyền của [GetCharacter('ser_stefan_decanski').GetName] đã bao trùm quốc gia chúng ta, các cận thần và cố vấn của chúng ta nói về sự kết thúc của một kỷ nguyên, và sự lao dốc của đất nước vĩ đại của chúng ta vào một thời kỳ đen tối..."
+  curse_of_stefan_uros_iii.1.a: "Không thể nào kết thúc như thế này được, không thể nào lại kết thúc như thế này..."
+
+  curse_of_stefan_uros_iii.2.title: "Một kỷ nguyên mới cho [GetCountry('SER').GetNameWithNoTooltip]"
+  curse_of_stefan_uros_iii.2.desc: "Bầu trời xanh trên đất nước vĩ đại của chúng ta lại một lần nữa tỏa sáng với niềm vui hân hoan của hy vọng và một ngày mới. Bất chấp những khó khăn và mê tín gần đây, chúng ta đã vượt qua mọi trở ngại và nhân dân ta đã chiến thắng, kiên cường hơn bao giờ hết!"
+  curse_of_stefan_uros_iii.2.a: "Đoàn kết và mạnh mẽ hơn, chúng ta sẽ tiến về phía trước."
+
+  curse_of_stefan_uros_iii.3.title: "Yêu cầu về quyền tự chủ"
+  curse_of_stefan_uros_iii.3.desc: "Những thay đổi gần đây trong chính quyền đang sụp đổ của chúng ta đã dẫn đến nhiều tiếng nói bất đồng nổi dậy để giành lấy độc lập khỏi ngọn cờ của chúng ta. Các đơn kiến nghị mới nhất về đại diện và quyền tự trị địa phương đến từ [target_province.GetName]. Tin đồn lan truyền rằng quyền lực của chúng ta đã suy yếu, và kết quả là họ đã đến mang theo vũ khí, đưa ra những yêu cầu vô lý và nói về một khái niệm xa lạ được gọi là tự do."
+  curse_of_stefan_uros_iii.3.a: "Họ sẽ có được nó."
+  curse_of_stefan_uros_iii.3.b: "Hãy giới thiệu cho họ khái niệm roi vọt trong văn hóa địa phương!"
+
+  curse_of_stefan_uros_iii.4.title: "Hàng xóm như kền kền"
+  curse_of_stefan_uros_iii.4.desc: "Những tên lưu manh xảo quyệt tại triều đình của [target_country.GetName] đã không lãng phí thời gian lên kế hoạch và chuẩn bị thôn tính lãnh thổ của chúng ta ngay khi thấy chúng ta có vẻ yếu đuối. Chính sách như kền kền này sẽ không được dung thứ và chúng ta phải nhắc nhở chúng điều gì khiến [GetCountry('SER').GetLongName] trở thành một thế lực đáng gờm."
+  curse_of_stefan_uros_iii.4.a: "Hãy để họ thử!"
+
+  curse_of_stefan_uros_iii.5.title: "Cuộc nổi dậy của nông dân"
+  curse_of_stefan_uros_iii.5.desc: "Quyền lực suy yếu của chúng ta trong thời kỳ hỗn loạn này đã khuyến khích nông dân trên khắp đất nước đòi hỏi viện trợ tài chính và cải thiện đời sống bằng chi phí của triều đình. Các lãnh đạo nông dân ở [target_location.GetName] đã thúc đẩy các yêu cầu của họ dưới sự đe dọa của sự tàn phá và phiền hà trên diện rộng!"
+  curse_of_stefan_uros_iii.5.a: "Chúng tôi không đàm phán với nông dân!"
+  curse_of_stefan_uros_iii.5.b: "Chắc chắn chúng ta có thể tìm ra giải pháp dung hòa chứ?"
+
+  curse_of_stefan_uros_iii.6.title: "Tỉnh tuyên bố độc lập!"
+  curse_of_stefan_uros_iii.6.desc: "Những kẻ sống dưới đáy xã hội, ẩn mình trong bóng tối ở [target_location.GetName] đã dám lộ móng vuốt và ngẩng cao đầu chống lại quyền lực của chúng ta. Trong một màn phô trương quyền lực giả tạo lố bịch nhất, chúng tuyên bố tách biệt khỏi vương miện và thậm chí còn đặt giá thầu cho ngai vàng của chúng ta!"
+  curse_of_stefan_uros_iii.6.a: "Di hài của họ sẽ góp phần mang lại sự thịnh vượng cho các cánh đồng của chúng ta!"
+  curse_of_stefan_uros_iii.6.b: "Hãy để họ yên..."
+  people_of_target_province_will_declare_war_on_us_tt: "Người dân [target_province.GetNameWithNoTooltip] sẽ tuyên bố [war|e] chống lại chúng ta!"

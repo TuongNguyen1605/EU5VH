@@ -1,0 +1,22 @@
+﻿l_english: 
+ noble_marriage.1.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName]"
+ noble_marriage.1.desc: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta chưa kết hôn, giới quý tộc đã bày tỏ lo ngại về sự tiếp tục của chế độ quân chủ. Một trong những quý tộc quan trọng nhất của chúng ta, [target.GetDynasty.GetDynastyHead.GetName], đã đề xuất rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta nên kết hôn với [target.GetName]"
+ noble_marriage.1.a: "Đây là một giải pháp tốt!"
+ noble_marriage.1.b: "Một quý tộc bình thường không bao giờ có thể [ROOT.GetCountry.GetGovernment.GetConsortTitle]"
+
+ noble_marriage.2.title: "Một tương lai [ROOT.GetCountry.GetGovernment.GetConsortTitle]!"
+ noble_marriage.2.desc: "Vì [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta chưa kết hôn, giới quý tộc đã bày tỏ lo ngại về sự tiếp tục của chế độ quân chủ. Một trong những quý tộc quan trọng nhất của chúng ta, [target.GetDynasty.GetDynastyHead.GetName], đã đề xuất rằng [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta nên kết hôn với [target.GetName]"
+ noble_marriage.2.a: "Đây là một giải pháp tốt!"
+ noble_marriage.2.b: "Đây là một sự xúc phạm đối với [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta."
+
+ noble_marriage.3.title: "$noble_marriage.1.title$"
+ noble_marriage.3.desc: "$noble_marriage.1.desc$"
+ noble_marriage.3.a: "Không còn lựa chọn nào khác!"
+ noble_marriage.3.b: "Chỉ người thuộc dòng dõi hoàng tộc mới được chấp nhận!"
+ 
+ 
+ valid_female_of_ruler_dynasty: "Là nữ hợp lệ [character|e] của họ [dynasty|e]"
+ noble_marriage.4.title: "Mối quan hệ thân thiết hơn với Nhà [male_target.GetDynasty.GetNameWithNoTooltip]"
+ noble_marriage.4.desc: "Trong nỗ lực ràng buộc gia đình họ với [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], [male_target.GetDynasty.GetDynastyHead.GetName] đã đề nghị anh ta nên kết hôn với [female_target.GetName]."
+ noble_marriage.4.a: "Điều này tốt cho [ROOT.GetCountry.GetLongNameWithNoTooltip]!"
+ noble_marriage.4.b: "Đây là một sự xúc phạm!"

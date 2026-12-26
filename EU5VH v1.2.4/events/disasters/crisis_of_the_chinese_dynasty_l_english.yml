@@ -1,0 +1,57 @@
+﻿l_english: 
+
+#Events
+  crisis_of_the_chinese_dynasty.1.title: "Quyền lực đang sụp đổ của [GetCountry('CHI').GetLongNameWithNoTooltip]"
+  crisis_of_the_chinese_dynasty.1.desc: "[ROOT.GetCountry.GetLongName] đang đối mặt với một cuộc khủng hoảng khủng khiếp. Chúng ta đã thất bại trong việc cai trị theo Thiên mệnh, và đã đánh mất những phước lành và danh tiếng tốt đẹp mà Thiên mệnh mang lại.\n\nSự quản lý yếu kém và xung đột đang lan tràn ở $china$ và sự bất mãn đang lan rộng nhanh chóng trong nhân dân; đã có những quần chúng lớn nổi dậy. Chúng ta phải nghĩ đến tổ tiên và cố gắng tu dưỡng đức hạnh, vì giữ gìn Thiên mệnh vĩ đại không phải là điều dễ dàng."
+  crisis_of_the_chinese_dynasty.1.a: "Mong rằng sứ mệnh này sẽ không kết thúc cùng chúng ta."
+  every_member_of_mkio_loses_20_opinion_tt: "Mỗi [member|e] trong số [GetUniqueInternationalOrganization('middle_kingdom').GetName] sẽ thua [ShowBiasValue('opinion_internal_crisis')|+=0] [opinion|e] với chúng tôi"
+
+  crisis_of_the_chinese_dynasty.2.title: "Một kết thúc cay đắng"
+  crisis_of_the_chinese_dynasty.2.desc: "Chúng ta đã thất bại trong việc khôi phục quyền lực trên khắp vùng đất của mình, người dân của chúng ta giờ đây tan nát và mất tinh thần. Mọi nỗ lực sửa chữa đều không hiệu quả, dẫn đến việc chúng ta mất đi uy tín và vị thế là những người chủ của vùng đất rộng lớn [ROOT.GetCountry.GetFlavorRank]. Đây là một bước thụt lùi mới đối với chúng ta, khi chúng ta cố gắng nhận ra thực tế về tình hình tồi tệ của mình."
+  crisis_of_the_chinese_dynasty.2.a: "Bóng tối nào đang chờ đợi chúng ta?"
+
+  crisis_of_the_chinese_dynasty.3.title: "Ân huệ của Trời"
+  crisis_of_the_chinese_dynasty.3.desc: "Thời kỳ bất ổn đã qua! Những kẻ từng âm mưu hãm hại chúng ta và hả hê trước sự sa sút của chúng ta, giờ đây đã chạy trốn vào bóng tối! Thời kỳ khó khăn đã tôi luyện dân tộc ta trở nên cứng rắn và vượt qua cả những thử thách thần thánh. \n\nNụ cười khi ngắm hoàng hôn, chào đón ngày mới với cùng khát khao đã từng đưa chúng ta lên đỉnh cao vĩ đại [ROOT.GetCountry.GetFlavorRank]."
+  crisis_of_the_chinese_dynasty.3.a: "Chúng ta đã sống sót!"
+  based_on_current_celestial_authority_tt: "Dựa trên giá trị hiện tại của chúng tôi là [celestial_authority_gc|e]:"
+
+  crisis_of_the_chinese_dynasty.4.title: "Nông dân từ chối đóng thuế"
+  crisis_of_the_chinese_dynasty.4.desc: "Ngay cả trong thời điểm tốt đẹp nhất, người dân [target_province.GetName] cũng phải vật lộn để kiếm sống. Cuộc biến động gần đây đã bao trùm [ROOT.GetCountry.GetGovernment.GetCourtTitle] và lan rộng đến hầu hết các tỉnh thành trên khắp [ROOT.GetCountry.GetFlavorRank] của chúng ta. Kết quả là, những người từng quỳ gối trước [target_character.GetName] giờ đây từ chối ngay cả những hình thức thuế nhẹ nhàng nhất và cống nạp lương thực."
+  crisis_of_the_chinese_dynasty.4.a: "Thu thập cống phẩm lương thực một cách cưỡng bức."
+  crisis_of_the_chinese_dynasty.4.b: "Bầu trời thật duyên dáng."
+  pops_in_target_province_lose_10_satisfaction_tt: "[pops|e] của chúng ta ở [target_province.GetName] sẽ thua [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+  every_pop_in_target_province_gains_5_satisfaction_tt: "[pops|e] của chúng ta trong [target_province.GetName] [province|e] sẽ đạt được [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
+  every_location_in_target_province_suffers_10_devastation_tt: "Của chúng ta [locations|e] trong [target_province.GetName] mất [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e]"
+
+  crisis_of_the_chinese_dynasty.5.title: "Sự lan rộng của sự tàn phá"
+  crisis_of_the_chinese_dynasty.5.desc: "Thời thế không mấy tốt đẹp với người dân của chúng ta ở [target_province.GetName]. Từng là một trung tâm sôi động với những khu chợ nhộn nhịp và những cánh đồng trù phú, tỉnh này gần đây đã trở thành nạn nhân của nạn cướp bóc, trộm cắp, kho lương thực trống rỗng và nhà cửa bị đốt cháy. Người dân địa phương kêu gọi giúp đỡ [target_character.GetName] trong thời kỳ hỗn loạn này.\n\n Khi mùa màng bị bỏ hoang và kênh rạch xuống cấp, tương lai trông ngày càng u ám. Tin tức mới nhất về sự tàn phá lan rộng là một dấu hiệu đáng lo ngại về việc chúng ta đang mất dần quyền kiểm soát, làm lung lay niềm tin của công chúng trên khắp [ROOT.GetCountry.GetFlavorRank]."
+  crisis_of_the_chinese_dynasty.5.a: "Chúng ta có thể chi trả để khôi phục nguồn cung cấp thực phẩm cho họ."
+  every_location_in_target_province_5_prosperity_tt: "[locations|e] trong [target_province.GetNameWithNoTooltip] đạt được [ShowNamedValue('prosperity_very_weak_bonus')|+=2%] [prosperity|e]"
+  crisis_of_the_chinese_dynasty.5.b: "Gửi [target_character_1.GetNameWithNoTooltip]!"
+  every_location_in_target_province_scales_with_character_tt: "[target_character_1.GetName] sẽ đến [target_province.GetNameWithNoTooltip] để giám sát các nỗ lực phục hồi. Trong thời gian đó, [target_character_1.GetSheHe] sẽ không tham gia vào [cabinet|e] của chúng tôi. \n\nDo [target_character_1.GetHerHis] [total_ability|e], mọi [location|e] mà chúng tôi sở hữu ở [target_province.GetNameWithNoTooltip] sẽ được hưởng lợi #G [ROOT.GetVariable('display_character_ability_variable').GetValue]%#! [prosperity|e]"
+  crisis_of_the_chinese_dynasty.5.c: "Hoàn trả tiền cho người dân địa phương."
+  crisis_of_the_chinese_dynasty.5.d: "Chúng tôi không hề quan tâm đến hoàn cảnh khốn khổ của những người nông dân này!"
+
+  crisis_of_the_chinese_dynasty.6.title: "Đàm phán với phe nổi dậy"
+  crisis_of_the_chinese_dynasty.6.desc: "Khi nhân dân vĩ đại của chúng ta trải qua thời kỳ hỗn loạn được gọi là $crisis_of_the_chinese_dynasty$, rõ ràng là gánh nặng của cả một [actor.GetFlavorRank] đang đè nặng lên vai [target_character.GetName]. Những diễn biến gần đây đã dẫn đến việc phong trào [target_rebel.GetName] giành được nhiều động lực, buộc chúng ta phải ngồi vào bàn đàm phán."
+  pops_supporting_target_rebel_will_gain_30_satisfaction_and_cease_their_support_tt: "[pops|e] những người ủng hộ [target_rebel.GetNameWithNoTooltip] sẽ đạt được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e] và có khả năng sẽ chuyển lòng trung thành của họ trở lại với chúng ta"
+  locations_with_rebel_pops_lose_20_control_tt: "Mỗi [location|e] người ủng hộ [target_rebel.GetNameWithNoTooltip] [rebellion|e] sẽ được giảm [control|e] đi [ShowNamedValue('control_extreme_penalty')|+=2%]"
+  refund_the_cost_of_the_action_tt: "Chi phí của [action|e] này sẽ được hoàn lại."
+  crisis_of_the_chinese_dynasty.6.a: "Tốt lắm, hãy giảm thuế cho họ."
+  crisis_of_the_chinese_dynasty.6.b: "Chúng ta hãy nhượng bộ một chút."
+  crisis_of_the_chinese_dynasty.6.c: "Hãy cho họ một số quyền tự chủ tạm thời."
+  crisis_of_the_chinese_dynasty.6.d: "Chúng tôi sẽ lắng nghe yêu cầu của họ."
+  crisis_of_the_chinese_dynasty.6.e: "Nghĩ lại thì..."
+
+  crisis_of_the_chinese_dynasty.7.title: "Cải cách thuế năm [GetCurrentYear]"
+  crisis_of_the_chinese_dynasty.7.desc: "Cuộc khủng hoảng gần đây đã có tác động sâu sắc đến cả thế giới tài chính lẫn chính trị trong biên giới của chúng ta. Thời kỳ hỗn loạn này đã thử thách sức mạnh của các thể chế của chúng ta, và bộ máy hành chính của chúng ta cuối cùng đã chiến thắng!\n\nSau năm năm đầy căng thẳng, chúng ta đã hoàn thành cuộc điều tra dân số cũng như sửa đổi bộ luật thuế, trông rất hứa hẹn. Nhiều quý tộc và quan chức từng sống trong xa hoa đã tìm kẽ hở để trốn thuế, cuối cùng dẫn đến sự suy yếu của chính phủ trung ương.\n\nCác biện pháp táo bạo được thực hiện dưới thời [target_character.GetName] đã mang lại nguồn thu mới cho ngân khố từ nhiều phía, những nơi giờ đây công nhận quyền lực của chúng ta."
+  crisis_of_the_chinese_dynasty.7.a: "Tiến thêm một bước nữa để ngăn chặn thảm họa!"
+  we_can_now_complete_reform_tax_action_tt: "Giờ đây chúng ta có thể hoàn thành [ShowGenericActionName('cmd_revise_the_tax_code')] [action|e] thông qua giao diện [disaster|e]"
+
+  crisis_of_the_chinese_dynasty.8.title: "Các vấn đề ổn định trong [GetCountry('CHI').GetFlavorRank]"
+  crisis_of_the_chinese_dynasty.8.desc: "[ROOT.GetCountry.GetFlavorRank] vĩ đại của chúng ta không hề xa lạ với việc đẩy lùi những kẻ thèm muốn của cải của chúng ta. Những kẻ tìm cách làm suy yếu quyền lực của chúng ta đối với $china$ rất nhiều, bóng dáng của chúng gieo rắc nghi ngờ và sự suy tàn vào công việc của chúng ta. Tranh chấp kế vị, tham nhũng trong bộ máy quan liêu, bất bình đẳng kinh tế và mối đe dọa thường trực từ các cuộc xâm lược phương Bắc đã tạo ra một bầu không khí bất ổn.\n\nTuy nhiên, sự trỗi dậy thắng lợi của [target_character.GetName] đã soi sáng vào những bóng tối đen tối nhất, loại bỏ nhiều yếu tố gây bất ổn khỏi chính phủ của chúng ta."
+  crisis_of_the_chinese_dynasty.8.a: "Hiện tại, tình hình vẫn ổn định."
+
+  crisis_of_the_chinese_dynasty.9.title: "Một $china$ mạnh mẽ"
+  crisis_of_the_chinese_dynasty.9.desc: "Quyền lực của chúng ta đã bị đặt câu hỏi hết lần này đến lần khác trong giai đoạn hỗn loạn mà chúng ta đang phải đối mặt. Sự lãnh đạo kém hiệu quả cũng như tình trạng bất ổn ngày càng gia tăng đã làm xói mòn lòng tin của công chúng vào ngai vàng từ lâu. Được thúc đẩy bởi một loạt các quan chức quan liêu độc ác và các quan chức quyền lực [ROOT.GetCountry.GetGovernment.GetCourtTitle], chu kỳ suy thoái đã thực sự bắt đầu trong hàng ngũ của chúng ta.\n\nThông qua các chính sách và dưới sự hướng dẫn của [target_character.GetName], chúng ta đã thành công trong việc vượt qua tình huống nguy hiểm này. Việc tái thiết lập tính hợp pháp và niềm tin giờ đây dẫn đến nền quản trị công bằng và khả năng mới của chúng ta trong việc giải quyết các vấn đề khác nhau đang gây khó khăn cho [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+  crisis_of_the_chinese_dynasty.9.a: "Ngai vàng lại vững mạnh trở lại, ít nhất là hiện tại."

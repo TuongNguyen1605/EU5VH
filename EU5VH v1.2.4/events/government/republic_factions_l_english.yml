@@ -1,0 +1,120 @@
+﻿l_english: 
+ republic_factions.1.title: "Hạn chế của Bang hội đối với [target_goods.GetNameWithNoTooltip]"
+ republic_factions.1.desc: "Việc buôn bán [target_goods.GetName] ở [target_location.GetName] đã gây ra xung đột ở [ROOT.GetCountry.GetName]. Các thương nhân muốn tự do mua bán những mặt hàng này tin rằng các phường hội kiểm soát việc sản xuất đã trở nên quá mạnh. Theo họ, giờ đây nó không khác gì một tập đoàn độc quyền gây hại cho nền kinh tế. \n\n Mặt khác, các lãnh đạo phường hội lập luận rằng tổ chức của họ đang làm cho việc sản xuất [target_goods.GetNameWithNoTooltip] hiệu quả hơn. Cho dù chúng ta đứng về phía nào, những người phản đối chính sách của chúng ta có thể sẽ phải chịu thiệt hại, hoặc thậm chí tự phá hoại hoạt động của chính họ để chứng tỏ quan điểm."
+ republic_factions.1.a: "Chúng ta phải nỗ lực ban hành luật để làm suy yếu tập đoàn độc quyền này."
+ republic_factions.1.a.tt: "Mỗi [pop|e] trong [target_location.GetName] đều mất [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+ republic_factions.1.b: "Một nghiệp đoàn vững mạnh là điều cần thiết để đảm bảo chất lượng."
+
+ republic_factions.2.title: "Các phường hội thúc đẩy cải cách theo chủ nghĩa trọng thương"
+ republic_factions.2.desc: "Lý thuyết kinh tế trọng thương đã trở nên thịnh hành trong số các thành viên có ảnh hưởng của các phường hội gần đây. Tất nhiên, họ rất am hiểu về những vấn đề này... và cũng trùng hợp thay, có khả năng được hưởng lợi từ các chính sách mà họ đang ủng hộ.\n\n Những người khác thì không có nhiều khả năng được hưởng lợi. Các thương nhân quyền lực hoạt động quốc tế tuyên bố rằng những lý thuyết này là một ngõ cụt, và sẽ chiến đấu đến cùng để ngăn cản [ROOT.GetCountry.GetFlavorRank] áp dụng chúng. Với sự hỗ trợ của các phường hội, việc thực hiện chúng có thể khả thi, nhưng không phải không gây ra biến động chính trị."
+ republic_factions.2.a: "Chúng ta không thể mạo hiểm đi vào ngõ cụt."
+ republic_factions.2.b: "Chủ nghĩa trọng thương là tương lai, dù các nhà kinh doanh có nhận ra điều đó hay không."
+
+ republic_factions.3.title: "Các thương nhân kêu gọi tăng cường nhập khẩu"
+ republic_factions.3.desc: "Ảnh hưởng của một phường hội hùng mạnh đã đẩy giá [target_goods.GetName] lên cao ở [ROOT.GetCountry.GetName]. Tình hình đã đến mức các thương nhân thấy việc nhập khẩu hàng hóa từ nước ngoài rẻ hơn để cạnh tranh với giá cả trong nước, điều mà họ cho rằng ngày càng khó khăn hơn do luật [ROOT.GetCountry.GetAdjectiveWithNoTooltip] hiện hành về nhập khẩu.\n\n Việc nới lỏng hải quan sẽ tạo cơ hội cho các thương nhân của chúng ta đạt được các thỏa thuận có lợi tại nơi [target_goods.GetNameWithNoTooltip] được sản xuất, nhưng các phường hội, những người kịch liệt phản đối điều này, cũng phục vụ mục đích của họ."
+ republic_factions.3.a: "Ưu tiên hàng đầu của chúng ta phải là thương mại hiệu quả."
+ republic_factions.3.b: "Chúng tôi sẽ không nhượng bộ bất cứ điều gì có thể gây tổn hại cho các phường hội."
+ republic_factions.3.c: "Những thay đổi triệt để là cần thiết."
+ allowed_imports: "Các mặt hàng nhập khẩu được phép"
+
+ republic_factions.4.title: "Trạng thái của các thủ lĩnh bang hội đối đầu với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+ republic_factions.4.desc: "Trong [ROOT.GetCountry.GetName], sự hiện diện của các phường hội đã tạo ra một loại ảnh hưởng mới và một loại người có ảnh hưởng mới. Những nhân vật hàng đầu trong các phường hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] không chỉ trở nên giàu có hơn nhiều quý tộc mà họ còn nắm giữ quyền lực, trong khi thiếu đi những mối quan hệ gia đình đã định hình nên những người cai trị của [ROOT.GetCountry.GetFlavorRank] trong một thời gian dài.\n\nCó lẽ sự thay đổi này là không thể tránh khỏi, đặc biệt là khi xét đến bản chất của [ROOT.GetCountry.GetFlavorRank] chúng ta. Tuy nhiên, ở giai đoạn này, điều chắc chắn duy nhất là [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ở [ROOT.GetCountry.GetNameWithNoTooltip] có ác cảm với những người giàu mới vô lễ này và muốn thấy họ bị loại bỏ khỏi các hoạt động chính trị địa phương."
+ republic_factions.4.a: "Tiền vẫn là tiền, dù mới hay cũ."
+ republic_factions.4.b: "Dù trả giá bao nhiêu đi nữa, quyền lực không thể mua được bằng tiền."
+
+ republic_factions.5.title: "Các hội kín trong chính phủ"
+ republic_factions.5.desc: "Phạm vi hoạt động đầy đủ của một hội chỉ thực sự được các thành viên biết đến. Vì các hội tồn tại một phần để quản lý kiến thức, điều này là không thể tránh khỏi, nhưng cũng dẫn đến những cáo buộc về âm mưu. Cho đến nay, chúng ta ít chú ý đến những ý tưởng này, coi chúng là ảo tưởng hoang tưởng.\n\nTuy nhiên, có những lời xì xào tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] về việc ai có thể hoặc không thể là thành viên của các hội kín trong chính phủ của [ROOT.GetCountry.GetName], và một số người trong số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tỏ ra lo ngại rõ rệt... thực tế là rất nhiều người lo ngại đến nỗi chính phe của họ dường như giống một âm mưu hơn cả những người mà họ cáo buộc. Mặc dù vậy, không có nghi ngờ gì rằng giới quý tộc của [ROOT.GetCountry.GetNameWithNoTooltip] cảm thấy bị đe dọa bởi những hội kín có thể có mà các hội đã tạo ra."
+ republic_factions.5.a: "Có lẽ những thuyết âm mưu này có thể khiến các chính trị gia đồng ý với nhau dù chỉ một lần."
+ republic_factions.5.a.tt: "Tạm thời hãy bỏ qua khả năng ảnh hưởng của các tổ chức bí mật, vì điều này có thể dẫn đến hậu quả về sau."
+ republic_factions.5.b: "Được rồi. Hãy để những người được biết là trung thành điều tra vụ này."
+
+ republic_factions.6.title: "Hội nghề nghiệp trước quốc gia"
+ republic_factions.6.desc: "Khi giới quý tộc cảnh báo chúng ta về các hội kín được cho là đã thâm nhập vào chính trường [ROOT.GetCountry.GetAdjective], chúng ta đã chọn không lắng nghe. Họ dự đoán rằng chúng ta rất có thể sẽ phải trả giá bằng mạng sống của mình khi âm mưu này quay lại chống lại chúng ta.\n\nKhông có chuyện gì kịch tính đến thế xảy ra, nhưng một trong những cố vấn thân cận của chúng ta, [target_advisor.GetName], gần đây đã đưa ra một số quyết định rất đáng ngờ, và cuối cùng thừa nhận rằng đây là những hành động phục vụ cho một hội kín mà [target_advisor.GetSheHe] thực sự là thành viên. Các chính trị gia khác đang rất tức giận về điều này, và không thể tránh khỏi một vụ bê bối ở giai đoạn này."
+ republic_factions.6.a: "Sự bất trung của họ đối với [ROOT.GetCountry.GetNameWithNoTooltip] phải bị trừng phạt."
+ republic_factions.6.b: "Hãy cố gắng xoa dịu tình hình."
+ republic_factions.6.c: "Một hội kín? Làm sao để gia nhập?"
+
+ republic_factions.7.title: "Liên hệ Hiệp hội Quốc tế"
+ republic_factions.7.desc: "Một số phái viên ngoại giao của chúng ta có mối liên hệ mật thiết với một phường hội trong nước đã bị một số đại sứ lớn tuổi hơn cáo buộc làm trung gian cho các thỏa thuận với một phường hội ở bên kia biên giới. Trong khi các phường hội của chúng ta thừa nhận việc sử dụng các nhà ngoại giao liên kết với họ để thiết lập liên lạc với các phường hội nước ngoài khi ở nước ngoài, họ phủ nhận cáo buộc làm tổn hại đến các phái đoàn chính trị của chúng ta. Mặt khác, họ nói rằng họ sẵn sàng xem xét ý tưởng sử dụng những mối liên hệ ở nước ngoài đó để có lợi cho chúng ta. \n\nGiới ngoại giao quý tộc kỳ cựu cho rằng thực tiễn này rất đáng ngờ, nhưng việc tận dụng các mối liên hệ giữa các phường hội có thể mang lại cho chúng ta lợi thế trong các hoạt động bí mật."
+ republic_factions.7.a: "Chúng ta sẽ xem các thành viên của bang hội nào thể hiện lòng trung thành nhất với đất nước của họ."
+ republic_factions.7.b: "Tạm ngừng cung cấp dịch vụ của họ cho đến khi chúng tôi giải quyết xong vấn đề."
+
+ republic_factions.8.title: "Di sản cao quý của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ republic_factions.8.desc: "Quốc gia [ROOT.GetCountry.GetGovernment.GetAdjective] của chúng ta đã từ bỏ nhiều ý tưởng cũ về quý tộc và chế độ phong kiến, nhưng đôi khi, khi chúng có ích cho chúng ta, chúng ta sẵn sàng xem xét lại chúng tùy theo tình huống. Một tình huống như vậy đã phát sinh ở [target_location.GetName], nơi người dân địa phương [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tuyên bố rằng vùng đất ngay bên kia biên giới của chúng ta ở [target_province.GetName] thực chất là một phần lãnh địa hợp pháp của gia đình họ. \n\n Các thương nhân địa phương đã đệ đơn phản đối tuyên bố này, sau khi vừa đàm phán một thỏa thuận thương mại lớn với [target_country.GetName]. Đối với bất kỳ [ROOT.GetCountry.GetFlavorRank] nào, họ lập luận rằng thương mại nên là mối quan tâm hàng đầu - những tuyên bố của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] chỉ dẫn đến chiến tranh và đau khổ."
+ republic_factions.8.a: "Có lẽ là chiến tranh, nhưng ai nói gì về sự khốn khổ?"
+ republic_factions.8.b: "Họ nói đúng. Chúng ta nên gác lại những chuyện lặt vặt này."
+
+ republic_factions.9.title: "Các ứng viên cạnh tranh giành lấy cơ hội"
+ republic_factions.9.desc: "Cũng như bất kỳ [ROOT.GetCountry.GetFlavorRank] nào, chúng tôi cố gắng cân bằng giữa lợi ích kinh tế và truyền thống. Do đó, chúng tôi lựa chọn cố vấn của mình theo những nguyên tắc đó. Các gia đình hiểu rõ điều này, cả quý tộc và tầng lớp thượng lưu, đều cố gắng lên kế hoạch trước và đưa đại diện của họ vào những vị trí có cơ hội trước khi họ trực tiếp tìm cách giành được một vị trí tại [ROOT.GetCountry.GetGovernment.GetCourtTitle].\n\nMột vị trí mang lại những cơ hội như vậy vừa mới được mở ra, và giờ đây các bên khác nhau đang gây áp lực lên chúng tôi. Không thể làm hài lòng tất cả mọi người, và cần phải bổ nhiệm một người sớm."
+ republic_factions.9.a: "Một người có kinh nghiệm trong lĩnh vực quân sự sẽ rất hữu ích."
+ republic_factions.9.b: "Thương mại là ưu tiên hàng đầu trong [ROOT.GetCountry.GetLongNameWithNoTooltip]."
+
+ republic_factions.10.title: "Giao dịch giữa các đối thủ"
+ republic_factions.10.desc: "Chúng tôi sẵn sàng giao dịch với tất cả mọi người... miễn là chúng tôi có thể kiểm soát được. Việc chúng tôi có thể và không thể kiểm soát những hoạt động kinh doanh nào là vấn đề cần tranh luận, và vì hầu hết các vấn đề đều có thể tranh luận trong [ROOT.GetCountry.GetFlavorRank] của chúng tôi, nên nó đã trở thành đối tượng của cuộc tranh luận đó. Các thương nhân đã bắt đầu giao dịch với đối thủ của chúng tôi, [target_rival.GetName], với điều kiện thân thiện, cho rằng điều đó là cần thiết bất chấp những bất đồng chính trị. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] thấy điều này đáng ngờ và kêu gọi chấm dứt ngay lập tức các cuộc trao đổi."
+ republic_factions.10.a: "Chúng ta không thể để xảy ra gián đoạn thương mại."
+ republic_factions.10.b: "Chúng ta hoàn toàn có thể cắt đứt quan hệ với lũ lợn này."
+ enemy_allowed_trade: "Giao dịch được phép giữa các đối thủ cạnh tranh"
+
+ republic_factions.11.title: "[target_country.GetNameWithNoTooltip] Mở cửa giao dịch"
+ republic_factions.11.desc: "Bất chấp sự thù hận công khai của họ đối với chúng ta và mọi thứ chúng ta đại diện, [target_country.GetLongName] đã cho phép các thương nhân của họ có cơ hội giao dịch với chúng ta. Điều này đã mang lại cho các thương nhân của họ ảnh hưởng trong thị trường của chúng ta, nhưng thương mại là hai chiều."
+ republic_factions.11.a: "Họ nên tin tưởng chúng ta hơn trong việc này."
+ 
+ republic_factions.12.title: "Ưu đãi từ [target_character.GetNameWithNoTooltip]"
+ republic_factions.12.desc: "[target_estate.GetName] của [ROOT.GetCountry.GetName] đã vượt mặt các đối thủ của họ trên đấu trường chính trị, giành quyền kiểm soát chính phủ [ROOT.GetCountry.GetAdjectiveWithNoTooltip], nhưng quyền lực của họ không phải là không bị tranh chấp. \n\n[target_character.GetName], được [ROOT.GetCountry.GetFlavorRank] coi trọng vì [target_character.GetHerHis] lòng trung thành và những đóng góp cho đất nước, đã tiếp cận [ROOT.GetCountry.GetGovernment.GetCourtTitle] với một giải pháp cho vấn đề này. Theo [target_character.GetHerHim], một sự thay đổi quyền lực hiện tại có thể phá hỏng mọi thứ mà [target_estate.GetNameWithNoTooltip] đã khôn ngoan nỗ lực xây dựng. Họ tin tưởng vào sự khôn ngoan của [ROOT.GetCountry.GetGovernment.GetCourtTitle] và chính phủ [ROOT.GetCountry.GetGovernment.GetAdjective], nhưng nếu cần thêm động lực, họ có quỹ để quyên góp chính trị..."
+ republic_factions.12.a: "[target_character.GetSheHe] có phải đang ám chỉ một khoản hối lộ không?"
+ republic_factions.12.b: "Lòng trung thành và sự hào phóng của [target_estate.GetNameWithNoTooltip] được đánh giá cao."
+
+ republic_factions.13.title: "Vòng tròn nội bộ"
+ republic_factions.13.desc: "[target_ruler.GetName] đã cố gắng duy trì thái độ trung lập tương đối với các bang hội [ROOT.GetCountry.GetGovernment.GetRulerTitle], đặc biệt là kể từ khi họ gần đây phần nào mất đi sự ủng hộ ở [ROOT.GetCountry.GetName]. [target_ruler.GetSheHe|U] không phải là thành viên của bất kỳ bang hội nào, và trong bối cảnh chính trị hiện tại, việc [target_ruler.GetHerHim] tham gia cũng không phù hợp. Tuy nhiên, tình hình đó có thể thay đổi. Bang hội nổi bật nhất của [ROOT.GetCountry.GetFlavorRank] đã đề nghị [target_ruler.GetHimHerFormal] gia nhập, thậm chí còn hứa sẽ giữ bí mật về việc này chừng nào cần thiết. Một đề nghị khá táo bạo, mặc dù từ chối vẫn sẽ khiến chúng ta có quan hệ không tốt với bang hội đó."
+ republic_factions.13.a: "Lòng trung thành của [ROOT.GetCountry.GetGovernment.GetRulerTitle] là với [ROOT.GetCountry.GetFlavorRank]."
+ republic_factions.13.b: "[target_ruler.GetNameWithNoTooltip] có thể giữ bí mật nếu họ có thể."
+
+ republic_factions.14.title: "Một giao dịch có lợi"
+ republic_factions.14.desc: "Trong [ROOT.GetCountry.GetName], kinh doanh và chính trị đã gắn bó chặt chẽ với nhau từ thời xa xưa. Đôi khi, chúng ta có thể phải đối mặt với những thỏa thuận có lợi cho nhiều bên nhưng lại không có lợi cho chính [ROOT.GetCountry.GetFlavorRank]. Khi [target_ruler.GetName] là một trong những bên đó, tình hình càng trở nên bấp bênh hơn.\n\n Một thỏa thuận kinh doanh tốt sẽ xây dựng mối quan hệ bền chặt hơn với các thương nhân chủ chốt, điều mà chúng ta chắc chắn có thể tận dụng. Chúng ta có thể tránh làm mất lòng những đối tác này nếu chúng ta sẵn sàng hy sinh một phần sự chính trực của mình với tư cách là người đại diện cho [ROOT.GetCountry.GetFlavorRank]."
+ republic_factions.14.a: "Sự chính trực sẽ có giá trị hơn về lâu dài."
+ republic_factions.14.b: "Chúng ta không thể hy sinh lợi ích cá nhân."
+
+ republic_factions.15.title: "Đặc hơn nước"
+ republic_factions.15.desc: "Đối với nhiều người quyền lực trong [ROOT.GetCountry.GetName], mối quan hệ hoặc của cải quyết định địa vị, nhưng [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vẫn coi trọng quan hệ huyết thống. Mặc dù họ không phải là phe phái quyền lực nhất trong nền cộng hòa của chúng ta vào thời điểm này, nhưng họ vẫn sử dụng những phương pháp tương tự để đảm bảo lòng trung thành.\n\nMột yêu cầu gần đây từ một số thành viên của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nhằm lấy lòng [ROOT.GetCountry.GetGovernment.GetCourtTitle] rõ ràng là một nỗ lực như vậy. Điều này sẽ buộc chúng ta phải lái chính trị gần hơn với đường lối của họ và làm suy yếu [ROOT.GetCountry.GetFlavorRank], nhưng việc từ chối sẽ khiến việc buộc họ ủng hộ các hành động đã lên kế hoạch của chúng ta càng khó khăn hơn."
+ republic_factions.15.a: "Hãy từ chối một cách lịch sự nhất có thể."
+ republic_factions.15.b: "Chúng ta cần duy trì mối quan hệ mật thiết với họ."
+
+ republic_factions.16.title: "Các hội nghề nghiệp hợp tác"
+ republic_factions.16.desc: "Kể từ khi [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] trở thành thế lực thống trị không chỉ trong [ROOT.GetCountry.GetAdjective] kinh doanh mà còn cả trong chính trị, các phường hội ngày càng nhận thấy sức mạnh của sự hợp tác. Các tổ chức lẽ ra có thể coi nhau là đối thủ giờ đây đang hoạt động hiệu quả cùng nhau để duy trì quyền lực trong việc điều hành đất nước. Như một hệ quả tích cực của điều đó, quyền kiểm soát của họ đối với chất lượng và thương mại hàng hóa [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đã trở nên rộng hơn và hiệu quả hơn."
+ republic_factions.16.a: "Giá mà họ cũng có thể cư xử lý tình huống một cách hợp lý như vậy khi họ không may mắn như họ..."
+
+ republic_factions.17.title: "Các nhà giao dịch hướng ra nước ngoài"
+ republic_factions.17.desc: "Sau khi giành được quyền kiểm soát [ROOT.GetCountry.GetLongName], các thương nhân của chúng ta hiện đang tìm cách giành quyền kiểm soát thương mại trên toàn thế giới. Sự thống trị của họ trong các vấn đề chính trị ở [ROOT.GetCountry.GetNameWithNoTooltip] đã giúp họ bớt lo lắng về các vấn đề trong nước và khuyến khích họ chấp nhận những rủi ro mà họ không thể tưởng tượng nổi nếu phải lo lắng về việc bị bác bỏ ở trong nước. Cuối cùng, điều này có thể mang lại lợi ích không chỉ cho họ mà còn cho chính [ROOT.GetCountry.GetFlavorRank]."
+ republic_factions.17.a: "Hãy để họ mang sự giàu có của thế giới đến cho chúng ta."
+
+ republic_factions.18.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Hãy gạt bỏ những khác biệt sang một bên"
+ republic_factions.18.desc: "Kể từ khi [ROOT.GetCountry.GetName] bắt đầu phục vụ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], họ đã bắt đầu phục vụ [ROOT.GetCountry.GetFlavorRank] ngược lại. Từng lo sợ rằng họ bị coi là tàn dư của các hình thức chính phủ cũ, họ đã nhận ra rằng họ có thể duy trì quyền lực miễn là họ sẵn sàng hợp tác với nhau. Mặc dù điều này có thể khiến họ mâu thuẫn với các lực lượng chính trị [ROOT.GetCountry.GetAdjectiveWithNoTooltip] khác, nhưng nó đã giúp dập tắt tham vọng lật đổ [ROOT.GetCountry.GetFlavorRank] và giúp họ tổ chức các nỗ lực của mình hiệu quả hơn nhiều."
+ republic_factions.18.a: "[ROOT.GetCountry.GetFlavorRank] tuyệt vời của chúng ta thậm chí còn gắn kết cả những gia đình lâu đời!"
+
+ republic_factions.19.title: "Các phường hội cản trở thương mại"
+ republic_factions.19.desc: "Các thủ lĩnh bang hội có thể là những kẻ môi giới quyền lực tàn nhẫn và không dễ dàng chấp nhận bị phản đối về mặt chính trị. Vì các bang hội đã không được chính phủ [ROOT.GetCountry.GetName] ưu ái trong một thời gian, một số trong số họ đã bắt đầu sử dụng các phương pháp hăm dọa hơn để thể hiện ảnh hưởng của mình. Biết rằng [ROOT.GetCountry.GetFlavorRank] phụ thuộc vào thương mại, các bang hội đã bắt đầu ngăn chặn thương mại tự do, cố tình gây tổn hại đến nền kinh tế quốc gia và công việc của các đối thủ chính trị của họ."
+ republic_factions.19.a: "Họ nghĩ rằng bằng cách này họ sẽ giành được sự ủng hộ của cả nước sao?"
+ republic_factions.19.b: "Hãy nhượng bộ họ một chút."
+
+ republic_factions.20.title: "Các thương nhân từ chối phục vụ"
+ republic_factions.20.desc: "Mặc dù [ROOT.GetCountry.GetName] hết lòng vì thương mại, nhưng nhiều thương nhân nổi bật nhất của [ROOT.GetCountry.GetGovernment.GetCourtTitle] hiện đang cho rằng [ROOT.GetCountry.GetGovernment.GetCourtTitle] từ chối lắng nghe họ và đặt những lợi ích khác lên trên những lợi ích đã làm cho đất nước chúng ta giàu có. Một số thương nhân mà chúng ta dựa vào cho thương mại quốc tế đã đe dọa sẽ ngừng hợp tác hoàn toàn với [ROOT.GetCountry.GetFlavorRank]. Mặc dù chắc chắn cuối cùng chúng ta sẽ đạt được thỏa thuận, nhưng điều này sẽ cản trở sự hợp tác của chúng ta trước khi nó lắng xuống."
+ republic_factions.20.a: "Họ định đạt được điều gì với việc này?"
+ uncooperative_trader: "Thương nhân không hợp tác"
+
+ republic_factions.21.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Từ chối [ROOT.GetCountry.GetFlavorRank]"
+ republic_factions.21.desc: "Về nhiều mặt, [ROOT.GetCountry.GetFlavorRank] của chúng ta đã rất hiệu quả trong việc tước bỏ quyền lực khỏi những kẻ cầm quyền quý tộc, những người thường coi đó là điều hiển nhiên. Họ chấp nhận rằng họ không thể tuyên bố đó là quyền của mình, như họ có thể làm ở nhiều quốc gia khác. Tuy nhiên, đôi khi những ý niệm cũ về vinh quang của tầng lớp quý tộc lại trỗi dậy, khi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của [ROOT.GetCountry.GetName] cảm thấy họ không thể tác động đến nền chính trị của đất nước theo bất kỳ cách nào đáng kể ngoài bằng gươm đao. Do đó, gươm đao là thứ mà họ sẵn sàng sử dụng, công khai nổi dậy chống lại nền cộng hòa."
+ republic_factions.21.a: "Nếu chúng muốn quyền lực, hãy dạy chúng chiến đấu bằng ngòi bút!"
+ republic_factions.21.b: "Hãy cố gắng tìm cách hiểu nhau hơn với họ."
+
+ republic_factions.22.title: "Đạo luật Gia đình"
+ republic_factions.22.desc: "Giới quý tộc của [ROOT.GetCountry.GetName] đã thúc đẩy một đạo luật được gọi phổ biến là Đạo luật Gia đình, một nỗ lực nhằm ngăn chặn những tâm hồn ngây thơ bị tha hóa bởi những vở kịch và tiểu thuyết méo mó do các tác giả 'phóng túng' trong những năm gần đây viết ra. Sự phẫn nộ chính đằng sau sáng kiến về Đạo luật Gia đình là một vở kịch tục tĩu, một vở kịch gia đình đang lưu diễn khắp đất nước, châm biếm những hành vi thái quá của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Bị sỉ nhục và phẫn nộ, các nạn nhân của sự chế giễu này hiện đang yêu cầu [ROOT.GetCountry.GetFlavorRank] ngăn chặn nó lan rộng hơn nữa."
+ republic_factions.22.a: "Thật thú vị. Người ta gọi hành động như vậy là gì?"
+ republic_factions.22.b: "Tự do không tồn tại để phục vụ những điều tục tĩu!"
+ republic_factions.22.c: "Có lẽ chúng ta nên xem xét lại những gì chúng ta cho phép họ làm."
+
+ republic_factions.23.title: "Bất ổn ở [ROOT.GetCountry.GetNameWithNoTooltip]"
+ republic_factions.23.desc_burghers: "Từ lâu, [ROOT.GetCountry.GetFlavorRank] đã chứng kiến sự kiểm soát ngày càng tăng của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] trên chính trường [ROOT.GetCountry.GetAdjective]. Dựa vào một số lượng lớn người học việc, chủ cửa hàng nhỏ và thợ thủ công, phe phái này đã có thể chiếm đoạt nhiều quyền lực trong chính phủ và độc chiếm các chức vụ trong bộ máy hành chính. \n\n Thay vì mạo hiểm bị gạt ra ngoài lề lâu dài, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã bắt đầu thực hiện một số hành động để củng cố quyền lực và của cải của họ đối với dân chúng. Điều này nhanh chóng biến thành sự đàn áp và khiến người dân thường không hài lòng. Cho đến nay, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đã phớt lờ cuộc khủng hoảng đang diễn ra, vì những người nghèo yêu cầu vay tiền để mua thực phẩm dường như là một cơ hội kiếm lời béo bở. Cho đến khi họ bắt đầu tụ tập tại Quảng trường Chính của [target_capital.GetName], dưới chân cung điện của [ROOT.GetCountry.GetGovernment.GetRulerTitle], thậm chí còn tàn sát gần sáu mươi lính canh đã ra lệnh cho họ giải tán."
+ republic_factions.23.desc_nobles: "Bằng mọi cách gây áp lực có thể, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của [ROOT.GetCountry.GetName] đã nắm quyền kiểm soát ở [ROOT.GetCountry.GetFlavorRank] của chúng ta. Con trai của các gia đình quý tộc quyền lực diễu hành trên đường phố, cũng như trong các cung điện của [target_capital.GetName]. Tại thời điểm này, các đối thủ của họ không bao giờ có thể hy vọng tìm ra cách hợp pháp để thiết lập lại ảnh hưởng mà họ đã mất.\n\nTuy nhiên, vẫn còn những cách khác. Lợi dụng lòng căm thù chung đối với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và những hành vi lạm dụng của chúng, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đang tập hợp sự ủng hộ của dân thường và đã bắt đầu phân phát bánh mì và vũ khí cho họ. Chẳng bao lâu, đám đông bất bình tập trung quanh cung điện của [ROOT.GetCountry.GetGovernment.GetRulerTitle], và cuộc tấn công đầu tiên của dân quân thành thị đã gây ra tổn thất lớn về máu và sinh mạng, trước khi đám đông có thể trả thù một cách bạo lực, bao vây dinh thự của [ROOT.GetCountry.GetGovernment.GetAdjective] trong quá trình đó."
+ republic_factions.23.a: "Chúng ta không thể để quần chúng nhấn chìm [ROOT.GetCountry.GetFlavorRank] trong tình trạng hỗn loạn."
+ republic_factions.23.b: "Hãy nhượng bộ trước yêu cầu của họ."
+

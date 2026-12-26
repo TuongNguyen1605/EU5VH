@@ -1,0 +1,65 @@
+﻿l_english: 
+ savonarola.1.title: "Một nhà thuyết giáo mới nổi"
+ savonarola.1.desc: "$savonarola_disaster_desc$\n\nChúng tôi nhận được một đề nghị mời vị mục sư này, [GetCharacter('flo_savonarola').GetName], đến [ROOT.GetCountry.GetCapital.GetName], với lý do rằng chúng tôi có thể thu được nhiều lợi ích từ sự hiện diện của ông ấy trong thành phố. Ít nhất, chúng tôi chắc chắn sẽ được hưởng lợi từ sức ảnh hưởng của lời nói ông ấy đối với quần chúng."
+ savonarola.1.a: "Mời anh ấy vào."
+ savonarola.1.b: "Đuổi hắn đi."
+
+ savonarola.2.title: "Savonarola thuyết giảng"
+ savonarola.2.desc: "Được thúc đẩy bởi niềm tin của mình, [GetCharacter('flo_savonarola').GetName] kiên định trong việc thuyết giảng. Người ta thường xuyên thấy ông ở quảng trường chính để truyền bá thông điệp của mình. Ông càng thuyết giảng lâu, đám đông càng tụ tập xung quanh ông đông hơn. Mặc dù không phải tất cả đều là người ủng hộ ông, nhưng ảnh hưởng mà thông điệp của ông nhận được là không thể phủ nhận.\n\n Được khích lệ bởi sự ủng hộ ngày càng tăng, các bài giảng của ông trở nên táo bạo hơn. Luôn tập trung vào sự ăn năn và cải cách, những lời chỉ trích của ông chống lại sự lạm dụng quyền lực và sự suy đồi của những người cai trị châu Âu và chính Giáo hội ngày càng ít che đậy hơn."
+ savonarola.2.a: "Hãy để anh ấy thuyết giảng."
+ savonarola.2.b: "Hãy kiềm chế hắn ta."
+
+ savonarola.3.title: "Sự hình thành của Piagnoni"
+ savonarola.3.desc: "Với tầm ảnh hưởng ngày càng lớn của [GetCharacter('flo_savonarola').GetName], những người theo ông đã bắt đầu tập hợp thành các nhóm gọi là Piagnoni, có nghĩa là 'những người khóc than' hoặc 'những người rên rỉ'. Những nhóm này đi theo ông đến bất cứ đâu, chú ý lắng nghe từng lời ông nói và khắc ghi thông điệp của ông vào lòng họ.\n\n Nếu để mặc cho họ tự do hành động, những Piagnoni này sẽ sớm trở thành một làn sóng ủng hộ không thể ngăn cản dành cho Savonarola."
+ savonarola.3.a: "Hãy để họ yên."
+ savonarola.3.b: "Cấm chúng đi."
+
+ savonarola.4.title: "Danh tiếng của Savonarola ngày càng lan rộng"
+ savonarola.4.desc: "[GetCharacter('flo_savonarola').GetName] đang trở thành một nhân vật quan trọng hơn dự kiến ban đầu. Mặc dù ông chủ yếu thuyết giảng ở [ROOT.GetCountry.GetCapital.GetName], nhưng thông điệp của ông đang lan rộng khắp đất nước và thậm chí ra nước ngoài. Có những báo cáo cho thấy sự ủng hộ ngày càng tăng của người dân ở [target_location.GetName], nơi họ bắt đầu tụ tập để thảo luận về thông điệp của ông, thậm chí đến thủ đô để nghe ông trực tiếp. \n\n Chúng ta không thể phủ nhận sức mạnh thuyết giảng và tầm ảnh hưởng của ông trong dân chúng, khi mỗi ngày càng có nhiều người công khai bày tỏ sự ủng hộ đối với thông điệp của ông. Nếu điều này tiếp tục, ông có thể trở thành một cái gai khó gột rửa."
+ savonarola.4.a: "Anh ta vô hại."
+ savonarola.4.b: "Anh ta đang trở thành một mối phiền toái."
+ 
+ savonarola.5.title: "Savonarola nắm quyền kiểm soát"
+ savonarola.5.desc: "Ảnh hưởng của [GetCharacter('flo_savonarola').GetName] lớn hơn bao giờ hết. Khi ngày càng nhiều người tụ tập xung quanh ông ta và tình hình ở [ROOT.GetCountry.GetName] trở nên tồi tệ hơn, các cuộc tấn công của ông ta chống lại Giáo hội và [ROOT.GetCountry.GetGovernment.GetRulerTitle] [target_character.GetName] ngày càng dữ dội hơn. Ông ta tự xưng là 'Người cải cách Giáo hội', và người dân đang kêu gọi trục xuất [target_character.GetNameWithNoTooltip] và đưa [GetCharacter('flo_savonarola').GetNameWithNoTooltip] lên làm lãnh đạo của [ROOT.GetCountry.GetNameWithNoTooltip] dưới sự hướng dẫn của Chúa. \n\nMặc dù [ROOT.GetCountry.GetGovernment.GetRulerTitle] tài giỏi của chúng ta chắc chắn có thể đưa đất nước thoát khỏi tình thế khó khăn này bằng chính năng lực của mình, nhưng không thể phủ nhận rằng một phần lớn dân số đang yêu cầu sự thay đổi."
+ savonarola.5.a: "Hãy để anh ấy nắm quyền kiểm soát."
+ savonarola.5.b: "Hệ tư tưởng của ông ấy thì tốt, nhưng ông ấy không phải là một nhà lãnh đạo."
+ savonarola.5.c: "Chúng tôi đã chấm dứt hợp tác với hắn ta rồi."
+
+ savonarola.6.title: "Các định luật của Savonarola"
+ savonarola.6.desc: "Với việc mới lên ngôi người cai trị [ROOT.GetCountry.GetLongName], [GetCharacter('flo_savonarola').GetName] đang bắt đầu thực hiện những cải cách mà ông đã rao giảng. Được tổ chức cùng những người theo ông thành một đảng chính trị, ông hiện đang thống trị chính trường [ROOT.GetCountry.GetAdjectiveWithNoTooltip] và các cải cách của ông đang được thông qua mà không gặp phải sự phản đối nào. Các luật mới đang được đề xuất để có hiệu lực, lên án những hành vi xấu xa và thái quá. Bất kỳ sự vi phạm đạo đức nào giờ đây sẽ bị coi là bất hợp pháp, và các đội tuần tra đường phố sẽ được tổ chức để đảm bảo thành phố không có bất kỳ hành vi hoặc trang phục vô liêm sỉ nào. \n\nViệc thực hiện những cải cách này sẽ đảm bảo rằng quốc gia của chúng ta là quốc gia được Chúa yêu mến, nhưng nó sẽ kéo theo những thay đổi lớn đối với lối sống của người dân chúng ta."
+ savonarola.6.a: "Hãy thông qua những cải cách này."
+ savonarola.6.b: "Điều này hơi quá đáng."
+ 
+ savonarola.7.title: "Savonarola được triệu tập đến Rome"
+ savonarola.7.desc: "[GetCharacter('flo_savonarola').GetName] đã gây ảnh hưởng lớn bằng cách thuyết giảng cho người dân của [ROOT.GetCountry.GetLongName], và ông đã mang đến nhiều thay đổi cho xã hội của chúng ta kể từ khi được chọn để lãnh đạo. Mặc dù ban đầu Tòa Thánh có phần e ngại trước những lời chỉ trích của ông đối với Giáo hội, nhưng vẫn ủng hộ các chính sách của ông. Tuy nhiên, những bất đồng liên tục của ông với [GetCountry('PAP').GetGovernment.GetRulerTitle] cùng với sự nhiệt tình ngày càng tăng của ông đã làm căng thẳng mối quan hệ của họ đến mức đáng báo động. \n\n Ông đã cố gắng ngăn chặn sự chia rẽ leo thang hơn nữa bằng cách gửi thư cho [GetCountry('PAP').GetGovernment.GetRulerTitle], nhưng những nỗ lực đó cuối cùng đã không thành công. [GetCountry('PAP').GetGovernment.GetRulerTitle] [GetCountry('PAP').GetGovernment.GetRuler.GetName] cuối cùng đã quyết định triệu tập ông đến Rome để chấm dứt cuộc tranh luận này một lần và mãi mãi."
+ savonarola.7.a: "Tuân theo [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+ savonarola.7.b: "Bỏ qua [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+
+ savonarola.8.title: "Ngọn lửa phù phiếm của Savonarola"
+ savonarola.8.desc: "Những đống lửa thiêu rụi những thứ phù phiếm không phải là chuyện hiếm gặp ở châu Âu. Các linh mục nhiệt thành luôn háo hức lên án những thói hư tật xấu và sự suy đồi, và để chứng minh quan điểm của mình, họ không ngại dàn dựng một màn trình diễn hoành tráng nhất có thể. Việc đốt mỹ phẩm, gương, váy áo và bất cứ thứ gì được cho là có thể cám dỗ con người phạm tội là một trong những cách dễ nhận thấy nhất mà họ dùng để lên án sự phù phiếm. Những vật phẩm đó luôn có nguy cơ trở thành nạn nhân của ngọn lửa thanh tẩy của đức tin. \n\n[GetCharacter('flo_savonarola').GetName] đã tự mình đứng ra tổ chức một đống lửa như vậy để thanh tẩy những người tốt của [ROOT.GetCountry.GetName] khỏi tội lỗi. Một đống lửa khổng lồ sẽ được dựng lên ở quảng trường chính của [ROOT.GetCountry.GetCapital.GetName], và một tấm gương sẽ được đặt ra để mọi người noi theo."
+ savonarola.8.a: "Đốt hết chúng đi!"
+ savonarola.8.b: "Việc này đã đi quá xa rồi."
+ 
+ savonarola.9.title: "Tước quyền thừa kế của Savonarola"
+ savonarola.9.desc: "Những bất đồng giữa [GetCharacter('flo_savonarola').GetName] và [GetCountry('PAP').GetGovernment.GetRulerTitle] [GetCountry('PAP').GetGovernment.GetRuler.GetName] đã đến mức không thể cứu vãn. Sự quá khích ngày càng tăng của Savonarola và những cuộc tấn công liên tục của ông ta chống lại quyền lực của Giáo hội đã gây ra mối lo ngại cho Tòa Thánh. Những yêu cầu của [GetCountry('PAP').GetGovernment.GetRulerTitle] đã liên tục bị phớt lờ và những cáo buộc dị giáo và nổi loạn đang chồng chất.\n\nCuối cùng, [GetCountry('PAP').GetGovernment.GetRulerTitle] đã quyết định thực hiện các biện pháp cực đoan và đã rút phép thông công ông ta, đe dọa bất kỳ ai có thể che chở ông ta."
+ savonarola.9.a: "Chính anh ta mới là người sai!"
+ 
+ savonarola.10.title: "Thử thách bằng lửa"
+ savonarola.10.desc: "Sự nhiệt thành của [GetCharacter('flo_savonarola').GetName] đã đạt đến mức độ chưa từng có. Những cáo buộc của ông ta chống lại Giáo hội đã vượt xa những lời công kích ngầm đơn thuần và thay vào đó biến thành những lời phỉ báng công khai. Các ấn phẩm gần đây nhất của ông ta cũng trở nên cực đoan hơn, cố gắng bác bỏ những cáo buộc dị giáo trong đó. Ông ta thậm chí còn bắt đầu đưa ra những cáo buộc về khả năng thực hiện phép lạ của mình, điều chắc chắn sẽ chứng tỏ rằng ông ta đang được Chúa hướng dẫn nếu chúng là sự thật. Để chứng minh những phép lạ được cho là này, ông ta đã bị thách thức vượt qua thử thách lửa, một thử thách mà ông ta phải đi qua ngọn lửa đang cháy. Nếu ông ta thực sự có khả năng làm phép lạ và được Chúa hướng dẫn, lửa sẽ không thể thiêu đốt ông ta và ông ta sẽ vượt qua nó mà không hề hấn gì.\n\nVào ngày được ấn định cho phiên tòa, một đám đông khổng lồ đã tập trung tại quảng trường chính, háo hức chờ đợi kết quả. Sự mong đợi và lo lắng có thể cảm nhận được trong không khí, và khi thời gian trôi qua mà không có gì bắt đầu, tâm trạng của đám đông ngày càng trở nên tồi tệ. Cuối cùng, toàn bộ cuộc thử nghiệm đã phải hủy bỏ do mưa bất chợt, và mọi người phải trở về nhà trong sự tức giận, đổ lỗi cho Savonarola về việc thử nghiệm thất bại."
+ savonarola.10.a: "Hắn rõ ràng là kẻ dị giáo, hãy bắt giữ và xử tử hắn."
+ savonarola.10.b: "Ông ấy không bị thiêu cháy, vậy nên rõ ràng Chúa đang đứng về phía ông ấy."
+
+ savonarola.11.title: "Di sản của Savonarola"
+ savonarola.11.desc: "Cái chết của [GetCharacter('flo_savonarola').GetName] đã làm rung chuyển đất nước chúng ta cũng như cuộc đời ông vậy. Dù họ có đồng ý với những lời rao giảng của ông hay không, không thể phủ nhận rằng ông đã để lại ảnh hưởng sâu sắc đến tất cả mọi người của [ROOT.GetCountry.GetLongName]. Sự ra đi của ông đánh dấu sự kết thúc của tất cả những biến động mà ông gây ra, và mặc dù nhiều người theo ông vẫn đang truyền bá cùng một thông điệp, họ không còn đại diện cho sức mạnh thay đổi như ông nữa. \n\n [ROOT.GetCountry.GetFlavorRank] đã vượt qua được trận động đất mà [GetCharacter('flo_savonarola').GetNameWithNoTooltip] gây ra và đã nổi lên mạnh mẽ hơn trước."
+ savonarola.11.theocracy.desc: "[GetCharacter('flo_savonarola').GetName] đã hoàn toàn làm rung chuyển đất nước chúng ta. Con đường được Chúa dẫn dắt của ông đã mang lại phước lành của Đấng Toàn Năng chiếu sáng cho đất nước vinh quang của chúng ta. Chúng ta sẽ noi theo bước chân ông để biến [ROOT.GetCountry.GetLongName] thành dân tộc được Chúa chọn. \n\nDưới sự hướng dẫn của Ngài, quốc gia vinh quang [ROOT.GetCountry.GetNameWithNoTooltip] sẽ trở thành ánh sáng của Thiên đường trên Trái đất, ngọn hải đăng cứu rỗi cho tất cả các linh hồn và là tấm gương để họ noi theo."
+ savonarola.11.a: "Hãy khôi phục lại thứ tự của [ROOT.GetCountry.GetFlavorRank]."
+ savonarola.11.b: "Chúng ta sẽ đi theo con đường thiêng liêng của Ngài."
+
+ savonarola.12.title: "Cuộc phản công của nhà Medici"
+ savonarola.12.desc: "Sau khi [GetCharacter('flo_savonarola').GetName] bị hành quyết, [GetCharacter('flo_piero_soderini').GetName] được giao phụ trách [ROOT.GetCountry.GetLongName] để lập lại trật tự. Mặc dù sự cai trị của ông cho đến nay khá thành công, nhưng cũng không tránh khỏi những trở ngại, và có một số người dân không hài lòng với việc ông nắm quyền. Một trong những nhóm người đó là gia đình [ShowDynastyName('medici_dynasty')]. Trước đây là một trong những gia đình có ảnh hưởng nhất lãnh đạo chính phủ của [ROOT.GetCountry.GetNameWithNoTooltip], họ đã bị thay thế khi Savonarola lên nắm quyền. \n\n Giờ đây, trật tự đã được lập lại dưới thời [GetCharacter('flo_piero_soderini').GetNameWithNoTooltip], họ thấy cơ hội để giành lại quyền kiểm soát chính phủ của [ROOT.GetCountry.GetFlavorRank]. Họ có đủ sự ủng hộ để thực hiện điều đó và được chấp nhận mà không gặp nhiều phản đối từ người dân."
+ savonarola.12.a: "Hãy đưa họ trở lại."
+ savonarola.12.b: "Điều này ổn thôi."
+
+ savonarola.13.title: "Savonarola trở lại"
+ savonarola.13.desc: "Chúng tôi tưởng rằng mình đã loại bỏ được [GetCharacter('flo_savonarola').GetName] bằng cách trục xuất nó khỏi [ROOT.GetCountry.GetName], nhưng có vẻ như việc rao giảng của hắn vẫn chưa kết thúc. Chưa hài lòng với sự xáo trộn mà hắn đã gây ra, hắn quyết định quay trở lại và tiếp tục truyền bá giáo lý của mình ở đất nước chúng ta. Hắn lại một lần nữa được nhìn thấy ở giữa [ROOT.GetCountry.GetCapital.GetName], bao quanh bởi một đám đông khổng lồ đang lắng nghe từng lời hắn nói."
+ savonarola.13.a: "Kẻ phiền phức."

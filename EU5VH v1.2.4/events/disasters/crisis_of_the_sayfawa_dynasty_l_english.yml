@@ -1,0 +1,45 @@
+﻿l_english: 
+ crisis_of_the_sayfawa_dynasty.1.title: "$crisis_of_the_sayfawa_dynasty$"
+ crisis_of_the_sayfawa_dynasty.1.desc: "Thời khắc nghiệt đang ập đến! Bầu trời bị xé toạc bởi những đám mây đỏ, hạn hán và nạn đói hoành hành khắp nơi khi chúng ta chuẩn bị cho điều không thể tránh khỏi. Kẻ thù của chúng ta rất nhiều, nhưng quyết tâm sinh tồn của chúng ta sẽ không hề suy giảm. Chúng ta phải trang bị cho mình lòng can đảm để bảo vệ gia đình và người dân khỏi thảm họa mới này.\n\nTuy nhiên, nhiều cố vấn trong triều đình lại phản đối lời kêu gọi hành động tha thiết của chúng ta và thay vào đó ủng hộ ý tưởng từ bỏ một phần đất đai vô giá trị mà chúng ta đang có, nhân danh hòa bình..."
+ crisis_of_the_sayfawa_dynasty.1.a: "Chúng ta là những chiến binh, chúng ta sẽ chiến đấu!"
+ crisis_of_the_sayfawa_dynasty.1.b: "Không đáng để chết vì những mảnh đất nhỏ bé..."
+
+ crisis_of_the_sayfawa_dynasty.2.title: "Sự trỗi dậy của một kẻ giả mạo"
+ crisis_of_the_sayfawa_dynasty.2.desc: "Quả thực [ROOT.GetCountry.GetGovernment.GetAdjective] các gia đình không hề xa lạ với lòng tham và khát vọng quyền lực. Đáng buồn thay, gia đình chúng ta cũng không ngoại lệ khi một thành viên trong gia đình của người cai trị, [pretender_character_scope.GetName] đã tập hợp nhiều người ủng hộ [pretender_character_scope.GetHerHis] để tranh giành ngai vàng. Dù thế nào đi nữa, chúng ta không thể tỏ ra yếu đuối trước người dân trong thời điểm khó khăn này. Các vị tướng và cố vấn đáng tin cậy nhất của chúng ta đề nghị chúng ta loại bỏ những kẻ phản bội này và tước bỏ tước hiệu của chúng, nếu không chúng sẽ nuốt chửng chúng ta. \n\n Mặc dù điều đó có thể đúng, nhưng nhiều người trong chúng ta cho rằng ứng cử viên mới có thể mang lại sự ổn định và tính hợp pháp hơn cho vương miện..."
+ crisis_of_the_sayfawa_dynasty.2.a: "Lũ rắn độc đáng nguyền rủa!"
+ crisis_of_the_sayfawa_dynasty.2.b: "Đã đến lúc phải đi rồi, [target_character.GetNameWithNoTooltip]."
+ rival_branch_sayfawa: "Chi nhánh đối thủ Sayfawa"
+ csd_every_pop_satisfaction_tt: "Tất cả các pop trong [target_province.GetName]:\nThua [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]\nTham gia [rival_branch_sayfawa_scope.GetName]"
+
+ crisis_of_the_sayfawa_dynasty.3.title: "Mâu thuẫn gia đình"
+ crisis_of_the_sayfawa_dynasty.3.desc: "Không phải chuyện hiếm gặp khi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và những người thuộc dòng dõi [ROOT.GetCountry.GetGovernment.GetAdjective] cãi vã và tranh giành quyền lực. Việc một hoàng tử thuộc dòng dõi quý tộc chống lại anh em của mình đã trở thành một truyền thống, đặc biệt là trong thời kỳ hỗn loạn hiện nay. Sự coi thường trắng trợn [ROOT.GetCountry.GetGovernment.GetAdjective] phép tắc này đã khiến chúng ta trông có vẻ thiếu văn hóa và suy tàn trong mắt thế giới.\n\nNếu chúng ta không thể chấn chỉnh gia đình mình, chắc chắn chúng ta sẽ phải gánh chịu hậu quả về sau. Gia tộc [ROOT.GetCountry.GetGovernment.GetAdjective] của chúng ta phải lấy lại vinh quang xưa và loại bỏ những bất bình nhỏ nhặt và những kẻ tham quyền lực."
+ crisis_of_the_sayfawa_dynasty.3.a: "Chúng ta phải đặt họ vào đúng vị trí của họ."
+ crisis_of_the_sayfawa_dynasty.3.b: "Dù sao thì họ cũng là người nhà..."
+
+ crisis_of_the_sayfawa_dynasty.4.title: "Sức mạnh đến từ sự đoàn kết"
+ crisis_of_the_sayfawa_dynasty.4.desc: "[ROOT.GetCountry.GetReligion.GetName] đã chi phối khu vực của chúng ta trong vài thế kỷ qua. Thông qua đó, chúng ta đã được dạy về con đường thần thánh và đã học cách trân trọng cảm giác tuyệt vời khi đón nhận đức tin chân chính. Khi chúng ta ngày càng chìm sâu vào thời kỳ hỗn loạn hiện tại, nhiều người cho rằng chúng ta phải tìm kiếm sức mạnh trong đức tin của mình, vì đó sẽ là trụ cột để nâng đỡ sự thăng tiến và cứu rỗi của chúng ta."
+ crisis_of_the_sayfawa_dynasty.4.a: "Niềm tin của chúng ta sẽ giúp chúng ta vượt qua."
+ crisis_of_the_sayfawa_dynasty.4.b: "Dịch vụ của chúng tôi là phục vụ người dân, chứ không phải [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
+ crisis_of_the_sayfawa_dynasty.4.c: "Chúng ta không thể dành ra số tiền đó..."
+
+ crisis_of_the_sayfawa_dynasty.5.title: "Một chiến binh trỗi dậy"
+ crisis_of_the_sayfawa_dynasty.5.desc: "Có đúng là thời kỳ khó khăn tạo nên những người đàn ông mạnh mẽ? Dù sao đi nữa, một chiến binh trẻ đầy nhiệt huyết tên là [kbo_strong_general_scope.GetName] đã bước lên phía trước. [kbo_strong_general_scope.GetSheHe|U] than thở về những kẻ tiếm quyền và mong muốn đâm [kbo_strong_general_scope.GetHerHis] ngọn giáo xuyên qua thân xác kẻ thù của chúng ta. Chống lại mọi điều ác đến từ bên trong biên giới của chúng ta, những kẻ muốn chiếm đoạt lãnh thổ của chúng ta, và sự độc ác của kẻ thù, chúng ta sẽ chỉ tập hợp dưới sự dẫn dắt của [kbo_strong_general_scope.GetHerHim] và trao cho [kbo_strong_general_scope.GetHerHim] cơ hội để..."
+ crisis_of_the_sayfawa_dynasty.5.a: "...dẫn dắt quân đội ta đến chiến thắng vẻ vang và đẫm máu!"
+ crisis_of_the_sayfawa_dynasty.5.b: "...xé toạc và chiến đấu như một người lính dưới ngọn cờ của chúng ta."
+
+ crisis_of_the_sayfawa_dynasty.6.title: "Kết thúc cuộc khủng hoảng [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName]"
+ crisis_of_the_sayfawa_dynasty.6.a.desc: "Bất chấp những nỗ lực tàn bạo của kẻ thù, chúng ta đã không khuất phục trước những âm mưu chiếm đoạt đất đai của chúng. Nhân dân ta đã vượt qua thử thách của thời gian và giành chiến thắng. Khắp lãnh thổ của chúng ta đang diễn ra những lễ hội ăn mừng vì cuối cùng đã loại bỏ được những kẻ muốn làm hại nhân dân ta. Hãy để ánh mặt trời chiếu rọi chúng ta khi bước vào một kỷ nguyên mới thịnh vượng và yên bình. Hãy để những kẻ đã lợi dụng quốc gia chúng ta trong thời kỳ suy yếu phải run sợ khi chúng ta giành lại vị thế của mình."
+ crisis_of_the_sayfawa_dynasty.6.b.desc: "Những tranh giành chính trị và sự quấy rối liên tục của các cuộc đột kích [ShowCultureName('bilala_culture')] đã vượt quá khả năng chịu đựng của chúng tôi. Người dân $bilala_culture$ đã tiến sâu vào lãnh thổ của chúng tôi, thậm chí đến tận thủ đô [ShowLocationName('njimi')]. Chúng tôi không còn có thể tuyên bố chủ quyền đối với khu vực đó và buộc phải di dời. Nhiều người có thể gọi chúng tôi là yếu đuối vì đã hy sinh đất đai của mình để đảm bảo sự tồn tại của người dân. Tuy nhiên, họ không hề biết rằng chúng tôi sẽ chờ đợi thời cơ và lên kế hoạch trở lại nắm quyền. Đây không phải là một bước thụt lùi, mà chỉ là một chiến thuật khi chúng tôi tập hợp quân đội và chuẩn bị giành lại lãnh thổ đã mất."
+ crisis_of_the_sayfawa_dynasty.6.a: "Chúng ta đã chiến thắng!"
+ crisis_of_the_sayfawa_dynasty.6.b: "Chúng ta sẽ kiên trì và lấy lại sức mạnh, theo thời gian..."
+
+ crisis_of_the_sayfawa_dynasty.7.title: "$bilala_culture$ Cuộc đột kích"
+ crisis_of_the_sayfawa_dynasty.7.desc: "Người [ShowCultureName('bilala_culture')] đã là cái gai trong mắt chúng ta từ lâu. Các cuộc tấn công liên tục của họ vào đất nước chúng ta ngày càng táo bạo hơn, và sự hiện diện của họ giữa người dân chúng ta đang bắt đầu đạt đến mức độ đáng lo ngại. Cuộc xâm nhập gần đây của họ vào [target_location.GetName] chỉ khuyến khích những người khác cùng loại định cư sâu hơn vào biên giới của chúng ta. Nếu điều này tiếp tục, họ sẽ trở thành một mối họa không thể ngăn chặn."
+ crisis_of_the_sayfawa_dynasty.7.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ crisis_of_the_sayfawa_dynasty.7.b: "Hãy trả tiền để họ rời đi."
+
+ #Tooltips
+ gave_autonomy_to_the_bulala_and_sao_tt: "Trao quyền tự trị cho người dân #Y $bilala_culture$#! và #Y $sao_culture$#!"
+ kbo_join_tt: "[kbo_strong_general_scope.GetNameWithNoTooltip] sẽ dẫn dắt quân đội của chúng ta và đảm bảo sự diệt vong của kẻ thù."
+ sao_and_bilala_reduced_control_tt: "Mỗi [location|e] với [ShowCultureName('bilala_culture')] hoặc [ShowCultureName('sao_culture')] [pops|e] sẽ thua [ShowNamedValue('control_severe_penalty')|+=2%] [control|e]"
+ had_csd_disaster_variable_tt: "Chưa từng xảy ra thảm họa này trước đây."

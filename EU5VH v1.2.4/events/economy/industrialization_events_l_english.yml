@@ -1,0 +1,109 @@
+﻿l_english: 
+ industrialization_events.1.title: "Động cơ khí quyển"
+ industrialization_events.1.desc: "Mặc dù việc sử dụng hơi nước làm nguồn năng lượng cho động cơ chuyển động đã được biết đến từ thời cổ đại, nhưng những phát triển gần đây đang khai thác nó cho các ứng dụng thực tiễn hơn. Dựa trên các máy bơm khí thử nghiệm cũ hơn, [target_scientist.GetName] đã tạo ra trong [invention_province.GetName] một loại động cơ mới sử dụng áp suất hơi nước để di chuyển một xi lanh và bơm nước ra khỏi các mỏ ẩm ướt. Động cơ khí quyển hiện cho phép khai thác mỏ ở những nơi trước đây không thể và việc áp dụng nó sẽ làm tăng đáng kể hiệu quả của các mỏ ở nước ta."
+ industrialization_events.1.a: "Chúng ta có thể cảm nhận được hơi thở của sự tiến bộ."
+
+ industrialization_events.2.title: "Vụ nổ bằng hơi nước"
+ industrialization_events.2.desc: "Mặc dù [ShowAdvanceName('coke_blast_furnace')] là một bước cải tiến lớn trong quy trình luyện kim, nhưng tạp chất trong than cốc thường gây ra nhiều vấn đề hơn là lợi ích. Gần đây, một số nghiên cứu đã được thực hiện trong [invention_province.GetName] để giải quyết những vấn đề này, và việc sử dụng động cơ hơi nước để thổi không khí vào lò đã cho thấy tiềm năng rất lớn. Mặc dù nhiều bộ óc xuất sắc nhất của chúng ta đều đồng ý rằng vẫn còn nhiều chỗ để cải tiến, nhưng những kỹ thuật mới này đã cải thiện đáng kể các quy trình luyện kim của chúng ta."
+ industrialization_events.2.a: "Đây là một chuyến phiêu lưu đầy thú vị vào tương lai."
+
+ industrialization_events.3.title: "Động cơ hơi nước cải tiến"
+ industrialization_events.3.desc: "Cải tiến thiết kế của các động cơ khí quyển trước đó, doanh nhân và nhà phát minh [target_scientist.GetName] đã tạo ra [invention_province.GetName] một loại máy mới sử dụng bộ ngưng tụ riêng biệt và chuyển động quay thay vì chuyển động dao động của các động cơ trước đó. Hoạt động ở áp suất cao hơn một chút so với áp suất khí quyển, Động cơ hơi nước [target_scientist.GetLastNameWithNoTooltip] hứa hẹn sẽ có năng suất gấp đôi so với các mẫu trước đó và sẽ chứng tỏ là phương tiện vô cùng quý giá để vận hành máy móc trong tất cả các loại hình doanh nghiệp công nghiệp."
+ industrialization_events.3.a: "Động cơ hoàn hảo để thúc đẩy chúng ta tiến về phía trước."
+
+ industrialization_events.4.title: "Máy cày tự mài"
+ industrialization_events.4.desc: "[ShowAdvanceName('rotherham_plough')] đã cải tiến một công cụ quan trọng cho nông nghiệp, vốn về cơ bản vẫn không thay đổi kể từ thời Đế chế La Mã. Giờ đây, máy cày có thể nhẹ hơn và gây ít gánh nặng hơn cho động vật kéo chúng. Mô hình mới này không chỉ lan rộng khắp đất nước chúng ta mà còn khơi dậy sự quan tâm đến việc tìm cách cải tiến các công cụ, bất kể thiết kế của chúng đã được khẳng định như thế nào.\n\n Hiện nay, những cải tiến đã được thực hiện ở [invention_province.GetName], nơi thông qua quá trình tiếp xúc giữa kim loại nóng chảy và kim loại nguội, một quá trình gọi là đúc nguội, máy cày trở nên sắc bén đến mức chúng được gọi là tự mài."
+ industrialization_events.4.a: "Điều này sẽ mở ra những hướng đi mới cho nền kinh tế của chúng ta."
+
+ industrialization_events.5.title: "Tàu con thoi bay"
+ industrialization_events.5.desc: "[target_scientist.GetName], một nhà phát minh địa phương làm việc tại [invention_province.GetName], đã được cấp bằng sáng chế cho một thiết kế mới của con thoi 'có bánh xe' mà [target_scientist.GetSheHe] hứa hẹn sẽ cách mạng hóa ngành dệt bằng cách loại bỏ nhu cầu cần người thứ hai đỡ ​​con thoi khi nó đi qua các sợi dọc. Mặc dù năng suất vẫn bị hạn chế bởi tốc độ kéo sợi, nhưng mô hình con thoi mới này đang nhanh chóng lan rộng đến các thợ dệt trên khắp cả nước, và đã cải thiện được một nút thắt cổ chai lớn trong sản xuất dệt may."
+ industrialization_events.5.a: "Năng suất sẽ tăng vọt."
+
+ industrialization_events.6.title: "Spinning Jenny"
+ industrialization_events.6.desc: "Từ lâu, một hạn chế lớn đối với năng suất dệt là tốc độ kéo sợi. Ngay cả trước khi có con thoi bay, một người thợ dệt cần tới bốn người kéo sợi để vận hành máy dệt. Để khắc phục trở ngại này, [target_scientist.GetName] đã phát minh ra [invention_province.GetName] một cỗ máy cho phép một công nhân làm việc thay cho nhiều người kéo sợi. Cùng với con thoi bay, cỗ máy này hứa hẹn sẽ cải thiện đáng kể hiệu quả của việc dệt trong tương lai gần."
+ industrialization_events.6.a: "Những sợi chỉ định mệnh của chúng ta trông như được dệt bằng vàng."
+
+ industrialization_events.7.title: "Luồng hàng hóa"
+ industrialization_events.7.desc: "Những tiến bộ và phát minh gần đây đã cho phép chúng ta cải thiện đáng kể năng suất. Tuy nhiên, dù người dân sản xuất bao nhiêu đi chăng nữa, sẽ không mang lại lợi ích thực tế nếu hàng hóa không được lưu thông đầy đủ do cơ sở hạ tầng không đáp ứng đủ nhu cầu. Tại [industrial_province.GetName], một số người đã bắt đầu chủ động duy trì và mở rộng mạng lưới đường bộ, thậm chí đã bắt đầu áp dụng đường thu phí để chi trả cho việc cải thiện và bảo trì này. Cũng có những kế hoạch xa hơn về việc xây dựng các kênh vận tải và đường chuyên dụng tiềm năng để tạo điều kiện thuận lợi hơn nữa cho việc lưu thông hàng hóa trong khu vực."
+ industrialization_events.7.a: "Một mục tiêu đáng trân trọng, họ sẽ nhận được sự ủng hộ của chúng ta!"
+ industrialization_events.7.tt_common: "Mỗi [location|e] trong [target_area.GetName] đều nhận được [ShowModifier('improved_flow_of_goods')]"
+ industrialization_events.7.a.tt: "$industrialization_events.7.tt_common$ trong #Y 20#! năm"
+ industrialization_events.7.b: "Sáng kiến ​​tuyệt vời nhưng không phải là việc mà nhà nước cần tham gia."
+ industrialization_events.7.b.tt: "$industrialization_events.7.tt_common$ trong #Y 10#! năm"
+
+ industrialization_events.8.title: "Những mầm mống của sự vĩ đại"
+ industrialization_events.8.desc: "Nắm bắt những bài học từ [ShowInstitutionName('industrialization')], một nhóm địa chủ giàu có đã bắt đầu nỗ lực cải thiện hiệu quả nông nghiệp. Với những phát minh tiên phong trong việc sử dụng máy móc để phân phối hạt giống, các loại cây trồng mới, các hình thức luân canh đất và lai tạo giống mới, các địa chủ địa phương của [agricultural_province.GetName] đã có thể cải thiện đáng kể sản lượng lương thực địa phương."
+ industrialization_events.8.a: "Lợi ích sẽ nảy sinh ở khắp mọi nơi."
+ industrialization_events.8.a.tt: "Mỗi [location|e] trong [target_area.GetName] sẽ nhận được [ShowModifier('agricultural_revolution')] trong #Y 10#! năm"
+
+ industrialization_events.9.title: "Phát triển kinh tế"
+ industrialization_events.9.desc: "Bằng cách ứng dụng những cải tiến công nghệ gần đây trong lĩnh vực máy móc, các doanh nhân địa phương có kế hoạch cải thiện đáng kể sản lượng của họ tại [industrialization_province.GetName]. Kết quả là, nhiều người hiện muốn đến đó từ các vùng khác của đất nước, háo hức tìm kiếm công việc mới trong biển cơ hội đang phát triển đầy tiềm năng."
+ industrialization_events.9.a: "[industrialization_province.GetNameWithNoTooltip] sẽ là một ngôi nhà tuyệt vời dành cho chúng."
+ industrialization_events.9.a.tt: "Mỗi [location|e] trong [target_area.GetName] sẽ nhận được [ShowModifier('economic_urbanization_modifier')] trong #Y 10#! năm"
+ industrialization_events.9.b: "Tại sao lại phải cố gắng thay đổi những gì đã hoạt động tốt?"
+
+ industrialization_events.10.title: "Sự phát triển của ngành công nghiệp dệt may tại [target_location.GetNameWithNoTooltip]"
+ industrialization_events.10.common_start: "Thông qua việc sử dụng máy móc và phương pháp làm việc hiện đại, ngành dệt địa phương của [target_location.GetName]"
+ industrialization_events.10.common_ending: "Tuy nhiên, điều này cũng gây ra một số lo ngại, vì nhiều người sợ rằng thị trường sẽ tràn ngập các sản phẩm kém chất lượng."
+ industrialization_events.10.desc: "$industrialization_events.10.common_start$ đã phát triển thành một ngành kinh doanh quy mô lớn hơn nhiều. Trước đây chỉ xuất khẩu vải đơn giản, giờ đây đã có một ngành sản xuất vải phát triển mạnh, góp phần rất lớn vào nền kinh tế địa phương. $industrialization_events.10.common_ending$"
+ industrialization_events.10.rural.desc: "$industrialization_events.10.common_start$ đã có thể cải thiện những khả năng vốn bị hạn chế trước đây. Các xưởng địa phương và quen thuộc đang được cung cấp những phát minh mới nhất ngay cả ở những ngôi làng xa xôi nhất, giúp cho việc thành lập các doanh nghiệp chuyên môn hóa hơn trở nên khả thi. $industrialization_events.10.common_ending$"
+ industrialization_events.10.a: "Thời gian không chờ đợi ai."
+
+ industrialization_events.11.title: "Sự phát triển của ngành công nghiệp [ShowGoodsNameWithNoTooltip('paper')]"
+ industrialization_events.11.desc: "Trong một thời gian, sản xuất [ShowGoodsName('paper')] tại địa phương đã có mặt ở [industrialization_province.GetName]. Bằng cách sử dụng các kỹ thuật sản xuất mới, một số doanh nhân đã nhìn thấy cơ hội của ngành công nghiệp này và một số cơ sở sản xuất [ShowGoodsNameWithNoTooltip('paper')] ở đó đã được thành lập và mở rộng. Chẳng bao lâu nữa, chúng thậm chí có thể trở thành mặt hàng xuất khẩu chính của [industrialization_province.GetNameWithNoTooltip]!"
+ industrialization_events.11.a: "Chữ viết trường tồn mãi."
+
+ industrialization_events.12.title: "Sự phát triển của ngành công nghiệp [ShowGoodsNameWithNoTooltip('glass')]"
+ industrialization_events.12.desc: "[industrialization_province.GetName] luôn có một số hoạt động sản xuất thủy tinh rừng tại địa phương, nhưng với những tiến bộ trong [ShowGoodsName('glass')] sản xuất gần đây, tỉnh này đã thu hút sự quan tâm của nhiều doanh nhân. Cố gắng nắm bắt xu hướng thay đổi này, nhiều ngành công nghiệp [ShowGoodsNameWithNoTooltip('glass')] mới đang bắt đầu được thành lập ở [industrialization_province.GetNameWithNoTooltip]."
+ industrialization_events.12.a: "Tương lai của họ vô cùng rõ ràng."
+
+ industrialization_events.13.title: "Đô thị hóa công nghiệp"
+ industrialization_events.13.desc: "Những thay đổi gần đây trong kỹ thuật sản xuất và công nghiệp đã khiến nền kinh tế của [urbanization_province.GetName] bắt đầu thu hút người dân từ khắp [ROOT.GetCountry.GetFlavorRank] tìm kiếm cơ hội việc làm tiềm năng. Một lượng người ổn định đang rời bỏ vùng nông thôn để tìm kiếm cơ hội việc làm mới và một cuộc sống mới ở [urbanization_province.GetRank.GetName] của [urbanization_province.GetNameWithNoTooltip]."
+ industrialization_events.13.a: "Mời tất cả mọi người!"
+ industrialization_events.13.b: "[urbanization_province.GetNameWithNoTooltip] đã có đủ người rồi."
+
+ industrialization_events.14.title: "Xưởng kim loại của [iron_province.GetNameWithNoTooltip]"
+ industrialization_events.14.desc: "Việc du nhập các loại máy móc công nghiệp hiện đại như than cốc, đường sắt chạy bằng hơi nước và máy bơm đã góp phần rất lớn vào sự phát triển của nền kinh tế địa phương ở [iron_province.GetName]. Các nhà máy luyện kim địa phương hiện nay nằm trong số những nhà máy tốt nhất trong khu vực, và nhiều người muốn chuyển đến đó để tận hưởng sự thịnh vượng của ngành công nghiệp này."
+ industrialization_events.14.a: "Đây là bình minh của một kỷ nguyên mới."
+ industrialization_events.14.b: "Ngành công nghiệp rất tốt, nhưng chúng ta cũng cần người ở những lĩnh vực khác nữa."
+
+ industrialization_events.15.title: "Các nhà máy dệt của [textile_province.GetNameWithNoTooltip]"
+ industrialization_events.15.desc: "Nhu cầu về hàng dệt may tăng cao cùng với việc áp dụng các phương pháp và máy móc mới đã cho phép ngành dệt may ở [textile_province.GetName] phát triển và thịnh vượng trong những năm gần đây. Điều này đã dẫn đến sự phục hồi kinh tế cho toàn khu vực, và nhiều người hiện sẵn sàng chuyển từ nông thôn đến các nhà máy mới."
+ industrialization_events.15.a: "Những khung dệt này sẽ cung cấp quần áo cho cả nước."
+ industrialization_events.15.b: "Họ đang vẽ nên một bức tranh quá đẹp."
+
+ industrialization_events.16.title: "Xưởng đóng tàu của [ship_province.GetNameWithNoTooltip]"
+ industrialization_events.16.desc: "Những tiến bộ mới trong tổ chức công việc, cũng như những đổi mới kỹ thuật, đã dẫn đến sự phát triển nhanh chóng của các xưởng đóng tàu ở [ship_province.GetName]. Tàu thuyền và vật tư hải quân hiện được sản xuất hiệu quả hơn, và kết quả của sự tăng trưởng kinh tế này, tỉnh đang thu hút nhiều người hơn đến làm việc tại các xưởng đóng tàu địa phương."
+ industrialization_events.16.a: "[ROOT.GetCountry.GetNameWithNoTooltip] thống trị các con sóng."
+ industrialization_events.16.b: "Không cần thiết phải làm cho nơi này quá đông người."
+
+ industrialization_events.17.title: "Thái độ thù địch với các kỹ thuật sản xuất mới"
+ industrialization_events.17.desc: "Những thay đổi trong phương pháp sản xuất do tiến bộ công nghệ mang lại không được tất cả mọi người đón nhận. Một số người cảm thấy sinh kế của họ bị đe dọa bởi sự cơ giới hóa ngày càng tăng và đang gây rối bằng các cuộc biểu tình và phá hoại. Tại [luddite_province.GetName], tình hình đang có nguy cơ leo thang thành một cuộc nổi dậy toàn diện trong giới thợ thủ công."
+ industrialization_events.17.a: "Những kẻ chống lại luật pháp!"
+ industrialization_events.17.a.tt: "Mỗi [pop|e] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+ industrialization_events.17.b: "Chúng ta sẽ phải đàm phán."
+
+ industrialization_events.18.title: "Những nghệ nhân nghèo"
+ industrialization_events.18.desc: "Các phương pháp sản xuất mới đã dẫn đến sự phát triển của một ngành công nghiệp đầy triển vọng ở nước ta, nhưng sự phát triển này đã khiến nhiều gia đình thợ thủ công lâu đời bị bỏ lại phía sau. Nhiều người hiện đang nghèo khó và phải tìm kiếm những công việc ít lợi nhuận hơn trong ngành công nghiệp đang phát triển này."
+ industrialization_events.18.a: "Đó là lẽ thường tình."
+ industrialization_events.18.b: "Chúng ta hãy làm hết sức mình để hỗ trợ những người này."
+
+ industrialization_events.19.title: "Sự lây lan của bệnh tật ở [disease_province.GetNameWithNoTooltip]"
+ industrialization_events.19.desc: "Khu vực [disease_province.GetRank.GetName] của [disease_province.GetName] đã chứng kiến ​​sự phát triển vượt bậc trong vài năm qua và kế hoạch đầy tham vọng một thời dành cho [disease_province.GetRank.GetNameWithNoTooltip] đã hoàn toàn bị phá vỡ. Nhiều người sống trong các khu ổ chuột với điều kiện vệ sinh rất kém, điều này khiến dịch bệnh hiện đang lây lan nhanh chóng ở [disease_province.GetRank.GetNameWithNoTooltip]."
+ industrialization_events.19.a: "[ROOT.GetCountry.Custom('common_string_we_must_do_something')]"
+ industrialization_events.19.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+
+ industrialization_events.20.title: "Tai nạn khai thác mỏ ở [mining_province.GetNameWithNoTooltip]"
+ industrialization_events.20.desc: "Công nghệ mới đã cho phép các mỏ của [mining_province.GetName] được mở rộng đáng kể và hiện nay chúng hoạt động với hiệu suất mà tổ tiên chúng ta hẳn sẽ rất kinh ngạc. Tuy nhiên, máy móc mới cũng không phải không có rủi ro. Một vụ nổ trong một mỏ địa phương đã dẫn đến sập hầm, khiến nhiều thợ mỏ bị mắc kẹt cũng như gây ra sự chậm trễ lớn trong sản xuất."
+ industrialization_events.20.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ industrialization_events.21.title: "Ngọn lửa của [fire_province.GetNameWithNoTooltip]"
+ industrialization_events.21.desc: "Một đám cháy bắt đầu từ một nhà máy địa phương đã nhanh chóng lan rộng khắp các ngôi nhà chật chội của [fire_province.GetName] và tàn phá [fire_province.GetRank.GetName]. Một số người coi đây là một vấn đề khác nữa với quá trình đô thị hóa và công nghiệp hóa ngày càng tăng của thời đại chúng ta."
+ industrialization_events.21.a: "Chủ sở hữu nhà máy phải đóng góp vào việc xây dựng lại [fire_province.GetRank.GetNameWithNoTooltip]."
+ industrialization_events.21.a.tt: "Mỗi [location|e] trong [target_area.GetName] sẽ nhận được [ShowModifier('fire_compensation')] trong #Y 10#! năm"
+ industrialization_events.21.b: "Chúng ta phải giúp đỡ những người nghèo khổ này."
+
+ industrialization_events.22.title: "Sản xuất tại địa phương, nghiền nát"
+ industrialization_events.22.desc: "Chính sách khai thác nguyên liệu thô từ các tỉnh xa xôi để thúc đẩy công nghiệp hóa trong nước đã dẫn đến sự phát triển kinh tế trì trệ ở [overseas_production_province.GetName]. Mặc dù có lịch sử sản xuất đáng tự hào, khu vực này hiện chỉ còn xuất khẩu các sản phẩm chưa tinh chế, chẳng khác gì nguyên liệu thô để người khác chế biến lại."
+ industrialization_events.22.a: "Chúng ta phải ủng hộ các nghệ nhân địa phương."
+ industrialization_events.22.b: "Đây chính là con đường tiến bộ."
