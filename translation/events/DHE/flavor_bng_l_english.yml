@@ -32,7 +32,7 @@
 
  flavor_bng.6.title: "Các quốc gia láng giềng"
  flavor_bng.6.entry: "$flavor_bng.6.title$"
- flavor_bng.6.desc: "Với mong muốn thống nhất [ShowRegionName('bengal_region')], [target_character.GetName] đã bắt đầu tập hợp quân đội và gây ra những cuộc xung đột biên giới với các quốc gia lân cận, hy vọng khiêu khích họ khai chiến."
+ flavor_bng.6.desc: "Với mong muốn thống nhất [ShowRegionName('bengal_region')], [target_character.GetName] đã bắt đầu tập hợp quân đội và gây ra những cuộc xung đột biên giới với các quốc gia lân cận, hy vọng khiêu khích họ khai chiến; [target_character.GetHeShe] theo đuổi mục tiêu ấy bằng mọi giá."
  flavor_bng.6.a: "Hãy thống nhất [ShowRegionNameWithNoTooltip('bengal_region')]!"
  flavor_bng.6.b: "Duy trì ổn định vẫn là điều nên làm."
 
@@ -73,7 +73,7 @@
 
  flavor_bng.12.title: "$firoz_minar$"
  flavor_bng.12.entry: "$flavor_bng.12.title$"
- flavor_bng.12.desc: "Vì quá say mê kiến trúc, [target_character.GetName] đã quyết định dựng một ngọn tháp lấy cảm hứng từ kiến trúc [ShowDynastyName('tughlaq_dynasty')]. Mang tên $firoz_minar$, công trình này nhằm tưởng niệm những chiến thắng của [target_character.GetNameWithNoTooltip]."
+ flavor_bng.12.desc: "Vì quá say mê kiến trúc, [target_character.GetName] đã quyết định dựng một ngọn tháp lấy cảm hứng từ kiến trúc [ShowDynastyName('tughlaq_dynasty')]. [target_character.GetSheHe] muốn công trình mang tên $firoz_minar$, nhằm tưởng niệm những chiến thắng của [target_character.GetNameWithNoTooltip]."
  flavor_bng.12.a: "Kiến trúc sư trưởng sẽ xây nó thành ngọn tháp cao nhất!"
  flavor_bng.12.b: "Một ngọn tháp đơn thuần thì có ích gì?"
 
