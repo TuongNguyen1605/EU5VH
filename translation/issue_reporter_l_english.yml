@@ -23,7 +23,7 @@
  REPORT_ISSUE_SEND_FAILED: "Không gửi được báo cáo. Hãy kiểm tra kết nối và thử lại."
  REPORT_ISSUE_SEND_FAILED_TITLE: "Tải báo cáo lên thất bại"
  REPORT_ISSUE_SEND_SUCCESS_TITLE: "Đã gửi báo cáo"
- REPORT_ISSUE_SEND_SUCCESS_TEXT: "Cảm ơn bạn. Báo cáo đã được gửi đến diễn đàn Paradox."
+ REPORT_ISSUE_SEND_SUCCESS_TEXT: "Xin cảm ơn. Báo cáo đã được gửi đến diễn đàn Paradox."
  REPORT_ISSUE_NOT_LOGGED_IN: "Bạn phải đăng nhập tài khoản Paradox để báo cáo sự cố"
  REPORT_ISSUE_NOT_AVAILABLE_ON_PLATFORM: "Chức năng báo cáo sự cố không khả dụng trên nền tảng này"
  REPORT_ISSUE_LOADING_FORM_DATA: "Đang tải dữ liệu biểu mẫu báo cáo từ diễn đàn, vui lòng chờ..."
