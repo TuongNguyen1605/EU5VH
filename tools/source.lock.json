@@ -6295,6 +6295,25 @@
 "flavor_sca.1.historical_info": "1de7754ac8",
 "flavor_sca.1.title": "cf851c2ce7"
 },
+"events/DHE/flavor_swe_dan_l_english.yml": {
+"flavor_swe_dan.1.a": "959c3439e5",
+"flavor_swe_dan.1.b": "7b8cc692ba",
+"flavor_swe_dan.1.desc": "b2072722be",
+"flavor_swe_dan.1.entry": "0c0f7f707d",
+"flavor_swe_dan.1.historical_info": "80e09ea055",
+"flavor_swe_dan.1.title": "6a8ffd7d66",
+"flavor_swe_dan.2.a": "7a73e93e7d",
+"flavor_swe_dan.2.b": "e3d1b7135b",
+"flavor_swe_dan.2.desc": "77f763e9c8",
+"flavor_swe_dan.2.title": "0c0f7f707d",
+"flavor_swe_dan.3.a": "a193affe38",
+"flavor_swe_dan.3.desc": "4406b026b0",
+"flavor_swe_dan.3.title": "56d8ab44b7",
+"flavor_swe_dan.4.a": "156d800c02",
+"flavor_swe_dan.4.desc": "2e99bb7ed7",
+"flavor_swe_dan.4.title": "69be8837bb",
+"flavor_swe_dan_offer": "8e05cba5b1"
+},
 "events/DHE/flavor_tri_l_english.yml": {
 "flavor_tri.1.a": "165d1f2872",
 "flavor_tri.1.a.entry": "d738feefc7",
