@@ -6182,6 +6182,17 @@
 "flavor_grm.1.historical_info": "e91a663b46",
 "flavor_grm.1.title": "0a6eb12719"
 },
+"events/DHE/flavor_jap_kor_l_english.yml": {
+"flavor_jap_kor.1.a": "849a11c934",
+"flavor_jap_kor.1.b": "5577093485",
+"flavor_jap_kor.1.c": "8b9c8e6559",
+"flavor_jap_kor.1.desc": "c85c4f82b2",
+"flavor_jap_kor.1.entry": "e2c3d0a8c5",
+"flavor_jap_kor.1.title": "7f62f9197c",
+"flavor_jap_kor.2.a": "fa61e401a0",
+"flavor_jap_kor.2.desc": "a2aaccf61c",
+"flavor_jap_kor.2.title": "6daff2d2d2"
+},
 "events/DHE/flavor_jol_l_english.yml": {
 "flavor_jol.1.a": "e36d45e3e2",
 "flavor_jol.1.a.entry": "8ff2ab16ef",
