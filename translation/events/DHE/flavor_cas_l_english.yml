@@ -1141,10 +1141,10 @@
  flavor_cas.1200.desc: "Những đàn cừu di cư tại [ShowRegionName('iberia_region')] đã tác động mạnh mẽ đến nền kinh tế [ROOT.GetCountry.GetAdjective] trong nhiều thế kỷ. Được tổ chức chính thức theo [ShowLawName('mesta_council_law')], hiệp hội này sở hữu quyền thế đáng kể để thỉnh cầu [target_character.GetName] xác nhận và bảo vệ các quyền cùng đặc quyền của mình. Dù [ShowLawNameWithNoTooltip('mesta_council_law')] đã nhận được hiến chương thành lập từ [GetCharacter('cas_alfonso_x_burgundy').GetName] vào năm 1273, quyết định này sẽ chính thức hóa và bảo đảm vị thế của hiệp hội trong vương quốc."
  flavor_cas.1200.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_cas.1200.a.entry: "$common_string_brilliant$"
- flavor_cas.1200.a.tt: "Mọi địa điểm chúng ta sở hữu tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ nhận vĩnh viễn [modifier|e] [ShowModifier('merino_wool')]"
+ flavor_cas.1200.a.tt: "Mọi địa điểm chúng ta sở hữu tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ nhận vĩnh viễn [ShowModifier('merino_wool')]"
  flavor_cas.1200.a.possession_tt: "Trong một Thời đại sau, một quyết định sẽ cho phép chúng ta thiết lập [ShowPolicyName('right_of_possesion')]"
  flavor_cas.1200.b: "Khước từ thỉnh cầu của họ."
- flavor_cas.1200.b.tt: "Mọi địa điểm tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ nhận [modifier|e] [ShowModifier('refused_merino_wool')] trong 100 năm"
+ flavor_cas.1200.b.tt: "Mọi địa điểm tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ nhận [ShowModifier('refused_merino_wool')] trong 100 năm"
  STATIC_MODIFIER_NAME_merino_wool: "Len Merino"
  STATIC_MODIFIER_NAME_refused_merino_wool: "Từ chối hợp tác với [ShowLawNameWithNoTooltip('mesta_council_law')]"
  
@@ -1152,7 +1152,7 @@
  flavor_cas.1203.entry: "Bãi bỏ Mesta"
  flavor_cas.1203.desc: "Cùng với sự lan rộng của những tư tưởng mới thuộc [ShowInstitutionName('enlightenment')] tại [ROOT.GetCountry.GetName], định chế [ShowLawName('mesta_council_law')] dường như chỉ còn là tàn tích của một thời đại đã qua. Khi ngày càng nhiều quyền lực chính trị nằm trong tay [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] theo khuynh hướng tự do, những lời kêu gọi bãi bỏ định chế này ngày một thường xuyên hơn."
  flavor_cas.1203.a: "Bãi bỏ [ShowLawNameWithNoTooltip('mesta_council_law')]!"
- flavor_cas.1203.a.tt: "Mọi địa điểm chúng ta sở hữu tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ mất vĩnh viễn [modifier|e] [ShowModifier('merino_wool')]"
+ flavor_cas.1203.a.tt: "Mọi địa điểm chúng ta sở hữu tại [ShowRegionName('iberia_region')] sản xuất [ShowGoodsNameWithNoTooltip('wool')] sẽ mất vĩnh viễn [ShowModifier('merino_wool')]"
  flavor_cas.1203.b: "Giữ nguyên [ShowLawNameWithNoTooltip('mesta_council_law')]."
  
  flavor_cas.1300.title: "[ShowPolicyNameWithNoTooltip('laws_of_burgos')]"
