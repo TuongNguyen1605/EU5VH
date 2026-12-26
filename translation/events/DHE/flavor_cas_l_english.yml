@@ -486,7 +486,7 @@
  
  flavor_cas.69.title: "[target_character.GetNameWithNoTooltip]"
  flavor_cas.69.entry: "Claudio Coello"
- flavor_cas.69.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] từ lâu vẫn là nơi phô bày sự huy hoàng và tráng lệ; những tác phẩm nghệ thuật tô điểm các bức tường nơi đây thể hiện rõ quyền thế của triều đình. Gần đây, [target_character.GetName] đã thu hút sự chú ý của các cố vấn nhờ công trình tuyệt mỹ tại phòng thánh của [ShowBuildingTypeName('el_escorial_palace')]. Vì lẽ đó, nhiều người khuyến nghị mời ông đảm nhiệm chức họa sĩ triều đình."
+ flavor_cas.69.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] từ lâu vẫn là nơi phô bày sự huy hoàng và tráng lệ; những tác phẩm nghệ thuật tô điểm các bức tường nơi đây thể hiện rõ quyền thế của triều đình. Gần đây, [target_character.GetName] đã thu hút sự chú ý của các cố vấn nhờ công trình tuyệt mỹ tại phòng thánh của [ShowBuildingTypeName('el_escorial_palace')]. Vì lẽ đó, nhiều người khuyến nghị mời ông đảm nhiệm chức họa sĩ [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_cas.69.a: "Ông xứng đáng với chức vị này."
  flavor_cas.69.b: "Chúng ta không thể phung phí ngân khố cho sự phù phiếm."
  flavor_cas.69.historical_info: "Claudio Coello là một trong những họa sĩ Baroque vĩ đại cuối cùng của Tây Ban Nha, nổi tiếng với cả tranh tôn giáo lẫn những tác phẩm đặt hàng của vương thất. Ông từng là họa sĩ triều đình dưới thời Charles II và để lại di sản gồm những tác phẩm quy mô lớn, kết hợp chủ nghĩa hiện thực Tây Ban Nha với ảnh hưởng Ý và Flemish."
