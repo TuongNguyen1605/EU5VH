@@ -349,7 +349,7 @@
  EFF_LEVELS_OF_BUILDING: "$NUM$ cấp độ công trình (hệ số thời đại $AGE|2$): $VAL|+=2%$"
  
  
- BUILDING_ESTABLISHMENT_TITLE: "#T Mức vững chân của [BUILDING.GetNameWithNoTooltip]#!"
+ BUILDING_ESTABLISHMENT_TITLE: "#T Mức vững vàng của [BUILDING.GetNameWithNoTooltip]#!"
  BUILD_MONTHLY_ESTABLISH_BASE: "#T Phân tích#!\n[market_access|e]: $VAL|2%$"
  BUILD_MONTHLY_ESTABLISH_PROFIT_BONUS: "Hệ số lợi nhuận: $VAL|2$x"
  BUILD_MONTHLY_ESTABLISH_MARKET_ACCESS: "[market_access|e]: $VAL|2$"
@@ -3526,7 +3526,7 @@
  BUILD_MARKET_HEADER: "$NUM$ [BUILDING_TYPE.GetNameWithNoTooltip] trong [MARKET.GetNameWithNoTooltip]"
  
  LOCATION_TOO_MANY_BUILD_LEVELS_LABEL: "@warning_icon! [Location.GetNameWithNoTooltip] có quá nhiều công trình, gây ra tác động sau" 
- CONSTRUCTION_ESTABLISHMENT_CONFLICT_WARNING: "@warning_icon! [Location.GetBuildingsLackingEstablishmentCount|0] công trình tại [Location.GetNameWithNoTooltip] vẫn đang tích lũy [establishment|e]. Mỗi lúc chỉ một công trình tích lũy [establishment|e] với hiệu suất tối đa; công trình mới vẫn vững chân dần, song chậm hơn."
+ CONSTRUCTION_ESTABLISHMENT_CONFLICT_WARNING: "@warning_icon! [Location.GetBuildingsLackingEstablishmentCount|0] công trình tại [Location.GetNameWithNoTooltip] vẫn đang tích lũy [establishment|e]. Mỗi lúc chỉ một công trình tích lũy [establishment|e] với hiệu suất tối đa; công trình mới vẫn vững vàng dần, song chậm hơn."
 
  MAX_RGO_VALUE_WITH_TT: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|LY$#!"
  #
