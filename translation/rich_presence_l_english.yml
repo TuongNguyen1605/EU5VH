@@ -6,6 +6,7 @@
  RICH_PRESENCE_PLAYING_OBSERVER: "$STATUS$, năm $YEAR$"
  RICH_PRESENCE_PLAYING_OBSERVER_MP: "$STATUS$, năm $YEAR$ (Nhiều người chơi)"
  RICH_PRESENCE_STATUS_OBSERVER: "Quan sát thế giới vận động"
+ RICH_PRESENCE_STATUS: "[Country.Custom('GetRichPresenceStatus')]"
  rich_presence_status_bankrupt: "Phá sản"
  rich_presence_status_disaster: "Cầm cự qua [ROOT.GetCountry.GetFirstActiveDisaster.GetNameWithNoTooltip]"
  rich_presence_status_losing_war: "Đang thua chiến tranh trước [ROOT.GetCountry.GetWorstWarOpposingLeader.GetLongNameWithNoTooltip]"

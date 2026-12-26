@@ -1,5 +1,6 @@
 ﻿l_english:
  REGENCY_NO_REGENT: "@trigger_no! Hiện không có nhiếp chính nào đang nắm quyền!"
+ REGENT_IMPACT: "$TITLE$ $NAME$"
  cabinet_head_regency: "Nhiếp chính đứng đầu nội các"
  consort_regency: "Phối ngẫu nhiếp chính"
  overlord_regency: "Nước bá chủ nhiếp chính"
@@ -14,6 +15,7 @@
  interregnum: "Thời kỳ khuyết vị"
  republican_election_regency: "Chính quyền bầu cử"
  papal_election_regency: "Mật nghị Hồng y"
+ papal_election_regency_desc: "$papal_election_desc$"
  judicial_election_regency: "Hội đồng Tư pháp"
  judicial_election_regency_desc: "[ruler|e] mới sẽ được hội đồng bầu chọn. Quá trình này là một mớ hỗn loạn hành chính và có thể kéo dài nhiều tháng hoặc thậm chí nhiều năm mới ngã ngũ."
  mamluk_succesion_regency: "Kế vị $mamluk$"

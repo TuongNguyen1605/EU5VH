@@ -31,6 +31,7 @@
  MOD_UPLOAD_IN_PROGRESS: "Đang tải lên"
  MOD_CLOSE_BUTTON: "Đóng"
  MOD_TAGS: "Thẻ:"
+ MOD_ID: "ID:"
  MOD_EDITBOX_ID: "ID của mod, ví dụ: 'mynick.mymod'; dùng để chỉ định phụ thuộc"
  MOD_VERSION: "Phiên bản:"
  MOD_EDITBOX_VERSION: "Phiên bản, ví dụ: 0.1"
