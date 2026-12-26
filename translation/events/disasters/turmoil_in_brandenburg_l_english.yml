@@ -1,0 +1,35 @@
+﻿l_english:
+ #Loc macros
+ bra_hre_hyperlink: "[GetUniqueInternationalOrganization('hre').GetName]"
+ bra_hre_hyperlink_no_tt: "[GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip]"
+ bra_hre_emperor_hyperlink: "[GetUniqueInternationalOrganization('hre').GetLeaderTitle]"
+ bra_hre_emperor_country_hyperlink: "[GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName]"
+ bra_wittelsbach_hyperlink: "[ShowDynastyName('wittelsbach_dynasty')]"
+ bra_wittelsbach_hyperlink_no_tt: "[ShowDynastyNameWithNoTooltip('wittelsbach_dynasty')]"
+ bra_askanier_hyperlink: "[ShowDynastyName('askanier_dynasty')]"
+ bra_askanier_hyperlink_no_tt: "[ShowDynastyNameWithNoTooltip('askanier_dynasty')]"
+ bra_variable_counter: "#Y [GetCountry('BRA').MakeScope.GetVariable('bra_wittelsbacher_investment_var').GetValue]#!"
+ bra_neglect_variable_counter: "#Y [GetCountry('BRA').MakeScope.GetVariable('bra_wittelsbacher_neglect_var').GetValue]#!"
+ bra_wittelsbacher_investment_var: "#Y Đầu tư của dòng tộc Wittelsbach#!"
+ bra_wittelsbacher_neglect_var: "#Y Sự sao nhãng của dòng tộc Wittelsbach#!"
+
+ bra_change_investment_score_add: "Ta nhận được $VALUE|G0$ $bra_wittelsbacher_investment_var$ (Hiện tại: $bra_variable_counter$)"
+ bra_change_investment_score_subtract: "Ta mất đi $VALUE|R0$ $bra_wittelsbacher_investment_var$ (Hiện tại: $bra_variable_counter$)"
+
+ bra_change_neglect_score_add: "Ta nhận được $VALUE|G0$ $bra_wittelsbacher_neglect_var$ (Hiện tại: $bra_neglect_variable_counter$)"
+ bra_change_neglect_score_subtract: "Ta mất đi $VALUE|R0$ $bra_wittelsbacher_neglect_var$ (Hiện tại: $bra_neglect_variable_counter$)"
+
+ PRU_DEAL_WITH_ROBBER_BARONS_TOOLTIP_IN_PROGRESS: "Tiến độ: $PROGRESS$%\n$DAYS$, $DATE$"
+
+ #Events
+ turmoil_in_brandenburg.1.title: "Dòng tộc [root_dynasty.GetNameWithNoTooltip] tại [ROOT.GetCountry.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.1.desc.start: "Sau khi thành viên cuối cùng của dòng tộc $bra_askanier_hyperlink$ tại [ROOT.GetCountry.GetName], [GetCharacter('bra_heinrich_ii_askanier').GetName], qua đời năm 1320, vùng đất [ROOT.GetCountry.GetAdjectiveWithNoTooltip] rơi vào tay [GetCharacter('ubv_ludwig_iv_wittelsbach').GetName], vị Hoàng đế được bầu của $bra_hre_hyperlink$. Để duy trì việc cai quản lãnh thổ miền bắc thuộc [ShowCultureGroupName('german_group')], [GetCharacter('ubv_ludwig_iv_wittelsbach').GetShortNameWithNoTooltip] đã giao Địa hầu quốc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cho [GetCharacter('ubv_ludwig_iv_wittelsbach').GetHisHer] [GetCharacter('bra_ludwig_v_wittelsbach').GetDaughterSon], [GetCharacter('bra_ludwig_v_wittelsbach').GetName]."
+ turmoil_in_brandenburg.1.desc: "$turmoil_in_brandenburg.1.desc.start$\n\nĐây là khởi đầu cho thời kỳ cai trị của dòng tộc $bra_wittelsbach_hyperlink$ tại [ROOT.GetCountry.GetNameWithNoTooltip]. Đó là một thời kỳ đầy biến động, bởi [ROOT.GetCountry.GetGovernment.GetRulerTitle] được đưa lên ngôi khi còn nhỏ tuổi, khiến phần lớn việc triều chính rơi vào tay [GetCharacter('hnb_berthold_iv_henneberg_schleusingen').GetName]. Các lãnh chúa cướp bóc, khó khăn kinh tế cùng nỗi bất mãn lan rộng trong dân chúng đối với [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã phủ bóng lên triều đại của [GetCharacter('bra_ludwig_v_wittelsbach').GetShortNameWithNoTooltip], trong khi dòng tộc $bra_wittelsbach_hyperlink_no_tt$ dường như chẳng mấy quan tâm đến lãnh địa của mình ở phương bắc..."
+ turmoil_in_brandenburg.1.desc.fallback: "$turmoil_in_brandenburg.1.desc.start$\n\nTuy nhiên, triều đại của [GetCharacter('bra_ludwig_v_wittelsbach').GetShortNameWithNoTooltip] chẳng kéo dài lâu, và [root_ruler.GetName] đã nắm quyền cai trị [ROOT.GetCountry.GetNameWithNoTooltip]. Dẫu vậy, những khó khăn kinh tế cùng nạn lãnh chúa cướp bóc vẫn làm tổn hại uy quyền của [ROOT.GetCountry.GetGovernment.GetRulerTitle], còn dòng tộc $bra_wittelsbach_hyperlink$ chẳng mấy thiết tha thay đổi tình trạng hiện thời của vùng biên thùy kém phát triển..."
+ turmoil_in_brandenburg.1.a: "[ROOT.GetCountry.GetNameWithNoTooltip] sẽ trường tồn!"
+ turmoil_in_brandenburg.1.a.at: "[control|e] đối với quốc gia của chúng ta sẽ suy giảm!"
+ turmoil_in_brandenburg.1.a.bt: "Muốn giải quyết thảm họa này, chúng ta cũng phải hóa giải khủng hoảng kế vị dòng tộc và tình trạng hỗn loạn do các lãnh chúa cướp bóc hoành hành gây ra."
+
+ turmoil_in_brandenburg.2.title: "Chấm dứt thời kỳ $bra_wittelsbach_hyperlink_no_tt$"
+ turmoil_in_brandenburg.2.desc: "Khi không còn thành viên nào của dòng tộc $bra_wittelsbach_hyperlink$ nắm giữ quyền lực quân chủ tại [ROOT.GetCountry.GetName], thời kỳ đình trệ kinh tế và sao nhãng triền miên cuối cùng cũng đi đến hồi kết. Giờ đây, vận mệnh đưa đất nước đến phồn vinh nằm trong tay những vị quân chủ mới."
+ turmoil_in_brandenburg.2.a: "Mong rằng đây sẽ là khởi đầu của một Thời đại Hoàng kim."
