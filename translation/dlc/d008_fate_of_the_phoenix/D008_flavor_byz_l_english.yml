@@ -1,0 +1,39 @@
+﻿l_english:
+
+ d008_flavor_byz.1.title: "Những lời hứa giả kim"
+ d008_flavor_byz.1.entry: "$d008_flavor_byz.1.title$"
+ d008_flavor_byz.1.desc: "Thuở trước, Hỏa Hy Lạp từng vang danh khắp Địa Trung Hải và xa hơn nữa, khiến hải quân của mọi kẻ thù đều khiếp sợ, đến mức trở thành huyền thoại. Thứ lửa có thể cháy dữ dội hơn mọi ngọn lửa khác, ngay cả trên mặt nước, lại không thể bị dập tắt bằng những phương cách thông thường, đủ sức biến bất kỳ chiến thuyền nào thành tro bụi chỉ trong chốc lát. Công thức chế tạo nó vốn luôn là bí mật được gìn giữ nghiêm cẩn trong quốc gia ta, nhưng thời gian đã khiến tri thức ấy thất truyền, và nay chúng ta không còn khả năng chế tạo như thuở trước.\n\nGiờ đây, một trong những nhà giả kim lỗi lạc nhất của chúng ta, [target_artist.GetName], quả quyết rằng [target_artist.GetSheHe] có thể tìm lại công thức đã mất và tái tạo thứ hỏa khí ấy. Nếu quả thực thành công, chúng ta sẽ có thể một lần nữa trang bị thứ lửa chết chóc này cho hạm đội. Cả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] lẫn [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đều phấn khởi trước tin này; tuy nhiên, để thực sự phát triển nó, [target_artist.GetNameWithNoTooltip] cần chúng ta cấp một khoản ngân quỹ cho các thí nghiệm của [target_artist.GetHerHis]."
+ d008_flavor_byz.1.a: "[target_artist.GetSheHe|U] sẽ được cấp mọi thứ [target_artist.GetSheHe] cần!"
+ d008_flavor_byz.1.b: "Hạm đội của chúng ta vốn đã đủ hùng mạnh, chẳng cần đến những huyễn tưởng xưa cũ."
+ d008_flavor_byz.1.a.tt: "[target_artist.GetName] sẽ tiến hành thí nghiệm nhằm tìm lại công thức Hỏa Hy Lạp"
+
+ d008_flavor_byz.2.title: "Cuộc truy tìm ngọn lửa"
+ d008_flavor_byz.2.desc: "Đã một thời gian kể từ khi [target_artist.GetName] ẩn mình trong phòng thí nghiệm của [target_artist.GetHerHis] để truy tìm công thức Hỏa Hy Lạp, thế nhưng cho đến nay, kết quả duy nhất [target_artist.GetSheHe] đạt được chỉ là hàng loạt vụ nổ giữa đêm cùng đôi hàng lông mày cháy sém. Sự bất tài hiển nhiên của [target_artist.GetHerHis] đã khiến nhiều người hoài nghi liệu [target_artist.GetSheHe] có thực sự thành công hay không; trong khi đó, [target_artist.GetSheHe] quả quyết rằng đột phá đã ở ngay trước mắt, và chỉ cần thêm chút thời gian cùng ngân quỹ."
+ d008_flavor_byz.2.a: "Được thôi, hãy cấp thêm ngân quỹ cho [target_artist.GetHerHim]."
+ d008_flavor_byz.2.b: "Chúng ta đã quá đủ với những huyễn tưởng như vậy."
+ d008_flavor_byz.2.a.tt: "[target_artist.GetName] sẽ tiếp tục tìm kiếm công thức Hỏa Hy Lạp"
+
+ d008_flavor_byz.3.title: "Hỏa Hy Lạp"
+ d008_flavor_byz.3.desc: "Đã nhiều đêm, cư dân [ROOT.GetCountry.GetCapital.GetName] bị đánh thức bởi những tiếng nổ phát ra từ các thí nghiệm của [target_artist.GetName]. Trong những lần ấy, chính [target_artist.GetHerselfHimself] cũng không ít phen bị bỏng, nhưng mọi gian khổ cuối cùng đã kết thành quả ngọt. Sau vô số lần thử nghiệm và thất bại, [target_artist.GetSheHe] đã tái tạo thành công Hỏa Hy Lạp đúng như những ghi chép lịch sử mô tả. Giờ đây, chúng ta có thể mở rộng sản xuất và trang bị thứ hỏa khí ấy cho chiến thuyền. Dẫu vẫn phải giữ kín công thức và phương pháp chế tạo, lần này chúng ta cần bảo đảm rằng chính mình sẽ không một lần nữa quên mất cách tạo ra nó."
+ d008_flavor_byz.3.a: "Một lần nữa, hạm đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] sẽ thiêu cháy biển khơi!"
+ unlocked_greek_fire_tt: "Chúng ta mở khóa các [unit_types|e] [ShowUnitDefinitionName('n_greek_fire_galley_renaissance')], [ShowUnitDefinitionName('n_greek_fire_galley_discovery')], [ShowUnitDefinitionName('a_greek_fire_renaissance_infantry')] và [ShowUnitDefinitionName('a_greek_fire_discovery_infantry')]"
+
+ d008_flavor_byz.5.title: "Đội Tágmata được cải tổ"
+ d008_flavor_byz.5.entry: "$d008_flavor_byz.5.title$"
+ d008_flavor_byz.5.desc: "Cơn đại nạn từng đẩy quốc gia [ROOT.GetCountry.GetAdjective] đến bờ vực diệt vong cuối cùng đã qua. Trong số những lực lượng phải gánh chịu tổn thất nặng nề nhất có đội Tágmata, những trung đoàn chuyên nghiệp lâu đời vốn tuyên thệ phụng sự trực tiếp [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Dẫu đã suy giảm nhiều so với thời hoàng kim, chính sự tồn tại liên tục của họ với tư cách một lực lượng thường trực, tách biệt khỏi quân trưng tập phong kiến, đã giúp chúng ta sống sót.\n\nKhi ổn định được khôi phục, [target_character.GetName] đã hướng sự chú tâm đến những việc cần thực hiện tiếp theo. Đội Tágmata phải được cải tổ thực sự: khôi phục ngân khoản triều đình, siết chặt kỷ luật và khơi dậy ý thức phụng sự mới, để các trung đoàn [ROOT.GetCountry.GetAdjectiveWithNoTooltip] vượt trội quân trưng tập không chỉ trên danh nghĩa mà cả về thực lực. Những gì cuộc khủng hoảng tôi luyện giữa nghịch cảnh, nay sẽ được thời bình rèn giũa thành lực lượng xứng đáng với [ROOT.GetCountry.GetLongNameWithNoTooltip]."
+ d008_flavor_byz.5.a: "Hãy tái lập đội Tágmata thành tiền quân của [ROOT.GetCountry.GetNameWithNoTooltip]."
+ d008_flavor_byz.5.a.entry: "Hãy tái lập đội Tágmata thành tiền quân của Rome."
+ d008_flavor_byz.5.b: "Các trung đoàn ấy đã chứng tỏ bản lĩnh qua thử thách khắc nghiệt."
+ variable_won_fate_of_the_phoenix_disaster_variable_tt: "Đã vượt qua [ShowDisasterName('fate_of_the_phoenix')]"
+ variable_not_won_fate_of_the_phoenix_disaster_variable_tt: "Chưa vượt qua [ShowDisasterName('fate_of_the_phoenix')]"
+
+ d008_flavor_byz.4.title: "Cuộc truy tìm của [target.GetNameWithNoTooltip] đi đến hồi kết"
+ d008_flavor_byz.4.desc: "Cái chết đột ngột của [target.GetName] đáng tiếc đã khiến công cuộc truy tìm Hỏa Hy Lạp của [target.GetHerHis] phải dang dở. Các môn đệ của [target.GetHerHis] cùng những nhà giả kim lỗi lạc khác đã xem xét ghi chép của [target.GetHerHis] để tìm cách cứu vãn và tiếp tục nghiên cứu, nhưng than ôi, các thí nghiệm dường như chỉ luẩn quẩn hết vòng này đến vòng khác, chẳng đem lại kết quả cụ thể nào. Bởi vậy, Hỏa Hy Lạp sẽ mãi mãi là bí ẩn bị phong kín trong lịch sử."
+ d008_flavor_byz.4.a: "Ôi... thôi vậy..."
+
+ d008_flavor_byz.6.title: "Phượng hoàng tái sinh"
+ d008_flavor_byz.6.entry: "$d008_flavor_byz.6.title$"
+ d008_flavor_byz.6.desc: "Từng chỉ là một quốc gia kế thừa mong manh, cố bám trụ bên bờ Hắc Hải, [ROOT.GetCountry.GetName] nay đã đạt được điều tưởng chừng không thể. [ShowLocationName('constantinople')] đã thuộc về chúng ta, quân xâm lược [ShowCultureGroupName('turkic_group')] đã bị đánh đuổi khỏi toàn cõi [ShowRegionName('anatolia_region')], và [ROOT.GetCountry.GetLongNameWithNoTooltip] đã phục hưng vẻ huy hoàng cổ xưa. Các học giả tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thì thầm rằng [ROOT.GetCountry.GetFlavorRank] đã hồi sinh, tựa phượng hoàng vươn lên từ tro tàn của chính mình.\n\nGiờ đây, [target_character.GetName] đã trở thành người kế thừa trọn vẹn di sản La Mã. Những thử thách của công cuộc phục hưng chẳng kém phần gian nan so với những gì tổ tiên chúng ta từng trải qua trong giờ phút đen tối nhất. Bởi vậy, các định chế, đặc quyền và hoài bão vốn chỉ dành cho những người sống sót qua đại nạn xưa kia, nay đã thuộc về chúng ta nhờ chinh phục và phục hưng."
+ d008_flavor_byz.6.a: "Đế quốc lại trỗi dậy từ tro tàn."
+ tre_restored_empire_unlocks_tt: "Chúng ta mở khóa các [bureaucracies|e] [ShowBureaucracyTypeName('allelengyon_bureaucracy')] và [ShowBureaucracyTypeName('kephalai_bureaucracy')], [building|e] [ShowBuildingTypeName('hippodrome')], cùng các phần thưởng vĩnh viễn từ [government_reforms|e] [ShowGovernmentReformName('katepanata')] và [ShowGovernmentReformName('kritai_katholikoi_reformed')]"
+ tre_unlock_phoenix_cabinet_actions_tt: "Chúng ta vĩnh viễn mở khóa cả hai [cabinet_actions|e] [ShowCabinetActionName('spread_philhellenism')] và [ShowCabinetActionName('encourage_latin_militarism')]"
