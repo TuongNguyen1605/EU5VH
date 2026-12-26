@@ -81,7 +81,7 @@
  
  flavor_cas.12.title: "El Greco xin được phụng sự"
  flavor_cas.12.entry: "$flavor_cas.12.title$"
- flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Khi danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], ông được ban biệt hiệu #italic el Greco#! và nay xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
+ flavor_cas.12.desc: "Sau thời gian được đào tạo chính quy tại tỉnh [ShowProvinceDefinitionName('crete_province')] và một thời gian ngắn lưu lại [ShowLocationName('rome')], [target_artist.GetName] nay đã chọn [ShowLocationName('toledo')] làm nơi cư ngụ mới. Khi danh tiếng ngày càng vang xa tại [ROOT.GetCountry.GetName], ông đã tự tạo dựng danh tiếng tại [ROOT.GetCountry.GetName] và được ban biệt hiệu #italic el Greco#!; nay ông xin được [target_ruler.GetName] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] bảo trợ."
  flavor_cas.12.a: "Lập tức thu dụng ông ta!"
  flavor_cas.12.b: "Cho ông ta lui."
  
@@ -94,7 +94,7 @@
  
  flavor_cas.14.title: "[ROOT.GetCountry.GetGovernment.GetHeirTitle] xứ Asturias"
  flavor_cas.14.entry: "$flavor_cas.14.title$"
- flavor_cas.14.desc: "Để nâng cao học vấn cho [target_heir.GetName] và giúp người kế vị tích lũy kinh nghiệm quý báu trong việc trị quốc, chúng ta có thể lập tước hiệu [ROOT.GetCountry.GetGovernment.GetHeirTitle] xứ Asturias và ban tước ấy cho người thừa kế của [ROOT.GetCountry.GetName]. [target_heir.GetNameWithNoTooltip] sẽ thay mặt chúng ta cai quản Asturias và khi lên ngôi, sẽ truyền lại tước hiệu cho người kế vị tiếp theo của [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_cas.14.desc: "Để nâng cao học vấn cho [target_heir.GetName] và để [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] tích lũy kinh nghiệm quý báu trong việc trị quốc, chúng ta có thể lập tước hiệu [ROOT.GetCountry.GetGovernment.GetHeirTitle] xứ Asturias và ban tước ấy cho người thừa kế của [ROOT.GetCountry.GetName]. [target_heir.GetNameWithNoTooltip] sẽ thay mặt chúng ta cai quản Asturias và khi lên ngôi, sẽ truyền lại tước hiệu cho người kế vị tiếp theo của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_cas.14.a: "Trao quyền cai quản Asturias cho [target_heir.GetNameWithNoTooltip]."
  flavor_cas.14.a.entry: "Trao quyền cai quản Asturias cho người kế vị."
  flavor_cas.14.b: "Tước bỏ danh hiệu này khỏi [target_heir.GetNameWithNoTooltip]."
@@ -143,9 +143,9 @@
  flavor_cas.21.a: "Ăn mừng chiến thắng."
  flavor_cas.21.b: "Kỷ niệm chiến thắng bằng cách hiến dâng [ShowBuildingTypeNameWithNoTooltip('monastery')] tại [ShowLocationNameWithNoTooltip('guadalupe')] để ghi dấu sự kiện."
  
- flavor_cas.22.title: "Tước hiệu Quân chủ [ShowReligionAdjectiveWithNoTooltip('catholic']]"
+ flavor_cas.22.title: "Tước hiệu Quân chủ [ShowReligionAdjectiveWithNoTooltip('catholic')]"
  flavor_cas.22.entry: "Các Quân chủ Công giáo"
- flavor_cas.22.desc: "Sự bảo vệ kiên định của chúng ta đối với đức tin [ShowReligionAdjective('catholic')] cùng sự ủng hộ không lay chuyển dành cho Tòa Thánh đã không bị lãng quên. Để ghi nhận lòng mộ đạo và ảnh hưởng của chúng ta trong thế giới Kitô giáo, [pope.GetName] đã ban một sắc chỉ của Giáo hoàng, trao cho chúng ta tước hiệu cao quý Quân chủ Công giáo."
+ flavor_cas.22.desc: "Sự bảo vệ kiên định của chúng ta đối với đức tin [ShowReligionAdjective('catholic')] cùng sự ủng hộ không lay chuyển dành cho Tòa Thánh đã không bị lãng quên. Để ghi nhận lòng mộ đạo và ảnh hưởng của chúng ta trong thế giới Kitô giáo, [pope.GetName] đã ban một sắc chỉ của Giáo hoàng mang danh [GetCountry('PAP').GetAdjective], trao cho chúng ta tước hiệu cao quý Quân chủ Công giáo."
  flavor_cas.22.a: "Tiếp nhận tước hiệu ấy!"
  flavor_cas.22.a.tt: "Từ nay, các quân chủ của chúng ta sẽ lần lượt mang tước hiệu Quốc vương Rất Công giáo và Nữ vương Rất Công giáo."
  flavor_cas.22.b: "Chúng ta không cần đến những tước hiệu như vậy."
@@ -153,7 +153,7 @@
  
  flavor_cas.23.title: "[ShowEstatePrivilegeNameWithNoTooltip('cas_fuero_viejo')]"
  flavor_cas.23.entry: "Fuero Viejo de Castilla"
- flavor_cas.23.desc: "Các truyền thống pháp lý của [ROOT.GetCountry.GetFlavorRank] chúng ta nằm rải rác trong vô số văn thư đặc quyền địa phương. Dù đã có [ShowEstatePrivilegeName('cas_fuero_viejo')], một bộ sưu tập luật được soạn thảo năm 1248, văn kiện này vẫn thiếu tính hệ thống và hầu như không thể áp dụng hữu hiệu cho toàn thể [ROOT.GetCountry.GetFlavorRank]. Một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề nghị tập hợp các luật lệ ấy thành một văn bản pháp lý thống nhất, có hệ thống, nhằm củng cố thẩm quyền của pháp luật mà vẫn bảo tồn truyền thống của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate']."
+ flavor_cas.23.desc: "Các truyền thống pháp lý của [ROOT.GetCountry.GetFlavorRank] chúng ta nằm rải rác trong vô số văn thư đặc quyền địa phương. Dù đã có [ShowEstatePrivilegeName('cas_fuero_viejo')], một bộ sưu tập luật được soạn thảo năm 1248, văn kiện này vẫn thiếu tính hệ thống và hầu như không thể áp dụng hữu hiệu cho toàn thể [ROOT.GetCountry.GetFlavorRank]. Một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề nghị tập hợp các luật lệ ấy thành một văn bản pháp lý thống nhất, có hệ thống, nhằm củng cố thẩm quyền của pháp luật mà vẫn bảo tồn truyền thống của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]."
  flavor_cas.23.a: "Tập trung quyền lực bằng cách soạn thảo một bộ luật thống nhất mới."
  flavor_cas.23.b: "Chúng ta không cần đến việc ấy."
  flavor_cas.23.historical_info: "#italic Fuero Viejo de Castilla#! là bộ sưu tập pháp luật nhằm tập hợp những luật lệ và tập quán rời rạc của Castile thời Trung đại, đặc biệt là những quy định liên quan đến giới quý tộc. Việc biên soạn phản ánh nỗ lực hệ thống hóa các đặc quyền của họ, để những đặc quyền ấy trở thành nền tảng địa vị của giới quý tộc trong vương quốc."
@@ -174,7 +174,7 @@
  
  flavor_cas.26.title: "[target_character.GetNameWithNoTooltip]"
  flavor_cas.26.entry: "Pero López de Ayala"
- flavor_cas.26.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] đã nghe danh [target_character.GetName], một học giả, sử gia, thi sĩ và chính khách lừng danh, người có trí tuệ sắc bén cùng tài hùng biện đã đưa ông trở thành một trong những nhân vật được kính trọng nhất tại [ROOT.GetCountry.GetName]. Một số người đề nghị mời ông đảm nhiệm chức nghệ sĩ triều đình, bởi tài năng của ông có thể vô cùng quý giá trong việc ghi chép chính sự và biến cố thời đại, bảo đảm những thành tựu của chúng ta được hậu thế ghi nhớ."
- flavor_cas.26.a: "Thu dụng ông làm nghệ sĩ triều đình."
+ flavor_cas.26.desc: "Triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã nghe danh [target_character.GetName], một học giả, sử gia, thi sĩ và chính khách lừng danh, người có trí tuệ sắc bén cùng tài hùng biện đã đưa ông trở thành một trong những nhân vật được kính trọng nhất tại [ROOT.GetCountry.GetName]. Một số người đề nghị mời ông đảm nhiệm chức nghệ sĩ triều đình, bởi tài năng của ông có thể vô cùng quý giá trong việc ghi chép chính sự và biến cố thời đại, bảo đảm những thành tựu của chúng ta được hậu thế ghi nhớ."
+ flavor_cas.26.a: "Thu dụng ông làm nghệ sĩ [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_cas.26.a.entry: "Thu dụng ông làm nghệ sĩ triều đình."
  flavor_cas.26.b: "Chúng ta không đủ khả năng chi trả cho ông ta."
