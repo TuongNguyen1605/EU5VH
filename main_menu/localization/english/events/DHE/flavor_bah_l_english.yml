@@ -1,0 +1,25 @@
+﻿l_english:
+ flavor_bah.1.title: "[ShowBuildingTypeNameWithNoTooltip('mahmud_gawan_madrasa')]"
+ flavor_bah.1.entry: "Trường Đại học Mahmud Gawan"
+ flavor_bah.1.desc: "Nhằm tái khẳng định ảnh hưởng của [ShowReligionName('shia')] tại [ShowRegionName('deccan_region')], [target_character.GetName] đã quyết định xây dựng một trường madrasa mới, lấy cảm hứng từ kiến trúc [ShowSubContinentName('central_asia')]. Được đặt tên là [ShowBuildingTypeName('mahmud_gawan_madrasa')], công trình này được kỳ vọng sẽ trở thành một trong những học viện [ShowReligionGroupName('muslim')] nguy nga bậc nhất toàn cõi $india$, đón nhận khoảng 500 học viên từ khắp thế gian. Thư viện của trường cũng dự kiến quy tụ sách quý từ mọi miền thiên hạ, với hy vọng đưa [target_location.GetName] thành một trong những trung tâm học thuật vĩ đại nhất từng có."
+ flavor_bah.1.historical_info: "Trường Mahmud Gawan Madrasa tại Bidar được xây dựng vào năm 1472. Công trình kết hợp kiến trúc Ấn Độ và Ả Rập này do Mahmud Gawan cho xây dựng, với thiết kế của một quý tộc địa phương thuộc Vương triều Bahmani. Nhằm tái khẳng định đức tin Shia, trường được thiết kế để thu hút học giả từ khắp thế giới, đồng thời cung cấp miễn phí chỗ ở, ăn uống và giáo dục cho họ. Theo thời gian, thư viện nơi đây đã tích lũy khoảng 3.000 quyển sách."
+ flavor_bah.1.a: "Chúng ta sẽ cho xây dựng công trình này."
+ flavor_bah.1.b: "Vàng bạc nên được dùng vào những việc khác, chứ không phải những tòa nhà vô tri."
+
+ flavor_bah_1000_shared: "Ngai vàng đổi lấy Hòa bình"
+ flavor_bah_100_historical_info_shared: "Takht-i-Fīrozā là ngai vàng của các vị Sultan Bahmani, biểu trưng cho vương quyền nơi triều đình. Tuy nhiên, ngai vàng này không phải do thần dân của họ chế tác, mà là món quà của Musunuri Kapaya Nayaka xứ Warangal. Ban đầu, ngai vàng được định dâng cho Muhammad bin Tughluq ở Delhi, nhưng vương triều đã mất quyền kiểm soát Warangal trước khi công trình hoàn tất."
+
+ flavor_bah.1000.title: "$flavor_bah_1000_shared$"
+ flavor_bah.1000.entry: "$flavor_bah.1000.title$"
+ flavor_bah.1000.desc: "[target_country.GetName] đang sở hữu một báu vật nghệ thuật vô giá. Được biết đến với tên gọi $takht_i_firoza$, hiện vật này chẳng còn hữu dụng đối với bất kỳ vị quân chủ nào đang ngự trị tại [ShowLocationName('warangal')]. Chúng ta có thể yêu cầu họ trao lại báu vật ấy, đổi lại cam kết thiết lập hòa ước và phân định biên giới giữa hai cõi. Đề nghị này hẳn sẽ làm hài lòng [target_character.GetName] cùng thần dân [target_character.GetHerHis] tại [target_country.GetNameWithNoTooltip]."
+ flavor_bah.1000.historical_info: "$flavor_bah_100_historical_info_shared$"
+ flavor_bah.1000.a: "Quả là một đề nghị đáng cân nhắc. Hãy gửi đi."
+ flavor_bah.1000.b: "Chẳng cần mua lại thứ ấy khi chúng ta có thể tự chinh phục."
+ bah_target_must_accept_tt: "[target_country.GetName] phải chấp thuận đề nghị của chúng ta thì các hiệu ứng mới được áp dụng"
+ bah_no_deal_tt: "Sẽ không có đề nghị nào được gửi đến [target_country.GetName]"
+
+ flavor_bah.1001.title: "$flavor_bah_1000_shared$"
+ flavor_bah.1001.desc: "[target_character2.GetName] của [target_country2.GetName] đã yêu cầu chúng ta trao lại $takht_i_firoza$; đổi lại, hai cõi sẽ thiết lập hòa ước và xác lập đường biên giới chung."
+ flavor_bah.1001.historical_info: "$flavor_bah_100_historical_info_shared$"
+ flavor_bah.1001.a: "Ngai vàng đổi lấy hòa bình ư? Đề nghị khá hấp dẫn. Ta chấp thuận."
+ flavor_bah.1001.b: "Chúng ta sẽ không đem báu vật đổi lấy những lời hứa suông."
