@@ -45,6 +45,7 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 | X Cost (Modifier) | Chi phí X |
 | X Speed / X Efficiency | Tốc độ X / Hiệu suất X |
 | X Impact | Mức ảnh hưởng của X |
+| X Establishment Speed | Tốc độ vững vàng của X |
 | Ban Exports / Imports of X | Cấm xuất khẩu / nhập khẩu X |
 | Max Literacy for X | Tỉ lệ biết chữ tối đa của X |
 | Allow X / Cannot X | Cho phép X / Không thể X |
