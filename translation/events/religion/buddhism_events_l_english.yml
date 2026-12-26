@@ -1,0 +1,150 @@
+﻿l_english:
+ buddhism_events.1.title: "Quan đại thần từ chức"
+ buddhism_events.1.desc: "[target_minister.GetName] đã công khai lên án các chính sách của [target_ruler.GetName] và chính phủ của [target_ruler.GetHerHis]. [target_minister.GetSheHe|U] nhắc nhở chúng ta rằng một [ROOT.GetCountry.GetGovernment.GetRulerTitle] không thể duy trì phép nước chính đáng sẽ chỉ thu hút phường dối trá và chỉ điểm vào chính phủ của [target_ruler.GetHerHis]. [target_minister.GetSheHe] không muốn dính dáng gì đến chúng ta trừ phi chúng ta chấm dứt đường lối mục nát hiện nay."
+ buddhism_events.1.a: "Đi cho khuất mắt!"
+ buddhism_events.1.b: "Dùng những đề xuất của [target_minister.GetHerHis] để cải thiện [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+
+ buddhism_events.2.title: "Các tăng đoàn kích động dân chúng"
+ buddhism_events.2.desc: "Bổn phận của [ROOT.GetCountry.GetGovernment.GetRulerTitle] là bảo vệ các cơ sở tu viện, và những cơ sở ấy cũng phải bảo vệ quốc gia trước những vị quân chủ bất tài. Cho rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã thiếu quan tâm đến bổn phận của mình, không đủ năng lực và chẳng thiết tha gì với việc duy trì, bảo vệ lợi ích chung nói chung cũng như các tổ chức tu viện trong nước nói riêng, một số tu viện quyền thế đã công khai lên án [target_character.GetName], khiến dư luận quay lưng lại với [target_character.GetHerHim]."
+ buddhism_events.2.a: "Thật không thể chấp nhận!"
+ buddhism_events.2.a.tt: "[ShowPopTypeName('peasants')] tại những [locations|e] nơi họ nghe được lời phàn nàn của [ShowPopTypeName('clergy')] sẽ mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+ buddhism_events.2.b: "Nhượng bộ đôi chút cho họ."
+ buddhism_events.2.c: "Giải quyết bằng những biện pháp 'khác thường'."
+
+ buddhism_events.3.title: "Tiền lệ của [target_ruler.GetNameWithNoTooltip]"
+ buddhism_events.3.desc: "[target_ruler.GetName] vốn luôn sáng suốt và đúng mực trong các quyết định của mình. Đến mức, trong phần bổ sung mới được biên soạn cho bộ luật của [ROOT.GetCountry.GetName], một phán quyết gần đây của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHerFormal|U] được xem là công minh và lập luận chặt chẽ đến nỗi đã trở thành khuôn mẫu cho những vụ việc tương tự. [target_ruler.GetNameWithNoTooltip] vốn nổi tiếng vì kiên trì tuân thủ các đức hạnh Dasavidha-rājadhamma, tức mười đức hạnh của bậc quân vương theo giáo lý [ROOT.GetCountry.GetReligion.GetName]; bởi vậy, đây không phải lần đầu triều chính của [target_ruler.GetHerHis] được nêu làm gương sáng."
+ buddhism_events.3.a: "Và cũng sẽ chẳng phải lần cuối."
+
+ buddhism_events.4.title: "Nỗi kinh hoàng của chiến tranh"
+ buddhism_events.4.desc: "Không phải ai cũng sinh ra để sống đời binh nghiệp, và cuộc chiến mà quốc gia chúng ta đang tham dự dường như đã khiến một số người nhận ra điều đó. Số đào binh tìm cách ẩn náu sau tường thành các tu viện không nhiều, nhưng họ đang nêu một tấm gương nguy hiểm. Tuy nhiên, với tư cách một [ROOT.GetCountry.GetFlavorRank] [ROOT.GetCountry.GetReligion.GetAdjective] mộ đạo, bổn phận của chúng ta là bảo vệ các tu viện. Dù đã nhiều lần cảnh cáo họ không được tiếp nhận những kẻ như vậy, dường như vẫn có một số tu viện làm trái."
+ buddhism_events.4.a: "Chúng ta phải nhớ lấy lòng từ bi."
+ buddhism_events.4.b: "Buộc các tu viện giao trả những 'nhà sư' ấy cho chúng ta."
+
+ buddhism_events.5.title: "Mùa màng bội thu"
+ buddhism_events.5.desc: "Vụ mùa năm nay bội thu khác thường, và chúng ta có thể tận dụng nguồn của cải bất ngờ này để tài trợ cho những công trình tôn giáo đã dự định. Có đề nghị đánh thêm một khoản thuế để chuyển phần thóc dư từ nông dân vào quốc khố. Tuy nhiên, giáo huấn truyền thống [ROOT.GetCountry.GetReligion.GetAdjective] không cho phép chúng ta hành xử theo cách áp bức dân chúng, và một số quan đại thần tỏ ra bất an trước việc đặt thêm gánh nặng thuế khóa lên họ."
+ buddhism_events.5.a: "Thu khoản thuế ấy."
+ buddhism_events.5.b: "Chớ chiếm đoạt thành quả lao động của họ."
+
+ buddhism_events.6.title: "Dāna"
+ buddhism_events.6.desc: "Chính vào những thời khắc như thế này, khi quốc gia tương đối thanh bình, chúng ta được nhắc nhở phải quan tâm đến những người kém may mắn. Vụ mùa gần đây không thất bát nhưng cũng chẳng quá xuất sắc; nhờ vậy, phần đông dân chúng có lương thực và quốc gia có lượng thóc dự trữ dồi dào. Dẫu vậy, vẫn còn những phận người bất hạnh không đủ thức ăn nuôi sống bản thân. Đây chính là lúc chúng ta phải ghi nhớ sâu sắc nhất về Dāna — lòng từ thiện và việc bố thí theo giáo huấn [ROOT.GetCountry.GetReligion.GetAdjective]."
+ buddhism_events.6.a: "Hãy phân phát thóc cho người nghèo!"
+ STATIC_MODIFIER_NAME_grain_for_the_poor: "Thóc cứu tế người nghèo"
+ STATIC_MODIFIER_DESC_grain_for_the_poor: "Chúng ta đang phân phối lại lượng thóc dư thừa để bảo đảm không ai phải chịu cảnh đói khát trên lãnh thổ."
+ buddhism_events.6.b: "Giữ lại làm dự trữ."
+ STATIC_MODIFIER_NAME_food_reserves: "Kho dự trữ thóc"
+ STATIC_MODIFIER_DESC_food_reserves: "Kho thóc đầy ắp là bảo chứng cho sự ổn định của quốc gia."
+
+ buddhism_events.7.title: "Pariccāga"
+ buddhism_events.7.desc: "Khi quốc gia lâm chiến và quân đội đang chìm trong khói lửa chiến trường, dân chúng hướng về [ROOT.GetCountry.GetGovernment.GetRulerTitle] để tìm kiếm sự lãnh đạo và chỉ dẫn. Nhiều người cho rằng một trong những đức hạnh cốt yếu của [ROOT.GetCountry.GetReligion.GetName], đó là Pariccāga — sự hy sinh bản thân — sẽ được thể hiện trọn vẹn nhất nếu [target_ruler.GetName] cùng chung số phận với các chiến binh và thân chinh ra trận, bất chấp nguy hiểm đến an nguy của [target_ruler.GetHerHis].
+
+Tuy nhiên, những người khác lập luận rằng Pariccāga không có nghĩa là hoàn toàn coi rẻ bản thân, mà là biết kiềm chế việc chỉ đặt lợi ích riêng lên trên hết. Bảo đảm an toàn cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] không những không trái với giáo huấn [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip], mà còn là điều tối quan trọng để bảo vệ [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+ buddhism_events.7.a: "[target_ruler.GetSheHe|U] phải nêu gương."
+ buddhism_events.7.b: "Đó không phải ý nghĩa thực sự của sự hy sinh."
+
+ buddhism_events.8.title: "Tapa"
+ buddhism_events.8.desc: "Gần đây, [target_ruler.GetName] bị chỉ trích bởi những người cho rằng triều chính của [target_ruler.GetHerHis] quá xa hoa và phô trương. Tuy nhiên, một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] khăng khăng rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] cần có một mức độ xa hoa nhất định, nhất là khi tiếp xúc với quân chủ ngoại bang và sứ thần của họ."
+ buddhism_events.8.a: "Hãy từ bỏ những thứ phù phiếm thế tục!"
+ buddhism_events.8.b: "Chúng ta không thể hạ mình ngang hàng với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]..."
+
+ buddhism_events.9.title: "Quyền thừa kế"
+ buddhism_events.9.desc: "Sau khi một nhà sư xuất thân từ gia đình thế tục rất quyền thế qua đời, tranh chấp đã nảy sinh tại một [ShowBuildingTypeName('monastery')] có ảnh hưởng lớn ở [ROOT.GetCountry.GetName]. Vấn đề được tranh luận là ai sẽ thừa kế bộ sưu tập bản thảo quý giá cùng nhiều tượng Phật và những vật phẩm khác trong phòng người quá cố. Dù nhà sư không được sở hữu tài sản theo nghĩa thông thường, luật pháp vẫn cho phép một đệ tử tận tụy thừa kế những vật ấy và được xem như con trai của nhà sư. Trong vụ việc này, [ShowBuildingTypeNameWithNoTooltip('monastery')] nêu tên một đệ tử trẻ đã chăm sóc nhà sư cho đến ngày cuối đời.
+
+Tuy nhiên, còn có những bên khác quan tâm đến khối tài sản ấy. Bản thân [ShowBuildingTypeNameWithNoTooltip('monastery')] cũng cho rằng tu viện nên được nhận thừa kế và hẳn sẽ vô cùng biết ơn nếu được triều đình ủng hộ. Gia đình thế tục của nhà sư cũng đã tìm đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], mong muốn thừa kế không chỉ các bản thảo và tượng Phật mà cả một phần đất đai từng được hiến tặng cho [ShowBuildingTypeNameWithNoTooltip('monastery')] khi người thân của họ còn tu hành tại đó."
+ buddhism_events.9.a: "Phán quyết có lợi cho người đệ tử."
+ buddhism_events.9.b: "Phán quyết có lợi cho [ShowBuildingTypeNameWithNoTooltip('monastery')]."
+ buddhism_events.9.c: "Ủng hộ gia đình thế tục của nhà sư."
+
+ buddhism_events.10.title: "Sứ thần ngoại bang xúc phạm [target_ruler.GetNameWithNoTooltip]"
+ buddhism_events.10.desc: "Chuyến sứ bộ gần đây từ [target_country.GetLongName] đã diễn biến xấu khi sứ thần xúc phạm nghiêm trọng [ROOT.GetCountry.GetGovernment.GetRulerTitle] bằng cách từ chối tham dự buổi lễ được tổ chức nhân dịp này. [target_ruler.GetName] vô cùng phẫn nộ. Dù vẫn có thể nghi ngờ liệu sự khinh miệt ấy là cố ý hay không, công chúng rõ ràng nhìn nhận sự việc theo hướng đó.
+
+Nếu không công khai lên án vị đại sứ, chúng ta có nguy cơ mất thể diện; tuy nhiên, nhiều người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] lại khuyên triều đình nên thận trọng."
+ buddhism_events.10.a: "Công khai sỉ nhục vị đại sứ."
+ buddhism_events.10.b: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] tuyệt đối không được để cơn giận lấn át."
+
+ buddhism_events.11.title: "Luật pháp của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ buddhism_events.11.desc: "Luật pháp [ShowReligionGroupAdjective('buddhist')] được thực hành dưới hình thức này hay hình thức khác tại nhiều quốc gia [ShowReligionGroupAdjectiveWithNoTooltip('buddhist')]. Những bộ luật ấy không nhất thiết được nhà nước tập hợp và ghi chép, nhưng vẫn khác nhau giữa các quốc gia; đôi khi, một bộ luật cần được cập nhật hoặc tu chỉnh. Gần đây, một công trình như vậy đã được tiến hành tại [ROOT.GetCountry.GetName], tạo ra bản tu chỉnh của một trong những bộ luật được áp dụng phổ biến nhất trong nước.
+
+Vì bộ luật này được xây dựng dựa trên những vụ việc thực tế, nó cũng có thể được xem là lời bình luận khá cập nhật về các phán quyết của [target_ruler.GetName]."
+ buddhism_events.11.a: "Tuyệt vời! Hãy phổ biến bộ luật này."
+ buddhism_events.11.a.tt1: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] chưa hoàn toàn công bằng với thần dân, bộ luật này phản ánh bất lợi về [target_ruler.GetHerHim] và sẽ làm giảm [prestige|e] của chúng ta."
+ buddhism_events.11.a.tt2: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] khá công minh với thần dân, bộ luật này phản ánh tích cực về [target_ruler.GetHerHim] và sẽ tăng [prestige|e] của chúng ta."
+ buddhism_events.11.a.tt3: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] là tấm gương công bằng với thần dân, bộ luật này phản ánh rất tốt về [target_ruler.GetHerHim] và sẽ tăng [prestige|e] của chúng ta."
+ buddhism_events.11.a.tt4: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] hầu như chẳng công bằng với thần dân, bộ luật này phản ánh rất xấu về [target_ruler.GetHerHim] và sẽ tổn hại [prestige|e] của chúng ta."
+ buddhism_events.11.b: "Hãy tìm cách ngăn chặn việc này lan rộng."
+
+ buddhism_events.12.title: "Các luật sư bất hòa"
+ buddhism_events.12.desc: "Việc luật sư cá cược về kết quả tranh tụng không phải điều xa lạ trên lãnh thổ chúng ta, cũng như sự ganh đua hữu nghị ở một mức độ nhất định giữa các luật gia trong pháp đình. Nhưng khi sự ganh đua biến thành giận dữ và hiềm khích thực sự, tính liêm chính của luật pháp sẽ bị đe dọa.
+
+Có vẻ hai bên trong một vụ kiện gần đây — một [ShowBuildingTypeName('monastery')] giàu có và một gia đình có thế lực trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] — đã biến tranh chấp pháp lý đơn thuần về một điền sản lớn thành cuộc cãi vã gay gắt. Đây là điều hết sức đáng tiếc, và giờ đây [ROOT.GetCountry.GetGovernment.GetCourtTitle] phải tìm cách giữ thể diện cho cả hai bên một cách công bằng mà không làm tổn hại tính liêm chính của hệ thống tư pháp."
+ buddhism_events.12.a: "Yêu cầu xét xử lại với các luật sư khác."
+ buddhism_events.12.b: "Phán quyết có lợi cho [ShowBuildingTypeNameWithNoTooltip('monastery')]."
+ buddhism_events.12.c: "Phán quyết có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+
+ buddhism_events.13.title: "Một liên minh hữu ích?"
+ buddhism_events.13.desc: "Đã khá lâu kể từ khi [GetCharacter('kublai_khan').GetName] tiếp nhận tôn giáo [ShowReligionGroupAdjective('buddhist')] và tìm cách truyền bá đức tin ấy trong dân chúng của [GetCharacter('kublai_khan').GetHerHis]. Tuy nhiên, qua năm tháng, nhiều người đã quay về lề lối cũ của [ROOT.GetCountry.GetReligion.GetName]. [target_ruler.GetName] luôn say mê di sản của những vị Đại $rank_kingdom_horde_ruler_suffix_male$ và các đế quốc mà họ từng dựng nên nhân danh tôn giáo ấy. Vì vậy, khi tin tức về một tăng đoàn [ShowCultureGroupName('tibetan_group')] năng động và đang phát triển truyền đến triều đình, [target_ruler.GetHerHim] lập tức nhận thấy cần phải tìm hiểu.
+
+Sứ giả của vị Lama hiện đứng trước chúng ta và giải thích rằng họ xem [target_ruler.GetNameWithNoTooltip] là hóa thân của [GetCharacter('kublai_khan').GetShortNameWithNoTooltip]. Tăng đoàn cũng sẵn sàng ủng hộ triều chính của chúng ta nếu được phép truyền bá tông phái trên mọi vùng đất do chúng ta kiểm soát."
+ buddhism_events.13.a: "Đã đến lúc đổi thay."
+ buddhism_events.13.b: "Hãy giữ lấy lề lối cũ."
+
+ buddhism_events.14.title: "Các hình tượng thờ phụng"
+ buddhism_events.14.desc: "Việc một quốc gia cải đạo sang [ShowReligionGroupAdjective('buddhist')] không thể diễn ra trong một sớm một chiều, và vẫn còn rất đông người trong biên cương thờ phụng theo lề lối cũ. Tuy nhiên, mong muốn truyền bá đức tin khiến nhiều vị Lama hàng đầu trong nước lên án những hình tượng phổ biến mà dân chúng vẫn tôn kính, đồng thời đòi hỏi phải phá hủy tất cả."
+ buddhism_events.14.a: "Đốt sạch tất cả!"
+ STATIC_MODIFIER_NAME_destruction_of_idols: "Phá hủy tượng thờ"
+ STATIC_MODIFIER_DESC_destruction_of_idols: "Chiến dịch phá hủy các tượng thờ ngoại giáo trong nước khó lòng khiến những tín đồ ngoan cố của tôn giáo cũ yêu mến chúng ta, nhưng lại đẩy nhanh đáng kể quá trình cải đạo của người ngoại giáo, dù có thể nghi ngờ lòng thành của một số người."
+ buddhism_events.14.b: "Hãy cho họ thêm thời gian..."
+
+ buddhism_events.15.title: "[ShowAreaNameWithNoTooltip('sailan_area')]"
+ buddhism_events.15.desc: "Hòn đảo [ShowAreaName('sailan_area')], vừa bị quân đội chúng ta chinh phục, có vô số tu viện [ShowReligionGroupAdjective('buddhist')] giàu có, và dường như các nhà sư tại đó gần như điều hành toàn bộ xã hội. Khi [target_ruler.GetName] cuối cùng cũng có dịp đến thăm, [target_ruler.GetSheHe] không khỏi kinh ngạc trước sự giàu có về kinh tế và văn hóa của các tăng đoàn."
+ buddhism_events.15.a: "Chúng ta phải biến nơi này thành một phần văn hóa của mình!"
+ buddhism_events.15.b: "Cướp phá các tu viện!"
+ buddhism_events.15.b.tt: "Mọi [pop|e] tại mọi [location|e] thuộc quyền sở hữu trong [ShowAreaName('sailan_area')] mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+ buddhism_events.15.c: "Chúng ta có nhiều điều cần học hỏi từ họ."
+ buddhism_events.15.c.tt: "Mọi [pop|e] tại mọi [location|e] thuộc quyền sở hữu trong [ShowAreaName('sailan_area')] được tăng [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+
+ buddhism_events.16.title: "Các tu viện [ROOT.GetCountry.GetNameWithNoTooltip] suy tàn"
+ buddhism_events.16.desc: "Do kỷ luật tu viện lỏng lẻo kết hợp với nền kinh tế sa sút, số thành viên tại nhiều tu viện lớn của [ROOT.GetCountry.GetName] đã suy giảm trong vài năm qua. Một thành viên lo ngại thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã tìm đến [ROOT.GetCountry.GetGovernment.GetRulerTitle], cảnh báo rằng nếu không sớm hành động, tình cảnh nghiêm trọng này có thể khiến những nhà sư cuối cùng từ bỏ lời nguyện hoặc tìm đến các tu viện ở xứ khác, khiến [ROOT.GetCountry.GetNameWithNoTooltip] nghèo đi cả về tinh thần lẫn kinh tế.
+
+Tuy nhiên, nhiều địa chủ địa phương đang chực chờ chiếm lấy đất đai mà một [ShowBuildingTypeName('monastery')] bỏ hoang sẽ để lại. Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] có bổn phận bảo vệ đời sống tu viện tại [ROOT.GetCountry.GetNameWithNoTooltip], nhiều người quan sát sẽ hiểu rằng mọi trách nhiệm về những gì xảy ra đều đặt trên vai [target_ruler.GetHerHis]."
+ buddhism_events.16.a: "Chúng ta phải làm tất cả những gì có thể!"
+ buddhism_events.16.b: "Có lẽ giờ đây đất đai sẽ được sử dụng hữu ích hơn."
+
+ buddhism_events.17.title: "Phá bỏ giới luật tu viện"
+ buddhism_events.17.desc: "Kỷ luật tôn giáo của các nhà sư tại [ROOT.GetCountry.GetName] đang suy yếu. Nguyên nhân là thiếu hụt ngân quỹ, các chức vị cao trong tu viện bị một nhóm nhỏ thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] độc chiếm, cùng một [ROOT.GetCountry.GetGovernment.GetRulerTitle] không thể bảo vệ tín đồ như kỳ vọng ở một [ROOT.GetCountry.GetGovernment.GetRulerTitle] [ShowReligionGroupAdjective('buddhist')] chân chính. Ngày càng nhiều nhà sư dường như đang phá bỏ lời nguyện để rời bỏ đời sống tu hành, hoặc trong một số trường hợp vẫn ở lại tu viện nhưng không tuân theo giới luật.
+
+Gần đây, triều đình đã biết đến một vụ việc đặc biệt nghiêm trọng: một nhà sư phá giới và xúi giục những người khác làm theo. Nhiều người sẽ xem cách chúng ta xử lý vụ việc này như một dấu hiệu quan trọng. Một [ROOT.GetCountry.GetGovernment.GetRulerTitle] tốt phải luôn thể hiện lòng khoan dung và từ ái, nhưng mọi [ROOT.GetCountry.GetGovernment.GetRulerTitle] cũng có bổn phận duy trì kỷ luật tu viện, kể cả bằng vũ lực nếu cần."
+ buddhism_events.17.a: "Chúng ta phải thể hiện lòng từ bi."
+ STATIC_MODIFIER_NAME_lacking_monastic_discipline: "Thiếu kỷ luật tu viện"
+ STATIC_MODIFIER_DESC_lacking_monastic_discipline: "Tình trạng thiếu kỷ luật tại các tu viện đã trở nên ai cũng biết, khiến khu vực suy đồi về mặt tinh thần. Quyền lực thế tục có bổn phận ngăn chặn những hành vi thái quá trong tu viện, nhưng lần này đã thất bại."
+ buddhism_events.17.b: "Phạt các nhà sư phạm giới bằng toàn bộ động sản và gia súc."
+ STATIC_MODIFIER_NAME_strict_punishment_of_monks: "Trừng phạt nghiêm khắc các nhà sư"
+ STATIC_MODIFIER_DESC_strict_punishment_of_monks: "Để chấn chỉnh tình trạng thiếu kỷ luật tu viện, chúng ta đã siết chặt kiểm soát và áp dụng hình phạt đối với các nhà sư phạm giới. Bất kỳ nhà sư nào bị phát hiện làm hoen ố lời nguyện hoặc tăng đoàn của mình đều phải nộp một lượng lớn gia súc cho nhà nước."
+ buddhism_events.17.c: "Xử tử nhà sư ấy cùng bất kỳ ai đứng về phía hắn!"
+ STATIC_MODIFIER_NAME_cleansing_of_monasteries: "Thanh lọc tu viện"
+ STATIC_MODIFIER_DESC_cleansing_of_monasteries: "Để khắc phục tình trạng kỷ luật tu viện hết sức yếu kém, chúng ta đã áp dụng những hình phạt vô cùng khắc nghiệt và bạo liệt đối với những kẻ phá bỏ lời nguyện. Những cuộc thanh lọc như vậy đôi khi cần thiết nhưng cũng đáng tiếc; dẫu vậy, tình hình dường như đang dần cải thiện."
+
+ buddhism_events.18.title: "Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ buddhism_events.18.desc: "Những chính sách sáng suốt và hiệu quả của [target_ruler.GetName] đối với các tu viện trong lãnh thổ luôn được cân nhắc kỹ lưỡng và đầy thiện ý. Không [ShowBuildingTypeName('monastery')] nào bị để cho lâm vào cảnh túng thiếu, song kỷ luật và sức mạnh của chính các cơ sở ấy cũng không bị suy giảm. Nhờ vậy, [ShowBuildingTypeNameWithNoTooltip('monastery')] tại [target_location.GetName] đang phát triển thịnh vượng và đã trở thành tấm gương được khắp nơi noi theo."
+ buddhism_events.18.a: "Yêu cầu họ giúp phát triển vùng phụ cận."
+ STATIC_MODIFIER_NAME_monasteries_blooming: "Tu viện hưng thịnh"
+ STATIC_MODIFIER_DESC_monasteries_blooming: "Các chính sách sáng suốt của [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã mang lại ảnh hưởng rất tích cực cho hoạt động tu viện, dẫn đến sự phát triển nhìn chung tốt đẹp. [ShowBuildingTypeName('monastery')] tại đây rất giàu có và các nhà sư giữ nghiêm giới luật; nhờ vậy, tất cả mọi người đều thịnh vượng, từ người bệnh tật, nghèo khó đến người khỏe mạnh, giàu sang."
+ buddhism_events.18.b: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
+ buddhism_events.19.title: "Wedge-Throw"
+ buddhism_events.19.desc: "Những mùa vụ vừa qua không mấy thuận lợi với [ROOT.GetCountry.GetName], trong khi một trong những bổn phận của [ROOT.GetCountry.GetGovernment.GetRulerTitle] là chăm lo cho người nghèo. Một đoàn đại diện nông dân vừa tìm đến [target_ruler.GetName], xin được miễn thuế và cấp khoản vay ba năm để họ có thể nuôi sống gia đình trong lúc gắng sức khôi phục sinh kế."
+ buddhism_events.19.a: "Đó là một yêu cầu hợp lý."
+ STATIC_MODIFIER_NAME_wedge_throw: "Wedge-Throw"
+ STATIC_MODIFIER_DESC_wedge_throw: "Nông dân đang trải qua thời kỳ khó khăn. Để giúp họ phục hồi, chúng ta đã giảm gánh nặng thuế khóa cho họ trong một thời gian!"
+ buddhism_events.19.b: "Đáng tiếc, quốc khố cũng đang cạn kiệt."
+ STATIC_MODIFIER_NAME_poor_rice_harvests: "Mùa lúa thất bát"
+ STATIC_MODIFIER_DESC_poor_rice_harvests: "Nông dân đang trải qua thời kỳ khó khăn. Vì chúng ta từ chối giảm gánh nặng thuế khóa hoặc cho họ vay tiền, vùng này nay đang sôi sục bất mãn với quyền lực nhà nước."
+
+ buddhism_events.20.title: "Sự hy sinh của nông dân"
+ buddhism_events.20.desc: "[target_location.GetName] đang rất cần cơ sở hạ tầng tốt hơn. Các nhà sư tại [ShowBuildingTypeName('monastery')] địa phương đang làm hết sức mình, cũng như [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tại đây; tuy nhiên, nếu muốn khu vực thịnh vượng, nhà nước phải vào cuộc. Kế hoạch cải thiện tình hình đòi hỏi thêm nhân công từ vùng nông thôn tham gia dự án, nhưng mọi nông dân đều đang bận thu hoạch. Chúng ta có thể lệnh cho họ tạm ngừng công việc để tham gia các công trình vì lợi ích chung, nhưng đổi lại, họ sẽ đòi khoản bồi thường tương đương theo lệ thường — tức lượng thóc họ lẽ ra có thể thu hoạch trong cùng khoảng thời gian."
+ buddhism_events.20.a: "Chi trả khoản bồi thường."
+ STATIC_MODIFIER_NAME_rice_compensation: "Bồi thường bằng thóc"
+ STATIC_MODIFIER_DESC_rice_compensation: "Chúng ta đã yêu cầu nông dân từ các làng lân cận giúp cải thiện khu vực này, đổi lại họ được bồi thường khoản thu nhập bị mất."
+ buddhism_events.20.b: "Hủy bỏ dự án."
+ buddhism_events.20.c: "Buộc nông dân lao động mà không được bồi thường."
+ STATIC_MODIFIER_NAME_forced_labor: "Lao động cưỡng bức"
+ STATIC_MODIFIER_DESC_forced_labor: "Chúng ta đã cưỡng bức nông dân từ các làng lân cận tham gia cải thiện khu vực này vì lợi ích chung."

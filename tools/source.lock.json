@@ -6154,6 +6154,19 @@
 "flavor_bri.1.entry": "61a75e5976",
 "flavor_bri.1.title": "0d4028d351"
 },
+"events/DHE/flavor_cas_por_l_english.yml": {
+"flavor_cas_por.1.a": "7810c00401",
+"flavor_cas_por.1.b": "2371f63fe6",
+"flavor_cas_por.1.desc": "f2aaedacf0",
+"flavor_cas_por.1.desc_common": "dc4ea03d04",
+"flavor_cas_por.1.entry": "9ceaf35148",
+"flavor_cas_por.1.title": "13496828d5",
+"flavor_cas_por.2.a": "c5f6fce132",
+"flavor_cas_por.2.b": "fd43532d83",
+"flavor_cas_por.2.desc": "1d6c4d3b25",
+"flavor_cas_por.2.entry": "c50c8b0cd3",
+"flavor_cas_por.2.title": "9ceaf35148"
+},
 "events/DHE/flavor_dah_l_english.yml": {
 "flavor_dah.1.a": "5e6881101d",
 "flavor_dah.1.a.entry": "3874ad6e03",
@@ -6182,6 +6195,17 @@
 "flavor_grm.1.historical_info": "e91a663b46",
 "flavor_grm.1.title": "0a6eb12719"
 },
+"events/DHE/flavor_jap_kor_l_english.yml": {
+"flavor_jap_kor.1.a": "849a11c934",
+"flavor_jap_kor.1.b": "5577093485",
+"flavor_jap_kor.1.c": "8b9c8e6559",
+"flavor_jap_kor.1.desc": "c85c4f82b2",
+"flavor_jap_kor.1.entry": "e2c3d0a8c5",
+"flavor_jap_kor.1.title": "7f62f9197c",
+"flavor_jap_kor.2.a": "fa61e401a0",
+"flavor_jap_kor.2.desc": "a2aaccf61c",
+"flavor_jap_kor.2.title": "6daff2d2d2"
+},
 "events/DHE/flavor_jol_l_english.yml": {
 "flavor_jol.1.a": "e36d45e3e2",
 "flavor_jol.1.a.entry": "8ff2ab16ef",
@@ -6200,6 +6224,18 @@
 "flavor_kol.1.title": "c187125a8c",
 "kol_bavarian_archbishop": "1cbeba7fdd",
 "kol_bavarian_archbishop_replaced": "30fa326f76"
+},
+"events/DHE/flavor_loi_l_english.yml": {
+"flavor_loi.10.a": "8a136bf050",
+"flavor_loi.10.b": "454480b47e",
+"flavor_loi.10.desc": "ad67d6c711",
+"flavor_loi.10.title": "e5a312a2e8",
+"flavor_loi.20.a": "240ea61246",
+"flavor_loi.20.b": "4c1e1b5a71",
+"flavor_loi.20.c": "af5db056ee",
+"flavor_loi.20.desc": "6d1c305b48",
+"flavor_loi.20.title": "f26701f3fd",
+"opinion_loi_10_adopted_our_culture": "935e8ab1cd"
 },
 "events/DHE/flavor_mai_l_english.yml": {
 "flavor_mai.1.a": "de511727d4",
@@ -6258,6 +6294,25 @@
 "flavor_sca.1.entry": "1a718eef38",
 "flavor_sca.1.historical_info": "1de7754ac8",
 "flavor_sca.1.title": "cf851c2ce7"
+},
+"events/DHE/flavor_swe_dan_l_english.yml": {
+"flavor_swe_dan.1.a": "959c3439e5",
+"flavor_swe_dan.1.b": "7b8cc692ba",
+"flavor_swe_dan.1.desc": "b2072722be",
+"flavor_swe_dan.1.entry": "0c0f7f707d",
+"flavor_swe_dan.1.historical_info": "80e09ea055",
+"flavor_swe_dan.1.title": "6a8ffd7d66",
+"flavor_swe_dan.2.a": "7a73e93e7d",
+"flavor_swe_dan.2.b": "e3d1b7135b",
+"flavor_swe_dan.2.desc": "77f763e9c8",
+"flavor_swe_dan.2.title": "0c0f7f707d",
+"flavor_swe_dan.3.a": "a193affe38",
+"flavor_swe_dan.3.desc": "4406b026b0",
+"flavor_swe_dan.3.title": "56d8ab44b7",
+"flavor_swe_dan.4.a": "156d800c02",
+"flavor_swe_dan.4.desc": "2e99bb7ed7",
+"flavor_swe_dan.4.title": "69be8837bb",
+"flavor_swe_dan_offer": "8e05cba5b1"
 },
 "events/DHE/flavor_tri_l_english.yml": {
 "flavor_tri.1.a": "165d1f2872",
@@ -7691,6 +7746,20 @@
 "rebel.1.desc": "9ef6fc1ef4",
 "rebel.1.title": "9062f00e4c"
 },
+"events/religion/ibadi_events_l_english.yml": {
+"has_penalty_for_weak_imam": "e071542232",
+"ibadi_events.1.a": "ee3bf6c387",
+"ibadi_events.1.b": "069dc84f3b",
+"ibadi_events.1.desc": "f0800c64b5",
+"ibadi_events.1.title": "2704ee4d73",
+"ibadi_events.2.a": "c87446cb03",
+"ibadi_events.2.desc": "a5fe75416b",
+"ibadi_events.2.title": "acc2fc70fd",
+"ibadi_weak_imam_penalty_tt": "6d4e20a2bd",
+"may_adopt_a_different_color": "b15e75ba4f",
+"rustamids_adopt_different_color": "c6d1a0c606",
+"shurat": "e506eb863b"
+},
 "events/religion/mayan_events_l_english.yml": {
 "mayan_events.1.a": "a5ed47e52b",
 "mayan_events.1.b": "566c4e0aba",
@@ -7698,6 +7767,38 @@
 "mayan_events.1.d": "cc1f3c8025",
 "mayan_events.1.desc": "e7d532d865",
 "mayan_events.1.title": "6cf11817ae"
+},
+"events/religion/pilgrimage_events_l_english.yml": {
+"pilgrimage_events.1.a": "8c9d0404c2",
+"pilgrimage_events.1.b": "71d7c0d943",
+"pilgrimage_events.1.c": "f8f3bea7b7",
+"pilgrimage_events.1.d": "d3c7adec5a",
+"pilgrimage_events.1.d.tt": "217065e8ea",
+"pilgrimage_events.1.desc": "ed3509bf35",
+"pilgrimage_events.1.title": "a93d9711d7",
+"pilgrimage_events.2.a": "defb51fb9f",
+"pilgrimage_events.2.b": "8249d49a05",
+"pilgrimage_events.2.desc": "1679f4c8c9",
+"pilgrimage_events.2.title": "8ddb4e9dbd",
+"pilgrimage_events.3.a": "6e65e84ef8",
+"pilgrimage_events.3.b": "497c1a846b",
+"pilgrimage_events.3.c": "52cef8f2c7",
+"pilgrimage_events.3.d": "ed7785db21",
+"pilgrimage_events.3.desc": "e71b13d8e4",
+"pilgrimage_events.3.title": "fd985a865f",
+"pilgrimage_events.4.a": "0053535b21",
+"pilgrimage_events.4.b": "4e640c3fb6",
+"pilgrimage_events.4.b.tt": "d249401576",
+"pilgrimage_events.4.c": "763a7f5b90",
+"pilgrimage_events.4.c.tt": "7cfa8bdb90",
+"pilgrimage_events.4.desc": "01094a278b",
+"pilgrimage_events.4.title": "afb87917ca",
+"pilgrimage_events.5.a": "1f136fe1de",
+"pilgrimage_events.5.a.tt": "abf1b1ca9e",
+"pilgrimage_events.5.b": "78b5412cf5",
+"pilgrimage_events.5.b.tt": "7e1a9a98ad",
+"pilgrimage_events.5.desc": "9551550f4e",
+"pilgrimage_events.5.title": "f107618dd8"
 },
 "events/russian_principality_events_l_english.yml": {
 "STATIC_MODIFIER_NAME_russian_famine": "36b875edce",

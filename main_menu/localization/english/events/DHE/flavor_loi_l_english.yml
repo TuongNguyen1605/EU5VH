@@ -1,0 +1,12 @@
+﻿l_english:
+ flavor_loi.10.title: "Quần đảo Bắc Âu"
+ flavor_loi.10.desc: "Từ lâu, cư dân [ROOT.GetCountry.GetLongName] vẫn sống dưới bóng di sản [ROOT.GetCountry.GetCulture.GetName] của tổ tiên. Nay, trước những biến chuyển của thời cuộc, chúng ta cân nhắc khơi dậy cội nguồn Bắc Âu một lần nữa. Khi ngày càng gắn bó mật thiết với các vương quốc cổ xưa của [scandinavia.GetName], việc tìm về di sản lâu đời này và thiết lập những liên minh mới hứa hẹn đem lại nhiều lợi ích.\n\nNếu lựa chọn con đường ấy, chúng ta phải sẵn lòng từ bỏ một phần phong tục và tập quán Gaelic. Song thành quả của hành trình này có thể vô cùng to lớn. Bằng cách đón nhận cội nguồn Bắc Âu, chúng ta có thể kiến lập một bản sắc [nordic_culture.GetName] mới mẻ và đầy uy lực cho cư dân quần đảo, đồng thời giành lấy vị thế giữa những Sư tử phương Bắc.\n\nChúng ta có dấn bước trên hành trình tìm lại cội nguồn này chăng?"
+ flavor_loi.10.a: "Khơi dậy cội nguồn Bắc Âu."
+ flavor_loi.10.b: "Khước từ tiếng gọi phương Bắc."
+ opinion_loi_10_adopted_our_culture: "Đã tiếp nhận văn hóa Bắc Âu"
+
+ flavor_loi.20.title: "Cuộc tranh tài đóng tàu"
+ flavor_loi.20.desc: "Gió thổi qua tỉnh [target_location.GetProvinceDefinition.GetName] mang theo âm thanh búa nện trên gỗ sồi và gỗ thông, khi những bậc thợ đóng tàu lành nghề từ khắp vùng [target_location.GetArea.GetName] tề tựu tại [target_location.GetName] để tranh tài trong Đại hội Đóng tàu [ROOT.GetCountry.GetAdjective].\n\nNghề đóng tàu truyền thống giữ vai trò thiết yếu trong đời sống của chúng ta và cần được khuyến khích. Với tư cách là đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], chúng ta có bổn phận giám sát cuộc tranh tài này."
+ flavor_loi.20.a: "Đặt đóng một chiếc thuyền galley để tự mình dự thi."
+ flavor_loi.20.b: "Tài trợ cho một thí sinh được ưu ái."
+ flavor_loi.20.c: "Không màng đến cuộc tranh tài."

@@ -1,0 +1,22 @@
+﻿l_english:
+ flavor_swe_dan.1.title: "Số phận miền Nam Halland"
+ flavor_swe_dan.1.entry: "$flavor_swe_dan.1.title$"
+ flavor_swe_dan.1.desc: "[GetCountry('DAN').GetLongName] vẫn đang mắc nợ, còn chúng ta có dư tiền. Ta có thể đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')] từ họ, nhằm thống nhất lãnh thổ của mình tại Scania."
+ flavor_swe_dan.1.historical_info: "Năm 1341, Quốc vương Magnus IV Eriksson của Thụy Điển đã mua miền Nam Halland từ người Đan Mạch đang túng quẫn. Cuộc mua bán này là một thắng lợi ngoại giao và chiến lược, giúp Thụy Điển củng cố sự hiện diện tại bờ biển phía tây và tiếp cận gần hơn với những tuyến thương mại trọng yếu. Dù Halland về sau trở thành chiến trường giữa Đan Mạch và Thụy Điển, việc sáp nhập vùng đất này đã đánh dấu bước khẳng định ảnh hưởng ban đầu của Thụy Điển trong khu vực."
+ flavor_swe_dan.1.a: "Hãy đưa ra lời đề nghị!"
+ flavor_swe_dan.1.b: "Chúng ta có thể dùng số tiền ấy vào việc khác hữu ích hơn."
+ 
+ flavor_swe_dan_offer: "Nếu họ chấp thuận, chúng ta sẽ trả #Y 250#!@gold!"
+ 
+ flavor_swe_dan.2.title: "$flavor_swe_dan.1.title$"
+ flavor_swe_dan.2.desc: "Chúng ta vẫn đang mắc nợ, và giờ đây [GetCountry('SWE').GetLongName] đã đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')]. Chúng ta nên quyết định thế nào?"
+ flavor_swe_dan.2.a: "Chúng ta cần số tiền đó!"
+ flavor_swe_dan.2.b: "Đây là lãnh thổ của chúng ta!"
+
+ flavor_swe_dan.3.title: "Người Đan Mạch Chấp thuận"
+ flavor_swe_dan.3.desc: "[GetCountry('DAN').GetLongName] đã chấp thuận lời đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')] của chúng ta. Giờ đây, các vùng đất của chúng ta tại Scania đã được thống nhất."
+ flavor_swe_dan.3.a: "Từ nay chúng sẽ mãi thuộc về chúng ta..."
+
+ flavor_swe_dan.4.title: "Người Đan Mạch Khước từ"
+ flavor_swe_dan.4.desc: "[GetCountry('DAN').GetLongName] đã từ chối đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')] của chúng ta. Chuyện này đáng phải đáp trả bằng quân sự!"
+ flavor_swe_dan.4.a: "Thế thì chiến tranh!"
