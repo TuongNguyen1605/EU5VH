@@ -1,0 +1,77 @@
+﻿l_english:
+
+  crisis_of_faith.1.title: "Ly giáo bùng phát"
+  crisis_of_faith.1.desc: "Lòng sùng tín đối với giáo hội quốc gia đã suy tàn, và các tín hữu không còn tuân theo giáo huấn của giáo hội. Những nhà thuyết giáo ly giáo quy tụ tín đồ, trong khi hàng giáo sĩ chia rẽ thành phe cải cách và phe bảo thủ cứng rắn. Chúng ta phải chọn con đường: dung nạp những người cải cách và tìm kiếm thỏa hiệp, hay dùng lửa và thép để trấn áp cuộc ly giáo."
+  crisis_of_faith.1.a: "Dung nạp những người cải cách."
+  crisis_of_faith.1.b: "Trấn áp bọn ly giáo!"
+  crisis_of_faith.1.tt: "Những tỉnh bất ổn nhất sẽ nổi dậy ủng hộ phe [ShowDisasterName('crisis_of_faith')]"
+  crisis_of_faith.1.a.tt: "Hàng giáo sĩ tại một số tỉnh bất ổn nhất vẫn sẽ gia nhập phe [ShowDisasterName('crisis_of_faith')]"
+
+  crisis_of_faith.2.title: "Tà giáo lan rộng"
+  crisis_of_faith.2.desc: "Tin tức truyền đến rằng toàn bộ giáo đoàn đang ngả theo giáo lý ly giáo. Chúng ta có thể phái các giáo sĩ trung thành đi truy quét dị giáo trước khi mầm họa lan xa hơn, hoặc để sự việc tự diễn biến và hy vọng ngọn lửa cuồng tín sẽ tự lụi tàn."
+  crisis_of_faith.2.a: "Diệt trừ bọn dị giáo."
+  crisis_of_faith.2.b: "Cứ để mặc chúng hoành hành."
+
+  crisis_of_faith.3.title: "Tín hữu tụ hội"
+  crisis_of_faith.3.desc: "Để phản đối cuộc ly giáo, những đám đông mộ đạo tụ họp nhằm tái khẳng định đức tin chính thống. Lòng nhiệt thành của họ có thể khơi dậy sự sùng tín khắp vương quốc, song nếu không được kiềm chế, những cảm xúc ấy rất dễ biến thành bất ổn."
+  crisis_of_faith.3.a: "Đón nhận lòng nhiệt thành ấy."
+  crisis_of_faith.3.b: "Duy trì trật tự."
+
+  crisis_of_faith.4.title: "Hàng giáo sĩ đòi cải cách giáo lý"
+  crisis_of_faith.4.desc: "Một phái đoàn giáo sĩ ôn hòa đệ trình thỉnh nguyện, yêu cầu chúng ta sửa đổi giáo lý và hàn gắn rạn nứt trước khi nó trở nên sâu sắc hơn. Chấp thuận cải cách sẽ xoa dịu hàng giáo sĩ và làm chậm đà lan rộng của cuộc ly giáo, nhưng uốn sửa giáo lý thiêng liêng chẳng phải chuyện nhỏ. Khước từ sẽ giữ vững lập trường, đổi lại là thiện cảm của giới giáo sĩ."
+  crisis_of_faith.4.a: "Chấp thuận những cải cách của họ."
+  crisis_of_faith.4.b: "Không nhượng bộ về giáo lý."
+
+  crisis_of_faith.5.title: "Cơ hội mở Tòa án Dị giáo"
+  crisis_of_faith.5.desc: "Những giáo sĩ cuồng tín nhất khẩn cầu được mở một cuộc điều tra dị giáo nhằm vào phe ly giáo. Một cuộc thanh trừng sẽ khôi phục lòng sùng tín và khiến bọn dị giáo khiếp sợ, nhưng nỗi kinh hoàng kéo theo sẽ lan khắp vương quốc. Chúng ta cũng có thể chọn kiềm chế, tránh khiến dân chúng phải chịu thêm khổ đau."
+  crisis_of_faith.5.a: "Mở Tòa án Dị giáo."
+  crisis_of_faith.5.b: "Thể hiện sự khoan dung."
+
+  crisis_of_faith.12.title: "Kẻ bảo trợ cuộc ly giáo"
+  crisis_of_faith.12.desc: "Phe ly giáo đã tìm được nguồn tài trợ. [crisis_of_faith_heresiarch_scope.GetName] được tiếp đón tại đại sảnh của một dinh thự trong vương quốc, và vị quý tộc rộng cửa đón tiếp người này nay còn chi tiền sao chép những bài giảng mà chúng ta đã cấm đoán. Chúng ta có thể âm thầm đưa ra một đề nghị để giành lại lòng trung thành ấy, hoặc chấp nhận rằng không thể kiểm soát mọi dinh thất trong đất nước."
+  crisis_of_faith.12.a: "Mua lại lòng trung thành ấy."
+  crisis_of_faith.12.b: "Không thể kiểm soát mọi dinh thất."
+
+  crisis_of_faith.13.title: "Công khai thuyết giảng"
+  crisis_of_faith.13.desc: "[crisis_of_faith_heresiarch_scope.GetName] không còn phải thuyết giảng trong hầm kín. Một đám đông đã tụ tập tại quảng trường chợ để nghe giáo lý ly giáo được công khai rao giảng, mà chẳng ai đứng ra ngăn cản. Dập tắt buổi thuyết giảng sẽ chứng tỏ giáo hội vẫn nắm quyền uy, song lôi một nhà truyền giáo khỏi bục giảng trước mắt đám đông cũng sẽ gây nên tai tiếng chẳng kém."
+  crisis_of_faith.13.a: "Dập tắt buổi thuyết giảng."
+  crisis_of_faith.13.b: "Hãy để các tín hữu tự phán xét."
+
+  crisis_of_faith.100.title: "Tà giáo bị dẹp tan"
+  crisis_of_faith.100.desc: "Cuộc ly giáo đã được hàn gắn. Các nhà thuyết giáo ly giáo tan tác, tín đồ của họ trở về với giáo hội, và hàng giáo sĩ đoàn tụ dưới một giáo lý duy nhất. Giáo hội của chúng ta đã được phục hưng, quyền uy cùng lòng sùng tín đều được khôi phục."
+  crisis_of_faith.100.a: "Đức tin trường tồn."
+
+  crisis_of_faith.101.title: "Giáo lý ly giáo bén rễ"
+  crisis_of_faith.101.desc: "Phe ly giáo đã giành phần thắng. Giáo lý cải cách bén rễ trong các giáo đường và triều đình của chúng ta, còn giáo lý cũ bị gạt bỏ. Trong suốt một thế hệ, vương quốc sẽ phải sống chung với đức tin chia rẽ và hàng giáo sĩ không còn hoàn toàn quy phục ngai vàng."
+  crisis_of_faith.101.desc.heresiarch: "Phe ly giáo đã thắng thế, và nay đã có một gương mặt đại diện. [crisis_of_faith_heresiarch_scope.GetName] đã rao giảng giáo lý cải cách cho đến khi không ai còn có thể bịt miệng người này, dù chính hàng giáo sĩ nổi loạn mới là lực lượng đánh đổ quyền uy của chúng ta trên chiến địa. Giờ đây, hàng giáo sĩ chiến thắng tuyên bố tôn người này lên địa vị tối cao, và chẳng còn ai trong giáo hội dám khước từ họ. Điều chúng ta từng bảo vệ như thiêng liêng nay lặng lẽ bị gạt bỏ."
+  crisis_of_faith.101.a: "Phe ly giáo đã thắng."
+  crisis_of_faith.101.b: "Hãy để thủ lĩnh dị giáo lên ngôi."
+
+  crisis_of_faith.102.title: "Đức tin bị từ bỏ"
+  crisis_of_faith.102.desc: "Chúng ta không còn cai trị với tư cách một giáo hội. Dù phe ly giáo từng rao giảng điều gì, hàng giáo sĩ của chúng ta cũng sẽ không đáp lại, bởi họ không còn đại diện cho quốc gia. Giáo lý mà chúng ta đã từ bỏ việc bảo vệ vẫn còn trên môi các tín hữu, và những người đã gìn giữ đức chính thống xưa cho chúng ta sẽ nhớ rõ ai là kẻ bỏ mặc họ."
+  crisis_of_faith.102.a: "Giáo hội không còn nằm dưới quyền cai quản của chúng ta."
+
+  crisis_of_faith.10.title: "Rao giảng sự phục hưng"
+  crisis_of_faith.10.desc: "Chúng ta phái những giáo sĩ tận tụy nhất đến giữa dân chúng, rao giảng sự phục hưng và kêu gọi các tín hữu trở về với giáo hội. Những bài giảng của họ khơi dậy lòng sùng tín khắp vương quốc và làm suy giảm số người theo phe ly giáo, song biến động do một cuộc phục hưng đức tin rộng lớn gây ra cũng làm xáo trộn trật tự."
+  crisis_of_faith.10.a: "Phái các nhà truyền giáo đi khắp nơi."
+  crisis_of_faith.10.a.tt: "Mọi dân cư hiện đang ủng hộ phe [ShowDisasterName('crisis_of_faith')] sẽ được tăng đôi chút mức hài lòng"
+
+  crisis_of_faith.11.title: "Triệu tập Thượng hội đồng"
+  crisis_of_faith.11.desc: "Chúng ta triệu tập hàng giáo sĩ đến một đại hội đồng để giải quyết dứt điểm những tranh chấp về giáo lý. Các giáo phẩm tề tựu cùng đoàn kết quanh giáo huấn chính thống, cô lập phe ly giáo và khôi phục phần nào sự thống nhất của giáo hội."
+  crisis_of_faith.11.a: "Triệu tập hội đồng."
+  crisis_of_faith.11.a.tt: "Mọi dân cư hiện đang ủng hộ phe [ShowDisasterName('crisis_of_faith')] sẽ được tăng đôi chút mức hài lòng"
+
+  crisis_of_faith.6.title: "Kẻ đứng sau cuộc ly giáo"
+  crisis_of_faith.6.desc: "Mật thám của chúng ta đã lần theo những bài giảng bị cấm, từ những người sao chép cho đến các sứ giả chuyển phát chúng, và mọi manh mối đều dẫn đến cùng một cánh cửa. [crisis_of_faith_heresiarch_scope.GetName] chính là tác giả của giáo lý ly giáo, và cho đến nay [crisis_of_faith_heresiarch_scope.GetSheHe] vẫn truyền bá giáo lý ấy ngay trong giáo hội của chúng ta."
+  crisis_of_faith.6.a: "Công khai danh tính thủ lĩnh dị giáo."
+  crisis_of_faith.6.a.tt: "Thủ lĩnh dị giáo đã bị nhận diện, mở khóa hành động Tố cáo Thủ lĩnh Dị giáo"
+
+  crisis_of_faith.7.title: "Tố cáo Thủ lĩnh Dị giáo"
+  crisis_of_faith.7.desc.ready: "Vương quyền một lần nữa cất tiếng đầy uy quyền, và thời khắc sử dụng quyền lực ấy đã đến. Chúng ta sẽ nêu đích danh [crisis_of_faith_heresiarch_scope.GetName] trước toàn thể tín hữu, phơi bày mọi sai lầm của [crisis_of_faith_heresiarch_scope.GetHerHis], rồi tước bỏ địa vị đã khiến cuộc ly giáo có thể nảy sinh. Không còn tác giả, giáo lý cải cách cũng chỉ là lời đồn."
+  crisis_of_faith.7.desc.not_ready: "Chúng ta muốn nêu đích danh [crisis_of_faith_heresiarch_scope.GetName] trước toàn thể tín hữu và chấm dứt cuộc ly giáo, nhưng vương quyền chưa đủ sức chi phối hội chúng. Hàng giáo sĩ che chở [crisis_of_faith_heresiarch_scope.GetHerHim] còn mạnh hơn ngai vàng muốn kết tội [crisis_of_faith_heresiarch_scope.GetHerHim], và một lời tố cáo thất bại sẽ bị ghi nhớ như một lời tố cáo đã bị khước từ."
+  crisis_of_faith.7.a: "Kết tội thủ lĩnh dị giáo trước toàn thể tín hữu."
+  crisis_of_faith.7.a.fail_tt: "Vương quyền không đủ uy thế để hành động chống lại thủ lĩnh dị giáo"
+
+  crisis_of_faith.8.title: "Nhượng bộ phe ly giáo"
+  crisis_of_faith.8.desc: "Không thể dập tắt cuộc ly giáo, vậy chỉ còn cách mua chuộc phe này. Chúng ta sẽ ban cho những người cải cách giáo lý mà họ đòi hỏi cùng địa vị tương ứng trong giáo hội. Phe phái sẽ giải tán, các nhà thuyết giáo trở về với những giáo đoàn nay thuộc về họ theo lẽ phải. Lòng sùng tín của chúng ta sẽ không thể phục hồi sau việc này, và sự nhượng bộ ấy không thể rút lại."
+  crisis_of_faith.8.a: "Cứ để họ giữ giáo lý của mình."
