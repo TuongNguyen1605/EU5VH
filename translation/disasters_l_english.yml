@@ -1,1 +1,219 @@
-SEE_FILE
+﻿l_english:
+#Common Loc
+ DISASTER_BREAKDOWN: "Phân tích Thảm họa"
+ no_event_occurs_tt: "Không có [event|e] nào xảy ra"
+ an_event_occurs_tt: "Một [event|e] liên quan đến [disaster|e] này có thể xảy ra"
+#Oligarchic Capture
+ #Disaster
+ oligarchic_capture: "Thâu tóm của đầu sỏ"
+ oligarchic_capture_desc: "Vương quyền đối với nền cộng hòa của chúng ta đã lung lay, và một phe phái hùng mạnh đang tìm cách chiếm lấy các đòn bẩy quyền lực nhà nước. Luật cải cách đình trệ, tiếng nói đối lập bị bịt miệng, và nếu chúng ta không hành động, bọn đầu sỏ sẽ củng cố vị thế trên ý chí của nhân dân..."
+ oligarchic_faction_name: "Phe Đầu sỏ"
+ oligarchic_capture_faction_won_civil_war_tt: "Phe #Y Đầu sỏ#! đã thắng nội chiến và chiếm quyền kiểm soát nhà nước"
+ oligarchic_faction_not_active_tt: "Không có [rebels|e] #Y Phe Đầu sỏ#! nào đang hoạt động"
+#Crisis of Faith
+ #Disaster
+ crisis_of_faith: "Khủng hoảng đức tin"
+ crisis_of_faith_desc: "Lòng sùng kính đối với giáo hội nhà nước đã sụp đổ, và các nhà thuyết giáo đối địch lấp đầy khoảng trống bằng ly giáo và cải cách. Tăng lữ phân hóa giữa những người muốn thanh trừng dị giáo và những người muốn thương lượng với họ. Địa vị của chúng ta như một vương quốc được thần thánh hóa đang lung lay..."
+ schismatic_clergy_name: "Tăng lữ Ly giáo"
+ crisis_of_faith_schismatic_clergy_won_civil_war_tt: "Phe #Y Tăng lữ Ly giáo#! đã thắng nội chiến"
+ schismatic_clergy_not_active_tt: "Không có [rebels|e] #Y Tăng lữ Ly giáo#! nào đang hoạt động"
+#Succession Crisis
+ #Disaster
+ succession_crisis: "Khủng hoảng kế vị"
+ succession_crisis_desc: "Vương quốc chúng ta đang hỗn loạn! Một người đòi ngôi hùng mạnh đã khẳng định quyền thừa kế ngai vàng bất chấp ý nguyện của dân chúng. Đất đai của chúng ta giờ đây đứng trước mối nguy vong từ cả kẻ thù trong lẫn ngoài..."
+ pretender_enforced_claim_tt: "Người đòi ngôi đã được trao ngai vàng qua kế vị"
+ no_heir_or_regent_or_bad_heir_tt: "Do có [regent|e], [heir|e] yếu, hoặc hoàn toàn không có [heir|e], [disaster|e] này giờ có điều kiện dễ dàng hơn"
+ pretender_is_cold_tt: "Người đòi ngôi đã chết hoặc rời khỏi triều đình của chúng ta"
+ succession_crisis_pretender: "Người đòi ngôi Vương quyền"
+ succession_crisis_crown_supporters: "Người ủng hộ Vương quyền"
+ succession_crisis_pretender_supporters: "Người ủng hộ Đòi ngôi"
+ no_pretender_rebel_active_tt: "Không có [rebels|e] đang hoạt động nào là người đòi ngôi"
+ succession_crisis_price: "Giá Hành động $succession_crisis$"
+ sc_seek_foreign_aid: "Tìm viện trợ ngoại quốc"
+ sc_seek_foreign_aid_desc: "Các mối đe dọa từ những người đòi ngôi đối địch với [actor.GetFlavorRank] của chúng ta đang leo thang, và tình hình ngày càng nguy cấp. Những kẻ đòi ngôi này sẽ không ngừng nỗ lực soán đoạt quyền tối cao của chúng ta cho đến khi bị diệt trừ hoàn toàn. Chúng ta phải tìm kiếm viện trợ và đồng minh ở nước ngoài nếu muốn bảo toàn toàn vẹn lãnh thổ và giữ vững quyền cai trị."
+ sc_commission_dynastic_history: "Ủy thác Biên niên sử Vương triều"
+ sc_commission_dynastic_history_desc: "Tổ tiên chúng ta, và cha ông của họ trước đó, đã chiếm lấy và định cư những vùng đất rộng lớn tạo nên [actor.GetFlavorRank] ngày nay. Bằng cách ghi chép lịch sử của những bậc tiền nhân huy hoàng, chúng ta sẽ nâng cao uy vọng của vương triều và củng cố tính chính danh trước mọi kẻ đòi ngôi."
+ sc_ask_help_from_the_nobility: "Xin trợ giúp từ Quý tộc"
+ sc_ask_help_from_the_nobility_desc: "Nhiều thành viên của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')] trong [actor.GetFlavorRank] của chúng ta nắm giữ ảnh hưởng đáng kể. Nếu được lòng họ, chúng ta chắc chắn sẽ đánh bại mọi kẻ đòi ngôi muốn phế truất chúng ta."
+ sc_ask_help_from_the_clergy: "Xin trợ giúp từ Tăng lữ"
+ sc_ask_help_from_the_clergy_desc: "Nhờ đức tin sùng kính, truyền thống [actor.GetReligion.GetGroup.GetAdjective] vững chắc của chúng ta sẽ đứng vững khi chúng ta tìm kiếm sự ưu ái và hỗ trợ của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('clergy_estate')] trong cuộc khủng hoảng đang diễn ra."
+ sc_ask_help_from_the_burghers: "Xin trợ giúp từ Thị dân"
+ sc_ask_help_from_the_burghers_desc: "Những bậc thầy tiền bạc nắm giữ ảnh hưởng to lớn phải được kêu gọi hỗ trợ nỗ lực quân sự, nếu bọn đòi ngôi mưu mô đẩy [actor.GetFlavorRank] của chúng ta vào nội chiến. Những túi tiền đầy ắp của họ sẽ là sự bổ sung tuyệt vời cho kho bạc của chúng ta..."
+ choose_writer: "Chọn một [ShowArtistTypeNameWithNoTooltip('writer')]"
+ selected_writer_will_compile_and_grant_legitimacy_based_on_woa_quality_tt: "[ShowArtistTypeName('writer')] được chọn sẽ biên soạn một [ShowWorkOfArtTypeName('chronicle')] cho [dynasty|e] [actor.GetGovernment.GetRulerOrRegent.GetDynasty.GetName]. Chúng ta sẽ nhận [legitimacy|e] tùy thuộc rất lớn vào chất lượng của [work_of_art|e]"
+ target_character_will_compile_a_history_of_our_dynasty_tt: "[target_character.GetName] sẽ được chọn để biên soạn một [ShowWorkOfArtTypeName('chronicle')] cho [dynasty|e] [actor.GetGovernment.GetRulerOrRegent.GetDynasty.GetName]"
+ DISASTERS_MODIFIERS_TT: "Điều chỉnh Thảm họa"
+
+#Ambrosian Republic
+ #Disaster
+ ambrosian_republic_disaster: "Cộng hòa Ambrosia Hoàng kim"
+ ambrosian_republic_disaster_desc: "Một cuộc khủng hoảng kế vị đã bắt đầu, và là một cuộc khá bất thường: Trong thiếu vắng người đòi ngôi vững chắc, các học giả lý tưởng đang thiết lập một nền cộng hòa non trẻ tại [ShowLocationName('milano')]. Những học giả nổi loạn này đã giành được sự ủng hộ quần chúng đáng kể, và đe dọa làm bất ổn thêm toàn bộ vương quốc."
+ has_chosen_ally_union_variable_tt: "Đã gia nhập [union|e] với một [ally|e] trong sự kiện #Y Cộng hòa Ambrosia#!"
+
+#Religious Turmoil
+ #Disaster
+ religious_turmoil: "Loạn lạc tôn giáo"
+ religious_turmoil_desc: "Những khác biệt giữa các nhóm tôn giáo trong vương quốc đã trở nên không thể hòa giải, dẫn đến sự gia tăng của sự không khoan dung và hẹp hòi. Chúng ta phải đảm bảo nhân dân đi trên con đường đúng đắn, và dẫn dắt những kẻ lầm đường quay về ánh sáng."
+ rt_push_for_spiritualist: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('spiritualist')]"
+ rt_push_for_spiritualist_desc: "Quần chúng phải được dẫn dắt hướng tới sự cứu rỗi và tránh khỏi sự kiêu ngạo cùng dị giáo. Chỉ bằng cách nắm lấy hướng đi [ShowSocietyDirectionName('spiritualist')], chúng ta mới chế ngự được những kẻ muốn phá hủy nền tảng bản sắc tôn giáo này."
+ rt_push_for_humanist: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('humanist')]"
+ rt_push_for_humanist_desc: "Sự xuất hiện của các nhánh mới của [ShowReligionGroupName('christian')] đã mở ra một kỷ nguyên mới tập trung vào việc thấu hiểu khác biệt tôn giáo và cùng nhau hướng tới một xã hội thống nhất đa dạng. Trước mặc khải này, chúng ta không thể đứng yên trong thời kỳ hỗn loạn, mà phải chính nghĩa thúc đẩy những chân lý mới được tìm thấy."
+ rt_support_conversion_efforts: "Hỗ trợ nỗ lực cải đạo"
+ rt_support_conversion_efforts_desc: "Chúng ta phải cố gắng đưa những kẻ đã lầm đường quay về ánh sáng. Bằng cách tăng cường nỗ lực cải đạo, chúng ta sẽ đẩy nhanh quá trình chữa lành nhân dân, và cuối cùng để lại sau lưng thời kỳ hỗn loạn tối tăm này."
+
+#War of the Roses
+ #Disaster
+ war_of_the_roses: "Chiến tranh Hoa hồng"
+ war_of_the_roses_desc: "[GetCountry('ENG').GetName] đang bị xé nát bởi xung đột ác liệt giữa các nhánh phụ của vương triều trị vì, 'hoa hồng trắng' [ShowDynastyName('york_dynasty')] và 'hoa hồng đỏ' [ShowDynastyName('lancaster_dynasty')], về việc ai có quyền thừa kế cai trị vững chắc hơn. Nội chiến này có thể kéo dài hàng thập kỷ và ảnh hưởng đến toàn bộ [GetCountry('ENG').GetGovernment.GetEstateName('nobles_estate')], hoàn toàn phá hủy sự ổn định của [GetCountry('ENG').GetFlavorRank]!"
+
+ #Actions
+ wotr_bribe_garrison: "Mua chuộc một đồn binh"
+ wotr_bribe_garrison_desc: "Lòng trung thành bị thử thách nghiêm ngặt trong nội chiến, và bất ổn lan tràn khắp [actor.GetFlavorRank]. Chúng ta nên tận dụng hỗn loạn này bằng cách đưa tiền và bảo đảm cho các pháo đài địch, thuyết phục chỉ huy của họ đầu hàng hòa bình thay vì sụp đổ dưới vòng vây của chúng ta."
+ select_ongoing_siege_to_bribe: "Chọn một [siege|e] đang diễn ra để mua chuộc"
+ no_ongoing_siege_to_bribe: "@trigger_no! Không có [siege|e] đang diễn ra để mua chuộc"
+ chosen_siege_tt: "Đồn binh tại [target_siege.GetName] sẽ đầu hàng"
+ no_chosen_siege_tt: "Đồn binh tại [location|e] được chọn sẽ đầu hàng"
+
+#War of the Aragonese Union
+ #Disaster
+ war_of_the_aragonese_union_disaster: "Chiến tranh Liên minh"
+ war_of_the_aragonese_union_disaster_desc: "Bực tức trước những đòi hỏi quá mức từ vương quyền [SCOPE.sCountry('CAS').GetGovernment.GetAdjective], hai nhóm phiến quân giàu có đã hình thành: Liên minh Aragón và Liên minh Valencia. Được tạo bởi các thành viên bất mãn của đẳng cấp [GetCountry('ARA').GetGovernment.GetEstateName('nobles_estate')] và [GetCountry('ARA').GetGovernment.GetEstateName('burghers_estate')], cả hai Liên minh đều đòi hỏi hạn chế quyền lực quân chủ, giảm thuế, và tôn trọng luật lệ, đặc quyền cùng truyền thống địa phương."
+
+#Savonarola
+ #Disaster
+ savonarola_disaster: "Sự trỗi dậy của Savonarola"
+ savonarola_disaster_desc: "Một nhà thuyết giáo mới nổi đã bắt đầu lan truyền thông điệp tận thế trong nhân dân. Những bài giảng lửa của ông lên án xã hội thối nát, suy đồi đạo đức của chúng ta, đặc biệt là những kẻ ở trên cao. Những lời rồ dại này đang gây xáo động lớn trong dân chúng — rõ ràng, kẻ điên này có sức ảnh hưởng rất lớn..."
+
+#Ciompi Revolt
+ #Disaster
+ ciompi_revolt: "Nổi loạn Ciompi"
+ ciompi_revolt_desc: "Florence đối mặt thời kỳ bất định khi Ciompi đe dọa nổi loạn công khai. Ciompi — gồm lao động, thợ thủ công và nghệ nhân không thuộc hội — chịu gánh nặng thuế khóa nặng nề, nhưng không có đại diện chính trị do thiếu tư cách hội viên. Sự bất ổn lan rộng như vậy có thể đẩy toàn bộ xã hội chúng ta vào hỗn loạn..."
+
+#Crisis of the Sayfawa Dynasty
+ #Disaster
+ crisis_of_the_sayfawa_dynasty: "Khủng hoảng Vương triều Sayfawa"
+ crisis_of_the_sayfawa_dynasty_desc: "Dù vương triều chúng ta có lịch sử lâu dài và thành công cai trị vùng này, nội loạn và chuỗi quân chủ bất hợp pháp đã dẫn đến một cuộc khủng hoảng lớn. Trong khi chúng ta bị phân tâm bởi nội bộ, kẻ thù xảo quyệt và láng giềng hùng mạnh sẽ nắm mọi cơ hội để chia cắt đất đai và xóa sổ dân tộc chúng ta. Chúng ta phải tìm cách khẳng định những gì vốn thuộc về chúng ta trước thế giới bên ngoài mà không bị tiêu diệt từ bên trong bởi sự mục nát trong hàng ngũ mình."
+
+#Muscovite Succession War
+ #Disaster
+ muscovite_succession_war: "Chiến tranh Kế vị Moskva"
+ muscovite_succession_war_desc: "[GetCountry('MOS').GetCapital.GetName] là trung tâm quyền lực tại [GetCountry('MOS').GetCapital.GetRegion.GetName]. Do khủng hoảng kế vị, nội chiến đã nổ ra giữa các thành viên gia tộc trị vì, mỗi người đều đòi quyền ngồi trên ngai vàng. Leo thang xung đột đó không chỉ đe dọa xé nát gia đình họ, mà còn có thể gây hậu quả thảm khốc cho tất cả chúng ta."
+
+#Peasants War
+ #Disaster
+ peasants_war: "Chiến tranh Nông dân"
+ peasants_war_desc: "Khi bất mãn sôi sục ở nông thôn, cảnh ngộ của dân thường ngày càng thảm hại. Thuế khóa bất công, quý tộc áp bức, và cảm giác tuyệt vọng đã đẩy nông dân đến bờ vực. Một làn sóng phẫn nộ dâng trào, dẫn đến cuộc biến động thảm khốc được biết đến với tên gọi Chiến tranh Nông dân."
+
+ pw_push_for_serfdom: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('serfdom')]"
+ pw_push_for_serfdom_desc: "Đám nông dân nổi dậy chống lại uy quyền của chúng ta phải bị nghiền nát bằng sự tàn bạo tối đa bởi chủ nhân địa phương của họ. Chúng ta không thể để quyền lực lung lay, kẻo rơi vào tay đám đông!"
+ pw_push_for_free_subjects: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('free_subjects')]"
+ pw_push_for_free_subjects_desc: "Quá lâu rồi dân chúng bị đè nặng dưới xiềng xích của lãnh chúa phong kiến, những kẻ áp đặt vị thế bất công bằng bạo lực. Đó là nghĩa vụ đạo đức của chúng ta phải nâng đỡ người dân thường và giành tự do cho [SCOPE.sCountry('actor').GetGovernment.GetEstateName('peasants_estate')]!"
+
+ pw_crush_rebellion: "Đàn áp nổi loạn"
+ pw_crush_rebellion_desc: "Dân chúng nổi dậy chống chúng ta, đòi hỏi quyền lợi và đặc quyền với cái giá của [actor.GetGovernment.GetRulerOrRegent.GetName] và trật tự xã hội đã thiết lập. Chúng ta không thể để điều này xảy ra! Mọi sự ủng hộ cho các phong trào như vậy phải bị nghiền nát ngay lập tức."
+ pw_crush_rebellion_tt: "Các [pops|e] ủng hộ [rebellion|e] được chọn sẽ mất [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+ pw_rebel_progress_reduction_tt: "[rebellion|e] được chọn sẽ giảm tiến độ #G -25%#!"
+
+#Struggle for Royal Power
+ #Disaster
+ struggle_for_royal_power: "Đấu tranh vì Vương quyền"
+ struggle_for_royal_power_desc: "Xung đột đang diễn ra về quyền lực quân chủ đối với quyền lực của Sejm, và dường như hệ thống cấp bậc thông lệ của chúng ta sắp bị thách thức. Chúng ta phải dứt khoát loại bỏ những mối đe dọa này nếu muốn duy trì hiện trạng. Đã đến lúc thoát khỏi sự giám sát của các Đẳng cấp và nắm lấy dây cương quyền lực!"
+
+#Dissolution of Delhi
+ #Disaster
+ dissolution_of_delhi: "Sự tan rã của Delhi"
+ dissolution_of_delhi_desc: "Dù đã cố gắng hết sức, chúng ta không thể khắc phục thiệt hại do đối thủ gây ra. Đế quốc từng vĩ đại của chúng ta đã rơi vào hỗn loạn khi kẻ thù bao vây từ mọi hướng. Đây thực sự là tình thế nguy cấp nhất mà chúng ta phải đối mặt trực diện, kẻo trở thành nạn nhân của những kẻ thèm khát đất đai của chúng ta..."
+
+#Hook and Cod Wars
+ #Disaster
+ hook_and_cod_wars: "Chiến tranh Móc và Cá tuyết"
+ hook_and_cod_wars_desc: "Dòng kế vị của chúng ta không rõ ràng, và do đó các lãnh đạo chính trị đã chia thành hai phe. Phe Móc nói chung bảo thủ hơn và ủng hộ các quân chủ đã thiết lập, trong khi phe Cá tuyết thường thiên về độc lập và ủng hộ những người có quyền đòi ngôi kém vững chắc. Sự phân hóa này có thể làm lung lay nghiêm trọng hiện trạng, và cần được xử lý cẩn trọng."
+ hook_and_cod_wars_hooks_have_won_tt: "Phe #Y Móc#! đã đạt #Y 10#! Điểm Ảnh hưởng (hiện tại: #Y [THIS.GetVariable('hacw_hook_faction_power').GetValue]#!)"
+ hook_and_cod_wars_cods_have_won_tt: "Phe #Y Cá tuyết#! đã đạt #Y 10#! Điểm Ảnh hưởng (hiện tại: #Y [THIS.GetVariable('hacw_cod_faction_power').GetValue]#!)"
+ HACW_HOOK_TOOLTIP: "Phe #Y Móc#! là đại diện của [DisasterView.GetDisaster.GetOwner.GetGovernment.GetEstateName('nobles_estate')] của [DisasterView.GetDisaster.GetOwner.GetName]. Họ ủng hộ [DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('hacw_hook_contender').GetCharacter.GetName] và tham vọng chiếm ngôi của [DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('hacw_hook_contender').GetCharacter.GetHerHis]"
+ HACW_COD_TOOLTIP: "Phe #Y Cá tuyết#! là đại diện của [DisasterView.GetDisaster.GetOwner.GetGovernment.GetEstateName('burghers_estate')] của [DisasterView.GetDisaster.GetOwner.GetName]. Họ ủng hộ [DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('hacw_cod_contender').GetCharacter.GetName] và tham vọng chiếm ngôi của [DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('hacw_cod_contender').GetCharacter.GetHerHis]"
+
+#Horde Civil War
+ #Disaster
+ horde_civil_war: "Nội chiến Hãn quốc"
+ horde_civil_war_desc: "Một lần nữa uy quyền của quân chủ chúng ta bị đặt dấu hỏi! Một lãnh chúa chiến tranh đối địch đe dọa Hãn quốc bằng nội chiến, thèm khát chiếm ngai vàng. Hãn quốc phải hành quân chống lại chính những chiến binh phản loạn của mình..."
+ horde_civil_war_end_trigger_no_rebels: "Không một [rebel|e] nào là [rebels|e] #Y Đòi ngôi#!"
+ horde_civil_war_capital_has_neighbor_province_tt: "Kinh đô có kết nối với một tỉnh láng giềng"
+ horde_civil_war_crown_supporters: "Trung thành Hãn quốc"
+ horde_civil_war_pretender_supporters: "Phản loạn Hãn quốc"
+ GUI_REBEL_OWNED_LOCATIONS: "[locations|e] do [rebels|e] kiểm soát: [DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('GUI_pretender_rebel_character').GetCharacter.GetCourtCountry.GetOwnedLocationCount]"
+ GUI_REBEL_MILITARY_STRENGTH_COMPARED_TO_US: "[military_strength|e] của [rebels|e] so với chúng ta."
+
+#Revolution
+ #Disaster
+ revolution_disaster: "Cách mạng!"
+ revolution_disaster_desc: "Hàng thập kỷ áp bức phong kiến, khó khăn kinh tế và không khoan dung tôn giáo đã bào mòn nền hòa bình quốc gia, và khát vọng tự do của dân chúng đặt ra mối đe dọa nghiêm trọng đối với triều đại chúng ta. Một cuộc nổi dậy quần chúng gần như không thể tránh khỏi..."
+ revolution_disaster_end_trigger_tt: "Phe #Y Phiến quân Cách mạng#! không đang lên kế hoạch [civil_war|e]"
+ revolution_disaster_tt: "Bất kỳ [country|e] nào tại [ROOT.GetCountry.GetCapital.GetSubContinent.GetName] đang [revolutionary|e]"
+ MONARCHIST_STR_DESC: "Quy mô [army|e] [DisasterView.GetDisaster.GetOwner.GetAdjectiveWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetArmySize]@army_strength!\nTiềm năng [levy|e] của [DisasterView.GetDisaster.GetOwner.GetNameWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetArmyLevyPotentialStrength]@levy\n[manpower|e] của [DisasterView.GetDisaster.GetOwner.GetNameWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetMaxManpowerValue|2]@manpower!"
+ REVOLUTIONARIES_POTENTIAL_STRENGTH_TT: "Tiềm năng [military_strength|e] của [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetName]"
+ REVOLUTIONARIES_STR_DESC: "Quy mô [army|e] [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetAdjectiveWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetArmySize]@army_strength!\nTiềm năng [levy|e] của [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetNameWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetArmyLevyPotentialStrength]@levy!\n[manpower|e] của [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetNameWithNoTooltip]: [DisasterView.GetDisaster.GetOwner.GetCurrentCivilWar.GetMaxManpowerValue|2]@manpower!"
+ MONARCHIST_POTENTIAL_STRENGTH_TT: "Tiềm năng [military_strength|e] của [DisasterView.GetDisaster.GetOwner.GetName]"
+
+#Revolutionary Chaos
+ #Disaster
+ revolutionary_chaos: "Hỗn loạn Cách mạng"
+ revolutionary_chaos_desc: "Chế độ cũ không còn nữa! Chúng ta đã lật đổ những kẻ áp bức trước đây và chiếm lấy quyền lực. Thế nhưng sự ổn định và an ninh của vương quốc non trẻ vẫn lâm nguy, khi các phe phái đối địch tranh giành ai nên nắm quyền tối cao trong chính quyền mới thành. Chúng ta phải dập tắt hỗn loạn nội bộ này nếu muốn vững vàng trước các mối đe dọa bên ngoài..."
+
+#Sinicization Disaster
+ #Disaster
+ sinicization_disaster: "Ảnh hưởng của Trung Hoa"
+ sinicization_disaster_desc: "Ảnh hưởng của [GetCountry('CHI').GetName] đã mang lại nhiều lợi ích cho xã hội chúng ta. Tuy nhiên, mối quan hệ với gã khổng lồ văn hóa này đã dệt nhiều sợi chỉ ngoại lai vào tấm thảm xã hội, cắt đứt chúng ta khỏi truyền thống và đe dọa độc lập. Nếu muốn giữ gìn bản sắc văn hóa độc đáo, chúng ta phải chống lại sự xâm thực thêm."
+
+#Aspiration for Liberty Disaster
+ #Disaster
+ aspiration_for_liberty: "Khát vọng Tự do"
+ aspiration_for_liberty_desc: "Cơn khát tự do của dân chúng và mong muốn thực hiện các lý tưởng khai sáng đã khiến cuộc nổi dậy của họ dường như không thể tránh khỏi. Cơn thịnh nộ của họ trước thất bại được cho là của chúng ta trong cai trị đe dọa bùng nổ thành ngọn lửa cách mạng! Điều này sẽ khiến mọi thứ trở nên khó khăn hơn nhiều cho chúng ta về sau..."
+ battles_on_foreign_grounds_tt: "Chiến tranh ngoại quốc có thể trở nên tốn kém hơn để duy trì thông qua một [event|e]"
+ governmental_incompetence_event_tt: "Dân chúng có thể nổi dậy chống lại sự bất lực của chính quyền thông qua một [event|e]"
+
+#Reform Society
+ #Disaster
+ reform_society: "Cải cách Xã hội"
+ reform_society_desc: "Hệ thống [ShowGovernmentReformName('altepetl')] đã phục vụ nhân dân chúng ta bằng sự chăm sóc và thịnh vượng qua nhiều năm. Tuy nhiên, sự nắm bắt lỏng lẻo đối với mối quan tâm của thần dân ở các thành bang khác đã dấy lên tiếng nói phản đối quy tắc của chúng ta. Nếu muốn giữ gìn huy hoàng và củng cố quyền lực, các cải cách tập trung hóa là cần thiết."
+
+#Rise of the Szlachta
+ #Disaster
+ rise_of_the_szlachta: "Sự trỗi dậy của $nobles_estate_szlachta$"
+ rise_of_the_szlachta_desc: "Chúng ta không xa lạ với khuynh hướng tham quyền của $nobles_estate_szlachta$. Khi ảnh hưởng của $nobles_estate_szlachta$ tăng lên, những đòi hỏi ngày càng nhiều về đặc quyền tràn ngập triều đình. Những thao túng chính trị này gợi nhớ đến một con thú rừng đang rình rập, vòng quanh và chờ thời cơ. Chắc chắn, họ sẽ nắm lấy cơ hội đầu tiên để thách thức uy quyền của chúng ta!"
+ rise_of_the_szlachta_crown_triumphant: "Vương quyền Chiến thắng"
+ rise_of_the_szlachta_crown_triumphant_desc: "Ban #Y $STATIC_MODIFIER_NAME_pol_supremacy_over_the_nobles_modifier$#! trong 20 năm, tỷ lệ với [crown_power|e] của chúng ta. Thu hồi tối đa ba [estate_privilege|e] do $nobles_estate_szlachta$ nắm giữ và tăng mạnh [stability|e]."
+ rise_of_the_szlachta_nobles_ascendant: "Quý tộc Thăng tiến"
+ rise_of_the_szlachta_nobles_ascendant_desc: "Thay thế [government_reform|e] chính của chúng ta bằng [ShowGovernmentReformName('rule_of_the_sejm')], biến chúng ta thành [ShowGovernmentTypeName('monarchy')] nếu chưa phải. $nobles_estate_szlachta$ nhận [ShowEstatePrivilegeName('golden_liberty')] và vương quyền sau đó được truyền qua [ShowHeirSelectionName('elective_succession')]."
+ rise_of_the_szlachta_burghers_empowered: "Thị dân Được trao quyền"
+
+#English Civil War Disaster
+ #Disaster
+ english_civil_war: "Nội chiến Anh"
+ english_civil_war_desc: "Căng thẳng gia tăng giữa Vương quyền và Nghị viện về quyền lực và cai trị đe dọa nhấn chìm toàn bộ quốc gia. Niềm tin của quân chủ vào thần quyền và các chính sách tôn giáo đã làm Nghị viện phẫn nộ, cũng như sự thiếu hiểu biết rõ ràng của [SCOPE.sCountry('actor').GetGovernment.GetRuler.GetHerHis] về thủ tục thuế khóa. Tình hình đe dọa bùng nổ thành nội chiến thực sự, trừ khi chúng ta tìm ra giải pháp nhanh chóng..."
+ lost_civil_war_tt: "Phe #Y Nghị viện#! đã thắng [civil_war|e]"
+ won_civil_war_tt: "Phe #Y Bảo hoàng#! đã thắng [civil_war|e]"
+ parliamentarist_rebels: "Phe Nghị viện"
+ complete_the_ecw_and_lose_tt: "[ShowDisasterName('english_civil_war')] sẽ kết thúc"
+
+#French Wars of Religion Disaster
+ #Disaster
+ french_wars_religion: "Chiến tranh Tôn giáo Pháp"
+ french_wars_religion_desc: "Khi các nhánh mới của đức tin [ShowReligionGroupAdjective('christian')] xuất hiện khắp [ShowContinentName('europe')], ma sát tôn giáo phát sinh trong xã hội chúng ta đã đến điểm sôi. Giờ đây chúng ta bị bao vây bởi những kẻ cuồng tín có vũ trang — dị giáo và người bảo vệ đức tin chân chính như nhau — đe dọa kéo toàn bộ vương quốc vào xung đột nội bộ ác liệt."
+
+#Twilight of the Tsardom
+ twilight_of_the_tsardom: "Hoàng hôn của [ShowGovernmentReformNameWithNoTooltip('tsardom')]"
+ twilight_of_the_tsardom_desc: "Ngay cả từ sau cái chết của Ivan Asen II, [GetCountry('BUL').GetName] đã vật lộn với sự cai trị yếu kém, nội chiến quý tộc và sự xâm lấn ngoại quốc. Gánh nặng bởi phân hóa nội bộ và đe dọa bên ngoài, [GetCountry('BUL').GetFlavorRank] giờ đây đối mặt một hoàng hôn nguy hiểm, từ đó có thể tái sinh, hoặc sụp đổ vào đổ nát."
+
+#Turmoil in Brandenburg
+ turmoil_in_brandenburg: "Loạn lạc tại [GetCountry('BRA').GetNameWithNoTooltip]"
+ turmoil_in_brandenburg_desc: "[GetCountry('BRA').GetLongName] lâm vào thời kỳ khó khăn kể từ khi quyền lực của [ShowDynastyName('askanier_dynasty')] sụp đổ và [ShowDynastyName('wittelsbach_dynasty')] nắm quyền kiểm soát $margraviate$. Với nỗ lực của [ShowDynastyNameWithNoTooltip('wittelsbach_dynasty')] bị ràng buộc ở nơi khác, [GetCountry('BRA').GetGovernment.GetRulerTitle] trẻ [GetCountry('BRA').GetGovernment.GetRuler.GetName] phải đơn độc đấu tranh để khẳng định lại uy quyền trung ương tại Hầu quốc [GetCountry('BRA').GetAdjectiveWithNoTooltip]. Đối mặt với các đẳng cấp bất trị, dân chúng khao khát ngày trị vì của [ShowDynastyNameWithNoTooltip('askanier_dynasty')], và những Tước cướp tàn nhẫn sẽ là nhiệm vụ khó khăn cho [GetCountry('BRA').GetGovernment.GetRuler.GetName].\n\nTrong khi bận bịu với nội bộ, [GetCountry('BRA').GetLongName] cũng có thể thu hút sự quan tâm từ các vương triều khác có quyền đòi ngôi đối với tước vị nghèo nàn nhưng đầy uy vọng của [GetUniqueInternationalOrganization('hre').GetName]."
+ turmoil_in_brandenburg_investment_tt: "Đạt 100 điểm trong $bra_wittelsbacher_investment_var$ sẽ duy trì [dynasty|e] hiện tại nắm quyền."
+ turmoil_in_brandenburg_neglect_tt: "Đạt -100 điểm trong $bra_wittelsbacher_neglect_var$ sẽ đưa một [dynasty|e] mới lên nắm quyền."
+ turmoil_in_brandenburg_dynastic_struggle_resolved_tt: "Chúng ta đã giải quyết cuộc đấu tranh vương triều cho ngai vàng"
+ robber_barons_resolved_tt: "Chúng ta đã xử lý các vấn đề Tước cướp"
+ wittelsbacher_event_occurs_tt: "Một Sự kiện liên quan đến Chính quyền Wittelsbach xảy ra"
+ robber_barons_when_tt: "Sau năm 1365 các Sự kiện liên quan đến Tước cướp có thể xuất hiện"
+ robber_barons_spread_tt: "Tước cướp lan rộng ảnh hưởng"
+ robber_barons_stay_put_tt: "Tước cướp vẫn nằm im"
+ TURMOIL_IN_BRANDENBURG_DISASTERS_MODIFIERS_TT_LIST: "Trong suốt thời gian [disaster|e], quốc gia nhận:"
