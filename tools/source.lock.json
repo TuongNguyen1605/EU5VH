@@ -6212,6 +6212,18 @@
 "kol_bavarian_archbishop": "1cbeba7fdd",
 "kol_bavarian_archbishop_replaced": "30fa326f76"
 },
+"events/DHE/flavor_loi_l_english.yml": {
+"flavor_loi.10.a": "8a136bf050",
+"flavor_loi.10.b": "454480b47e",
+"flavor_loi.10.desc": "ad67d6c711",
+"flavor_loi.10.title": "e5a312a2e8",
+"flavor_loi.20.a": "240ea61246",
+"flavor_loi.20.b": "4c1e1b5a71",
+"flavor_loi.20.c": "af5db056ee",
+"flavor_loi.20.desc": "6d1c305b48",
+"flavor_loi.20.title": "f26701f3fd",
+"opinion_loi_10_adopted_our_culture": "935e8ab1cd"
+},
 "events/DHE/flavor_mai_l_english.yml": {
 "flavor_mai.1.a": "de511727d4",
 "flavor_mai.1.desc": "196ab2029e",
