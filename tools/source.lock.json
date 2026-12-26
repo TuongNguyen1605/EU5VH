@@ -6113,6 +6113,18 @@
 "variable_tt_union_of_aragon_rebels_variable": "651fed59d8",
 "variable_tt_war_of_the_aragonese_union_happened": "00db93e9cb"
 },
+"events/DHE/flavor_arm_l_english.yml": {
+"flavor_arm.1.a": "7829885ebe",
+"flavor_arm.1.b": "955d73f715",
+"flavor_arm.1.desc": "e7ed9322d8",
+"flavor_arm.1.entry": "260550f8d8",
+"flavor_arm.1.title": "0f24e65f9e",
+"flavor_arm.2.a": "71144d5271",
+"flavor_arm.2.b": "deac85e854",
+"flavor_arm.2.desc": "fcf81a3014",
+"flavor_arm.2.entry": "c6dc9135fe",
+"flavor_arm.2.title": "a45fd90eb2"
+},
 "events/DHE/flavor_brb_l_english.yml": {
 "flavor_brb.1.a": "fbb6ff50b9",
 "flavor_brb.1.a.entry": "674af8f2d9",
