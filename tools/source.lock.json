@@ -10893,6 +10893,19 @@
 "refused_claim": "533f5954d7",
 "variable_won_battle_of_rio_salado_tt": "5b52fa05e0"
 },
+"events/DHE/flavor_chb_l_english.yml": {
+"flavor_chb.1.a": "11355f8244",
+"flavor_chb.1.b": "f5e938a765",
+"flavor_chb.1.desc": "50efd7743b",
+"flavor_chb.1.entry": "9a09b31216",
+"flavor_chb.1.title": "f90aa8501a",
+"flavor_chb.1.tt": "c9e8be2e7d",
+"flavor_chb.2.a": "8c0c5f04b7",
+"flavor_chb.2.b": "37637c1002",
+"flavor_chb.2.desc": "cfa8ed7926",
+"flavor_chb.2.entry": "7d20a13ecc",
+"flavor_chb.2.title": "5e86b46100"
+},
 "events/DHE/flavor_dah_l_english.yml": {
 "flavor_dah.1.a": "5e6881101d",
 "flavor_dah.1.a.entry": "3874ad6e03",
