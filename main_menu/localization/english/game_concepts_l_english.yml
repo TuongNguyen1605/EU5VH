@@ -116,8 +116,8 @@
  game_concept_roads: "Các tuyến đường"
  game_concept_road_desc: "Đường là mối nối được đắp giữa hai [locations|e]. Đường giúp một [country|e] dễ thi hành [control|e] trên lãnh thổ, [trade|e] thuận lợi hơn và [armies|e] hành quân nhanh hơn."
 
- game_concept_employment_system: "Chế độ lao dịch"
- game_concept_employment_systems: "Các chế độ lao dịch"
+ game_concept_employment_system: "Chế độ tuyển dụng nhân công"
+ game_concept_employment_systems: "Các chế độ tuyển dụng nhân công"
  game_concept_employment_system_desc: "Quy định cách các [locations|e] đưa nhân công vào [buildings|e]."
 
  game_concept_subject_military_stance: "Lập trường quân sự"
@@ -1393,13 +1393,13 @@
  game_concept_stockpile: "Stockpile" 
  game_concept_stockpile_desc: "This is the quantity of the [good|e] that is currently stored in warehouses in the [market|e]. It increases if [supply|e] is higher than [demand|e], but will decrease if the opposite. [buildings|e], [constructions|e], [units|e], and [pops|e] in the market will use the stockpile for their needs."
 
- game_concept_effective_supply: "Tiếp tế thực tế" 
+ game_concept_effective_supply: "Nguồn cung thực tế" 
  game_concept_effective_supply_desc: "Dựa trên [supply|e] của một [good|e] trong [market|e], nhưng tác động của [imports|e] được giảm bớt."
  game_concept_effective_demand: "Nhu cầu thực tế" 
  game_concept_effective_demand_desc: "Dựa trên [demand|e] của một [good|e] trong [market|e], nhưng tác động của [exports|e] được giảm bớt."
 
 
- game_concept_supply: "Tiếp tế" 
+ game_concept_supply: "Nguồn cung" 
  game_concept_supply_desc: "Lượng [good|e] được [buildings|e] sản xuất, khai thác dưới dạng [raw_materials|e], hoặc được [imported|e] vào [market|e]."
  game_concept_demand: "Nhu cầu" 
  game_concept_demands: "Các nhu cầu" 
@@ -1420,13 +1420,13 @@
  game_concept_price_stability_desc: "Sự vững giá do [age|e] hiện tại định đoạt, và quyết định [target_price|e] chịu tác động của [supply|e] và [demand|e] đến đâu."
  game_concept_market_price: "Giá thị trường"
  game_concept_market_prices: "Giá thị trường"
- game_concept_market_price_desc: "The price at which a certain [good|e] is traded at the [market_center|e].\nThe market price is incrementally adjusted towards the [target_price|e].\nThe [sell_price|E] in other locations may differ from the market price, based on [market_access|e]."
+ game_concept_market_price_desc: "Giá mà một [good|e] được mua bán tại [market_center|e].\nGiá thị trường được điều chỉnh dần về phía [target_price|e].\n[sell_price|E] tại địa điểm khác có thể lệch với giá thị trường, tùy [market_access|e]."
  game_concept_target_price: "Giá mục tiêu"
- game_concept_target_price_desc: "Target Price is determined by [supply|e], [demand|e], and [price_stability|e].\nAs a proportion of the base price, it will scale between [price_stability] at overwhelming supply; and 1 / [price_stability] at overwhelming demand."
+ game_concept_target_price_desc: "Giá mục tiêu do [supply|e], [demand|e] và [price_stability|e] định đoạt.\nTính theo tỷ lệ với giá gốc, nó dao động từ [price_stability] khi nguồn cung áp đảo, đến 1 / [price_stability] khi nhu cầu áp đảo."
  game_concept_export_market: "Thị trường xuất khẩu" 
- game_concept_export_market_desc: "This is the [market|e] where the [goods|e] of a trade are bought, creating an [export|e]."
+ game_concept_export_market_desc: "Là [market|e] nơi [goods|e] của một chuyến buôn được mua vào, tạo thành [export|e]."
  game_concept_import_market: "Thị trường nhập khẩu" 
- game_concept_import_market_desc: "This is the [market|e] where the [goods|e] of a trade are sold, creating an [import|e]."
+ game_concept_import_market_desc: "Là [market|e] nơi [goods|e] của một chuyến buôn được bán ra, tạo thành [import|e]."
 
  game_concept_market: "Thị trường" 
  game_concept_markets: "Các thị trường" 
@@ -1434,36 +1434,36 @@
 
  game_concept_domestic_market: "Thị trường trong nước" 
  game_concept_domestic_markets: "Các thị trường trong nước" 
- game_concept_domestic_market_desc: "A $game_concept_domestic_market$ is a [market_with_icon|e] in which you own [locations_with_icon|e]. Your [locations] depend on their [market] to buy all the stuff they need, be it for government [construction_with_icon|e], [buildings_with_icon|e], [pop_needs_with_icon|e], or [food_with_icon|e].\n\nEnsuring the supply of [goods] in your $game_concept_domestic_markets$ is paramount for the running of your [country], since you might not be able to build [buildings] or recruit [regiments|e] if the necessary [goods] are missing."
+ game_concept_domestic_market_desc: "$game_concept_domestic_market$ là [market_with_icon|e] mà ta sở hữu [locations_with_icon|e] trong đó. Các [locations] của ta trông vào [market] của mình để mua mọi thứ cần dùng, dù cho [construction_with_icon|e] của triều đình, [buildings_with_icon|e], [pop_needs_with_icon|e] hay [food_with_icon|e].\n\nBảo đảm nguồn cung [goods] tại các $game_concept_domestic_markets$ là việc tối trọng để điều hành [country], bởi thiếu [goods] cần thiết thì có thể không xây được [buildings] hay chiêu mộ được [regiments|e]."
 
  game_concept_trading_market: "Thị trường giao thương" 
  game_concept_trading_markets: "Các thị trường giao thương" 
- game_concept_trading_market_desc: "A $game_concept_trading_market$ is a [market_with_icon|e] in which you do not [own|e] any territory, but have [merchant_capacity_with_icon|e] from your [foreign_buildings_with_icon|e].\n\nThis means that you do not necessarily care about the [good_with_icon|e] needs of that [market], its [food|e] supply, or its [population|e], but you can use your [merchant_capacity] there to make profit, or to supply your [domestic_markets_with_icon|e]."
+ game_concept_trading_market_desc: "$game_concept_trading_market$ là [market_with_icon|e] mà ta không [own|e] tấc đất nào, nhưng có [merchant_capacity_with_icon|e] nhờ [foreign_buildings_with_icon|e].\n\nNghĩa là ta không nhất thiết phải bận tâm đến nhu cầu [good_with_icon|e] của [market] ấy, nguồn [food|e] hay [population|e] của nó, song có thể dùng [merchant_capacity] tại đó để kiếm lời, hoặc cung ứng cho [domestic_markets_with_icon|e] của ta."
 
  game_concept_foreign_market: "Thị trường ngoại quốc" 
  game_concept_foreign_markets: "Các thị trường ngoại quốc" 
- game_concept_foreign_market_desc: "A $game_concept_foreign_market$ is a [market_with_icon|e] in which you do not [own|e] any territory, nor have any [merchant_capacity_with_icon|e]. That means you cannot conduct [trade_with_icon|e] from them, but you can still trade with them using your [merchant_capacity] in other [markets] within [trade_range_with_icon|e]."
+ game_concept_foreign_market_desc: "$game_concept_foreign_market$ là [market_with_icon|e] mà ta không [own|e] lãnh thổ, cũng không có [merchant_capacity_with_icon|e]. Do đó ta không thể lập [trade_with_icon|e] xuất phát từ đó, nhưng vẫn giao thương được với nó bằng [merchant_capacity] tại các [markets] khác trong [trade_range_with_icon|e]."
 
  game_concept_distant_market: "Thị trường viễn phương" 
  game_concept_distant_markets: "Các thị trường viễn phương" 
- game_concept_distant_market_desc: "A $game_concept_distant_market$ is a [market_with_icon|e] that lies beyond the [trade_range_with_icon|e] of all of your [domestic_markets_with_icon|e], so you cannot conduct any [trade_with_icon|e] with them."
+ game_concept_distant_market_desc: "$game_concept_distant_market$ là [market_with_icon|e] nằm ngoài [trade_range_with_icon|e] của mọi [domestic_markets_with_icon|e] của ta, nên ta không thể [trade_with_icon|e] với nó."
 
  game_concept_protectionism: "Market Protection"
  game_concept_trade_protection: "Bảo hộ thị trường"
  game_concept_protectionism_desc: "$MODIFIER_TYPE_DESC_local_trade_protection_factor$\n\nMarket Protection increases mainly with the [control|e] of the [location]."
  game_concept_market_center: "Trung tâm thị trường" 
  game_concept_market_centers: "Các trung tâm thị trường" 
- game_concept_market_center_desc: "The [location|e] that a [market|e] is centered upon. The [owner|e] of this location gets some benefits from it, but most importantly, they can control who can have access to this market."
+ game_concept_market_center_desc: "[location|e] mà một [market|e] lấy làm trung tâm. [owner|e] của địa điểm này được hưởng vài lợi ích, mà trọng yếu nhất là quyền định đoạt ai được vào thị trường."
  
  game_concept_market_owner: "Chủ quản thị trường" 
- game_concept_market_owner_desc: "The Market Owner of a [market|e] is the [country|e] that [owns|e] its [market_center|e]. The Market Owner can destroy or relocate the [market], and prevent other [countries] from trading in it."
+ game_concept_market_owner_desc: "Chủ quản của một [market|e] là [country|e] [owns|e] [market_center|e] của nó. Chủ quản có thể giải tán hoặc dời [market], và cấm các [countries] khác giao thương tại đó."
 
  game_concept_market_access: "Khả năng tiếp cận thị trường"
  game_concept_market_access_desc: "Khả năng tiếp cận thị trường thể hiện mức dễ dàng để một [location|e] giao dịch với [market|e] của mình, tùy vào khoảng cách đến [market_center|e].\n\nKhả năng này quan trọng ở ba điểm:\n\n$BULLET$Địa điểm sẽ chịu [market_attraction_with_icon|e] mạnh hơn từ [markets] dễ tiếp cận hơn. Nghĩa là [locations] thường thuộc về [market] gần nhất.\n\n$BULLET$[locations] trong một [market] được mua [goods_with_icon|e] và [food_with_icon|e] theo thứ tự khả năng tiếp cận.\n\n$BULLET$Khả năng tiếp cận thấp gây hại cho sản nghiệp địa phương, làm giảm [output|e] của [buildings_with_icon|e] và lợi nhuận của [rgo_with_icon|e]\n\nKhả năng tiếp cận lan truyền tốt hơn trên biển và [rivers|e], có thể cải thiện bằng cách xây [roads|e] và $naval_category$, hoặc lập [market] mới."
  game_concept_market_attraction: "Sức hút thị trường"
- game_concept_market_attraction_desc: "This impacts how much pull a [market_center|e] has over a [location|e] to make it a part of its [market|e].\n\nIt is countered by [protectionism|e]."
+ game_concept_market_attraction_desc: "Quyết định sức kéo của một [market_center|e] đối với một [location|e] để thu nó vào [market|e] của mình.\n\nĐối trọng với nó là [protectionism|e]."
  game_concept_sell_price: "Giá bán"
- game_concept_sell_price_desc: "The price at which [goods|e] are sold in a [location|e].\nThe Sell Price can be lower than the [market_price|e] if there is low [market_access|e]."
+ game_concept_sell_price_desc: "Giá bán [goods|e] tại một [location|e].\nGiá bán có thể thấp hơn [market_price|e] nếu [market_access|e] thấp."
  game_concept_counterespionage: "Counterespionage"
  game_concept_counterespionage_desc: "Counterespionage is how good a [country|e] is to actively stop the build up of [foreign|e] [spy_networks|e] in their country."
  game_concept_spy_network: "Spy Network"
@@ -1517,15 +1517,15 @@
  game_concept_diplomatic_capacity: "Năng lực ngoại giao" 
  game_concept_diplomatic_capacity_used: "Năng lực ngoại giao đã dùng"
  game_concept_diplomatic_upkeep: "Diplomatic Upkeep"
- game_concept_diplomatic_capacity_desc: "An alliance with everyone is an alliance with no one. A [country|e] that maintains more relations than its $game_concept_diplomatic_capacity$ will suffer a penalty to their [diplomatic_reputation|e] and [prestige|e]. Certain [subject_types|e] possess a $game_concept_diplomatic_upkeep$ which reduces the available capacity too.\n\nMembership in some [international_organizations|e] will cost some $game_concept_diplomatic_capacity$, and the power of your [ally|e] determines the cost of an [alliance|e]."
+ game_concept_diplomatic_capacity_desc: "Liên minh với tất cả tức là chẳng liên minh với ai. [country|e] duy trì nhiều mối bang giao hơn $game_concept_diplomatic_capacity$ sẽ bị phạt [diplomatic_reputation|e] và [prestige|e]. Một số [subject_types|e] còn có $game_concept_diplomatic_upkeep$, làm giảm năng lực còn lại.\n\nLàm thành viên một số [international_organizations|e] sẽ tốn một phần $game_concept_diplomatic_capacity$, và thế lực của [ally|e] quyết định chi phí của một [alliance|e]."
  game_concept_diplomatic_reputation: "Diplomatic Reputation"
  game_concept_diplomatic_reputation_desc: "A [country|e]'s Diplomatic Reputation represents how highly regarded it is in international relations. In particular, it affects how [trusted|e] it is by all other countries."
  game_concept_naval_range: "Tầm hoạt động hải quân" 
- game_concept_naval_range_desc: "This is simply how far our [ships|e] can [explore|e] before they need to turn back for more supplies."
+ game_concept_naval_range_desc: "Là quãng xa nhất [ships|e] của ta có thể [explore|e] trước khi phải quay về lấy thêm quân nhu."
  game_concept_colonial_range: "Colonial Range" 
  game_concept_colonial_range_desc: "This is simply how far away we can [colonize|e]."
  game_concept_military_access: "Quyền mượn đường" 
- game_concept_military_access_desc: "Military Access allows our troops to move through the land of the other [countries|e]."
+ game_concept_military_access_desc: "Quyền mượn đường cho phép quân ta đi qua đất của các [countries|e] khác."
  game_concept_fleet_basing_rights: "Fleet Basing Rights" 
  game_concept_fleet_basing_rights_desc: "Fleet basing rights allow one country's [ports|e] to be used by another country's [ships|e], thus extending the range that they can explore and allowing them to [repair|e] away from home."
 
@@ -1540,21 +1540,21 @@
  game_concept_relation_type_desc: "These are relations we can form with a [country|e]. This is either through [diplomacy|e] or by interacting with a [subject|e].\n\nExamples include [ShowRelationTypeName('embargo_nation')], [ShowRelationTypeName('sound_toll_exemption')] or [ShowRelationTypeName('scutage')]."
  game_concept_army_levy: "Lục quân trưng tập" 
  game_concept_army_levies: "Các đạo lục quân trưng tập" 
- game_concept_army_levy_desc: "An army levy is a [regiment|e] that has been raised directly from [pops|e]. When the unit is recruited, the [pops] they get recruited from are reduced, and when the unit is disbanded, any survivors return to the [pops]. These people are less trained than a regular [army|e] recruited from [manpower|e], and they do not reinforce.\n\nA levy [regiment|e] also has the following effect:\n\n[ShowModifierEffect('is_army_levy')]"
+ game_concept_army_levy_desc: "Lục quân trưng tập là [regiment|e] lấy trực tiếp từ [pops|e]. Khi đơn vị được chiêu mộ, [pops] góp người bị giảm đi; khi giải tán, người sống sót trở về với [pops]. Họ kém rèn luyện hơn [army|e] thường trực mộ từ [manpower|e], và không được bổ sung quân số.\n\n[regiment|e] trưng tập còn có hiệu ứng sau:\n\n[ShowModifierEffect('is_army_levy')]"
  game_concept_navy_levy: "Hải quân trưng tập"
  game_concept_navy_levies: "Các hạm đội trưng tập"
- game_concept_navy_levy_desc: "A naval levy is a transport [ship|e] that has been commandeered directly from [pops|e]. When the unit is recruited, the [pops] that own the ship and their crew are taken from [pops] in [locations|e], and when the unit is disbanded, any survivors return to the [pops]. These ships are generally flimsier than a [navy|e] recruited from [sailors|e], and should be guarded by proper ships with cannons.\n\nA levy [ship|e] also has the following effect:\n\n[ShowModifierEffect('is_navy_levy')]"
+ game_concept_navy_levy_desc: "Hải quân trưng tập là [ship|e] vận tải trưng dụng trực tiếp từ [pops|e]. Khi đơn vị được chiêu mộ, [pops] sở hữu thuyền cùng thủy thủ đoàn được lấy từ [pops] tại các [locations|e]; khi giải tán, người sống sót trở về với [pops]. Những thuyền này thường mỏng manh hơn [navy|e] mộ từ [sailors|e], nên được chiến thuyền có đại bác hộ vệ.\n\n[ship|e] trưng tập còn có hiệu ứng sau:\n\n[ShowModifierEffect('is_navy_levy')]"
 
  game_concept_private_regiment: "Trung đoàn tư nhân"
  game_concept_private_regiments: "Các trung đoàn tư nhân"
- game_concept_private_regiment_desc: "A private regiment is a [regiment|e] that an [estate|e] raises and keeps in its own private army, at no cost to our [manpower|e]. We can press those regiments into our service, and once disbanded they return to the estate rather than returning manpower to us. An estate that rises in revolt recalls every private regiment it has lent us."
+ game_concept_private_regiment_desc: "Trung đoàn tư nhân là [regiment|e] do một [estate|e] tự mộ và nuôi trong quân riêng, không tốn [manpower|e] của ta. Ta có thể điều các trung đoàn ấy phục vụ mình; khi giải tán, chúng trở về đẳng cấp chứ không trả nhân lực cho ta. Đẳng cấp nổi loạn sẽ thu hồi mọi trung đoàn tư đã cho ta mượn."
 
  game_concept_levy: "Quân trưng tập" 
  game_concept_levies: "Các đạo quân trưng tập" 
  game_concept_levy_desc: "Quân trưng tập là đơn vị quân mà [pop|e] góp khi được hiệu triệu, gồm [army_levy|e] hoặc [navy_levy|e]."
 
  game_concept_levy_combat_efficiency: "Hiệu suất chiến đấu của quân trưng tập"
- game_concept_levy_combat_efficiency_desc: "This impacts how effective will a [regiment|e] of [levies|e] perform in [combat|e] compared to a [regular_regiment|e]."
+ game_concept_levy_combat_efficiency_desc: "Quyết định [regiment|e] [levies|e] chiến đấu hiệu quả ra sao trong [combat|e] so với [regular_regiment|e]."
 
 
  game_concept_weather_system: "Weather System" 
@@ -1567,14 +1567,14 @@
 
  game_concept_mercenary_hiring_fee: "Phí chiêu mộ" 
  game_concept_mercenary_hiring_fees: "Các khoản phí chiêu mộ" 
- game_concept_mercenary_hiring_fee_desc: "This is the upfront cost of hiring this mercenary company, notwithstanding the [mercenary_contract_length|e]."
+ game_concept_mercenary_hiring_fee_desc: "Chi phí trả trước để thuê đội lính đánh thuê này, chưa kể [mercenary_contract_length|e]."
 
  game_concept_mercenary_monthly_fee: "Phí hàng tháng" 
  game_concept_mercenary_monthly_fees: "Các khoản phí hàng tháng" 
- game_concept_mercenary_monthly_fee_desc: "This is the monthly cost of hiring this company. It depends mostly on the number and the quality of its [regiments|e], as well as the [abilities|e] of its [commander|e]."
+ game_concept_mercenary_monthly_fee_desc: "Chi phí hằng tháng để thuê đội này. Chủ yếu tùy vào số lượng và phẩm chất [regiments|e], cùng [abilities|e] của [commander|e]."
 
  game_concept_mercenary_contract_length: "Thời hạn hợp đồng" 
- game_concept_mercenary_contract_length_desc: "This is the amount of months that this company will serve at the behest of its contractor." 
+ game_concept_mercenary_contract_length_desc: "Số tháng đội quân này phụng sự theo lệnh bên thuê." 
 
  game_concept_prisoner: "Prisoner" 
  game_concept_prisoners: "Prisoners" 
@@ -1588,16 +1588,16 @@
  
  game_concept_civil_construction: "Công trình dân sự"
  game_concept_civil_constructions: "Các công trình dân sự"
- game_concept_civil_construction_desc: "Civil Constructions are anything that is currently being built in a [location|e] that is not an [army|e] or [navy|e] unit, for example [buildings|e], moving your [capital|e], creating a [market|e] or building [roads|e]."
+ game_concept_civil_construction_desc: "Công trình dân sự là mọi thứ đang được xây tại một [location|e] mà không phải đơn vị [army|e] hay [navy|e], như [buildings|e], dời [capital|e], lập [market|e] hay đắp [roads|e]."
  
  game_concept_country_strength: "Country Strength"
  game_concept_country_strength_desc: "This is an estimate of the power of a [country|e]. It takes into account its [military_strength|e], [income|e], and [population|e]."
 
  game_concept_military_strength: "Sức mạnh quân sự"
- game_concept_military_strength_desc: "The Military Strength of a [country|e] is calculated from its maximum [manpower|e], [army|e] size, and [levy|e] power."
+ game_concept_military_strength_desc: "Sức mạnh quân sự của một [country|e] được tính từ [manpower|e] tối đa, quy mô [army|e] và lực lượng [levy|e]."
 
  game_concept_naval_strength: "Sức mạnh hải quân"
- game_concept_naval_strength_desc: "The Naval Strength of a [country|e] is calculated from its maximum [sailors|e], [navy|e] size, and [navy_levy|e] power."
+ game_concept_naval_strength_desc: "Sức mạnh hải quân của một [country|e] được tính từ [sailors|e] tối đa, quy mô [navy|e] và lực lượng [navy_levy|e]."
 
  game_concept_privateer: "Privateer" 
  game_concept_privateers: "Privateers" 
@@ -1651,7 +1651,7 @@
  game_concept_controls: "Mức độ kiểm soát"
  game_concept_controller_desc: "The [country|e] currently able to exercise de facto power over a [location|e].\n\nTypically, this is the [owner|e], but during a [war|e] this could become an [enemy|e] if the [location] becomes [occupied|e]."
  game_concept_rgo_pops: "Lao công hoặc Nô lệ"
- game_concept_rgo_pops_desc: "These are the [pop_types|e] that can work gathering [raw_materials|e].\n\n$BULLET_WITH_TAB$[ShowPopTypeName('laborers')]\n$BULLET_WITH_TAB$[ShowPopTypeName('slaves')]"
+ game_concept_rgo_pops_desc: "Đây là những [pop_types|e] có thể làm việc khai thác [raw_materials|e].\n\n$BULLET_WITH_TAB$[ShowPopTypeName('laborers')]\n$BULLET_WITH_TAB$[ShowPopTypeName('slaves')]"
  game_concept_plantation: "Plantation"
  game_concept_plantations: "Plantations"
  game_concept_plantation_desc: "These are specific [buildings|e] that need to be built to exploit some specific types of [raw_materials|e] like [ShowGoodsName('cotton')], [ShowGoodsName('sugar')], and [ShowGoodsName('tobacco')].\n\nFor these buildings we would specifically need [ShowPopTypeName('slaves')]."
@@ -1685,44 +1685,44 @@
  game_concept_expedition_desc: "An Expedition is a voyage sent out by a [country|e] and led by one of its [characters|e], traveling from waypoint to waypoint until it reaches its destination or comes to grief along the way.\n\nEvery Expedition is of one of five types:\n$BULLET$#e $expedition_category_exploration$#! Expeditions chart unknown waters and discover new lands.\n$BULLET$#e $expedition_category_commercial$#! Expeditions open distant markets and carry cargo home to our own.\n$BULLET$#e $expedition_category_military$#! Expeditions project our strength far beyond our borders.\n$BULLET$#e $expedition_category_religious$#! Expeditions undertake pilgrimages and recover holy relics.\n$BULLET$#e $expedition_category_diplomatic$#! Expeditions carry embassies to the courts of distant rulers."
 
  game_concept_tax_efficiency: "Hiệu suất thu thuế"
- game_concept_tax_efficiency_desc: "This is how efficient our [country|e] is at collecting [tax|e]. It affects the amount of $game_concept_taxes$ that reach the [treasury|e] when taxing the [estates|e]."
+ game_concept_tax_efficiency_desc: "Mức hiệu quả của [country|e] ta trong việc thu [tax|e]. Nó ảnh hưởng đến lượng $game_concept_taxes$ về đến [treasury|e] khi đánh thuế [estates|e]."
 
  game_concept_selling_efficiency: "Selling Efficiency"
  game_concept_selling_efficiency_desc: "This increases the profit margin on a [trade|e], applied to the difference between what you pay for [goods|e] and what you sell them for in the target [market|e]. It only benefits profitable trades."
 
  game_concept_export_efficiency: "Hiệu suất xuất khẩu"
- game_concept_export_efficiency_desc: "This modifies how profitable a [trade|e] will be on the sell side, by directly impacting the price received when exporting [goods|e] to a foreign [market|e]."
+ game_concept_export_efficiency_desc: "Điều chỉnh mức lời của một [trade|e] ở đầu bán, tác động trực tiếp đến giá thu được khi xuất [goods|e] sang [market|e] ngoại quốc."
 
  game_concept_import_efficiency: "Hiệu suất nhập khẩu"
- game_concept_import_efficiency_desc: "This reduces the cost paid when importing [goods|e] from a foreign [market|e]."
+ game_concept_import_efficiency_desc: "Giảm chi phí phải trả khi nhập [goods|e] từ một [market|e] ngoại quốc."
  
 
  game_concept_production_efficiency: "Hiệu suất sản xuất"
- game_concept_production_efficiency_desc: "This impacts the [output|e] of [buildings|e]. A positive Production Efficiency increases the profit, while a negative may make it not worth keeping open."
+ game_concept_production_efficiency_desc: "Tác động đến [output|e] của [buildings|e]. Hiệu suất sản xuất dương làm tăng lợi nhuận, còn âm có thể khiến công trình không đáng mở cửa."
 
  game_concept_establishment: "Mức vững vàng"
  game_concept_establishment_desc: "[buildings|e] mới xây chưa đứng vững ngay. Khi mức vững vàng còn dưới ngưỡng, công trình chỉ chạy một phần công suất, vừa tiêu thụ ít nguyên liệu, vừa làm ra ít sản phẩm hơn. Đạt ngưỡng, công trình chạy đủ công suất và bắt đầu được cộng [production_efficiency|e] theo mức vững vàng, tối đa +[GetDefine('NEconomy','STARTUP_MAX_PE_BONUS')|+=2%] khi vững vàng trọn vẹn. [establishment|e] tăng dần mỗi tháng và sẽ mất nếu công trình đóng cửa."
 
 
  game_concept_economical_base: "Cơ sở kinh tế"
- game_concept_economical_base_desc: "This is based on the total [wealth|e] and [population|e] of a [country|e], regardless of [control|e].\n\nThe number of [subjects|e] and [institutions|e] embraced also increases it, as well as any [income|e] from [interest|e], [tariffs|e] or [foreign_buildings|e]."
+ game_concept_economical_base_desc: "Dựa trên tổng [wealth|e] và [population|e] của một [country|e], bất kể [control|e].\n\nSố [subjects|e] và [institutions|e] đã tiếp nhận cũng làm nó tăng, cùng mọi [income|e] từ [interest|e], [tariffs|e] hay [foreign_buildings|e]."
 
  game_concept_tax_rate: "Thuế suất"
- game_concept_tax_rate_desc: "The percentage of the [max_tax|e] an [estate|e] pays as [taxes|e]."
+ game_concept_tax_rate_desc: "Tỷ lệ phần trăm của [max_tax|e] mà một [estate|e] nộp làm [taxes|e]."
 
  game_concept_max_tax: "Thuế tối đa"
  game_concept_maximum_tax: "Thuế tối đa"
- game_concept_max_tax_desc: "This is the largest percentage of [tax|e] that can be taken from an [estate|e]."
+ game_concept_max_tax_desc: "Tỷ lệ [tax|e] lớn nhất có thể thu từ một [estate|e]."
 
  game_concept_min_tax: "Thuế tối thiểu"
  game_concept_minimum_tax: "Thuế tối thiểu"
- game_concept_min_tax_desc: "This is the lowest percentage of [tax|e] that can be taken from an [estate|e]."
+ game_concept_min_tax_desc: "Tỷ lệ [tax|e] nhỏ nhất có thể thu từ một [estate|e]."
 
  game_concept_profit: "Profit"
  game_concept_profit_desc: "This is the amount that a [building|e] or a [rgo|e] contributes to the [wealth|e] of its [location]. In other words, the [gold|e] that are created from the [building].\n\nIf it is negative, the building will be considered unprofitable and stop working."
 
  game_concept_taxable_profit: "Lợi nhuận chịu thuế"
- game_concept_taxable_profit_desc: "This is the amount of [gold|e] created by a [building] or [rgo] that is affected by [taxes|e], taking [control|e] into account."
+ game_concept_taxable_profit_desc: "Lượng [gold|e] do một [building] hay [rgo] tạo ra mà [taxes|e] đánh được, đã tính đến [control|e]."
 
  game_concept_tax: "Thuế"
  game_concept_taxes: "Các khoản thuế"
@@ -1732,17 +1732,17 @@
  game_concept_tax_base_desc: "Cơ sở thuế là tổng [wealth|e] mà [taxes|e] có thể chạm tới tại một [location], phụ thuộc trực tiếp vào [control|e]. Của cải nằm ngoài [control] chảy thẳng về các [estates] và không thể đánh thuế.\n\n[wealth] được chia cho các [estates] theo [wealth_share|e] của họ tại [location]. Sau đó mỗi [estate] nộp một phần Cơ sở thuế ấy vào [treasury|e] theo [tax_rate|e] áp cho họ."
 
  game_concept_tax_base_ratio: "Tỷ lệ thuế"
- game_concept_tax_base_ratio_desc: "Every [location|e] adds its full [wealth] to your [economical_base|e]. [gold|E], however, come only from the [tax_base] you collect, so a low ratio is the mark of a country that looks powerful but funds little, its economy never reaching the treasury.\n\nThe gap is [control|e]. A [location] loses [tax_base] in proportion to its [wealth], so the biggest gains come from raising control on rich [locations] wherever control is low. It needs no new buildings or [pops|e], only a firmer grip on wealth you already produce."
+ game_concept_tax_base_ratio_desc: "Mỗi [location|e] góp trọn [wealth] của mình vào [economical_base|e]. Song [gold|E] chỉ đến từ [tax_base] thu được, nên tỷ lệ thấp là dấu hiệu của một nước trông hùng mạnh mà chi dùng eo hẹp, vì kinh tế không chảy về ngân khố.\n\nKhoảng cách ấy là [control|e]. Một [location] mất [tax_base] theo tỷ lệ với [wealth] của nó, nên lợi lớn nhất đến từ việc nâng mức kiểm soát ở những [locations] giàu có mà đang bị kiểm soát yếu. Không cần công trình hay [pops|e] mới, chỉ cần nắm chắc hơn của cải vốn đã làm ra."
  
  game_concept_wealth: "Của cải"
- game_concept_wealth_desc: "The Wealth of a [location|e] is the combined profit of its [rgo|e] and [buildings|e] from selling their [goods|e] to the [market|e]. If there are [ShowPopTypeName('burghers')] present in the [location], [burgher_trade|e] may also increase the Location Wealth.\n\nThe Wealth of a [location] is divided among the [estates|e] according to their [wealth_share] in the [location]. Location Wealth multiplied by [control|e] forms the [tax_base|e] of a [location], which is the [gold|e] that can be taxed by the government. Wealth without [control] goes directly to the [estates], and cannot be taxed."
+ game_concept_wealth_desc: "Của cải của một [location|e] là tổng lợi nhuận mà [rgo|e] và [buildings|e] tại đó thu được nhờ bán [goods|e] cho [market|e]. Nếu có [ShowPopTypeName('burghers')] tại [location], [burgher_trade|e] cũng có thể làm tăng Của cải của địa điểm.\n\nCủa cải của [location] được chia cho [estates|e] theo [wealth_share] của họ tại [location]. Của cải của địa điểm nhân với [control|e] thành [tax_base|e] của [location], tức số [gold|e] triều đình có thể đánh thuế. Của cải nằm ngoài [control] chảy thẳng về [estates] và không thể đánh thuế."
 
  game_concept_wealth_share: "Phần của cải"
- game_concept_wealth_share_desc: "The [wealth|e] of a [location|e] is distributed among the [estates|e] according to their relative [population|e] in the [location]. [ShowPopTypeName('nobles')] get a much bigger share per capita than [ShowPopTypeName('burghers')], which in turn get a much bigger share per capita than [ShowPopTypeName('peasants')].\n\nDepending on the [ShowModifierTypeName('local_peasant_enfranchisment')] in a [location], a percentage of the share of the [ShowEstateTypeName('peasants_estate')] is transferred to the [ShowEstateTypeName('nobles_estate')]."
+ game_concept_wealth_share_desc: "[wealth|e] của một [location|e] được chia cho [estates|e] theo tỷ lệ [population|e] của họ tại [location]. Tính theo đầu người, [ShowPopTypeName('nobles')] được phần lớn hơn nhiều so với [ShowPopTypeName('burghers')], còn giới thị dân ấy lại hơn xa [ShowPopTypeName('peasants')].\n\nTùy [ShowModifierTypeName('local_peasant_enfranchisment')] tại [location], một phần trăm phần của [ShowEstateTypeName('peasants_estate')] được chuyển sang [ShowEstateTypeName('nobles_estate')]."
  
  game_concept_bankrupt: "Vỡ nợ"
  game_concept_bankruptcy: "Sự vỡ nợ"
- game_concept_bankrupt_desc: "A [country|e] choosing to go bankrupt will clear all its [debt|e]. However, this will bring a 5-year period of harsh [modifiers|e].\nA [country] can also be forced into bankruptcy if it runs out of money while unable to take more [loans|e]."
+ game_concept_bankrupt_desc: "[country|e] chọn tuyên bố vỡ nợ sẽ xóa sạch [debt|e]. Song việc ấy đem lại 5 năm [modifiers|e] khắc nghiệt.\n[country] cũng có thể bị buộc vỡ nợ nếu cạn tiền mà không còn vay thêm [loans|e] được."
 
  game_concept_formable_country: "Formable Country"
  game_concept_formable: "Formable"
@@ -1829,7 +1829,7 @@
  game_concept_unrest: "Unrest"
  game_concept_unrest_desc: "It is a value that negatively impacts the [pop_satisfaction|e] of the [pops|e] in a certain [location|e]."
  game_concept_truce: "Đình chiến"
- game_concept_truce_desc: "A truce is automatically created when a [peace_treaty|e] is signed between two [countries|e]. Declaring [war|e] on someone we have a truce with will have severe penalties. Some diplomatic actions may be entirely blocked with nations we have a truce with."
+ game_concept_truce_desc: "Đình chiến tự động lập khi hai [countries|e] ký [peace_treaty|e]. Khai [war|e] với nước đang đình chiến sẽ bị phạt nặng. Một số hành động ngoại giao có thể bị cấm hẳn với nước đang đình chiến cùng ta."
 
  game_concept_trait: "Trait"
  game_concept_traits: "Traits"
@@ -1840,10 +1840,10 @@
  game_concept_ruler_trait_desc: "A $game_concept_ruler_trait$ is a type of [trait|e] that is only active while a [character|e] is either [ruler|e] or [regent|e].\n\nA $game_concept_character$ can earn up to three $game_concept_ruler_traits$ while ruling a [country|e]." 
  game_concept_general_trait: "Đặc điểm tướng lĩnh"
  game_concept_general_traits: "Các đặc điểm tướng lĩnh"
- game_concept_general_trait_desc: "A $game_concept_general_trait$ is a type of [trait|e] that is only active while a [character|e] is a [general|e].\n\nA $game_concept_character$ can earn up to one $game_concept_general_trait$ while fighting land [battles|e]."
+ game_concept_general_trait_desc: "$game_concept_general_trait$ là loại [trait|e] chỉ có hiệu lực khi [character|e] đang làm [general|e].\n\nMỗi $game_concept_character$ có thể đạt tối đa một $game_concept_general_trait$ nhờ chinh chiến trong các [battles|e] trên bộ."
  game_concept_admiral_trait: "Đặc điểm đô đốc"
  game_concept_admiral_traits: "Các đặc điểm đô đốc"
- game_concept_admiral_trait_desc: "An $game_concept_admiral_trait$ is a type of [trait|e] that is only active while a [character|e] is an [admiral|e].\n\nA $game_concept_character$ can earn up to one $game_concept_admiral_trait$ while fighting naval [battles|e]."
+ game_concept_admiral_trait_desc: "$game_concept_admiral_trait$ là loại [trait|e] chỉ có hiệu lực khi [character|e] đang làm [admiral|e].\n\nMỗi $game_concept_character$ có thể đạt tối đa một $game_concept_admiral_trait$ nhờ chinh chiến trong các [battles|e] trên biển."
  game_concept_explorer_trait: "Explorer Trait"
  game_concept_explorer_traits: "Explorer Traits"
  game_concept_explorer_trait_desc: "An $game_concept_explorer_trait$ is a type of [trait|e] that is only active while a [character|e] is an [explorer|e].\n\nA $game_concept_character$ can earn up to one $game_concept_explorer_trait$ while leading [exploration|e] missions."
@@ -1876,7 +1876,7 @@
  game_concept_fortification_desc: "Đây là những [buildings|e] phòng thủ được xây dựng để bảo vệ [locations|e] của [country|e] trước [armies|e] của [enemy|e]. Một [location] có pháo đài không thể bị [sieged|e] ngay lập tức mà phải trải qua một cuộc [siege] kéo dài. Một số [advances|e] cho phép xây dựng pháo đài kiên cố hơn; mỗi cấp làm tăng độ khó của cuộc [siege] cần tiến hành để [occupy|e] chúng.\n\nPháo đài tạo [zone_of_control|e] trên các [locations] lân cận.\n\nPháo đài có chi phí [fort_maintenance_with_icon|e] được trừ trực tiếp từ [treasury] của quốc gia và phụ thuộc vào giá [goods] tại [market|e] của chúng. Mọi [countries] đều có giới hạn [fort_limit] về số pháo đài có thể duy trì hiệu quả; vượt giới hạn này sẽ làm tăng đáng kể [fort_maintenance]."
 
  game_concept_fort_limit: "Giới hạn pháo đài"
- game_concept_fort_limit_desc: "The $game_concept_fort_limit$ of a [country_with_icon|e] represents its ability to maintain its [fortifications_with_icon|e] without overburdening the administration. A [country] can surpass its Fort Limit, but doing so will incur progressively higher [fort_maintenance_with_icon|e] costs.\n\nThe $game_concept_fort_limit$ increases chiefly with the number of owned [locations_with_icon|e], but also with the [country_rank_with_icon|e] and the number of [locations] with [ShowLocationRankName('city')] [location_rank|e]. The [ShowSocietyDirectionName('defensive')] [societal_value_with_icon|e] and some [advances_with_icon|e] may also increase it."
+ game_concept_fort_limit_desc: "$game_concept_fort_limit$ của một [country_with_icon|e] thể hiện khả năng duy trì [fortifications_with_icon|e] mà không đè nặng lên bộ máy cai trị. [country] có thể vượt Giới hạn pháo đài, nhưng [fort_maintenance_with_icon|e] sẽ tăng dần.\n\n$game_concept_fort_limit$ tăng chủ yếu theo số [locations_with_icon|e] sở hữu, ngoài ra theo [country_rank_with_icon|e] và số [locations] có [location_rank|e] [ShowLocationRankName('city')]. [societal_value_with_icon|e] [ShowSocietyDirectionName('defensive')] và một số [advances_with_icon|e] cũng có thể làm tăng."
 
  game_concept_zone_of_control: "Vùng kiểm soát"
  game_concept_zones_of_control: "Các vùng kiểm soát"
@@ -1896,7 +1896,7 @@
  game_concept_commander_desc: "A Commander is an [admiral|e] or [general|e] in charge of a [unit|e]."
  game_concept_admiral: "Đô đốc"
  game_concept_admirals: "Các đô đốc"
- game_concept_admiral_desc: "This is a [character|e] that has been assigned the role of leading a [navy|e]."
+ game_concept_admiral_desc: "Một [character|e] được trao trọng trách thống lĩnh một [navy|e]."
  game_concept_general: "Tướng lĩnh"
  game_concept_generals: "Các tướng lĩnh"
  game_concept_general_desc: "Một [character|e] được trao trọng trách thống lĩnh một [army|e]."
@@ -1907,7 +1907,7 @@
 
  game_concept_merchant: "Thương nhân"
  game_concept_merchants: "Các thương nhân"
- game_concept_merchant_desc: "Merchants are a company loyal to a [country|e] that are present in a [market|e] and can use their [merchant_power|e] and [merchant_capacity|e] to [trade|e] [goods|e] with another [market|e] in the hope of a profit."
+ game_concept_merchant_desc: "Thương nhân là những thương hội trung thành với một [country|e], hiện diện tại một [market|e], dùng [merchant_power|e] và [merchant_capacity|e] để [trade|e] [goods|e] với [market|e] khác mong kiếm lời."
  game_concept_merchant_power: "Lợi thế thương mại"
  game_concept_merchant_power_desc: "$game_concept_merchant_power$ của các [countries|e] trong một [market|e] quyết định ai được đáp ứng [exports|e] trước.\n\nNếu [supply|e] [goods|e] trong $game_concept_market$ có hạn, hàng được chia theo $game_concept_merchant_power$ của từng [country|e] tại $game_concept_market$ ấy."
  game_concept_merchant_capacity: "Dung lượng thương mại"
@@ -1915,14 +1915,14 @@
 
  game_concept_merchant_fraction: "Phần chuyển giao thương nhân"
  game_concept_merchant_fractions: "Các phần chuyển giao thương nhân"
- game_concept_merchant_fraction_desc: "A merchant transfer is a diplomatic agreement where one [country|e] diverts a portion of its [merchant_capacity|e] to benefit another country's [market|e]. This compels some of the granting country's [merchants|e] to trade through the recipient's market, boosting the recipient's trade volume.\n\nMerchant transfers are established between [overlords|e] and their [subjects|e] through subject interactions."
+ game_concept_merchant_fraction_desc: "Chuyển giao thương nhân là thỏa thuận ngoại giao theo đó một [country|e] dành một phần [merchant_capacity|e] để làm lợi cho [market|e] của nước khác. Một số [merchants|e] của nước nhượng buộc phải giao thương qua thị trường nước nhận, làm tăng lượng buôn bán của nước ấy.\n\nViệc chuyển giao được lập giữa [overlords|e] và [subjects|e] qua các tương tác với nước phụ thuộc."
 
  game_concept_merchant_maintenance: "Phí duy trì tuyến thương mại"
- game_concept_merchant_maintenance_desc: "This represents the cost of establishing [trades|e] between [markets|e]. Trading is not free, as the ships, wagons, and caravans need to be maintained, and the merchants themselves need to be paid.\n\nTrade Maintenance increases with distance, and is affected by the existence of [sound_tolls|e]."
+ game_concept_merchant_maintenance_desc: "Thể hiện chi phí lập [trades|e] giữa các [markets|e]. Buôn bán không phải không tốn kém: thuyền bè, xe cộ, đoàn lữ hành cần bảo dưỡng, và thương nhân cần được trả công.\n\nPhí duy trì tăng theo khoảng cách, và chịu ảnh hưởng của [sound_tolls|e]."
 
 
  game_concept_subject_taxation: "Thuế từ nước phụ thuộc"
- game_concept_subject_taxation_desc: "Subject Taxation is the [gold|e] that an [overlord|e] receives from their [subjects|e]. The exact amount is based on the Economy of the [subject], and is then scaled by the rules in the [subject_type|e]."
+ game_concept_subject_taxation_desc: "Thuế từ nước phụ thuộc là số [gold|e] một [overlord|e] nhận từ [subjects|e]. Số cụ thể dựa trên Kinh tế của [subject], rồi nhân theo quy định của [subject_type|e]."
 
  game_concept_subject_territory_connectivity: "Subject Territory Connectivity"
  game_concept_subject_territory_connectivity_desc: "Subject Territory Connectivity measures how well connected a [subject|e]'s territory is to its [overlord|e], scored from 0 to 100.\n\nA land connection starts at 100 and loses points for each area traversed based on how low its average [control|e] is. Areas with full control cost nothing; areas with no control reduce the score by up to 20 per area.\n\nA maritime connection is scored from three components: the [maritime_presence|e] at the subject's exit port, the naval distance between the ports, and the [maritime_presence|e] at the overlord's arrival port. [subject_type|e] can increase or reduce the tolerated path distance.\n\nNo connection scores 0.\n\nHigher connectivity increases its [subject_loyalty|e]."
@@ -2009,7 +2009,7 @@
  game_concept_religious_war: "Chiến tranh tôn giáo"
  game_concept_crusade: "Crusade"
  game_concept_jihad: "$jihad$"
- game_concept_religious_war_desc: "A religious war is declared by an [international_organization|e] of countries of the same faith to a [heathen|e] country. The most prominent examples in the game are the #Y Crusades#! and #Y Jihads#! of the [ShowReligionGroupAdjective('christian')] and [ShowReligionGroupAdjective('muslim')] [religions|e]."
+ game_concept_religious_war_desc: "Chiến tranh tôn giáo do một [international_organization|e] gồm các nước cùng đức tin tuyên lên một nước [heathen|e]. Tiêu biểu nhất trong trò chơi là các cuộc #Y Thập tự chinh#! và #Y Thánh chiến Jihad#! của các [religions|e] [ShowReligionGroupAdjective('christian')] và [ShowReligionGroupAdjective('muslim')]."
  game_concept_religious_school: "Religious School"
  game_concept_religious_schools: "Religious Schools"
  game_concept_religious_school_desc: "The Holy Scripture may be infallible, but distinct schools of thought have developed on how laws and norms are best aligned with it.\nWhich school a [country|e] follows will affect its path ahead."
@@ -2090,7 +2090,7 @@
  game_concept_curia: "Curia"
  game_concept_curia_desc: "The Curia is the administrative body of the Holy See and therefore of the [ShowReligionAdjective('catholic')] Church itself. Any [ShowReligionAdjective('catholic')] [country|e] can interact with the Curia and spend [religious_influence|e] to propose a [curia_action|e]."
  game_concept_population_capacity: "Sức chứa dân cư"
- game_concept_population_capacity_desc: "This is the amount of [population|e] a [location|e] can support. If the [population] is higher than this, it will not be able to grow more, and if it is too high it may even decrease."
+ game_concept_population_capacity_desc: "Lượng [population|e] mà một [location|e] có thể cưu mang. Nếu [population] cao hơn mức này thì không thể tăng thêm, còn quá cao thì thậm chí giảm."
 
 
  game_concept_total_population: "Total Population"
@@ -2102,50 +2102,50 @@
  game_concept_maritime_presence: "Hiện diện hàng hải"
  game_concept_maritime: "Hàng hải"
  game_concept_maritime_presence_power: "Sức mạnh hiện diện hàng hải"
- game_concept_maritime_presence_desc: "The Maritime Presence we have along our coasts is vital both for our [merchant_power|e] and for our [control|e] over our territory.\n\nMaritime Presence builds up over time, if we are at peace, just from having [ports|e], while a [blockade|e] will quickly reduce our presence. A [navy|e] in a [seazone|e] can quickly build up the presence again.\n\nHigh $game_concept_maritime_presence$ reduces the [proximity|e] that is lost between [seazones|e] when calculating $game_concept_control$. $game_concept_maritime_presence$ in the coastal $game_concept_seazones$ of a [market|e] increases our $game_concept_merchant_power$ in that market."
+ game_concept_maritime_presence_desc: "Hiện diện hàng hải dọc bờ biển của ta tối trọng cho cả [merchant_power|e] lẫn [control|e] trên lãnh thổ.\n\nTrong thời bình, chỉ cần có [ports|e], Hiện diện hàng hải sẽ tích lũy dần, còn [blockade|e] làm nó sụt nhanh. Một [navy|e] tại [seazone|e] có thể mau chóng gầy dựng lại.\n\n$game_concept_maritime_presence$ cao làm giảm [proximity|e] bị mất giữa các [seazones|e] khi tính $game_concept_control$. $game_concept_maritime_presence$ tại các $game_concept_seazones$ ven bờ của một [market|e] làm tăng $game_concept_merchant_power$ của ta tại thị trường ấy."
  game_concept_merchant_maritime_power: "$game_concept_merchant_power$ hàng hải"
- game_concept_merchant_maritime_power_desc: "Your $game_concept_merchant_maritime_power$ represents the ability of your [navies|e] to effectively protect and influence seaborne trade. It determines the amount of [merchant_power|e] that a [country|e] generates from having [maritime_presence|e] in the coastal [seazones|e] of a [market|e]."
+ game_concept_merchant_maritime_power_desc: "$game_concept_merchant_maritime_power$ thể hiện khả năng [navies|e] của ta che chở và chi phối hữu hiệu thương mại đường biển. Nó quyết định lượng [merchant_power|e] một [country|e] tạo được nhờ có [maritime_presence|e] tại các [seazones|e] ven bờ của một [market|e]."
  game_concept_blockade: "Phong tỏa"
  game_concept_blockaded: "Bị phong tỏa"
  game_concept_blockades: "Các cuộc phong tỏa"
  game_concept_blockading: "Blockading"
- game_concept_blockade_desc: "A blockade is when a [hostile|e] [navy|e] is present in the [seazone|e] outside a [port|e], the amount of [ships|e] needed depends on the [population|e] and [development|e] of the [ports|e] affected.\n\nThe most important effects of blockade:\n$BULLET_WITH_TAB$Reduce [food|e] Production\n$BULLET_WITH_TAB$Reduce [maritime_presence|e]\n$BULLET_WITH_TAB$Reduce [development]\n$BULLET_WITH_TAB$Reduce [control|e]\n$BULLET_WITH_TAB$Reduce [prosperity|e]"
+ game_concept_blockade_desc: "Phong tỏa là khi một [navy|e] [hostile|e] hiện diện tại [seazone|e] ngoài một [port|e]; số [ships|e] cần thiết tùy vào [population|e] và [development|e] của các [ports|e] bị nhắm.\n\nNhững tác động chính của phong tỏa:\n$BULLET_WITH_TAB$Giảm sản xuất [food|e]\n$BULLET_WITH_TAB$Giảm [maritime_presence|e]\n$BULLET_WITH_TAB$Giảm [development]\n$BULLET_WITH_TAB$Giảm [control|e]\n$BULLET_WITH_TAB$Giảm [prosperity|e]"
  game_concept_religious_unity: "Religious Unity"
  game_concept_religious_unity_desc: "Religious unity is the percentage of the [country|e]'s [population|e] that follows the official state [religion|e]. Each [pop|e] counts in proportion to the [control|e] of its [location|e], so newly conquered or poorly controlled land has little effect on it."
  game_concept_cultural_unity: "Cultural Unity"
  game_concept_cultural_unity_desc: "Cultural unity is the percentage of the [country|e]'s [population|e] that is of the [primary_culture|e]. Each [pop|e] counts in proportion to the [control|e] of its [location|e], so newly conquered or poorly controlled land has little effect on it."
  game_concept_transport_capacity: "Sức chuyên chở"
- game_concept_transport_capacity_desc: "Transport capacity simply describes how many men, or [strength|e], from [regiments|e] we can get on our [ship|e]."
+ game_concept_transport_capacity_desc: "Sức chuyên chở chỉ đơn giản là số người, hay [strength|e], từ [regiments|e] mà ta đưa lên được [ship|e]."
  game_concept_food_storage: "Sức chứa lương thực"
- game_concept_food_storage_desc: "This is the amount of [food|e] that a [regiment|e] or [ship|e] can carry with them."
+ game_concept_food_storage_desc: "Lượng [food|e] mà một [regiment|e] hay [ship|e] mang theo được."
  game_concept_food_storage_per_strength: "Sức chứa lương thực"
- game_concept_food_storage_per_strength_desc: "This is the amount of [food|e] that a [regiment|e] or [ship|e] can carry with them."
+ game_concept_food_storage_per_strength_desc: "Lượng [food|e] mà một [regiment|e] hay [ship|e] mang theo được."
  game_concept_food_capacity: "Trữ lượng lương thực tối đa"
- game_concept_food_capacity_desc: "This is how much [food|e] a [unit|e] can carry with them as they move."
+ game_concept_food_capacity_desc: "Lượng [food|e] mà một [unit|e] mang theo được khi di chuyển."
  game_concept_food_capacity_per_strength: "Trữ lượng lương thực tối đa"
  game_concept_food_capacity_per_strength_desc: "$game_concept_food_capacity_desc$"
  game_concept_food_consumption: "Lương thực tiêu thụ hàng ngày"
- game_concept_food_consumption_desc: "This is how much [food|e] a [regiment|e] will consume each day."
+ game_concept_food_consumption_desc: "Lượng [food|e] một [regiment|e] tiêu thụ mỗi ngày."
  game_concept_food_consumption_per_strength: "Lương thực tiêu thụ"
  game_concept_food_consumption_per_strength_desc: "$game_concept_food_consumption_desc$"
  game_concept_food_access: "Khả năng tiếp cận lương thực"
- game_concept_food_access_desc: "Food Access allows our [armies|e] and [navies|e] to gather [food|e] from the [locations|e] of the other [countries|e]."
+ game_concept_food_access_desc: "Khả năng tiếp cận lương thực cho phép [armies|e] và [navies|e] của ta thu [food|e] từ [locations|e] của các [countries|e] khác."
  game_concept_hull_size: "Hull Size"
  game_concept_hull_size_desc: "The larger the hull size, the less damage a [ship|e] takes in [combat|e]."
  game_concept_cannons: "Cannons"
  game_concept_cannons_desc: "The more cannons a [ship|e] has, the more damage they can do in [combat|e]."
  game_concept_flanking_ability: "Khả năng đánh thọc sườn"
- game_concept_flanking_ability_desc: "This determines how much damage it can inflict on units in a different [section|e] in combat."
+ game_concept_flanking_ability_desc: "Quyết định sát thương có thể gây ra cho đơn vị ở [section|e] khác trong giao chiến."
  game_concept_secure_flanks: "Bảo vệ sườn"
  game_concept_secure_flanks_defense: "Phòng thủ bảo vệ sườn"
- game_concept_secure_flanks_desc: "This provides a defensive bonus when there are [friendly|e] troops in a neighboring [section|e]. If both flanks are secure, the bonus is doubled."
+ game_concept_secure_flanks_desc: "Được thưởng phòng thủ khi có quân [friendly|e] ở [section|e] kế bên. Nếu cả hai sườn đều được che, phần thưởng tăng gấp đôi."
  game_concept_secure_flanks_defense_desc: "$game_concept_secure_flanks_desc$"
  game_concept_combat_power: "Sức chiến đấu"
- game_concept_combat_power_desc: "This is the direct damage dealing attribute of a [regiment|e] in [combat|e]. It is multiplied with the [strength|e] of the [regiment] to determine how much damage the [regiment] does."
+ game_concept_combat_power_desc: "Thuộc tính gây sát thương trực tiếp của [regiment|e] trong [combat|e]. Nó được nhân với [strength|e] của [regiment] để định sát thương [regiment] gây ra."
  game_concept_frontage: "Chính diện"
- game_concept_frontage_desc: "In a [combat|e], only a limited amount of [regiments|e] or [ships|e] can fight at the same time, and this is called frontage. Some [locations|e] with harsher [topography|e] or [vegetation|e] may reduce the frontage further. There are also some types of [sub_units|e] that may use less frontage than others, and some that may use more frontage."
+ game_concept_frontage_desc: "Trong [combat|e], chỉ một số [regiments|e] hay [ships|e] nhất định có thể cùng giao chiến một lúc, gọi là chính diện. Một số [locations|e] có [topography|e] hay [vegetation|e] hiểm trở có thể thu hẹp thêm. Cũng có những loại [sub_units|e] chiếm ít chính diện hơn, và loại chiếm nhiều hơn."
  game_concept_anti_piracy_warfare: "Hiệu quả chống hải tặc"
- game_concept_anti_piracy_warfare_desc: "This is the effect the [ship|e] will have on [privateers|e] in their area."
+ game_concept_anti_piracy_warfare_desc: "Tác dụng của [ship|e] đối với [privateers|e] trong khu vực của nó."
 
  
  game_concept_section: "Section"
@@ -2159,7 +2159,7 @@
  game_concept_reserves_desc: "These [regiments|e] or [ships|e] are not actively fighting in a [battle|e], but depending on need, they may move up to the [center|e] or either [flank|e].\nEach [regiment] or [ship|e] rolls a [d20|e] and if the roll is lower than its [combat_speed|e], it will be able to join the battle. However, only enough units for the possible [frontage|e] of the battle attempts to reinforce each day."
 
  game_concept_broken_units: "Đơn vị tan vỡ"
- game_concept_broken_units_desc: "These are the [regiments|e] or [ships|e] that have been routed in the current [battle|e]. They will no longer participate in this battle at all."
+ game_concept_broken_units_desc: "Là những [regiments|e] hay [ships|e] đã tan chạy trong [battle|e] đang diễn ra. Chúng sẽ không tham dự trận này nữa."
  
  
  
@@ -2167,7 +2167,7 @@
  game_concept_right_flank: "Cánh phải"
  game_concept_left_flank: "Cánh trái"
  game_concept_flanks: "Các cánh quân"
- game_concept_flank_desc: "Flanks are the [sections|e] in an [army|e] besides the [center|e]. The left $game_concept_section$ usually fights the right $game_concept_section$ of the opponent and the right $game_concept_section$ usually fights the left $game_concept_section$ of the opponent. However, [flanking_ability|e] also allows damaging adjacent $game_concept_sections$."
+ game_concept_flank_desc: "Cánh quân là các [sections|e] trong một [army|e] ngoài [center|e]. $game_concept_section$ trái thường đánh $game_concept_section$ phải của địch, còn $game_concept_section$ phải thường đánh $game_concept_section$ trái của địch. Tuy vậy, [flanking_ability|e] còn cho phép gây sát thương lên các $game_concept_sections$ kề bên."
 
 
  game_concept_bombard_efficiency: "Bombard Efficiency" 
@@ -2179,7 +2179,7 @@
  game_concept_phase_desc: "There are two Phases of [combat|e], starting with the initial [GetDefine('NCombat','BOMBARD_DURATION_DAILY')|W]-day [bombard_phase|e] (if any [regiments|e] are able to [bombard|e]), followed by the [combat_phase|e]."
 
  game_concept_combat_phase: "Giai đoạn giao chiến"
- game_concept_combat_phase_desc: "The Combat Phase is the main [phase|e] of [combat|e] which takes place after the initial [bombard_phase|e]. [regiments|e] or [ships|e] will attempt to [engage|e] their [enemy|e] counterparts."
+ game_concept_combat_phase_desc: "Giai đoạn giao chiến là [phase|e] chính của [combat|e], diễn ra sau [bombard_phase|e] mở màn. [regiments|e] hay [ships|e] sẽ tìm cách [engage|e] đối thủ phía [enemy|e]."
 
  game_concept_bombard_phase: "Bombard Phase"
  game_concept_bombard_phase_desc: "The Bombard Phase is the opening [phase|e] of [combat|e] which takes place before the main [combat_phase|e]. It lasts [GetDefine('NCombat','BOMBARD_DURATION_DAILY')|W] day(s) and is exclusively utilized by [regiments|e] that can [bombard|e], such as [ShowUnitCategoryName('army_artillery')].\n\nEach day of the Bombard Phase, valid [regiments] have a chance to [bombard], which will deal their [combat_power|e] as damage to an enemy [regiment] on the same [section|e]."
@@ -2189,7 +2189,7 @@
  game_concept_bombard_desc: "[regiments|e] that can bombard will deal their [combat_power|e] as damage during the opening [bombard_phase|e] of [combat|e]."
 
  game_concept_initiative: "Thế chủ động"
- game_concept_initiative_desc: "Initiative is the chance that a [regiment|e] will [engage|e] during the [combat_phase|e] of [combat|e].\n\nEvery day, assuming there is enough [frontage|e] available, all the [regiments] not currently [engaged] will attempt to join the fray.\n\nThe chance is calculated as (Initiative * [GetDefine('NCombat','INITIATIVE_CHANCE_EACH_DAILY')]) + ([GetDefine('NCombat','INITIATIVE_CHANCE_DURATION_DAILY')] * number of days in combat); if the chance is higher than a [d100|e], then the [regiment] becomes [engaged] in the fighting.\n\nIn general, light and ranged [regiments|e] have the highest Initiative."
+ game_concept_initiative_desc: "Thế chủ động là cơ hội một [regiment|e] [engage|e] trong [combat_phase|e] của [combat|e].\n\nMỗi ngày, nếu còn đủ [frontage|e], mọi [regiments] chưa [engaged] sẽ tìm cách nhập trận.\n\nCơ hội được tính bằng (Thế chủ động * [GetDefine('NCombat','INITIATIVE_CHANCE_EACH_DAILY')]) + ([GetDefine('NCombat','INITIATIVE_CHANCE_DURATION_DAILY')] * số ngày đã giao chiến); nếu cơ hội lớn hơn một [d100|e], [regiment] sẽ trở thành [engaged] trong trận.\n\nNhìn chung, các [regiments|e] khinh binh và đánh xa có Thế chủ động cao nhất."
 
  game_concept_engagement: "Engagement"
  game_concept_engage: "Engage"
@@ -2210,9 +2210,9 @@
  game_concept_dice_desc: "$game_concept_dice_upper_desc$\n[d10|e]\n[d20|e]\n[d100|e]"
 
  game_concept_combat_speed: "Tốc độ giao chiến"
- game_concept_combat_speed_desc: "This is the ability to move from the [reserves|e] to any other [section|e] inside a [battle|e]. For [ships|e] it also impacts how quickly a damaged one can leave the current [section|e] to retreat."
+ game_concept_combat_speed_desc: "Khả năng di chuyển từ [reserves|e] đến [section|e] khác trong một [battle|e]. Với [ships|e], nó còn quyết định thuyền bị thương rời [section|e] hiện tại để rút lui nhanh đến đâu."
  game_concept_blockade_capacity: "Năng lực phong tỏa"
- game_concept_blockade_capacity_desc: "This determines how good a [ship|e] is at blockading. This is directly compared to a value in the target [location|e] depending on its [development|e], [population|e], [imports|e], and [exports|e] it has."
+ game_concept_blockade_capacity_desc: "Quyết định một [ship|e] phong tỏa giỏi đến đâu. Chỉ số này được so trực tiếp với một giá trị của [location|e] mục tiêu, tùy [development|e], [population|e], [imports|e] và [exports|e] của nơi ấy."
  game_concept_crew_size: "Crew Size"
  game_concept_crew_size_desc: "This determines how many [sailors|e] are required for the [ship|e] to be operational."
  game_concept_maximum_strength: "Maximum Strength"
@@ -2228,35 +2228,35 @@
  
  
  game_concept_non_avoidable_attrition: "Hao tổn bất khả kháng"
- game_concept_non_avoidable_attrition_desc: "Usually [armies|e] do not take [attrition|e] if they are within the [zone_of_control|e] of a [fort|e] owned and controlled by themselves, their direct [subjects|e], or their direct [overlord|e], but some things like the [ShowSituationName('black_death')] can not be avoided like that."
+ game_concept_non_avoidable_attrition_desc: "Thường [armies|e] không chịu [attrition|e] khi ở trong [zone_of_control|e] của một [fort|e] do chính mình, [subjects|e] trực tiếp hoặc [overlord|e] trực tiếp sở hữu và kiểm soát, nhưng những thứ như [ShowSituationName('black_death')] thì không tránh được bằng cách ấy."
  
  game_concept_attrition_losses: "Tổn thất do hao tổn"
  game_concept_attrition_loss: "Tổn thất do hao tổn"
- game_concept_attrition_loss_desc: "How much damage [attrition|e] does to a [regiment|e] or [ship|e] each month."
+ game_concept_attrition_loss_desc: "Sát thương [attrition|e] gây lên một [regiment|e] hay [ship|e] mỗi tháng."
  
  game_concept_attrition: "Hao tổn"
- game_concept_attrition_desc: "Attrition is applied at the start of each month, which for [regiments|e] means that people die, while for [ships|e] it also damages the actual ship. Some attrition is [non_avoidable_attrition|e] and the main sources for attrition include the following:\n$BULLET_WITH_TAB$[army|e] without [food|e]\n$BULLET_WITH_TAB$Total [unit_weight|e] in [location|e] above [supply_limit|e]\n$BULLET_WITH_TAB$[winter|e], [topography|e], [vegetation|e], or [climate|e]"
+ game_concept_attrition_desc: "Hao tổn được tính vào đầu mỗi tháng: với [regiments|e] là người chết, còn với [ships|e] thì thân thuyền cũng hư hại. Một số là [non_avoidable_attrition|e], và các nguyên nhân hao tổn chính gồm:\n$BULLET_WITH_TAB$[army|e] không có [food|e]\n$BULLET_WITH_TAB$Tổng [unit_weight|e] tại [location|e] vượt [supply_limit|e]\n$BULLET_WITH_TAB$[winter|e], [topography|e], [vegetation|e] hoặc [climate|e]"
 
  
  game_concept_supply_limit: "Giới hạn tiếp tế"
- game_concept_supply_limit_desc: "This is the maximum [unit_weight|e] that a [location|e] can supply without causing additional [food_consumption|e] to the [army|e]."
+ game_concept_supply_limit_desc: "[unit_weight|e] tối đa mà một [location|e] có thể cung ứng mà không làm [army|e] tốn thêm [food_consumption|e]."
  
  game_concept_supply_weight: "Tải trọng đơn vị"
  game_concept_supply_weight_desc: "$game_concept_unit_weight_desc$"
 
  game_concept_unit_weight: "Tải trọng đơn vị"
- game_concept_unit_weight_desc: "This is an accumulated value that depends on the current [strength|e] of the [regiment|e] and which [unit_type|e] it is.\nThis is compared directly to the [supply_limit|e] in the current [location|e] when calculating [attrition|e]."
+ game_concept_unit_weight_desc: "Giá trị tích lũy tùy vào [strength|e] hiện tại của [regiment|e] và [unit_type|e] của nó.\nNó được so trực tiếp với [supply_limit|e] tại [location|e] hiện tại khi tính [attrition|e]."
  
 
  game_concept_loot: "Cướp phá"
  game_concept_looted: "Bị cướp phá"
- game_concept_loot_desc: "When [armies|e] [occupy|e] [locations|e] they will steal [gold|e] from it, and give the [location|e] [ShowModifier('looted')] [modifier|e] for about #V 12#! months."
+ game_concept_loot_desc: "Khi [armies|e] [occupy|e] [locations|e], chúng sẽ cướp [gold|e] tại đó và để lại cho [location|e] [modifier|e] [ShowModifier('looted')] trong khoảng #V 12#! tháng."
 
  
  game_concept_reinforce: "Bổ sung quân số"
  game_concept_reinforced: "Đã bổ sung quân số"
  game_concept_reinforcement: "Bổ sung quân số"
- game_concept_reinforce_desc: "When a [regiment|e] is below its [maximum_strength|e], it will attempt to reinforce, by drawing [manpower|e] and [gold|e] from its [country|e]. Only a [regular_regiment|e] can reinforce, and unless in a [friendly|e] [location|e] it will not be possible."
+ game_concept_reinforce_desc: "Khi một [regiment|e] thấp hơn [maximum_strength|e], nó sẽ tìm cách bổ sung bằng cách rút [manpower|e] và [gold|e] từ [country|e]. Chỉ [regular_regiment|e] được bổ sung, và chỉ khi ở [location|e] [friendly|e]."
 
  game_concept_repair: "Repair"
  game_concept_repaired: "Repaired"
@@ -2265,17 +2265,17 @@
  
 
  game_concept_naval_damage: "Sát thương hải chiến"
- game_concept_naval_damage_desc: "This impacts how much damage [ships|e] can take or do during [combat|e]."
+ game_concept_naval_damage_desc: "Ảnh hưởng đến sát thương [ships|e] chịu hoặc gây ra trong [combat|e]."
  game_concept_damage_taken: "Damage Taken"
  game_concept_damage_taken_desc: "During a [battle|e], a [regiment|e] or [ship|e] will take damage both to their [morale|e] and [strength|e]. The amount depends on the [combat_power|e], [strength|e], and other statistics of the enemy, while attributes like [experience|e], [strength_damage_taken|e], or [morale_damage_taken|e] can reduce it."
  game_concept_strength_damage_taken: "Strength Damage Taken"
  game_concept_strength_damage_taken_desc: "This impacts the amount of damage a unit takes in [combat|e]. For [ships|e], it is the damage to the actual [ship|e], while for [regiments|e] this determines how much [manpower|e] dies from combat."
  game_concept_morale_damage_taken: "Tổn thất sĩ khí phải chịu"
- game_concept_morale_damage_taken_desc: "This impacts the amount of damage to [morale|e] a unit takes in [combat|e]."
+ game_concept_morale_damage_taken_desc: "Ảnh hưởng đến mức tổn thương [morale|e] một đơn vị phải chịu trong [combat|e]."
  game_concept_strength_damage_done: "Strength Damage Done"
  game_concept_strength_damage_done_desc: "This impacts the amount of damage dealt to an enemy. For [ships|e], this damages the actual [ship|e], while for [regiments|e] this determines how much [manpower|e] they will kill."
  game_concept_morale_damage_done: "Tổn thất sĩ khí gây ra"
- game_concept_morale_damage_done_desc: "This impacts the amount of damage dealt to the [morale|e] of an enemy in [combat|e]."
+ game_concept_morale_damage_done_desc: "Ảnh hưởng đến mức tổn thương gây ra cho [morale|e] của địch trong [combat|e]."
  game_concept_movement_speed: "Movement Speed"
  game_concept_movement_speed_desc: "This value determines how fast a [unit|e] moves across the map."
 
@@ -2284,7 +2284,7 @@
  game_concept_discipline_desc: "Ảnh hưởng đến cả sát thương một [regiment|e] gây ra trong [combat|e] lẫn [damage_taken|e]. Kỷ luật càng cao, sát thương gây ra càng lớn và [damage_taken|e] càng ít."
 
  game_concept_military_tactics: "Chiến thuật quân sự"
- game_concept_military_tactics_desc: "This reduces the [damage_taken|e] of a [regiment|e] in [combat|e]."
+ game_concept_military_tactics_desc: "Giảm [damage_taken|e] của một [regiment|e] trong [combat|e]."
 
  game_concept_combined_arms: "Combined Arms"
  game_concept_combined_arms_desc: "[armies] and [navies] with balanced compositions of [unit_categories|e] receive a bonus to their [combat_power|e] in [battle|e] for each additional category involved. The strenght of the bonus may vary depending on technology and other sources.\n\nIn order to benefit from the Combined Arms bonus, an [army] cannot have #W 50%#! or more [regiments|e] of the same category. Examples of different [unit_categories|e] are [ShowUnitCategoryName('navy_light_ship')] and [ShowUnitCategoryName('navy_heavy_ship')], or [ShowUnitCategoryName('army_light_infantry')] and [ShowUnitCategoryName('army_heavy_cavalry')]."
@@ -2308,7 +2308,7 @@
 
  game_concept_child_education: "Giáo dưỡng con trẻ"
  game_concept_education: "Giáo dục"
- game_concept_child_education_desc: "[children|e] can be given an education from the age of #Y 3#!. This will determine how their [abilities|e] improve over time.\n\nEvery month a [child] has a [GetDefine('NCharacter','MONTHLY_STAT_INCREASE_CHANCE_FOR_CHILD')|Y]% chance to increase their [abilities] according to their education."
+ game_concept_child_education_desc: "Có thể cho [children|e] theo học từ năm #Y 3#! tuổi. Việc học quyết định [abilities|e] của chúng tiến bộ ra sao theo thời gian.\n\nMỗi tháng một [child] có [GetDefine('NCharacter','MONTHLY_STAT_INCREASE_CHANCE_FOR_CHILD')|Y]% cơ hội tăng [abilities] theo nền giáo dưỡng của mình."
 
  game_concept_exploration: "Exploration"
  game_concept_explorations: "Explorations"
@@ -2355,7 +2355,7 @@
  game_concept_treasury_desc: "This is the amount of [gold|e] a [country|e] has. If it goes negative, a [loan|e] will automatically be taken. If no more [loans] can be taken, the country will go [bankrupt|e]."
  game_concept_minting: "Đúc tiền"
  game_concept_mint: "Đúc tiền"
- game_concept_minting_desc: "Minting is a way to increase our [treasury|e] at the cost of [inflation|e]. If we do not mint any coins, our [inflation] may decrease."
+ game_concept_minting_desc: "Đúc tiền là cách làm đầy [treasury|e], đổi lại bằng [inflation|e]. Nếu không đúc đồng nào, [inflation] của ta có thể giảm."
  game_concept_annexation: "Annexation"
  game_concept_annexations: "Annexations"
  game_concept_annex: "Annex"
@@ -2380,13 +2380,13 @@
 
 
  game_concept_army_maintenance: "Quân phí lục quân"
- game_concept_army_maintenance_desc: "We need to pay, equip, feed, and clothe our [armies|e], or they will not be very effective. Army Maintenance is a way of measuring how many [gold|e] we are diverting towards making sure our [armies] have everything they need. Without this, [morale|e] will suffer, and our troops will be less effective."
+ game_concept_army_maintenance_desc: "Ta phải trả lương, trang bị, nuôi ăn và may mặc cho [armies|e], bằng không quân đội sẽ chẳng hữu hiệu. Quân phí lục quân đo lượng [gold|e] ta dành để [armies] có đủ mọi thứ cần dùng. Thiếu nó, [morale|e] sẽ suy sụp và quân ta kém thiện chiến."
 
  game_concept_navy_maintenance: "Quân phí hải quân"
- game_concept_navy_maintenance_desc: "It is lovely when we have a grand, shiny fleet of [ships|e] ready to set sail. These vessels do not just maintain themselves, though: [gold|e] must be spent on keeping them shipshape. Navy Maintenance is a way of measuring how many resources we are diverting towards keeping our ships in good condition.\n\nAt lower maintenance, [morale|e] will suffer, and our ships will be less effective, both in combat and at increasing [maritime_presence|e]."
+ game_concept_navy_maintenance_desc: "Thật đẹp mắt khi ta có một hạm đội [ships|e] hùng tráng, sáng ngời, sẵn sàng giương buồm. Song thuyền bè chẳng tự giữ gìn được: phải chi [gold|e] để chúng luôn chỉnh tề. Quân phí hải quân đo nguồn lực ta dành để giữ thuyền trong tình trạng tốt.\n\nNếu cắt giảm, [morale|e] sẽ suy sụp và thuyền ta kém hữu hiệu, cả khi giao chiến lẫn khi tăng [maritime_presence|e]."
  
  game_concept_fort_maintenance: "Phí duy trì pháo đài"
- game_concept_fort_maintenance_desc: "[forts|e] are useful for repelling invading [armies|e], but they use [gold|e] in upkeep to make sure they are capable of doing their job. Fort Maintenance is a measure of how many resources a [country|e] is diverting towards ensuring their [forts|e] are in good shape. The more resources spent, the more effective the forts will be."
+ game_concept_fort_maintenance_desc: "[forts|e] có ích để đẩy lui [armies|e] xâm lăng, nhưng tốn [gold|e] duy trì để luôn đủ sức làm tròn phận sự. Phí duy trì pháo đài đo nguồn lực một [country|e] dành để [forts|e] luôn vững chãi. Chi càng nhiều, pháo đài càng hữu hiệu."
 
  game_concept_cultural_maintenance: "Investing in Culture"
  game_concept_cultural_maintenance_s: "Culture Investment"
@@ -2396,28 +2396,28 @@
  game_concept_colonial_maintenance_desc: "It costs [gold|e] to send ships, people, and supplies to maintain a [colonial_charter|e]. This cost is represented here."
 
  game_concept_mercenary_income: "Thu nhập lính đánh thuê"
- game_concept_mercenary_income_desc: "This is the [gold|e] we get from renting our [armies|e] or [navies|e] as [mercenaries|e] to other [countries|e]."
+ game_concept_mercenary_income_desc: "Số [gold|e] ta thu được nhờ cho các [countries|e] khác thuê [armies|e] hay [navies|e] làm [mercenaries|e]."
 
  game_concept_mercenary_expense: "Chi phí thuê lính"
- game_concept_mercenary_expense_desc: "This is our cost from hiring [mercenaries|e] to fight for us."
+ game_concept_mercenary_expense_desc: "Chi phí ta bỏ ra thuê [mercenaries|e] chiến đấu cho mình."
 
  game_concept_subsidy_expense: "Trợ cấp công trình"
- game_concept_subsidy_expense_desc: "Some [buildings|e] may not be profitable, but we need the [goods|e] they produce for other reasons. Those buildings can be given a [subsidy|e]."
+ game_concept_subsidy_expense_desc: "Một số [buildings|e] có thể không sinh lời, nhưng ta cần [goods|e] chúng làm ra vì lẽ khác. Những công trình ấy có thể được [subsidy|e]."
 
  game_concept_subsidy: "Trợ cấp"
  game_concept_subsidies: "Các khoản trợ cấp"
  game_concept_subsidy_desc: "Khi một [building|e] không sinh lời, nó sẽ không mua [goods|e] cần dùng và ngừng hoạt động. [country|e] có thể trợ cấp [building], cấp đủ [gold|e] mỗi tháng để công trình tồn tại."
 
  game_concept_exploration_expense: "Phí thám hiểm"
- game_concept_exploration_expense_desc: "[exploration|e] missions have a maintenance cost that can be reduced by some [advances|e], [laws|e], and [privileges|e], as well as by the [explorer|e]'s [adm|e] ability."
+ game_concept_exploration_expense_desc: "Các chuyến [exploration|e] có chi phí duy trì, có thể giảm nhờ một số [advances|e], [laws|e], [privileges|e], cùng năng lực [adm|e] của [explorer|e]."
  
  game_concept_diplomatic_income: "Thu nhập ngoại giao"
  game_concept_diplomatic_income_s: "Ngoại giao"
- game_concept_diplomatic_income_desc: "This is the amount entering our [treasury|e] from other [countries|e], whether they like it or not."
+ game_concept_diplomatic_income_desc: "Số tiền chảy vào [treasury|e] của ta từ các [countries|e] khác, dù họ muốn hay không."
 
  game_concept_diplomatic_expense: "Chi tiêu ngoại giao"
  game_concept_diplomatic_expense_s: "Ngoại giao"
- game_concept_diplomatic_expense_desc: "Whether by [treaty|e] or by force, this is the amount being extracted from our [treasury|e] by other [countries|e]."
+ game_concept_diplomatic_expense_desc: "Dù do [treaty|e] hay do cưỡng bức, đây là số tiền các [countries|e] khác rút khỏi [treasury|e] của ta."
 
  game_concept_stability_investment: "Stability Investment"
  game_concept_stability_investment_s: "Stability"
@@ -2489,7 +2489,7 @@
 
  game_concept_gold: "Ducat"
  game_concept_gold_i: "@gold!"
- game_concept_gold_desc: "Representing liquid wealth, it is the primary form of currency in every [country|e]. The amount of Ducats that a [country] currently owns is its [treasury|e].\n\nDucats can be generated through [taxes|e] from [estates|e] and [subjects|e], and are spent on almost everything, from constructing [buildings|e] to maintaining [armies|e]. They change hands through the purchase and sale of [food|e] and [goods|e], and can be invested into [stability|e] and the [court|e]."
+ game_concept_gold_desc: "Đại diện cho của cải lưu động, đây là đơn vị tiền tệ chính ở mọi [country|e]. Số Ducat một [country] đang có là [treasury|e] của nước ấy.\n\nDucat sinh ra từ [taxes|e] thu của [estates|e] và [subjects|e], và được chi cho hầu như mọi việc, từ xây [buildings|e] đến nuôi [armies|e]. Chúng đổi chủ qua việc mua bán [food|e] và [goods|e], và có thể đầu tư vào [stability|e] cùng [court|e]."
  
 
  game_concept_improve_relations: "Improve Relations"
@@ -2540,7 +2540,7 @@
  game_concept_subsidization: "Sự trợ cấp"
  game_concept_subsidize: "Trợ cấp"
  game_concept_subsidized: "Được trợ cấp"
- game_concept_subsidization_desc: "Some production [buildings|e] may have their financial losses [subsidized|e] by their [owner|e]. Any [gold|e] losses that such a building may be incurring will be paid directly from the [country|e]'s [balance|e], allowing it to operate as normal."
+ game_concept_subsidization_desc: "Một số [buildings|e] sản xuất có thể được [owner|e] [subsidized|e] khoản lỗ. Mọi khoản [gold|e] thua lỗ của công trình ấy sẽ được trả thẳng từ [balance|e] của [country|e], để nó hoạt động như thường."
 
  game_concept_special_status: "Special Status"
  game_concept_special_statuses: "Special Statuses"
@@ -2571,7 +2571,7 @@
  game_concept_hre_electoral_college_desc: "The $game_concept_hre_electoral_college$ consists of the [ShowSpecialStatusNamePlural('elector')] of the [GetUniqueInternationalOrganization('hre').GetName].\n\nThe law of the [ShowLawName('golden_bull')] influences the way [ShowSpecialStatusNamePluralWithNoTooltip('elector')] cast their vote due to the following factors:\n- the influence of the [country_rank|e] is established\n- the influence of [opinion|e] is halved\n- the influence of the [great_power_score|e] is quadrupled"
 
  game_concept_trade_range: "Tầm thương mại" 
- game_concept_trade_range_desc: "Defines how far a [country|e] can trade without extra cost. Routes within $game_concept_trade_range$ have no additional transport penalty. Routes that exceed it remain possible, but transport costs increase with the distance beyond the range limit.\n\nA larger $game_concept_trade_range$ makes long-haul routes — such as colonial goods from the New World or spices from Asia — more affordable by pushing more of each route into the free zone.\n\n$game_concept_trade_range$ can be increased primarily through [advances|e], although some [laws|e], [privileges|e] and [reforms|e] may affect it too."
+ game_concept_trade_range_desc: "Quy định một [country|e] giao thương được bao xa mà không tốn thêm. Tuyến trong $game_concept_trade_range$ không chịu phụ phí vận chuyển. Tuyến vượt quá vẫn lập được, nhưng phí vận chuyển tăng theo quãng vượt.\n\n$game_concept_trade_range$ càng lớn, các tuyến đường dài như hàng thuộc địa từ Tân Thế Giới hay hương liệu từ Á châu càng đỡ tốn, vì phần lớn hơn của tuyến nằm trong vùng miễn phí.\n\nCó thể tăng $game_concept_trade_range$ chủ yếu nhờ [advances|e], tuy một số [laws|e], [privileges|e] và [reforms|e] cũng có thể tác động."
 
  game_concept_parliament: "Nghị viện" 
  game_concept_parliament_desc: "Một [country|e] có thể triệu các [estates|e] họp $game_concept_parliament$ để giải quyết [parliament_issue|e] của họ, đồng thời có cơ hội lập [casus_belli|e], tăng [taxes|e], tăng [army_levies|e] và [navy_levies|e], hoặc sửa đổi [laws|e] hiện hành. [estate|e] nào cũng có thể nêu [parliament_agenda|e] đòi giải quyết trước khi chịu ủng hộ.\n\n$game_concept_parliament$ có thể họp tại [capital|e] hoặc một [location|e] khác, miễn là thành thị, thị trấn hay [province_capital|e], và có hơn một [proximity|e]; nơi đăng cai được hưởng vài lợi ích nhỏ. Nếu [location] bị [occupied|e], $game_concept_parliament$ sẽ thất bại.\n\n[international_organizations|e] như [GetUniqueInternationalOrganization('hre').GetName] cũng có thể có $game_concept_parliament$. Tuy nhiên, thể thức nghị viện tùy loại Tổ chức, vì có nơi đòi hỏi sự ủng hộ của các [members|e] thuộc một [special_status|e] nhất định cùng [special_status_power|e] của họ mới thông qua được."
@@ -2646,7 +2646,7 @@
  game_concept_natural_harbor_suitability_desc: "How well the [location|e] naturally lends itself to the docking of ships and loading/unloading of men and material, before any man-made improvements. It makes port [buildings|e] cheaper to construct, and improves [harbor_capacity|e]."
 
  game_concept_harbor_capacity: "Sức chứa bến cảng"
- game_concept_harbor_capacity_desc: "Harbor Capacity reduces the cost of going from sea to land and vice versa in the [proximity|e] and [trade|e] calculations.\n\nThe Harbor Capacity of a [location] depends mainly on its [natural_harbor_suitability|e], but many port-related [buildings|e] can also increase it greatly."
+ game_concept_harbor_capacity_desc: "Sức chứa bến cảng giảm chi phí chuyển từ biển lên bộ và ngược lại khi tính [proximity|e] và [trade|e].\n\nSức chứa bến cảng của một [location] chủ yếu tùy vào [natural_harbor_suitability|e], song nhiều [buildings|e] liên quan đến cảng cũng có thể làm tăng đáng kể."
 
  game_concept_payment: "Payment"
  game_concept_payments: "Payments"
@@ -2665,13 +2665,13 @@
  game_concept_hidden_desc: "A [unit|e] positioned inside the [fow|e] is [hidden] to other [countries|e].\n\nWhen a [unit] is hidden, other [countries] will not even be aware of its existence, let alone have info on its composition.\n\nHidden [units] receive no direct [combat|e] bonus, but ambushes can often give a strategic edge."
  
  game_concept_location_importance: "Tầm quan trọng của địa điểm"
- game_concept_location_importance_desc: "This is determined based on a multitude of factors such as the [location|e]'s harbor suitability, its [population|e] size, how many [roads|e] lead to it, how many [buildings|e] it has, whether or not it is our [capital|e], if it has a [ShowBuildingTypeName('castle')], as well as its [market_access|e]."
+ game_concept_location_importance_desc: "Được định theo nhiều yếu tố như độ thuận lợi làm cảng của [location|e], quy mô [population|e], số [roads|e] dẫn đến, số [buildings|e], có phải [capital|e] của ta hay không, có [ShowBuildingTypeName('castle')] hay không, cùng [market_access|e]."
 
  game_concept_monthly_income_trade_and_tax: "Thu nhập thương mại và thuế hàng tháng"
- game_concept_monthly_income_trade_and_tax_desc: "This is the monthly [income|e] from [trading|e] and [taxes|e] combined."
+ game_concept_monthly_income_trade_and_tax_desc: "[income|e] hằng tháng từ [trading|e] và [taxes|e] gộp lại."
 
  game_concept_monthly_manpower: "Nhân lực hàng tháng"
- game_concept_monthly_manpower_desc: "This is the monthly gain of new [manpower|e] for the [country|e]."
+ game_concept_monthly_manpower_desc: "Lượng [manpower|e] mới [country|e] thu được mỗi tháng."
 
  game_concept_revolutionary: "Revolutionary"
  game_concept_revolution: "Revolution"
