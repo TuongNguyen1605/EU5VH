@@ -20,7 +20,7 @@
  decline_of_majapahit.4.b: "Dùng vàng xoa dịu quân nổi loạn."
  
  decline_of_majapahit.5.title: "Kẻ tiếm vị thách thức ngai vàng"
- decline_of_majapahit.5.desc: "Những cuộc tranh chấp quyền kế vị đã trở thành chuyện thường tình tại [ROOT.GetCountry.GetName]. Lần này, một vương tử tên [target_character.GetName] đã tập hợp quân đội và bắt đầu hành quân về kinh đô nhằm lật đổ [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ decline_of_majapahit.5.desc: "Những cuộc tranh chấp quyền kế vị đã trở thành chuyện thường tình tại [ROOT.GetCountry.GetName]. Lần này, một vương tử tên [target_character.GetName] đã tập hợp quân đội và bắt đầu cuộc hành quân của [target_character.GetHerHis] về kinh đô nhằm lật đổ [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  decline_of_majapahit.5.a: "Chúng ta sẽ nghiền nát tên phản loạn này."
  
  maj_every_pop_in_capital_province: "Mọi [pop|e] trong [province|e] đặt [capital|e], [ROOT.GetCountry.GetCapital.GetProvince.GetName]:"
