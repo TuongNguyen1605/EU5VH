@@ -1,0 +1,52 @@
+﻿l_english:
+ ciompi_revolt.1.title: "Cuộc khởi nghĩa Ciompi"
+ ciompi_revolt.1.desc: "Tiếng chuông nhà thờ vang lên báo động khi hàng nghìn nông dân và thương nhân bất mãn tràn ngập đường phố [target_location.GetName], thuộc [target_location.GetArea.GetName]. Cuộc nổi dậy quy mô lớn của tầng lớp bình dân chống lại chính quyền đầu sỏ cầm quyền bắt nguồn từ những bất bình về xã hội và kinh tế, trong đó có thuế khóa nặng nề cùng điều kiện lao động khắc nghiệt. Những người Ciompi, phần lớn là thợ len cùng các nghệ nhân thủ công khác, đòi được đại diện về chính trị và có thêm quyền lợi. Cuộc nổi dậy có nguy cơ dẫn đến một cuộc cải tổ tạm thời chính quyền Florence, trừ phi bị giới tinh hoa cầm quyền đàn áp."
+ ciompi_revolt.1.a: "Những ngày tháng gian nan đang chờ đợi phía trước..."
+
+ ciompi_revolt.2.title: "Gente Nuova"
+ ciompi_revolt.2.desc: "Giữa thời cuộc biến động của năm [GetCurrentYear], một thế hệ thương nhân di cư và thị dân mới, mang tên #italic Gente Nuova#!, đã nổi lên thành một phe phái chính trị trong giới chính sự của chúng ta. Họ nổi tiếng với những tư tưởng tiến bộ, chủ trương cải cách chính trị và xã hội, nhằm thách thức nền chính trị đầu sỏ đang thống trị và kiến lập một chính quyền bao dung hơn. Từng ngày trôi qua, họ càng nhận được sự ủng hộ của tầng lớp trung lưu và bình dân, vốn bất mãn với cơ cấu quyền lực hiện hữu. Ảnh hưởng của phe phái này không ngừng gia tăng khi họ nỗ lực cổ súy viễn kiến về một xã hội công bằng hơn."
+ ciompi_revolt.2.a: "Chúng ta sẵn lòng bảo trợ thế hệ doanh nhân mới."
+ ciompi_revolt.2.b: "Giữa lúc nguy biến, chúng ta không thể kham nổi việc này!"
+ ciompi_revolt.2.c: "[target_character.GetNameWithNoTooltip] sẽ thương lượng những điều khoản tốt hơn."
+
+ ciompi_revolt.3.title: "The #italic Popolo Minuto#!"
+ ciompi_revolt.3.desc: "Trong các cuộc khởi nghĩa Ciompi năm [GetCurrentYear], một phe phái mới gồm những thị dân bất mãn, mang tên #italic Popolo Minuto#!, đã hình thành. Gồm những người lao động và nghệ nhân thuộc tầng lớp bình dân, họ tham gia cuộc nổi dậy để phản đối chính quyền đầu sỏ, giữ vai trò nổi bật trong thời buổi bất định này. #italic Popolo Minuto#! mong muốn điều kiện lao động được cải thiện, tiền công cao hơn và có tiếng nói lớn hơn trong chính sự. Họ nổi tiếng với việc tham gia giao tranh trên đường phố và các cuộc biểu tình, đấu tranh đòi quyền lợi và yêu cầu một xã hội công bằng hơn. Sự tham gia của họ phơi bày những bất bình đẳng xã hội và kinh tế mà tầng lớp bình dân phải gánh chịu trong thời kỳ khởi nghĩa Ciompi."
+ ciompi_revolt.3.a: "Cần cấp một khoản ngân quỹ để bảo đảm lòng trung thành của họ."
+ ciompi_revolt.3.b: "Họ cũng phải thắt lưng buộc bụng..."
+ ciompi_revolt.3.c: "Dân chúng đặt lòng tin nơi [target_character.GetNameWithNoTooltip]!"
+
+ ciompi_revolt.4.title: "Sự lan rộng của #italic Miserabiles#!"
+ ciompi_revolt.4.desc: "Gồm những kẻ khốn cùng nhất trong xã hội, nhóm người được gọi là #italic Miserabiles#! đã tham gia cuộc nổi dậy bên cạnh #italic Popolo Minuto#!. Họ đòi được cứu trợ khỏi cảnh nghèo đói và bần cùng cùng cực, cũng như một sự phân phối của cải công bằng hơn. Họ thường góp mặt trong các cuộc phản kháng và biểu tình, mong mỏi những cải cách xã hội và kinh tế để cải thiện cảnh sống khốn khó. Sự hiện diện của họ cho thấy tình cảnh tuyệt vọng của những thành viên bị gạt ra bên lề xã hội nhất trong thời kỳ biến động của các cuộc khởi nghĩa Ciompi."
+ ciompi_revolt.4.a: "Chúng ta phải giảm nhẹ nỗi khổ của họ..."
+ ciompi_revolt.4.b: "Họ phải tự lo lấy thân!"
+ ciompi_revolt.4.c: "Quyền hành của [target_character.GetNameWithNoTooltip] sẽ chăm lo cho tất cả."
+
+ ciompi_revolt.5.title: "Người lao động bỏ xứ vì gánh nặng thuế khóa"
+ ciompi_revolt.5.desc: "Do những khoản chi phí tích tụ trong vài năm qua, người lao động đang rời bỏ lãnh thổ của chúng ta vì thuế khóa quá nặng nề. Chính sách đánh thuế hà khắc của chính quyền đầu sỏ đã trở nên không thể chịu đựng nổi đối với giới lao động, thậm chí cả thương nhân tại các hải cảng của chúng ta. Trước cảnh kinh tế khó khăn, nhiều người chọn rời bỏ quê nhà để tìm kiếm cơ hội tốt đẹp hơn ở nơi khác. Làn sóng ly hương của người lao động càng làm trầm trọng thêm những căng thẳng xã hội và kinh tế trong [ROOT.GetCountry.GetName], thổi bùng hơn nữa những bất bình dẫn đến cuộc khởi nghĩa."
+ ciompi_revolt.5.a: "Cứ để họ đi."
+ ciompi_revolt.5.b: "Chúng ta có thể bồi thường cho họ."
+ ciompi_revolt.5.c: "[target_character.GetNameWithNoTooltip] quả là một vị quân chủ nhân từ..."
+ ciompi_revolt_allowed_migration_effect_tt: "Do chính sách cho phép [migration|e] của [ShowPopTypeName('peasants')] hoặc [ShowPopTypeName('laborers')], số lượng [pops|e] di cư sẽ tăng lên"
+
+ ciompi_revolt.6.title: "Những thế lực đương quyền"
+ ciompi_revolt.6.desc: "Nhận thấy những bất bình của tầng lớp bình dân, nhiều cố vấn của [target_character.GetName] yêu cầu [target_character.GetSheHe] tìm cách làm suy yếu ảnh hưởng của chính quyền đầu sỏ và giải quyết những chênh lệch xã hội, kinh tế bằng cách thách thức các thành trì quyền lực quý tộc trong quốc gia. Một loạt biện pháp cải cách chính trị và trao quyền đại diện cho giới lao động đã được hoạch định tỉ mỉ, trong khi thế lực của từng quý tộc riêng lẻ ngày càng lớn mạnh giữa cuộc khủng hoảng này. Bằng cách thách thức quyền lực và ảnh hưởng của họ, chúng ta sẽ hướng tới việc kiến lập một xã hội công bằng hơn và xoa dịu những bất bình đã châm ngòi cuộc khởi nghĩa."
+ ciompi_revolt.6.a: "Tạm thời, cứ để họ giữ các quyền lợi..."
+ ciompi_revolt.6.b: "Hãy thách thức quyền uy của họ!"
+ ciompi_revolt.6.c: "[target_character.GetNameWithNoTooltip] tin vào dân chúng, chứ không phải đám quý tộc giàu sang."
+
+ ciompi_revolt.7.title: "Sức ép và cải cách"
+ ciompi_revolt.7.desc: "Những tàn phá do các cuộc khởi nghĩa Ciompi gây ra đã hằn sâu trong tâm khảm thần dân. Các gia đình phải chịu cảnh đói khát, thị dân tìm đến tội ác và phản loạn, trong khi những kẻ quyền thế và có ảnh hưởng vẫn tiếp tục phồn vinh giữa thời buổi khắc nghiệt. Bởi vậy, nhiều tiếng nói, cả trong lẫn ngoài chính quyền, đã đòi hỏi những cải cách triệt để nhằm giải quyết các yêu cầu về quyền đại diện, trọng dụng nhân tài và công bằng."
+ ciompi_revolt.7.a: "Nông dân phải biết phận mình..."
+ ciompi_revolt.7.b: "Tiếng nói của dân chúng phải được lắng nghe!"
+ ciompi_revolt.7.c: "Lòng nhân từ của [target_character.GetNameWithNoTooltip] được thể hiện rạng ngời!"
+
+ ciompi_revolt.8.title: "Khủng hoảng và đổi thay"
+ ciompi_revolt.8.desc: "Sau một thời gian dài bất ổn và nổi loạn, chúng ta cuối cùng đã vượt qua được những năm tháng thử thách này. Gian nan, thất bại và trở lực chỉ càng tôi luyện ý chí, thúc đẩy chúng ta vươn tới những tầm cao chưa từng đạt được. Thời kỳ bất ổn đã lùi lại phía sau, và chúng ta hướng về tương lai với niềm kỳ vọng, bất kể dưới sự lãnh đạo mới, tương lai ấy sẽ mang đến điều gì."
+ ciompi_revolt.8.a: "Dân chúng ta đã vượt qua những thử thách của lịch sử."
+ ciompi_revolt.8.b: "Chúng ta cần sự lãnh đạo cứng rắn của một bậc quân vương đầy uy quyền!"
+
+ #Custom Tooltips
+ every_location_capital_area_tt: "Mọi [location|e] thuộc quyền sở hữu trong khu vực [target_capital_area.GetName] sẽ nhận được hiệu ứng sau:"
+ random_owned_non_rural_location_tt: "Một địa điểm đô thị ngẫu nhiên thuộc quyền sở hữu sẽ chịu hiệu ứng sau:"
+ end_disaster_tt: "Điều này sẽ chấm dứt [disaster|e] hiện tại"
+ every_location_pops_dissatisfaction_tt: "Dân cư tại mọi [location|e] sẽ chịu hiệu ứng sau:"
