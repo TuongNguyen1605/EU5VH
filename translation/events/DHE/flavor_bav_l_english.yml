@@ -138,13 +138,13 @@
  flavor_bav.30.a.entry: "Một kỷ nguyên mới mở ra cho họ!"
 
  flavor_bav.31.title: "[GetUniqueInternationalOrganization('hre').GetLeaderTitle] khước từ thỉnh cầu"
- flavor_bav.31.entry: "[GetUniqueInternationalOrganization('hre').GetLeaderTitle] khước từ thỉnh cầu"
+ flavor_bav.31.entry: "Thỉnh cầu bị $hre$ khước từ"
  flavor_bav.31.desc: "[emperor_ruler.GetName] đã quyết định không nâng [bavaria_country.GetName] lên địa vị [ShowSpecialStatusName('elector')]. Bất chấp sự ủng hộ trung thành của [bavaria_country.GetNameWithNoTooltip] trong cuộc [ShowSituationName('war_of_religions')], thế cân bằng quyền lực trong [GetInternationalOrganization('hre').GetName] sẽ không thay đổi."
  flavor_bav.31.a: "Dù quyết định ra sao, chúng ta vẫn sẽ tự cường."
 
  flavor_bav.32.title: "Chúng ta mất địa vị $elector$!"
  flavor_bav.32.entry: "$flavor_bav.32.title$"
- flavor_bav.32.desc: "Quyết định của [emperor_ruler.GetName] đã tước bỏ phẩm hàm [ShowSpecialStatusName('elector')] của chúng ta. Hội đồng Tuyển hầu của [GetInternationalOrganization('hre').GetName] nay chào đón [bavaria_country.GetName] với tư cách Tuyển hầu mới nhất. Điều này đánh dấu một thay đổi trọng đại trong thế cân bằng quyền lực."
+ flavor_bav.32.desc: "Quyết định của [emperor_ruler.GetName] đã tước bỏ địa vị [ShowSpecialStatusName('elector')] và phẩm hàm [ShowSpecialStatusName('elector')] của chúng ta. Hội đồng Tuyển hầu của [GetInternationalOrganization('hre').GetName] nay chào đón [bavaria_country.GetName] với tư cách Tuyển hầu mới nhất. Điều này đánh dấu một thay đổi trọng đại trong thế cân bằng quyền lực."
  flavor_bav.32.a: "Thanh danh của chúng ta đã bị tổn hại."
 
  flavor_bav.33.title: "Tái thiết [ShowBuildingTypeNameWithNoTooltip('herrenchiemsee_abbey')]"
@@ -208,12 +208,12 @@
 
  flavor_bav.1300.title: "Di sản của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_bav.1300.entry: "$flavor_bav.1300.title$"
- flavor_bav.1300.desc: "Sau khi [old_ruler.GetName] qua đời, chúng ta phải phân chia lãnh thổ của [old_ruler.GetHerHis] cho các nam thừa kế theo luật lệ của [ShowCultureGroupName('german_group')]. Cái chết của [old_ruler.GetNameWithNoTooltip] đến vào thời điểm bất lợi cho đất nước, khi kế hoạch tái thống nhất $BAV$ của [target_ruler.GetHerHis] đã thất bại ngay ở giai đoạn cuối.\n\nGiờ đây, [target_ruler.GetName] sẽ phải đối đầu với các anh em của [target_ruler.GetHerHis] để khắc phục hậu quả chia cắt và khẳng định chủ quyền của [target_ruler.GetHerHis] trên toàn cõi Bavaria."
+ flavor_bav.1300.desc: "Sau khi [old_ruler.GetName] qua đời, chúng ta phải phân chia lãnh thổ của [old_ruler.GetHerHis] cho các nam thừa kế theo quyền thừa kế của [old_ruler.GetHerHis], chiếu theo luật lệ của [ShowCultureGroupName('german_group')]. Cái chết của [old_ruler.GetNameWithNoTooltip] đến vào thời điểm bất lợi cho đất nước, khi kế hoạch tái thống nhất $BAV$ của [target_ruler.GetHerHis] đã thất bại ngay ở giai đoạn cuối.\n\nGiờ đây, [target_ruler.GetName] sẽ phải đối đầu với các anh em của [target_ruler.GetHerHis] để khắc phục hậu quả chia cắt và khẳng định chủ quyền của [target_ruler.GetHerHis] trên toàn cõi Bavaria."
  flavor_bav.1300.a: "Một nhiệm vụ gian nan!"
 
  flavor_bav.1301.title: "Tái thống nhất [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_bav.1301.entry: "$flavor_bav.1301.title$"
- flavor_bav.1301.desc: "[target_ruler.GetName] cuối cùng đã chiến thắng gia tộc mình và tập trung đủ quyền lực vào tay để xưng làm vị quân chủ duy nhất của [ROOT.GetCountry.GetName]. Sai lầm nghiêm trọng khi chia vùng đất [ROOT.GetCountry.GetCulture.GetName] cho các con trai của [target_ancestor.GetName] nay đã được khắc phục; đất nước sẽ tiến bước trong thống nhất dưới sự dẫn dắt của [target_ruler.GetNameWithNoTooltip]."
+ flavor_bav.1301.desc: "[target_ruler.GetName] cuối cùng đã chiến thắng gia tộc [target_ruler.GetHerHis] và tập trung đủ quyền lực vào tay [target_ruler.GetHerHis] để tự xưng [target_ruler.GetHerselfHimself] là vị quân chủ duy nhất của [ROOT.GetCountry.GetName]. Sai lầm nghiêm trọng khi chia vùng đất [ROOT.GetCountry.GetCulture.GetName] cho các con trai của [target_ancestor.GetName] nay đã được khắc phục; đất nước sẽ tiến bước trong thống nhất dưới sự dẫn dắt của [target_ruler.GetNameWithNoTooltip]."
  flavor_bav.1301.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_bav.1301.a.entry: "$common_string_brilliant$"
 
