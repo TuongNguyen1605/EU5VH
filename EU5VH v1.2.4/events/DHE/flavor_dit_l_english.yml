@@ -1,0 +1,6 @@
+﻿l_english:
+ flavor_dit.1.title: "Đẳng cấp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_dit.1.entry: "$flavor_dit.1.title$"
+ flavor_dit.1.desc: "Những vùng đất do [ShowPopTypeName('peasants')] cai quản ít được thế giới bên ngoài quan tâm; bởi vậy, các cộng đồng tự quản đã hình thành và phát triển, xa rời ảnh hưởng của mọi [ShowPopTypeName('nobles')]. Có lẽ đã đến lúc đoạn tuyệt những mối ràng buộc cuối cùng với trật tự phong kiến tại [ShowContinentName('europe')], và tiếp nhận thể chế [ShowGovernmentReformName('peasant_republic_reform')] vốn đã dẫn dắt chúng ta suốt nhiều thế kỷ."
+ flavor_dit.1.a: "Hòa bình cho những mái lều! Chiến tranh với những cung điện!"
+ flavor_dit.1.b: "Điều này có vẻ quá cấp tiến."
