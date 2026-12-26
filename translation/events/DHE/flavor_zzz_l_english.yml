@@ -1,0 +1,13 @@
+﻿l_english:
+ flavor_zzz.1.title: "Tường thành [target_location.GetNameWithNoTooltip]"
+ flavor_zzz.1.entry: "Tường thành Zazzau"
+ flavor_zzz.1.desc: "Cùng với tinh thần quân sự ngày càng dâng cao tại [ShowRegionName('guinea_region')], [target_location.GetName] đã trở thành trung tâm không chỉ của văn hóa mà còn của xung đột. Vì lẽ đó, [target_character.GetName] mong muốn xây dựng tường thành mang danh [target_character.GetHerHis], để bảo đảm rằng [target_location.GetRank.GetName] sẽ không bao giờ thất thủ."
+ flavor_zzz.1.a: "Hãy bảo vệ [target_location.GetNameWithNoTooltip]."
+ flavor_zzz.1.a.entry: "Hãy bảo vệ [ShowLocationNameWithNoTooltip('zazzau')]."
+ flavor_zzz.1.b: "Không cần thiết phải xây tường thành."
+
+ flavor_zzz.2.title: "[ROOT.GetCountry.GetNameWithNoTooltip] tiến hành chinh phạt"
+ flavor_zzz.2.entry: "$flavor_zzz.2.title$"
+ flavor_zzz.2.desc: "Trước sức mạnh quân sự ngày càng gia tăng của [ROOT.GetCountry.GetName], [target_character.GetName] cùng [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [target_character.GetHerHis] đã sớm hoạch định những bước đi nhằm củng cố thêm thế lực. Họ đề xuất hoặc tiến hành chinh phục các nước láng giềng, hoặc theo đuổi chiến lược phòng thủ, tập trung bảo vệ những thành quả đã giành được."
+ flavor_zzz.2.a: "Tiến lên chinh phục!"
+ flavor_zzz.2.b: "Củng cố những thành quả hiện có."
