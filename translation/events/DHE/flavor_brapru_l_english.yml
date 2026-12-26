@@ -397,7 +397,7 @@
  flavor_brapru.1807.title: "Hiệp ước [wehlau_loc.GetNameWithNoTooltip]"
  flavor_brapru.1807.entry: "Hiệp ước Wehlau Loc"
  flavor_brapru.1807.desc: "Kể từ khi chúng ta kế vị ở [GetCountry('PRU').GetName], chúng ta đã dần dần gia tăng quyền lực so với quốc gia chư hầu một phần của chúng ta ở [GetCountry('PRU').GetDiplomacy.GetOverlord.GetName]. Ngày nay, khi quyền lực tương đối của chúng ta so với [GetCountry('PRU').GetDiplomacy.GetOverlord.GetLongNameWithNoTooltip] thuận lợi hơn bao giờ hết, chúng ta nên đề xuất một hiệp ước giữa hai quốc gia, hứa hẹn hòa bình với [GetCountry('PRU').GetDiplomacy.GetOverlord.GetAdjectiveWithNoTooltip] để đổi lấy việc họ từ bỏ [GetCountry('PRU').GetNameWithNoTooltip] với tư cách là thần dân của họ."
- flavor_brapru.1807.historical_info: "Hiệp ước Wehlau là một hiệp ước nhục nhã giữa Vương quốc Ba Lan và Công quốc Phổ Hohenzollern, theo đó Vương quốc Ba Lan từ bỏ quyền bá chủ đối với Công quốc Phổ, đổi lại nhận được sự hỗ trợ quân sự từ Hohenzollern chống lại người Thụy Điển. Nguyên nhân dẫn đến hiệp ước này là cuộc xâm lược thảm khốc vào Ba Lan, được gọi là #italicĐại hồng thủy Thụy Điển#!."
+ flavor_brapru.1807.historical_info: "Hiệp ước Wehlau là một hiệp ước nhục nhã giữa Vương quốc Ba Lan và Công quốc Phổ Hohenzollern, theo đó Vương quốc Ba Lan từ bỏ quyền bá chủ đối với Công quốc Phổ, đổi lại nhận được sự hỗ trợ quân sự từ Hohenzollern chống lại người Thụy Điển. Nguyên nhân dẫn đến hiệp ước này là cuộc xâm lược thảm khốc vào Ba Lan, được gọi là #italic Đại hồng thủy Thụy Điển#!."
  flavor_brapru.1807.a: "Chúng ta hãy đề xuất ý tưởng này."
  flavor_brapru.1807.b: "Chúng ta sẽ loại bỏ thế lực bá chủ đó vào một dịp khác."
  STATIC_MODIFIER_NAME_PRU_increase_power_projection_rating: "Sự trỗi dậy của Phổ"
