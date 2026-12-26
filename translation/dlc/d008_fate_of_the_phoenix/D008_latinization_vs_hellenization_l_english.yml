@@ -116,7 +116,7 @@
  burghers_upset: "Sự bất động của chúng ta khiến [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] bất mãn"
  inflation_causes_instability: "[inflation|e] tràn lan tác động tiêu cực đến [stability|e] của chúng ta"
  latinization_vs_hellenization.22.title: "Người Thầy Kiêm Bạn Hữu của [target_character_1.GetShortNameWithNoTooltip]"
- latinization_vs_hellenization.22.desc: "[target_character_1.GetName] ngày càng thân thiết với [target_character_2.GetName], người giờ đây không chỉ dạy [target_character_1.GetHerHis] những phép tính và chữ nghĩa căn bản. Có người cho rằng tình bạn này mở mang tầm mắt [target_character_1.GetHerHis], song kẻ khác lo ngại về ảnh hưởng quá mức đối với tương lai của [ROOT.GetCountry.GetFlavorRank]."
+ latinization_vs_hellenization.22.desc: "[target_character_1.GetName] ngày càng thân thiết với [target_character_2.GetName], người giờ đây không chỉ dạy [target_character_1.GetHerHis] những phép tính và chữ nghĩa căn bản. Có người cho rằng tình bạn này giúp mở rộng tầm nhìn, song kẻ khác lo ngại về ảnh hưởng quá mức đối với tương lai của [ROOT.GetCountry.GetFlavorRank]."
  latinization_vs_hellenization.22.a: "Điều tốt đẹp nhất dành cho [target_character_1.GetShortNameWithNoTooltip] bé bỏng của chúng ta!"
  latinization_vs_hellenization.22.b: "[target_character_1.GetSheHe|U] sinh ra để trị vì, chứ không phải để đọc sách!"
  heir_will_receive_more_tutoring_tt: "[target_character_1.GetShortName] thân yêu của chúng ta sẽ được bổ túc việc học, có thể nâng cao [abilities|e] của [target_character_1.GetHerHis]. Điều này có thể ảnh hưởng đến việc hoạch định chính sách của [target_character_1.GetHerHis] nếu [target_character_1.GetSheHe] kế vị ngai vàng."
