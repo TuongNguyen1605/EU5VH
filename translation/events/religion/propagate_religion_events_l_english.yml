@@ -26,7 +26,7 @@
  propagate_religion_events.5.b: "Hãy hỗ trợ họ xây dựng một cộng đồng tốt đẹp hơn."
  propagate_religion.5.b.tt: "Mọi [location|e] trong [target_location.GetArea.GetName] sẽ mất [ShowNamedValue('control_severe_penalty')|+=2%] [control|e] và nhận [ShowModifier('mosque_of_x')] trong #Y 10#! năm"
 
- propagate_religion_events.6.title: "[rank_kingdom_muslim$] của [ROOT.GetCountry.GetNameWithNoTooltip]?"
+ propagate_religion_events.6.title: "$rank_kingdom_muslim$ của [ROOT.GetCountry.GetNameWithNoTooltip]?"
  propagate_religion_events.6.desc: "Khi [ShowReligionGroupName('muslim')] ngày càng trở thành tôn giáo chiếm ưu thế tại [ROOT.GetCountry.GetFlavorRank] của chúng ta, nhiều quan chức triều đình, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng các nhân vật danh giá khác đã bắt đầu tiếp nhận quan niệm về vương quyền, danh xưng và tước hiệu theo Hồi giáo và [ShowLanguageName('arabic_language')]. Trên thực tế, nhiều người đã gọi [ROOT.GetCountry.GetFlavorRank] là một $rank_kingdom_muslim$, dù quốc giáo chính thức của chúng ta vẫn là [ROOT.GetCountry.GetReligion.GetName]. Một số cố vấn của [target_ruler.GetName] nay đề nghị rằng thuận theo xu thế ấy có lẽ là điều khôn ngoan. Nếu chúng ta tự xưng là $rank_kingdom_muslim$, quan hệ với nhiều quốc gia [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] trên thế giới có thể được cải thiện."
  propagate_religion_events.6.a: "Đó là một ý kiến xác đáng."
  sultan_titles_for_non_muslims_tooltip: "Chúng ta sẽ tiếp nhận tước hiệu [ShowReligionGroupAdjective('muslim')], cải thiện quan hệ thêm #G 75#! với mọi [countries|e] [ShowReligionGroupAdjective('muslim')] đã được biết đến."
