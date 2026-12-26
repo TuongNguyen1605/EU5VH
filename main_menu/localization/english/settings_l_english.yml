@@ -148,7 +148,7 @@
  SETTINGS_SINGLE_UNIT_ARMIES: "Đạo quân một đơn vị"
  SETTINGS_SINGLE_UNIT_ARMIES_TOOLTIP: "#T Đạo quân một đơn vị #! Mỗi đạo quân trên bản đồ được biểu thị bằng một đơn vị duy nhất."
  SETTING_SHOW_COMBAT_FLOATING_LOSSES: "Hiển thị số thương vong trong trận"
- SETTING_SHOW_COMBAT_FLOATING_LOSSES_TOOLTIP: "#T Hiển thị số thương vong trong trận#! Khi bật, các con số sẽ nổi phía trên đạo quân trong những trận chiến trên bộ có bạn tham gia. Tắt để ẩn chỉ báo tổn thất quân số."
+ SETTING_SHOW_COMBAT_FLOATING_LOSSES_TOOLTIP: "#T Hiển thị số thương vong trong trận#! Khi bật, các con số sẽ nổi phía trên đạo quân trong những trận trên bộ mà ta tham dự. Tắt để ẩn chỉ báo tổn thất quân số."
  SETTINGS_GRID_TILE_SIZE_TEXT: "Kích thước công trình đô thị"
  SETTINGS_GRID_TILE_SIZE_TEXT_TOOLTIP: "Điều chỉnh kích thước công trình đô thị trên bản đồ 3D."
 
@@ -424,7 +424,7 @@
  SETTING_MONTHLY_AUTOPAUSE: "Tự động tạm dừng hàng tháng"
  SETTING_MONTHLY_AUTOPAUSE_TOOLTIP: "#T $SETTING_MONTHLY_AUTOPAUSE$#!\nTự động tạm dừng trò chơi vào đầu mỗi tháng."
  SETTING_GAME_SPEED_ON_WAR: "Tốc độ trò chơi khi chiến tranh bắt đầu"
- SETTING_GAME_SPEED_ON_WAR_TOOLTIP: "#T $SETTING_GAME_SPEED_ON_WAR$#!\nThay đổi tốc độ trò chơi khi quốc gia của bạn tham chiến."
+ SETTING_GAME_SPEED_ON_WAR_TOOLTIP: "#T $SETTING_GAME_SPEED_ON_WAR$#!\nThay đổi tốc độ trò chơi khi quốc gia tham chiến."
  SETTING_GAME_SPEED_ON_WAR_LEAVE: "Không thay đổi"
  SETTING_GAME_SPEED_ON_WAR_1: "Tốc độ thấp nhất"
  SETTING_GAME_SPEED_ON_WAR_2: "Tốc độ thấp"
@@ -432,7 +432,7 @@
  SETTING_GAME_SPEED_ON_WAR_4: "Tốc độ cao"
  SETTING_GAME_SPEED_ON_WAR_5: "Tốc độ cao nhất"
  SETTING_GAME_SPEED_ON_UNIT_SELECT: "Tốc độ trò chơi khi chọn đơn vị"
- SETTING_GAME_SPEED_ON_UNIT_SELECT_TOOLTIP: "#T $SETTING_GAME_SPEED_ON_UNIT_SELECT$#!\nThay đổi tốc độ trò chơi khi bạn chọn một đơn vị."
+ SETTING_GAME_SPEED_ON_UNIT_SELECT_TOOLTIP: "#T $SETTING_GAME_SPEED_ON_UNIT_SELECT$#!\nThay đổi tốc độ trò chơi khi chọn một đơn vị."
 
  SETTING_ENABLE_PARTICLES: "Bật hiệu ứng hạt"
  SETTING_ENABLE_PARTICLES_TOOLTIP: "#T $SETTING_ENABLE_PARTICLES$\n#!Cho phép tắt hiệu ứng hạt trong trò chơi để cải thiện hiệu năng."

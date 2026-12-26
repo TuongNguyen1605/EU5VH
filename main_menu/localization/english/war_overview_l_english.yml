@@ -10,7 +10,7 @@
  WAR_LATERALVIEW_GRANT_INDEPENDENCE: "Trao độc lập"
  WAR_LATERALVIEW_REIN_IN_SUBJECT: "Kiềm chế nước phụ thuộc"
  WAR_LATERALVIEW_REIN_IN_SUBJECT_TOOLTIP: "Mở đàm phán hòa bình để chấm dứt chiến tranh độc lập mà vẫn giữ [COUNTRY.GetName] làm nước phụ thuộc.\n\nNếu ký hòa ước không trao độc lập, [COUNTRY.GetName] sẽ trở lại thân phận [subject|e]. Cũng có thể đàm phán [white_peace|e] để kết thúc chiến tranh mà không đổi lãnh thổ.\n\n#S Ta có đủ [war_score|e] để buộc [COUNTRY.GetName] chấp nhận hòa bình.#!"
- WAR_LATERALVIEW_GRANT_INDEPENDENCE_THIRD_OUTCOME_HINT: "#S Mẹo: Đây không phải lựa chọn duy nhất. Nếu bạn đàm phán hòa bình không trao độc lập — hoặc đơn giản là thắng cuộc chiến này — [COUNTRY.GetName] sẽ trở lại làm [subject|e] của bạn.#!"
+ WAR_LATERALVIEW_GRANT_INDEPENDENCE_THIRD_OUTCOME_HINT: "#S Mẹo: Đây không phải lựa chọn duy nhất. Nếu đàm phán hòa bình mà không trao độc lập, hoặc đơn giản là thắng cuộc chiến này, [COUNTRY.GetName] sẽ trở lại làm [subject|e] của ta.#!"
  
  WARGOAL_IS_CONTESTED: "@trigger_no! Mục tiêu chiến tranh vẫn đang bị tranh chấp."
  WARGOAL_NOT_MAX_TICKED_ENOUGH_DAYS_PEACE: "Sau khi trôi qua $NEED|Y$ ngày mà mục tiêu chiến tranh không bị tranh chấp, hòa bình trắng có thể được ký và $WHO|Y$ sẽ giữ được $NAME|Y$!\nHiện đã trôi qua $DAYS|G$ ngày."
