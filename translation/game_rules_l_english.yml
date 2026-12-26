@@ -80,10 +80,10 @@
  setting_all_countries_explore_desc: "Mọi [countries|e] trên thế giới có đủ điều kiện sẽ cố gắng [explore|e]."
 
  rule_ai_religious_conversion_rule: "Cải đạo tôn giáo của AI"
- setting_only_within_religion_group: "Chỉ trong nhóm tôn giáo"
+ setting_only_within_religion_group: "Chỉ trong hệ tôn giáo"
  setting_only_within_religion_group_desc: "[countries|e] chỉ cải sang [religion|e] khác thuộc cùng [religion_group|e]."
  setting_free_conversion: "Bất kỳ tôn giáo nào"
- setting_free_conversion_desc: "[countries|e] sẽ cải sang bất kỳ tôn giáo nào có thể nếu điều đó ổn định triều đại của họ, ngay cả khi phải rời khỏi nhóm tôn giáo."
+ setting_free_conversion_desc: "[countries|e] sẽ cải sang bất kỳ tôn giáo nào có thể nếu điều đó ổn định triều đại của họ, ngay cả khi phải rời khỏi hệ tôn giáo."
 
  rule_culture_conversions_rule: "Cải biến văn hóa"
  setting_dynamic_culture: "Quy tắc động"
@@ -98,7 +98,7 @@
  rule_religion_conversions_rule: "Cải đạo tôn giáo"
  setting_dynamic_religion: "Quy tắc động"
  setting_dynamic_religion_desc: "Các quốc gia có thể cải [religion|e] nếu các tiêu chí hiển thị được thỏa mãn."
- setting_religion_group_only: "Chỉ trong nhóm tôn giáo"
+ setting_religion_group_only: "Chỉ trong hệ tôn giáo"
  setting_religion_group_only_desc: "Các quốc gia chỉ có thể cải [religion|e] sang các tôn giáo khác thuộc cùng [religion_group|e]."
  setting_religion_present_in_country: "Hiện diện trong quốc gia"
  setting_religion_present_in_country_desc: "Các quốc gia có thể cải [religion|e] sang bất kỳ tôn giáo nào hiện diện trong quốc gia."
@@ -250,11 +250,11 @@
  setting_do_not_change_speed: "Không"
  setting_do_not_change_speed_desc: "Giữ tốc độ hiện tại khi một cuộc chiến bắt đầu với ít nhất 2 người chơi"
 
- rule_countries_dynastic_naming: "Đổi tên quốc gia theo triều đại"
+ rule_countries_dynastic_naming: "Đổi tên quốc gia theo dòng tộc"
  setting_change_countries_dynastic_naming: "Có"
- setting_change_countries_dynastic_naming_desc: "Các quốc gia mang tên theo triều đại sẽ đổi tên và cờ theo triều đại của quân chủ khi triều đại thay đổi."
+ setting_change_countries_dynastic_naming_desc: "Các quốc gia mang tên theo dòng tộc sẽ đổi tên và cờ theo dòng tộc của quân chủ khi dòng tộc thay đổi."
  setting_do_not_change_countries_dynastic_naming: "Không"
- setting_do_not_change_countries_dynastic_naming_desc: "Các quốc gia mang tên theo triều đại sẽ không đổi tên và cờ, bất kể triều đại nào đang trị vì."
+ setting_do_not_change_countries_dynastic_naming_desc: "Các quốc gia mang tên theo dòng tộc sẽ không đổi tên và cờ, bất kể dòng tộc nào đang trị vì."
 
  rule_inmersion_mode: "Chế độ Nhập vai"
  setting_inmersion_mode_show_events: "Cho phép duyệt Sự kiện Lịch sử"

@@ -59,7 +59,7 @@
  diplomatic_status_giving_inheritance_contract_tooltip: "#T Đã trao hợp đồng thừa kế#!\nQuốc gia này đã trao quyền kế vị theo [inheritance_contract|e] cho các [countries|e] sau."
  diplomatic_status_receiving_inheritance_contract_name: "Hợp đồng thừa kế"
  diplomatic_status_receiving_inheritance_contract_tooltip: "#T Hợp đồng thừa kế#!\nQuốc gia này đang giữ [inheritance_contract|e] với các [countries|e] sau, bảo đảm quyền thừa kế nếu nhà cai trị của họ qua đời mà không có người kế vị."
- inheritance_contract_same_culture_group: "Di sản văn hóa chung giúp củng cố niềm tin vào thỏa thuận này."
+ inheritance_contract_same_culture_group: "Di sản văn hóa chung giúp củng cố tín nhiệm vào thỏa thuận này."
  inheritance_contract_hre_members: "Cả hai bên đều là thành viên của [holy_roman_empire|e], nơi [inheritance_contracts|e] là một truyền thống pháp lý lâu đời."
  inheritance_contract.1.title: "Đã đạt được hợp đồng thừa kế"
  inheritance_contract.1.desc: "Ta đã trả tiền cho [SCOPE.sCountry('contract_partner').GetName] để giành quyền thừa kế vương quốc của họ nếu [SCOPE.sCountry('contract_partner').GetGovernment.GetRuler.GetName] qua đời mà không có người kế vị. Đây là một khoản đầu tư lớn, nhưng lợi ích tiềm năng là vô cùng to lớn."

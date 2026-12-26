@@ -44,7 +44,7 @@
  ambrosian_republic_disaster_desc: "Một cuộc khủng hoảng kế vị đã bắt đầu, và là một cuộc khá bất thường: Trong thiếu vắng người đòi ngôi vững chắc, các học giả lý tưởng đang thiết lập một nền cộng hòa non trẻ tại [ShowLocationName('milano')]. Những học giả nổi loạn này đã giành được sự ủng hộ quần chúng đáng kể, và đe dọa làm bất ổn thêm toàn bộ vương quốc."
  has_chosen_ally_union_variable_tt: "Đã gia nhập [union|e] với một [ally|e] trong sự kiện #Y Cộng hòa Ambrosia#!"
  religious_turmoil: "Loạn lạc tôn giáo"
- religious_turmoil_desc: "Những khác biệt giữa các nhóm tôn giáo trong vương quốc đã trở nên không thể hòa giải, dẫn đến sự gia tăng của sự không khoan dung và hẹp hòi. Chúng ta phải đảm bảo nhân dân đi trên con đường đúng đắn, và dẫn dắt những kẻ lầm đường quay về ánh sáng."
+ religious_turmoil_desc: "Những khác biệt giữa các hệ tôn giáo trong vương quốc đã trở nên không thể hòa giải, dẫn đến sự gia tăng của sự không khoan dung và hẹp hòi. Chúng ta phải đảm bảo nhân dân đi trên con đường đúng đắn, và dẫn dắt những kẻ lầm đường quay về ánh sáng."
  rt_push_for_spiritualist: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('spiritualist')]"
  rt_push_for_spiritualist_desc: "Quần chúng phải được dẫn dắt hướng tới sự cứu rỗi và tránh khỏi sự kiêu ngạo cùng dị giáo. Chỉ bằng cách nắm lấy hướng đi [ShowSocietyDirectionName('spiritualist')], chúng ta mới chế ngự được những kẻ muốn phá hủy nền tảng bản sắc tôn giáo này."
  rt_push_for_humanist: "Thúc đẩy [ShowSocietyDirectionNameWithNoTooltip('humanist')]"
