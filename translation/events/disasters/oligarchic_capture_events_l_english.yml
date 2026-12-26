@@ -1,0 +1,70 @@
+﻿l_english:
+
+  oligarchic_capture.1.title: "Phe phái trỗi dậy"
+  oligarchic_capture.1.desc: "Nhiều năm suy thoái đã làm rỗng ruột các định chế cộng hòa của chúng ta. Một đẳng cấp đang nắm ưu thế, nhận thấy triều đình suy yếu, đã tìm cách thâu tóm bộ máy lập pháp, gạt bỏ các đối thủ và uốn nắn luật pháp theo ý mình. Chúng ta phải quyết định cách đối phó với thách thức này: khuất phục phe phái để giữ lấy nền hòa bình mong manh, hay chống cự và liều lĩnh đẩy đất nước vào cảnh nổi loạn công khai."
+  oligarchic_capture.1.a: "Chấp thuận những đòi hỏi của phe phái."
+  oligarchic_capture.1.b: "Chống lại chúng, bất kể phải trả giá nào!"
+  oligarchic_capture.1.tt: "Những tỉnh bất mãn nhất sẽ nổi dậy ủng hộ phe phái [ShowDisasterName('oligarchic_capture')]"
+
+  oligarchic_capture.2.title: "Các nhà tài phiệt đòi cống nạp"
+  oligarchic_capture.2.desc: "Các thủ lĩnh phe phái đưa ra một yêu sách tiền bạc được ngụy trang khéo léo thành khoản đóng góp vì lợi ích chung. Nếu trả tiền, sự kích động của chúng sẽ tạm thời lắng xuống. Nếu từ chối, chúng sẽ vin vào sự bất tuân của chúng ta để lôi kéo thêm người ủng hộ."
+  oligarchic_capture.2.a: "Dùng tiền để bịt miệng chúng."
+  oligarchic_capture.2.b: "Chúng ta sẽ không để bị tống tiền."
+
+  oligarchic_capture.3.title: "Thường dân tụ hội đòi cải cách"
+  oligarchic_capture.3.desc: "Đám đông tụ tập tại các quảng trường công cộng, kêu gọi khôi phục chính quyền liêm chính và chấm dứt sự thống trị của các phe phái. Lòng nhiệt thành của họ là cơ hội để khơi dậy tinh thần cộng hòa, song chiều theo đám đông cũng có nguy cơ dẫn đến rối loạn."
+  oligarchic_capture.3.a: "Đứng ra ủng hộ chính nghĩa của họ."
+  oligarchic_capture.3.b: "Giữ gìn trật tự trên đường phố."
+
+  oligarchic_capture.4.title: "Một phe trong Viện Nguyên lão bị thanh trừng"
+  oligarchic_capture.4.desc: "Các nhà tài phiệt tìm cách trục xuất một nhóm nghị sĩ mà chúng cho là bất trung. Để cuộc thanh trừng diễn ra sẽ giúp vương quốc ổn định trong ngắn hạn, nhưng cũng trao cho phe phái thêm một thắng lợi. Bảo vệ những người bị cáo buộc sẽ gìn giữ các định chế của chúng ta, song phải đánh đổi bằng tình trạng rối ren ngày càng sâu sắc."
+  oligarchic_capture.4.a: "Cho phép cuộc thanh trừng tiến hành."
+  oligarchic_capture.4.b: "Bảo vệ những người bị cáo buộc."
+
+  oligarchic_capture.5.title: "Bất ổn trên đường phố"
+  oligarchic_capture.5.desc: "Những cuộc ẩu đả giữa phe ủng hộ phe phái và các đối thủ của chúng lan đến chợ búa cùng bến cảng. Chúng ta có thể để cơn giận tự lắng xuống, hoặc điều quân canh phòng đến lập lại trật tự bằng biện pháp cứng rắn."
+  oligarchic_capture.5.a: "Để mọi người tự nguôi giận."
+  oligarchic_capture.5.b: "Mạnh tay trấn áp."
+
+  oligarchic_capture.100.title: "Cộng hòa được khôi phục"
+  oligarchic_capture.100.desc: "Phe phái đã bị đánh bật khỏi vị thế thống trị. Tòa án, hội đồng và nghị viện của chúng ta một lần nữa phụng sự toàn thể công dân, thay vì một nhóm quyền quý nhỏ hẹp. Nền cộng hòa đã vượt qua cơn sóng gió, và các định chế của nó trở nên vững vàng hơn sau thử thách."
+  oligarchic_capture.100.a: "Các định chế của chúng ta vẫn trường tồn."
+
+  oligarchic_capture.101.title: "Hiến chế tài phiệt được củng cố"
+  oligarchic_capture.101.desc: "Phe phái đã giành phần thắng. Một bản hiến chế mới, được soạn thảo để phục vụ các nhà tài phiệt, đã khắc sâu quyền thống trị của chúng vào tận nền móng quốc gia. Trong suốt một thế hệ, nền cộng hòa của chúng ta chỉ còn là danh nghĩa; các chức vụ sẽ bị chia chác trong một vòng tròn quyền thế chật hẹp."
+  oligarchic_capture.101.desc.ringleader: "Phe phái đã giành phần thắng, và thủ lĩnh của chúng, [oligarchic_ringleader_scope.GetName], bước ra khỏi những căn phòng kín sau lưng Viện Nguyên lão để đường hoàng đoạt lấy vương miện. Trong suốt một thế hệ, nền cộng hòa của chúng ta chỉ còn là danh nghĩa; các chức vụ sẽ bị chia chác trong một vòng tròn quyền thế chật hẹp."
+  oligarchic_capture.101.a: "Phe phái đã chiến thắng."
+  oligarchic_capture.101.b: "[oligarchic_ringleader_scope.GetName] đoạt lấy vương miện."
+
+  oligarchic_capture.6.title: "Vạch mặt kẻ cầm đầu"
+  oligarchic_capture.6.desc: "Các mật vụ của chúng ta đã dành nhiều tuần lần theo những khoản tiền, ân huệ và chỉ thị thì thầm trong hàng ngũ phe phái. Cuối cùng, một cái tên duy nhất lộ diện — kẻ thực sự giật dây mọi hành động: [oligarchic_ringleader_scope.GetName]."
+  oligarchic_capture.6.a: "Giờ chúng ta đã biết phải đối phó với ai."
+
+  oligarchic_capture.7.title: "Đối đầu với kẻ cầm đầu"
+  oligarchic_capture.7.desc.ready: "Sau khi [oligarchic_ringleader_scope.GetName] bị vạch mặt, chúng ta có thể trực tiếp ra tay chống lại hắn. Uy quyền của vương thất đã được khôi phục đủ mức để nhanh chóng đập tan phe phái."
+  oligarchic_capture.7.desc.not_ready: "Sau khi [oligarchic_ringleader_scope.GetName] bị vạch mặt, chúng ta có thể trực tiếp ra tay chống lại hắn, nhưng uy quyền của vương thất vẫn chưa được khôi phục đầy đủ. Hành động quá sớm có thể chỉ khiến phe phái quy tụ thêm người ủng hộ."
+  oligarchic_capture.7.a: "Ra tay chống lại chúng."
+  oligarchic_capture.7.a.success_tt: "[crown_power|e] của chúng ta đã đạt 30% trở lên, vì vậy nỗ lực này thành công"
+  oligarchic_capture.7.a.fail_tt: "[crown_power|e] của chúng ta vẫn chưa đạt 30%, vì vậy nỗ lực này thất bại và phản ứng dữ dội khiến tình trạng ổn định của đất nước phải trả giá đắt"
+
+  oligarchic_capture.8.title: "Thương lượng nhượng bộ cho đẳng cấp"
+  oligarchic_capture.8.desc: "Thay vì công khai đối đầu với phe phái, chúng ta mở một kênh thương lượng kín, đề nghị vàng bạc cùng những nhượng bộ nhỏ nhằm xoa dịu bất bình và kìm hãm thế lực đang lớn mạnh của chúng."
+  oligarchic_capture.8.a: "Mở cuộc thương lượng."
+
+  oligarchic_capture.12.title: "Kẻ cầm đầu ve vãn một cận thần"
+  oligarchic_capture.12.desc: "Tin tức truyền đến rằng thủ lĩnh phe phái đang âm thầm ve vãn một thành viên trong triều đình của chúng ta, hứa hẹn ban ân huệ và lợi ích để đổi lấy sự ủng hộ. Chúng ta có thể nhắm mắt làm ngơ, hoặc tìm cách củng cố lòng trung thành của vị cận thần ấy."
+  oligarchic_capture.12.a: "Cứ mặc kệ; chuyện này không đáng bận tâm."
+  oligarchic_capture.12.b: "Nhắc lại lời thề trung thành của vị cận thần với vương thất."
+
+  oligarchic_capture.13.title: "Kẻ cầm đầu thăm dò đẳng cấp vương thất"
+  oligarchic_capture.13.desc: "Trước mặt triều thần, thủ lĩnh phe phái công khai thăm dò xem quyền uy của đẳng cấp vương thất còn vươn tới đâu, nhằm tìm kiếm dấu hiệu suy yếu. Chúng ta có thể để lời thách thức ấy trôi qua mà không đáp trả, hoặc phản ứng một cách cương quyết."
+  oligarchic_capture.13.a: "Bỏ qua lời thách thức."
+  oligarchic_capture.13.b: "Đáp trả một cách cương quyết."
+
+  oligarchic_capture.10.title: "Kêu gọi toàn thể công dân"
+  oligarchic_capture.10.desc: "Các sứ giả truyền lời hiệu triệu của chúng ta khắp mọi khu phố và khu chợ: nền cộng hòa thuộc về công dân, chứ không phải một nhóm quyền quý nhỏ hẹp. Các quảng trường chật kín những người sẵn sàng tái khẳng định trật tự cũ, dù những cuộc tụ họp như vậy chẳng bao giờ hoàn toàn tránh khỏi nguy cơ rối loạn."
+  oligarchic_capture.10.a: "Tiến ra quảng trường!"
+
+  oligarchic_capture.11.title: "Thanh trừng các nhà tài phiệt"
+  oligarchic_capture.11.desc: "Chúng ta quyết định trực tiếp đánh vào giới lãnh đạo phe phái. Các vụ bắt giữ được tiến hành, mạng lưới của chúng bị phá vỡ và thế lực của chúng trong các định chế bị suy yếu. Giới quý tộc phẫn nộ trước bàn tay sắt, cả vương quốc chấn động, nhưng các nhà tài phiệt đã bị giáng một đòn nặng nề."
+  oligarchic_capture.11.a: "Đánh vào hàng ngũ thủ lĩnh của chúng."
