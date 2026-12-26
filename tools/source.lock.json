@@ -6268,6 +6268,18 @@
 "flavor_tri.1.entry": "44b56c39c2",
 "flavor_tri.1.title": "0afd4cc34e"
 },
+"events/DHE/flavor_ven_papal_interdicts_l_english.yml": {
+"flavor_ven_papal_interdicts.1000.a": "ccb62e92c2",
+"flavor_ven_papal_interdicts.1000.a.entry": "7bb23f5f55",
+"flavor_ven_papal_interdicts.1000.b": "8837ccfcf3",
+"flavor_ven_papal_interdicts.1000.desc": "33a7c67eb8",
+"flavor_ven_papal_interdicts.1000.entry": "f63b569dc8",
+"flavor_ven_papal_interdicts.1000.title": "b888e208c4",
+"flavor_ven_papal_interdicts.1001.a": "0193d10ff2",
+"flavor_ven_papal_interdicts.1001.a.entry": "77ddf55175",
+"flavor_ven_papal_interdicts.1001.desc": "c4bd9d30b1",
+"flavor_ven_papal_interdicts.1001.title": "80bf919f7c"
+},
 "events/DHE/flavor_wal_l_english.yml": {
 "flavor_wal.1.a": "bf9ef46de3",
 "flavor_wal.1.b": "7d065ccc53",
