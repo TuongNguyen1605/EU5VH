@@ -224,7 +224,7 @@
 
  turmoil_in_brandenburg.1102.title: "Phúc đáp của $bra_hre_emperor_hyperlink$"
  turmoil_in_brandenburg.1102.desc.wittelsbach: "Một sứ thần từ [emperor_country.GetName] đã đến triều đình chúng ta. Ông tuyên bố rằng các vùng đất của [root_country.GetName] sẽ được hợp nhất với [emperor_country.GetNameWithNoTooltip], dưới quyền cai trị chung của [emperor_ruler.GetName]."
- turmoil_in_brandenburg.1102.desc: "Một sứ thần từ [emperor_country.GetName] đã đến triều đình chúng ta. Ông tuyên bố rằng kể từ hôm nay, nhà $bra_wittelsbach_hyperlink$ không còn nắm quyền nữa. Các vùng đất của [root_country.GetName] sẽ trực tiếp nằm dưới quyền [emperor_ruler.GetName], buộc chúng ta phải bước vào một liên minh cá nhân với [emperor_country.GetNameWithNoTooltip]."
+ turmoil_in_brandenburg.1102.desc: "Một sứ thần từ [emperor_country.GetName] đã đến triều đình chúng ta. Ông tuyên bố rằng kể từ hôm nay, nhà $bra_wittelsbach_hyperlink$ không còn nắm quyền nữa. Các vùng đất của [root_country.GetName] sẽ trực tiếp nằm dưới quyền [emperor_ruler.GetName], buộc chúng ta phải bước vào một liên hiệp cá nhân với [emperor_country.GetNameWithNoTooltip]."
  turmoil_in_brandenburg.1102.a: "Đức Hoàng đế $bra_hre_emperor_hyperlink$ vạn tuế!"
  turmoil_in_brandenburg.1102.b: "Mong rằng lần này, [root_country.GetLongNameWithNoTooltip] có thể giữ vững cơ nghiệp."
 

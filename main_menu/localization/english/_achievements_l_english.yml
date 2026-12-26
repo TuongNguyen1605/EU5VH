@@ -46,7 +46,7 @@
  its_just_business_tt: "Chúng ta đã tạo một [market|e]"
 
  ACHIEVEMENT_all_in_favor: "Tất Cả Đồng Ý"
- ACHIEVEMENT_DESC_all_in_favor: "Thông qua một vấn đề của Nghị viện."
+ ACHIEVEMENT_DESC_all_in_favor: "Thông qua một nghị trình Nghị viện."
  all_in_favor_tt: "Chúng ta đã thông qua một [parliament_issue|e]"
 
  ACHIEVEMENT_patron_of_the_arts: "Người Bảo Trợ Nghệ Thuật"
@@ -88,7 +88,7 @@
  it_belongs_in_a_museum_tt: "Chúng ta đã giành được một [work_of_art|e] mới"
 
  ACHIEVEMENT_a_cabinet_of_curiosities: "Tủ Nội Các Đầy Vật Lạ"
- ACHIEVEMENT_DESC_a_cabinet_of_curiosities: "Kích hoạt đồng thời ba loại hành động nội các."
+ ACHIEVEMENT_DESC_a_cabinet_of_curiosities: "Kích hoạt đồng thời ba loại chính vụ Nội các."
 
  ACHIEVEMENT_hearts_and_minds: "Lòng Người và Trí Tuệ"
  ACHIEVEMENT_DESC_hearts_and_minds: "Cải thiện thiện cảm văn hóa với quốc gia khác."
@@ -306,13 +306,13 @@
  ACHIEVEMENT_DESC_the_last_crusade: "Với tư cách quốc gia Công giáo, lãnh đạo cuộc thập tự chinh thắng lợi ở Bắc Phi hoặc Trung Đông."
 
  ACHIEVEMENT_tinto_monta: "Tinto Monta"
- ACHIEVEMENT_DESC_tinto_monta: "Bắt đầu bằng Castile hoặc Aragon, trở thành Đối tác cấp trên của Liên minh Iberia."
+ ACHIEVEMENT_DESC_tinto_monta: "Bắt đầu bằng Castile hoặc Aragon, trở thành Đối tác cấp trên của Liên hiệp Iberia."
 
  ACHIEVEMENT_live_forever: "Sống Mãi"
  ACHIEVEMENT_DESC_live_forever: "Ban hành quyết định 'Chúa Tể Sahara'."
 
  ACHIEVEMENT_the_catalan_atlas: "Atlas Catalunya"
- ACHIEVEMENT_DESC_the_catalan_atlas: "Với tư cách Aragon, Mallorca hoặc Sicily, hợp nhất trực tiếp, qua nước phụ thuộc hoặc liên minh cá nhân cấp dưới mọi lãnh thổ thuộc 'Aragonese Titular Holdings'."
+ ACHIEVEMENT_DESC_the_catalan_atlas: "Với tư cách Aragon, Mallorca hoặc Sicily, hợp nhất trực tiếp, qua nước phụ thuộc hoặc liên hiệp cá nhân cấp dưới mọi lãnh thổ thuộc 'Aragonese Titular Holdings'."
  the_catalan_atlas_owner_tt: "Thuộc về chúng ta, một trong các [subjects|e], [junior_partner|e] trong [personal_union|e] với chúng ta, hoặc nước phụ thuộc của [junior_partner|e]"
 
  ACHIEVEMENT_family_matters: "Chuyện Gia Đình"
@@ -346,7 +346,7 @@
  crossing_the_pillars_battle_for_the_strait_tt: "Chúng ta thắng trong [ShowSituationName('battle_for_the_strait')] [situation|e]"
  crossing_the_pillars_golden_century_tt: "Chúng ta thắng trong [ShowSituationName('golden_century')] [situation|e]"
  the_road_to_el_dorado_tt: "Chúng ta đã khám phá thành phố huyền thoại El Dorado bằng [expedition|e]"
- tinto_monta_iberian_union_active_tt: "Liên minh Iberia đã được thành lập"
- tinto_monta_senior_partner_tt: "Chúng ta là Đối tác cấp trên của Liên minh Iberia"
+ tinto_monta_iberian_union_active_tt: "Liên hiệp Iberia đã được thành lập"
+ tinto_monta_senior_partner_tt: "Chúng ta là Đối tác cấp trên của Liên hiệp Iberia"
  the_last_crusade_tt: "Chúng ta lãnh đạo [crusade|e] thắng lợi ở Bắc Phi hoặc Trung Đông"
  live_forever_tt: "Chúng ta đã ban hành [decision|e] $maghreb_masters_of_the_sahara.title$"

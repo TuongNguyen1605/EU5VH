@@ -138,8 +138,8 @@
  JOIN_WAR_REASON_Subject: "Nước phụ thuộc của [TARGET_COUNTRY.GetName]"
  JOIN_WAR_REASON_DESC_Subject: "[COUNTRY.GetName] là nước phụ thuộc của [TARGET_COUNTRY.GetName]."
  JOIN_WAR_CAVEAT_SUBJECT_LOYALTY: "Dù buộc phải tham chiến, việc thiếu [subject_loyalty|e] ($LOYALTY|2+=$) khiến họ có thể không dốc toàn lực."
- JOIN_WAR_REASON_Overlord: "Nước bá chủ của [TARGET_COUNTRY.GetName]"
- JOIN_WAR_REASON_DESC_Overlord: "[COUNTRY.GetName] là nước bá chủ của [TARGET_COUNTRY.GetName]."
+ JOIN_WAR_REASON_Overlord: "Tông chủ của [TARGET_COUNTRY.GetName]"
+ JOIN_WAR_REASON_DESC_Overlord: "[COUNTRY.GetName] là tông chủ của [TARGET_COUNTRY.GetName]."
  JOIN_WAR_REASON_SupportRevolt: "Ủng hộ phe nổi dậy"
  JOIN_WAR_REASON_DESC_SupportRevolt: "[COUNTRY.GetName] ủng hộ cuộc nổi dậy của [TARGET_COUNTRY.GetName]."
  JOIN_WAR_REASON_SupportRevoltToReunite: "Ủng hộ phe ly khai nổi dậy"
@@ -163,7 +163,7 @@
  LEAVE_WAR_REASON_Union: "Thiết lập [union|e] với [TARGET_COUNTRY.GetName]"
  LEAVE_WAR_REASON_Forced: "Bị [TARGET_COUNTRY.GetName] buộc rời cuộc chiến"
  LEAVE_WAR_REASON_Abandoned: "Bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan"
- LEAVE_WAR_REASON_ForcedAbandoned: "Bị nước bá chủ buộc bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan"
+ LEAVE_WAR_REASON_ForcedAbandoned: "Bị tông chủ buộc bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan"
  LEAVE_WAR_REASON_BrokeFreeOfOverlord: "Thoát khỏi ách thống trị của [overlord|e] [TARGET_COUNTRY.GetName]"
  LEAVE_WAR_REASON_Scripted: "Sự kiện buộc họ rút lui"
 
@@ -177,7 +177,7 @@
  LEAVE_WAR_REASON_SENTENCE_Union: "Họ thiết lập [union|e] với [TARGET_COUNTRY.GetName]."
  LEAVE_WAR_REASON_SENTENCE_Forced: "Họ bị [TARGET_COUNTRY.GetName] buộc rời cuộc chiến."
  LEAVE_WAR_REASON_SENTENCE_Abandoned: "Họ bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan."
- LEAVE_WAR_REASON_SENTENCE_ForcedAbandoned: "Họ bị nước bá chủ buộc bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan."
+ LEAVE_WAR_REASON_SENTENCE_ForcedAbandoned: "Họ bị tông chủ buộc bỏ rơi đồng minh [TARGET_COUNTRY.GetName] lúc nguy nan."
  LEAVE_WAR_REASON_SENTENCE_BrokeFreeOfOverlord: "Họ thoát khỏi ách thống trị của [overlord|e] [TARGET_COUNTRY.GetName]."
  LEAVE_WAR_REASON_SENTENCE_Scripted: "Sự kiện buộc họ rút lui."
 

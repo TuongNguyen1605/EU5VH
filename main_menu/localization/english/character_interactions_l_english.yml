@@ -101,7 +101,7 @@
  ennoble_act_past: "[recipient.GetName] đã được thăng lên [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')]."
  enoble_founds_dynasty_tt: "Thành lập [dynasty|e] mới tại [SCOPE.sLocation('target').GetName]"
  enoble_founds_dynasty_no_location_tt: "Thành lập [dynasty|e] mới tại [location|e] đã chọn"
- ennoble_select_location_title: "Chọn kinh đô của triều đại mới"
+ ennoble_select_location_title: "Chọn kinh đô của dòng tộc mới"
  ennoble_map_tt: "[control|e] hiện tại tại [SCOPE.sLocation('target').GetName] là [SCOPE.sLocation('target').GetControl|0%]"
 
  pardon: "Tha tội"
@@ -112,13 +112,13 @@
  pardon_past: "[recipient.GetName] được tha tội"
  pardon_act_past: "[recipient.GetName] đã được tha tội tại [SCOPE.sCountry('actor').GetName]."
  
- appoint_as_heir: "Bổ nhiệm làm người thừa kế"
+ appoint_as_heir: "Bổ nhiệm làm người kế vị"
  appoint_as_heir_concept: "[heir|e]"
  appoint_as_heir_act: "$appoint_as_heir$"
- appoint_as_heir_desc_specific: "[recipient.GetName] sẽ được chọn làm người thừa kế quốc gia."
- appoint_as_heir_desc: "[character|e] sẽ được chọn làm người thừa kế được bổ nhiệm."
- appoint_as_heir_past: "[recipient.GetName] được bổ nhiệm làm người thừa kế"
- appoint_as_heir_act_past: "[recipient.GetName] đã được bổ nhiệm làm người thừa kế."
+ appoint_as_heir_desc_specific: "[recipient.GetName] sẽ được chọn làm người kế vị quốc gia."
+ appoint_as_heir_desc: "[character|e] sẽ được chọn làm người kế vị được bổ nhiệm."
+ appoint_as_heir_past: "[recipient.GetName] được bổ nhiệm làm người kế vị"
+ appoint_as_heir_act_past: "[recipient.GetName] đã được bổ nhiệm làm người kế vị."
 
  grant_cabinet_right: "Trao quyền Nội các"
  grant_cabinet_right_concept: "[cabinet|e]"
@@ -181,7 +181,7 @@
  aclla_distribution_act_past: "[recipient.GetName] đã kết hôn với thống đốc địa phương [SCOPE.sProvince('target').GetName]."
  STATIC_MODIFIER_NAME_aclla_distributed: "Đã gả Aclla"
  aclla_distributed: "Đã gả Aclla"
- desc_aclla_distributed: "Một Aclla đã kết hôn với thống đốc địa phương, bảo đảm lòng trung thành của tỉnh với bá chủ."
+ desc_aclla_distributed: "Một Aclla đã kết hôn với thống đốc địa phương, bảo đảm lòng trung thành của tỉnh với tông chủ."
 
  prefection: "Thăng Praefecta"
  prefection_concept: "[character|e]"
@@ -190,7 +190,7 @@
  prefection_desc_specific: "[SCOPE.sCharacter('recipient').GetName] $prefection_common_desc$"
  prefection_desc: "[character|e] $prefection_common_desc$"
  prefection_past: "[SCOPE.sCountry('actor').GetGovernment.GetRulerTitle] đã ban cho [SCOPE.sCharacter('recipient').GetName] địa vị #italic praefecta#!!"
- prefection_act_past: "[SCOPE.sCharacter('recipient').GetName] nay đủ tư cách làm người thừa kế của một vài [heir_selections|e] và tương tác đặc thù [character_interactions|e]."
+ prefection_act_past: "[SCOPE.sCharacter('recipient').GetName] nay đủ tư cách làm người kế vị của một vài [heir_selections|e] và tương tác đặc thù [character_interactions|e]."
 
  join_foreign_order_of_chivalry: "Gia nhập Hội Hiệp sĩ nước ngoài"
  join_foreign_order_of_chivalry_concept: "[character|e]"

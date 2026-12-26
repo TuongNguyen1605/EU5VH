@@ -74,7 +74,7 @@
  diplomatic_status_receiving_inheritance_contract_tooltip: "#T Hợp đồng thừa kế#!\nQuốc gia này đang giữ [inheritance_contract|e] với các [countries|e] sau, bảo đảm quyền thừa kế nếu nhà cai trị của họ qua đời mà không có người kế vị."
 
  # AI wants_to_give reason descs
- inheritance_contract_same_culture_group: "Di sản văn hóa chung giúp củng cố niềm tin vào thỏa thuận này."
+ inheritance_contract_same_culture_group: "Di sản văn hóa chung giúp củng cố tín nhiệm vào thỏa thuận này."
  inheritance_contract_hre_members: "Cả hai bên đều là thành viên của [holy_roman_empire|e], nơi [inheritance_contracts|e] là một truyền thống pháp lý lâu đời."
 
  # Event strings

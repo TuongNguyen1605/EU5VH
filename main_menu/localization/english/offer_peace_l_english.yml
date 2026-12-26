@@ -84,7 +84,7 @@
  peace_humiliate_gain_political_influence_tt: "nhận [political_influence|e] dựa trên sức mạnh kinh tế tương đối"
  peace_humiliate_lose_political_influence_tt: "mất [political_influence|e] dựa trên sức mạnh kinh tế tương đối"
  #
- claim_french_throne: "Liên minh với [GetCountry('FRA').GetNameWithNoTooltip]"
+ claim_french_throne: "Liên hiệp với [GetCountry('FRA').GetNameWithNoTooltip]"
  claim_french_throne_entry: "Đòi ngôi [GetCountry('FRA').GetNameWithNoTooltip]"
  claim_french_throne_entry_short: "$claim_french_throne_entry$"
  claim_french_throne_desc: "Bằng huyết thống chính đáng và tiền lệ cổ xưa, chúng ta sẽ khẳng định quyền thống trị đối với [GetCountry('FRA').GetLongName]. Hiệp ước này sẽ mở đường cho tương lai mới của toàn vùng dưới sự cai trị của chúng ta."
@@ -395,14 +395,14 @@
  force_tributary_desc: "$cb_make_tributary_desc$"
 
  #PU
- break_from_union: "Tách khỏi Liên minh"
+ break_from_union: "Tách khỏi Liên hiệp"
  break_from_union_entry: "Tách khỏi [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  break_from_union_entry_short: "$break_from_union$"
  break_from_union_desc: "[TARGET_COUNTRY.GetName] đã có quá nhiều ảnh hưởng trong triều đình chúng ta. Họ sẽ bị loại khỏi chính quyền, và [GetInternationalOrganizationType('union').GetName] sẽ không còn định đoạt vận mệnh chúng ta nữa."
- assume_union_senority: "Đảm nhận Vai trò Trưởng Liên minh"
+ assume_union_senority: "Đảm nhận Vai trò Trưởng Liên hiệp"
  assume_union_senority_entry: "Đảm nhận vai trò trưởng liên minh đối với [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  assume_union_senority_entry_short: "$assume_union_senority$"
- assume_union_senority_desc: "[TARGET_COUNTRY.GetName] không đủ tư cách cai trị [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]! Chúng ta sẽ đảm nhận gánh nặng lãnh đạo, và nắm vai trò trưởng liên minh đối với [GetInternationalOrganizationType('union').GetName]."
+ assume_union_senority_desc: "[TARGET_COUNTRY.GetName] không đủ tư cách cai trị [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]! Chúng ta sẽ đảm nhận gánh nặng lãnh đạo, và nắm vai trò trưởng liên hiệp đối với [GetInternationalOrganizationType('union').GetName]."
 
  #The Revolution
  reinstate_the_monarchy: "Khôi phục Quân chủ"

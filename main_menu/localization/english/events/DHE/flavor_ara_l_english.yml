@@ -167,8 +167,8 @@
  ara_we_will_unlock_coronation_deicision_tt: "Chúng ta sẽ có thể sử dụng [ShowDecisionName('ara_coronate_ruler')] [decision|e] khi tái chiếm [ShowLocationName('zaragoza')]"
  
  flavor_ara.25.entry: "$flavor_ara.25.title$"
- flavor_ara.25.title: "Cuộc tranh chấp về Liên minh"
- flavor_ara.25.desc: "Bất chấp nỗ lực cai trị [ROOT.GetCountry.GetName] bằng bàn tay sắt của chúng ta, các đẳng cấp trong [ShowGovernmentReformName('crown_aragon_reform')] vẫn liên tục tìm cách ngăn cản việc củng cố [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Vin vào những đặc quyền bảo vệ họ trước quyền uy của chúng ta, họ còn triệu tập [ROOT.GetCountry.GetGovernment.GetCourtTitle] nhằm ngăn chặn mọi tiến triển hướng tới việc thống nhất các vương miện. [target_character.GetName] đã nhận rõ tình trạng hiện thời của liên minh và nay dự định vận dụng toàn bộ ảnh hưởng chính trị [target_character.GetSheHe] có được để kiểm soát tình hình."
+ flavor_ara.25.title: "Cuộc tranh chấp về Liên hiệp"
+ flavor_ara.25.desc: "Bất chấp nỗ lực cai trị [ROOT.GetCountry.GetName] bằng bàn tay sắt của chúng ta, các đẳng cấp trong [ShowGovernmentReformName('crown_aragon_reform')] vẫn liên tục tìm cách ngăn cản việc củng cố [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Vin vào những đặc quyền bảo vệ họ trước quyền uy của chúng ta, họ còn triệu tập [ROOT.GetCountry.GetGovernment.GetCourtTitle] nhằm ngăn chặn mọi tiến triển hướng tới việc thống nhất các vương miện. [target_character.GetName] đã nhận rõ tình trạng hiện thời của liên hiệp và nay dự định vận dụng toàn bộ ảnh hưởng chính trị [target_character.GetSheHe] có được để kiểm soát tình hình."
  flavor_ara.25.a: "Hãy thống nhất các vương miện."
  flavor_ara.25.b: "Không cần làm phật lòng các đẳng cấp và xâm phạm quyền lợi của các vùng đất."
 
@@ -308,7 +308,7 @@
 
  flavor_ara.210.title: "Huynh đệ tương tranh"
  flavor_ara.210.entry: "$flavor_ara.210.title$"
- flavor_ara.210.desc: "Mối quan hệ giữa quân chủ [aragon_ruler.GetName] và người em trai [ruler_brother.GetName] vốn luôn căng thẳng, nhưng sự ra đời của [aragon_daugther.GetName] đã khiến tình hình trở nên hết sức nghiêm trọng.\n\n[aragon_ruler.GetShortNameWithNoTooltip] lập tức tìm cách tước bỏ mọi đặc quyền và quyền lực mà [ruler_brother.GetShortNameWithNoTooltip] được hưởng với tư cách người thừa kế [GetCountry('ARA').GetLongName]. Trong khi đó, [ruler_brother.GetShortNameWithNoTooltip] nhanh chóng chạy trốn đến [target_location.GetName] và bắt đầu tập hợp đồng minh, nói với họ rằng quyết định của [GetCountry('ARA').GetGovernment.GetRulerTitle] quá vội vàng, xuất phát từ lòng thù hận mù quáng chứ không phải lẽ công bằng."
+ flavor_ara.210.desc: "Mối quan hệ giữa quân chủ [aragon_ruler.GetName] và người em trai [ruler_brother.GetName] vốn luôn căng thẳng, nhưng sự ra đời của [aragon_daugther.GetName] đã khiến tình hình trở nên hết sức nghiêm trọng.\n\n[aragon_ruler.GetShortNameWithNoTooltip] lập tức tìm cách tước bỏ mọi đặc quyền và quyền lực mà [ruler_brother.GetShortNameWithNoTooltip] được hưởng với tư cách người kế vị [GetCountry('ARA').GetLongName]. Trong khi đó, [ruler_brother.GetShortNameWithNoTooltip] nhanh chóng chạy trốn đến [target_location.GetName] và bắt đầu tập hợp đồng minh, nói với họ rằng quyết định của [GetCountry('ARA').GetGovernment.GetRulerTitle] quá vội vàng, xuất phát từ lòng thù hận mù quáng chứ không phải lẽ công bằng."
  flavor_ara.210.a: "Truy bắt tên chuột nhắt ấy! Trục xuất [ruler_brother.GetHimHer] khỏi [target_location.GetNameWithNoTooltip] trước khi [ruler_brother.GetHeShe] đầu độc thêm nhiều tâm trí!"
  flavor_ara.210.a.entry: "Truy bắt tên chuột nhắt ấy! Trục xuất hắn khỏi [ShowLocationNameWithNoTooltip('valencia')] trước khi hắn đầu độc thêm nhiều tâm trí!"
  flavor_ara.210.a.tt: "[ruler_brother.GetName] bị trục xuất khỏi [target_location.GetName]"

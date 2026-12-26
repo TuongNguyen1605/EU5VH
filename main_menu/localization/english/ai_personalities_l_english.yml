@@ -94,7 +94,7 @@
  AI_DISPOSITION_REASON_SUBJUGATION: "Họ đã nhắm đến việc biến bạn thành nước phụ thuộc."
  AI_DISPOSITION_REASON_RIVALS_FORMAL: "Bạn đã chính thức được chỉ định làm đối thủ."
  AI_DISPOSITION_REASON_RIVALS_CB: "Họ nắm một casus belli chống lại bạn."
- AI_DISPOSITION_REASON_RIVALS_ANTAGONISM: "Có đối kháng mạnh mẽ giữa hai quốc gia."
+ AI_DISPOSITION_REASON_RIVALS_ANTAGONISM: "Có thù địch sâu sắc giữa hai quốc gia."
  AI_DISPOSITION_REASON_ALLIED: "Bạn cùng đứng trong một liên minh phòng thủ."
  AI_DISPOSITION_REASON_FAVORABLE: "Họ nhìn nhận bạn với thiện cảm."
 
@@ -106,7 +106,7 @@
  AI_DISPOSITION_REASON_SUBJUGATION_THIRD_PARTY: "[COUNTRY.GetName] đã nhắm đến việc biến [TARGET_COUNTRY.GetName] thành nước phụ thuộc."
  AI_DISPOSITION_REASON_RIVALS_FORMAL_THIRD_PARTY: "[COUNTRY.GetName] và [TARGET_COUNTRY.GetName] là đối thủ chính thức."
  AI_DISPOSITION_REASON_RIVALS_CB_THIRD_PARTY: "[COUNTRY.GetName] nắm casus belli chống lại [TARGET_COUNTRY.GetName]."
- AI_DISPOSITION_REASON_RIVALS_ANTAGONISM_THIRD_PARTY: "Có đối kháng mạnh mẽ giữa [COUNTRY.GetName] và [TARGET_COUNTRY.GetName]."
+ AI_DISPOSITION_REASON_RIVALS_ANTAGONISM_THIRD_PARTY: "Có thù địch sâu sắc giữa [COUNTRY.GetName] và [TARGET_COUNTRY.GetName]."
  AI_DISPOSITION_REASON_ALLIED_THIRD_PARTY: "[COUNTRY.GetName] và [TARGET_COUNTRY.GetName] cùng đứng trong một liên minh phòng thủ."
  AI_DISPOSITION_REASON_FAVORABLE_THIRD_PARTY: "[COUNTRY.GetName] nhìn nhận [TARGET_COUNTRY.GetName] với thiện cảm."
 
@@ -125,7 +125,7 @@
  AI_DISPOSITION_FACTOR_OPINION: "[opinion|e] của họ với bạn là $VAL|0$"
  AI_DISPOSITION_FACTOR_TRUST: "Họ đặt [trust|e] cao vào bạn ở mức $VAL|0$"
  AI_DISPOSITION_EXPECT_ALARMED: "Dự kiến các hiệp ước phòng thủ, liên minh chống bạn và sự ngại ngần khi liên minh."
- AI_DISPOSITION_EXPECT_WARY: "Dự kiến thận trọng, ít nhượng bộ và dựng niềm tin chậm."
+ AI_DISPOSITION_EXPECT_WARY: "Dự kiến thận trọng, ít nhượng bộ và dựng tín nhiệm chậm."
  AI_DISPOSITION_EXPECT_PLANNING_WAR: "Dự kiến xây quân, tìm đồng minh và tuyên chiến khi đã sẵn sàng."
  AI_DISPOSITION_EXPECT_COVETS: "Dự kiến yêu sách cơ hội, bịa đặt lý do và hung hăng khi nắm ưu thế."
  AI_DISPOSITION_EXPECT_DOMINEERING: "Dự kiến yêu cầu khuất phục, tìm cách biến bạn thành chư hầu và gây áp lực khi nắm ưu thế."
@@ -180,7 +180,7 @@
  AI_CONQUER_DESIRE_PREF_ENTRY: "$NAME$: ×$VAL|2G$"
  AI_CONQUER_DESIRE_BREAKDOWN_DISTANCE: "Khoảng cách từ [capital|e]: ×$VAL|2V$"
  AI_CONQUER_DESIRE_BREAKDOWN_THREAT: "Cân bằng đe dọa: ×$VAL|V2$"
- AI_CONQUER_DESIRE_BREAKDOWN_DYNASTIC: "Lựa chọn thay thế theo triều đại: ×$VAL|V2$"
+ AI_CONQUER_DESIRE_BREAKDOWN_DYNASTIC: "Lựa chọn thay thế theo dòng tộc: ×$VAL|V2$"
  AI_CONQUER_DESIRE_BREAKDOWN_AI_TARGETS: "Mục tiêu AI: $VAL|V2$"
 
  # Map mode names and descriptions

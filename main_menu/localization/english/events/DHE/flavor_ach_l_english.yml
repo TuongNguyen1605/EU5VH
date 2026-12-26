@@ -1,14 +1,14 @@
 ﻿l_english:
  flavor_ach.1.title: "Cuộc đào thoát của [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetRulerTitle]"
- flavor_ach.1.entry: "Cuộc đào thoát của người thừa kế xứ Epiros"
- flavor_ach.1.desc: "Sau cuộc xâm lăng của [target_country2.GetAdjective] vào [target_country.GetName], người thừa kế chính thống của [target_character.GetFather.GetName], [target_character.GetShortName], đã bị [GetCharacter('byz_andronikos_iii_palaiologos').GetName] phế truất và thay thế bằng viên tổng trấn [target_country2.GetAdjectiveWithNoTooltip] đương nhiệm, [GetCharacter('epi_theodoros_synadenos').GetName]. May thay, [target_character.GetShortNameWithNoTooltip] đã được phe chống [target_country2.GetAdjectiveWithNoTooltip] bí mật đưa ra khỏi xứ sở và dẫn đến trước mặt [target_character2.GetName]."
+ flavor_ach.1.entry: "Cuộc đào thoát của người kế vị xứ Epiros"
+ flavor_ach.1.desc: "Sau cuộc xâm lăng của [target_country2.GetAdjective] vào [target_country.GetName], người kế vị chính thống của [target_character.GetFather.GetName], [target_character.GetShortName], đã bị [GetCharacter('byz_andronikos_iii_palaiologos').GetName] phế truất và thay thế bằng viên tổng trấn [target_country2.GetAdjectiveWithNoTooltip] đương nhiệm, [GetCharacter('epi_theodoros_synadenos').GetName]. May thay, [target_character.GetShortNameWithNoTooltip] đã được phe chống [target_country2.GetAdjectiveWithNoTooltip] bí mật đưa ra khỏi xứ sở và dẫn đến trước mặt [target_character2.GetName]."
  flavor_ach.1.a: "Lãnh thổ [target_country.GetAdjectiveWithNoTooltip] thuộc về [target_character.GetNameWithNoTooltip]!"
  flavor_ach.1.a.entry: "Lãnh thổ ấy thuộc về ngài!"
  flavor_ach.1.b: "[target_country.GetNameWithNoTooltip] đã hết hy vọng."
  flavor_ach.1.b.entry: "Họ đã hết hy vọng."
 
  flavor_ach.2.title: "Ủng hộ kẻ tiếm vị [target_country.GetAdjectiveWithNoTooltip]"
- flavor_ach.2.desc: "Vị quân chủ Latin cuối cùng của [target_country.GetName], [target_character.GetName] trẻ tuổi, đã được bí mật đưa khỏi xứ sở đến [target_country3.GetName], nơi [target_country3.GetGovernment.GetRulerTitle] đã ngả theo chính nghĩa của [target_character.GetHerHis]. Không còn nghi ngờ gì nữa — [target_country3.GetLongName] sẽ tìm cách khôi phục ngôi vị cho người thừa kế bị phế truất.\n\nChúng ta phải đề phòng một cuộc xâm lăng, bởi [target_character2.GetName] có thể ra tay đúng vào lúc ta suy yếu."
+ flavor_ach.2.desc: "Vị quân chủ Latin cuối cùng của [target_country.GetName], [target_character.GetName] trẻ tuổi, đã được bí mật đưa khỏi xứ sở đến [target_country3.GetName], nơi [target_country3.GetGovernment.GetRulerTitle] đã ngả theo chính nghĩa của [target_character.GetHerHis]. Không còn nghi ngờ gì nữa — [target_country3.GetLongName] sẽ tìm cách khôi phục ngôi vị cho người kế vị bị phế truất.\n\nChúng ta phải đề phòng một cuộc xâm lăng, bởi [target_character2.GetName] có thể ra tay đúng vào lúc ta suy yếu."
  flavor_ach.2.a: "Cứ để chúng thử xem!"
 
  flavor_ach.3.title: "Ảnh hưởng Latin suy tàn"

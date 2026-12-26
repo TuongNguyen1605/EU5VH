@@ -61,7 +61,7 @@
  AMBITION_BONUS_PERMANENT: "Tiền thưởng hoàn thành là vĩnh viễn"
  AMBITION_DIPLO_OPINION: "Thiện cảm: $VALUE|+0$"
  AMBITION_DIPLO_TRUST: "Tin cậy: $VALUE|+0$"
- AMBITION_DIPLO_ANTAGONISM: "Đối kháng: $VALUE|+0$"
+ AMBITION_DIPLO_ANTAGONISM: "Thù địch: $VALUE|+0$"
  AMBITION_DEADLINE_LINE: "Phải hoàn thành trước $DATE$"
  AMBITION_TT_COMPLETION_CRITERIA: "Tiêu chí hoàn thành"
  AMBITION_TT_END_DATE: "Hạn chót"
