@@ -1,0 +1,44 @@
+﻿l_english:
+
+ latinization_vs_hellenization.1.title: "Tiếng Vọng Minh Triết [ShowCultureGroupNameWithNoTooltip('greek_group')]"
+ latinization_vs_hellenization.1.desc: "Trong các tu viện và giảng đường tại [target_location.GetName], những tuyển tập trước tác thần học cùng công trình của các Giáo phụ được lưu truyền giữa tín hữu và giới học giả. Các bài giảng và lời chú giải khai thác kho tàng tri thức Chính Thống giáo sâu rộng; bản sao những văn phẩm ấy dần đến tay cả các nhân vật danh giá không thuộc người Hy Lạp, khiến những kẻ tại triều đình chủ trương thắt chặt quan hệ với phương Tây Latinh ngày càng bất an."
+ latinization_vs_hellenization.1.a: "Hãy để tri thức ấy làm phong phú xứ sở chúng ta."
+ latinization_vs_hellenization.1.b: "Sự say mê những cuộn cổ thư này đã đi quá xa."
+ target_character_disappears_tt: "[target_character.GetName] sẽ biến mất"
+
+ latinization_vs_hellenization.2.title: "[ShowLanguageNameWithNoTooltip('latin_language')] Ngày Càng Được Ưa Chuộng"
+ latinization_vs_hellenization.2.desc: "Khắp các salon và điền trang của [ROOT.GetCountry.GetName], một khuynh hướng âm thầm nhưng ngày càng mạnh mẽ đang đề cao phong tục, luật lệ và nghi lễ [ShowLanguageName('latin_language')]. Các quý tộc trẻ điểm xuyết lời ăn tiếng nói bằng ngoại ngữ, thư từ với các triều đình [ShowLanguageNameWithNoTooltip('latin_language')] và kêu gọi cải cách để đưa [ROOT.GetCountry.GetFlavorRank] của chúng ta gần hơn với phong tục phương Tây, trong khi những người khác lo ngại trước tốc độ mai một của các giá trị lâu đời."
+ latinization_vs_hellenization.2.a: "Chuyện này chẳng thể gây hại gì."
+ latinization_vs_hellenization.2.b: "Phải lập tức quay lại đường lối cũ!"
+ stability_scales_with_current_latinization_hellenization: "Mức thay đổi [stability|e] sẽ tùy thuộc vào giá trị hiện tại của [ShowSocietyDirectionName('latinization')] hoặc [ShowSocietyDirectionName('hellenization')]"
+ while_this_modifier_active_reduced_latinization_gain_from_events_tt: "Khi [country_modifier|e] này còn hiệu lực, các [events|e] tiếp theo củng cố [ShowSocietyDirectionName('latinization')] sẽ suy giảm đáng kể, khiến phần thưởng nhận được thấp hơn"
+ bonus_weakened_because_of_suppressing_latinization_modifier: "Lợi ích từ lựa chọn này bị suy giảm do [ShowModifier('suppressing_latinization_modifier')]"
+
+ latinization_vs_hellenization.3.title: "[ShowSocietyDirectionNameWithNoTooltip('latinization')] Hưng Thịnh"
+ latinization_vs_hellenization.3.desc: "Các thương nhân, luật gia và học giả cho biết khuynh hướng gần đây hướng về những hình thức [ShowLanguageName('latin_language')] đã bắt đầu đem lại thành quả. Khế ước được soạn thảo minh bạch hơn, đối tác ngoại quốc dễ dàng thấu hiểu tập quán của chúng ta, và công cuộc cải cách dường như tiếp thêm sinh khí cho [ROOT.GetCountry.GetName], dù vẫn có lời dị nghị rằng những thành quả ấy được xây trên nền móng chưa vững chắc."
+ latinization_vs_hellenization.3.a: "Đã đến lúc gặt hái thành quả từ những chính sách sáng suốt."
+ latinization_vs_hellenization.3.b: "Người khôn ngoan hẳn sẽ sửa chữa những sai lầm trong quá khứ!"
+
+ latinization_vs_hellenization.4.title: "Vinh Quang Thuộc Về [target_unit.GetNameWithNoTooltip]"
+ latinization_vs_hellenization.4.desc: "Những báo cáo đã được trình lên [ROOT.GetCountry.GetGovernment.GetCourtTitle], ca ngợi kỷ luật mẫu mực và lòng dũng cảm mà [target_unit.GetName] thể hiện trong các chiến dịch gần đây. Hàng ngũ của họ luôn vững vàng khi hành quân cũng như thao luyện; gương sáng ấy đã lan truyền giữa binh sĩ và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], những người xem họ là hình mẫu cho các quân đoàn của [ROOT.GetCountry.GetName]."
+ latinization_vs_hellenization.4.a: "Công lao của họ luôn gần gũi và đáng quý đối với chúng ta."
+ target_character_will_receive_a_nickname_tt: "[target_character.GetName] sẽ được ban một biệt danh xứng đáng để ghi dấu công trạng phi thường của [target_character.GetHerHis]"
+
+ latinization_vs_hellenization.5.title: "Tranh Chấp Giáo Trình tại [target_location.GetNameWithNoTooltip]"
+ latinization_vs_hellenization.5.desc: "Tại [ShowBuildingTypeName('university')] ở [target_location.GetName], các học giả tranh luận gay gắt về ngôn ngữ thích hợp cho bậc học cao. Một bên khẳng định chỉ có [ShowLanguageName('latin_language')] mới giúp [ROOT.GetCountry.GetFlavorRank] sánh vai cùng các cường quốc; bên kia kiên quyết cho rằng phải gìn giữ nền học thuật theo truyền thống Constantinople và Giáo hội."
+ latinization_vs_hellenization.5.a: "Đại học sẽ giảng dạy bằng [ShowLanguageNameWithNoTooltip('latin_language')]."
+ latinization_vs_hellenization.5.b: "Truyền thống của Giáo hội và Đế quốc chúng ta sẽ không bị từ bỏ."
+ pops_in_target_province_mild_bonus_satisfaction: "[pops|e] của chúng ta tại [target_province.GetName] sẽ được tăng [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%]"
+ pops_in_target_province_mild_penalty_satisfaction: "[pops|e] của chúng ta tại [target_province.GetName] sẽ bị giảm [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%]"
+
+ latinization_vs_hellenization.6.title: "Lời Cảnh Báo từ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
+ latinization_vs_hellenization.6.desc: "Một thành viên đáng kính của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], [target_character.GetName], đã yết kiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] để trình bày những mối lo ngại sâu sắc. [target_character.GetSheHe|U] cảnh báo rằng phong tục [ShowLanguageName('latin_language')] trong giáo lý và tập quán đang bào mòn nền tảng đức tin, rồi một ngày kia sẽ đe dọa cả bàn thờ lẫn ngai vàng."
+ latinization_vs_hellenization.6.a: "Chúng ta nên khôn ngoan lắng nghe lời khuyên của [target_character.GetHerHis]."
+ latinization_vs_hellenization.6.b: "Chúng ta sẽ không để những kẻ nhút nhát chi phối quốc sách."
+
+ latinization_vs_hellenization.7.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Bắt Chước Phong Tục Ngoại Quốc"
+ latinization_vs_hellenization.7.desc: "Từ những đại sảnh tại [target_location.GetName] đến các điền trang xa xôi, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] của chúng ta hăng hái bắt chước phong thái, thời trang và ngôn ngữ của [target_culture.GetName]. Có người xem đó là biểu hiện của sự tao nhã, song kẻ khác thì thầm rằng giới quý tộc đang quên mất ý nghĩa của việc mang thân phận [ROOT.GetCountry.GetAdjective]."
+ latinization_vs_hellenization.7.a: "Hãy để họ tiếp thu những điều hữu ích từ văn hóa [target_culture.GetNameWithNoTooltip]."
+ latinization_vs_hellenization.7.b: "Sự mê muội ngoại bang này đã đi quá xa."
+ destabilize_our_realm: "Lập trường phòng vệ của chúng ta trước những khuynh hướng này gây bất ổn cho [ROOT.GetCountry.GetFlavorRank]"
+ perceived_as_weakness: "Việc cấm đoán sự tiếp nhận phong tục ngoại quốc bị xem là biểu hiện yếu thế"
