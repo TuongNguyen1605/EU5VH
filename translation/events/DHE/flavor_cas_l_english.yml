@@ -690,7 +690,7 @@
  
  flavor_cas.97.title: "Phong thánh cho [target_character.GetNameWithNoTooltip]"
  flavor_cas.97.entry: "Phong thánh cho Teresa thành Ávila"
- flavor_cas.97.desc: "Nhiều năm sau khi [target_character.GetHerHis] qua đời, [target_character.GetName] vẫn khơi dậy lòng kính ngưỡng trong hàng tín hữu. Những trước tác của [target_character.GetHerHis] tiếp tục nuôi dưỡng tâm hồn, các cuộc cải cách tinh thần của [target_character.GetHerHis] đã vượt qua mọi sự chống đối, và những câu chuyện về sự cầu bầu linh nghiệm vẫn được truyền tụng quanh mộ phần của [target_character.GetHerHis]. Trước lòng tôn kính ngày càng tăng, đã đến lúc cân nhắc chính thức công nhận sự thánh thiện của [target_character.GetHerHis]."
+ flavor_cas.97.desc: "Nhiều năm sau khi [target_character.GetHerHis] qua đời, [target_character.GetName] vẫn khơi dậy lòng kính ngưỡng trong hàng tín hữu. Những trước tác của [target_character.GetHerHis] tiếp tục nuôi dưỡng tâm hồn, các cuộc cải cách tinh thần của [target_character.GetHerHis] đã vượt qua mọi sự chống đối, và những câu chuyện về sự cầu bầu linh nghiệm vẫn được truyền tụng quanh mộ phần của [target_character.GetHerHis]. Trước lòng tôn kính ngày càng tăng, đã đến lúc cân nhắc chính thức công nhận sự thánh thiện của [target_character.GetHerHis|U]."
  flavor_cas.97.a: "Hãy để toàn thể Kitô giới biết đến danh [target_character.GetHerHis]!"
  flavor_cas.97.a.entry: "Hãy để toàn thể Kitô giới biết đến danh ông!"
  flavor_cas.97.b: "Việc phong thánh là không cần thiết."
@@ -724,7 +724,7 @@
  flavor_cas.102.entry: "Các Sắc lệnh Nueva Planta"
  flavor_cas.102.desc: "Khi thời đại hiện nay được đặc trưng bởi những nỗ lực tập quyền, nhiều người cho rằng đã đến lúc thống nhất mảnh ghép các vương quốc của chúng ta dưới một hệ thống pháp luật và hành chính duy nhất. Các #italic Fueros#! cùng đặc quyền truyền thống của [ShowAreaName('aragon_area')], [ShowAreaName('catalonia_area')] và [ShowAreaName('valencia_area')] từ lâu đã chống lại quyền uy [ROOT.GetCountry.GetGovernment.GetAdjective], song một cuộc cải cách lập pháp táo bạo mang tên [ShowGovernmentReformName('nueva_planta')] sẽ xóa bỏ những bộ luật riêng biệt này và hợp nhất hoàn toàn các vùng ấy vào một nhà nước [ROOT.GetCountry.GetAdjective] tập quyền."
  flavor_cas.102.a: "Chúng ta phải tập quyền quốc gia."
- flavor_cas.102.a.tt: "Mọi [location|e] tại [ShowAreaName('aragon_area')], [ShowAreaName('catalonia_area')] và [ShowAreaName('valencia_area')] sẽ nhận [modifier|e] [ShowModifier('spa_implemented_nueva_planta'] trong #Y 20#! năm"
+ flavor_cas.102.a.tt: "Mọi [location|e] tại [ShowAreaName('aragon_area')], [ShowAreaName('catalonia_area')] và [ShowAreaName('valencia_area')] sẽ nhận [modifier|e] [ShowModifier('spa_implemented_nueva_planta')] trong #Y 20#! năm"
  flavor_cas.102.b: "Duy trì các quyền tự trị truyền thống của địa phương."
  flavor_cas.102.historical_info: "Các Sắc lệnh Nueva Planta là một loạt đạo luật do Philip V ban hành trong giai đoạn 1707–1716, sau Chiến tranh Kế vị Tây Ban Nha, nhằm thống nhất Tây Ban Nha dưới chế độ chuyên chế Bourbon. Những cải cách này bãi bỏ các hệ thống pháp luật và định chế riêng biệt của Vương thất Aragon, trên thực tế phá bỏ những đặc quyền lịch sử của các vùng ấy."
  
