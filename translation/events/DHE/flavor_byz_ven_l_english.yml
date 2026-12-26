@@ -5,7 +5,7 @@
  flavor_byz_ven.1.a: "Đã đến bước đường cùng thì phải dùng đến những biện pháp cùng cực."
  flavor_byz_ven.1.b: "Thật là chuyện hoang đường."
  
- BYZ_crown_jewels_tt: "Nếu [THIS.GetCountry.GetName] chấp thuận, họ sẽ cho ta vay [SCOPE.GetLocalVariable('loan_size').GetValue|+=] [gold_i|e] và ta sẽ phải chịu [ShowModifier('BYZ_lacking_jewels')] cho đến khi [work_of_art|e] [target_woa.GetName] được hoàn trả"
+ BYZ_crown_jewels_tt: "Nếu [THIS.GetCountry.GetName] chấp thuận, họ sẽ cho ta vay [loan|e] [SCOPE.GetLocalVariable('loan_size').GetValue|+=] [gold_i|e] và ta sẽ phải chịu [ShowModifier('BYZ_lacking_jewels')] cho đến khi [work_of_art|e] [target_woa.GetName] được hoàn trả"
  
  flavor_byz_ven.2.title: "Cầm cố bảo vật vương thất của [origin_country.GetAdjectiveWithNoTooltip]"
  flavor_byz_ven.2.entry: "Cầm cố bảo vật vương thất $BYZ_ADJ$"
