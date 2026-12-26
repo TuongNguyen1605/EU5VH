@@ -1,0 +1,12 @@
+﻿l_english:
+ 
+ flavor_arm.1.title: "Sự thất truyền tri thức"
+ flavor_arm.1.entry: "$flavor_arm.1.title$"
+ flavor_arm.1.desc: "Suốt nhiều thế kỷ, [ShowBuildingTypeName('university')] tại [target_location.GetName] đã phụng sự dân chúng như một trung tâm văn hóa và khoa học. Từng hưng thịnh nhờ sự bảo trợ của những gia tộc quý tộc danh tiếng, song trong những năm gần đây, các nhà bảo trợ của thiết chế này đã phải gánh chịu nhiều tai họa. Của cải hao hụt khiến nhiều môn học bị bãi bỏ, còn không ít giảng sư mất đi chức vị. Nếu [ShowBuildingTypeNameWithNoTooltip('university')] không nhận được viện trợ, người ta e rằng nơi đây sẽ phải đóng cửa..."
+ flavor_arm.1.a: "Cứ mặc cho nó suy tàn."
+ flavor_arm.1.b: "Hãy cấp ngân khoản!"
+ flavor_arm.2.title: "Đại học Tatev"
+ flavor_arm.2.entry: "$flavor_arm.2.title$"
+ flavor_arm.2.desc: "Quanh cộng đồng sôi động tại [target_location.GetName], tu viện địa phương đã phát triển thành nơi lưu giữ nhiều bộ khế ước, văn kiện chính thức và bản thảo quý giá. Nhờ vậy, nơi đây trở thành trái tim của tri thức, và các giảng sư đã đệ trình thỉnh cầu mở rộng cơ sở. Họ mong muốn thành lập những khoa mới, giảng dạy nghệ thuật kinh văn và nghiên cứu âm nhạc."
+ flavor_arm.2.a: "Tài trợ việc mở rộng."
+ flavor_arm.2.b: "Tốt hơn hết là không nên."
