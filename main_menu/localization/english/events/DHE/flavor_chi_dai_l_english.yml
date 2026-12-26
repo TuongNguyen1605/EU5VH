@@ -22,7 +22,7 @@
  flavor_chi_dai.3.b: "Đó không phải việc của chúng ta."
 
  flavor_chi_dai.4.title: "Yêu sách từ phe [china_side.GetAdjectiveWithNoTooltip]"
- flavor_chi_dai.4.desc: "[china_side.GetLongName] đã tiếp nhận một hoàng tử thuộc [ShowDynastyName('tran_dynasty')], [claimant_character.GetName], kẻ đã dùng lời dối trá và xảo trá để cáo buộc [target_character.GetName] tiếm ngôi. Bị lừa gạt, họ quyết định yêu cầu chúng ta đưa [claimant_character.GetShortNameWithNoTooltip] trở lại ngai vàng, qua đó đảo ngược những cải cách mà [ROOT.GetCountry.GetName] đã đạt được.\\n\\nTin rằng chúng ta sẽ thuận theo yêu cầu, họ đã lên đường đến [ROOT.GetCountry.GetNameWithNoTooltip]. Hiện tại, [claimant_character.GetNameWithNoTooltip] đang được một toán quân [china_side.GetAdjectiveWithNoTooltip] hộ tống đến [ROOT.GetCountry.GetCapital.GetName]."
+ flavor_chi_dai.4.desc: "[china_side.GetLongName] đã tiếp nhận một hoàng tử thuộc [ShowDynastyName('tran_dynasty')], [claimant_character.GetName], kẻ đã dùng lời dối trá và xảo trá để cáo buộc [target_character.GetName] tiếm ngôi. Bị lừa gạt, họ quyết định yêu cầu chúng ta đưa [claimant_character.GetShortNameWithNoTooltip] trở lại ngai vàng, qua đó đảo ngược những cải cách mà [ROOT.GetCountry.GetName] đã đạt được.\n\nTin rằng chúng ta sẽ thuận theo yêu cầu, họ đã lên đường đến [ROOT.GetCountry.GetNameWithNoTooltip]. Hiện tại, [claimant_character.GetNameWithNoTooltip] đang được một toán quân [china_side.GetAdjectiveWithNoTooltip] hộ tống đến [ROOT.GetCountry.GetCapital.GetName]."
  flavor_chi_dai.4.a: "Phục kích sứ đoàn."
  flavor_chi_dai.4.b: "Chấp thuận yêu sách của họ."
 
