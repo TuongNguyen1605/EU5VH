@@ -58,7 +58,7 @@
  abandon_absolutism_decision.b: "Uy quyền của ta là tối thượng!"
 
  jewish_expulsion_threat.title: "Đe dọa trục xuất"
- jewish_expulsion_threat.desc: "Vương quyền ban tối hậu thư chính thức: các cộng đồng Do Thái phải nộp một khoản thuế trưng thu đặc biệt, nếu không sẽ bị trục xuất. Mối đe dọa này tức thời đem lại khoản thu lớn từ những cộng đồng đang khiếp sợ, song bầu không khí bất an kéo dài sẽ làm gián đoạn các mạng lưới thương mại vốn được những trung gian Do Thái duy trì bền bỉ."
+ jewish_expulsion_threat.desc: "Vương thất ban tối hậu thư chính thức: các cộng đồng Do Thái phải nộp một khoản thuế trưng thu đặc biệt, nếu không sẽ bị trục xuất. Mối đe dọa này tức thời đem lại khoản thu lớn từ những cộng đồng đang khiếp sợ, song bầu không khí bất an kéo dài sẽ làm gián đoạn các mạng lưới thương mại vốn được những trung gian Do Thái duy trì bền bỉ."
  jewish_expulsion_threat.a: "Ban tối hậu thư."
  jewish_expulsion_threat_cooldown_tt: "$sponsor_a_cathedral_cooldown_tt$"
  STATIC_MODIFIER_NAME_jewish_expulsion_threat: "Đe dọa trục xuất"

@@ -26,7 +26,7 @@ ENTRY = re.compile(r'^(\s*)([^\s:#][^:\s]*):(\d*)(\s*)"(.*)"(\s*(?:#[^"]*)?)$')
 TOKEN = re.compile(r'\[[^\]]*\]|\$[^$\s]*\$|#!|#(?=[A-Za-z])[^\s!#\[\]$"]+|@\w+!|\\n')
 QUOTED = re.compile(r"'[^']*'")
 # Đại từ tiếng Anh: tiếng Việt được phép lược bớt hoặc lặp lại.
-PRONOUN = re.compile(r"\[[^\]]*\.Get(?:HerHis|HisHer|HeShe|SheHe|HimHer|HerHim|HersHis|HisHers)\w*[^\]]*\]")
+PRONOUN = re.compile(r"\[[^\]]*\.Get(?:HerHis|HisHer|HeShe|SheHe|HimHer|HerHim|HersHis|HisHers|HerselfHimself|HimselfHerself)\w*[^\]]*\]")
 # Key chỉ tồn tại trong bản dịch, được chép thêm vào cuối file.
 EXTRA_OK = re.compile(r"vietnamese_language$")
 

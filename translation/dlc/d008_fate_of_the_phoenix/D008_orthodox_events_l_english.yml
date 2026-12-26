@@ -1,0 +1,69 @@
+﻿l_english:
+ 
+ d008_orthodox_events.1.title: "Lời đề nghị từ [actor.GetNameWithNoTooltip]"
+ d008_orthodox_events.1.desc: "Một phái đoàn từ [actor.GetLongName] đã yết kiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, mang theo lời đề nghị cho mượn một tác phẩm thánh tượng tuyệt mỹ của họ, [target.GetName]. Dĩ nhiên, việc này không hoàn toàn miễn phí, song cũng sẽ góp phần thắt chặt mối giao hảo giữa hai quốc gia."
+ d008_orthodox_events.1.a: "Chúng ta vui lòng chấp thuận."
+ d008_orthodox_events.1.b: "Hãy báo với họ rằng chúng ta đã có một bức."
+
+ d008_orthodox_events.2.title: "Lời đề nghị được chấp thuận"
+ d008_orthodox_events.2.desc: "[target_country.GetLongName] cao quý đã quyết định chấp thuận lời đề nghị hào phóng của chúng ta về việc cho họ mượn [target.GetName]. Họ đã gửi khoản bồi hoàn bằng tiền, và việc này chắc chắn sẽ gắn kết hai quốc gia. Chỉ mong đến hạn, họ sẽ hoàn trả thánh tượng."
+ d008_orthodox_events.2.a: "Trong thời gian này, hãy gìn giữ nó cẩn thận."
+
+ d008_orthodox_events.3.title: "Lời đề nghị bị khước từ"
+ d008_orthodox_events.3.desc: "Những kẻ ngu muội vô đạo ở [target_country.GetName] đã khước từ lời đề nghị cho họ mượn [target.GetName]. Chúng ta đưa ra lời đề nghị với thiện chí, nhưng sự khước từ ấy chứng tỏ trong chúng chẳng có đức tin cũng chẳng có lòng nhân hậu. Chỉ kẻ chối bỏ chính [ROOT.GetCountry.GetReligion.GetName] mới dám từ chối một [ShowWorkOfArtTypeName('icon')]."
+ d008_orthodox_events.3.a: "Nguyền rủa chúng xuống địa ngục!"
+
+ d008_orthodox_events.4.title: "Hết hạn cho mượn [target_art.GetNameWithNoTooltip]"
+ d008_orthodox_events.4.desc: "[ShowWorkOfArtTypeName('icon')] mà [origin_country.GetName] cho chúng ta mượn đã đến kỳ hạn hoàn trả. Vì vậy, đã đến lúc trả lại [target_art.GetName] cho chủ nhân ban đầu, và hiển nhiên họ đang mong đợi điều đó. Tuy nhiên, chúng ta có thể viện cớ rằng mình đã 'thất lạc' nó, nhờ vậy khỏi phải thực hiện nghĩa vụ hoàn trả."
+ d008_orthodox_events.4.desc_no_country: "[target_art.GetName] đã thuộc quyền sở hữu của chúng ta từ lâu. Ban đầu, tác phẩm này được cho chúng ta mượn, nhưng chủ nhân nguyên thủy nay không còn tồn tại với tư cách một quốc gia độc lập, nên chúng ta chẳng cần hoàn trả cho bất kỳ ai."
+ d008_orthodox_events.4.desc_destroyed: "[target_art.GetName] đã bị phá hủy khi còn trong sự trông nom của chúng ta, nên không còn gì để hoàn trả cho [origin_country.GetName]."
+ d008_orthodox_events.4.a: "Hãy hoàn trả đúng hạn."
+ d008_orthodox_events.4.b: "Nay nó thuộc về chúng ta!"
+ d008_orthodox_events.4.b_destroyed: "Chẳng còn gì để hoàn trả."
+
+ d008_orthodox_events.5.title: "$d008_orthodox_events.4.title$"
+ d008_orthodox_events.5.desc: "Thời hạn cho mượn [target_art.GetName] cho [target_country.GetLongName] đã kết thúc. Theo đó, họ đã long trọng hoàn trả tác phẩm cho chúng ta, nghiêm chỉnh thực hiện các điều khoản trong thỏa thuận."
+ d008_orthodox_events.5.a: "Đó mới là điều một quốc gia [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip] chính trực nên làm."
+
+ d008_orthodox_events.6.title: "$d008_orthodox_events.4.title$"
+ d008_orthodox_events.6.desc: "Thời hạn cho mượn [target_art.GetName] cho [target_country.GetLongName] đã kết thúc. Thế nhưng, lũ súc sinh ở [target_country.GetName] lại khước từ việc hoàn trả, chỉ đưa ra những lời biện bạch tồi tệ cho hành vi ấy."
+ d008_orthodox_events.6.desc_destroyed: "Thời hạn cho mượn [target_art.GetName] cho [target_country.GetLongName] đã kết thúc. Tuy nhiên, [target_art.GetNameWithNoTooltip] đã bị phá hủy khi còn trong tay họ, và không thể hoàn trả cho chúng ta."
+ d008_orthodox_events.6.a: "Chúng sẽ phải trả giá cho sự xúc phạm này!"
+
+ d008_orthodox_events.7.title: "Tòa của [target_pentarchy.GetNameWithNoTooltip]"
+ d008_orthodox_events.7.desc: "[target_pentarchy.GetName], một trong năm tòa thuộc Ngũ Đại Tòa, những trung tâm trọng yếu của [ShowReligionGroupName('christian')], đã nằm trong tay chúng ta. [target_patriarch.GetName] nay sẽ ngự tại tòa này, và chúng ta sẽ loan truyền vinh quang của đức tin [ShowReligionAdjective('orthodox')]."
+ d008_orthodox_events.7.a: "Ngũ Đại Tòa sẽ thuộc về chúng ta!"
+
+ d008_orthodox_events.8.title: "Mất đi [target_pentarchy.GetNameWithNoTooltip]"
+ d008_orthodox_events.8.desc: "[target_pentarchy.GetName] đã bị tước khỏi tay chúng ta, kéo theo quyền thế và uy danh mà nơi ấy đem lại. Phải chăng Thiên Chúa đã ruồng bỏ chúng ta? Giáo hội [ShowReligionAdjective('orthodox')] tại [ROOT.GetCountry.GetName] chắc chắn sẽ chịu tổn hại vì mất mát này."
+ d008_orthodox_events.8.desc_all_pentarchy: "Với việc mất [target_pentarchy.GetName], Ngũ Đại Tòa đã tan vỡ, bởi chúng ta không còn kiểm soát toàn bộ các tòa. Muốn bảo đảm sức mạnh của đức tin, chúng ta phải một lần nữa quy tụ cả năm tòa dưới ngọn cờ của mình."
+ d008_orthodox_events.8.a: "Chúng ta buộc phải giành lại nơi ấy!"
+ downgrade_pentarchy_modifier_tt: "Chúng ta sẽ không còn nhận được hiệu ứng gia tăng từ các tòa Ngũ Đại Tòa đang kiểm soát"
+
+ d008_orthodox_events.9.title: "Ngũ Đại Tòa được khôi phục"
+ d008_orthodox_events.9.desc: "Với [target_pentarchy.GetName] trong tay, cả năm tòa của Ngũ Đại Tòa đều nằm dưới quyền kiểm soát của chúng ta. Mối liên hệ rời rạc giữa các tòa nay đã được thống nhất dưới quyền uy của chúng ta. Ngay cả những tòa từng rơi vào tay dị giáo và ngoại đạo cũng đã được ân điển của chúng ta đưa trở về chính đạo. Giáo hội sẽ lại thống nhất, và các Thượng phụ của chúng ta sẽ dẫn dắt con đường ấy."
+ d008_orthodox_events.9.a: "Giáo hội sẽ một lần nữa thống nhất."
+ upgrade_pentarchy_modifier_tt: "Hiệu ứng từ các tòa Ngũ Đại Tòa đang kiểm soát sẽ được gia tăng"
+ pentarchy_unlocked_abilities_tt: "Mở khóa [actions|e] [ShowGenericActionName('mend_schism')] và [ShowGenericActionName('restore_rome_primacy')]"
+
+ d008_orthodox_events.10.title: "Hàn gắn Đại Ly giáo"
+ d008_orthodox_events.10.desc: "Một cuộc Ly giáo tai hại đã âm ỉ trong lòng [ShowReligionGroupName('christian')] suốt nhiều thế kỷ, kể từ khi các Thượng phụ tại [ShowLocationName('rome')] và [ShowLocationName('constantinople')] chia rẽ. Sự phân ly của Giáo hội phương Tây chỉ càng làm sai lạc lời răn của Đức Kitô, điều mà chỉ riêng Ác Quỷ mới vui mừng.\\n\\nNay, khi cả năm tòa của Ngũ Đại Tòa đều nằm dưới quyền chúng ta, các Thượng phụ phương Đông và phương Tây đã một lần nữa hợp nhất trong cùng một Giáo hội và cùng chung quan điểm. Dẫu vẫn còn nhiều kẻ dị giáo khước từ thừa nhận chân lý của Giáo hội Chân chính, chỉ còn là vấn đề thời gian trước khi mọi con chiên trở về với vị mục tử đích thực."
+ d008_orthodox_events.10.a: "Chỉ có duy nhất một Giáo hội [ShowReligionGroupAdjectiveWithNoTooltip('christian')]."
+
+ d008_orthodox_events.11.title: "Khôi phục quyền tối thượng của [ShowLocationNameWithNoTooltip('rome')]"
+ d008_orthodox_events.11.desc: "Cội nguồn và cái nôi của Đế quốc, ngọn hải đăng văn hóa và văn minh thời cổ đại; Thành phố Vĩnh hằng đã chìm trong bóng tối suốt bao lâu dưới ách dị giáo và man rợ. Nay, khi một lần nữa nằm trong tay chính nghĩa của chúng ta, vinh quang của thành đô sẽ được phục hồi và vị thế trung tâm thế giới sẽ được tái lập.\\n\\nTừ kinh đô [ROOT.GetCountry.GetGovernment.GetAdjective] mới này, quyền uy của [ROOT.GetCountry.GetFlavorRank] chúng ta sẽ lan tỏa khắp nơi, khiến cư dân từ mọi miền thế giới đều cảm nhận được sự hiện diện của chúng ta. Vinh quang thay [ShowLocationName('rome')]! Vinh quang thay [ROOT.GetCountry.GetLongName]!"
+ d008_orthodox_events.11.a: "#italic Urbs aeterna restituta!#!"
+ patriarchate_will_relocate_to_rome_tt: "Thượng phụ tại [ShowLocationName('rome')] nay sẽ đứng đầu [GetInternationalOrganizationType('autocephalous_patriarchate').GetName] của chúng ta"
+
+ d008_orthodox_events.12.title: "Tuyên bố Đại Ly giáo đã được hàn gắn"
+ d008_orthodox_events.12.desc: "[actor.GetName] tuyên bố đã chữa lành Đại Ly giáo, thống nhất thế giới Kitô giáo dưới quyền Constantinople."
+ d008_orthodox_events.12.a: "Gia nhập Chính thống giáo."
+ d008_orthodox_events.12.b: "Rome mới là vị mục tử của chúng ta."
+
+ d008_orthodox_events.13.title: "Tuyên bố Đại Ly giáo đã được hàn gắn"
+ d008_orthodox_events.13.desc: "[actor.GetName] tự tiện tuyên bố Đại Ly giáo đã được hàn gắn theo những điều kiện riêng của họ."
+ d008_orthodox_events.13.a: "Thật là điều ô nhục."
+
+ d008_orthodox_events.14.title: "Thượng phụ chuyển đến Rome"
+ d008_orthodox_events.14.desc: "[actor.GetName] đã chuyển Thượng phụ Đại kết đến Rome, trực tiếp đưa ra yêu sách đối với thành đô của chúng ta."
+ d008_orthodox_events.14.a: "Chúng ta quyết không nhượng Rome."

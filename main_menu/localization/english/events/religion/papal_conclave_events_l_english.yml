@@ -1,0 +1,57 @@
+﻿l_english:
+ papal_conclave_events.1.title: "Các Hồng y bất đồng"
+ papal_conclave_events.1.desc: "Trong mật nghị nhằm quyết định ai sẽ trở thành [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp, hai vị hồng y đã tranh luận gay gắt, rồi lời qua tiếng lại biến thành cuộc đối đầu công khai về quan điểm và giá trị của nhau, thay vì chỉ trao đổi về chính cuộc bầu cử.\n\nMột bên cho rằng công việc của Chúa phải dựa trên sự chiêm nghiệm, bất kể dư luận thăng trầm ra sao. Quan điểm này được nhiều thành viên cao niên nhất của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] tán đồng. Họ cho rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] không nên thay đổi phán đoán để chiều lòng những kẻ chỉ mưu cầu lợi ích trần thế, dù chúng nắm giữ quyền lực thế tục lớn đến đâu.\n\nBên kia là những người chủ yếu nhận được sự ủng hộ từ các gia tộc giàu có và thế lực nhất trong [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')]. Họ lập luận rằng một [ROOT.GetCountry.GetGovernment.GetRulerTitle] hoàn toàn phớt lờ mối quan tâm và lợi ích của dân chúng thì chẳng khác nào một mục tử thất trách trước đàn chiên của Chúa; được dân chúng ủng hộ chỉ có thể đem lại lợi ích."
+ papal_conclave_events.1.a: "Chúa sẽ tự biết người thuộc về Ngài."
+ papal_conclave_events.1.b: "Quả thực, mục tử phải chăm nom đàn chiên."
+ papal_conclave_events.1.c: "Chúng ta phải giữ thái độ trung lập."
+
+ papal_conclave_events.2.title: "Vận động phiếu bầu"
+ papal_conclave_events.2.desc: "Mật nghị đã nhóm họp để quyết định ai sẽ trở thành [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp, và những cuộc thương lượng, vận động ngoại giao nhằm tác động đến kết quả đang diễn ra khắp nơi. Trước sự dòm ngó của nhiều quốc gia có thế lực đối với một quyết định trọng đại như vậy, có lẽ chúng ta cũng nên tìm cách xoay chuyển cán cân để tranh thủ thiện cảm của một vài nước.\n\nĐây hiển nhiên chẳng phải việc rẻ tiền, cũng không bảo đảm thành công. Tuy nhiên, nếu giành được sự ủng hộ của bất kỳ quốc gia nào đứng sau một vị hồng y, lợi ích thu về có thể rất đáng kể."
+ papal_conclave_events.2.a: "Hãy đưa ra một khoản khích lệ."
+ papal_conclave_events.2.b: "Đây là hành vi báng bổ!"
+ papal_conclave_events.2.tt: "[target_country.GetName] sẽ nhận được đề nghị của chúng ta. Nếu họ chấp thuận:"
+
+ papal_conclave_events.3.title: "Đề nghị từ Mật nghị"
+ papal_conclave_events.3.desc: "Một thông điệp vừa được gửi đến từ [GetCountry('PAP').GetLongName], hiện đang tiến hành mật nghị để bầu chọn [GetCountry('PAP').GetGovernment.GetRulerTitle] mới. Họ cho rằng phẩm chất của vị [GetCountry('PAP').GetGovernment.GetRulerTitle] kế tiếp không chỉ là vấn đề thần học mà còn mang ý nghĩa chính trị. Vì lẽ đó, họ tìm đến chúng ta để xin ủng hộ trong cuộc bầu cử hiện tại, đồng thời hứa hẹn những lợi ích lớn lao từ sự hợp tác đôi bên."
+ papal_conclave_events.3.a: "Chấp thuận đề nghị."
+ papal_conclave_events.3.b: "Chúng ta sẽ không can dự vào Tòa Thánh."
+
+ papal_conclave_events.4.title: "Đề nghị được chấp thuận"
+ papal_conclave_events.4.desc: "Sứ giả của chúng ta trở về từ [target_country.GetLongName] với tin vui. Vị [target_country.GetGovernment.GetRulerTitle] cao quý của [target_country.GetNameWithNoTooltip] đã quyết định chấp thuận đề nghị và cam kết ủng hộ chúng ta trong cuộc bầu cử mật nghị hiện nay. Mối bang giao giữa hai bên đã thêm phần bền chặt."
+ papal_conclave_events.4.a: "Cầu xin Chúa ban phúc cho họ."
+
+ papal_conclave_events.5.title: "Đề nghị bị khước từ"
+ papal_conclave_events.5.desc: "Vị [target_country.GetGovernment.GetRulerTitle] đê tiện của [target_country.GetLongName] đã khước từ lời đề nghị hào phóng của chúng ta, quay lưng lại với chúng ta. Bởi vậy, chúng ta không nhận được sự ủng hộ của họ. Nhưng chống lại ý nguyện của Tòa Thánh chẳng thể nào không phải trả giá, và sự xúc phạm này sẽ không dễ dàng bị lãng quên."
+ papal_conclave_events.5.a: "Nguyền rủa chúng xuống địa ngục."
+
+ papal_conclave_events.6.title: "Thánh lễ đặc biệt"
+ papal_conclave_events.6.desc: "Trong lúc Mật nghị đang nhóm họp để quyết định ai sẽ là [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp, những mối lo ngại bắt đầu lan rộng trong dân chúng. Việc Mật nghị mãi chưa thể chọn ra ứng viên, cùng nỗi sợ rằng cuộc họp sẽ kéo dài vô định, đang khiến các tín hữu bất an. Không có vị mục tử của [ShowReligionName('catholic')] dẫn dắt, họ cảm thấy lạc lõng và mất phương hướng. Một đề nghị được đưa ra: tổ chức thánh lễ đặc biệt tại [ROOT.GetCountry.GetCapital.GetName] để xoa dịu nỗi lo ấy và chứng tỏ quyền lãnh đạo của Giáo hội Thánh vẫn vững vàng."
+ papal_conclave_events.6.a: "#italic Vinh danh Thiên Chúa trên nơi cao cả.#!"
+ papal_conclave_events.6.b: "Chúng ta còn những việc hệ trọng hơn."
+ papal_conclave_events.6.tt: "Mọi [pop|e] sẽ nhận [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction|e]. [pops|U] tại [capital|e] của chúng ta sẽ nhận thêm [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction]"
+
+ papal_conclave_events.7.title: "Một vị Hồng y bị loại"
+ papal_conclave_events.7.desc: "Trong mật nghị hiện tại nhằm quyết định [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp, các hồng y đã bắt đầu tiến gần đến thỏa thuận về người được chọn. Thế nhưng, thông tin mới về những hành vi quá độ trong quá khứ của ứng viên sáng giá nhất, cả trong lẫn ngoài Giáo hội, vừa bị phanh phui. Những cáo buộc nghiêm trọng được đưa ra, liên quan đến nhiều thói xấu như trụy lạc, dâm đãng và những hành vi trái luân thường khác.\n\nDẫu những tội lỗi trong quá khứ ấy chưa đến mức phải tuyệt thông, và dù người này đã thành tâm sám hối, đền tội, sự ủng hộ dành cho ông ta vẫn nhanh chóng tan biến. Mật nghị nay có nguy cơ phải bắt đầu lại mọi cuộc thảo luận từ đầu, khiến quyết định càng thêm trì hoãn."
+ papal_conclave_events.7.a: "Rõ ràng ông ta không xứng đáng trở thành [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+ papal_conclave_events.7.b: "Phàm nhân ai chẳng có lúc lầm lỗi."
+
+ papal_conclave_events.8.title: "Linh điểu"
+ papal_conclave_events.8.desc: "Mật nghị đang nhóm họp để bầu chọn [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới, nhưng sự chậm trễ của cuộc họp đã bắt đầu khiến dân chúng bất an. Giữa lúc ấy, tin tức về một cảnh tượng kỳ lạ tại [ROOT.GetCountry.GetCapital.GetName] được truyền đến. Trên đỉnh ngọn tháp cao nhất của nhà thờ, một con chim đậu suốt cả ngày, dáng vẻ uy nghi mà không hề nhúc nhích.\n\nBản chất thực sự của con chim vẫn còn gây tranh cãi. Người ta thường nghĩ những điềm như vậy gắn liền với chim bồ câu, nhưng lời kể trong dân gian lại mô tả nó là chim ưng, cú mèo, vịt, gà, thậm chí cả quạ. Dẫu chẳng ai rõ nó thuộc loài nào, con chim linh thiêng mà một số người bắt đầu gọi như thế đã thu hút đông đảo người ngưỡng mộ khắp thành phố, khiến dân chúng thường xuyên kéo đến chiêm ngưỡng.\n\nChúng ta có thể dùng nó làm biểu tượng cho thấy bàn tay Chúa đang chuẩn thuận Mật nghị hiện tại, qua đó trấn an nỗi bất an trong dân chúng."
+ papal_conclave_events.8.a: "Quả là một cuộc đời thánh khiết."
+ papal_conclave_events.8.b: "Đôi khi chim chỉ đơn thuần là chim."
+
+ papal_conclave_events.9.title: "Sự hỗn loạn trong cuộc bầu cử"
+ papal_conclave_events.9.desc: "Mật nghị mang trọng trách thiêng liêng do Chúa định đoạt: bầu chọn [ROOT.GetCountry.GetGovernment.GetRulerTitle] kế tiếp. Thông thường, thủ tục diễn ra suôn sẻ, dù đôi khi việc khó đạt đồng thuận có thể khiến cuộc họp kéo dài. Thế nhưng, Mật nghị lần này gặp phải một tình huống hết sức khác thường. Cuộc bầu cử còn chưa kết thúc, vậy mà tin tức đã lan khắp [ROOT.GetCountry.GetCapital.GetName] rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới đã được chọn; tên tuổi của người được cho là tân [ROOT.GetCountry.GetGovernment.GetRulerTitle] cũng đang truyền miệng trong dân chúng.\n\nChúng ta không rõ nguồn gốc của tin giả này, cũng chẳng biết động cơ đằng sau nó, nhưng rõ ràng dân chúng đang bị dẫn dắt sai lạc. Nếu không xử lý, sự hỗn loạn ấy không chỉ khiến dân chúng mất lòng tin mà còn làm suy giảm quyền uy và tính chính đáng của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] thực sự khi ông được bầu chọn."
+ papal_conclave_events.9.a: "Dập tắt tin đồn thất thiệt này."
+ papal_conclave_events.9.b: "Chân lý của Chúa sẽ chiến thắng lời dối trá của Quỷ dữ."
+
+ papal_conclave_events.10.title: "Ứng viên đắc cử khước từ chức vụ"
+ papal_conclave_events.10.desc: "Thủ tục Mật nghị vốn luôn gian nan, và sự nhẹ nhõm của các hồng y sau khi chọn được ứng viên thường hiện rõ trên nét mặt. Thế nhưng lần này, vẻ mặt họ nhanh chóng chuyển thành ghê tởm khi cuộc bỏ phiếu vừa kết thúc, ứng viên đắc cử lại cả gan khước từ chức vụ.\n\nDù ứng viên có quyền từ chối kết quả bầu cử, quyền ấy hiếm khi được viện đến; chí ít, người ta cũng thường bày tỏ ý định trước khi cuộc bỏ phiếu diễn ra. Giờ đây, Mật nghị buộc phải bắt đầu lại toàn bộ thủ tục."
+ papal_conclave_events.10.a: "Sao có kẻ dám khước từ tiếng gọi của Chúa?"
+ papal_conclave_events.10.b: "Chúng ta không thể ép buộc ông ấy chấp thuận."
+
+ papal_conclave_events.11.title: "Mật nghị Giáo hoàng kết thúc"
+ papal_conclave_events.11.desc: "Mật nghị Giáo hoàng đã kết thúc các cuộc tranh luận về vị Hồng y sẽ được bầu làm [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới. Có ba ứng viên chính, nhưng ai đã giành chiến thắng?"
+ papal_conclave_events.11.a: "Vị Hồng y của [first_candidate.GetNameWithNoTooltip]"
+ papal_conclave_events.11.b: "Vị Hồng y của [second_candidate.GetNameWithNoTooltip]"
+ papal_conclave_events.11.c: "Vị Hồng y của [third_candidate.GetNameWithNoTooltip]"
