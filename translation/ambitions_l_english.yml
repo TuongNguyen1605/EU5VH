@@ -51,7 +51,7 @@
  AMBITION_CONSEQUENCES_LABEL: "Hậu quả khi thất bại ($COUNT$)"
  AMBITION_COMPLETE_MODIFIERS_LABEL: "Khi hoàn thành ([AmbitionItem.GetCompleteModifierCount])"
  AMBITION_CONTEST_MODIFIERS_LABEL: "Trong khi tranh giành ($COUNT$)"
- AMBITION_CONTEST_REWARDS_LABEL: "Nếu bạn thành công ($COUNT$)"
+ AMBITION_CONTEST_REWARDS_LABEL: "Nếu thành công ($COUNT$)"
  AMBITION_CONTEST_CONSEQUENCES_LABEL: "Nếu tranh giành thất bại ($COUNT$)"
  AMBITION_MODIFIER_OVERFLOW: "#weak +$COUNT$#!"
  AMBITION_REQUIREMENTS_LABEL: "Tiêu chí hoàn thành"
