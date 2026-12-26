@@ -12,7 +12,7 @@
  decline_of_mali.2.b: "Sau cùng, đế quốc vĩ đại một thuở của chúng ta đã sụp đổ..."
  decline_of_mali.2.zzz: "Ít ra chúng ta vẫn chưa bị xóa sổ..."
  decline_of_mali.3.title: "Kẻ tiếm vị xuất hiện"
- decline_of_mali.3.desc: "Giữa khoảng trống quyền lực, một kẻ đầy sức lôi cuốn từ [target_location.GetName] đứng ra, tự nhận là thân quyến thất lạc từ lâu của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] và là người thừa kế chính thống của ngai vàng. Kẻ tiếm vị này đang thu phục những phe phái bất mãn trong [ROOT.GetCountry.GetLongName], vốn xem hắn là lựa chọn khả dĩ để cai trị quốc gia. Hắn còn lôi kéo được các quý tộc có thế lực, tướng lĩnh và giáo sĩ — những kẻ nhìn thấy cơ hội mưu cầu lợi ích riêng."
+ decline_of_mali.3.desc: "Giữa khoảng trống quyền lực, một kẻ đầy sức lôi cuốn từ [target_location.GetName] đứng ra, tự nhận là thân quyến thất lạc từ lâu của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] và là người kế vị chính thống của ngai vàng. Kẻ tiếm vị này đang thu phục những phe phái bất mãn trong [ROOT.GetCountry.GetLongName], vốn xem hắn là lựa chọn khả dĩ để cai trị quốc gia. Hắn còn lôi kéo được các quý tộc có thế lực, tướng lĩnh và giáo sĩ — những kẻ nhìn thấy cơ hội mưu cầu lợi ích riêng."
  decline_of_mali.3.a: "Diệt trừ tên tiếm vị khốn kiếp đó!"
  decline_of_mali.3.a.tt: "[pops|e] tại [target_location.GetProvinceDefinition.GetName] gia nhập [mal_pretender_rebels.GetName] và mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  decline_of_mali.3.b: "[mal_pretender_leader.GetNameWithNoTooltip] quả thực có lẽ mới là người có chính danh cao hơn..."
