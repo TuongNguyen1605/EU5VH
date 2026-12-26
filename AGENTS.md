@@ -26,6 +26,12 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 - Xưng hô theo ngữ cảnh: Ta, Trẫm, Triều đình, Quốc gia. Tránh Tôi/Bạn, trừ hội thoại đời thường.
 - Sắp xếp trật tự từ tự nhiên quanh biến.
 
+### Xưng hô trong giao diện
+- "we/our" của quốc gia người chơi: dùng "ta". Nhãn ngắn được lược đại từ nếu vẫn rõ nghĩa.
+- "you" trong nút bấm, cài đặt, mod: lược đại từ.
+- "your" do nước khác nói hoặc nói về người chơi: "ta"; lời đối thoại có thể dùng "ngài".
+- Không dùng "chúng tôi", "bạn".
+
 ## Thuật ngữ
 `glossary/glossary.tsv` là nguồn duy nhất. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
 
