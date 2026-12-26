@@ -1,0 +1,67 @@
+﻿l_english:
+ kirishitan.1.title: "Một vị Phật mới?"
+ kirishitan.1.desc: "Cùng với sự xuất hiện của người Âu châu, chúng ta đã tiếp xúc với một nền văn hóa và một tôn giáo mới. Xét ở vài phương diện, tôn giáo ấy có vẻ tương tự tín ngưỡng của chúng ta, nhưng ở những phương diện khác lại hoàn toàn xa lạ. Một nhóm người đã đến [ROOT.GetCountry.GetCapital.GetName], tìm cách truyền bá phúc âm của vị thần Kirishitan của họ. Tuy nhiên, thông điệp của họ dường như hết sức kỳ quặc, có lẽ vì những người phiên dịch bất tài hoặc có dụng ý xấu.\n\nVới mong muốn giành được sự bảo trợ của [target_ruler.GetName], các nhà truyền giáo đã xuất hiện mà không mang theo lễ vật nào, lại còn thốt ra những lời vô nghĩa. Đó là sự bất kính nghiêm trọng đối với [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta, song cũng có người khuyên rằng chính những sai lầm ấy cho thấy họ đang rất cần sự giúp đỡ của chúng ta."
+ kirishitan.1.a: "Thật ngớ ngẩn! Họ không có chỗ ở đây!"
+ kirishitan.1.b: "Chúng ta sẽ cho phép họ lưu lại, miễn là họ biết giữ phép tắc."
+ kirishitan.1.c: "Hãy nghe xem thần linh của họ có thể dạy chúng ta điều gì."
+
+ kirishitan.2.title: "Các giáo điểm tại [target_location.GetNameWithNoTooltip]"
+ kirishitan.2.desc: "Hôm nay, một nhóm người Kirishitan đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [ROOT.GetCountry.GetCapital.GetName], xin phép lập một cộng đồng tín hữu nhỏ trong [target_location.GetRank.GetName] vĩ đại của chúng ta. Họ sẽ chăm nom người nghèo và giảng dạy về vị thần của mình cho những ai muốn lắng nghe.\n\nCác nhà truyền giáo còn đề nghị dạy [target_heir.GetName] về đạo lý của Thượng đế cũng như các ngành khoa học [ShowReligionGroupAdjective('christian')]. [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] [ROOT.GetCountry.GetReligion.GetAdjective] cùng một số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta khuyên nên thận trọng, bởi họ cho rằng việc này xúc phạm truyền thống cổ xưa. Trong khi đó, giới thương nhân tại [ROOT.GetCountry.GetFlavorRank] lại hy vọng có thể đạt được những thỏa thuận thương mại giá trị với người phương Tây nếu cho phép họ lưu lại."
+ kirishitan.2.a: "[target_heir.GetNameWithNoTooltip] hẳn sẽ vui mừng khi được nghe về thần linh của họ."
+ kirishitan.2.b: "Chúng ta có thể cho phép họ truyền bá đức tin tại đây."
+ kirishitan.2.c: "Chúng ta phải bảo vệ đức tin của tổ tiên!"
+ catholic_pop_conversion.tt: "Họ sẽ cải đạo một bộ phận [pops|e] tại [THIS.GetLocation.GetName] sang [ShowReligionName('catholic')]"
+
+ kirishitan.3.title: "Đặc quyền thương mại"
+ kirishitan.3.desc: "Một nhóm nhà truyền giáo Kirishitan đã tìm đến [target_ruler.GetName], đề nghị chuyển những thương thuyền lớn từ quê hương họ đến các hải cảng của chúng ta, với điều kiện chúng ta cho phép họ lập một cộng đồng ven biển dành cho những người cải đạo sang Kirishitan. Đây là lời đề nghị có giá trị đáng kể đối với giới thương nhân của chúng ta."
+ kirishitan.3.a: "Hãy để họ đến!"
+ kirishitan.3.b: "Chúng ta không thể cho phép điều này."
+
+ kirishitan.4.title: "Thư tiến cử"
+ kirishitan.4.desc: "Những nhà truyền giáo Kirishitan trên đất nước chúng ta đã cư xử đúng mực kể từ khi đến định cư. Họ tôn trọng luật pháp, và ngày càng có nhiều nam nữ bắt đầu đón nhận ánh sáng từ vị thần của họ. Thủ lĩnh của họ, [target_character.GetName], đã tạo dựng danh tiếng là một nhà hòa giải xuất sắc và có lẽ sẽ trở thành một đại thần tốt. [target_character.GetSheHe|U] thậm chí còn mang theo thư tiến cử cho chức vụ ấy từ chính quê hương [target_character.GetHerHis].\n\nDĩ nhiên, các nước phụ thuộc theo khuynh hướng bảo thủ hơn sẽ xem việc bổ nhiệm [target_character.GetHerHis] là sự xúc phạm đối với cả truyền thống lẫn chính họ."
+ kirishitan.4.a: "Thu nhận [target_character.GetNameWithNoTooltip] vào triều."
+ kirishitan.4.b: "Chúng ta không thể làm vậy."
+
+ kirishitan.5.title: "Đưa [ShowReligionGroupNameWithNoTooltip('christian')] ra xét xử"
+ kirishitan.5.desc: "Rất nhiều [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] được chúng ta trọng vọng, cùng các chức sắc thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] từ những cộng đồng chùa chiền trong lãnh thổ, đã tìm đến chúng ta. Tất cả đều yêu cầu điều tra những yếu tố phá hoại của [ShowReligionGroupName('christian')]. Họ cho rằng tôn giáo xa lạ này đang hủy hoại truyền thống và xúc phạm tổ tiên chúng ta; vì thế, họ đòi đưa đức tin ấy ra xét xử, để những người chính trực và đáng kính được tin cậy có thể xem xét."
+ kirishitan.5.a: "Vậy thì hãy mở một cuộc dị giáo."
+ kirishitan.5.a.tt: "Kết quả có thể khác nhau tùy theo những gì cuộc điều tra phát hiện."
+ kirishitan.5.b: "Đó không phải việc của họ. Lý trí không thể phán xét đức tin."
+
+ kirishitan.6.title: "Bản chất của Thượng đế"
+ kirishitan.6.desc: "Cuộc điều tra về bản chất của [ShowReligionGroupName('christian')] đã rẽ sang một hướng hết sức chấn động: chính các thẩm phán nay trở về và yêu cầu được rửa tội. Vì những người này vốn được lựa chọn làm trụ cột của xã hội, diễn biến ấy khiến tất cả chúng ta vô cùng bất ngờ."
+ kirishitan.6.a: "Vậy thì chúng ta đành phải cho phép."
+ kirishitan.6.b: "Thật không thể chấp nhận!"
+
+ kirishitan.7.title: "[ShowReligionGroupNameWithNoTooltip('christian')] bị bài bác"
+ kirishitan.7.desc: "Không ngoài dự đoán, cuộc điều tra về bản chất của [ShowReligionGroupName('christian')] đã kết luận rằng tôn giáo này thiếu sự tôn trọng và không tuân theo truyền thống văn hóa của chúng ta. Những bậc học giả và chính trực được giao phụ trách cuộc điều tra tuyên bố rằng, dẫu tôn giáo ấy có vẻ hấp dẫn, trên thực tế nó là mối nguy đối với xã hội."
+ kirishitan.7.a: "Đây là đất nước của [ROOT.GetCountry.GetReligion.GetNameWithNoTooltip]!"
+ kirishitan.7.b: "Dù tôn trọng phán quyết của họ, người phương Tây vẫn phải được lưu lại."
+
+ kirishitan.8.title: "Cộng đồng Kirishitan bị tấn công"
+ kirishitan.8.desc: "Các nhà kho của thương nhân Kirishitan tại [christian_port_event_target.GetName] đã bốc cháy không chỉ một lần trong tháng này. Giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] địa phương khẳng định đây chỉ là một chuỗi tai nạn đáng tiếc, nhưng rõ ràng không phải ai cũng có thiện cảm với việc người phương Tây đặt chân lên bờ biển của chúng ta."
+ kirishitan.8.a: "Tiến hành điều tra và trừng phạt thủ phạm."
+ kirishitan.8.b: "Chúng ta khó có thể làm gì trước những tai nạn."
+
+ kirishitan.9.title: "Phá bỏ truyền thống?"
+ kirishitan.9.desc: "Không ai còn xa lạ với việc [target_ruler.GetName] cùng dòng dõi [target_ruler.GetHerHis] đã đích thân gắn bó với đức tin [ShowReligionGroupAdjective('christian')]. Theo thời gian, [ShowReligionGroupAdjectiveWithNoTooltip('christian')] đã lấn át truyền thống [ROOT.GetCountry.GetReligion.GetAdjective] của [ROOT.GetCountry.GetName] và trở thành tư tưởng dẫn dắt quốc gia. Nay xã hội chúng ta đã đoàn kết và có trật tự hơn, có lẽ đã đến lúc hoàn tất quá trình chuyển đổi và tiếp nhận [ShowReligionName('catholic')] làm quốc giáo?"
+ kirishitan.9.a: "Không, chúng ta không thể hoàn toàn quay lưng với truyền thống!"
+ kirishitan.9.b: "Thời khắc đổi thay đã đến."
+
+ kirishitan.10.title: "Một quốc gia Kirishitan"
+ kirishitan.10.desc: "Chúng ta đã dang tay đón nhận những tín đồ của vị thần [ShowReligionGroupAdjective('christian')] và cho phép họ được nhà nước bảo hộ. Dù đi đến đâu trong [ROOT.GetCountry.GetFlavorRank] của chúng ta, mọi người đều biết những người Kirishitan này có quyền sinh sống, làm việc và truyền đạo. Thương nhân [ShowReligionGroupAdjectiveWithNoTooltip('christian')] đã trở thành hình ảnh quen thuộc tại các thành thị, còn tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], tôn giáo này ngày càng phổ biến trong hàng ngũ đại thần và tùy viên."
+ kirishitan.10.a: "#italic Gloria Deo#!."
+
+ kirishitan.11.title: "[ShowReligionGroupNameWithNoTooltip('christian')] bị đẩy lui"
+ kirishitan.11.desc: "Bất chấp nỗ lực truyền bá đức tin Kirishitan của những người ngoại quốc Nanban, chúng ta đã ngăn chặn được ảnh hưởng nguy hại của tôn giáo ấy đối với xã hội. Chúng ta giữ các nhà truyền giáo ở khoảng cách an toàn và đóng cửa [ROOT.GetCountry.GetFlavorRank] trước tín đồ của họ, thậm chí còn truy tìm những người bị nghi là tín đồ trong lãnh thổ. Bởi vậy, cả tùy viên lẫn [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] [ROOT.GetCountry.GetReligion.GetAdjective] trong [ROOT.GetCountry.GetFlavorRank] đều ca ngợi chúng ta là người bảo vệ đạo lý tổ tiên."
+ kirishitan.11.a: "[ROOT.GetCountry.GetReligion.GetNameWithNoTooltip] sẽ trường tồn!"
+
+ kirishitan.12.title: "Rửa tội cho [target_ruler.GetNameWithNoTooltip]"
+ kirishitan.12.desc: "Với mong muốn truyền bá đức tin, các nhà truyền giáo Kirishitan đã tìm đến [target_ruler.GetName]. Dù [target_ruler.GetSheHe] tỏ ra quan tâm và muốn tìm hiểu về tôn giáo của họ, các nhà truyền giáo lại xem đó là dấu hiệu cho thấy [target_ruler.GetSheHe] sẵn lòng từ bỏ [target_ruler.GetReligion.GetName] để tiếp nhận [ShowReligionName('catholic')], nên đã đề nghị cử hành nghi thức rửa tội cho [target_ruler.GetHerHim]. Việc này hiển nhiên sẽ giúp tăng cường giao thiệp giữa họ với chúng ta, nhưng [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ không hài lòng với quyết định như vậy."
+ kirishitan.12.a: "Hãy làm lễ rửa tội cho [target_ruler.GetHerHim]."
+ kirishitan.12.b: "Chúng ta sẽ không tiếp nhận đức tin ngoại bang."
+
+ kirishitan.13.title: "$kirishitan_monks$"
+ kirishitan.13.desc: "Cùng với sự xuất hiện của các thương nhân ngoại quốc trên đất [target_country.GetAdjective], những tăng lữ theo đức tin xa lạ của họ cũng đã đến. Chúng ta phải quyết định cách ứng xử với họ, bởi đức tin ngoại bang này có thể là chiếc chìa khóa mở hầu bao của người ngoại quốc cho chúng ta, hoặc mở hầu bao của chúng ta cho họ."
+ kirishitan.13.a: "Hãy quan sát kỹ những tăng lữ này."
+ kirishitan_enabled.tt: "Giờ đây chúng ta có thể sử dụng [religious_faction|e] $kirishitan_monks$"
