@@ -31,7 +31,7 @@
  fate_of_the_phoenix.5.desc: "Tình trạng bất ổn ngày càng tăng do các tiểu vương quốc giao chiến đã dẫn đến sự trỗi dậy của [loser.GetLongName]. Nhờ sức mạnh và tài ngoại giao, họ từng trở thành mối đe dọa thường trực đối với nền độc lập của [ROOT.GetCountry.GetFlavorRank]. Tuy nhiên, những chiến thắng gần đây trước họ nhắc nhở rằng chúng ta là người kế thừa $ROM$; bất chấp thời đại biến động, chúng ta vẫn chiến đấu như sư tử. Hãy xem khoảnh khắc này là bước ngoặt, mở ra kỷ nguyên mới xóa bỏ sự suy đồi của những năm tháng trước!"
  fate_of_the_phoenix.5.a: "Thời thế đang đổi thay!"
  high_legitimacy_grants_extra_benefits_tt: "Trong #Y 30#! năm, duy trì trên #Y 50#! [legitimacy|e] sẽ gia tăng đáng kể [assimilation|e] và [integration|e] các [locations|e] của chúng ta"
- fate_of_the_phoenix.6.title: " [target_province.GetNameWithNoTooltip] Chống Lại Uy Quyền Của Chúng Ta"
+ fate_of_the_phoenix.6.title: "[target_province.GetNameWithNoTooltip] Chống Lại Uy Quyền Của Chúng Ta"
  fate_of_the_phoenix.6.desc: "[target_province.GetName] đã khước từ hợp tác trong thời kỳ biến động này. Nếu những đòi hỏi về quyền tự trị của họ không được đáp ứng, một cuộc nổi loạn công khai có thể bùng phát. Các cố vấn khuyên ta nên nhượng bộ, song nếu khuất phục lúc này, uy quyền của [ROOT.GetCountry.GetFlavorRank] sẽ càng bị xói mòn."
  fate_of_the_phoenix.6.a: "Phượng hoàng chẳng bận tâm đến những lời than phiền vụn vặt."
  fate_of_the_phoenix.6.b: "Có lẽ [target_character.GetShortNameWithNoTooltip] có thể xử lý việc này?"
