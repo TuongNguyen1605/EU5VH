@@ -1,5 +1,5 @@
 ﻿l_english:
-﻿ flavor_byz.1.title: "Cuộc cướp phá và hủy diệt Venice"
+ flavor_byz.1.title: "Cuộc cướp phá và hủy diệt Venice"
  flavor_byz.1.entry: "$flavor_byz.1.title$"
  flavor_byz.1.desc: "Quyết báo thù cho sự phản bội lừng danh của quân Thập tự chinh, quân [ROOT.GetCountry.GetAdjective] không tha một ai khi tràn vào thành phố từng vang bóng một thời là [ShowLocationName('venice')]. Mệnh lệnh của các tướng lĩnh đế quốc vốn luôn rõ ràng: tước đoạt tài sản và phẩm hàm của mọi gia tộc quý tộc, đồng thời thu hồi những báu vật từng bị đánh cắp khỏi thành phố mà cả thế gian hằng khao khát.\n\nKhi đạo quân [ROOT.GetCountry.GetAdjectiveWithNoTooltip] tiến xuống Thành phố Sông Nước, mọi việc trở nên tàn khốc hơn bất cứ ai có thể hình dung. Một đời chinh chiến chẳng khiến con người thêm nhân từ; trong khi các chỉ huy nóng lòng chứng kiến thành phố chìm trong biển lửa, binh sĩ [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đã tiến hành cuộc tàn phá và cướp bóc kéo dài nhiều ngày, nhắm vào nhà thờ, cung điện, thậm chí cả xưởng đóng tàu Venice."
  flavor_byz.1.a: "Oderint dum metuant."
