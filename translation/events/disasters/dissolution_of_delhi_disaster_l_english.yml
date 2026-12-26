@@ -1,0 +1,56 @@
+﻿l_english:
+
+#Events
+
+  dissolution_of_delhi.1.title: "Sự tan rã của [GetCountry('DLH').GetNameWithNoTooltip]"
+  dissolution_of_delhi.1.desc: "Suốt nhiều thập niên, những nỗ lực nghiêm túc nhằm duy trì lãnh thổ rộng lớn của [ROOT.GetCountry.GetFlavorRank] từng một thời hùng mạnh đều chẳng đem lại kết quả. Âm mưu không ngừng của các nước láng giềng thù địch, những toan tính liên tiếp nhằm làm suy yếu quyền uy và xóa bỏ các cuộc chinh phục lẫy lừng của chúng ta, nay rốt cuộc đã thành công. Dân chúng đã mất niềm tin vào sự dẫn dắt của [target_character.GetName], dẫn đến nổi loạn, nạn đói, thậm chí xung đột công khai giữa các khu định cư dưới ngọn cờ của chúng ta. Tình thế đã trở nên nguy cấp tột độ, còn các cố vấn của chúng ta cũng sắp cạn kiệt kế sách đối phó với muôn vàn vấn đề đang phải đương đầu."
+  dissolution_of_delhi.1.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+  all_estates_lose_20_loyalty_tt: "[estate_satisfaction|e] của toàn thể [estates|e] sẽ giảm [ShowNamedValue('estate_satisfaction_extreme_penalty')|+=2%]"
+
+  dissolution_of_delhi.2.title: "Việc tỉnh thành"
+  dissolution_of_delhi.2.desc: "Dân chúng [target_location.GetName] đã quên mất khí thế uy nghiêm và quyền lệnh mà ngọn cờ của chúng ta từng khơi dậy. Những lời bàn tán về quyền tự trị và độc lập vang khắp nơi, khi lãnh thổ dần tuột khỏi tầm kiểm soát. Việc nộp thuế địa phương, tuyển mộ quân trưng tập và thu hoạch hàng hóa là những phương diện trọng yếu nhất trong việc cai quản [target_location.GetNameWithNoTooltip]. Rõ ràng các viên quản trị cần được chỉ thị và trợ giúp, nếu muốn chí ít vẫn duy trì được quyền kiểm soát trên danh nghĩa đối với những vùng đất này."
+  dissolution_of_delhi.2.a: "Cho phép [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cai quản [target_location.GetNameWithNoTooltip]."
+  dissolution_of_delhi.2.b: "Hãy để [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] xử lý việc này."
+  dissolution_of_delhi.2.c: "Nếu chính chúng ta còn chẳng thể quản lý, thì không xứng đáng sở hữu nơi ấy!"
+
+  dissolution_of_delhi.3.title: "Lời xì xầm nơi triều đình"
+  dissolution_of_delhi.3.desc: "Đã một thời gian, những lời xì xầm liên tục chiếm lấy sự chú ý của các cố vấn cấp cao. Tin đồn rằng một số nhân vật nổi bật nhất đang bất mãn và phản đối những bước đi hành chính gần đây của chúng ta ngày càng lan rộng. Tốt hơn hết, chúng ta nên điều tra sự việc và tìm cho ra căn nguyên. Theo lời vị sứ thần phụ trách liên lạc giữa các đẳng cấp và triều đình, tại ngã rẽ trọng đại của triều đại này, chúng ta phải hết sức thận trọng, chớ để bất kỳ bên nào phật ý..."
+  dissolution_of_delhi.3.a: "Có lẽ món quà này sẽ khiến họ nguôi giận?"
+  dissolution_of_delhi.3.b: "Chuyện này không xứng để chúng ta bận tâm!"
+
+  dissolution_of_delhi.4.title: "Khiếu nại của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]"
+  dissolution_of_delhi.4.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] tại [target_province.GetName] đã cử người đến trình thỉnh cầu. Theo lời sứ giả, dân chúng nơi đây đang phải chịu cảnh lương thực kém phẩm chất và thiếu thốn dinh dưỡng. Hắn cho biết tỉnh này tuy không thiếu thực phẩm, song những thứ hiện có đều tầm thường và nghèo nàn. Nếu chúng ta chịu ban phát một hình thức cứu trợ nào đó, có lẽ sẽ giành được thiện cảm của cư dân địa phương?"
+  dissolution_of_delhi.4.a: "Hãy chuyển một số nông sản từ [target_province2.GetNameWithNoTooltip] đến đây!"
+  dissolution_of_delhi.4.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+  target_province_peasants_get_20_satisfaction_tt: "[pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] tại [target_province.GetNameWithNoTooltip] sẽ được tăng [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%]"
+  target_province_peasants_lose_10_satisfaction_tt: "[pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] tại [target_province.GetNameWithNoTooltip] sẽ bị giảm [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%]"
+  target_province_nobles_lose_25_satisfaction_tt: "[pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tại [target_province.GetNameWithNoTooltip] sẽ bị giảm [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%]"
+  target_province_nobles_gain_20_satisfaction_tt: "[pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tại [target_province.GetNameWithNoTooltip] sẽ được tăng [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%]"
+  target_province_peasants_lose_25_satisfaction_tt: "[pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] tại [target_province.GetNameWithNoTooltip] sẽ bị giảm [pop_satisfaction|e] [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%]"
+
+  dissolution_of_delhi.5.title: "Lạm dụng quyền lực"
+  dissolution_of_delhi.5.desc: "Tin tức về những hành vi mưu lợi của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] quanh [target_province.GetName] đã truyền đến [ROOT.GetCountry.GetCapital.GetName]. Có vẻ họ đã giải tán các hội đồng địa phương và thiết lập luật lệ riêng, nhằm lấn át quyền lực trung ương để đáp trả những khó khăn gần đây của lãnh thổ chúng ta. Các cố vấn tán thành việc xử tử [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] địa phương, làm gương cho bất kỳ tỉnh thành nào khác dám can thiệp vào đường lối của chúng ta..."
+  dissolution_of_delhi.5.a: "Chém đầu chúng!"
+  dissolution_of_delhi.5.b: "Chúng ta vẫn cần đến họ."
+
+  dissolution_of_delhi.6.title: "Tiền tệ mất giá"
+  dissolution_of_delhi.6.desc: "Hoạt động thương mại trong [ROOT.GetCountry.GetFlavorRank] của chúng ta từ lâu vẫn sử dụng một đơn vị tiền tệ thống nhất, được bảo đảm bằng sức mạnh quân đội và ngọn cờ quốc gia. Thế nhưng, khi quyền uy suy giảm và uy vọng phai nhạt, giá trị đồng tiền cũng suy yếu theo. Sự khan hiếm [ShowGoodsName('silver')], đá quý cùng những nguyên liệu cần thiết để đúc tiền chính thức đã gây ra tình trạng thiếu hụt và bất mãn trong dân chúng. Nhiều khu định cư buộc phải dùng đến hình thức trao đổi hàng hóa, hoàn toàn gạt bỏ phép tắc mà chúng ta từng thiết lập..."
+  dissolution_of_delhi.6.a: "Duy trì tình trạng hiện tại."
+  dissolution_of_delhi.6.b: "Hợp nhất các thị trường trao đổi này vào bộ máy quản trị chính thức!"
+  dissolution_of_delhi.6.c: "Cải cách tiền tệ đi, lũ ngu xuẩn!"
+
+  dissolution_of_delhi.7.title: "Vượt qua hậu biến"
+  dissolution_of_delhi.7.desc: "Dân tộc chúng ta vốn chẳng xa lạ gì với nghịch cảnh. Trải qua nhiều năm gian khó, những phen thịnh suy của quyền lực và công cuộc phục hưng dân tộc từng một thời vĩ đại, chúng ta đã đứng vững trước thử thách thời gian, chiến thắng và trở nên hùng mạnh hơn bao giờ hết. Những kẻ từng chống đối chúng ta rồi sẽ sớm nếm trọn cơn thịnh nộ của đạo quân [ROOT.GetCountry.GetAdjective] hùng mạnh, và danh tiếng chúng ta một lần nữa sẽ làm rung chuyển nền móng của $india$."
+  dissolution_of_delhi.7.a: "Chúng ta đã tái sinh..."
+
+#Modifiers
+
+  STATIC_MODIFIER_NAME_dlh_restored_authority_modifier: "Quyền uy được khôi phục"
+  STATIC_MODIFIER_NAME_dlh_coinage_reforms_modifier: "Cải cách tiền tệ"
+  STATIC_MODIFIER_NAME_allowed_provincial_barter_markets: "Cho phép các thị trường trao đổi hàng hóa cấp tỉnh"
+
+
+#Tooltips
+
+  opposers_at_least_80_sop_tt: "Phe đối lập chiếm ít nhất #R 80%#! [share_of_power_gc|e] trong [situation|e] [ShowSituationName('fall_of_delhi')]"
+  opposers_at_least_95_sop_tt: "Phe đối lập chiếm ít nhất #R 95%#! [share_of_power_gc|e] trong [situation|e] [ShowSituationName('fall_of_delhi')]"
