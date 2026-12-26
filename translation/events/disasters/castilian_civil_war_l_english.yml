@@ -120,9 +120,7 @@
  castilian_civil_war.1004.desc.common: "Nhận thấy quyết định dại dột của [target_country.GetAdjective] [target_country.GetFlavorRank], [root_country.GetName] đã cân nhắc việc can dự vào cuộc xung đột đang âm ỉ."
  castilian_civil_war.1004.desc: "$castilian_civil_war.1004.desc.common$ Bất chấp lẽ thường, dân chúng [root_country.GetAdjectiveWithNoTooltip] đáng khinh đã quyết định ủng hộ [target_pretender.GetName] chống lại [target_ruler.GetName]."
  castilian_civil_war.1004.a: "Giao ước này sẽ là tai họa của chúng!"
- castilian_civil_war.1004.a.tt: "#R [root_country.GetName] sẽ gia nhập phe [target_rebels.GetName] nếu [civil_war|e] bùng nổ#!\\nNếu [target_pretender.GetName] đoạt được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
- castilian_civil_war.1004.a.tt: "#R [root_country.GetName] sẽ gia nhập phe [target_rebels.GetName] nếu [civil_war|e] bùng nổ#!
-Nếu [target_pretender.GetName] đoạt được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
+ castilian_civil_war.1004.a.tt: "#R [root_country.GetName] sẽ gia nhập phe [target_rebels.GetName] nếu [civil_war|e] bùng nổ#!\nNếu [target_pretender.GetName] đoạt được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
  castilian_civil_war.1005.title: "Sự trung lập của [root_country.GetAdjectiveWithNoTooltip]"
  castilian_civil_war.1005.desc: "$castilian_civil_war.1004.desc.common$ Thật đáng mừng, dân chúng [root_country.GetAdjectiveWithNoTooltip] đáng kính đã quyết định giữ thái độ trung lập trong cuộc xung đột sắp tới giữa [target_pretender.GetName] và [target_ruler.GetName]."
  castilian_civil_war.1005.a: "Một quyết định khôn ngoan."
@@ -162,10 +160,7 @@ Nếu [target_pretender.GetName] đoạt được ngai vàng, [root_country.GetN
  castilian_civil_war.1030.a.tt: "Chúng ta sẽ đàm phán một [alliance|e] với [target_country.GetName] nếu [civil_war|e] chống lại [target_rebels.GetName] bùng nổ"
  castilian_civil_war.1030.b: "Chúng ta không cần sự trợ giúp của ngoại bang."
  castilian_civil_war.1031.title: "Liên minh [from_country.GetAdjectiveWithNoTooltip]"
- castilian_civil_war.1031.desc: "$castilian_civil_war.1000.desc.common$
-
-Trong thời khắc căng thẳng ấy, [target_ruler.GetNameWithNoTooltip] đã tìm đến [target_country.GetLongName], yêu cầu chúng ta hỗ trợ bảo vệ [target_ruler.GetHerHim] trước người [target_pretender.GetSisterBrother] [target_ruler.GetHerHis]. Dĩ nhiên, chúng ta có thể giúp đỡ vì thiện chí, nhưng mở rộng ảnh hưởng tại [ShowRegionName('iberia_region')] cũng hấp dẫn không kém..."
- castilian_civil_war.1031.desc: "$castilian_civil_war.1000.desc.common$\\n\\nTrong thời khắc căng thẳng ấy, [target_ruler.GetNameWithNoTooltip] đã tìm đến [target_country.GetLongName], yêu cầu chúng ta hỗ trợ bảo vệ [target_ruler.GetHerHim] trước người [target_pretender.GetSisterBrother] [target_ruler.GetHerHis]. Dĩ nhiên, chúng ta có thể giúp đỡ vì thiện chí, nhưng mở rộng ảnh hưởng tại [ShowRegionName('iberia_region')] cũng hấp dẫn không kém..."
+ castilian_civil_war.1031.desc: "$castilian_civil_war.1000.desc.common$\n\nTrong thời khắc căng thẳng ấy, [target_ruler.GetNameWithNoTooltip] đã tìm đến [target_country.GetLongName], yêu cầu chúng ta hỗ trợ bảo vệ [target_ruler.GetHerHim] trước người [target_pretender.GetSisterBrother] [target_ruler.GetHerHis]. Dĩ nhiên, chúng ta có thể giúp đỡ vì thiện chí, nhưng mở rộng ảnh hưởng tại [ShowRegionName('iberia_region')] cũng hấp dẫn không kém..."
  castilian_civil_war.1031.a.tt: "Chúng ta sẽ đưa ra đề nghị sau cho [target_ruler.GetName]:"
  castilian_civil_war.1031.a.tt.join_war: "[target_country.GetName] sẽ trợ giúp [from_country.GetName] chống lại [target_rebels.GetName] khi [civil_war|e] bùng nổ"
  castilian_civil_war.1031.a.tt.100yw: "[from_country.GetName] sẽ tham gia [ShowSituationName('hundred_years_war')] bên phía [target_country.GetName] nếu [target_ruler.GetName] chiến thắng trong [civil_war|e]"
@@ -190,16 +185,12 @@ Trong thời khắc căng thẳng ấy, [target_ruler.GetNameWithNoTooltip] đã
  castilian_civil_war.1035.b: "Họ không đáng để nhận những lời hứa như vậy."
  castilian_civil_war.1036.desc: "$castilian_civil_war.1003.desc.common$ Đồng minh đáng kính của chúng ta, [target_country.GetName], đã bày tỏ ý định trợ giúp [target_ruler.GetShortNameWithNoTooltip], và ngay cả [from_country.GetLongNameWithNoTooltip] cũng đã tìm đến để tranh thủ thiện chí của chúng ta."
  castilian_civil_war.1036.a: "Dĩ nhiên, chúng ta sẽ trợ giúp láng giềng [from_country.GetAdjectiveWithNoTooltip]."
- castilian_civil_war.1036.a.tt: "Chúng ta sẽ cùng [target_country.GetName] và [from_country.GetName] tham gia [civil_war|e] chống lại [target_rebels.GetName] cùng đồng minh của họ
-Nếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] có thể đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName]"
- castilian_civil_war.1036.a.tt: "Chúng ta sẽ cùng [target_country.GetName] và [from_country.GetName] tham gia [civil_war|e] chống lại [target_rebels.GetName] cùng đồng minh của họ\\nNếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] có thể đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName]"
+ castilian_civil_war.1036.a.tt: "Chúng ta sẽ cùng [target_country.GetName] và [from_country.GetName] tham gia [civil_war|e] chống lại [target_rebels.GetName] cùng đồng minh của họ\nNếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] có thể đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName]"
  castilian_civil_war.1036.b: "Đây không phải cuộc chiến của chúng ta."
  castilian_civil_war.1037.title: "[root_country.GetNameWithNoTooltip] chấp thuận liên minh!"
  castilian_civil_war.1037.desc: "Tin tức từ [root_country.GetName] đã đến triều đình chúng ta. Đúng như dự đoán, [root_country.Custom('GetRulerOrRegentTitle')] của [root_country.GetNameWithNoTooltip] đã chấp thuận đề nghị. Họ sẽ là đồng minh của chúng ta trong cuộc chiến chống quân phản loạn."
  castilian_civil_war.1037.a: "Mong rằng sự đóng góp của họ xứng đáng với cái giá phải trả."
- castilian_civil_war.1037.a.tt: "[root_country.GetName] sẽ gia nhập phe chúng ta chống lại [target_rebels.GetName] nếu [civil_war|e] bùng nổ
-Nếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
- castilian_civil_war.1037.a.tt: "[root_country.GetName] sẽ gia nhập phe chúng ta chống lại [target_rebels.GetName] nếu [civil_war|e] bùng nổ\\nNếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
+ castilian_civil_war.1037.a.tt: "[root_country.GetName] sẽ gia nhập phe chúng ta chống lại [target_rebels.GetName] nếu [civil_war|e] bùng nổ\nNếu [target_ruler.GetName] bảo vệ được ngai vàng, [root_country.GetName] sẽ đòi [province|e] [target_province_definition.GetName] cùng [locations|e] [target_location_1.GetName] và [target_location_2.GetName] làm phần thưởng"
  castilian_civil_war.1038.title: "[root_country.GetNameWithNoTooltip] bác bỏ liên minh"
  castilian_civil_war.1038.desc: "Tin tức từ [root_country.GetName] đã đến triều đình chúng ta. Vì những lý do nằm ngoài khả năng lý giải của sứ thần, [root_country.Custom('GetRulerOrRegentTitle')] của [root_country.GetNameWithNoTooltip] đã bác bỏ đề nghị. Họ sẽ giữ thái độ trung lập trong cuộc xung đột sắp tới."
  castilian_civil_war.1038.a: "Họ dị ứng với sự bành trướng hay sao?"
