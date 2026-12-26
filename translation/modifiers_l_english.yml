@@ -25,7 +25,7 @@
  tribes_estate_power: "[estate_power|e] của [ShowEstateTypeName('tribes_estate')]"
  cossacks_estate_power: "[estate_power|e] của [ShowEstateTypeName('cossacks_estate')]"
  BOOLEAN_MODIFIER_SOURCES: "Có thể thiết lập mục này ở những nơi sau:"
- SUBJECT_TYPE_OVERLORD: "[subject_types|e] (Nước bá chủ)"
+ SUBJECT_TYPE_OVERLORD: "[subject_types|e] (Tông chủ)"
  SUBJECT_TYPE_SUBJECT: "[subject_types|e] (Nước phụ thuộc)"
  IO_SPECIAL_STATUS: "[international_organizations|e] - Địa vị đặc biệt"
  IO_LEADERS: "[international_organizations|e] - Lãnh đạo"
