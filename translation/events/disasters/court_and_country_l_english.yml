@@ -1,0 +1,72 @@
+﻿l_english:
+
+  #Events for the disaster
+  court_and_country.1.title: "Triều đình và Quốc gia xung đột"
+  court_and_country.1.desc: "Sự lấn át của chính quyền [ROOT.GetCountry.GetAdjective] đối với những lĩnh vực vốn thuộc quyền chi phối của giới quý tộc địa phương, các triều đình bản xứ hoặc những nhóm lợi ích khác đã làm dấy lên làn sóng bất mãn sâu rộng nhằm vào [ROOT.GetCountry.GetGovernment.GetRulerTitle] cùng triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [target_location.GetName].\\n\\nCác thế lực này nay đã liên kết, lập thành những đồng minh để chống lại quyền lực trung ương. Hôm nay, chúng ta nhận được hàng loạt lời phản đối sắc lệnh thuế khóa mới nhất, viện dẫn những quyền cổ truyền và hành vi vô đạo của các viên chức mới nổi. Rõ ràng, mọi nỗ lực tiếp tục củng cố quyền lực của chúng ta sẽ bị cản trở bằng mọi cách."
+  court_and_country.1.a: "Chúng sẽ phải cúi mình trước quyền lực trung ương!"
+  court_and_country.1.b: "Thử thương nghị với những kẻ Frondeurs này."
+
+  court_and_country.2.title: "Chấm dứt xung đột giữa Triều đình và Quốc gia"
+  court_and_country.2.desc: "Thời kỳ quyền lực triều đình bị cản trở trên diện rộng tại các tỉnh cuối cùng cũng đã chấm dứt. Cách chúng ta xử trí cuộc khủng hoảng này sẽ định hình mối quan hệ giữa các thế lực địa phương với chính quyền tại [target_location.GetName] trong tương lai lâu dài."
+  court_and_country.2.a: "Quốc gia đã toàn thắng!"
+  court_and_country.2.b: "Có lẽ giờ đây chúng ta cuối cùng cũng có thể hợp tác."
+  court_and_country.2.c: "Triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [target_location.GetNameWithNoTooltip] đã bị tàn phá."
+  legitimacy_yields_more_crown_power_tt: "[legitimacy|e] từ nay sẽ đem lại nhiều [crown_power|e] hơn nhờ thành công của chúng ta trong thảm họa [ShowDisasterName('court_and_country')]"
+
+  court_and_country.3.title: "Thế lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+  court_and_country.3.desc: "Trong khi tìm cách củng cố quyền lực trong nước, chúng ta nhận thấy cần phải kiềm chế ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Kỷ nguyên chuyên chế đang mở ra một bước chuyển lớn, rời bỏ trật tự phong kiến nơi [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nắm giữ quyền lực đáng kể tại các vùng, để hướng tới lý tưởng về một thiết chế tập quyền hùng mạnh, đặt dưới quyền tài phán tối thượng của [target_character.GetName]."
+  court_and_country.3.a: "Thu hồi các đặc quyền của chúng!"
+  court_and_country.3.b: "Can thiệp ở cấp địa phương."
+  court_and_country.3.c: "Tước bỏ ghế của chúng trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
+
+  court_and_country.4.title: "Thế lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]"
+  court_and_country.4.desc: "Qua nhiều năm, đẳng cấp [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã gây dựng được ảnh hưởng lớn trong chính sự. Nhờ thương mại và sự bảo trợ cho chính trị địa phương, họ thường xuyên thách thức quyền uy của chúng ta. Để củng cố vị thế đứng đầu trật tự quyền lực, chúng ta sẽ xác lập vị trí thích đáng của họ dưới ngọn cờ quốc gia."
+
+  court_and_country.5.title: "Thế lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
+  court_and_country.5.desc: "Quyền chi phối đời sống tâm linh trong cộng đồng cũng như những vấn đề đức tin đã đem lại cho [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] ảnh hưởng vô cùng lớn. Lời phán của họ thường có sức nặng ngang với [target_character.GetName], bởi xưa kia họ từng nắm giữ những vùng đất rộng lớn của chúng ta. Bằng cách tịch thu tài sản giáo sĩ và khẳng định quyền tối thượng của quốc gia trong các vấn đề tôn giáo, chúng ta quyết tâm kiểm soát thế lực của họ."
+
+  court_and_country.6.title: "Thế lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]"
+  court_and_country.6.desc: "Trụ cột của xã hội vĩ đại này không ai khác chính là [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Tầng lớp đông đảo ở dưới đáy xã hội này giữ vai trò thiết yếu đối với nền kinh tế, song lòng trung thành với địa phương và những quyền cổ truyền của họ đôi khi xung khắc với quyền lực tập trung. Để bảo đảm quyền cai trị và thiết lập sự kiểm soát vững chắc đối với thần dân, chúng ta nên chủ động thực hiện những biện pháp nhằm hạn chế thế lực của họ."
+
+  court_and_country.7.title: "Tỉnh từ chối nộp thuế"
+  court_and_country.7.desc: "Căng thẳng đang gia tăng tại [target_province.GetName], nơi các thủ lĩnh địa phương kiên quyết không tuân theo hàng loạt sắc lệnh và khoản thuế mới do [target_character.GetName] phê chuẩn. Thay vì âm thầm khuất phục, những thủ lĩnh này đã liên kết và gửi thỉnh nguyện chính thức tới [target_capital.GetName], yêu cầu lập tức thay thế một số viên thu thuế đang đóng tại tỉnh. Họ cho rằng những viên chức [ROOT.GetCountry.GetGovernment.GetAdjective] này đã vượt quá quyền hạn, lạm dụng chức quyền và coi thường các quyền cùng đặc miễn cổ xưa vốn được tôn trọng từ lâu trong vùng.\\n\\nNhững điều bất bình nhiều vô kể và đều nghiêm trọng: từ các khoản thu quá mức áp đặt lên nông dân vốn đã khốn khó, việc đột ngột tịch thu hàng hóa không có căn cứ pháp luật, cho đến sự coi thường gần như trắng trợn đối với tập tục địa phương. Theo lời họ, những hành vi ấy không chỉ gieo rắc oán giận mà còn đe dọa phá vỡ thế cân bằng mong manh giữa trật tự và lòng trung thành trên toàn tỉnh. Dân chúng coi đây là sự xúc phạm phẩm giá; nếu không nhanh chóng hành động, những lời xì xào bất mãn có thể biến thành một thế lực khó lòng dẹp yên."
+  court_and_country.7.a: "Bắt giữ các thủ lĩnh của chúng!"
+  court_and_country.7.b: "Chúng ta có thể thương lượng."
+  gain_modifier_loc_key: "Mọi [location|e] trong [province|e] sẽ nhận được"
+  every_pop_in_target_province_loses_20_satisfaction_tt: "[pops|e] của chúng ta trong [province|e] sẽ mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
+  every_location_in_target_province_gets_cnc_local_authority_asserted_tt: "$gain_modifier_loc_key$ [ShowModifier('cnc_local_authority_asserted')] [modifier|e]"
+  every_pop_in_target_province_gains_20_satisfaction_tt: "[pops|e] của chúng ta trong [province|e] sẽ được tăng [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]"
+  every_location_in_target_province_gets_cnc_refused_to_pay_taxes_tt: "$gain_modifier_loc_key$ [ShowModifier('cnc_refused_to_pay_taxes')] [modifier|e]"
+
+  court_and_country.8.title: "Bất mãn âm ỉ"
+  court_and_country.8.desc: "Những nỗ lực của [target_character.GetName] nhằm thống nhất truyền thống pháp luật, thuế khóa và nghĩa vụ tại các tỉnh trong [ROOT.GetCountry.GetLongName] đã khiến các thủ lĩnh [target_rebel.GetName] kêu gọi đồng bào cầm vũ khí. Họ tuyên bố chúng ta đã vi phạm những quy ước từng thề gìn giữ khi lãnh thổ của họ nằm dưới quyền kiểm soát của ta, và rằng họ không còn lựa chọn nào khác ngoài một lần nữa phất cờ nổi loạn.\\n\\nCác đại diện địa phương khẩn khoản đề nghị chúng ta đạt được thỏa thuận từ trung tâm quyền lực tại [target_location.GetName], trước khi quá muộn. Nếu cam kết duy trì một phần quyền tự trị của họ, có lẽ họ vẫn sẽ chấp nhận việc bãi bỏ những quyền tự trị khác."
+  court_and_country.8.a: "Phải nghiền nát cuộc nổi loạn này!"
+  court_and_country.8.b: "Chúng ta sẽ mua chuộc lòng trung thành của họ."
+  rebel_pops_in_target_province_lose_10_satisfaction_tt: "[pops|e] ủng hộ [rebellion|e] tại [target_province.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+  non_rebel_pops_in_target_province_lose_5_satisfaction_tt: "[pops|e] #Y không#! ủng hộ [rebellion|e] tại [target_province.GetNameWithNoTooltip] sẽ mất [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+  rebel_pops_in_target_province_gain_10_satisfaction_tt: "[pops|e] ủng hộ [rebellion|e] tại [target_province.GetNameWithNoTooltip] sẽ được tăng [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+  non_rebel_pops_in_target_province_gain_5_satisfaction_tt: "[pops|e] #Y không#! ủng hộ [rebellion|e] tại [target_province.GetNameWithNoTooltip] sẽ được tăng [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
+
+  court_and_country.9.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] bất tuân"
+  court_and_country.9.desc: "Một số thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã bất mãn trước những lý tưởng quý tộc mới. Họ đã mất đi ảnh hưởng và quyền lực tại [target_location.GetName], nhưng vẫn nắm giữ thế lực đáng kể ở địa phương, với những điền trang rộng lớn và nguồn tài lực dồi dào. Hoài niệm thời họ còn là trụ cột của vương quốc chứ không phải bề tôi của [ROOT.GetCountry.GetGovernment.GetRulerTitle] cùng các đại thần [target_character.GetHerHis], họ ngày càng trở nên hiếu sự và ngoan cố.\\n\\nDường như một nhóm trong số đó đang chuẩn bị âm mưu khôi phục những đặc quyền xưa và đem truyền thống cùng phẩm giá trở lại triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [target_location.GetNameWithNoTooltip]. Lấy các điền trang ở thôn quê làm căn cứ, chúng đã tập hợp một đạo quân để áp đặt ý chí lên chúng ta."
+  court_and_country.9.a: "Chúng ta sẽ nghênh chiến bằng gươm giáo."
+  court_and_country.9.b: "Hãy thử đáp ứng những đòi hỏi của chúng."
+  every_supporter_pop_loses_5_satisfaction_tt: "[pops|e] ủng hộ [rebellion|e] sẽ mất [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+
+  court_and_country.10.title: "Liên minh [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] kháng cự"
+  court_and_country.10.desc: "Trong những năm gần đây, các thành thị và phường hội gồm những người thuộc [target_rebel_pop.GetName] đã phải gánh chịu sức nặng của thuế khóa cùng nghĩa vụ ngày càng tăng, dù vẫn tuân phục giữa nỗi bất mãn chồng chất. Tuy nhiên, tình hình đã lên đến đỉnh điểm tại [target_location.GetName], nơi những người đứng đầu [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], tập hợp dưới sự dẫn dắt của các thủ lĩnh địa phương, nay công khai chống lại mệnh lệnh của chính quyền [ROOT.GetCountry.GetGovernment.GetAdjective].\\n\\nĐược đoàn kết bởi những phường hội hùng mạnh và nỗi bất bình chung, họ đòi quyền tự thu thuế, thi hành luật lệ riêng và cai quản với mức tự trị chưa từng có. Vì mục tiêu ấy, họ đã dùng vũ lực trục xuất các quan chức của chúng ta khỏi tỉnh. Khi tình trạng bất ổn âm ỉ lan khắp đất nước, chúng ta đứng trước lựa chọn hệ trọng: hoặc nhượng bộ yêu sách của họ, hoặc áp đặt ý chí để khôi phục quyền kiểm soát."
+  court_and_country.10.a: "Hãy nghiền nát lũ gây rối này!"
+  court_and_country.10.b: "Chúng ta có thể dành cho họ một vài ngoại lệ."
+  every_pop_in_location_loses_5_satisfaction_tt: "[pops|e] tại [target_location.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+  every_pop_in_target_location_10_satisfaction_tt: "[pops|e] tại [target_location.GetName] sẽ được tăng [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+
+  court_and_country.11.title: "Sĩ quan bất trung"
+  court_and_country.11.desc: "Trong thời chiến, quân ngũ đem lại những cơ hội thăng tiến đặc biệt. Tuy nhiên, giữa thời kỳ nội loạn này, chúng ta phải nhớ rằng nhiều binh sĩ tài năng vẫn có liên hệ với các phe phái bất mãn và bất trung trong [ROOT.GetCountry.GetFlavorRank].\\n\\nCác đại thần thân cận với [ROOT.GetCountry.GetGovernment.GetRulerTitle] nay nghi ngờ lòng trung thành của quân đội, thúc giục chúng ta thanh trừng mọi kẻ có liên hệ với những nhóm người và gia tộc chống đối."
+  court_and_country.11.a: "Chúng ta cần những binh sĩ trung thành."
+  court_and_country.11.b: "Đây là cuộc thanh trừng mà chúng ta không thể kham nổi."
+
+  court_and_country.12.title: "Những người ủng hộ [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
+  court_and_country.12.desc: "Không phải ai cũng chịu thiệt thòi dưới trật tự mới của [ROOT.GetCountry.GetFlavorRank]! Một số người nay có thể lập nghiệp bằng đồng lương từ binh nghiệp hoặc phục vụ trong một trong nhiều thiết chế mới của quốc gia. Những người khác vẫn trung thành với [ROOT.GetCountry.GetGovernment.GetRulerTitle] vì danh dự và truyền thống. Dù sự kháng cự trước quyền cai trị ngày càng sắt đá của triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [target_location.GetName] lan rộng khắp đất nước, gần đây chúng ta đã chứng kiến số người ủng hộ gia tăng mạnh mẽ."
+  court_and_country.12.a: "Một cơ hội tuyệt vời để củng cố hàng ngũ!"
+  court_and_country.12.b: "Lòng trung thành của họ sẽ được tưởng thưởng."
+  court_and_country.12.c: "Thực thi quyền lực nhưng vẫn tôn trọng các thiết chế cũ."
