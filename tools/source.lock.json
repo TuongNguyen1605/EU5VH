@@ -6262,6 +6262,19 @@
 "flavor_wal.1.entry": "ed708b3f2b",
 "flavor_wal.1.title": "0fde0ea764"
 },
+"events/DHE/flavor_zzz_l_english.yml": {
+"flavor_zzz.1.a": "462a7afdd4",
+"flavor_zzz.1.a.entry": "50f449b43d",
+"flavor_zzz.1.b": "bd402339b9",
+"flavor_zzz.1.desc": "faf3ebe197",
+"flavor_zzz.1.entry": "c286f0b8a5",
+"flavor_zzz.1.title": "3c4614c850",
+"flavor_zzz.2.a": "e365c1b2ca",
+"flavor_zzz.2.b": "e22bf76f8d",
+"flavor_zzz.2.desc": "b47ed81898",
+"flavor_zzz.2.entry": "90a38cd147",
+"flavor_zzz.2.title": "6a434ebf02"
+},
 "events/character/character_events_l_english.yml": {
 "character_events.1.a": "435fcf1eb3",
 "character_events.1.desc": "53063440e1",
