@@ -1,0 +1,32 @@
+﻿l_english: 
+
+ contact_patriarch_of_constantinople: "Hãy liên hệ với Thượng phụ Constantinople."
+ contact_patriarch_of_constantinople_desc: "Hãy phái Melanchthon đến Constantinople mang theo Bản Tuyên xưng Đức tin của chúng ta, mở ra một kênh đối thoại với Tòa Thượng phụ [ShowReligionAdjective('orthodox')]."
+
+ reformation.17.title: "[GetCharacter('reformer_philip_melanchton').GetLastNameWithNoTooltip] Lá thư gửi Constantinople"
+ reformation.17.desc: "[melanchthon.GetName], nhà thần học hàng đầu trong vương quốc của chúng ta, đã đề xuất một hướng đi táo bạo: cử một sứ giả đến gặp Thượng phụ Constantinople mang theo Bản Tuyên xưng Đức tin của chúng ta. Mặc dù các tín ngưỡng [ShowReligionAdjective('orthodox')] và [ShowReligionAdjective('lutheran')] vẫn còn chia rẽ về nhiều vấn đề, nhưng họ cùng chung quan điểm bác bỏ quyền tối cao của Giáo hoàng. Có lẽ Thượng phụ sẽ hoan nghênh một lời đề nghị từ những người cùng chí hướng chống lại Rome."
+ reformation.17.a: "Gửi [GetCharacter('reformer_philip_melanchton').GetLastNameWithNoTooltip] kèm theo Tuyên ngôn Đức tin của chúng tôi."
+ reformation.17.b: "Đây không phải là thời điểm thích hợp cho những động thái như vậy."
+ reformation.17.historical_info: "Philipp Melanchthon (1497-1560), cộng sự thân cận nhất của Luther và là tác giả của Tuyên ngôn Augsburg (1530), rất quan tâm đến Giáo hội Đông phương như một đồng minh tiềm năng chống lại Rome. Thư từ trao đổi của ông với các học giả Hy Lạp đã đặt nền móng cho những động thái sau này của Luther hướng tới Constantinople. Năm 1573, các nhà thần học từ Tübingen đã gửi bản dịch tiếng Hy Lạp của Tuyên ngôn Augsburg cho Thượng phụ Jeremias II, khởi đầu một trong những cuộc trao đổi thần học bền vững nhất giữa Luther và Chính thống giáo trong thời kỳ Cải cách."
+
+ reformation.18.title: "Thư từ các nhà cải cách Luther"
+ reformation.18.desc: "Một phái đoàn từ [lutheran_country.GetLongName] đã đến Constantinople mang theo một luận thuyết thần học — Bản Tuyên xưng đức tin của họ. Những người cải cách [ShowReligionAdjective('lutheran')] dường như tìm cách đối thoại với Tòa Thượng phụ của chúng ta, viện dẫn sự phản đối chung của chúng ta đối với Giám mục Roma. Liệu ý định của họ là chân thành hay chỉ nhằm mục đích vụ lợi vẫn còn phải chờ xem."
+ reformation.18.a: "Hãy thận trọng khi tiến hành đối thoại thần học với những nhà cải cách này."
+ reformation.18.b: "Chúng là những kẻ dị giáo. Hãy đuổi chúng đi."
+ reformation.18.historical_info: "Tòa Thượng phụ Đại kết Constantinople tiếp tục thực thi quyền lực tinh thần đối với các tín đồ Chính thống giáo ngay cả sau cuộc chinh phục của Đế quốc Ottoman năm 1453. Thượng phụ Jeremias II (trị vì 1572-1595) nổi tiếng về kiến thức thần học và đã nghiêm túc xem xét các bức thư của các nhà thần học Tübingen, đưa ra ba phản hồi chi tiết từ năm 1576 đến năm 1581. Ông bác bỏ học thuyết Luther về sự công chính hóa, ý chí tự do và filioque, đồng thời thừa nhận sự chân thành của câu hỏi — một thái độ phân biệt các câu trả lời của ông với sự bác bỏ đơn thuần."
+
+ reformation.19.title: "Vị tộc trưởng đáp lại với sự quan tâm."
+ reformation.19.desc: "Đức Thượng phụ đã đáp lại chuyến thăm của phái viên chúng tôi với thái độ tò mò thận trọng. Mặc dù không đạt được thỏa thuận về giáo lý, nhưng cuộc trao đổi đã mở ra một kênh liên lạc giữa Constantinople và Giáo hội Nhà nước của chúng tôi — một bước nhỏ nhưng có ý nghĩa hướng tới sự hiểu biết giữa [ShowReligionAdjective('lutheran')] và [ShowReligionAdjective('orthodox')] Cơ Đốc giáo."
+ reformation.19.a: "Dù cầu có hẹp đến mấy, vẫn tốt hơn là không có cầu."
+ reformation.19.historical_info: "Thư từ trao đổi ở Tübingen được coi là một cột mốc quan trọng trong cuộc đối thoại đại kết thời kỳ đầu. Ba bức thư hồi đáp của Thượng phụ Jeremias II (1576, 1579, 1581) đã nghiêm túc xem xét thần học Luther ngay cả khi bác bỏ những luận điểm cốt lõi của nó. Ông đã đề cập đến các vấn đề về sola fide (chỉ dựa trên đức tin), ý chí tự do và filioque (con trai của Chúa) với lập luận chi tiết từ các giáo phụ - một mức độ tham gia cho thấy sức sống trí tuệ của Tòa Thượng phụ dưới thời Ottoman. Cả hai bên đều bảo quản thư từ một cách cẩn thận."
+
+ reformation.20.title: "Đức Thượng phụ giải tán phái đoàn."
+ reformation.20.desc: "Phái đoàn của chúng tôi đã bị đón tiếp lạnh nhạt ở Constantinople. Đức Thượng phụ đã bác bỏ Tuyên xưng của chúng tôi như một hình thức dị giáo khác, và phái viên của chúng tôi đã bị trả về mà không có nghi lễ nào. Điều này nhắc nhở rằng [ShowReligionName('lutheran')] đứng ngoài cuộc — cả với Rome lẫn Constantinople."
+ reformation.20.a: "Đức tin của chúng ta không cần sự chấp thuận từ bất kỳ giáo trưởng nào."
+ reformation.20.historical_info: "Cuối cùng, thư từ trao đổi ở Tübingen đã không đạt được sự đồng thuận về giáo lý: Ba bức thư trả lời của Thượng phụ Jeremias II (1576, 1579, 1581) đã bác bỏ lập trường của phái Luther về sola fide, sola scriptura và filioque, khẳng định rằng Chính thống giáo không thể chấp nhận những gì họ coi là sự đổi mới. Cuối cùng, phái Luther kết luận rằng việc tiếp tục thư từ sẽ vô ích và chấm dứt việc trao đổi vào năm 1581."
+
+ reformation.21.title: "Một học giả Chính thống giáo đến"
+ reformation.21.desc: "Thông tin về thư từ trao đổi của chúng ta với Constantinople đã mang lại kết quả ngoài mong đợi. Một học giả [ShowReligionAdjective('orthodox')], [orthodox_scholar.GetName], đã đến triều đình của chúng ta để tiếp tục cuộc trao đổi thần học do phái viên của chúng ta khởi xướng. Chuyến thăm này rất tế nhị — một sự đón tiếp quá nồng nhiệt có thể chọc giận giới giáo sĩ của chúng ta, trong khi việc từ chối có thể làm mất đi thiện chí đã đạt được ở Constantinople."
+ reformation.21.a: "Sắp xếp một chương trình trao đổi học thuật kéo dài."
+ reformation.21.b: "Hãy cảm ơn họ một cách lịch sự, nhưng từ chối tiếp tục trao đổi thêm."
+ reformation.21.historical_info: "Mặc dù thư từ trao đổi ở Tübingen không đạt được sự thống nhất về giáo lý, nó đã tạo ra sự quan tâm đáng kể trong giới học thuật ở cả hai phía. Các trí thức Chính thống giáo Hy Lạp đã hiểu biết hơn về thần học Luther, trong khi các học giả Luther có được kiến thức sâu sắc hơn về các Giáo phụ và truyền thống Kitô giáo phương Đông. Sự trao đổi liên tôn giáo này đã góp phần vào chủ nghĩa nhân văn châu Âu rộng lớn hơn, coi Kitô giáo Hy Lạp cổ đại như một nguồn lực độc lập với La Mã."

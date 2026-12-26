@@ -1,0 +1,162 @@
+﻿l_english: 
+
+#Fate of the Phoenix
+ fate_of_the_phoenix: "Số phận của Phượng Hoàng"
+ fate_of_the_phoenix_desc: "Những thế kỷ gần đây đã chứng kiến sự suy tàn dần dần của [GetCountry('BYZ').GetFlavorRank] huy hoàng của chúng ta. Xung đột nội bộ liên tục, bất ổn trong nước và [ShowSituationName('rise_of_the_ottomans')] đang diễn ra báo hiệu sự diệt vong cho chúng ta và người dân của chúng ta, trong khi [GetCountry('SER').GetName] và [GetCountry('BUL').GetName] đang xâm lấn biên giới phía bắc của chúng ta. Bằng sức mạnh và sự kiên trì tuyệt đối, chúng ta phải chấm dứt tham nhũng và khôi phục quyền lực của vương miện, trước khi quá muộn..."
+ remember_no_turk_tt: "Không có [country|e] nào khác với [capital|e] của nó ở [ShowRegionName('anatolia_region')], ngoài chúng tôi, sở hữu hơn #Y 100#! [locations|e] bao gồm [subjects|e] của họ và là [ShowCultureName('turkish_culture')] hoặc [ShowCultureName('turkoman_culture')], hoặc có [ShowGovernmentReformName('anatolian_beylik')] [government_reform|e]"
+
+#Fate of the Phoenix Events (to be moved)
+
+ fate_of_the_phoenix.1.title: "Số phận của Phượng Hoàng"
+ fate_of_the_phoenix.1.desc_a: "Đã từng, những bức tường của [ShowLocationName('constantinople')] đánh dấu trung tâm của thế giới. Từ đó tuôn chảy luật pháp, đức tin và trật tự đế quốc, thực sự là một di sản được thừa hưởng từ chính $ROM$. Giờ đây, di sản đó đang đè nặng lên chúng ta. \n\n Nhiều năm mưu mô, những chiến thắng hão huyền và quyền lực suy yếu đã khiến [ROOT.GetCountry.GetFlavorRank] suy giảm về tinh thần, nếu không phải về tên tuổi. Bên ngoài biên giới của chúng ta, các thế lực mới đang tập hợp với sự kiên nhẫn và lòng tham, trong khi bên trong chúng, các chức vụ cũ đang mục nát vì bị bỏ bê. Người dân của chúng ta xứng đáng có một cuộc sống tốt đẹp hơn, để sánh ngang với sự huy hoàng và thịnh vượng của tổ tiên vinh quang của chúng ta!"
+ fate_of_the_phoenix.1.desc_b: "Tin tức đến từ [ShowLocationName('constantinople')]. Có vẻ như kinh đô cổ xưa đang gặp rắc rối, quyền lực của nó đang lung lay dưới sức nặng của sự bất hòa và suy tàn. Trong nhiều thế hệ, số phận của [target_location.GetRank.GetName] đã định hình trật tự của vùng đất [ShowReligionGroupAdjective('christian')] của [ShowRegionName('balkan_region')], gắn kết lịch sử của chúng ta bằng niềm tin, mỗi thanh kiếm giữ cho thanh kiếm kia nằm trong vỏ, phần lớn là vậy. \n\n Giờ đây, khi sức ảnh hưởng của nó suy yếu, sự cân bằng từng chi phối biên giới của chúng ta trở nên bất ổn một cách mệt mỏi. Một số người trong các gia tộc có ảnh hưởng của chúng ta kêu gọi thận trọng, cảnh báo rằng sự sụp đổ của một trụ cột như vậy sẽ làm xáo trộn tất cả những người cùng chia sẻ nghi lễ của nó. Những người khác nói thẳng thắn hơn: rằng những đảm bảo cũ đang phai nhạt, và những gì từng được quyết định bằng truyền thống có thể sớm được quyết định bằng vũ lực. Trong thời điểm bất ổn này, con đường chúng ta chọn sẽ vang vọng xa hơn cả [ROOT.GetCountry.GetFlavorRank] của chúng ta."
+ fate_of_the_phoenix.1.desc_c: "Sự suy yếu của đế chế hiếm khi được thể hiện một cách long trọng. Những biểu hiện liên tiếp về sự yếu kém, việc không thể bảo vệ biên giới và sự mất uy tín ở [GetCountry('BYZ').GetLongName] là dấu hiệu cho thấy thời kỳ hoàng kim của họ đang đi đến hồi kết đột ngột và cứng nhắc. Do đó, tình hình ở phía tây không còn đòi hỏi sự tôn kính hay thận trọng nữa — mà chỉ cần tính toán. Chính chúng ta sẽ là những kẻ hưởng thụ tàn tích của chúng và vươn lên chiếm lấy vị trí của chúng."
+ fate_of_the_phoenix.1.a: "Vẫn còn hy vọng."
+ fate_of_the_phoenix.1.b: "Thay đổi là một bà chủ tàn nhẫn..."
+ fop_parameters_a_tt: "Kết quả của thảm họa này sẽ quyết định số phận của chúng ta. Trong thời điểm hỗn loạn này, chúng ta sẽ có quyền truy cập vào [actions|e] độc nhất thông qua bảng điều khiển [disaster|e]."
+ fop_parameters_b_tt: "Nếu chúng ta chấm dứt [disaster|e] bằng cách đảo ngược thành công sự suy tàn, điều này có thể tạo ra những làn sóng vang dội trong lịch sử, báo hiệu một thời kỳ hoàng kim thứ hai cho dân tộc chúng ta."
+ fop_paramenters_bul_tur_ser_tt: "Trong khi [GetCountry('BYZ').GetLongName] trải qua [ShowDisasterName('fate_of_the_phoenix')] [disaster|e], chúng ta sẽ có cơ hội tận dụng điểm yếu của họ"
+
+ fate_of_the_phoenix.2.title: "[target_location.GetName] Đã được khôi phục!"
+ fate_of_the_phoenix.2.desc: "Những lá cờ của [ROOT.GetCountry.GetFlavorRank] một lần nữa tung bay trên [target_location.GetName]. Từ lâu bị tranh giành bởi các lãnh chúa, cướp biển và các thế lực đối địch [ShowCultureName('turkish_culture')], cảng biển Aegean quan trọng này giờ đây trở lại tay [ROOT.GetCountry.GetAdjective]. Bến cảng và chợ búa của nó bị tàn phá, nhưng vẫn đầy hứa hẹn. Cách chúng ta lựa chọn khôi phục những vùng đất mới này sẽ định hình sự hiện diện của chúng ta trên biển phía đông cho các thế hệ mai sau."
+ fate_of_the_phoenix.2.a: "Xây dựng lại cảng."
+ fate_of_the_phoenix.2.b: "Thay vào đó, hãy khôi phục lại các chợ và kho hàng."
+ building_set_to_max_level_tt: "[building|e] sẽ được đặt ở mức tối đa"
+
+ fate_of_the_phoenix.3.title: "$fate_of_the_phoenix.2.title$"
+ fate_of_the_phoenix.3.desc: "[target_location.GetName], từng là nơi ẩn náu của các hoàng đế và là kinh đô duy trì sự kế thừa của Đế chế sau thảm họa năm 1204, đã trở lại lãnh địa của chúng ta. Từ những bức tường này, [ROOT.GetCountry.GetFlavorRank] đã chịu đựng cảnh lưu đày, bảo vệ luật lệ của mình và giữ vững quyền cai trị toàn cầu. Việc khôi phục [ROOT.GetCountry.GetFlavorRank] không chỉ đơn thuần là giành được lãnh thổ. Thực sự, đó là sự tính toán lại con đường mà [ROOT.GetCountry.GetFlavorRank] sẽ phải đi theo từ nay trở đi."
+
+ fate_of_the_phoenix.3.a: "[ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetNameWithNoTooltip] sẽ trực tiếp giám sát dự án này!"
+ fate_of_the_phoenix.3.b: "Một dấu hiệu cho thấy sự huy hoàng của đế chế chúng ta đang trở lại!"
+ fate_of_the_phoenix.3.c: "Đã đến lúc khôi phục lại chính quyền của [ShowRegionNameWithNoTooltip('anatolia_region')]!"
+
+ fate_of_the_phoenix.4.title: "$fate_of_the_phoenix.2.title$"
+ fate_of_the_phoenix.4.desc: "[target_location.GetName], cái nôi quyền lực một thời của [GetCountry('TUR').GetAdjective], đã rơi vào tay quân đội Đế quốc. Từ [target_location.GetRank.GetName] này, các beylik từng lấy đi sức mạnh, tham vọng và cống nạp. Việc chiếm được nó gửi một thông điệp rõ ràng tới [ShowRegionName('anatolia_region')]: rằng cục diện đã xoay chuyển, và [ROOT.GetCountry.GetFlavorRank] không còn ở thế phòng thủ nữa."
+ fate_of_the_phoenix.4.a: "Chúng tôi là những bậc thầy của [ShowRegionNameWithNoTooltip('anatolia_region')]!"
+ unlocks_demand_beylik_tribute_disaster_action_tt: "Cấp quyền truy cập vào [ShowGenericActionName('demand_beylik_tribute')] [action|e] trong suốt thời gian [disaster|e] này"
+
+ fate_of_the_phoenix.5.title: "Chiến thắng trước [loser.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.5.desc: "Sự bất ổn ngày càng gia tăng do các Beylik tranh giành quyền lực đã lên đến đỉnh điểm với sự trỗi dậy của [loser.GetLongName]. Bằng sức mạnh và tài ngoại giao khéo léo, chúng đã trở thành mối đe dọa thường trực đối với nền độc lập của [ROOT.GetCountry.GetFlavorRank] chúng ta. Tuy nhiên, những chiến thắng gần đây trước chúng đã nhắc nhở chúng ta rằng chúng ta là những người tiên phong của $ROM$, và bất chấp thời đại hỗn loạn, chúng ta vẫn chiến đấu như những con sư tử. Hãy để khoảnh khắc này đánh dấu bước ngoặt, một kỷ nguyên mới để xóa bỏ sự suy tàn của những năm tháng đã qua!"
+ fate_of_the_phoenix.5.a: "Tình thế đang xoay chuyển!"
+ high_legitimacy_grants_extra_benefits_tt: "Trong #Y 30#! năm, việc duy trì hơn #Y 50#! [legitimacy|e] sẽ làm tăng đáng kể [assimilation|e] và [integration|e] của [locations|e]"
+
+ fate_of_the_phoenix.6.title: "[target_province.GetNameWithNoTooltip] Chống lại quyền lực của chúng ta"
+ fate_of_the_phoenix.6.desc: "[target_province.GetName] đã từ chối hợp tác trong giai đoạn hỗn loạn này. Nếu yêu cầu tự trị của họ không được đáp ứng, cuộc nổi dậy công khai có thể xảy ra. Các cố vấn của chúng tôi thúc giục nhượng bộ, nhưng nhượng bộ ngay bây giờ sẽ làm suy yếu hơn nữa quyền lực của [ROOT.GetCountry.GetFlavorRank]."
+ fate_of_the_phoenix.6.a: "Phượng hoàng không bận tâm đến những lời than phiền tầm thường."
+ fate_of_the_phoenix.6.b: "Có lẽ [target_character.GetShortNameWithNoTooltip] có thể xử lý việc này?"
+ fate_of_the_phoenix.6.c: "Chúng ta nên lắng nghe người dân!"
+ target_character_goes_to_target_province_to_restore_order_tt: "[target_character.GetName] sẽ giám sát việc lập lại trật tự tại [target_province.GetName]. [target_character.GetSheHe|U] sẽ không có mặt trong #Y 2#! năm"
+
+ fate_of_the_phoenix.7.title: "Điểm yếu của [target_country.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.7.desc: "[target_country.GetName] thể hiện rõ dấu hiệu suy yếu, và sự gần gũi của chúng ta mang đến một cơ hội hiếm có. Nếu muốn khẳng định quyền lợi của mình, chúng ta phải hành động sớm, trước khi [target_character.GetName] có thể khôi phục trật tự và sức mạnh."
+ fate_of_the_phoenix.7.a: "Thời khắc của chúng ta đã đến."
+ fate_of_the_phoenix.7.b: "Phải duy trì được sự cân bằng quyền lực!"
+ we_may_have_another_chance_soon_tt: "#italic Chúng ta có thể có cơ hội khác để giành được những quyền lợi này trong tương lai...#!"
+
+ fate_of_the_phoenix.8.title: "Các cuộc chiến tranh của [actor.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.8.desc: "[actor.GetName] hiện đang tham chiến chống lại những kẻ mà họ tuyên bố là kẻ thù của Đức Tin Chân Chính. Là những thành viên cùng thuộc [GetInternationalOrganizationType('autocephalous_patriarchate').GetNameWithNoTooltip], họ hiện yêu cầu chúng ta cùng cầm vũ khí chống lại kẻ thù chung được cho là này. Nếu chúng ta từ chối, họ đe dọa sẽ loại trừ chúng ta khỏi chính Tòa Thượng phụ, một sự xúc phạm tinh thần nghiêm trọng cũng sẽ phủ bóng đen lên mối quan hệ giữa hai vương quốc của chúng ta."
+ fate_of_the_phoenix.8.a: "Ra trận!"
+ fate_of_the_phoenix.8.b: "Việc này không đáng để chúng ta phí thời gian."
+
+ fate_of_the_phoenix.9.title: "Những kẻ đào ngũ trong [target_army.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.9.desc: "Các báo cáo từ [target_army.GetName] rất đáng lo ngại. Dưới sự chỉ huy của [target_character.GetName], tinh thần đã sụp đổ và tình trạng đào ngũ ngày càng gia tăng. Những thất bại như vậy làm ảnh hưởng xấu đến [ROOT.GetCountry.GetFlavorRank] của chúng ta và tiếp thêm động lực cho kẻ thù."
+ fate_of_the_phoenix.9.a: "Bọn hèn nhát! Tất cả bọn chúng!"
+ target_army_suffers_losses_tt: "[target_army.GetName] thua #R [ROOT.GetVariable('visual_strength_loss_variable').GetValue|V2]%#! [strength|e] do đào ngũ"
+
+ fate_of_the_phoenix.10.title: "Sự xuất hiện của một Strategos trung thành"
+ fate_of_the_phoenix.10.desc: "Trong nhiều thập kỷ, [target_character.GetName], chỉ huy của [target_unit.GetName], đã phục vụ xuất sắc. Thông qua lòng trung thành và những chiến thắng liên tiếp, [target_character.GetSheHe] đã trở thành biểu tượng cho binh lính, hiện thân của kỷ luật và quyết tâm trong thời điểm bất ổn."
+ fate_of_the_phoenix.10.a: "[target_character.GetShortNameWithNoTooltip] sẽ dẫn chúng ta đến chiến thắng!"
+ major_victories_enhance_stats_tt: "Nếu [target_character.GetName] thắng giải lớn [battles|e], [target_character.GetHerHis] [abilities|e] có thể cải thiện"
+ 
+ fate_of_the_phoenix.11.title: "[target_character.GetNameWithNoTooltip] Giành được chiến thắng vĩ đại"
+ fate_of_the_phoenix.11.desc: "[target_unit.GetName] của chúng ta đã giành được một chiến thắng vĩ đại trước một đội quân do [target_losing_country.GetName] chỉ huy, tại [target_location.GetName]. Tin tức về chiến thắng lan truyền nhanh chóng, củng cố niềm tin rằng Phượng Hoàng vẫn còn trường tồn. [target_character.GetShortName] đang trên đường [target_character.GetHerHis] trở thành một nhân vật huyền thoại."
+ fate_of_the_phoenix.11.a: "Mong [target_character.GetSheHe] sẽ dẫn dắt quân đội của chúng ta mãi mãi!"
+
+ fate_of_the_phoenix.12.title: "[target_character.GetNameWithNoTooltip] Chịu thất bại"
+ fate_of_the_phoenix.12.desc: "Một ngày đen tối đầy điềm gở! [target_character.GetName] đã chịu một thất bại nặng nề trước một đội quân do [target_character_2.GetName] chỉ huy, tại [target_location.GetName]. Tổn thất rất nghiêm trọng, và các đối thủ chắc chắn sẽ theo dõi sát sao để tìm kiếm thêm dấu hiệu suy yếu. Liệu đây có phải là dấu hiệu cho thấy tình thế đang xoay chuyển chống lại chúng ta? Hãy cùng hy vọng điều tốt đẹp nhất khi chúng ta nỗ lực giành chiến thắng trong cuộc chiến đang diễn ra."
+ fate_of_the_phoenix.12.a: "Thật là một màn trình diễn đáng xấu hổ!"
+
+ fate_of_the_phoenix.13.title: "Ban quản lý của [target_character.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.13.desc: "Khoảnh khắc này có thể sẽ chứng tỏ là quyết định đối với [ROOT.GetCountry.GetFlavorRank]. Từ lâu chúng ta đã phải chịu đựng sự suy thoái, khi sự bất hòa nội bộ, sự xâm lấn của nước ngoài và sự xói mòn dần dần của quyền lực đã đè nặng lên người dân chúng ta. Thông qua các sáng kiến mới của nội các, cuối cùng chúng ta có thể thiết lập trật tự cho sự hỗn loạn, khôi phục kỷ luật cho các thể chế và mục đích cho việc quản trị đất nước.\n\n Những cải cách như vậy sẽ đòi hỏi quyết tâm và sự hy sinh, vì thói quen suy tàn đã ăn sâu và sự kháng cự là không thể tránh khỏi. Tuy nhiên, nếu chúng ta hết lòng cam kết, những biện pháp này có thể ngăn chặn sự thoái trào kéo dài của [ROOT.GetCountry.GetFlavorRank] và đặt nền móng cho sự đổi mới, nếu không sự do dự sẽ đẩy chúng ta vào tình trạng phân mảnh và không còn ý nghĩa hơn nữa."
+ fate_of_the_phoenix.13.a: "Sự trở lại của mặt trời rực rỡ đòi hỏi sự hy sinh."
+ enable_unlock_spread_philhellenism_and_encourage_latin_militarism_tt: "Chúng tôi sẽ mở khóa [ShowCabinetActionName('spread_philhellenism')] và [ShowCabinetActionName('encourage_latin_militarism')] [cabinet_actions|e] trong suốt thời gian [ShowDisasterName('fate_of_the_phoenix')] [disaster|e]\n\n Nếu chúng tôi kết thúc thảm họa một cách thắng lợi, chúng tôi sẽ có quyền truy cập vào các hành động nội các này #Y vĩnh viễn#!"
+ 
+ fate_of_the_phoenix.14.title: "Sự hồi sinh của Phượng Hoàng"
+ fate_of_the_phoenix.14.desc: "Lãnh thổ từng bị mất nay đã được giành lại, và thời đại suy tàn sắp kết thúc. [ROOT.GetCountry.GetName] đã được khôi phục thành một [ROOT.GetCountry.GetFlavorRank] đúng nghĩa, sẵn sàng đối đầu với kẻ thù một lần nữa. Giờ đây, [ShowLocationName('rome')] đang chờ đợi."
+ fate_of_the_phoenix.14.a: "Sẽ không có [ROOT.GetCountry.GetGovernment.GetRulerTitle] vân đá cẩm thạch nào dưới sự giám sát của chúng tôi!"
+ maintain_cabinet_actions_tt: "Sự hồi sinh thắng lợi của chúng tôi thông qua [disaster|e] đã cho phép chúng tôi duy trì quyền truy cập vào cả [ShowCabinetActionName('spread_philhellenism')] và [ShowCabinetActionName('encourage_latin_militarism')] [cabinet_actions|e]"
+ because_we_made_military_reforms_tt: "Do chúng tôi thực hiện một hoặc nhiều cải cách quân sự thông qua [ShowGenericActionName('reform_imperial_armies')] [action|e]:"
+ num_of_reforms_desc: "Số lượng cải cách"
+ unlock_allelengyon_bureaucracy_kephalai_bureaucracy_tt: "Mở khóa $allelengyon_bureaucracy$ và $kephalai_bureaucracy$ [bureaucracies|e]"
+ unlock_kritai_katholikoi_reformed_extra_effect: "[ShowModifierTypeName('country_cabinet_efficiency')] Hiệu ứng của [ShowGovernmentReformName('kritai_katholikoi_reformed')] [government_reform|e] sẽ trở nên vĩnh viễn"
+
+ fate_of_the_phoenix.15.title: "Kỷ nguyên suy tàn"
+ fate_of_the_phoenix.15.desc: "Bất chấp những nỗ lực của chúng ta, những vùng đất vừa mất không thể giành lại được. Sự trỗi dậy của các Beylik lân cận, cùng với các thế lực thù địch bên ngoài biên giới [ShowRegionName('balkan_region')] của chúng ta, đã khiến việc đảo ngược tình thế trở nên bất khả thi. Sự suy tàn kéo dài vẫn tiếp diễn, và tương lai của [ROOT.GetCountry.GetFlavorRank] chìm trong bất ổn."
+ fate_of_the_phoenix.15.a: "Tương lai của chúng ta chìm trong bóng tối và sự bất định."
+ no_longer_access_to_the_cabinet_actions_tt: "Chúng tôi sẽ không còn truy cập được vào [ShowCabinetActionName('spread_philhellenism')] và [ShowCabinetActionName('encourage_latin_militarism')] [cabinet_actions|e]"
+ 
+ fate_of_the_phoenix.16.title: "[actor.GetNameWithNoTooltip] Yêu cầu quyên góp"
+ fate_of_the_phoenix.16.desc: "Chúng tôi đã nhận được tin về tình trạng hỗn loạn đang diễn ra ở [actor.GetName]. Như một biện pháp cuối cùng, họ đã phái phái viên đến cầu xin sự hỗ trợ tài chính. Đổi lại, họ hứa sẽ mở cửa [actor.GetFlavorRank] cho sự lan rộng các chuẩn mực và phong tục của chúng ta. Hành động như vậy là hoàn toàn chưa từng có và có thể cho thấy tình hình nghiêm trọng ở [actor.GetCapital.GetName]."
+ fate_of_the_phoenix.16.a: "Một món quà nhỏ mang tính biểu tượng là điều cần thiết."
+ fate_of_the_phoenix.16.b: "Chúng ta phải hỗ trợ tấm khiên chống lại đám đông [ShowRegionNameWithNoTooltip('anatolia_region')]."
+ fate_of_the_phoenix.16.c: "Không có tiền cho kẻ dị giáo!"
+ no_money_for_byz_tt: "Chúng tôi sẽ không gửi bất kỳ sự trợ giúp nào đến một người đang ốm yếu [actor.GetName]"
+
+ fate_of_the_phoenix.17.title: "[actor.GetNameWithNoTooltip] Cung cấp các đặc quyền thương mại"
+ fate_of_the_phoenix.17.desc: "Chúng tôi đã kinh doanh tại [ShowLocationName('constantinople')], nhưng giờ đây [actor.GetName] đã tiếp cận chúng tôi với một lời đề nghị, cung cấp vật liệu xây dựng cho đội tàu của họ để đổi lấy các đặc quyền ưu tiên trên thị trường thủ đô của họ."
+ fate_of_the_phoenix.17.a: "[target_country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip] là một doanh nhân, đang kinh doanh!"
+ fate_of_the_phoenix.17.b: "Hãy quên chuyện đó đi."
+ selected_republic_may_donate_ships_to_our_cause_tt: "Người được chọn $merchant_republic$ có thể quyên góp galley [ships|e] và [sailors|e] để đổi lấy [merchant_power|e] trong [ShowLocationName('constantinople')]"
+ byzantines_left_fend_themselves_tt: "[actor.GetLongName] bị bỏ mặc tự xoay xở"
+ latin_merchant_privileges_key: "$italian_group$ Đặc quyền của người bán"
+
+ fate_of_the_phoenix.18.title: "[target_character.GetNameWithNoTooltip] Đến [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
+ fate_of_the_phoenix.18.desc: "Theo lời giới thiệu của những người bạn đáng tin cậy của chúng ta ở [target_country.GetName], [target_character.GetName] đã đến từ [target_location.GetRank.GetName] của [target_location.GetName], mang theo [target_character.GetHerHim] những kỹ năng và kiến thức mà vùng đất [target_culture.GetName] nổi tiếng. Được tôi luyện bởi các triều đình nước ngoài và rèn luyện bởi các phương pháp của bán đảo, [target_character.GetSheHe] hiện đang cung cấp [target_character.GetHerHis] dịch vụ cho [ROOT.GetCountry.GetFlavorRank] của chúng ta, một cử chỉ tử tế và nồng ấm. \n\nSự xuất hiện như vậy không chỉ hứa hẹn lợi ích thiết thực mà còn làm sâu sắc thêm mối liên kết giữa chúng ta với những người anh em [ShowCultureGroupName('italian_group')] của chúng ta, những người có kiến thức và sự khéo léo tiếp tục định hình công việc của các hoàng tử và hoàng đế."
+ fate_of_the_phoenix.18.a: "Chúng tôi sẽ theo dõi sự nghiệp của [target_character.GetHerHis] với sự quan tâm lớn!"
+
+ fate_of_the_phoenix.19.title: "[actor.GetNameWithNoTooltip] Yêu cầu cống nạp"
+ fate_of_the_phoenix.19.desc: "Với sự sụp đổ của [ShowLocationName('bursa')] vào tay [actor.GetName], quyền lực của [target_character_1.GetName] được củng cố và không bị thách thức. Từ [target_location_1.GetName], các sứ giả đến mang theo những yêu cầu thay vì những lời lẽ thân thiện. Họ đòi cống nạp như cái giá phải trả cho những lối sống được gọi là ngoại đạo của chúng ta, và lời nói của họ trở nên sắc bén hơn bởi mối đe dọa ngầm về vũ lực. Cho dù bằng vàng, máu hay sự thách thức, một phản ứng được mong đợi và hậu quả của nó sẽ lan rộng ra ngoài biên giới của chúng ta."
+ fate_of_the_phoenix.19.a: "Chúng ta không còn lựa chọn nào khác ngoài việc phải bỏ tiền ra."
+ fate_of_the_phoenix.19.b: "Thay vào đó, hãy gửi cho họ những người đàn ông khỏe mạnh."
+ fate_of_the_phoenix.19.c: "Họ sẽ không nhận được gì cả!"
+
+ fate_of_the_phoenix.20.title: "Cải cách quân đội [actor.GetAdjectiveWithNoTooltip]"
+ fate_of_the_phoenix.20.desc_a: "Nhiều năm bị bỏ bê và chịu áp lực tài chính đã khiến quân đội của [ROOT.GetCountry.GetFlavorRank] không được chuẩn bị tốt cho những thử thách phía trước. Dưới quyền hạn của [target_character.GetName], các quy định mới có thể được ban hành để khôi phục kỷ luật, tổ chức lại bộ chỉ huy và hồi sinh những truyền thống từng khiến quân đội của [ROOT.GetCountry.GetCapital.GetName] khiếp sợ khắp đất nước và biên giới. Mặc dù tốn kém, những cải cách như vậy vẫn có thể ngăn chặn sự suy yếu lâu dài của sức mạnh quân sự của chúng ta."
+ fate_of_the_phoenix.20.desc_b: "Từ lâu, biển cả vừa là lá chắn vừa là huyết mạch của [ROOT.GetCountry.GetFlavorRank], nhưng hiện nay hạm đội của chúng ta đang phải chịu đựng những thực tiễn lỗi thời và chuyên môn suy giảm. Dưới danh nghĩa [target_character.GetName], có thể nỗ lực đổi mới bộ chỉ huy hải quân, cải thiện huấn luyện và hiện đại hóa các thể chế duy trì sức mạnh hàng hải của chúng ta. Nếu thành công, hải quân [ROOT.GetCountry.GetAdjective] có thể một lần nữa bảo vệ bờ biển và thương mại của chúng ta trước mọi đối thủ."
+ fate_of_the_phoenix.20.a: "Một bước cần thiết để chống lại sự xuống cấp."
+ fate_of_the_phoenix.20.b: "Có lẽ vẫn chưa hẳn."
+ reformation_of_the_school_of_admirals_better_stats_tt: "Miễn là [modifier|e] này hoạt động, việc sử dụng [ShowGenericActionName('train_admiral')] [action|e] sẽ mang lại [characters|e] với [abilities|e] tổng thể tốt hơn"
+ better_stats_because_reformation_of_the_school_of_admirals_modifier_tt: "[abilities|e] của [admiral|e] này đã được tăng cường bởi #G +10#! do [ShowModifier('reformation_of_the_school_of_admirals_modifier')] [modifier|e] đang hoạt động"
+ because_we_reformed_our_navy_in_DHE_desc: "Do chúng tôi cải cách [navy|e] trong $flavor_byz.15.title$ [event|e]"
+ target_character_total_abilities: "[abilities|e] của [target_character.GetName]"
+ 
+# Actions for Fate of the Phoenix Disaster
+
+ selected_country_will_send_us_engineer_character_tt: "Những người được chọn [country|e] sẽ gửi cho chúng tôi một trong những sản phẩm tốt nhất của họ [characters|e]"
+ target_country_forced_to_give_tribute_tt: "Người được chọn [country|e] có thể được thuyết phục để cung cấp cho chúng tôi [gold|e] hoặc [manpower|e]"
+ at_war_with_heathens_or_heretics_tt: "Chúng tôi hiện đang dẫn đầu một [war|e] chống lại một [country|e] KHÔNG tuân theo [actor.GetReligion.GetName]"
+ selected_country_may_join_every_ongoing_war_against_heathen_and_heretics_tt: "Những người được chọn [country|e] có thể tham gia [wars|e] đang diễn ra của chúng tôi, trong đó [war_leaders|e] là [heathens|e] hoặc [heretics|e]"
+ pops_in_capital_province_convert_catholic_tt: "Một số [pops|e] của chúng tôi theo sau [actor.GetReligion.GetName] trong [actor.GetCapital.GetProvince.GetName] sẽ đón nhận [ShowReligionName('catholic')]"
+ fate_of_phoenix_actions_price: "$fate_of_the_phoenix$ Giá hành động"
+
+ request_papal_donation: "Yêu cầu quyên góp $PAP_ADJ$"
+ request_papal_donation_desc: "Với [actor.GetFlavorRank] đang căng thẳng và ngân khố cạn kiệt, các sứ giả có thể được cử đến $PAP$ để cầu xin viện trợ nhân danh [ShowReligionGroupName('christian')]. Mặc dù những yêu cầu như vậy hiếm khi không gây ra hậu quả, nhưng vàng của họ vẫn có thể giúp chúng ta có thêm thời gian trong lúc cần thiết."
+ grant_latin_merchants_privileges: "Cấp [ShowCultureGroupNameWithNoTooltip('italian_group')] Đặc quyền cho Thương nhân"
+ grant_latin_merchants_privileges_desc: "Bằng cách mở rộng các quyền đặc biệt cho các nước cộng hòa thương mại [ShowCultureGroupName('italian_group')], chúng tôi hy vọng sẽ khôi phục thương mại và đảm bảo sự hỗ trợ hải quân. Những nhượng bộ này có thể củng cố thương mại ở [actor.GetCapital.GetName], mặc dù chúng có nguy cơ làm sâu sắc thêm ảnh hưởng của nước ngoài trong [actor.GetCapital.GetRank.GetName]."
+ grant_latin_merchants_privileges_tooltip: "Bất kỳ [country|e] nào trong [ShowRegionName('italy_region')] với [ShowGovernmentReformName('merchant_republic')] đều không phải là đối tượng cũng không phải là đối thủ của chúng ta"
+ accept_catholic_delegation: "Chấp nhận ủy quyền [ShowReligionAdjectiveWithNoTooltip('catholic')]"
+ accept_catholic_delegation_desc: "Các đại biểu từ [GetUniqueInternationalOrganization('catholic_church').GetName] có thể được mời đến [actor.GetCapital.GetName], mang theo những lời lẽ về sự đoàn kết và những kỳ vọng thầm lặng về sự thỏa hiệp. Theo nhiều cố vấn của chúng tôi, việc tiếp đón các đại biểu này có thể cải thiện quan hệ với thế giới [ShowReligionAdjective('catholic')], nhưng những cử chỉ như vậy không tránh khỏi những căng thẳng trong nước."
+ attract_italian_engineer: "Thu hút [ShowCultureGroupNameWithNoTooltip('italian_group')] Kỹ sư"
+ attract_italian_engineer_desc: "Các kỹ sư [ShowCultureGroupName('italian_group')] nổi tiếng được tìm kiếm để cải thiện các công sự và công trình quân sự của chúng ta. Chuyên môn của họ hứa hẹn những giải pháp hiện đại cho những vấn đề cổ xưa, có lẽ với cái giá là ràng buộc chúng ta với các phương pháp và ảnh hưởng của phương Tây."
+ demand_beylik_tribute: "Yêu cầu cống nạp Beylik"
+ demand_beylik_tribute_desc: "Với việc tái khẳng định quyền lực của chúng ta ở [ShowRegionName('anatolia_region')], chúng ta có thể một lần nữa buộc các beylik lân cận phải thừa nhận quyền tối cao của [actor.GetAdjective]. Cống nạp được thu được bây giờ có thể làm suy yếu các đối thủ trong tương lai và khôi phục niềm tin vào sức mạnh của [actor.GetFlavorRank]."
+ summon_patriarchate_member: "Triệu tập thành viên Tòa Thượng phụ"
+ summon_patriarchate_member_desc: "Với tư cách là người lãnh đạo [GetInternationalOrganizationType('autocephalous_patriarchate').GetNameWithNoTooltip] của chúng ta, chúng ta có thể kêu gọi các nhà lãnh đạo [ShowReligionAdjective('orthodox')] khác hỗ trợ chúng ta chống lại kẻ thù của đức tin. Những lời kêu gọi như vậy dựa trên niềm tin chung hơn là nghĩa vụ, và vẫn có thể tập hợp lực lượng chiến đấu cho chính nghĩa của chúng ta."
+ reform_imperial_armies: "Cải cách [GetCountry('BYZ').GetAdjectiveWithNoTooltip] Quân đội"
+ reform_imperial_armies_desc: "Lực lượng vũ trang của [actor.GetFlavorRank] đã phải chịu đựng hàng thập kỷ bị bỏ bê và ứng biến. Một cuộc cải cách toàn diện hứa hẹn sẽ khôi phục kỷ luật và cấu trúc, mặc dù nó đòi hỏi sự ổn định, nguồn lực và ý chí thay đổi những thói quen đã ăn sâu."
+ patronize_orthodox_monastery: "Ủng hộ $orthodox_monastery$"
+ patronize_orthodox_monastery_desc: "Bằng cách bảo trợ cho một [ShowBuildingTypeName('orthodox_monastery')] địa phương, chúng ta tái khẳng định lòng sùng kính và củng cố đời sống tôn giáo địa phương. Sự hào phóng như vậy chắc chắn sẽ cải thiện chất lượng cuộc sống địa phương, nhắc nhở các tín hữu rằng [actor.GetLongName] vẫn là người bảo vệ đức tin chân chính."
+ reform_armed_forces_tt: "Chúng ta sẽ có thể cải cách [army|e] hoặc [navy|e] của mình, khắc phục sự suy tàn của các thế kỷ trước."
+ has_not_completed_all_six_reforms_tt: "Chúng tôi chưa hoàn thành tất cả #Y 6#! cải cách có sẵn"
+ patronize_orth_monastery_tt: "Những người được chọn [location|e] sẽ nhận được [ShowModifier('patronize_orthodox_monastery_modifier')] [modifier|e] trong khi nhiều người trong số [ShowReligionAdjective('orthodox')] [pops|e] của chúng tôi sẽ nhận được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+

@@ -1,0 +1,435 @@
+﻿l_english: 
+ START_TUTORIAL_LESSON_EFFECT: "Bắt đầu bài học"
+ START_TUTORIAL_LESSON_PAST_EFFECT: "Bài học đã bắt đầu"
+
+ tutorial_lesson_button_skip: "Bỏ qua bài học"
+ tutorial_lesson_button_next: "Kế tiếp"
+ tutorial_lesson_button_complete_basics: "Đi thôi!"
+ tutorial_lesson_button_continue: "Tiếp tục"
+ 
+ tutorial_lesson_button_read_later: "Đọc sau"
+ tutorial_lesson_button_refuse: "Không bao giờ!"
+ tutorial_lesson_button_explain: "Hãy giải thích đi."
+ tutorial_lesson_button_excellent: "Xuất sắc"
+ tutorial_lesson_button_elaborate: "Kể cho tôi nghe thêm đi"
+ tutorial_lesson_button_back: "Mặt sau"
+ tutorial_lesson_button_repeat_step: "Hãy thử lại"
+ tutorial_lesson_button_come_again: "Xin hãy nhắc lại"
+ TUTORIAL_STEP_INSTRUCTIONS: "#low Để tiếp tục:#!"
+ skip_to_next_topic: "Chuyển sang chủ đề tiếp theo"
+ tutorial_lesson_button_finish_tutorial: "Bắt đầu"
+
+
+ ############ CORE ############
+
+ lesson_basics_welcome: "@caesar! Chào mừng đến với #italic Europa Universalis V#!"
+ lesson_welcome_desc: "Gần năm thế kỷ lịch sử sắp sửa được hé mở trước mắt bạn. Là linh hồn của quốc gia, bạn có quyền lựa chọn cách thức. Bạn có thể chinh phục thế giới, phát triển xã hội thành một xã hội lý tưởng thịnh vượng, hoặc trở thành một cường quốc kinh tế vô song. Dù bạn chọn làm gì, lịch sử nằm trong tay bạn."
+
+ lesson_basics_camera: "@caesar! Camera & Điều khiển"
+ lesson_basics_camera_desc: "Hãy cùng điểm qua một vài điều cơ bản trước khi bắt đầu. Điều quan trọng nhất trong trò chơi là bản đồ, và việc tìm đường trên đó là rất cần thiết. \n\nSử dụng các phím @key_w!, @key_a!, @key_s! và @key_d! để nhìn xung quanh bản đồ. \n\nSử dụng con lăn chuột @centerscroll! #high #! để phóng to và thu nhỏ. \n\nBằng cách giữ @key_tab! bạn có thể xem tổng quan toàn bộ thế giới."
+
+ lesson_basics_nested_tooltips: "@caesar! Chú thích công cụ"
+ lesson_basics_nested_tooltips_complete: "@caesar! Chú thích công cụ"
+ lesson_basics_nested_tooltips_desc: "Khái niệm trò chơi được tô sáng màu xanh lam và chứa thông tin về các cơ chế cụ thể mà bạn có thể gặp trong trò chơi. Ví dụ, chúng ta có thể nói rằng bạn chơi với tư cách là [country_with_icon|e].\n\nTheo mặc định, các chú thích lồng nhau có thể truy cập được bằng cách đợi một thời gian ngắn để chúng khóa, sau đó bạn có thể tiếp tục di chuột qua các chú thích bên trong chú thích. Bạn cũng có thể khóa các chú thích bằng @centerclick!#high Nút chuột giữa#!.\n\nHành vi này có thể được thay đổi trong #high Cài đặt (@key_escape!) > Giao diện > Cài đặt chú thích#!."
+ lesson_basics_tooltips_in_tooltips_hover_word: "Di chuột qua đoạn văn bản màu xanh lam."
+ lesson_basics_nested_tooltips_continue: "Di chuột qua chú giải lồng nhau"
+
+ lesson_basics_your_nation: "[country_icon] Quốc gia của bạn"
+ lesson_basics_your_nation_desc: "Trong #high Europa Universalis V#!, bạn vào vai #high Tinh thần của Quốc gia#!, một hình ảnh trừu tượng đại diện cho [country_with_icon|e] của bạn.\n\nHiện tại bạn đang vào vai [country_icon] [GetPlayer.GetLongName], một [country] với [GetPlayer.GetGovernment.GetRuler.GetShortName] là [ruler_with_icon|e] của nó."
+
+ lesson_basics_top_bar: "@caesar! Thanh trên cùng"
+ lesson_basics_top_bar_desc: "Thanh trên cùng #high bao gồm một vài yếu tố khác nhau. Nó sẽ luôn ở trên cùng màn hình của bạn từ giờ trở đi để cung cấp cho bạn cái nhìn tổng quan về [country_with_icon|e] của bạn. \n\n Bạn cũng có thể nhận thấy có một ngày ở góc trên bên phải. Điều này là do trò chơi diễn ra theo #high thời gian thực #!. Tuy nhiên, đừng lo lắng, chúng ta đang tạm dừng và không có gì đang xảy ra."
+
+ lesson_basics_estates: "@caesar! Thanh trên cùng"
+ lesson_basics_estates_desc: "Phần bên trái nhất của Thanh trên cùng hiển thị [estates_with_icon|e], là các nhóm nắm giữ quyền lực trong [country_with_icon|e]. Là một Người chơi, bạn được đại diện bởi [GetEstateName('crown_estate')]. \n\nChúng ta sẽ quay lại với các Lãnh địa sau, nhưng hiện tại hãy nhớ rằng mỗi Lãnh địa nắm giữ một tỷ lệ phần trăm tài sản và quyền lực của Quốc gia, và có một cấp độ [estate_satisfaction_with_icon|e] mà bạn có thể theo dõi trên Thanh trên cùng. \n\nSự phân bổ quyền lực giữa $game_concept_estates$ sẽ khác nhau từ $game_concept_country$ đến $game_concept_country$, với một số $game_concept_countries$ có quyền truy cập vào $game_concept_estates$ hoàn toàn độc đáo."
+ 
+ lesson_basics_resources: "@caesar! Thanh trên cùng"
+ lesson_basics_resources_desc: "Tiếp theo, chúng ta hãy xem xét Tài nguyên và Thống kê ở Thanh trên cùng. Đây là phần giữa của thanh, chứa các tài nguyên quan trọng nhất mà bạn cần theo dõi trong khi quản lý [country_with_icon|e].\n\nBạn sẽ cần chi tiêu [gold_with_icon|e] cho nhiều hành động trong trò chơi này, từ trả lương cho binh lính đến xây dựng thành phố của mình. Nhưng thực sự tài nguyên quan trọng nhất của bạn là [population_with_icon|e], vì chúng tạo nên nền tảng của chính trị, kinh tế và quân đội của bạn.\n\nMột con số đặc biệt quan trọng khác là [stability_with_icon|e], thước đo khả năng phục hồi nội bộ của bạn sẽ giúp bạn giữ cho [estates] và [population] trung thành, và bạn có thể sử dụng nó để ảnh hưởng đến chính trị của [country].\n\nChúng ta sẽ xem xét các con số còn lại khi chúng trở nên quan trọng. Bây giờ, hãy tiếp tục."
+
+ lesson_basics_time_and_research: "@caesar! Thời gian"
+ lesson_basics_time_and_research_desc: "#high Europa Universalis V#! diễn ra trong hàng trăm năm. Bạn có thể thấy ngày hiện tại ở góc trên bên phải màn hình, đây cũng là nơi bạn điều khiển tốc độ trò chơi.\n\nThời gian được chia thành sáu giai đoạn khác nhau [ages|e]. Hiện tại, chúng ta đang ở giai đoạn [ShowAgeName('age_1_traditions')], giai đoạn này sẽ kết thúc vào năm #high 1342#! để nhường chỗ cho giai đoạn [ShowAgeName('age_2_renaissance')]. Trong mỗi giai đoạn $game_concept_age$, bạn sẽ có quyền truy cập vào các giai đoạn [advances_with_icon|e] mới để nghiên cứu.\n\nNhư đã đề cập trước đó, trò chơi hiện đang tạm dừng, vì vậy bạn sẽ không bỏ lỡ bất cứ điều gì."
+
+ lesson_basics_wrap_up_0: "@caesar! Bảng điều khiển chính"
+ lesson_basics_wrap_up_0_desc: "Hãy dành chút thời gian để xem qua một số yếu tố cơ bản của giao diện, bắt đầu với các tab ở phía trên bên trái. Có 8 bảng khác nhau có thể truy cập từ đây, và bạn sẽ dành khá nhiều thời gian để khám phá chúng.\n\nChúng là @government_panel![Link('government', '', 'Government')], @economy_panel![Link('economy', '', 'Economy')], @production_panel![Link('production', '', 'Production')], @society_panel![Link('country_culture', '', 'Society')], @diplomacy_panel![Link('diplomacy', '', 'Diplomacy')], @military_panel![Link('unit_overview', '', 'Military')], @geopolitics_panel![Link('expansion', '', 'Geopolitics')] và @advances_panel![Link('advances', '', 'Advances')]."
+
+ lesson_basics_wrap_up_2: "@hint! Gợi ý"
+ lesson_basics_wrap_up_2b: "Gợi ý 2b"
+ lesson_basics_wrap_up_2_desc: "Ngoài các Khái niệm Trò chơi mà bạn có thể tìm thấy xuyên suốt trò chơi, một số cơ chế trò chơi chính có các Gợi ý đi kèm cung cấp giải thích chi tiết hơn, cùng với một số gợi ý.\n\nBạn có thể tham khảo Gợi ý bất cứ lúc nào trong @hint![Link('hints', '', 'Hint Panel')].\n\n@hint! Bất cứ khi nào bạn thấy biểu tượng này trong chú thích công cụ, nhấp vào đó sẽ đưa bạn đến một Gợi ý liên quan."
+ lesson_basics_open_hints: "Mở bảng gợi ý"
+ lesson_basics_close_hints: "Đóng bảng gợi ý"
+
+
+ lesson_core_loop_0: "@caesar! Giới thiệu lối chơi"
+ lesson_core_loop_0_desc: "#high Europa Universalis V#! là một trò chơi rộng lớn cho phép vô số phong cách chơi và khả năng khác nhau.\n\n Cho dù bạn tự cho mình là một kẻ chinh phục tàn nhẫn, một chính trị gia sắc sảo hay một nhà quản trị được trời phú cho tài năng như thần Midas, thì vẫn có một số nguyên tắc cơ bản mà mọi người cai trị thành công cần phải nắm vững. Hãy cùng xem xét chúng!"
+
+ lesson_core_loop_1: "[gold_icon] Cân bằng"
+ lesson_core_loop_1_desc: "Như chúng ta đã đề cập, [gold_with_icon|e] là một trong những nguồn tài nguyên quan trọng nhất trong trò chơi. Hầu hết các hành động đều tốn [gold], và rất thường xuyên, khả năng áp đặt ý chí của bạn với tư cách là người cai trị, cả bên ngoài và bên trong [country_with_icon|e], sẽ phụ thuộc vào sự giàu có mà bạn có thể tập trung vào tay mình. Con đường dẫn đến sự thống trị toàn cầu được lát bằng vàng và máu. \n\nHầu hết tài chính của bạn được kiểm soát từ [Link('economy', '', '@economy_panel! Balance Panel')], vì vậy hãy cùng xem xét kỹ hơn về nó."
+ lesson_core_loop_open_balance: "Mở bảng điều khiển Cân bằng"
+
+ lesson_core_loop_2: "[gold_icon] Cân bằng"
+ lesson_core_loop_2_desc: "Tại đây bạn có thể tìm thấy tổng quan về [budget_with_icon|e] của mình. Sự khác biệt giữa [income_with_icon|e] và [expenses_with_icon|e] của bạn sẽ được cộng vào [treasury_with_icon|e] của bạn vào cuối mỗi tháng. Bạn có thể điều chỉnh các thanh trượt khác nhau trong bảng này để sửa đổi [balance] hàng tháng của mình. \n\nNhư chúng ta vừa thấy, sự khác biệt giữa thu nhập và chi phí hàng tháng của bạn cũng được hiển thị ở #high Thanh trên cùng#!."
+
+ lesson_core_loop_3: "[taxes_icon] Thuế"
+ lesson_core_loop_3_desc: "Phần lớn của cải trong #high Europa Universalis V#! được tạo ra hàng tháng trên vùng đất bạn sở hữu: [locations_with_icon|e] của bạn.\n\nChúng ta sẽ nói về Địa điểm sau. Hiện tại, bạn có thể di chuột qua [tax_base_with_icon|e] số ở góc trên bên trái để xem thông tin chi tiết về các Địa điểm giàu nhất của bạn. Đó là nơi [gold_with_icon|e] đang được tạo ra trong [country_icon] [Player.GetLongName]."
+
+ lesson_core_loop_4: "[taxes_icon] Thuế"
+ lesson_core_loop_4_desc: "Tuy nhiên, những [gold_with_icon|e] đó không trực tiếp vào [treasury_with_icon|e] của bạn. Là Chính phủ, bạn chỉ thu được một phần nhỏ [tax_base_with_icon|e] bằng cách lấy [taxes_with_icon|e] từ [estates_with_icon|e] của mình. \n\nBạn có thể đặt mức thuế bằng cách điều chỉnh thanh trượt thuế trong bảng ngân sách. Hãy để ý xem [estate_satisfaction_with_icon|e] của họ giảm xuống như thế nào khi bạn đánh thuế họ nhiều hơn. Các điền trang không thích thuế. \n\nMức [maximum_tax_with_icon|e] mà bạn có thể đặt cho mỗi điền trang phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ quyền lực của họ. Đôi khi, bạn có thể không thể đánh thuế một điền trang cụ thể nào cả. \n\nHiện tại, chúng tôi khuyên bạn nên tự động hóa thuế của mình bằng cách nhấp vào biểu tượng @automation! #W Bánh răng#!. Điều đó sẽ đánh thuế họ với số tiền vừa đủ để giữ cho sự hài lòng của họ trên #G 50%#! [estate_satisfaction_icon] ngay khi bạn tiếp tục trò chơi."
+ lesson_core_loop_automate_taxes: "Tự động hóa việc tính thuế cho tất cả các bất động sản"
+
+ lesson_core_loop_5: "[income_icon] Thu nhập hàng tháng"
+ lesson_core_loop_5_desc: "Ngoài [taxes_with_icon|e], một nguồn quan trọng khác của [income_with_icon|e] là [minting_with_icon|e]. Bạn có thể tự do tạo ra tiền tùy thích để cân bằng ngân sách của mình, nhưng tạo ra quá nhiều sẽ gây ra [inflation_with_icon|e].\n\nBạn có thể tìm hiểu thêm về [inflation] trong [Link('hints', 'selected_hint = hint_inflation', '@hint! Inflation Hint')]."
+ lesson_core_loop_minting: "Di chuyển các thanh trượt đúc tiền để đúc ra một số đồng Ducats sáng bóng."
+ lesson_core_loop_inflation: "Hãy đảm bảo bạn không gây ra lạm phát."
+
+ lesson_core_loop_6: "[income_icon] Thu nhập hàng tháng"
+ lesson_core_loop_6_desc: "Hai nguồn phổ biến nhất khác của [income_with_icon|e] là [trade_with_icon|e] và [food_with_icon|e]. Vì đây là những khái niệm nâng cao hơn nên chúng ta sẽ không đề cập đến chúng ngay bây giờ. Bạn có thể tìm hiểu về chúng bất cứ khi nào bạn cảm thấy sẵn sàng trong các Gợi ý tương ứng: \n\n$TAB$[Link('hints', 'selected_hint = hint_trade', '@hint! Trade Hint')]\n$TAB$[Link('hints', 'selected_hint = hint_food', '@hint! Food Hint')]"
+
+
+ lesson_core_loop_7: "@caesar! Bỏ tạm dừng"
+ lesson_core_loop_7_desc: "Hãy tạm dừng một chút trước khi xem [expenses_with_icon|e].\n\nBạn có thể điều chỉnh #high Tốc độ#! trò chơi từ #high Thanh trên cùng#!. Tốc độ #high 3#! hoặc #high 4#! là tốc độ tốt để bắt đầu, nhưng mỗi người chơi có sở thích riêng.\n\nBạn cũng có thể nhấn @key_space! để #high Tạm dừng#! và #high Tiếp tục#! trò chơi bất cứ lúc nào."
+ lesson_core_loop_unpause_month: "Hãy bỏ tạm dừng và đợi một tháng trôi qua để xem các con số được cập nhật."
+
+ lesson_core_loop_7b: "@caesar! Bỏ tạm dừng"
+ lesson_core_loop_7b_desc: "Tuyệt vời! Một tháng đã trôi qua, và chúng tôi đã #high Tạm dừng#! trò chơi cho bạn.\n\n Giờ bạn có thể thấy các con số đã được cập nhật và [estates_with_icon|e] của bạn đang đóng góp phần xứng đáng [taxes_with_icon|e]. Nhiều phép tính trong trò chơi này diễn ra vào cuối tháng.\n\n Hãy cùng xem [expenses_with_icon|e] bây giờ."
+
+ lesson_core_loop_8: "[expenses_icon] Chi phí hàng tháng"
+ lesson_core_loop_8_desc: "Nhiều hành động trong trò chơi tốn [gold_with_icon|e] ngay khi bạn thực hiện chúng. Nhưng ngay cả khi bạn không chủ động chi tiêu [gold], [budget_with_icon|e] của bạn vẫn phải chịu gánh nặng chi phí hàng tháng thường xuyên [expenses_with_icon|e]. \n\nBạn có thể chi tiêu [gold] để tăng [stability_with_icon|e] và [legitimacy_with_icon|e], hai chỉ số quan trọng nhất mà chúng ta đã thấy ở #high Thanh trên cùng#!. Chúng tôi khuyên bạn nên chi tiêu ít nhất đủ để chúng không bị giảm. \n\nChi phí [maintenance_with_icon|e] cho danh tiếng [armies_with_icon|e], [navies_with_icon|e] và [fortifications_with_icon|e] hoạt động của bạn có thể trở thành một trở ngại đáng kể đối với [budget] của bạn. Giảm [maintenance] của chúng trong thời bình là một ý tưởng hợp lý."
+ lesson_core_loop_positive_income: "Điều chỉnh thanh trượt ngân sách để có số dư dương hàng tháng."
+ 
+
+ lesson_core_loop_9: "[budget_icon] Tóm tắt ngân sách"
+ lesson_core_loop_9_desc: "Tuyệt vời! Bạn đã hiểu những điều cơ bản về quản lý [budget_with_icon|e]. Hãy cùng tóm tắt lại một chút: \n\n$BULLET$[income_with_icon|e] và [expenses_with_icon|e] được tính vào cuối tháng. \n\n$BULLET$[gold_with_icon|e] được tạo ra trong [locations_with_icon|e] của bạn và được thu thập bởi [estates], mà bạn [tax_with_icon|e] để cung cấp nhiên liệu cho [treasury_with_icon|e]. \n\n$BULLET$[estates_with_icon|e] không đặc biệt thích bị đánh thuế. \n\n\nNhưng những [estates] này là ai, tôi nghe bạn hỏi, và tại sao chúng không tuân theo mọi ý muốn của bạn?"
+
+ lesson_estates_1: "[estates_icon] Vương miện và các điền trang"
+ lesson_estates_1_desc: "[estates_with_icon|e] là một trong những trụ cột của việc cai trị ở #high Europa Universalis V#!. Họ không chỉ là nguồn gốc của [taxes_with_icon|e], mà còn có thể là những tài sản mạnh mẽ khi trung thành, hoặc kẻ thù đáng sợ khi bất trung.\n\nHãy cùng xem xét kỹ hơn về họ trong @government_panel![Link('government', 'tabcontent = estates', 'lateralview_government_entry_name')]."
+
+ lesson_estates_2: "[crown_power_icon] Vương miện"
+ lesson_estates_2_desc: "Ở đây bạn có thể thấy các nhóm khác nhau kiểm soát [political_power] trong [country_with_icon|e]: [estates_with_icon|e] của bạn. Mỗi [estate] có một tỷ lệ phần trăm [estate_power_with_icon|e]. Là hiện thân của quốc gia, bạn được đại diện bởi [GetEstateName('crown_estate')].\n\n [crown_power_with_icon|e] của bạn thể hiện khả năng phản đối các lợi ích cụ thể của Lãnh địa của bạn. Cụ thể, nó cho phép bạn đòi hỏi [taxes_with_icon|e] cao hơn, nó làm tăng [estate_satisfaction_with_icon|e] và sự ủng hộ của bạn trong [parliament_with_icon|e], nó giúp việc thay đổi [laws_with_icon|e] dễ dàng hơn và nó cung cấp một tỷ lệ phần trăm lợi nhuận của [trade_with_icon|e].\n\n@hint! Bạn có thể tìm hiểu thêm về Quyền lực Vương miện trong [Link('hints', 'selected_hint = hint_crown_power', 'Crown Power Hint')]."
+
+ lesson_estates_3: "[estates_icon] Khu điền trang"
+ lesson_estates_3_desc: "[estates_with_icon|e] của bạn có thể là tài sản mạnh mẽ nếu được quản lý đúng cách, nhưng nếu không hài lòng, chúng có thể nhanh chóng trở thành một cái gai khó chịu sau lưng bạn.\n\nNgoài việc đóng góp vào ngân khố của bạn với [taxes_with_icon|e], [estates] rất cần thiết cho hoạt động kinh doanh của [war_with_icon|e], vì bạn sẽ phụ thuộc vào [levies_with_icon|e] của họ để chiến đấu trong các cuộc chiến tranh của mình, cho đến khi bạn có đủ khả năng thay thế họ bằng [regular_regiments_with_icon|e].\n\nTuy nhiên, nếu họ không trung thành, họ có thể bắt đầu ủng hộ [rebellions_with_icon|e] chống lại quyền lực của bạn, có khả năng lật đổ sự cai trị của bạn thông qua [civil_war_with_icon|e].\n\nCuối cùng, các Lãnh địa có mức độ hài lòng trên #G 50%#! [estate_satisfaction_icon] sẽ cung cấp các phần thưởng khác nhau cho [country_with_icon|e] của bạn tùy thuộc vào loại của chúng, trong khi các Lãnh địa không hài lòng sẽ gây ra hình phạt."
+
+ lesson_estates_4: "[privileges_icon] Đặc quyền"
+ lesson_estates_4_desc: "[estates] có thể được ban [privileges_with_icon|e], điều này thường làm tăng cả [estate_satisfaction_with_icon|e] và [estate_power_with_icon|e] của họ, và đi kèm với các hiệu ứng bổ sung cho đất nước và người dân của bạn.\n\nViệc thu hồi Đặc quyền sẽ khiến Lãnh địa mục tiêu tức giận và làm suy yếu, mặc dù đó có thể là một nỗ lực tốn kém và có khả năng sẽ phá hủy [stability_with_icon|e] của bạn.\n\nMặc dù chúng làm tăng quyền lực của các Lãnh địa (và do đó làm giảm [crown_power_with_icon|e] của bạn), một số Đặc quyền có thể phù hợp với lợi ích của bạn. Ban một vài đặc quyền trong lúc cần thiết thực sự có thể là một hành động khôn ngoan, chỉ để dập tắt một tia lửa [rebellion_with_icon|e]. Không vị vua nào có thể cai trị một mình."
+
+ lesson_estates_5: "[pop_type_icon|e] Các tầng lớp xã hội"
+ lesson_estates_5_desc: "Ngoài [privileges], [estates_with_icon|e] chủ yếu bắt nguồn từ [estate_power_with_icon|e] cấu trúc xã hội của [population_with_icon|e] của bạn. \n\n [population] của bạn được chia thành các [pop_types_with_icon|e] khác nhau, mỗi [estate]:\n\n$BULLET_WITH_TAB$ Các [GetEstateName('nobles_estate')] được hỗ trợ bởi @nobles! [ShowPopTypeName('nobles')]\n$BULLET_WITH_TAB$ Các [GetEstateName('clergy_estate')] được hỗ trợ bởi @clergy! [ShowPopTypeName('clergy')]\n$BULLET_WITH_TAB$ Các [GetEstateName('burghers_estate')] được hỗ trợ bởi @burghers! [ShowPopTypeName('burghers')]\n$BULLET_WITH_TAB$ Các [GetEstateName('peasants_estate')] được hỗ trợ bởi: \n$TAB$$BULLET_WITH_TAB$@peasants! [ShowPopTypeName('peasants')], @laborers! [ShowPopTypeName('laborers')] và @soldiers! [ShowPopTypeName('soldiers')].\n\nSự sống và cái chết của bạn phụ thuộc vào [locations_with_icon|e], tức là, trên bản đồ. Vậy hãy cùng xem xét chúng."
+
+ lesson_map_1: "[known_world_icon] Bản đồ"
+ lesson_map_1_desc: "Thế giới của #high Europa Universalis V#! được tạo thành từ các [countries_with_icon|e] quốc gia khác nhau sở hữu [locations_with_icon|e] trên bản đồ, nơi họ khai thác tài nguyên và nhân lực cần thiết để vượt trội hơn các nước láng giềng.\n\n Nếu bạn thu nhỏ bản đồ, bạn sẽ thấy [country] tên các quốc gia xuất hiện trên bản đồ. Di chuột qua chúng sẽ hiển thị [country] chú thích, và nhấp vào chúng sẽ mở #high Bảng Quốc gia Nước ngoài#!, nơi bạn có thể tìm hiểu và tương tác với [country]."
+ lesson_trigger_zoom_out: "@centerscroll! Thu nhỏ để xem các quốc gia"
+ lesson_trigger_foreign_country: "Mở bảng Quốc gia bằng cách @leftclick!#high Nhấp chuột trái#! vào một Quốc gia nước ngoài"
+
+ lesson_map_2: "[known_world_icon] Bản đồ"
+ lesson_map_2_desc: "[countries_with_icon|e] không là gì nếu thiếu [locations_with_icon|e]. [locations] là trái tim của nền kinh tế và chính trị của bất kỳ [country] nào ở #high Europa Universalis V#!. Chúng sản xuất [goods_with_icon|e] và tạo ra [tax_base_with_icon|e], nhưng chúng cũng là nơi sinh sống của [population_with_icon|e] các loại [pop_types_with_icon|e], [religions_with_icon|e] và [cultures_with_icon|e] khác nhau. \n\n[locations] có thể có 3 [location_rank_with_icon|e]:\n$BULLET_WITH_TAB$@city! [ShowLocationRankName('city')]\n$BULLET_WITH_TAB$@town! [ShowLocationRankName('town')]\n$BULLET_WITH_TAB$@rural_settlement! [ShowLocationRankName('rural_settlement')]\n\n Các cấp bậc địa điểm khác nhau có [pop_types], [buildings_with_icon|e] và các yếu tố bổ trợ khác nhau."
+
+ lesson_map_3: "[known_world_icon] Bản đồ"
+ lesson_map_3_desc: "Điều quan trọng nhất [location_with_icon|e] đối với bất kỳ [country_with_icon|e] nào là [capital_with_icon|e]. [capital] của bạn là [Player.GetCapital.GetName]. Bạn sẽ nhận ra nó trên bản đồ bằng ngôi sao vàng bên trong biểu tượng [location_rank|e] của nó (@city_capital!/@town_capital!/@rural_settlement_capital!).\n\n$BULLET$Bạn có thể @leftclick!#high Nhấp đúp#! vào lá cờ của bạn trên #high Thanh trên cùng#! để di chuyển camera đến Thủ đô của bạn.\n\n$BULLET$Bạn cũng có thể tìm thấy bất kỳ [location] nào bằng cách nhấn @key_f! để mở [Link('find_location', '', '@finder_panel!Finder')] và nhập tên."
+ lesson_trigger_zoom_in: "@centerscroll! Phóng to để xem [locations]"
+ lesson_trigger_capital: "@leftclick!#high Nhấp chuột#! vào Vốn của bạn, [Player.GetCapital.GetNameWithNoTooltip]"
+
+ lesson_control_groups_1: "@caesar! Nhóm kiểm soát"
+ lesson_control_groups_1_desc: "Trước khi xem [location_icon] [Player.GetCapital.GetName], chúng ta hãy dừng lại một chút để xem #high Nhóm Điều khiển#!. Chúng nằm ở cuối màn hình của bạn và đóng vai trò là cách nhanh chóng để truy cập nhiều thứ khác nhau trong thế giới trò chơi.\n\nBạn có thể gán [locations_with_icon|e], [countries_with_icon|e], [markets_with_icon|e], [armies_with_icon|e] và nhiều hơn nữa cho một phím số cụ thể. Hãy thử bằng cách gán [capital_with_icon|e], [Player.GetCapital.GetName] của bạn.\n\nVới [Player.GetCapital.GetNameWithNoTooltip] Bảng điều khiển được mở, hãy nhấn #high CTRL+1#! để gán nó cho một Nhóm Điều khiển mới."
+ lesson_basics_click_map: "@leftclick!#high Nhấp chuột#! vào [Player.GetCapital.GetNameWithNoTooltip]"
+ lesson_basics_assign_control_group: "Nhấn #high CTRL+1#! để gán nó vào Nhóm điều khiển"
+
+ lesson_control_groups_2: "@caesar! Nhóm kiểm soát"
+ lesson_control_groups_2_desc: "Làm tốt lắm! Giờ đây, khi nhấn số được chỉ định, camera sẽ di chuyển đến [location_icon] [Player.GetCapital.GetName] và mở Bảng điều khiển của nó.\n\n Để xóa một Nhóm điều khiển, bạn có thể @rightclick!#high Nhấp chuột phải#! vào nó hoặc nhấn #high CTRL#! và phím số tương ứng."
+
+
+ lesson_location_1: "[location_icon] Vị trí"
+ lesson_location_1_desc: "Bây giờ chúng ta hãy xem Bảng Vị trí #high:\n\nBất kỳ [location_with_icon|e] nào cũng được lấp đầy bởi các [pop_types_with_icon|e] khác nhau. Như chúng ta vừa thấy, [pops_with_icon|e] sẽ làm tăng [estate_power_with_icon|e] của [estate_with_icon|e] tương ứng của chúng.\n\nSố lượng [pops] của mỗi [pop_type] chủ yếu phụ thuộc vào [buildings_with_icon|e] hiện có trong [location]. Bạn hoặc Khu đất của bạn có thể xây dựng các tòa nhà, và chúng cần sử dụng một [pop_type] cụ thể để hoạt động. Khi một tòa nhà được xây dựng, @peasants! [ShowPopTypeName('peasants')] sẽ [promote_with_icon|e] đến [pop_type] cần thiết để lấp đầy chúng.\n\nMột số [buildings] tạo ra [goods_with_icon|e] mà khi bán trong [market_with_icon|e] sẽ tạo ra [wealth_with_icon|e] của [location]."
+
+ lesson_location_2: "[rgo_icon] RGO"
+ lesson_location_2_desc: "Không phải tất cả [locations_with_icon|e] đều có [buildings_with_icon|e] khi bắt đầu trò chơi, nhưng mỗi [location] đều chuyên sản xuất một loại [good_with_icon|e] cụ thể trong #high [resource_gathering_operations]#! hoặc [rgo_with_icon|e]. Đó là một loại công trình đặc biệt sử dụng @laborers! [ShowPopTypeName('laborers')] để sản xuất [raw_materials_with_icon|e]. \n\n Cũng giống như [buildings], [rgo] bán [goods] của họ trong [market_with_icon|e] của [location] để tạo ra [tax_base_with_icon|e]. Khi bắt đầu trò chơi, hầu hết [tax_base] của bạn sẽ đến từ việc sản xuất [rgo]\n\n@hint!. Bạn có thể tìm hiểu về [markets] tại đây: [Link('hints', 'selected_hint = hint_markets', 'Markets Hint')]."
+
+ lesson_location_3: "[wealth_icon] Sự giàu có về vị trí"
+ lesson_location_3b: "[wealth_icon] Sự giàu có về vị trí"
+ lesson_location_3_desc: "Như chúng ta đã thấy, lợi nhuận cộng thêm của [buildings_with_icon|e] và [rgo_with_icon|e] tạo thành [wealth_with_icon|e] của một [location_with_icon|e]. Sau đó, [wealth] được thu bởi [estates_with_icon|e] theo sự hiện diện của họ trong [location].\n\nHãy nhớ rằng bạn chỉ nhận được một phần nhỏ trong số [gold_with_icon|e] đó dưới dạng [taxes_with_icon|e].\n\n#weak Ví dụ, tổng [wealth] trong [location_icon] [Player.GetCapital.GetName] cộng lại thành [Player.GetCapital.GetTotalPossibleTaxBase|2W] [tax_base_icon], trong đó bạn phải đóng thuế [Player.GetCapital.GetTotalIncome|2g][gold_icon] từ [estates] của mình.#!"
+ lesson_basics_hover_tax_base: "Di chuột qua mục Tài sản để xem cách phân bổ tài sản giữa các điền trang."
+
+ lesson_location_3_recap: "@caesar! Hãy cùng tóm tắt lại!"
+ lesson_location_3_recap_desc: "[buildings_with_icon|e] và [rgo_with_icon|e] trong [locations_with_icon|e] của bạn sử dụng [pops_with_icon|e] để tạo ra [wealth_with_icon|e]. [wealth] được chia cho [estates_with_icon|e] của bạn, những người lần lượt cung cấp cho bạn [taxes_with_icon|e] và [levies_with_icon|e]."
+
+ lesson_location_4: "[control_icon] Điều khiển"
+ lesson_location_4_desc: "Tuy nhiên, không phải tất cả [locations_with_icon|e] đều bình đẳng dưới ánh mặt trời. Hãy cùng thảo luận về một trong những chỉ số quan trọng nhất của [location]: [control_with_icon|e].\n\n[control] thể hiện phạm vi ảnh hưởng của chính phủ trung ương trong [location]. Trong số những thứ khác, Quyền Kiểm soát xác định [tax_base_with_icon|e] của Vị trí, tức là phần [wealth_with_icon|e] của nó có thể bị ảnh hưởng bởi [taxes_with_icon|e] của bạn. Bất kỳ Tài sản nào nằm ngoài phạm vi Kiểm soát của bạn sẽ trực tiếp vào túi của [estates_with_icon|e], hoàn toàn miễn phí [taxes].\n\n#weak Do có #W 100%#! [control] trong [capital] của bạn, #W 100%#! của [wealth] được tính là Cơ sở Thuế, vì vậy không có thuế nào bị mất.#!"
+
+ lesson_location_5: "[proximity_icon] Sự gần gũi"
+ lesson_location_5_desc: "[control_with_icon|e] của một [location_with_icon|e] phụ thuộc trực tiếp vào [proximity_with_icon|e] của nó đối với [capital_with_icon|e] của bạn.\n\nĐó là lý do tại sao [capital] của bạn là một trong những [locations]: quan trọng nhất của bạn, nó sẽ luôn có [control] cao. Điều đó có nghĩa là [buildings_with_icon|e] và [rgo_with_icon|e] trong [capital] của bạn sẽ luôn đóng góp nhiều nhất cho [income_with_icon|e] của bạn.\n\n@hint! Bạn có thể tìm hiểu thêm về [proximity] và [control] tại đây: [Link('hints', 'selected_hint = hint_control', 'Proximity and Control Hint')]"
+
+
+ lesson_mapmodes_1: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_1_desc: "Hãy dành chút thời gian để xem #high Chế độ Bản đồ#!. Chúng là những góc nhìn khác nhau giúp bạn quan sát các khía cạnh khác nhau của thế giới được thể hiện trên bản đồ.\n\n Nếu bạn di chuột qua [control_with_icon|e] chú thích trong Bảng Vị trí, bạn sẽ thấy nút Chế độ Bản đồ ở góc trên bên phải của chú thích. Khi bạn @leftclick!#high Nhấp#! vào đó, Chế độ Bản đồ sẽ thay đổi để hiển thị [control] ở tất cả các [locations_with_icon|e]"
+ lesson_basics_control_mapmode: "Di chuột qua chú giải công cụ điều khiển"
+ lesson_basics_control_mapmode_2: "@leftclick!#high Nhấp#! vào nút Chế độ Bản đồ trên tiêu đề chú thích để kích hoạt Chế độ Điều khiển Bản đồ"
+
+ lesson_mapmodes_1b: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_1c: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_1b_desc: "Bạn đang thấy trên bản đồ sự phân bố của [control_with_icon|e] trên vùng đất của mình. Hãy chú ý cách [control] có xu hướng giảm khi [locations_with_icon|e] càng xa [capital_with_icon|e]. Do [control], [locations] ở vùng ngoại vi lãnh địa của bạn sẽ không hữu ích lắm, ít nhất là nếu không có cơ sở hạ tầng phù hợp. \n\n Trong khi ở Chế độ Bản đồ này, bạn cũng có thể @leftclick!#high Nhấp chuột #! vào [countries_with_icon|e] khác để xem [control] của chúng được hiển thị trên bản đồ."
+
+ lesson_mapmodes_2: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_2a: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_2_desc: "Bây giờ chúng ta hãy xem xét [proximity_with_icon|e] Chế độ bản đồ. Bạn có thể truy cập nó từ chú thích Proximity, tương tự như cách bạn đã làm với [control_with_icon|e]."
+ lesson_basics_proximity_mapmode: "Di chuột qua chú thích công cụ Khoảng cách"
+ lesson_basics_proximity_mapmode_2: "@leftclick!#high Nhấp#! vào nút Chế độ Bản đồ trên tiêu đề chú thích để kích hoạt Chế độ Bản đồ Khoảng cách"
+
+ lesson_mapmodes_2b: "@mapmode! Chế độ bản đồ"
+ lesson_mapmodes_2b_desc: "Chế độ Bản đồ [proximity_with_icon|e] hiển thị khoảng cách thực tế giữa [locations_with_icon|e] và [capital_with_icon|e] của bạn. \n\n Bạn có thể nhận thấy [proximity] lan rộng hơn dọc theo đồng bằng và các con sông, và bị cản trở nghiêm trọng bởi các dãy núi hoặc rừng. Thật vậy, [topography_with_icon|e] và [vegetation_with_icon|e] đóng một vai trò rất quan trọng trong việc tính toán [proximity], và sự hiện diện của cơ sở hạ tầng do con người tạo ra, như [roads_with_icon|e] hoặc [ports_with_icon|e] cũng vậy. \n\n@leftclick!#high Nhấp chuột #! vào các [locations_with_icon|e] khác nhau khi đang ở Chế độ Bản đồ này sẽ hiển thị con đường mà chúng đang sử dụng để đến Thủ đô."
+
+ lesson_basics_map_modes: "@mapmode! Chế độ bản đồ"
+ lesson_basics_map_modes_complete: "@mapmode! Chế độ bản đồ"
+ lesson_basics_map_modes_desc: "Có hàng tá Chế độ Bản đồ khác nhau trong trò chơi này có thể được sử dụng để hiển thị đủ loại dữ liệu.\n\nVí dụ, bạn có thể quan tâm đến các loại [markets_with_icon|e] khác nhau trên khắp thế giới, hoặc sự phân bố của [population_with_icon|e] trong [country_with_icon|e] của bạn.\n\nBạn có thể truy cập tất cả các Chế độ Bản đồ bằng cách di chuột qua tiện ích ở cuối màn hình và chọn một Chế độ Bản đồ cụ thể. Hãy thoải mái khám phá, nhưng đừng cảm thấy cần phải làm quen với tất cả chúng ngay lập tức.\n\nHãy nhớ quay lại Chế độ Bản đồ mặc định bằng cách nhấn #high Ctrl+Q#! hoặc chọn nó từ Bảng Chế độ Bản đồ."
+ lesson_basics_open_map_mode_widget: "Mở bảng Chế độ Bản đồ (được tô sáng)"
+ lesson_basics_return_map_mode_widget: "Trở lại Chế độ Bản đồ Địa hình mặc định (#high Ctrl+Q#!)"
+
+ lesson_road: "[road_icon] Đường"
+ lesson_road_desc: "Vậy chúng ta đã nói rằng bạn cần [proximity_with_icon|e] để có [control_with_icon|e], nhưng làm thế nào để cải thiện [proximity] của bạn? \n\n Có nhiều cách khác nhau, nhưng một trong những cách quan trọng nhất là xây dựng [roads_with_icon|e]. [roads] cải thiện kết nối giữa hai [locations_with_icon|e], giảm thiểu sự mất mát khoảng cách cho tất cả [locations] sử dụng con đường đó để đến [capital_with_icon|e]. \n\n Hãy xây dựng một [road] từ [location_icon] [Player.GetCapital.GetName]. Lưu ý rằng nó sẽ tốn của bạn [gold_with_icon|e]."
+ lesson_basics_road1: "Mở bảng điều khiển [Player.GetCapital.GetNameWithNoTooltip]"
+ lesson_basics_road2: "@leftclick!#high Nhấp#! vào nút Trình tạo đường để xây dựng [road] từ [capital] của bạn"
+ lesson_basics_road3: "@leftclick!#high Nhấp chuột#! vào bất kỳ ô lân cận nào [location] trên Bản đồ để bắt đầu xây dựng"
+
+ lesson_road_2: "[road_icon] Đường"
+ lesson_road_2_desc: "Tuyệt vời! [road_with_icon|e] hiện đang ở [construction_with_icon|e]. Việc này sẽ mất vài tháng để hoàn thành. Bạn có thể xem tiến độ xây dựng trong tiện ích hình tròn trên bản đồ, phía trên [capital_with_icon|e] của bạn.\n\nSau khi hoàn thành, [proximity_with_icon|e] trong mục tiêu [location] sẽ được cải thiện tương ứng và bạn sẽ thấy [control_with_icon|e] nó tăng lên.\n\nViệc [construction] của [buildings_with_icon|e], [rgo_with_icon|e] và [regiments_with_icon|e] hoạt động rất giống nhau. Chúng tốn [gold_with_icon|e], yêu cầu một số [goods_with_icon|e] từ [market_with_icon|e] và mất một thời gian để hoàn thành."
+
+ lesson_road_3: "[road_icon] Mọi con đường đều dẫn đến [Player.GetCapital.GetNameWithNoTooltip]"
+ lesson_road_3_desc: "[proximity_with_icon|e] và [control_with_icon|e] là một trong những cơ chế quan trọng nhất cần nắm vững trong @caesar!#W Europa Universalis V#!. [crown_power_with_icon|e], [tax_base_with_icon|e] và kích thước của [levies_with_icon|e] sẽ phụ thuộc trực tiếp vào [control] bạn có trên [locations], mà điều này lại phụ thuộc vào [proximity] của chúng từ [capital_with_icon|e] của bạn. Điều này có nghĩa là việc bố trí [roads_with_icon|e] từ [capital] là tối quan trọng đối với tất cả [countries], lớn và nhỏ. \n\nNgoài [roads], [proximity] cũng có thể lan truyền bằng đường biển, mặc dù việc làm như vậy một cách hiệu quả đòi hỏi [harbor_capacity_with_icon|e] và [maritime_presence_with_icon|e] tốt."
+
+ tutorial_diagram_belong_to: "Thuộc về"
+ tutorial_diagram_provide: "Cung cấp"
+ tutorial_diagram_employ: "Thuê"
+ tutorial_diagram_create: "Tạo nên"
+ tutorial_diagram_buildings_rgo: "Tòa nhà & RGO"
+ tutorial_diagram_harbors: "Cảng"
+
+ tutorial_diagram_increases: "Tăng lên"
+ tutorial_diagram_decreases: "Giảm bớt"
+ tutorial_diagram_affects: "Ảnh hưởng"
+ tutorial_diagram_improves: "Cải thiện"
+
+ lesson_basics_wrap_up_3: "@caesar! Trình phác thảo"
+ lesson_basics_wrap_up_3b: "@caesar! Trình phác thảo"
+ lesson_basics_wrap_up_3_desc: "Trước khi kết thúc, chúng ta hãy cùng xem qua một vài yếu tố giao diện người dùng bổ sung mà bạn cần biết, bắt đầu với #high Outliner#!.\n\nOutliner cung cấp tổng quan về những gì đang diễn ra trong [country] của bạn. Ví dụ, bạn có thể thấy [road_with_icon|e] mà bạn vừa xây dựng trong nhóm [construction_with_icon|e].\n\nNội dung của Outliner có thể được tùy chỉnh cao. Tương tự như #high Nhóm điều khiển#!, bạn có thể ghim nhiều thứ khác nhau vào Outliner, chẳng hạn như [countries_with_icon|e], [markets_with_icon|e] hoặc [armies_with_icon|e].\n\nĐể làm điều này, bạn có thể sử dụng #high Menu ngữ cảnh#!, có thể truy cập bằng cách @rightclick!#high Nhấp chuột phải vào #! một [location_with_icon|e] hoặc $game_concept_country$ trên bản đồ.\n\n@rightclick!Nhấp chuột phải vào đâu đó trên bản đồ, sau đó tìm biểu tượng @pin_icon!."
+ lesson_basics_add_outliner: "Ghim một $game_concept_country$ hoặc $game_concept_location$ vào #high Outliner#!"
+ lesson_basics_open_contextmenu: "Mở menu ngữ cảnh"
+
+ lesson_basics_wrap_up_4: "@automation! Tự động hóa"
+ lesson_basics_wrap_up_4_desc: "Làm tốt lắm! Bạn sẽ có thể truy cập mọi thứ bạn đã ghim ở phía bên phải màn hình.\n\nChúng ta gần như đã kết thúc phần giới thiệu này. Chúng tôi đã tự động hóa một số tính năng để giúp bạn tập trung vào việc học những điều cơ bản, nhưng bạn có thể kiểm soát những khía cạnh nào của trò chơi được tự động hóa bất cứ lúc nào từ @automation! [Link('automation', '', 'lateralview_automation_entry_name')]."
+ lesson_basics_open_automation_view: "Mở bảng điều khiển Tự động hóa (được tô sáng)"
+
+ lesson_basics_wrap_up_4b: "@automation! Tự động hóa"
+ lesson_basics_wrap_up_4b_desc: "Từ bảng điều khiển này, bạn có thể kiểm soát những khía cạnh nào của [country_with_icon|e] mà trò chơi sẽ quản lý cho bạn. Chúng tôi khuyên bạn nên xem qua nhanh các tùy chọn có sẵn và quay lại Bảng điều khiển này sau khi bạn đã hiểu rõ hơn về những gì bạn muốn tự mình kiểm soát.\n\nVí dụ, bạn có thể quyết định xem bạn muốn tự động hóa [advances_with_icon|e] và [cabinet_with_icon|e] hay để chúng ở chế độ thủ công.\n\nBạn có thể tìm hiểu thêm về các tính năng đó trong phần Gợi ý tương ứng nếu bạn quyết định tương tác thủ công với chúng:\n\n$TAB$[Link('hints', 'selected_hint = hint_can_do_more_research', '@hint! Advances Hint')]\n$TAB$[Link('hints', 'selected_hint = hint_has_possible_cabinet_action', '@hint! Cabinet Hint')]"
+
+ lesson_basics_wrap_up_5: "@caesar! Thông báo"
+ lesson_basics_wrap_up_3b_desc: "Một yếu tố quan trọng khác mà bạn sẽ sử dụng trong các chiến dịch của mình là #high Thông báo#!. Chúng sẽ xuất hiện bên dưới #high Thanh trên cùng#! và thông báo cho bạn về nhiều vấn đề cần sự chú ý của bạn, được sắp xếp theo mức độ khẩn cấp, từ khẩn cấp nhất (#R Màu đỏ#!) đến ít khẩn cấp hơn (#G Màu xanh lá cây#!).\n\nLưu ý rằng bạn sẽ không nhận được Thông báo liên quan đến các phần của trò chơi mà bạn đã @automation! #high Tự động hóa#!.\n\n@hint! Hầu hết các Thông báo đều có Gợi ý liên quan giúp bạn giải quyết vấn đề. Bạn có thể #high Nhấn Shift + Nhấp chuột#! vào Thông báo để mở Gợi ý tương ứng."
+
+ lesson_basics_wrap_up_6: "@caesar! Chương trình nghị sự"
+ lesson_basics_wrap_up_6_desc: "Cuối cùng, chúng tôi khuyên bạn nên xem qua @agenda! #high Chương trình nghị sự#! ở đầu mỗi trò chơi, nơi bạn sẽ tìm thấy một chút bối cảnh lịch sử cho [country_with_icon|e] của mình và một bộ sưu tập những @hint! #high Gợi ý#! phù hợp nhất với tình huống hiện tại của bạn."
+ lesson_basics_open_agenda: "Mở chương trình nghị sự"
+
+ lesson_basics_final: "[mission_icon] Bắt đầu nhiệm vụ thôi!"
+ lesson_basics_final_desc: "Chúng ta hiện đã kết thúc phần #W Hướng dẫn cơ bản#!. Giờ đây, bạn có thể tiếp tục bằng cách bắt đầu một Hướng dẫn cụ thể mà bạn lựa chọn.\n\nTùy thuộc vào lựa chọn của bạn, bạn sẽ nhận được một lời giải thích ngắn gọn giúp mở rộng kiến thức của bạn về phần trải nghiệm trò chơi đó. Sau đó, bạn sẽ được giới thiệu các [missions_with_icon|e] con đường khác nhau, mang đến cho bạn những mục tiêu và phần thưởng khác nhau để hướng dẫn bạn trong những bước đầu tiên của mình trong @caesar!#W Europa Universalis V#!.\n\nChúc may mắn, và cầu mong quốc gia của bạn thịnh vượng qua dòng chảy của Thời gian!"
+ lesson_basics_mission_focus: "Chọn trọng tâm sứ mệnh"
+
+
+ ############ POLITICS ############
+
+ lesson_diplomacy_0: "@diplomacy! Hướng dẫn chơi game Chính trị"
+ lesson_diplomacy_0b: "@diplomacy! Hướng dẫn chơi game Chính trị"
+ lesson_diplomacy_0_desc: "Chúng ta bắt đầu ngay bây giờ với phần Hướng dẫn Chính trị. Chúng ta sẽ đi sâu hơn một chút vào sự phức tạp của xã hội, chính phủ và chính sách đối ngoại của bạn. \n\nHãy bắt đầu với nền tảng của bất kỳ quốc gia nào: [population_with_icon|e]\n\nChúng ta đã có cái nhìn thoáng qua về [pops] đang sống trong [capital_with_icon|e] của bạn trong phần giới thiệu. Bây giờ chúng ta sẽ đi sâu vào [Link('country_culture', '', '@society_panel!Society Panel')]."
+ lesson_diplomacy_open_society: "Mở bảng điều khiển Xã hội"
+ lesson_diplomacy_open_pops: "Mở tab Pops"
+ lesson_diplomacy_1: "@society_panel! Xã hội"
+ lesson_diplomacy_1_desc: "Trong bảng điều khiển này, bạn có thể xem và truy cập các khía cạnh hướng đến con người hơn của [country_with_icon|e]. Mục [population_with_icon|e] trong #high Thanh trên cùng#! cho bạn biết hiện có bao nhiêu người đang sống trong [country] khu vực của bạn, cũng như giá trị đó biến động như thế nào theo từng tháng.\n\nDân số của bạn được chia thành [pops_with_icon|e]: nhóm người cùng [culture_with_icon|e], [religion_with_icon|e] và [pop_type_with_icon|e] sống trong cùng [location_with_icon|e].\n\nNhư chúng ta đã thấy, mỗi [pop_type] hỗ trợ một [estate_with_icon|e] cụ thể. Ngoài ra, [pops] có mức độ [literacy_with_icon|e], mức độ [pop_satisfaction_with_icon|e], và cả [food_with_icon|e] và [pop_needs_with_icon|e] mà họ sẽ yêu cầu từ [market_with_icon|e] của họ.\n\nSự hài lòng của người dân phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ được kính trọng của [culture] và [religion] trong nước của bạn, và cả [estate_satisfaction_with_icon|e] của [estates] tương ứng của họ. Khi sự hài lòng của [pop] giảm xuống quá thấp, họ sẽ tìm cách hỗ trợ [rebellion_with_icon|e]\n\n@hint! Tìm hiểu thêm về [rebels] trong [Link('hints', 'selected_hint = hint_rebels_growing', 'Rebels Hint')]."
+
+ lesson_diplomacy_2: "@culture! $game_concept_culture$"
+ lesson_diplomacy_2_desc: "Chúng tôi đã đề cập rằng mỗi [pop_with_icon|e] đều thuộc về một [culture_with_icon|e] cụ thể. Hãy cùng kiểm tra [Link('country_culture', '', '@society_panel! Culture Tab')]."
+ lesson_diplomacy_open_culture: "Mở tab Văn hóa"
+ lesson_diplomacy_3: "@culture! $game_concept_culture$"
+ lesson_diplomacy_3_desc: "Thông thường, [country_with_icon|e] của bạn sẽ là nơi ở của một số [cultures_with_icon|e]. Mỗi [country] đều có một [primary_culture_with_icon|e], với tất cả các $game_concept_cultures$ khác đều sở hữu một [cultural_status|e] khác nhau. \n\n[pops_with_icon|e] thuộc về một [culture] có [cultural_status] thấp thường sẽ có [pop_satisfaction_with_icon|e] thấp hơn nhiều và sẽ đóng góp ít [levies_with_icon|e] hơn. Bạn có thể tăng [cultural_status] của [cultures] trong lãnh địa của mình bằng cách phân bổ [cultural_capacity_with_icon|e]. \n\nCuối cùng, [pops] trong [country] của bạn sẽ [assimilate_with_icon|e] đến [primary_culture] của bạn dựa trên các yếu tố khác nhau, yếu tố quan trọng nhất là sự khác biệt giữa [cultural_influence_with_icon|e] của [primary_culture] của bạn và [cultural_tradition_with_icon|e] của họ."
+
+ lesson_diplomacy_open_works_of_art: "Mở tab phụ Tác phẩm nghệ thuật"
+ lesson_diplomacy_4: "@art_work! Tác phẩm nghệ thuật"
+ lesson_diplomacy_4_desc: "Một trong những công cụ quan trọng nhất mà bạn có thể sử dụng để tăng [cultural_influence_with_icon|e] [primary_culture_with_icon|e] của mình là [works_of_art_with_icon|e].\n\nHãy cùng xem #high Tab Tác phẩm Nghệ thuật#! tiếp theo. Chuyển đến tab phụ được đánh dấu."
+ lesson_diplomacy_open_culture_breakdown: "Mở tab phụ Phân tích Văn hóa"
+ lesson_diplomacy_5: "@art_work! Tác phẩm nghệ thuật"
+ lesson_diplomacy_5_desc: "[works_of_art_with_icon|e] là những hiện vật được tạo ra bởi [artists_with_icon|e] trong [country_with_icon|e] của bạn. Ví dụ, một [ShowArtistTypeName('painter')] có thể tạo ra một [ShowWorkOfArtTypeName('painting')], hoặc một [ShowArtistTypeName('writer')] có thể tạo ra một [ShowWorkOfArtTypeName('novel')].\n\nKhi một $game_concept_work_of_art$ được tạo ra, một lượng [cultural_influence_with_icon|e] sẽ được cấp cho [primary_culture_with_icon|e] của bạn.\n\nSau khi được tạo ra, nó sẽ tiếp tục mang lại cho bạn những lợi ích cho [cultural_tradition_with_icon|e] của $game_concept_primary_culture$ bạn, cũng như một khoản tiền thưởng hàng tháng cho [prestige_with_icon|e] của bạn dựa trên [art_quality|e] của nó.\n\n[prestige] là một trong những chỉ số khác mà bạn có thể theo dõi trên #high Thanh trên cùng#!, và cung cấp thước đo về sự hiện diện văn hóa của [country] bạn trên trường quốc tế. Ngoài ra, mức độ cao của [prestige] sẽ giúp bạn với [diplomacy|e] và [integration|e]."
+ lesson_diplomacy_open_religion: "Mở tab Tôn giáo"
+ lesson_diplomacy_6: "[religion_icon] Tôn giáo"
+ lesson_diplomacy_6_desc: "Ngoài [culture_with_icon|e], đặc điểm nổi bật khác của [pops_with_icon|e] là [religion_with_icon|e]. Chúng ta hãy cùng xem [Link('country_religion', '', '@society_panel! Religion Tab')] tiếp theo!"
+ lesson_diplomacy_7: "[religion_icon] Tôn giáo"
+ lesson_diplomacy_7_desc: "Trong tab này, bạn có thể xem [primary_religion_with_icon|e] của mình, cũng như các [religions_with_icon|e] khác có trong [country_with_icon|e] của bạn. \n\n Bạn có thể chi tiêu [religious_influence_with_icon|e] để tương tác với $game_concept_religion$ của mình theo nhiều cách khác nhau tùy thuộc vào tín ngưỡng cụ thể của $game_concept_country$ của bạn. \n\n Tương tự như [culture_with_icon|e], tất cả $game_concept_religions$ trong $game_concept_country$ cũng có một [religious_status|e] liên kết."
+
+ lesson_diplomacy_8: "@population! Mọi người"
+ lesson_diplomacy_8_desc: "Tiếp theo, chúng ta hãy xem #high Tab Mọi người.#!"
+ lesson_diplomacy_open_people: "Mở tab Mọi người"
+ lesson_diplomacy_8b: "@population! Mọi người"
+ lesson_diplomacy_8b_desc: "Tại đây, bạn có thể tìm thấy thông tin về [pops_with_icon|e] trong [country_with_icon|e] của bạn. $game_concept_pops$ của bạn nằm trong một [location_with_icon|e] cụ thể và được xác định thông qua [culture_with_icon|e], [religion_with_icon|e] và [pop_type|e]. \n\n Bạn cũng sẽ tìm thấy thông tin về [rebels_with_icon|e] trong bảng này. Nói chung, $game_concept_rebels$ có thể được xử lý bằng cách nâng [pop_satisfaction|e] của chúng."
+
+ lesson_diplomacy_8c: "@characters! Nhân vật"
+ lesson_diplomacy_8c_desc: "Tiếp theo, chúng ta hãy xem qua [characters_with_icon|e]. Hãy chuyển đến #high Tab Nhân vật.#!"
+ lesson_diplomacy_open_character: "Mở tab phụ Nhân vật"
+ lesson_diplomacy_8d: "@characters! Nhân vật"
+ lesson_diplomacy_8d_desc: "Trong quá trình chơi game, bạn sẽ cần tương tác với một số [characters_with_icon|e] khác nhau, những cá nhân nổi bật mà bạn có thể thuê cho nhiều [roles|e] khác nhau. \n\nTrong Tab này, bạn có thể thấy danh sách tất cả [characters] hiện có trong Tòa án của bạn và [role] hiện tại của họ. Các nhân vật có [abilities_with_icon|e] sẽ quyết định hiệu quả của họ trong việc thực hiện các [roles]:\n\n[adm_with_icon|e]\n[dip_with_icon|e]\n[mil_with_icon|e]\n\n khác nhau. Ngoài 3 [abilities] cơ bản, [characters] có thể phát triển các [traits|e] cụ thể giúp họ giỏi hơn trong một nhiệm vụ cụ thể. [characters] cũng thuộc về [estate_with_icon|e], và một số sẽ thuộc về [dynasty_with_icon|e] nổi tiếng.\n\n#weak Bạn cũng có thể @rightclick!#high Nhấp chuột phải#! vào [character] tên hoặc ảnh đại diện ở bất kỳ đâu trong trò chơi để mở #high Menu ngữ cảnh#!#!"
+
+ lesson_diplomacy_8e: "[character_icon] Nhân vật"
+ lesson_diplomacy_8e_desc: "Chúng ta đã thấy việc sử dụng [artists] trong [court] của bạn, nhưng [character_with_icon|e] quan trọng nhất của bạn chắc chắn sẽ là [ruler_with_icon|e].\n\nHãy cùng ghé thăm Hội đồng Chính phủ một lần nữa để tìm hiểu về nghệ thuật quản trị cao quý."
+
+ lesson_admin_1: "[ruler_icon] Người cai trị"
+ lesson_admin_1_desc: "Đây là [ruler_with_icon|e], [character_with_icon|e] quan trọng nhất của bạn. [abilities_with_icon|e] của [ruler] có tác động đáng kể đến [country_with_icon|e] của bạn. Bạn có thể kiểm tra tác dụng của chúng bằng cách di chuột qua chúng. \n\nTrong tổng quan này, bạn cũng có thể thấy [consort_with_icon|e], [heir_with_icon|e] và [regent_with_icon|e] của mình, nếu bạn có bất kỳ [roles|e] nào trong số đó."
+ lesson_admin_open_government: "Mở bảng điều khiển $game_concept_government$"
+
+ lesson_admin_9: "[cabinet_icon] $game_concept_cabinet$"
+ lesson_admin_9_desc: "Nói về những điều quan trọng [characters_with_icon|e], chúng ta hãy thảo luận về một trong những công cụ mạnh mẽ nhất mà bạn có để quản lý [country_with_icon|e]: [cabinet_with_icon|e] của mình. \n\nHãy chuyển đến tab phụ Tủ được đánh dấu."
+ lesson_admin_open_cabinet: "Mở tab phụ Tủ"
+
+ lesson_admin_10: "[cabinet_icon] $game_concept_cabinet$"
+ lesson_admin_10_desc: "Đây là [cabinet_with_icon|e] của bạn. Nó bao gồm một số [cabinet_seats_with_icon|e], có thể được điền bởi [characters_with_icon|e] người sẽ đóng vai trò là [cabinet_members_with_icon|e]. Bạn có thể giao nhiệm vụ cho $game_concept_cabinet_members$ của mình với nhiều [cabinet_actions_with_icon|e] khác nhau, chẳng hạn như [ShowCabinetActionName('increase_control_province')] hoặc [ShowCabinetActionName('develop_province')]. \n\n$game_concept_cabinet_actions$ dựa vào một trong ba [abilities_with_icon|e]. $game_concept_abilities$ của [ruler_with_icon|e] và $game_concept_cabinet_member$ được giao để thực hiện Hành động sẽ ảnh hưởng đến tác động của Hành động. \n\nVí dụ, một Hành động như [ShowCabinetActionName('change_societal_values')] sẽ tiến triển nhanh hơn nếu [dip_with_icon|e] của $game_concept_cabinet_member$ được giao cho nó cao. [cabinet_efficiency_with_icon|e] tổng thể của [country_with_icon|e] của bạn cũng sẽ ảnh hưởng đến tốc độ và hiệu quả của Hành động. \n\n@hint! Bạn có thể tìm hiểu về Nội các trong [Link('hints', 'selected_hint = hint_has_possible_cabinet_action', 'Cabinet Hint')]."
+
+ lesson_admin_5: "[estates_icon] $game_concept_estates$"
+ lesson_admin_5_desc: "Hãy chuyển đến #high Tab phụ Bất động sản#! Bạn có thể xem và tương tác với các $game_concept_estates$ khác nhau trong [country_with_icon|e] của mình bằng cách mở #high Tab phụ Bất động sản#! trong $game_concept_country$ Tab của bảng điều khiển [government|e]."
+
+ lesson_admin_6: "[government_type_icon] Chính phủ"
+ lesson_admin_6_desc: "Mỗi [country_with_icon|e] đều khác nhau trong #high Europa Universalis V#!. Bản chất chính trị của [country] bạn trước hết sẽ phụ thuộc vào [government_type_with_icon|e] của bạn. \n\nLà một [Player.GetGovernment.GetGovernmentType.GetName], hoạt động của [country] bạn đã khác biệt so với một số nước láng giềng ở những khía cạnh rất quan trọng. Hơn nữa, bản chất và cấu trúc chính trị của bất kỳ [country] nào đều phụ thuộc rất nhiều vào thiết lập của [government_reforms_with_icon|e], [privileges_with_icon|e] và [laws_with_icon|e] của nó. \n\nViệc sửa đổi bất kỳ yếu tố nào trong ba yếu tố đó thường đi kèm với chi phí [stability_with_icon|e] rất lớn. \n\nHãy xem chúng ở đâu, bắt đầu với [Link('government', 'tabcontent = estates', '@government_panel!Estates Subtab')] đã quen thuộc."
+
+ lesson_admin_6b: "[government_reform_icon] Cải cách Chính phủ"
+ lesson_admin_6b_desc: "[government_reforms_with_icon|e] của bạn là một trong những đặc điểm nổi bật nhất của [country_with_icon|e]. Chúng thường có tác động rất lớn, vì vậy việc thiết lập chúng nên là một trong những việc đầu tiên bạn làm khi bắt đầu một trò chơi mới.\n\n@hint! Bạn có thể tìm hiểu thêm về [government_reforms] trong [Link('hints', 'selected_hint = hint_has_possible_reform', 'Government Reforms Hint')]."
+
+ lesson_admin_open_country: "Mở tab Quốc gia"
+ lesson_admin_open_estates: "Mở tab phụ Bất động sản"
+
+ lesson_admin_6c: "[privileges_icon] Đặc quyền"
+ lesson_admin_6c_desc: "Chúng ta đã thảo luận về [privileges_with_icon|e] khi nói về [estates_with_icon|e]. Bên cạnh tác động của chúng lên [estate_satisfaction_with_icon|e] và [estate_power_with_icon|e], [privileges] cũng có thể có những hậu quả rất cơ bản đối với cách [country_with_icon|e] của bạn được chơi, thường mở ra những khả năng mới hoặc đặt ra giới hạn cho sự tự do hành động của bạn."
+
+ lesson_admin_open_laws: "Mở tab phụ Luật"
+ lesson_admin_11: "[laws_icon] $game_concept_laws$"
+ lesson_admin_11_desc: "Cuối cùng, mỗi quốc gia bắt đầu với một bộ [laws_with_icon|e] khác nhau. Chuyển sang #high Tiểu tab Luật#! trong #high Tab Quốc gia#!."
+
+ lesson_admin_12: "[law_icon] $game_concept_laws$"
+ lesson_admin_12_desc: "[laws_with_icon|e] tồn tại trong nhiều danh mục và cho phép bạn sửa đổi [country_with_icon|e] của mình. Mỗi [law] chứa một số [policies_with_icon|e] khả thi để lựa chọn.\n\nVí dụ, bạn có thể chọn [ShowPolicyName('no_censorship')] làm $game_concept_policy$ hoạt động cho [ShowLawName('censorship')] $game_concept_law$. Điều này sẽ có nhiều tác động, một số tiêu cực và một số tích cực. Tốc độ bạn có thể thay đổi $game_concept_policy$ phụ thuộc vào [legislative_efficiency_with_icon|e] của bạn.\n\n#weak $game_concept_laws$ có thể được thay đổi bất cứ lúc nào với một khoản phí trong cả [gold_with_icon|e] và [stability_with_icon|e], nhưng thường thì nên đợi một phiên [parliament_with_icon|e] sẽ khôn ngoan hơn.#!"
+ lesson_admin_open_values: "Mở tab Giá trị"
+
+ lesson_admin_13: "[societal_value_icon] $game_concept_societal_values$"
+ lesson_admin_13_desc: "Giờ đây, bạn có thể ban hành [government_reforms_with_icon|e], [laws_with_icon|e] và [privileges_with_icon|e] trong [country_with_icon|e] của mình theo ý muốn, miễn là bạn có thể gánh chịu chi phí [stability_with_icon|e]. Nhưng một số điều không thay đổi chỉ sau một đêm, và các xã hội thích nghi với luật mới một cách âm thầm và chậm chạp. \n\n Để thể hiện những đặc điểm cấu trúc riêng biệt hơn của đất nước và người dân bạn, chúng tôi có [societal_values_with_icon|e]. Hãy cùng xem xét chúng."
+
+ lesson_admin_14: "[societal_value_icon] $game_concept_societal_values$"
+ lesson_admin_14_desc: "[societal_values_with_icon|e] của một [country_with_icon|e] đại diện cho những phong tục sâu xa hơn của dân cư, quán tính thế tục của các thể chế và dấu ấn của chúng trên tính cách của cư dân. Chúng thay đổi chậm rãi theo thời gian, thích nghi với bản chất của luật pháp.\n\n[reforms_with_icon|e], [privileges_with_icon|e], [laws_with_icon|e] và các hành động cụ thể bạn thực hiện trong quá trình cai trị sẽ khiến các [societal_values] khác nhau dần dần dịch chuyển về một giá trị mục tiêu.\n\n#weak Ví dụ, việc ban cho một số [privileges] nhất định cho $game_concept_country$ của [GetEstateName('nobles_estate')] sẽ đẩy đất nước của bạn về phía [ShowSocietyDirectionName('aristocracy')]#!."
+
+ lesson_admin_15: "[crown_power_icon] $game_concept_crown_power$"
+ lesson_admin_15_desc: "Tận dụng sức mạnh của [GetEstateName('crown_estate')] chống lại [estates_with_icon|e] khác là một trong những nền tảng của việc cai trị trong @caesar!#high Europa Universalis V#!.\n\n [crown_power_with_icon|e] của bạn chủ yếu phụ thuộc vào mức trung bình [control_with_icon|e] của tất cả [locations] của bạn, và nó bị giảm bởi [privileges_with_icon|e] của [estates] của bạn. Nhiều [government_reforms_with_icon|e], [laws_with_icon|e] và [societal_values_with_icon|e] cũng ảnh hưởng đến nó.\n\n Giữ [crown_power] ở mức cao là cực kỳ quan trọng: nó không chỉ làm tăng [cabinet_efficiency_with_icon|e] và sự ủng hộ của chính bạn trong [parliament_with_icon|e], mà nó còn xác định tỷ lệ phần trăm [trade_income_with_icon|e] chảy trực tiếp vào [treasury_with_icon|e] của bạn."
+
+ lesson_economy_1: "@adm! Hướng dẫn về nền kinh tế"
+ lesson_economy_1_desc: "Chúng ta bắt đầu ngay bây giờ với @adm! #high Hướng dẫn về nền kinh tế#!. Chúng ta sẽ đi sâu hơn một chút vào nền kinh tế của #high Europa Universalis V#!, bắt đầu từ nền tảng của nó: [markets_with_icon|e]."
+
+ lesson_economy_2: "[market_icon] $game_concept_markets$"
+ lesson_economy_2_desc: "Ở đây bạn có thể thấy danh sách [markets_with_icon|e] nơi [country_with_icon|e] của bạn có mặt, trong khi trên bản đồ bạn có thể thấy tất cả [markets] trong Thế giới đã biết. Mỗi [location_with_icon|e] thuộc về một [market] nơi họ bán [goods_with_icon|e] những gì họ sản xuất và mua [goods] những gì họ cần.\n\nNhiều thứ trong trò chơi này cần hàng hóa: [pops_with_icon|e] cần [goods] để sống, [constructions_with_icon|e] cần [goods] để tiến bộ, [buildings_with_icon|e] cần [goods] để hoạt động, [armies_with_icon|e] cần [goods] để chiến đấu.\n\nVí dụ, bạn có thể thấy trên bản đồ rằng [capital_with_icon|e], [Player.GetCapital.GetName] của bạn thuộc về [market_icon][Player.GetCapital.GetMarket.GetName], vì vậy bất cứ thứ gì bạn xây dựng ở đó sẽ sử dụng [goods] từ [market] đó.\n\n#weak Bạn cũng có thể @rightclick!#high Nhấp chuột phải#! vào [market] tên hoặc thẻ ở bất kỳ đâu trong trò chơi để mở Menu ngữ cảnh#high#!#!."
+
+ lesson_economy_3: "[market_icon] $game_concept_markets$"
+ lesson_economy_3_desc: "Sản lượng của tất cả [locations_with_icon|e] được bán hàng tháng cho [stockpile_with_icon|e] của [market_with_icon|e], cung cấp cho họ [wealth_with_icon|e]. Ngược lại, tất cả [locations] đều cố gắng mua [goods_with_icon|e] mà họ cần từ [market] của họ, theo lệnh của [market_access_with_icon|e]. Sự khác biệt giữa [supply_with_icon|e] và [demand_with_icon|e] của một [good] trong một [market] sẽ ảnh hưởng đến [market_price_with_icon|e] của nó. \n\nLưu ý rằng [markets] vượt qua [country_with_icon|e] biên giới. Việc sản xuất [locations] của bạn luôn được chuyển trực tiếp đến [market] tương ứng của họ, vì vậy [locations] nước ngoài trong cùng [market] có thể mua những [goods] đó trước [locations] của bạn nếu họ có [market_access] cao hơn. \n\n [market_access_with_icon|e] của một [location] phụ thuộc vào khoảng cách của nó từ [market_center_with_icon|e] và, giống như [proximity_with_icon|e], bạn có thể cải thiện nó bằng [roads_with_icon|e]. Các địa điểm nói chung sẽ có xu hướng thuộc về [market] gần nhất, tức là nơi họ có [market_access] cao hơn. \n\n@hint! Bạn có thể tìm hiểu thêm về [markets] trong [Link('hints', 'selected_hint = hint_markets', 'Markets Hint')]."
+
+ lesson_economy_4: "[trade_icon] $game_concept_trade$"
+ lesson_economy_4_desc: "Hiện tại, [markets_with_icon|e] không bao giờ hoàn toàn tách biệt với nhau. Việc di chuyển của [goods_with_icon|e] giữa hai [markets] được gọi là [trade_with_icon|e]. \n\n[countries_with_icon|e] có thể di chuyển [goods] giữa [markets] bằng cách sử dụng [merchant_capacity_with_icon|e] của chúng, tạo ra lợi nhuận (hoặc thua lỗ) trong quá trình này. Thêm vào đó, @burghers! [ShowPopTypeName('burghers')] sống trong [market] sẽ tiến hành [trade] giao dịch riêng của chúng. \n\n Theo mặc định, Giao dịch được @automation! #high Tự động #! trong tất cả [markets], có nghĩa là bất kỳ [merchant_capacity] nào bạn sở hữu trong [market] đó sẽ được sử dụng tự động cho các giao dịch tốt nhất hiện có. Chúng tôi khuyên bạn nên để mọi thứ [trade] tự động cho đến khi bạn có nhiều kinh nghiệm hơn với trò chơi.\n\nKhi đến lúc, bạn có thể tìm hiểu thêm về [trade] tại đây:\n$TAB$[Link('hints', 'selected_hint = hint_trade', '@hint! Trade Hint')]."
+
+ lesson_economy_5: "[food_icon] $game_concept_food$"
+ lesson_economy_5_desc: "Cuối cùng, [pops_with_icon|e] cũng sản xuất và tiêu thụ [food_with_icon|e].\n\n[food] được sản xuất chủ yếu bởi @laborers! [ShowPopTypeName('laborers')] làm việc tại [rgo_with_icon|e] với [food_raw_materials|e], giống như [ShowGoodsName('wheat')], mặc dù @peasants! [ShowPopTypeName('peasants')] làm việc trên [subsistence_agriculture_with_icon|e] cũng đóng góp một lượng nhỏ.\n\nMỗi [market_with_icon|e] đều có một [food_stockpile_with_icon|e], tăng hoặc giảm hàng tháng. Nếu một [market] hết [food], [population] sẽ bị ảnh hưởng [starvation_with_icon|e]. Bạn có thể xem số dư [food] của một [market] trong thẻ [market].\n\nBạn có thể tìm hiểu về cách thức hoạt động của nguồn cung [food] trong [Link('hints', 'selected_hint = hint_food', '@hint! Food Hint')]."
+
+ lesson_admin_21: "[good_icon] $game_concept_goods$"
+ lesson_admin_21_desc: "Hãy tiếp tục bằng cách khám phá [goods|e] trong [markets_with_icon|e] của bạn!\n\nĐể làm điều này, bạn có thể nhấp vào nút [good_icon|e] [goods] trong Thẻ Thị trường [market_icon] #high#!. Nó sẽ đưa bạn đến tab Hàng hóa của Bảng Sản xuất, được lọc theo Thị trường này."
+
+ lesson_admin_22: "[good_icon] $game_concept_goods$"
+ lesson_admin_22_desc: "Tại đây bạn có thể thấy tất cả [goods_with_icon|e] trong một [market_with_icon|e] cụ thể.\n\n#weak Bạn có thể gỡ bỏ [market_icon] #high Thẻ Thị trường#! để xem Hàng hóa trong tất cả [country] của bạn, bao gồm tất cả các Thị trường mà bạn sở hữu [locations]#!.\n\nBạn có thể tăng [supply_with_icon|e] của bất kỳ hàng hóa nào trong [market] theo ba cách:\n\n$BULLET$ [rgo_icon] Mở rộng [rgo|e]\n[rgo] có thể được mở rộng để sản xuất [raw_materials_with_icon|e], nếu bạn [own|e] [locations_with_icon|e] thích hợp.\n\n$BULLET$ [building_icon|e] Xây dựng [buildings|e]\nMặc dù một số trong số chúng cũng có thể sản xuất [raw_materials], [buildings] xuất sắc trong việc tinh chế [raw_materials] thành [produced_goods_with_icon|e].\n\n$BULLET$ [import_icon|e] Nhập nó qua [trade_with_icon|e]\n Bạn luôn có thể nhập [goods] bạn cần từ [markets] khác, nếu bạn có [merchant_capacity_with_icon|e] sẵn có.\n\n#weak Ví dụ, bạn có thể tạo một $game_concept_rgo$ để thu thập @wool! [ShowGoodsName('wool')], sau đó xây dựng một @cloth_guild![ShowBuildingTypeName('cloth_guild')] $game_concept_building$ để tinh chế Len đó thành @cloth! [ShowGoodsName('cloth')], được sử dụng bởi nhiều [buildings], [pops] và [armies] khác.#!"
+
+ lesson_admin_25: "[building_icon] $game_concept_buildings$"
+ lesson_admin_25_desc: "Cuối cùng, chúng ta hãy nói về [buildings_with_icon|e].\n\nHãy cùng xem toàn bộ danh sách [buildings] mà bạn có hoặc có thể xây dựng trong [country_with_icon|e]. Bạn có thể truy cập bằng cách nhấp vào #high Tab Xây dựng#! của Bảng Sản xuất.\n\nNgoài ra, bạn có thể nhấn nút [building_icon] Xây dựng trong [market_icon]#high Thẻ Thị trường#! để xem danh sách các Tòa nhà trong Thị trường cụ thể đó."
+
+ lesson_admin_26: "[building_icon] $game_concept_buildings$"
+ lesson_admin_26_desc: "Không giống như [rgo_with_icon|e], tất cả [buildings_with_icon|e] đều cần một số đầu vào [goods_with_icon|e] để hoạt động, nhưng chỉ một số tạo ra [goods], và do đó [wealth_with_icon|e].\n\nCác [buildings] khác có mục đích khác nhau, chẳng hạn như cung cấp [manpower_with_icon|e], cho phép tuyển dụng [regulars_with_icon|e], cải thiện [crown_power_with_icon|e] của bạn hoặc tăng [control_with_icon|e] của [location_with_icon|e].\n\n$game_concept_buildings$, giống như [rgo_with_icon|e], có chi phí [construction_with_icon|e] và mất một lượng thời gian trong trò chơi nhất định để xây dựng. Sau khi được xây dựng, mỗi [building] yêu cầu quyền truy cập vào đầu vào [goods] từ [market] của chúng để hoạt động đúng cách.\n\n#weak Hãy nhớ rằng [country|e] của bạn có thể có nhiều hơn một [market]. Thẻ Thị trường [market_icon] #high ở đầu Bảng Sản xuất #high cho phép bạn lọc nội dung theo Thị trường. #!\n\nBạn có thể tìm hiểu thêm về [buildings] trong các Gợi ý liên quan: \n[Link('hints', 'selected_hint = hint_lack_pop_promotion_to_fill_buildings', '@hint! Buildings missing employees')]\n[Link('hints', 'selected_hint = hint_unprofitable_buildings', '@hint! Unprofitable Buildings')]\n[Link('hints', 'selected_hint = hint_has_buildings_missing_input', '@hint! Building Missing inputs')]"
+ 
+ lesson_admin_27: "[mission_icon] $game_concept_missions$"
+ lesson_admin_27b: "[mission_icon] $game_concept_missions$"
+ lesson_admin_27_desc: "Cuối cùng, chúng ta hãy xem [missions_with_icon|e]."
+
+ lesson_admin_28: "[mission_icon] $game_concept_missions$"
+ lesson_admin_28_desc: "[missions_with_icon|e] là các gói nhiệm vụ sẽ hướng dẫn bạn chính xác những gì bạn có thể làm trong #high Europa Universalis V#!. Trò chơi này rất lớn và có nhiều điều để học hỏi. Đó là một phần của niềm vui! \n\n Bạn vừa hoàn thành phần giới thiệu @adm! #high Phong cách chơi Kinh tế #!, điều đó có nghĩa là giờ đây bạn có quyền truy cập vào $game_concept_missions$ sẽ giúp bạn tìm hiểu sâu hơn về cách bạn có thể sử dụng tất cả các bảng và cơ chế mà chúng ta vừa nói đến. \n\n Để giúp bạn dễ dàng làm quen với những gì sắp tới, chúng tôi đã chuẩn bị một vài $game_concept_missions$ để giúp bạn bắt đầu."
+
+ lesson_admin_29: "@caesar! Tóm lại"
+ lesson_admin_29_desc: "Tuyệt vời! Giờ đây, bạn có một vài [missions_with_icon|e] nhiệm vụ có thể truy cập được trong #high Tab Nhiệm vụ#!.\n\nChúng tôi khuyên bạn nên xem qua chúng để củng cố và mở rộng những gì bạn vừa học. Nhưng hãy nhớ rằng bạn có thể bắt đầu một trong những Hướng dẫn khác và các [missions] liên quan của chúng bất cứ lúc nào từ #high Tab Nhiệm vụ#!.\n\nChúc may mắn!"
+
+ lesson_admin_open_economy: "Mở bảng điều khiển Kinh tế"
+ lesson_admin_open_balance: "Mở tab Số dư"
+ lesson_admin_open_markets: "Mở tab Thị trường"
+ lesson_admin_open_trading: "Mở tab Giao dịch"
+ lesson_admin_open_production: "Mở bảng điều khiển Sản xuất"
+ lesson_admin_open_goods: "Mở tab Hàng hóa"
+ lesson_admin_open_food: "Mở tab Thực phẩm"
+ lesson_admin_open_buildings: "Mở tab Tòa nhà"
+ lesson_admin_open_missions: "Mở tab Nhiệm vụ"
+ lesson_admin_has_mission_active: "Khởi động một nhiệm vụ kinh tế"
+
+
+ ############ DIPLOMACY ############
+
+ lesson_diplomacy_9: "@diplomacy! Ngoại giao"
+ lesson_diplomacy_9_desc: "Nhưng không phải tất cả chính trị đều diễn ra trong phạm vi của chúng ta. Chúng ta hãy cùng tìm hiểu [diplomacy_with_icon|e] tiếp theo, bắt đầu với #high Tab Quan hệ#! trong @diplomacy_panel![Link('diplomacy', '', ' Diplomacy Panel')]."
+ lesson_diplomacy_open_diplomacy: "Mở bảng Ngoại giao"
+ lesson_diplomacy_open_relations: "Mở tab Quan hệ"
+ lesson_diplomacy_open_current_relations: "Mở tab phụ Quan hệ hiện tại"
+ lesson_diplomacy_10: "@diplomacy! Ngoại giao"
+ lesson_diplomacy_10_desc: "Dù bạn có mạnh mẽ đến đâu, bạn vẫn cần tham gia vào [diplomacy_with_icon|e] nếu muốn tồn tại qua các Thời đại, vì bạn sẽ cần ký [alliances_with_icon|e] để bảo vệ mình khỏi kẻ thù, hoặc đàm phán [peace_with_icon|e] sau một thời gian dài [war_with_icon|e].\n\nHai điều quan trọng cần xem xét ở đây:\n\n$BULLET$Bạn sẽ cần chi tiêu [diplomats_with_icon|e] để thực hiện [diplomatic_action_with_icon|e] với những người khác [countries_with_icon|e], chẳng hạn như [improve_relations_with_icon|e], bịa đặt [spy_networks_with_icon|e] hoặc tuyên bố [wars_with_icon|e]. Bạn có thể xem [diplomats] hiện tại của mình tại #high Thanh trên cùng#!.\n\n$BULLET$Việc có quan hệ ngoại giao [treaties_with_icon|e] với những người khác [countries], chẳng hạn như [alliance] hoặc [subject_with_icon|e], sẽ tiêu tốn một lượng [diplomatic_capacity_with_icon|e]. Bạn có thể tăng số tiền [diplomatic_capacity] khả dụng bằng cách chi tiêu [gold_with_icon|e] từ Bảng Ngân sách."
+ lesson_diplomacy_11: "@diplomacy! Quan hệ hiện tại"
+ lesson_diplomacy_11_desc: "Hãy cùng chuyển sang #high Tab phụ Quan hệ hiện tại#! để tìm hiểu sâu hơn về những gì [country_with_icon|e] của bạn đang tham gia."
+ lesson_diplomacy_12: "@diplomacy! Quan hệ hiện tại"
+ lesson_diplomacy_12_desc: "#high Tab phụ Quan hệ hiện tại#! chứa thông tin về tất cả các [treaties_with_icon|e] quan hệ bạn đã ký với những [countries_with_icon|e] người khác, cũng như các [international_organizations_with_icon|e] tổ chức mà bạn thuộc về.\n\nNếu bạn có [subjects_with_icon|e] quan hệ, bạn sẽ có thể quản lý chúng từ Bảng điều khiển này."
+ lesson_diplomacy_13: "[country_icon] Các quốc gia đã biết"
+ lesson_diplomacy_13_desc: "Tiếp theo, chúng ta hãy cùng xem xét [countries_with_icon|e] mà bạn biết."
+ lesson_diplomacy_open_known_countries: "Mở tab phụ Các quốc gia đã biết"
+ lesson_diplomacy_14: "[country_icon] Các quốc gia đã biết"
+ lesson_diplomacy_14_desc: "Từ tab phụ này #high, bạn có thể xem tất cả [countries_with_icon|e] mà bạn có [discovered_with_icon|e]. Theo mặc định, nó sẽ được lọc để bạn chỉ thấy $game_concept_countries$ trong phạm vi [diplomatic_range_with_icon|e] của mình. \n\nĐây cũng là nơi tốt để xem [great_power_score_with_icon|e] của bạn. Nếu $game_concept_great_power_score$ của bạn nằm trong số những chỉ số cao nhất thế giới, bạn được coi là [great_power_with_icon|e], điều này sẽ cho phép bạn gây ảnh hưởng lớn hơn đến những người hàng xóm của mình."
+ lesson_diplomacy_15: "[international_organizations_icon] Tổ chức"
+ lesson_diplomacy_15_desc: "Hãy cùng xem [international_organizations_with_icon|e] nào!"
+ lesson_diplomacy_open_known_orgs: "Mở tab phụ Tổ chức"
+ lesson_diplomacy_16: "[international_organization_icon] Tổ chức"
+ lesson_diplomacy_16_desc: "Từ đây, bạn có thể xem tất cả [international_organization_icon] [international_organizations|e] trên thế giới. Trong số đó có các tổ chức như [GetUniqueInternationalOrganization('hre').GetName], [GetUniqueInternationalOrganization('catholic_church').GetName] hoặc [personal_unions_with_icon|e].\n\nCác hành động bạn có thể thực hiện trong $game_concept_international_organizations$ tổ chức mà bạn là thành viên phụ thuộc vào chính tổ chức đó, cũng như bất kỳ [special_status|e] quyền hạn nào bạn có thể nắm giữ trong đó."
+ lesson_diplomacy_17: "[country_icon] Các nước ngoài"
+ lesson_diplomacy_17_desc: "Hãy dành chút thời gian để nói về nước ngoài [countries_with_icon|e]. Hãy tiếp tục và @leftclick!#high nhấp chuột#! vào một quốc gia trên bản đồ để mở bảng điều khiển.\n\n#weak Bạn có thể cần thu nhỏ để chọn một [country], vì bạn chọn [locations_with_icon|e] khi phóng to.#!"
+ lesson_diplomacy_open_foreign_country: "Mở bảng Quốc gia nước ngoài bằng cách @leftclick!#high Nhấp chuột#! vào một Quốc gia trên bản đồ"
+ lesson_diplomacy_18: "[countries_icon] Các nước ngoài"
+ lesson_diplomacy_18_desc: "Từ đây, bạn có thể xem tổng quan về một [country_with_icon|e] nước ngoài, bao gồm cả [ruler_with_icon|e]. Tab [diplomacy_with_icon|e] tương tự như phần Quan hệ hiện tại mà chúng ta đã thảo luận trước đó, và hiển thị những thứ như [allies_with_icon|e], [rivals_with_icon|e] và [subjects_with_icon|e].\n\nBây giờ, hãy cùng xem Thẻ Ngoại giao được đánh dấu, chứa các nút để truy cập nhanh vào các [diplomatic_actions_with_icon|e] thông thường, chẳng hạn như cải thiện [opinion_with_icon|e] hoặc lấy lòng [favors_with_icon|e]\n\n#weak. Bạn cũng có thể #high Nhấp chuột phải#! vào tên Quốc gia hoặc cờ ở bất kỳ đâu trong trò chơi để mở #high Menu ngữ cảnh#!#!."
+ lesson_diplomacy_19: "[diplomatic_action_icon] Hành động ngoại giao"
+ lesson_diplomacy_19b: "[diplomatic_action_icon] Hành động ngoại giao"
+ lesson_diplomacy_19_desc: "Ngoài [diplomatic_actions_with_icon|e] thông thường có thể truy cập thông qua [diplomacy_with_icon|e] thẻ, bạn cũng có thể #high Nhấp chuột#! vào tên của [country_with_icon|e] để chuyển đến #high Tab Hành động#! của [Link('diplomacy', '', '@diplomacy_panel! Diplomacy Panel')], với $game_concept_country$ cụ thể mà bạn hiện đang xem đã được chọn trước.\n\n#weak Bạn cũng có thể #high Nhấp chuột phải#! vào tên Quốc gia hoặc cờ ở bất kỳ đâu trong trò chơi để mở #high Menu Ngữ cảnh#! và chọn tùy chọn #high $SELECT_ACTIONS$#!.#!"
+ lesson_diplomacy_open_actions: "Mở các Hành động Ngoại giao bằng cách @leftclick!#high Nhấp chuột#! vào tên trong thẻ Quốc gia"
+ lesson_diplomacy_20: "[diplomatic_action_icon] Hành động ngoại giao"
+ lesson_diplomacy_20b: "[diplomatic_action_icon] Hành động ngoại giao"
+ lesson_diplomacy_20_desc: "Từ tab Hành động Ngoại giao #high, chúng ta có thể thực hiện nhiều hành động khác nhau [diplomatic_actions_with_icon|e]. Vì chúng ta đã điều hướng đến đây bằng cách chọn một [country_with_icon|e] trên bản đồ, nên $game_concept_country$ cụ thể đó đã được chọn sẵn làm mục tiêu cho Hành động. \n\n Có rất nhiều $game_concept_diplomatic_actions$ hành động khác nhau mà bạn có thể thực hiện, một số chỉ áp dụng được trong những trường hợp nhất định. Nếu bạn muốn giải quyết các $game_concept_countries$ khác một cách hòa bình, có ba điều bạn nên quan tâm: [opinion_with_icon|e], [trust_with_icon|e] và [favors_with_icon|e]. \n\n Bây giờ, hãy thử sử dụng Hành động [improve_relations_with_icon|e]."
+ lesson_diplomacy_confirm_diplo_action: "@leftclick!Nhấp vào nút Cải thiện ý kiến cho Quốc gia đã chọn"
+ lesson_diplomacy_21: "[diplomatic_action_icon] Hành động ngoại giao"
+ lesson_diplomacy_21_desc: "Tuyệt vời! Sau khi bạn xác nhận [diplomatic_action_with_icon|e], [diplomats_with_icon|e] của bạn sẽ di chuyển đến [country_with_icon|e] được đề cập và bắt đầu với Hành động bạn đã chọn. \n\n Hành động [improve_relation_with_icon|e] không có hiệu quả ngay lập tức, thay vào đó sẽ tăng dần [opinion_with_icon|e] trong suốt nhiều tháng và nhiều năm. Điều tương tự cũng đúng với nhiều $game_concept_diplomatic_actions$ khác."
+ lesson_admin_28b_desc: "[missions_with_icon|e] là các gói nhiệm vụ sẽ hướng dẫn bạn chính xác những gì bạn có thể làm trong #high Europa Universalis V#!. Trò chơi này rất lớn và có nhiều điều để học hỏi. Đó là một phần của niềm vui! \n\n Bạn vừa hoàn thành phần giới thiệu @dip! #high Phong cách chơi Chính trị #!, điều đó có nghĩa là giờ đây bạn có quyền truy cập vào $game_concept_missions$ sẽ giúp bạn tìm hiểu sâu hơn về cách bạn có thể sử dụng tất cả các bảng và cơ chế mà chúng ta vừa nói đến. \n\n Để giúp bạn dễ dàng làm quen với những gì sắp tới, chúng tôi đã chuẩn bị một vài $game_concept_missions$ để giúp bạn bắt đầu."
+ lesson_diplomacy_has_mission_active: "Bắt đầu một nhiệm vụ chính trị"
+
+ ############ MILITARY ############
+
+ lesson_military_open_military: "Mở bảng điều khiển Quân sự"
+ lesson_military_0: "[war_icon] $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn"
+ lesson_military_0b: "[war_icon] $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn"
+ lesson_military_0_desc: "Tiếp theo, chúng ta sẽ cùng xem $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn! Để bắt đầu, hãy cùng xem bảng Quân sự."
+ lesson_military_1: "@military_panel! Quân đội"
+ lesson_military_1_desc: "Ở đây, bạn sẽ thấy tổng quan về [armies_with_icon|e] của mình. Trong trường hợp [war_with_icon|e], [armies] có thể được di chuyển trên bản đồ để giao chiến với kẻ địch [armies] và [occupy_with_icon|e] kẻ địch [locations_with_icon|e]. \n\n[armies] bao gồm [regiments_with_icon|e] của ba loại khác nhau: \n\n$BULLET$[levies_with_icon|e] được nuôi dưỡng từ [population_with_icon|e] của bạn thông qua [estates_with_icon|e], và nhìn chung yếu nhưng chi phí duy trì thấp. \n\n$BULLET$[regulars_with_icon|e] là những binh lính chuyên nghiệp mà bạn cần phải trả lương và huấn luyện, và yêu cầu [manpower_with_icon|e]. \n\n$BULLET$[mercenaries_with_icon|e] có thể được thuê bằng [gold_with_icon|e] để hy sinh cho [country] của bạn... miễn là bạn tiếp tục trả lương. \n\n Khi bắt đầu trò chơi, hầu hết [countries_with_icon|e] sẽ chủ yếu dựa vào [levies] từ họ [estates] để tiến hành [wars], nhưng theo thời gian và [advances_with_icon|e] được thực hiện, sẽ có sự chuyển đổi sang [regiments] chuyên nghiệp, đòi hỏi [manpower].\n\n[navies_with_icon|e] là tương đương hải quân với [armies], và tuân theo một mô hình tương tự, với [navy_levies_with_icon|e], và [ships_with_icon|e] chuyên nghiệp đòi hỏi [sailors_with_icon|e]."
+ lesson_military_2: "[manpower_icon] Nhân lực"
+ lesson_military_2_desc: "Chúng ta nên dành chút thời gian để nói về [manpower_with_icon|e]. Như chúng ta đã đề cập, [regular_regiments_with_icon|e] yêu cầu [manpower] phải được tuyển dụng, nhưng cũng cần được tăng cường nếu họ bị thương vong.\n\n[manpower] đến từ quân đội [buildings_with_icon|e] sử dụng @soldiers! [ShowPopTypeName('soldiers')] [pops].\n\n#weak Ban đầu, bạn có thể tạo ra $game_concept_manpower$ bằng cách xây dựng [ShowBuildingTypeName('sergeantry')] [building] thông qua bảng Sản xuất, nhưng bạn sẽ có quyền truy cập vào nhiều nguồn hơn khi bạn khám phá ra [advances_with_icon|e] mới.#!\n\n@hint! Bạn có thể tìm hiểu thêm về [manpower] trong [Link('hints', 'selected_hint = hint_manpower', 'Manpower Hint')]."
+
+ lesson_military_war_0: "[casus_belli_icon] Nguyên nhân gây chiến"
+ lesson_military_war_0_desc: "Giờ chúng ta đã đề cập đến [armies_with_icon|e] và [navies_with_icon|e], chúng ta nên nói chung hơn về [war_with_icon|e] và [casus_belli_with_icon|e].\n\nMột [war] bắt đầu khi một [country_with_icon|e] đưa ra tuyên bố [war] chống lại một bên khác. Một [war] có thể được tuyên bố vì một lý do chính đáng, được gọi là [casus_belli_with_icon|e], điều này sẽ giúp các cuộc đàm phán hòa bình dễ dàng hơn cho bạn. Tiến tới [war] mà không có [casus_belli] vẫn hoàn toàn có thể xảy ra, nhưng sẽ có tác động lớn hơn đến [stability_with_icon|e] của bạn và [opinion_with_icon|e] của các nước láng giềng.\n\nCách tốt nhất để có được Casus Belli là yêu cầu một cái từ [parliament_with_icon|e] của bạn, thông qua bảng Chính phủ. Việc tạo [spy_networks_with_icon|e] ở nước ngoài [country] cũng cho phép bạn tạo ra một Casus Belli chống lại họ, nếu bạn có [cores_with_icon|e] trên lãnh thổ của họ, hoặc nếu bạn là [rivals_with_icon|e].\n\n#weak Khi tuyên bố [war], hãy nhớ rằng [allies_with_icon|e] và [subjects_with_icon|e] của kẻ thù của bạn có thể sẽ tham gia vào phe của họ! #!\n\n@hint! Bạn có thể tìm hiểu thêm về [casus_belli] trong [Link('hints', 'selected_hint = hint_casus_belli', 'Casus Belli Hint')]."
+ lesson_military_war_1: "[war_icon] Chiến tranh"
+ lesson_military_war_1_desc: "Mỗi [war_with_icon|e] được giành được thông qua việc tích lũy [war_score_with_icon|e], có thể đạt được bằng cách chiến thắng [battles_with_icon|e], quản lý [occupy_with_icon|e] kẻ thù [locations_with_icon|e] và quan trọng nhất là đạt được [war_goal|e]. Mỗi [war_with_icon|e] được chiến đấu với một [war_goal|e], phụ thuộc vào [casus_belli_with_icon|e] của kẻ tấn công. \n\n Một $game_concept_war$ có hai [war_leaders_with_icon|e], cả hai đều có thể có nhiều [war_allies_with_icon|e]. Cuối cùng, một $game_concept_war$ sẽ kết thúc khi cả hai bên đồng ý với một [peace_treaty_with_icon|e].\n\nMặc dù bạn có thể [occupy] chiếm lãnh thổ của kẻ thù trong quá trình $game_concept_war$, nhưng chúng sẽ không thực sự được chuyển giao cho đến khi $game_concept_war$ kết thúc và một [peace_treaty] đã phê chuẩn việc chuyển giao [ownership|e].\n\nBạn có thể tìm hiểu thêm về [war], [battles] và [occupation] trong các Gợi ý tương ứng của chúng:\n[Link('hints', 'selected_hint = hint_war', '@hint! War Hint')]\n[Link('hints', 'selected_hint = hint_battle', '@hint! Battle Hint')]\n[Link('hints', 'selected_hint = hint_siege_and_occupation', '@hint! Occupation and Siege Hint')]"
+ lesson_military_war_2: "[war_exhaustion_icon] Kiệt sức vì chiến tranh"
+ lesson_military_war_2_desc: "Trong khi ở [war_with_icon|e], bạn sẽ tích lũy [war_exhaustion_with_icon|e]. Nếu nó đủ cao, [armies_with_icon|e] và [levies_with_icon|e] của bạn sẽ hoạt động kém hơn ở [battle_with_icon|e], và [population_with_icon|e] của bạn sẽ bắt đầu giảm.\n\nCách tốt nhất để giảm $game_concept_war_exhaustion$ của bạn là ở [peace_with_icon|e]. Tuy nhiên, có một số [laws_with_icon|e] và [estate_privileges_with_icon|e] nhất định sẽ làm giảm $game_concept_war_exhaustion$ theo thời gian.\n\n@hint! Bạn có thể tìm hiểu thêm về [war_exhaustion] trong [Link('hints', 'selected_hint = hint_war_exhaustion', 'War Exhaustion Hint')]"
+ lesson_military_war_3: "[war_icon] Kiểm soát các vùng lãnh thổ mới"
+ lesson_military_war_3_desc: "Vùng đất mới mà bạn chinh phục sẽ không hữu ích ngay lập tức. Hãy nhớ rằng bạn cần [control_with_icon|e] để [locations_with_icon|e] của bạn có ích, và điều đó có thể đòi hỏi đầu tư đáng kể vào cơ sở hạ tầng để mở rộng phạm vi [proximity_with_icon|e] của bạn. \n\nHơn nữa, [conquered_with_icon|e] đất đai sẽ phải chịu những hình phạt nặng nề cho đến khi bạn [integrate_with_icon|e] nó bằng [cabinet_action_with_icon|e]. Vì những lý do này, thường thì nên tạo [subject_with_icon|e] ở vùng đất mới chinh phục, để cai trị vùng đất thay mặt bạn. \n\n#italic Để tìm hiểu thêm về [integration], bạn có thể xem [Link('hints', 'selected_hint = hint_has_conquered_provinces', '@hint! $hint_has_conquered_provinces$')] Gợi ý."
+ lesson_military_open_geopolitics: "Mở bảng Địa chính trị"
+ lesson_military_8: "@geopolitics_panel! Địa chính trị"
+ lesson_military_8_desc: "Cuối cùng, chúng ta nên xem xét @geopolitics_panel! #high Bảng Địa chính trị#! để tìm hiểu thêm về một tính năng khác có thể trở nên quan trọng trong tương lai [ages|e]: [exploration_with_icon|e] và [colonization_with_icon|e]!."
+ lesson_military_9: "@geopolitics_panel! Địa chính trị"
+ lesson_military_9_desc: "Cuối cùng, và đặc biệt là trong [ShowAgeName('age_3_discovery')], nhiều [countries_with_icon|e] sẽ bắt đầu nỗ lực [exploration_with_icon|e] của họ. Từ bảng này, bạn có thể xem tổng quan về các cơ hội $game_concept_exploration$ của mình, cũng như bất kỳ vùng đất phù hợp nào cho [colonization_with_icon|e], miễn là bạn có phương tiện để đến đó. Bạn sẽ nhận được [colonial_range_with_icon|e] nếu bạn nghiên cứu [advances_with_icon|e] phù hợp. \n\nCác tab khác của bảng này cũng chứa thông tin hữu ích về vùng đất bạn cai trị: Bạn có thể xem các [provinces_with_icon|e] khác nhau trong [country_with_icon|e] của mình, cũng như [diseases_with_icon|e] hiện có trên thế giới. Nếu bạn [own|e] bất kỳ [coastal] [location_with_icon|e] nào, bạn sẽ thấy danh sách [seazones_with_icon|e] liên quan đến bạn, [maritime_presence_with_icon|e] bạn có trong đó và những nguy hiểm của [pirates_with_icon|e] và [privateers_with_icon|e]."
+ lesson_admin_28c_desc: "[missions_with_icon|e] là các gói nhiệm vụ sẽ hướng dẫn bạn chính xác những gì bạn có thể làm trong #high Europa Universalis V#!. Trò chơi này rất lớn và có nhiều điều để học hỏi. Đó là một phần của niềm vui! \n\n Bạn vừa hoàn thành phần giới thiệu @mil! #high Phong cách chơi mở rộng #!, điều đó có nghĩa là giờ đây bạn có quyền truy cập vào $game_concept_missions$ sẽ giúp bạn tìm hiểu sâu hơn về cách bạn có thể sử dụng tất cả các bảng và cơ chế mà chúng ta vừa nói đến. \n\n Để giúp bạn dễ dàng làm quen với những gì sắp tới, chúng tôi đã chuẩn bị một vài $game_concept_missions$ để giúp bạn bắt đầu."
+ lesson_military_has_mission_active: "Bắt đầu một Nhiệm vụ $PLAYER_PLAYSTYLE_MILITARY$"

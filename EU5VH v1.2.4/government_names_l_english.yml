@@ -1,0 +1,1308 @@
+﻿l_english: 
+ country_name_construction_name: "$NAME$"
+ country_name_construction_name_map: "$NAME$"
+ country_name_construction_name_with_article: "$ARTICLE$ $NAME$"
+ country_name_construction_prefix_rank_of_name_but_map_is_just_prefix_rank: "$PREFIX$ $RANK$ của $ARTICLE$ $NAME$"
+ country_name_construction_prefix_rank_of_name_but_map_is_just_prefix_rank_map: "$PREFIX$ $RANK$"
+ country_name_construction_prefix_name_rank: "$PREFIX$ $NAME$ $RANK$"
+ country_name_construction_prefix_name_rank_map: "$PREFIX$ $NAME$ $RANK$"
+ country_name_construction_prefix_adjective_rank: "$PREFIX$ $ADJ$ $RANK$"
+ country_name_construction_prefix_adjective_rank_map: "$PREFIX$ $ADJ$ $RANK$"
+ country_name_construction_prefix_rank_of_name: "$PREFIX$ $RANK$ của $ARTICLE$ $NAME$"
+ country_name_construction_prefix_rank_of_name_map: "$NAME$"
+ country_name_construction_prefix_name: "$PREFIX$ $NAME$"
+ country_name_construction_prefix_name_map: "$PREFIX$ $NAME$"
+ country_name_construction_prefix_name_horde: "$country_name_construction_prefix_adjective_rank$"
+ country_name_construction_prefix_name_horde_map: "$country_name_construction_prefix_adjective_rank_map$"
+ country_name_construction_sultanate: "$country_name_construction_prefix_rank_of_name$"
+ country_name_construction_sultanate_map: "$country_name_construction_prefix_rank_of_name_map$"
+ country_name_construction_crown: "$country_name_construction_prefix_rank_of_name$"
+ country_name_construction_crown_map: "$country_name_construction_prefix_rank_of_name_map$"
+ country_name_construction_ROM_republic: "$ROM_republic_long$"
+ country_name_construction_ROM_republic_map: "$ROM_republic_long$"
+ country_name_construction_BYZ_greek: "$BYZ_greek_long$"
+ country_name_construction_BYZ_greek_map: "$BYZ_greek_long$"
+ # Do not remove any construction as they might be used in different languages
+ COUNTRY_NAME_ABBREVIATION: "$NAME$."
+ #
+ revolutionary_prefix: "Cách mạng"
+ revolutionary_ADJ: "cách mạng"
+ #
+ pirate_prefix: "Cướp biển"
+ pirate_ADJ: "cướp biển"
+ #
+ country_rank_league: "Liên minh"
+ country_rank_league_ADJ: "liên minh"
+ #
+ country_rank_people: "Mọi người"
+ country_rank_people_ADJ: "phổ biến"
+ #
+ country_rank_colony_viceroyalty: "Phó vương quốc"
+ country_rank_colony_viceroyalty_ADJ: "phó vương"
+ country_rank_colony_viceroyalty_ruler_male: "Phó vương"
+ country_rank_colony_viceroyalty_ruler_female: "Phó vương"
+ #
+ country_rank_colony: "Thuộc địa"
+ country_rank_colony_ADJ: "thuộc địa"
+ country_rank_colony_ruler_male: "Thống đốc"
+ country_rank_colony_ruler_female: "Người quản gia"
+ country_rank_colony_ruler_male.short: "Thống đốc"
+ country_rank_colony_ruler_female.short: "Thống đốc"
+ #
+ rank_empire: "Đế chế"
+ rank_empire_ADJ: "đế chế"
+ rank_empire_ruler_male: "Hoàng đế"
+ rank_empire_ruler_female: "Hoàng hậu"
+ rank_empire_ruler_male.short: "Hoàng đế"
+ rank_empire_ruler_female.short: "Hoàng đế"
+ #
+ rank_empire_catholic_spain: "Đế chế"
+ rank_empire_catholic_spain_ADJ: "đế chế"
+ rank_empire_catholic_spain_ruler_male.long: "Hoàng đế Công giáo nhất"
+ rank_empire_catholic_spain_ruler_female.long: "Nữ hoàng Công giáo nhất"
+ rank_empire_catholic_spain_ruler_male: "Hoàng đế"
+ rank_empire_catholic_spain_ruler_female: "Hoàng hậu"
+ rank_empire_catholic_spain_ruler_male.short: "Hoàng đế"
+ rank_empire_catholic_spain_ruler_female.short: "Hoàng đế"
+ #
+ rank_empire_revolutionary: "$rank_empire$"
+ rank_empire_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_empire_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_empire_revolutionary_ruler_male: "Hoàng đế"
+ rank_empire_revolutionary_ruler_female: "Hoàng hậu"
+ rank_empire_revolutionary_ruler_male.short: "Hoàng đế"
+ rank_empire_revolutionary_ruler_female.short: "Hoàng đế"
+ #
+ rank_empire_latin_empire: "$rank_empire$"
+ rank_empire_latin_empire_prefix: "tiếng Latinh"
+ rank_empire_latin_empire_ADJ: "đế chế"
+ rank_empire_latin_empire_ruler_male: "Hoàng đế"
+ rank_empire_latin_empire_ruler_female: "Hoàng hậu"
+ rank_empire_latin_empire_ruler_male.short: "Hoàng đế"
+ rank_empire_latin_empire_ruler_female.short: "Hoàng đế"
+ #
+ rank_empire_muslim: "Vương quốc Hồi giáo"
+ rank_empire_muslim_ADJ: "Caliphal"
+ rank_empire_muslim_ruler_male: "Ḵalīfa"
+ rank_empire_muslim_ruler_female: "Ḵalīfa"
+ #
+ rank_empire_tsar: "Vương quốc Sa hoàng"
+ rank_empire_tsar_ruler_male: "Sa hoàng"
+ rank_empire_tsar_ruler_female: "Nữ hoàng"
+ #
+ rank_empire_dynasty: "Triều đại"
+ rank_empire_dynasty_ADJ: "đế chế"
+ rank_empire_dynasty_prefix: "Tuyệt"
+ #
+ rank_empire_theocracy_dharmic: "$rank_empire_theocracy$"
+ rank_empire_theocracy_dharmic_prefix: "$rank_empire_theocracy_prefix$"
+ rank_empire_theocracy_dharmic_ADJ: "$rank_county_theocracy_ADJ$"
+ rank_empire_theocracy_dharmic_ruler_male: "$character_title_guru$"
+ rank_empire_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
+ # 
+ rank_empire_theocracy: "$rank_empire$"
+ rank_empire_theocracy_prefix: "Thánh"
+ rank_empire_theocracy_ruler_male: "Hoàng đế-Thầy tế"
+ rank_empire_theocracy_ruler_female: "Nữ tư tế-Hoàng hậu"
+ #
+ rank_empire_republic_judicate_reform: "Công lý"
+ rank_empire_republic_judicate_reform_prefix: "Tối cao"
+ rank_empire_republic_judicate_reform_ADJ: "tư pháp"
+ rank_empire_republic_judicate_reform_ruler_male: "Thẩm phán tối cao"
+ rank_empire_republic_judicate_reform_ruler_female: "Thẩm phán tối cao"
+ #
+ rank_empire_order: "Đặt hàng"
+ rank_empire_order_prefix: "Đế quốc"
+ #
+ rank_empire_horde_prefix: "Tuyệt"
+ rank_empire_horde: "Bầy đàn"
+ rank_empire_horde_ruler_suffix_male: "Khāghān"
+ rank_empire_horde_ruler_suffix_female: "Khātūn"
+ #
+ rank_kingdom_horde: "Bầy đàn"
+ rank_kingdom_horde_ruler_suffix_male: "Khan"
+ rank_kingdom_horde_ruler_suffix_female: "Khātūn"
+ #
+ rank_empire_union: "Công đoàn"
+ rank_empire_union_ruler_male: "Chủ tịch"
+ rank_empire_union_ruler_female: "Chủ tịch"
+ #
+ rank_empire_bishopric: "Hoàng đế-Giám mục"
+ rank_empire_bishopric_ruler_male: "Hoàng đế-Giám mục"
+ rank_empire_bishopric_ruler_female: "Hoàng hậu-Giám mục"
+ #
+ rank_empire_imperial_provinces: "Các tỉnh"
+ rank_empire_imperial_provinces_prefix: "Đế quốc"
+ rank_empire_imperial_provinces_ruler_male: "$rank_duchy_united_provinces_ruler_male$-$rank_empire_ruler_male$"
+ rank_empire_imperial_provinces_ruler_female: "$rank_duchy_united_provinces_ruler_female$-$rank_empire_ruler_female$"
+ #
+ rank_empire_abbey: "Tu viện"
+ rank_empire_abbey_prefix: "Đế quốc"
+ rank_empire_abbey_ruler_male: "$rank_duchy_abbey_ruler_male$-$rank_empire_ruler_male$"
+ rank_empire_abbey_ruler_female: "$rank_duchy_abbey_ruler_female$-$rank_empire_ruler_female$"
+ #
+ rank_empire_bank_prefix: "Đế quốc"
+ rank_empire_bank: "Ngân hàng"
+ rank_empire_bank_ruler_male: "Chủ tịch-Hoàng đế"
+ rank_empire_bank_ruler_female: "Chủ tịch kiêm Hoàng hậu"
+ #
+ rank_confederation: "Liên minh"
+ #
+ rank_empire_republic: "Cộng hòa"
+ rank_empire_republic_prefix: "Đế quốc"
+ rank_empire_republic_ruler_male: "Lãnh sự"
+ rank_empire_republic_ruler_female: "Consuless"
+ #
+ rank_empire_republic_revolutionary: "$rank_empire_republic$"
+ rank_empire_republic_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_empire_republic_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_empire_republic_revolutionary_ruler_male: "Lãnh sự"
+ rank_empire_republic_revolutionary_ruler_female: "Consuless"
+ #
+ rank_empire_pirate_republic: "Liên bang"
+ rank_empire_pirate_republic_prefix: "Grand $pirate_prefix$"
+ rank_empire_pirate_republic_ADJ: "Grand $pirate_ADJ$"
+ rank_empire_pirate_republic_ruler_male: "Đại đô đốc"
+ rank_empire_pirate_republic_ruler_female: "Đại đô đốc"
+ #
+ rank_empire_republic_high_alemannic: "Grand Republic"
+ rank_empire_republic_high_alemannic_ruler_male: "Schultheiß"
+ rank_empire_republic_high_alemannic_ruler_female: "Schultheißin"
+ #
+ rank_empire_signoria: "Signoria"
+ rank_empire_signoria_ADJ: "quý ông"
+ rank_empire_signoria_ruler_male: "Ngài"
+ rank_empire_signoria_ruler_female: "Bà Signora"
+ #
+ rank_empire_nu_tireni: "Các bộ lạc"
+ rank_empire_nu_tireni_prefix: "Đế quốc"
+ #
+ rank_empire_tribe: "Các bộ lạc"
+ rank_empire_tribe_prefix: "Đế quốc"
+ rank_empire_tribe_ruler_male: "Hoàng đế"
+ rank_empire_tribe_ruler_female: "Hoàng hậu"
+ #
+ rank_empire_conquistador_prefix: "Đế quốc"
+ rank_empire_conquistador: "Những người chinh phục"
+ rank_empire_conquistador_ADJ: "chinh phục"
+ rank_empire_conquistador_ruler_male: "Người chinh phục"
+ rank_empire_conquistador_ruler_female: "Conquistadora"
+
+ rank_empire_ethiopia: "$rank_empire$"
+ rank_empire_ethiopia_ruler_male: "Negusa Nagast"
+ rank_empire_ethiopia_ruler_female: "Negesta Nagastat"
+ #
+ rank_empire_ilkhanate: "Ulus"
+ rank_empire_ilkhanate_ruler_male: "$ILKHANATE_LEADER_MALE$"
+ rank_empire_ilkhanate_ruler_female: "$ILKHANATE_LEADER_MALE$"
+ rank_empire_ilkhanate_ADJ: "$ilkhanate$"
+ #
+ rank_empire_persian: "$rank_empire$"
+ rank_empire_persian_ruler_male: "Šâhanšâh"
+ rank_empire_persian_ruler_female: "Šahbânū"
+ rank_empire_persian_heir: "Šâhpur"
+ rank_empire_persian_heir_female: "Šâhdoxt"
+ #
+ rank_empire_kanem: "$rank_empire$"
+ rank_empire_kanem_ruler_male: "Mai"
+ #
+ rank_empire_vietnamese: "$rank_empire$"
+ rank_empire_vietnamese_ruler_suffix_male: "Hoàng Đế"
+ rank_empire_vietnamese_ruler_suffix_female: "Hoàng Đế"
+ rank_empire_vietnamese_heir: ""
+ rank_empire_vietnamese_heir_suffix: "Hoàng"
+ rank_empire_vietnamese_heir_suffix_female: "Hoàng"
+ #
+ rank_empire_mali: "$rank_empire$"
+ rank_empire_mali_ruler_male: "Mansa"
+ #
+ rank_empire_inca: "$rank_empire$"
+ rank_empire_inca_ruler_male: "Sapa Inca"
+ rank_empire_inca_ruler_female: "Coya"
+ rank_empire_inca_heir: "Auqui"
+ #
+ rank_japanese_court: "Tòa án"
+ rank_japanese_court_ruler_suffix_male: "Tennō"
+ rank_japanese_court_ruler_suffix_female: "Tennō"
+ rank_japanese_court_heir: ""
+ rank_japanese_court_heir_suffix: "Kōtaishi"
+ rank_japanese_court_heir_suffix_female: "Kōtaishi"
+ rank_japanese_court_consort: ""
+ rank_japanese_court_consort_suffix: "Kouhai"
+ rank_japanese_court_consort_suffix_female: "Kōgō"
+ #
+ rank_japanese_shogunate: "Chế độ Shogun"
+ rank_japanese_shogunate_ADJ: "Chế độ Shogun"
+ rank_japanese_shogunate_ruler_male: "$JAPANESE_SHOGUNATE_LEADER_MALE$"
+ rank_japanese_shogunate_ruler_female: "$JAPANESE_SHOGUNATE_LEADER_MALE$"
+ #
+ rank_empire_aymara: "$rank_empire$"
+ rank_empire_aymara_ruler_male: "Cinchi"
+ #
+ rank_empire_korean: "$rank_empire$"
+ rank_empire_korean_ruler_suffix_male: "Taewang"
+ rank_empire_korean_ruler_suffix_female: "Taewang"
+ #
+ rank_empire_jurchen: "$rank_empire$"
+ rank_empire_jurchen_ruler_male: "$rank_empire_horde_ruler_suffix_male$"
+ rank_empire_jurchen_ruler_female: "$rank_empire_horde_ruler_female$"
+ #
+ rank_empire_czech_commonwealth: "Liên bang"
+ #
+ rank_empire_byzantine: "$rank_empire$"
+ rank_empire_byzantine_ruler_male: "Basileus"
+ rank_empire_byzantine_ruler_female: "Basilissa"
+ rank_empire_byzantine_ruler_male.short: "Bas."
+ rank_empire_byzantine_ruler_female.short: "Bas."
+ #
+ rank_empire_turkish: "$rank_empire$"
+ rank_empire_turkish_ruler_male: "Padişah"
+ rank_empire_turshik_ruler_female: "Padişah"
+ #
+ rank_empire_nahua: "Huēyi Tlahtohcāyōtl"
+ rank_empire_nahua_ruler_male: "Huēyi Tlahtoāni"
+ rank_empire_nahua_ruler_female: "Huēyi Cihuātlahtoāni"
+ #
+ rank_empire_serbo_croatian: "Carstvo"
+ rank_empire_serbo_croatian_ruler_male: "Xe hơi"
+ rank_empire_serbo_croatian_ruler_female: "Carica"
+ #
+ rank_empire_bulgarian: "Vương quốc Sa hoàng"
+ rank_empire_bulgarian_ruler_male: "Sa hoàng"
+ rank_empire_bulgarian_ruler_female: "Nữ hoàng"
+ #
+ rank_empire_slovene: "Cesarstvo"
+ rank_empire_slovene_ruler_male: "Cesar"
+ rank_empire_slovene_ruler_female: "Cesarica"
+ #
+ country_rank_governor: "Thống đốc"
+ country_rank_governor_ruler_male: "Thống đốc"
+ country_rank_governor_ruler_female: "Người quản gia"
+ country_rank_governor_ruler_male.short: "Thống đốc"
+ country_rank_governor_ruler_female.short: "Thống đốc"
+ ##############################################################
+ #
+ rank_kingdom_bank_prefix: "Tuyệt"
+ rank_kingdom_bank: "Ngân hàng"
+ rank_kingdom_bank_ruler_male: "Chủ tịch-Vua"
+ rank_kingdom_bank_ruler_female: "Chủ tịch-Nữ hoàng"
+ #
+ rank_kingdom: "Vương quốc"
+ rank_kingdom_ADJ: "hoàng gia"
+ rank_kingdom_ruler_male: "Nhà vua"
+ rank_kingdom_ruler_female: "Nữ hoàng"
+ #
+ rank_kingdom_revolutionary: "$rank_kingdom$"
+ rank_kingdom_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_kingdom_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_kingdom_revolutionary_ruler_male: "Nhà vua"
+ rank_kingdom_revolutionary_ruler_female: "Nữ hoàng"
+ #
+ rank_kingdom_crown: "Vương miện"
+ #
+ rank_kingdom_catholic_spain: "$rank_kingdom_crown$"
+ rank_kingdom_catholic_spain_ADJ: "hoàng gia"
+ rank_kingdom_catholic_spain_ruler_male.long: "Vua Công giáo nhất"
+ rank_kingdom_catholic_spain_ruler_female.long: "Nữ hoàng Công giáo nhất"
+ rank_kingdom_catholic_spain_ruler_male: "Nhà vua"
+ rank_kingdom_catholic_spain_ruler_female: "Nữ hoàng"
+ #
+ rank_kingdom_commonwealth_british_republic: "Liên bang"
+ rank_kingdom_commonwealth_british_republic_ruler_male: "Chúa bảo hộ"
+ rank_kingdom_commonwealth_british_republic_ruler_female: "Nữ thần bảo hộ"
+ #
+ rank_kingdom_commonwealth_polish_lithuanian: "Liên bang"
+ #
+ rank_kingdom_celtic_welsh: "Brenhiniaeth"
+ rank_kingdom_celtic_welsh_ADJ: "brenhinol"
+ rank_kingdom_celtic_welsh_ruler_male: "Brenin"
+ rank_kingdom_celtic_welsh_ruler_female: "Brenhines"
+ #
+ rank_kingdom_persian: "Vương quốc"
+ rank_kingdom_persian_ruler_male: "Šâh"
+ rank_kingdom_persian_ruler_female: "Šahbânū"
+ rank_kingdom_persian_heir: "Šâhpur"
+ rank_kingdom_persian_heir_female: "Šâhdoxt"
+ #
+ rank_kingdom_nu_tireni: "Các bộ lạc"
+ rank_kingdom_nu_tireni_prefix: "Liên hiệp"
+ #
+ rank_kingdom_maori: "Kingitanga"
+ rank_kingdom_maori_ruler_male: "Vua"
+ rank_kingdom_maori_ruler_female: "Kuini"
+ #
+ rank_kingdom_maya: "K'uhul Ajawil"
+ rank_kingdom_maya_ruler_male: "K'uhul Ajaw"
+ rank_kingdom_maya_ruler_female: "$rank_kingdom_maya_ruler_male$"
+ #
+ rank_kingdom_celtic: "Vương quyền"
+ rank_kingdom_celtic_ADJ: "vương giả"
+ rank_kingdom_celtic_prefix: "Cao"
+ rank_kingdom_celtic_ruler_male: "Vua tối cao"
+ rank_kingdom_celtic_ruler_female: "Nữ hoàng tối cao"
+ #
+ rank_kingdom_united_states: "Các tiểu bang"
+ rank_kingdom_united_states_prefix: "Liên hiệp"
+ rank_kingdom_united_states_ADJ: "tổng thống"
+ rank_kingdom_united_states_ruler_male: "Chủ tịch"
+ rank_kingdom_united_states_ruler_female: "Chủ tịch"
+ #
+ rank_kingdom_papacy: "Giáo hoàng"
+ rank_kingdom_papacy_ADJ: "giáo hoàng"
+ rank_kingdom_papacy_ruler_male: "Giáo hoàng"
+ rank_kingdom_papacy_ruler_female: "Giáo hoàng"
+ #
+ rank_empire_muslim_mamluk_prefix: "$mamluk$"
+ rank_empire_muslim_mamluk: "$rank_empire_muslim$"
+ rank_empire_muslim_mamluk_ADJ: "$rank_empire_muslim_ADJ$"
+ rank_empire_muslim_mamluk_ruler_male: "$rank_empire_muslim_ruler_male$"
+ rank_empire_muslim_mamluk_ruler_female: "$rank_empire_muslim_ruler_female$"
+ rank_empire_muslim_mamluk_abbreviation: "Mẹ."
+ #
+ rank_kingdom_muslim_mamluk_prefix: "$mamluk$"
+ rank_kingdom_muslim_mamluk: "$rank_kingdom_muslim$"
+ rank_kingdom_muslim_mamluk_ADJ: "$rank_kingdom_muslim_ADJ$"
+ rank_kingdom_muslim_mamluk_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_muslim_mamluk_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ rank_kingdom_muslim_mamluk_abbreviation: "$rank_empire_muslim_mamluk_abbreviation$"
+ #
+ rank_empire_muslim_nasrids_prefix: "Nasrid"
+ rank_empire_muslim_nasrids: "$rank_empire_muslim$"
+ rank_empire_muslim_nasrids_ADJ: "$rank_empire_muslim_ADJ$"
+ rank_empire_muslim_nasrids_ruler_male: "$rank_empire_muslim_ruler_male$"
+ rank_empire_muslim_nasrids_ruler_female: "$rank_empire_muslim_ruler_female$"
+ #
+ rank_kingdom_muslim_ADJ: "Sultanati"
+ #
+ rank_kingdom_muslim_nasrids_prefix: "$rank_empire_muslim_nasrids_prefix$"
+ rank_kingdom_muslim_nasrids: "$rank_kingdom_muslim$"
+ rank_kingdom_muslim_nasrids_ADJ: "$rank_kingdom_muslim_ADJ$"
+ rank_kingdom_muslim_nasrids_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_muslim_nasrids_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ #
+ rank_duchy_muslim_nasrids_prefix: "$rank_empire_muslim_nasrids_prefix$"
+ rank_duchy_muslim_nasrids: "$rank_duchy_muslim$"
+ rank_duchy_muslim_nasrids_ADJ: "$rank_duchy_muslim_ADJ$"
+ rank_duchy_muslim_nasrids_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_duchy_muslim_nasrids_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ #
+ rank_empire_muslim_marinids_prefix: "Marinid"
+ rank_empire_muslim_marinids: "$rank_empire_muslim$"
+ rank_empire_muslim_marinids_ADJ: "$rank_empire_muslim_ADJ$"
+ rank_empire_muslim_marinids_ruler_male: "$rank_empire_muslim_ruler_male$"
+ rank_empire_muslim_marinids_ruler_female: "$rank_empire_muslim_ruler_female$"
+ #
+ rank_kingdom_muslim_marinids_prefix: "$rank_empire_muslim_marinids_prefix$"
+ rank_kingdom_muslim_marinids: "$rank_kingdom_muslim$"
+ rank_kingdom_muslim_marinids_ADJ: "$rank_kingdom_muslim_ADJ$"
+ rank_kingdom_muslim_marinids_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_muslim_marinids_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ #
+ rank_duchy_muslim_marinids_prefix: "$rank_empire_muslim_marinids_prefix$"
+ rank_duchy_muslim_marinids: "$rank_duchy_muslim$"
+ rank_duchy_muslim_marinids_ADJ: "$rank_duchy_muslim_ADJ$"
+ rank_duchy_muslim_marinids_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_duchy_muslim_marinids_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ #
+ rank_empire_muslim_zayyanids_prefix: "Zayyanid"
+ rank_empire_muslim_zayyanids: "$rank_empire_muslim$"
+ rank_empire_muslim_zayyanids_ADJ: "$rank_empire_muslim_ADJ$"
+ rank_empire_muslim_zayyanids_ruler_male: "$rank_empire_muslim_ruler_male$"
+ rank_empire_muslim_zayyanids_ruler_female: "$rank_empire_muslim_ruler_female$"
+ #
+ rank_kingdom_muslim_zayyanids_prefix: "$rank_empire_muslim_zayyanids_prefix$"
+ rank_kingdom_muslim_zayyanids: "$rank_kingdom_muslim$"
+ rank_kingdom_muslim_zayyanids_ADJ: "$rank_kingdom_muslim_ADJ$"
+ rank_kingdom_muslim_zayyanids_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_muslim_zayyanids_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ #
+ rank_duchy_muslim_zayyanids_prefix: "$rank_empire_muslim_zayyanids_prefix$"
+ rank_duchy_muslim_zayyanids: "$rank_duchy_muslim$"
+ rank_duchy_muslim_zayyanids_ADJ: "$rank_duchy_muslim_ADJ$"
+ rank_duchy_muslim_zayyanids_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_duchy_muslim_zayyanids_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ #
+ rank_empire_muslim_hafsids_prefix: "Hafsid"
+ rank_empire_muslim_hafsids: "$rank_empire_muslim$"
+ rank_empire_muslim_hafsids_ADJ: "$rank_empire_muslim_ADJ$"
+ rank_empire_muslim_hafsids_ruler_male: "$rank_empire_muslim_ruler_male$"
+ rank_empire_muslim_hafsids_ruler_female: "$rank_empire_muslim_ruler_female$"
+ #
+ rank_kingdom_muslim_hafsids_prefix: "$rank_empire_muslim_hafsids_prefix$"
+ rank_kingdom_muslim_hafsids: "$rank_kingdom_muslim$"
+ rank_kingdom_muslim_hafsids_ADJ: "$rank_kingdom_muslim_ADJ$"
+ rank_kingdom_muslim_hafsids_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_muslim_hafsids_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ #
+ rank_duchy_muslim_hafsids_prefix: "$rank_empire_muslim_hafsids_prefix$"
+ rank_duchy_muslim_hafsids: "$rank_duchy_muslim$"
+ rank_duchy_muslim_hafsids_ADJ: "$rank_duchy_muslim_ADJ$"
+ rank_duchy_muslim_hafsids_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_duchy_muslim_hafsids_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ #
+ country_rank_despotate: "Chế độ chuyên chế"
+ country_rank_despotate_ruler_male: "Kẻ chuyên quyền"
+ country_rank_despotate_ruler_female: "Nữ chuyên chế"
+ #
+ rank_duchy_serbo_croatian: "Kneževina"
+ rank_duchy_serbo_croatian_ruler_male: "Knez"
+ rank_duchy_serbo_croatian_ruler_female: "Kneginja"
+ #
+ rank_duchy_bosnian_banate: "Banate"
+ rank_duchy_bosnian_banate_ruler_male: "Cấm"
+ #
+ rank_duchy_karvuna_despotate: "$country_rank_despotate$"
+ rank_duchy_karvuna_despotate_ruler_male: "$country_rank_despotate_ruler_male$"
+ rank_duchy_karvuna_despotate_ruler_female: "$country_rank_despotate_ruler_female$"
+ #
+ rank_kingdom_muslim: "Vương quốc Hồi giáo"
+ rank_kingdom_muslim_ruler_male: "Sultan"
+ rank_kingdom_muslim_ruler_female: "Sultana"
+ #
+ rank_kingdom_indian: "Mahārājya"
+ rank_kingdom_indian_ruler_male: "Mahārājā"
+ rank_kingdom_indian_ruler_female: "Mahārānī"
+ #
+ rank_kingdom_united_kingdom_british: "Vương quốc"
+ rank_kingdom_united_kingdom_british_prefix: "Liên hiệp"
+ rank_kingdom_united_kingdom_british_abbreviation: "Vương quốc Anh"
+ #
+ rank_kingdom_seven_kingdoms: "Vương quốc"
+ rank_kingdom_seven_kingdoms_prefix: "Bảy"
+ #
+ rank_kingdom_bishopric: "Giám mục-Vua"
+ rank_kingdom_bishopric_ruler_male: "Vua-Giám mục"
+ rank_kingdom_bishopric_ruler_female: "Nữ hoàng-Giám mục"
+ #
+ rank_kingdom_tribe: "Vương quốc bộ lạc"
+ rank_kingdom_tribe_ADJ: "bộ lạc"
+ rank_kingdom_tribe_ruler_male: "Nhà vua"
+ rank_kingdom_tribe_ruler_female: "Nữ hoàng"
+ #
+ rank_kingdom_order: "Đặt hàng"
+ rank_kingdom_order_prefix: "Đại"
+ rank_kingdom_order_ruler_male: "$rank_duchy_order_ruler_male$"
+ rank_kingdom_order_ruler_female: "$rank_duchy_order_ruler_female$"
+ #
+ rank_kingdom_abbey: "Tu viện"
+ rank_kingdom_abbey_prefix: "Đại"
+ rank_kingdom_abbey_ruler_male: "Viện trưởng Đại Tu viện"
+ rank_kingdom_abbey_ruler_female: "Đại tu viện trưởng"
+ #
+ rank_kingdom_theocracy_dharmic: "$rank_kingdom_theocracy$"
+ rank_kingdom_theocracy_dharmic_prefix: "$rank_kingdom_theocracy_prefix$"
+ rank_kingdom_theocracy_dharmic_ADJ: "$rank_kingdom_theocracy_ADJ$"
+ rank_kingdom_theocracy_dharmic_ruler_male: "$character_title_guru$"
+ rank_kingdom_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
+ #
+ rank_kingdom_theocracy: "Chế độ thần quyền"
+ rank_kingdom_theocracy_prefix: "Đại"
+ rank_kingdom_theocracy_ADJ: "thần quyền"
+ rank_kingdom_theocracy_ruler_male: "Đại tư tế"
+ rank_kingdom_theocracy_ruler_female: "Nữ Đại Tư Tế"
+ #
+ rank_kingdom_republic_judicate_reform: "Công lý"
+ rank_kingdom_republic_judicate_reform_prefix: "Cao"
+ rank_kingdom_republic_judicate_reform_ADJ: "tư pháp"
+ rank_kingdom_republic_judicate_reform_ruler_male: "Thẩm phán cấp cao"
+ rank_kingdom_republic_judicate_reform_ruler_female: "Thẩm phán cấp cao"
+ #
+ rank_kingdom_republic_genoa: "Cộng hòa"
+ rank_kingdom_republic_genoa_prefix: "Tuyệt vời"
+ rank_kingdom_republic_genoa_ADJ: "tuyệt vời"
+ rank_kingdom_republic_genoa_ruler_male: "Doge"
+ rank_kingdom_republic_genoa_ruler_female: "Dogaressa"
+ #
+ rank_kingdom_psihipqua: "$rank_kingdom$"
+ rank_kingdom_psihipqua_ruler_male: "Psihipqua"
+ rank_kingdom_psihipqua_ruler_female: "Psihipqua"
+ #
+ rank_kingdom_hoa: "$rank_kingdom$"
+ rank_kingdom_hoa_ruler_male: "Hoa"
+ rank_kingdom_hoa_ruler_female: "Hoa"
+ #
+ rank_kingdom_republic_venice: "Cộng hòa"
+ rank_kingdom_republic_venice_prefix: "Thanh bình nhất"
+ rank_kingdom_republic_venice_ADJ: "thanh bình nhất"
+ rank_kingdom_republic_venice_ruler_male: "Doge"
+ rank_kingdom_republic_venice_ruler_female: "Dogaressa"
+ #
+ rank_kingdom_republic: "Cộng hòa"
+ rank_kingdom_republic_prefix: "Đại"
+ rank_kingdom_republic_ADJ: "người cộng hòa"
+ rank_kingdom_republic_ruler_male: "Lãnh sự"
+ rank_kingdom_republic_ruler_female: "Consuless"
+ #
+ rank_kingdom_republic_revolutionary: "$rank_kingdom_republic$"
+ rank_kingdom_republic_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_kingdom_republic_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_kingdom_republic_revolutionary_ruler_male: "Lãnh sự"
+ rank_kingdom_republic_revolutionary_ruler_female: "Consuless"
+ #
+ rank_kingdom_pirate_republic: "Liên bang"
+ rank_kingdom_pirate_republic_prefix: "$pirate_prefix$"
+ rank_kingdom_pirate_republic_ADJ: "$pirate_ADJ$"
+ rank_kingdom_pirate_republic_ruler_male: "Đô đốc"
+ rank_kingdom_pirate_republic_ruler_female: "Đô đốc"
+ #
+ rank_kingdom_republic_high_alemannic: "Cộng hòa"
+ rank_kingdom_republic_high_alemannic_ruler_male: "Schultheiß"
+ rank_kingdom_republic_high_alemannic_ruler_female: "Schultheißin"
+ #
+ rank_kingdom_conquistador: "Những người chinh phục"
+ rank_kingdom_conquistador_ADJ: "chinh phục"
+ rank_kingdom_conquistador_ruler_male: "Người chinh phục"
+ rank_kingdom_conquistador_ruler_female: "Conquistadora"
+ #
+
+ rank_kingdom_kanem_ruler_male: "$rank_empire_kanem_ruler_male$"
+ rank_kingdom_kanem: "$rank_kingdom$"
+ #
+ rank_kingdom_mali: "$rank_kingdom$"
+ rank_kingdom_mali_ruler_male: "Mansa"
+ #
+ rank_kingdom_zimbabwe: "$rank_kingdom$"
+ rank_kingdom_zimbabwe_ruler_male: "Mambo"
+ #
+ rank_kingdom_mutapa: "$rank_kingdom$"
+ rank_kingdom_mutapa_ruler_male: "Mwenemutapa"
+ #
+ rank_kingdom_inca: "$rank_kingdom$"
+ rank_kingdom_inca_ruler_male: "người Inca"
+ rank_kingdom_inca_ruler_female: "Coya"
+ rank_inca_heir: "Auqui"
+ rank_inca_heir_female: "Auqui"
+ #
+ rank_maya_heir: "B'aah Ch'ok"
+ rank_maya_heir_female: "$rank_maya_heir$"
+ #
+ rank_kingdom_aymara: "$rank_kingdom$"
+ rank_kingdom_aymara_ruler_male: "Cinchi"
+ #
+ rank_kingdom_ethiopia: "$rank_kingdom$"
+ rank_kingdom_ethiopia_ruler_male: "Negus"
+ rank_kingdom_ethiopia_ruler_female: "Negest"
+ #
+ rank_kingdom_vietnamese: "$rank_kingdom$"
+ rank_kingdom_vietnamese_ruler_suffix_male: "Vương"
+ rank_kingdom_vietnamese_ruler_suffix_female: "Nữ"
+ rank_kingdom_vietnamese_consort: ""
+ rank_kingdom_vietnamese_consort_suffix: "Vương tế"
+ rank_kingdom_vietnamese_consort_suffix_female: "Vương"
+ rank_kingdom_vietnamese_heir: ""
+ rank_kingdom_vietnamese_heir_suffix: "Vượng"
+ rank_kingdom_vietnamese_heir_suffix_female: "Vượng"
+ #
+ rank_japanese_daimyo: "Lãnh địa"
+ rank_japanese_daimyo_ruler_male: "$daimyo$"
+ rank_japanese_daimyo_ruler_female: "$daimyo$"
+ #
+ rank_japanese_clan: "Gia tộc"
+ rank_japanese_clan_ruler_male: "Ryōshu"
+ rank_japanese_clan_ruler_female: "Ryōshu"
+ #
+ rank_kingdom_jurchen: "$rank_kingdom$"
+ rank_kingdom_jurchen_ruler_suffix_male: "$rank_kingdom_horde_ruler_suffix_male$"
+ rank_kingdom_jurchen_ruler_suffix_female: "$rank_kingdom_horde_ruler_suffix_female$"
+ #
+ rank_kingdom_republic_novgorod: "$rank_kingdom_republic$"
+ rank_kingdom_republic_novgorod_prefix: "Chúa Tể Tối Cao"
+ rank_kingdom_republic_novgorod_ADJ: "chủ quyền"
+ rank_kingdom_republic_novgorod_ruler_male: "$rank_kingdom_russian_prince_ruler_male$"
+ rank_kingdom_republic_novgorod_ruler_female: "$rank_kingdom_russian_prince_ruler_female$"
+ #
+ rank_kingdom_russian_prince: "Đại Công quốc"
+ rank_kingdom_russian_prince_ruler_male: "Đại hoàng tử"
+ rank_kingdom_russian_prince_ruler_female: "Công chúa vĩ đại"
+ rank_kingdom_russian_prince_ruler_male.short: "Hoàng tử"
+ rank_kingdom_russian_prince_ruler_female.short: "Công chúa"
+ #
+ rank_kingdom_serbo_croatian: "Kraljevina"
+ rank_kingdom_serbo_croatian_ruler_male: "Kralj"
+ rank_kingdom_serbo_croatian_ruler_female: "Kraljica"
+ #
+ rank_kingdom_bulgarian: "Kralstvo"
+ rank_kingdom_bulgarian_ruler_male: "Kral"
+ rank_kingdom_bulgarian_ruler_female: "Kralitsa"
+ ##############################################################
+ #
+ rank_kingdom_grand_duchy_LIT: "Đại Công quốc"
+ rank_kingdom_grand_duchy_LIT_ADJ: "đại công tước"
+ rank_kingdom_grand_duchy_LIT_ruler_male: "Đại Công tước"
+ rank_kingdom_grand_duchy_LIT_ruler_female: "Đại Công nương"
+ rank_kingdom_grand_duchy_LIT_ruler_male.short: "Công tước"
+ rank_kingdom_grand_duchy_LIT_ruler_female.short: "Nữ công tước"
+ #
+ rank_duchy: "Công quốc"
+ rank_duchy_ADJ: "công tước"
+ rank_duchy_ruler_male: "Công tước"
+ rank_duchy_ruler_female: "Nữ công tước"
+ #
+ rank_duchy_revolutionary: "$rank_duchy$"
+ rank_duchy_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_duchy_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_duchy_revolutionary_ruler_male: "Công tước"
+ rank_duchy_revolutionary_ruler_female: "Nữ công tước"
+ #
+ rank_duchy_dauphiny: "Dauphiné"
+ rank_duchy_dauphiny_ruler_male: "Thái tử"
+ rank_duchy_dauphiny_abbreviation: "Dau."
+ rank_duchy_dauphiny_ruler_female: "Dauphine"
+ #
+ rank_duchy_palatinate: "Palatinate"
+ rank_duchy_palatinate_ADJ: "vòm miệng"
+ rank_duchy_palatinate_abbreviation: "Bạn ơi."
+ rank_duchy_palatinate_ruler_male: "Palatine"
+ rank_duchy_palatinate_ruler_female: "Palatine"
+ #
+ rank_duchy_electorate: "Cử tri đoàn"
+ rank_duchy_electorate_ADJ: "bầu cử"
+ rank_duchy_electorate_ruler_male: "cử tri"
+ rank_duchy_electorate_ruler_female: "Nữ tuyển hầu"
+ #
+ rank_duchy_free_city: "Thành phố"
+ rank_duchy_free_city_prefix: "Miễn phí"
+ rank_duchy_free_city_ADJ: "dân sự"
+ rank_duchy_free_city_ruler_male: "Thị trưởng"
+ rank_duchy_free_city_ruler_female: "Thị trưởng"
+ #
+ rank_duchy_republic_high_alemannic: "Quảng Châu"
+ rank_duchy_republic_high_alemannic_ruler_male: "Schultheiß"
+ rank_duchy_republic_high_alemannic_ruler_female: "Schultheißin"
+ #
+ rank_duchy_principality: "Công quốc"
+ rank_duchy_principality_ADJ: "vương giả"
+ rank_duchy_principality_ruler_male: "Hoàng tử"
+ rank_duchy_principality_ruler_female: "Công chúa"
+ #
+ rank_duchy_principality_slavic: "Công quốc"
+ rank_duchy_principality_slavic_ADJ: "vương giả"
+ rank_duchy_principality_slavic_ruler_male: "Hoàng tử"
+ rank_duchy_principality_slavic_ruler_female: "Công chúa"
+ #
+ rank_duchy_lordship: "Lãnh chúa"
+ rank_duchy_lordship_adj: "cao quý"
+ rank_duchy_lordship_ruler_male: "Chúa"
+ rank_duchy_lordship_ruler_female: "Quý bà"
+ #
+ rank_duchy_republic: "Cộng hòa"
+ rank_duchy_republic_ADJ: "người cộng hòa"
+ rank_duchy_republic_ruler_male: "Lãnh sự"
+ rank_duchy_republic_ruler_female: "Consuless"
+ #
+ rank_duchy_republic_revolutionary: "$rank_duchy_republic$"
+ rank_duchy_republic_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_duchy_republic_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_duchy_republic_revolutionary_ruler_male: "Lãnh sự"
+ rank_duchy_republic_revolutionary_ruler_female: "Consuless"
+ #
+ rank_duchy_pirate_republic: "$rank_duchy_republic$"
+ rank_duchy_pirate_republic_prefix: "$pirate_prefix$"
+ rank_duchy_pirate_republic_ADJ: "$pirate_ADJ$"
+ rank_duchy_pirate_republic_ruler_male: "Grand [ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
+ rank_duchy_pirate_republic_ruler_female: "Grand [ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
+ #
+ rank_duchy_bank: "Ngân hàng"
+ rank_duchy_bank_ruler_male: "Chủ tịch"
+ rank_duchy_bank_ruler_female: "Chủ tịch"
+ #
+ rank_duchy_united_provinces: "Các tỉnh"
+ rank_duchy_united_provinces_prefix: "Liên hiệp"
+ rank_duchy_united_provinces_ruler_male: "Thống đốc"
+ rank_duchy_united_provinces_ruler_female: "$rank_duchy_united_provinces_ruler_male$"
+ #
+ rank_duchy_ajawil: "Ajawil"
+ rank_duchy_ajawil_ruler_male: "Ajaw"
+ rank_duchy_ajawil_ruler_female: "$rank_duchy_ajawil_ruler_male$"
+ #
+ rank_duchy_irechikwa: "Iréchikwa"
+ rank_duchy_irechikwa_ruler_male: "Irecha"
+ rank_duchy_irechikwa_ruler_female: "$rank_duchy_irechikwa_ruler_male$"
+ #
+ rank_duchy_turkish: "Beylik"
+ rank_duchy_turkish_ruler_suffix_male: "Bey"
+ rank_duchy_turkish_ruler_suffix_female: "Begum"
+ #
+ rank_duchy_archduchy: "Đại công quốc"
+ rank_duchy_archduchy_ADJ: "đại công tước"
+ rank_duchy_archduchy_ruler_male: "Đại công tước"
+ rank_duchy_archduchy_ruler_female: "Nữ Đại Công tước"
+ #
+ rank_duchy_grand_principality_slavic: "Công quốc"
+ rank_duchy_grand_principality_slavic_prefix: "Đại"
+ rank_duchy_grand_principality_slavic_ADJ: "vương giả"
+ rank_duchy_grand_principality_slavic_ruler_male: "Đại hoàng tử"
+ rank_duchy_grand_principality_slavic_ruler_female: "Công chúa vĩ đại"
+ rank_duchy_grand_principality_slavic_ruler_male.short: "Hoàng tử"
+ rank_duchy_grand_principality_slavic_ruler_female.short: "Công chúa"
+ #
+ rank_duchy_voivode: "Vương quốc"
+ rank_duchy_voivode_ruler_male: "Hoàng tử"
+ rank_duchy_voivode_ruler_female: "Công chúa"
+ #
+ rank_duchy_celtic_welsh: "Tywysogaeth"
+ rank_duchy_celtic_welsh_ruler_male: "Twysog"
+ rank_duchy_celtic_welsh_ruler_female: "Tywysoges"
+ #
+ rank_duchy_indian: "Rāj"
+ rank_duchy_indian_ruler_male: "Rājā"
+ rank_duchy_indian_ruler_female: "Rānī"
+ #
+ rank_duchy_tribe_maori: "Iwi"
+ rank_duchy_tribe_maori_ruler_male: "Ariki"
+ rank_duchy_tribe_maori_ruler_female: "Ariki"
+ #
+ rank_duchy_celtic_irish: "Ríocht"
+ rank_duchy_celtic_irish_ruler_male: "Rí"
+ rank_duchy_celtic_irish_ruler_female: "Banríon"
+ #
+ rank_duchy_horde: "Bầy đàn"
+ #
+ rank_duchy_bishopric: "Giám mục-Hoàng tử"
+ rank_duchy_bishopric_ruler_male: "Giám mục-Hoàng tử"
+ rank_duchy_bishopric_ruler_female: "Công chúa-Giám mục"
+ #
+ rank_duchy_persian: "Vương quốc Malik"
+ rank_duchy_persian_ruler_male: "Malik"
+ rank_duchy_persian_ruler_female: "Malikah"
+ #
+ rank_duchy_andalusi: "Taifa"
+ rank_duchy_andalusi_ruler_male: "Khăn trùm đầu"
+ rank_duchy_andalusi_ruler_female: "Hajibah"
+ rank_duchy_andalusi_ADJ: "taifal"
+ #
+ rank_duchy_muslim: "Tiểu vương quốc"
+ rank_duchy_muslim_ruler_male: "Amīr"
+ rank_duchy_muslim_ruler_female: "Amīra"
+ rank_duchy_muslim_ADJ: "người Emirati"
+ #
+ rank_duchy_tribe_haudenosaunee: "$rank_duchy_tribe$"
+ rank_duchy_tribe_haudenosaunee_ruler_male: "Royaner"
+ rank_duchy_tribe_haudenosaunee_ruler_female: "Iakoines"
+ #
+ rank_duchy_tribe: "Bộ lạc"
+ rank_duchy_tribe_ruler_male: "Trưởng"
+ rank_duchy_tribe_ruler_female: "Nữ tù trưởng"
+ #
+ rank_duchy_theocracy_dharmic: "$rank_duchy_theocracy$"
+ rank_duchy_theocracy_dharmic_prefix: "$rank_duchy_theocracy_prefix$"
+ rank_duchy_theocracy_dharmic_ADJ: "$rank_county_theocracy_ADJ$"
+ rank_duchy_theocracy_dharmic_ruler_male: "$character_title_guru$"
+ rank_duchy_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
+ #
+ rank_duchy_theocracy: "Chế độ thần quyền"
+ rank_duchy_theocracy_prefix: "Cao"
+ rank_duchy_theocracy_ruler_male: "Thượng tế"
+ rank_duchy_theocracy_ruler_female: "Nữ tư tế tối cao"
+ #
+ rank_duchy_republic_judicate_reform: "xét xử"
+ rank_duchy_republic_judicate_reform_prefix: "Cao"
+ rank_duchy_republic_judicate_reform_ADJ: "tư pháp"
+ rank_duchy_republic_judicate_reform_ruler_male: "Phán xét"
+ rank_duchy_republic_judicate_reform_ruler_female: "Phán xét"
+ #
+ rank_duchy_order: "Đặt hàng"
+ rank_duchy_order_ruler_male: "Đại sư"
+ rank_duchy_order_ruler_female: "Bà nội"
+ #
+ rank_duchy_order_subject: "$rank_duchy_order$"
+ rank_duchy_order_subject_ruler_male: "Landmaster"
+ rank_duchy_order_subject_ruler_female: "Bà chủ nhà"
+ #
+ rank_duchy_order_german: "$rank_duchy_order$"
+ rank_duchy_order_german_ruler_male: "Hochmeister"
+ rank_duchy_order_german_ruler_female: "Hochmeisterin"
+ #
+ rank_duchy_order_german_subject: "$rank_duchy_order$"
+ rank_duchy_order_german_subject_ruler_male: "Landmeister"
+ rank_duchy_order_german_subject_ruler_female: "Landmeisterin"
+ #
+ rank_duchy_abbey: "Tu viện"
+ rank_duchy_abbey_ruler_male: "Tu viện trưởng"
+ rank_duchy_abbey_ruler_female: "Nữ tu viện trưởng"
+ #
+ rank_duchy_grandduchy: "Công quốc"
+ rank_duchy_grandduchy_prefix: "Đại"
+ rank_duchy_grandduchy_ADJ: "công tước"
+ rank_duchy_grandduchy_ruler_male: "Đại Công tước"
+ rank_duchy_grandduchy_ruler_female: "Đại Công nương"
+ #
+ rank_duchy_ethiopia: "Công quốc"
+ rank_duchy_ethiopia_ruler_male: "Ras"
+ rank_duchy_ethiopia_ruler_female: "Ras"
+ #
+ rank_duchy_kanem_ruler_male: "Shehu"
+ rank_duchy_kanem: "$rank_duchy$"
+ #
+ rank_duchy_mali: "$rank_duchy$"
+ rank_duchy_mali_ruler_male: "Mansa"
+ #
+ rank_duchy_inca: "$rank_duchy$"
+ rank_duchy_inca_ruler_male: "người Inca"
+ rank_duchy_inca_ruler_female: "Coya"
+ rank_duchy_inca_heir: "Auqui"
+ #
+ rank_duchy_aymara: "$rank_duchy$"
+ rank_duchy_aymara_ruler_male: "Cinchi"
+ #
+ rank_duchy_jurchen: "$rank_duchy$"
+ rank_duchy_jurchen_ruler_male: "Beile"
+ #
+ rank_duchy_vietnamese: "$rank_duchy$"
+ rank_duchy_vietnamese_ruler_suffix_male: "Công ty"
+ rank_duchy_vietnamese_ruler_suffix_female: "Nữ công"
+ #
+ rank_duchy_frisian_freedom: "Tự do"
+ rank_duchy_frisian_freedom_ruler_male: "Potestaat"
+ rank_duchy_frisian_freedom_ruler_female: "$rank_duchy_frisian_freedom_ruler_male$"
+ #
+ rank_duchy_republic_novgorod: "$rank_duchy_republic$"
+ rank_duchy_republic_novgorod_prefix: "Chúa"
+ rank_duchy_republic_novgorod_ruler_male: "$rank_duchy_russian_prince_ruler_male$"
+ rank_duchy_republic_novgorod_ruler_female: "$rank_duchy_russian_prince_ruler_female$"
+ #
+ rank_duchy_russian_prince: "Công quốc"
+ rank_duchy_russian_prince_ruler_male: "Hoàng tử"
+ rank_duchy_russian_prince_ruler_female: "Công chúa"
+ #
+ rank_duchy_nahua: "Tlahtohcāyōtl"
+ rank_duchy_nahua_ruler_male: "$rank_county_nahua_ruler_male$"
+ rank_duchy_nahua_ruler_female: "$rank_county_nahua_ruler_female$"
+ #
+ rank_duchy_thai: "Công quốc"
+ rank_duchy_thai_ruler_male: "Chao"
+ rank_duchy_thai_ruler_female: "Chao"
+ ##############################################################
+ #
+ rank_county: "Quận"
+ rank_county_ADJ: "bá tước"
+ rank_county_ruler_male: "Đếm"
+ rank_county_ruler_female: "Nữ bá tước"
+ #
+ rank_county_revolutionary: "$rank_county$"
+ rank_county_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_county_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_county_revolutionary_ruler_male: "Đếm"
+ rank_county_revolutionary_ruler_female: "Nữ bá tước"
+ #
+ rank_county_horde: "Bầy đàn"
+ #
+ rank_county_mormaerdom: "Mormaerdom"
+ rank_county_mormaerdom_ruler_male: "Mormaer"
+ rank_county_mormaerdom_ruler_female: "Ban-Mormaer"
+ #
+ rank_county_bailiwick: "Khu"
+ rank_county_bailiwick_ruler_male: "Chấp hành viên"
+ rank_county_bailiwick_ruler_female: "Chấp hành viên"
+ #
+ rank_county_jarldom: "Lãnh địa"
+ rank_county_jarldom_ruler_male: "Jarl"
+ rank_county_jarldom_ruler_female: "Jarl"
+ #
+ rank_county_iarldom: "Lãnh địa"
+ rank_county_iarldom_ruler_male: "Iarla"
+ rank_county_iarldom_ruler_female: "Ban-Iarla"
+ #
+ rank_county_kuchkabal: "Kuchkabal"
+ rank_county_kuchkabal_ruler_male: "Halach Winik"
+ rank_county_kuchkabal_ruler_female: "$rank_county_kuchkabal_ruler_male$"
+ #
+ rank_county_iya: "$rank_county$"
+ rank_county_iya_ruler_male: "Iya"
+ rank_county_iya_ruler_female: "$rank_county_iya_ruler_male$"
+ #
+ rank_county_earldom: "Bá tước"
+ rank_county_earldom_ruler_male: "Bá tước"
+ #
+ rank_county_landgraviate: "Landgraviate"
+ rank_county_landgraviate_ADJ: "Landgravial"
+ rank_county_landgraviate_ruler_male: "Bá tước"
+ rank_county_landgraviate_ruler_female: "Landgravine"
+ #
+ rank_county_margraviate: "Hầu tước"
+ rank_county_margraviate_ADJ: "Hầu tước"
+ rank_county_margraviate_ruler_male: "Hầu tước"
+ rank_county_margraviate_ruler_female: "Nữ bá tước"
+ #
+ rank_county_republic: "Cộng hòa"
+ rank_county_republic_ruler_male: "Lãnh sự"
+ rank_county_republic_ruler_female: "Consuless"
+ #
+ rank_county_pirate_republic: "$rank_county_republic$"
+ rank_county_pirate_republic_prefix: "$pirate_prefix$"
+ rank_county_pirate_republic_ADJ: "$pirate_ADJ$"
+ rank_county_pirate_republic_ruler_male: "[ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain')]"
+ rank_county_pirate_republic_ruler_female: "[ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
+ #
+ rank_county_republic_revolutionary: "$rank_county_republic$"
+ rank_county_republic_revolutionary_prefix: "$revolutionary_prefix$"
+ rank_county_republic_revolutionary_ADJ: "$revolutionary_ADJ$"
+ rank_county_republic_revolutionary_ruler_male: "Lãnh sự"
+ rank_county_republic_revolutionary_ruler_female: "Consuless"
+ #
+ rank_county_theocracy_dharmic: "$rank_county_theocracy$"
+ rank_county_theocracy_dharmic_ADJ: "$rank_county_theocracy_ADJ$"
+ rank_county_theocracy_dharmic_ruler_male: "$character_title_guru$"
+ rank_county_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
+ #
+ rank_county_theocracy: "Chế độ thần quyền"
+ rank_county_theocracy_ADJ: "thần quyền"
+ rank_county_theocracy_ruler_male: "Linh mục"
+ rank_county_theocracy_ruler_female: "Nữ tư tế"
+ #
+ rank_county_republic_high_alemannic: "Quảng Châu"
+ rank_county_republic_high_alemannic_ruler_male: "Schultheiß"
+ rank_county_republic_high_alemannic_ruler_female: "Schultheißin"
+ #
+ rank_county_republic_judicate_reform: "xét xử"
+ rank_county_republic_judicate_reform_ADJ: "tư pháp"
+ rank_county_republic_judicate_reform_ruler_male: "Phán xét"
+ rank_county_republic_judicate_reform_ruler_female: "Phán xét"
+ #
+ rank_county_tribe_maori: "Hapu"
+ rank_county_tribe_maori_ruler_male: "Rangatira"
+ rank_county_tribe_maori_ruler_female: "Rangatira"
+ #
+ rank_county_celtic_irish: "Túath"
+ rank_county_celtic_irish_ruler_male: "Tiarna"
+ rank_county_celtic_irish_ruler_female: "Ban-Tiarna"
+ #
+ rank_county_united_province: "Tỉnh"
+ rank_county_united_province_prefix: "Liên hiệp"
+ #
+ rank_county_bank: "Ngân hàng"
+ rank_county_bank_ruler_male: "Chủ tịch"
+ rank_county_bank_ruler_female: "Chủ tịch"
+ #
+ rank_county_burgh_ruler_male: "Ủy viên"
+ rank_county_burgh_ruler_female: "Ủy viên"
+ rank_county_burgh: "Thị trấn"
+ rank_county_burgh_ADJ: "thành phố"
+ #
+ rank_county_city: "Thành phố"
+ #
+ rank_county_arabic: "Tiểu quốc"
+ rank_county_arabic_ruler_male: "Šayḵ"
+ rank_county_arabic_ruler_female: "Šayḵa"
+ #
+ rank_county_indian: "Thikana"
+ rank_county_indian_ruler_male: "Thakur"
+ rank_county_indian_ruler_female: "Thakurani"
+ #
+ rank_county_bishopric: "Giám mục"
+ rank_county_bishopric_ruler_male: "Giám mục"
+ rank_county_bishopric_ruler_female: "Giám mục"
+ #
+ rank_county_turkish: "$rank_duchy_turkish$"
+ rank_county_turkish_prefix: "Người vị thành niên"
+ rank_county_turkish_ruler_suffix_male: "$rank_duchy_turkish_ruler_suffix_male$"
+ rank_county_turkish_ruler_suffix_female: "$rank_duchy_turkish_ruler_suffix_female$"
+ #
+ rank_county_vietnamese: "$rank_county$"
+ rank_county_vietnamese_ruler_suffix_male: "Bá"
+ rank_county_vietnamese_ruler_suffix_male_female: "Nữ bá"
+ #
+ rank_county_tribe_haudenosaunee: "Gia tộc"
+ rank_county_tribe_haudenosaunee_ruler_male: "$rank_duchy_tribe_haudenosaunee_ruler_male$"
+ rank_county_tribe_haudenosaunee_ruler_female: "$rank_duchy_tribe_haudenosaunee_ruler_female$"
+ #
+ rank_county_tribe: "Bộ lạc"
+ rank_county_tribe_prefix: "Người vị thành niên"
+ rank_county_tribe_ADJ: "bộ lạc"
+ rank_county_tribe_ruler_male: "Thủ lĩnh"
+ rank_county_tribe_ruler_female: "Nữ tù trưởng"
+ #
+ rank_county_order_german: "Ballet"
+ rank_county_order_german_ruler_male: "Landkomtur"
+ rank_county_order_german_ruler_female: "Landkomturin"
+ #
+ rank_county_order: "Khu"
+ rank_county_order_ruler_male: "Chỉ huy"
+ rank_county_order_ruler_female: "Chỉ huy"
+ rank_county_order_ruler_male.short: "Chỉ huy."
+ rank_county_order_ruler_female.short: "Chỉ huy."
+ #
+ rank_county_theocracy_maya: "$rank_county_kuchkabal$"
+ rank_county_theocracy_maya_ruler_male: "Ah K'in"
+ rank_county_theocracy_maya_ruler_female: "$rank_county_theocracy_maya_ruler_male$"
+ #
+ #
+ rank_county_republic_maya: "$rank_county_kuchkabal$"
+ rank_county_republic_maya_ruler_male: "Batab"
+ rank_county_republic_maya_ruler_female: "$rank_county_republic_maya_ruler_male$"
+ #
+ rank_county_nahua: "$altepetl$"
+ rank_county_nahua_ruler_male: "Tlahtoāni"
+ rank_county_nahua_ruler_female: "Cihuātlahtoāni"
+ #
+ rank_county_barangay: "Barangay"
+ #
+ rank_county_thai: "Lãnh chúa"
+ rank_county_thai_ruler_male: "Chao"
+ rank_county_thai_ruler_female: "Chao"
+ #
+ rank_county_serbo_croatian: "Grofovija"
+ rank_county_serbo_croatian_ruler_male: "Grof"
+ rank_county_serbo_croatian_ruler_female: "Grofica"
+ #
+ rank_county_bulgarian: "Grafstvo"
+ rank_county_bulgarian_ruler_male: "Graf"
+ rank_county_bulgarian_ruler_female: "Grafinya"
+ #
+ rank_county_slovene: "Grofija"
+ rank_county_slovene_ruler_male: "Grof"
+ rank_county_slovene_ruler_female: "Grofica"
+ #
+ country_flavor_heir_successor: "Người kế nhiệm"
+ country_flavor_heir_successor_female: "Người kế nhiệm"
+ country_flavor_heir_tanist: "Tanist"
+ country_flavor_heir_tanist_female: "Tanist"
+ country_flavor_heir_viscount: "Tử tước"
+ country_flavor_heir_viscount_female: "Nữ Tử tước"
+ country_flavor_heir_crown_prince: "Lên ngôi"
+ country_flavor_heir_crown_prince.short: "Hoàng tử"
+ country_flavor_heir_crown_prince_female: "Thái tử phi"
+ country_flavor_heir_crown_prince_female.short: "Công chúa"
+ country_flavor_heir: "Người thừa kế"
+ country_flavor_heir_female: "Người thừa kế"
+ #
+ country_flavor_france_dauphin: "Thái tử"
+ country_flavor_france_dauphin_female: "Dauphine"
+ #
+ country_flavor_regent_head_of_the_papal_conclave: "Camerlengo của Giáo hội La Mã Thánh"
+ country_flavor_regent_head_of_the_papal_conclave_female: "Camerlengo của Giáo hội La Mã Thánh"
+ country_flavor_regent_guardian: "Người bảo vệ"
+ country_flavor_regent_guardian_female: "Người bảo vệ"
+ country_flavor_regent_administrator: "Quản trị viên"
+ country_flavor_regent_administrator_female: "Quản trị viên"
+ country_flavor_regent: "Nhiếp chính"
+ country_flavor_regent_female: "Nhiếp chính"
+ #
+ country_flavor_courtier: "Người hầu cận"
+ country_flavor_courtier_female: "Người hầu cận"
+ #
+ country_flavor_consort_united_states: "Đệ nhất phu quân"
+ country_flavor_consort_united_states_female: "Đệ nhất phu nhân"
+ country_flavor_consort: "Phu nhân"
+ country_flavor_consort_female: "Phu nhân"
+ #
+ country_flavor_parliament_jewish_theocracy: "Tòa án tối cao Do Thái"
+ country_flavor_parliament_orthodox_theocracy: "Thượng hội đồng"
+ country_flavor_parliament_catholic_theocracy: "Tòa án"
+ country_flavor_parliament_jewish: "Knesset"
+ country_flavor_parliament_pirates: "Tòa án Anh em"
+ country_flavor_parliament_bank: "Bảng"
+ country_flavor_parliament_bulgarian: "Synklit"
+ country_flavor_parliament_south_slavic: "Sabor"
+ country_flavor_parliament_georgian: "Darbazi"
+ country_flavor_parliament_indian_muslim: "Darbar"
+ country_flavor_parliament_indian_county: "Panchayat"
+ country_flavor_parliament_indian: "Hội đồng"
+ country_flavor_parliament_byzantine: "Synklētos"
+ country_flavor_parliament_romanian: "Sfat"
+ country_flavor_parliament_florence: "Priorato"
+ country_flavor_parliament_italian_monarchy: "Thượng viện"
+ country_flavor_parliament_naples: "Sedili"
+ country_flavor_parliament_venice: "Đại Hội đồng"
+ country_flavor_parliament_italian: "Consiglio"
+ country_flavor_parliament_japanese: "Kokkai"
+ country_flavor_parliament_albanian: "Kuvendi"
+ country_flavor_parliament_pashtun: "Jirga"
+ country_flavor_parliament_german_empire: "Quốc hội Đức"
+ country_flavor_parliament_swiss: "Landsgemeinde"
+ country_flavor_parliament_frisian_freedom: "Upstalsboom"
+ country_flavor_parliament_dutch_netherlands: "Staten-Generaal"
+ country_flavor_parliament_dutch_city: "Stadsraad"
+ country_flavor_parliament_dutch: "Landdag"
+ country_flavor_parliament_german_city: "Thành phố"
+ country_flavor_parliament_german: "Quốc hội"
+ country_flavor_parliament_usa: "Quốc hội"
+ country_flavor_parliament_breton: "Breujoù"
+ country_flavor_parliament_welsh: "Cynulliad"
+ country_flavor_parliament_turkish: "Đi văng"
+ country_flavor_parliament_ruthenian: "Rada"
+ country_flavor_parliament_catalan: "Corts"
+ country_flavor_parliament_occitan: "Quốc hội"
+ #
+ country_flavor_parliament_portuguese_parliament: "Cortes-Gerais"
+ country_flavor_parliament_cortes: "Cortes"
+ country_flavor_parliament_veche: "Veche"
+ country_flavor_parliament_icelandic: "Mọi thứ"
+ country_flavor_parliament_tynwald: "Tynwald"
+ country_flavor_parliament_riksdag: "Quốc hội"
+ country_flavor_parliament_sejm: "Sejm"
+ country_flavor_parliament_uijeongbu: "Uijeongbu"
+ country_flavor_parliament_senate: "Thượng viện"
+ country_flavor_parliament_french_republic: "Assemblée Nationale"
+ country_flavor_parliament_french_parliament: "États Généraux"
+ country_flavor_parliament_french_council: "Conseil"
+ country_flavor_parliament_irish_modern: "Oireachtas"
+ country_flavor_parliament_irish_council: "Feis"
+ country_flavor_parliament_irish: "Dáil"
+ country_flavor_parliament_basque: "Gorteak"
+ country_flavor_parliament_french: "Nghị viện"
+ country_flavor_parliament_rogati: "Rogati"
+ country_flavor_parliament_duma: "Duma"
+ country_flavor_parliament_tagsatzung: "Tagsatzung"
+ country_flavor_parliament_hluttaw: "Hluttaw"
+ country_flavor_parliament_parlamento: "Parlamento"
+ country_flavor_parliament_tshogdu: "Tshogdu"
+ country_flavor_parliament_sansad: "Sansad"
+ country_flavor_parliament_majlis: "Majlis"
+ country_flavor_parliament_landtag: "Quốc hội"
+ country_flavor_parliament_folketing: "Folketing"
+ country_flavor_parliament_storting: "Storting"
+ country_flavor_parliament_althing: "Mọi thứ"
+ country_flavor_parliament_seimas: "Seimas"
+ country_flavor_parliament_mejlis: "Mejlis"
+ country_flavor_parliament_orszaggyules: "Országgyűlés"
+ country_flavor_parliament_kurultai: "Kurultai"
+ country_flavor_parliament_upstalboom: "Upstallesbâm"
+ country_flavor_parliament_arabic: "Shūrā"
+ country_flavor_parliament_czechslovak: "Zemský Sněm"
+ country_flavor_parliament_scots: "Pairlament"
+ country_flavor_parliament_council_scots: "Hội đồng"
+ country_flavor_parliament_council: "Hội đồng"
+ country_flavor_parliament: "Quốc hội"
+ #
+ country_flavor_court: "Tòa án"
+ #
+ country_flavor_cabinet: "Tủ"
+ #
+ country_flavor_cabinet_holder: "Bộ trưởng"
+ #
+ country_flavor_official_swedish: "Sương mù"
+ country_flavor_official_monarchy: "Thẩm phán"
+ country_flavor_official: "Chính thức"
+ #
+ rank_county_kanem_ruler_male: "$rank_duchy_kanem_ruler_male$"
+ rank_county_kanem: "$rank_county$"
+ #
+ rank_county_mali: "$rank_county$"
+ rank_county_mali_ruler_male: "Mansa"
+ #
+ rank_county_inca: "$rank_county$"
+ rank_county_inca_ruler_male: "Auqui"
+ rank_county_inca_ruler_female: "Coya"
+ #
+ rank_county_aymara: "$rank_county$"
+ rank_county_aymara_ruler_male: "Cinchi"
+ #
+ rank_county_jurchen: "$rank_county$"
+ rank_county_jurchen_ruler: "Beile"
+ #
+ country_rank_cossacks_reform: "Hetmanate"
+ country_rank_cossacks_reform_ruler: "Hetman"
+ #
+ rank_victual_brothers: "Victual Brothers"
+ #
+ country_rank_empire_cossacks_reform: "Đại Hetmanate"
+ country_rank_empire_cossacks_reform_ruler: "Đại tướng"
+ ##############################################################
+ #
+ # Long Country Name
+ pop_country: "$ADJ$ Mọi người"
+ 
+ republic_rank_county_trade_company_full: "$NAME$ Công ty thương mại"
+ republic_rank_duchy_trade_company_full: "$NAME$ Công ty thương mại"
+ republic_rank_kingdom_trade_company_full: "$NAME$ Công ty thương mại"
+ republic_rank_empire_trade_company_full: "$NAME$ Công ty thương mại"
+ #
+ rank_county_abbey: "$rank_duchy_abbey$"
+ rank_county_abbey_ruler_male: "$rank_duchy_abbey_ruler_male$"
+ rank_county_abbey_ruler_female: "$rank_duchy_abbey_ruler_female$"
+ 
+ 
+ monarchy: "Chế độ quân chủ"
+ tribe: "Bộ lạc"
+ steppe_horde: "Bầy thảo nguyên"
+ republic: "Cộng hòa"
+ theocracy: "Chế độ thần quyền"
+ #
+ # Ranks
+ country_rank_effects_list_title: "[CountryRank.GetNameWithNoTooltip] có các tác dụng sau:"
+ rank_empire_desc: "Đây là cấp bậc cao nhất [country_rank|e] và đại diện cho cấp bậc uy tín hoặc quyền lực nhất [countries|e] trên thế giới."
+ rank_kingdom_desc: "Đây là [country_rank|e] đại diện cho [countries|e] lớn hơn. Chúng có nhiều [provinces|e] và có thể phát ra một lượng năng lượng đáng kể."
+ rank_duchy_desc: "[country_rank|e] Đây là một [country|e] nhỏ đến trung bình, thường có một [province|e] duy nhất, nhưng nó lớn hơn hoặc đông dân hơn một $rank_county$."
+ rank_county_desc: "[country_rank|e] này đại diện cho [countries|e] nhỏ nhất. Thường là những người chỉ có một [location|e]. Một bộ lạc nhỏ thường cũng có thể được đại diện bởi thứ hạng này."
+ #
+ #
+ government_type_list_title: "[GovernmentType.GetNameWithNoTooltip] cho phép những điều sau:"
+ government_type_list: "[advances|e]: #placeholder XX #!\n[laws|e]: #placeholder XX #!\n[policies|e]: #placeholder XX #!\n[heir_selections|e]: #placeholder XX #!\n[estate_privileges|e]: #placeholder XX #!"
+ government_type_list_advances_row: "[advances|e]: $VAL$"
+ government_type_list_heir_selection_row: "[heir_selections|e]: $VAL$"
+ government_type_list_laws_row: "[laws|e]: $VAL$"
+ government_type_list_policies_row: "[policies|e]: $VAL$"
+ monarchy_desc: "Một $monarchy$ là một [government_type|e] dựa trên nguyên tắc chủ quyền cá nhân không chia cắt, trong đó [ruler|e] là người đứng đầu trong số giới tinh hoa. [heir|e] thường được xác định bởi [dynasty|e] của $game_concept_monarch$ và trong hầu hết các trường hợp, họ trị vì suốt đời. \n\n$game_concept_monarchs$ có thể sử dụng [royal_marriages|e] để đảm bảo [alliances|e], và thậm chí có thể thừa kế [countries|e] nước ngoài thông qua [personal_unions|e]. Tuy nhiên, việc kế vị thường là một vấn đề rắc rối, và các chế độ quân chủ có thể dễ dàng rơi vào [regencies|e] hoặc chịu ảnh hưởng của $game_concept_dynasties$ nước ngoài."
+ republic_desc: "Một $republic$ là một [government_type|e] nơi [rulers|e] được [election|e] lựa chọn để làm đại diện cho toàn thể công dân trong một khoảng thời gian nhất định. Tùy thuộc vào [heir_selection|e], $game_concept_ruler$ có thể thuộc bất kỳ [estates|e] nào. \n\nSức mạnh của các thể chế chính trị khiến các nước Cộng hòa có khả năng chống chịu tốt hơn với các vấn đề thừa kế, nhưng tính chất ít mang tính cá nhân hơn của việc cai trị hạn chế các công cụ ngoại giao mà họ có. Do đó, [dynasties|e] đóng vai trò ít quan trọng hơn và các nước Cộng hòa không thể hưởng lợi từ [royal_marriages|e]."
+ theocracy_desc: "Một $theocracy$ là một [government_type|e] dựa trên nguyên tắc chủ quyền thiêng liêng, trong đó [ruler|e] được ban hành từ những người phục vụ đức tin và các vấn đề thế tục được đặt dưới quyền lực tôn giáo.\n\n$game_concept_rulers$ thường được chọn để cai trị suốt đời bởi một số hình thức [election|e], cho phép chuyển giao quyền lực ít gây xáo trộn hơn."
+ steppe_horde_desc: "Một $steppe_horde$ là một [government_type|e] dựa trên sức mạnh quân sự của [ruler|e] nó. Người thân của $game_concept_ruler$ hiện tại có cơ hội cao hơn để trở thành [heir|e], nhưng thâm niên và [abilities|e] cá nhân cũng được đánh giá cao. \n\n$game_concept_rulers$ được xuất phát từ các thành viên ưu tú của xã hội và sẽ chỉ giữ được lòng trung thành của những người cùng đẳng cấp miễn là họ chứng tỏ được khả năng chinh phục, tàn phá và cướp bóc các [countries|e] lân cận. Vì vậy, sự kế vị là một sự kiện trọng đại đối với một $steppe_horde$, và thậm chí có thể dẫn đến sự sụp đổ nếu $game_concept_ruler$ mới không thể chứng tỏ được sức mạnh của mình."
+ tribe_desc: "Một $tribe$ là một [government_type|e] nơi quyền lực chính trị được cấu trúc trước hết và trên hết dựa trên khái niệm về quan hệ họ hàng, dù là huyết thống trực tiếp hay tổ tiên được nhận thức.\n\n[dynasties|e] và do đó, các mối quan hệ gia đình là vô cùng quan trọng khi xác định [heir|e], những người sẽ luôn thuộc tầng lớp ưu tú của xã hội, nhưng rất thường xuyên thâm niên, [abilities|e] cá nhân và tài năng quân sự cũng được đánh giá cao."
+ estate_privilege_description_tt: "Không thể xóa do:\n[UIAction.GetDescription]"
+
+ #
+ #Types & Titles
+ monarchy_consort_male: "Hoàng tử phu quân"
+ monarchy_consort_female: "Hoàng hậu phu nhân"
+
+ # special subject
+ monarchy_male_colonial_nation: "Thống đốc"
+ monarchy_female_colonial_nation: "Thống đốc"
+ #
+ republic_male_VEN_rank_empire: "Đại Doge"
+ republic_male_VEN_rank_kingdom: "Công tước Serene"
+ republic_male_VEN_rank_duchy: "Doge"
+ republic_male_VEN_rank_county: "Doge"
+ republic_female_VEN_rank_empire: "Đại Công nương"
+ republic_female_VEN_rank_kingdom: "Serene Dogaressa"
+ republic_female_VEN_rank_duchy: "Dogaressa"
+ republic_female_VEN_rank_county: "Dogaressa"
+ republic_male_HSA_rank_empire: "Ältermann"
+ republic_male_HSA_rank_kingdom: "Ältermann"
+ republic_male_HSA_rank_duchy: "Ältermann"
+ republic_male_HSA_rank_county: "Ältermann"
+ #
+ republic_male_rank_county_pirate_brethren_reform: "Đội trưởng"
+ republic_female_rank_county_pirate_brethren_reform: "Đội trưởng"
+ republic_female_rank_county_pirate_brethren_reform_catalan_dialect: "Capità"
+ republic_male_rank_county_pirate_brethren_reform_catalan_dialect: "Capità"
+ republic_female_rank_county_pirate_brethren_reform_english_language: "Đội trưởng"
+ republic_male_rank_county_pirate_brethren_reform_english_language: "Đội trưởng"
+ republic_female_rank_county_pirate_brethren_reform_french_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_french_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_german_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_german_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_north_italian_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_north_italian_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_occitan_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_occitan_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_portuguese_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_portuguese_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_south_italian_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_south_italian_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_spanish_language: "Đại úy"
+ republic_male_rank_county_pirate_brethren_reform_spanish_language: "Đại úy"
+ republic_female_rank_county_pirate_brethren_reform_scandinavian_language: "Kapten"
+ republic_male_rank_county_pirate_brethren_reform_scandinavian_language: "Kapten"
+ #
+ republic_male_rank_duchy_pirate_brethren_reform: "Đô đốc"
+ republic_female_rank_duchy_pirate_brethren_reform: "Đô đốc"
+ #
+ republic_male_rank_kingdom_pirate_brethren_reform: "Đô đốc"
+ republic_female_rank_kingdom_pirate_brethren_reform: "Đô đốc"
+ #
+ #
+ monarchy_male_rank_empire_celtic_traditions_reform: "Vua tối cao"
+ monarchy_male_rank_kingdom_celtic_traditions_reform: "Nhà vua"
+ monarchy_male_rank_duchy_celtic_traditions_reform: "Trưởng"
+ monarchy_male_rank_county_celtic_traditions_reform: "Trưởng"
+ monarchy_male_rank_kingdom_celtic_traditions_reform_brythonic_language: "Brenin"
+ monarchy_female_rank_kingdom_celtic_traditions_reform_brythonic_language: "Brenhines"
+ monarchy_male_rank_duchy_celtic_traditions_reform_brythonic_language: "Twysog"
+ monarchy_female_rank_duchy_celtic_traditions_reform_brythonic_language: "Tywysoges"
+ monarchy_male_celtic_traditions_reform_gaelic_language: "Thủ tướng"
+ monarchy_female_celtic_traditions_reform_gaelic_language: "Thủ tướng"
+ monarchy_female_celtic_traditions_reform: "Nữ tù trưởng"
+ monarchy_male_celtic_traditions_reform: "Thủ lĩnh"
+ #
+ #

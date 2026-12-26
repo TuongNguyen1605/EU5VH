@@ -1,0 +1,23 @@
+﻿l_english: 
+
+ d008_flavor_byz.1.title: "Lời hứa giả kim thuật"
+ d008_flavor_byz.1.entry: "$d008_flavor_byz.1.title$"
+ d008_flavor_byz.1.desc: "Trước đây, Lửa Hy Lạp được biết đến khắp Địa Trung Hải và thậm chí xa hơn nữa, và được tất cả các hải quân của kẻ thù khiếp sợ đến mức trở thành huyền thoại. Khả năng cháy nóng hơn bất kỳ ngọn lửa nào, kể cả trên mặt nước, và việc không thể dập tắt bằng các phương pháp thông thường có nghĩa là nó có thể biến bất kỳ con tàu nào thành tro bụi gần như ngay lập tức. Việc sản xuất nó luôn là một bí mật được giữ kín ở đất nước chúng ta, nhưng than ôi, thời gian đã khiến kiến thức này cũng bị thất truyền, và chúng ta thấy mình không thể sản xuất nó như trước nữa. \n\n Giờ đây, một trong những nhà giả kim nổi tiếng nhất của chúng ta, [target_artist.GetName], đảm bảo với chúng ta rằng [target_artist.GetSheHe] có khả năng khôi phục công thức đã mất và sao chép nó. Nếu điều đó thực sự đúng, chúng ta có thể trang bị lại hạm đội của mình bằng ngọn lửa chết người này. Cả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng ta đều rất hào hứng với tin này, mặc dù để thực sự phát triển nó, [target_artist.GetNameWithNoTooltip] cần chúng ta một số tiền cho [target_artist.GetHerHis] các thí nghiệm."
+ d008_flavor_byz.1.a: "[target_artist.GetSheHe|U] sẽ có bất cứ thứ gì [target_artist.GetSheHe] cần!"
+ d008_flavor_byz.1.b: "Hải quân của chúng ta hiện đã đủ mạnh, không cần đến những ảo tưởng trong quá khứ."
+ d008_flavor_byz.1.a.tt: "[target_artist.GetName] sẽ tiến hành các thí nghiệm để tìm kiếm công thức của Lửa Hy Lạp"
+
+ d008_flavor_byz.2.title: "Cuộc tìm kiếm lửa"
+ d008_flavor_byz.2.desc: "Đã một thời gian kể từ khi [target_artist.GetName] ẩn náu [target_artist.GetHerselfHimself] trong phòng thí nghiệm [target_artist.GetHerHis] để tìm kiếm công thức Lửa Hy Lạp, nhưng cho đến nay, kết quả duy nhất [target_artist.GetSheHe] đạt được chỉ là một loạt vụ nổ về đêm và một vài lông mày bị cháy. [target_artist.GetHerHis|U] Sự thiếu năng lực rõ ràng của [target_artist.GetSheHe] đã khiến nhiều người nghi ngờ liệu [target_artist.GetHerHis] có thực sự thành công trong nỗ lực này hay không, trong khi [target_artist.GetSheHe] đảm bảo với chúng ta [target_artist.GetSheHe] rằng [target_artist.GetSheHe] đang ở ngưỡng cửa của một bước đột phá, và chỉ cần thêm một chút thời gian và tiền bạc nữa là đạt được điều đó."
+ d008_flavor_byz.2.a: "Rất tốt, hãy cung cấp thêm tiền cho [target_artist.GetHerHim]."
+ d008_flavor_byz.2.b: "Chúng ta đã quá đủ với những ảo tưởng như vậy rồi."
+ d008_flavor_byz.2.a.tt: "[target_artist.GetName] sẽ tiếp tục [target_artist.GetHerHis] tìm kiếm công thức của Lửa Hy Lạp"
+
+ d008_flavor_byz.3.title: "Lửa Hy Lạp"
+ d008_flavor_byz.3.desc: "Nhiều đêm, người dân [ROOT.GetCountry.GetCapital.GetName] bị quấy rầy trong giấc ngủ vì những vụ nổ do các thí nghiệm của [target_artist.GetName] gây ra. Nhiều lần [target_artist.GetHerselfHimself] bị bỏng trong những vụ nổ đó, nhưng tất cả những khó khăn ấy đã được đền đáp. Sau nhiều lần thử và sai, [target_artist.GetSheHe] đã thành công trong việc tái tạo Lửa Hy Lạp một cách đáng tin cậy như được mô tả trong các ghi chép lịch sử. Giờ đây, chúng ta có thể mở rộng sản xuất và trang bị nó cho các tàu của mình. Mặc dù chúng ta vẫn sẽ giữ bí mật công thức và quy trình sản xuất chính xác của nó, nhưng lần này chúng ta phải đảm bảo rằng chính mình sẽ không quên cách chế tạo nó một lần nữa."
+ d008_flavor_byz.3.a: "Một lần nữa, hải quân [ROOT.GetCountry.GetAdjectiveWithNoTooltip] sẽ đốt cháy biển cả!"
+ unlocked_greek_fire_tt: "Chúng ta có quyền truy cập vào [ShowUnitDefinitionName('n_greek_fire_galley_renaissance')], [ShowUnitDefinitionName('n_greek_fire_galley_discovery')], [ShowUnitDefinitionName('a_greek_fire_renaissance_infantry')] và [ShowUnitDefinitionName('a_greek_fire_discovery_infantry')] [unit_types|e]"
+ 
+ d008_flavor_byz.4.title: "Cuộc tìm kiếm của [target.GetNameWithNoTooltip] đã kết thúc"
+ d008_flavor_byz.4.desc: "Sự qua đời đột ngột của [target.GetName] thật không may đã khiến [target.GetHerHis] cuộc tìm kiếm Lửa Hy Lạp trở nên dang dở. Các đệ tử của [target.GetHerHis|U] và các nhà giả kim nổi tiếng khác đã xem xét các ghi chép của [target.GetHerHis] để xem liệu [target.GetHerHis] nghiên cứu có thể được cứu vãn và tiếp tục hay không, nhưng than ôi, [target.GetHerHis] các thí nghiệm dường như cứ loanh quanh mà không có gì cụ thể để nắm bắt. Do đó, Lửa Hy Lạp sẽ mãi mãi là một bí ẩn được chôn vùi trong lịch sử."
+ d008_flavor_byz.4.a: "Ồ... thôi kệ đi..."
