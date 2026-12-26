@@ -259,3 +259,72 @@ hellenism_religion.25.b: "Chúng ta sẽ chiến thắng mà chẳng cần trò 
 we_will_win_the_ongoing_conflict_without_gods_tt: "Chúng ta sẽ không dựa vào mê tín thần linh để giành thắng lợi trong cuộc xung đột hiện tại"
 hellenism_religion.26.title: "Lời khẩn cầu tới [target_god.GetNameWithNoTooltip]"
 hellenism_religion.26.desc: "Khói hương nghi ngút, thánh ca vang lừng, bàn thờ chưa từng thiếu lễ vật. Các tư tế tuyên bố lòng thành kính của chúng ta đã thấu đến Olympus, và nhờ những nỗ lực ấy, chư thần giờ đây ở gần đến mức có thể đáp lời.\n\nSong thần linh chẳng bao giờ ban ân huệ mà không kèm điều kiện. Nếu giờ đây chúng ta cầu xin một phúc lành, phải chấp nhận rằng [target_god.GetName] có thể đòi hỏi một cái giá, và lời đáp có thể làm đổi thay vận mệnh [ROOT.GetCountry.GetFlavorRank] của chúng ta theo những cách không thể lường trước."
+hellenism_religion.26.a: "Hãy để [target_god.GetNameWithNoTooltip] đáp lời."
+hellenism_religion.26.b: "Chúng ta sẽ không mời gọi sự phán xét của họ."
+gods_reward_our_piety_tt: "[target_god.GetName] ban thưởng lòng mộ đạo của chúng ta bằng [gold|e]"
+gods_imbue_stability_tt: "Ân huệ của [target_god.GetName] gia tăng [stability|e] của chúng ta"
+gods_sent_capable_character_tt: "Thông qua [target_character_2.GetName], [target_god.GetName] sẽ hiển linh"
+hellenism_religion.27.title: "Nghịch lý của triết gia"
+hellenism_religion.27.desc: "Một triết gia sắc sảo và đanh thép tên là [target_character.GetName] bắt đầu thuyết giảng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], biến điều chắc chắn thành hoài nghi qua từng lời nói. Các triều thần tụ tập lắng nghe, nửa thích thú nửa bất an, khi ngay cả những chân lý giản đơn cũng bị tháo rời như từng sợi chỉ trên tấm áo.
+
+Trí tuệ có thể là ân phúc, song cũng có thể trở thành điều phiền toái khi nó không chịu cúi mình. Nếu dung dưỡng nhà tư tưởng này, [ROOT.GetCountry.GetGovernment.GetCourtTitle] có thể trở nên minh triết hơn, hoặc cũng có thể sinh lòng bất mãn, bởi tư tưởng vốn thường lan xa khỏi những đại sảnh đầu tiên dung chứa chúng."
+hellenism_religion.27.a: "Hãy để cuộc tranh luận tiếp diễn."
+hellenism_religion.27.b: "Đủ những lời bí hiểm rồi. Hãy trục xuất [target_character.GetHerHim]."
+hellenism_religion.28.title: "Minh triết của [ShowGodNameWithNoTooltip('athena_god')]"
+hellenism_religion.28.desc: "Trong thời bình, tham vọng lắng xuống và sự thận trọng trỗi dậy; các tư tế thường xuyên nhắc đến [ShowGodName('athena_god')]. Họ quả quyết rằng minh triết không chỉ là một đức hạnh, mà còn là vũ khí, và vũ khí ấy được rèn giũa tốt nhất khi [ROOT.GetCountry.GetFlavorRank] không bị chiến tranh làm xao nhãng.
+
+Một đề án được đệ trình, tốn kém song hợp lẽ, hứa hẹn lập lại trật tự nơi lãng phí và đem đến sự sáng tỏ nơi hoài nghi. Nếu khước từ, chúng ta có thể giữ lại ngân khoản, nhưng [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ không quên việc chúng ta ngoảnh mặt trước lời khuyên của một nữ thần."
+hellenism_religion.28.a: "Hãy trả giá cho minh triết."
+hellenism_religion.28.b: "Chúng ta chẳng cần nữ thần nào suy nghĩ thay mình."
+because_athena_omen_active_desc: "Do [omen|e] của [ShowGodName('athena_god')] hiện đang có hiệu lực, hiệu quả sẽ tỷ lệ theo [religious_unity|e] của chúng ta"
+if_athena_omen_was_active_tt: "Nếu [omen|e] của [ShowGodName('athena_god')] đang có hiệu lực, lợi ích từ [event_option|e] này sẽ lớn hơn"
+our_denial_angers_the_clergy_tt: "Sự khước từ của chúng ta ắt sẽ khiến [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] nổi giận"
+hellenism_religion.29.title: "[target_god.GetNameWithNoTooltip] đòi hỏi hiến tế"
+hellenism_religion.29.desc: "Các tư tế xuất hiện với vẻ mặt nghiêm trọng và giọng nói khẩn thiết, quả quyết rằng sự bất mãn của thần linh đang bao trùm [ROOT.GetCountry.GetFlavorRank] của chúng ta. Họ cho rằng các điềm báo đã quá rõ ràng, và chỉ có hiến tế [target_god.GetName] mới có thể khôi phục ân sủng trước khi bất hạnh hóa thành đại họa.
+
+Vàng là lễ vật giản đơn nhất, có thể dâng lên không chút do dự, song Olympus hiếm khi chỉ hài lòng với tiền bạc. Nếu chọn một lễ hiến tế tốn kém hơn, chúng ta có thể được ban nhiều ân huệ hơn, nhưng cũng sẽ để lại những vết thương trên đất đai, và dân chúng sẽ ghi nhớ kẻ đã ra lệnh ấy."
+hellenism_religion.29.a: "Dâng vàng lên bàn thờ."
+hellenism_religion.29.b: "Hãy để chính đất đai gánh chịu tổn thất."
+hellenism_religion.29.c: "Chúng ta khước từ đòi hỏi này."
+hellenism_religion.30.title: "Giáo phái của kẻ lính đánh thuê"
+hellenism_religion.30.desc: "Những lời đồn kỳ lạ nổi lên từ [target_province.GetName], được lữ khách truyền đi và cư dân địa phương lo âu nhắc lại. Một giáo phái đã hình thành trong bóng tối, tôn sùng lý tưởng lính đánh thuê, đề cao sức mạnh trên hết và chiêu mộ tín đồ bằng những nghi lễ bí mật cùng lời hứa bảo hộ. Một trong những thủ lĩnh của họ, [target_character.GetName], đã đứng ra, mong muốn bước vào chính trường của [ROOT.GetCountry.GetFlavorRank] chúng ta và thay mặt giáo phái lên tiếng với tư cách một cựu mysthios, cho rằng lòng tận tụy của họ có thể được dùng làm lợi thế.
+
+Tuy nhiên, những lời thì thầm trong bóng tối đã phơi bày mưu đồ thống trị bí mật của giáo phái, cùng cơn khát quyền lực không đáy. Nếu tiếp nhận họ, chúng ta có thể gia tăng ảnh hưởng tại những nơi đức tin suy yếu, nhưng cũng có thể đưa mầm mục ruỗng ẩn giấu vào tận trung tâm [ROOT.GetCountry.GetGovernment.GetCourtTitle] của mình."
+hellenism_religion.30.a: "Cho phép họ gia nhập, nhưng phải giám sát chặt chẽ."
+hellenism_religion.30.b: "Đẩy chúng trở lại bóng tối."
+cult_operates_shadows_tt: "Giáo phái sẽ tiếp tục hoạt động trong bóng tối..."
+hellenism_religion.empty: ""
+hellenism_religion.32.title: "Cội nguồn của vạn hữu"
+hellenism_religion.32.desc: "Một triết gia tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã hoàn thành một trước tác đầy tham vọng hiếm có. Bằng văn phong chừng mực mà kiên định, [target_character.GetSheHe] lập luận rằng nguyên lý đầu tiên — nguồn cội từ đó mọi vị thần và toàn thể tạo vật tuôn trào, tựa ánh sáng phát ra từ mặt trời bất tận — không phải một vị thần giữa muôn thần, mà chính là nền tảng của thần tính. [target_character.GetSheHe] khẳng định thần điện truyền thống vẫn hiện hữu, song mỗi vị thần đều là một phương diện, một sự hiển lộ của nguồn cội duy nhất không thể diễn tả ấy: trật tự tuôn thành trí tuệ, trí tuệ thành linh hồn, linh hồn thành vật chất.
+
+Trước tác đã được sao chép khắp [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Tư tưởng trong đó đã thành sinh khí, và chúng sẽ lan truyền dù chúng ta có hành động hay không."
+hellenism_religion.32.a: "Đặt làm nhiều bản sao và phổ biến rộng rãi."
+hellenism_religion.32.b: "Hãy để tư tưởng tự chứng minh giá trị."
+hellenism_religion.33.title: "Vấn đề Kitô giáo"
+hellenism_religion.33.desc: "Một giám mục uyên bác đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], không mang theo gươm giáo hay oán hận — chỉ mang theo những câu hỏi. [target_character.GetName] đã dành trọn đời mình cho triết học Platon và điềm tĩnh quả quyết rằng Thiên Chúa của người Kitô giáo và nguyên lý đầu tiên của các triết gia chỉ là một. [target_character.GetSheHe] lập luận rằng Chúa Ba Ngôi chẳng qua chính là bộ ba Đấng Nhất Thể, Nous và Linh hồn, được khoác lên bằng những danh xưng khác nhau.
+
+Lập luận ấy không phải không có sức thuyết phục, và [target_character.GetSheHe] nói bằng sự điềm đạm cẩn trọng của người đã nghe qua mọi phản biện. Dù chúng ta tiếp nhận hay khước từ, chuyến viếng thăm của [target_character.GetHerHis] sẽ không thể trôi qua vô thanh vô tức, cả tại [ROOT.GetCountry.GetCapital.GetName] lẫn những miền xa xôi."
+hellenism_religion.33.a: "Hoan nghênh cuộc đối thoại. Tư tưởng chẳng phải dịch bệnh."
+hellenism_religion.33.b: "Bác bỏ sự đồng nhất ấy. Nguyên lý đầu tiên không phải Thiên Chúa của họ."
+hellenism_religion.34.title: "Linh hồn thế giới"
+hellenism_religion.34.desc: "Các triết gia tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang bàn luận về Linh hồn thế giới — sự hiển lộ của nguyên lý đầu tiên, tuôn chảy qua mọi tạo vật sống, tiếp sinh khí cho đồng ruộng và sông ngòi, thân thể và hơi thở. Họ lập luận rằng hai vị thần lớn nên được hiểu không phải là những đấng cai quản biển cả và bầu trời, mà là hai phương diện song hành của Linh hồn ấy: sức mạnh vận động trong vạn vật rồi luôn trở về nguồn cội.
+
+Tại [target_province.GetName], nơi mùa màng thuận lợi, dân chúng dường như cảm nhận lập luận này tận trong xương tủy. Đất đai hào phóng ban phát, và các triết gia cho rằng đó chính là Thiên mệnh hiển hiện — Linh hồn thế giới hòa hợp với Đấng Nhất Thể."
+hellenism_religion.34.a: "Đặt soạn những trước tác về việc chăm nom đất đai. Chăm sóc đất đai cũng là chăm sóc Linh hồn."
+hellenism_religion.34.b: "Công bố một tuyên cáo thần học. Hãy ghi chép giáo lý thành văn."
+hellenism_religion_34_work_of_art: "Psyche Kosmou"
+hellenism_religion_34_work_of_art_desc: "Một công trình nghiên cứu thần học về triết học Platon, lập luận rằng Linh hồn thế giới là sinh lực của mọi sinh vật, tuôn chảy qua thiên nhiên rồi trở về nguồn cội trong Đấng Nhất Thể."
+hellenism_religion.35.title: "Linh hồn thăng hoa"
+hellenism_religion.35.desc: "Tin tức truyền đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] rằng [target_character.GetName], triết gia có trước tác âm thầm định hình tư tưởng của cả một thế hệ, đang hấp hối. Trong những tuần cuối đời, [target_character.GetSheHe] không ngừng truyền dạy — không qua sách vở mà bằng sự chiêm nghiệm trực tiếp, diễn giải cẩn trọng ba giai đoạn thăng tiến: trước hết là linh hồn lìa bỏ vật chất, kế đến là năng lực lý trí hòa hợp với Nous, và cuối cùng — đến đây, giọng [target_character.GetHerHis] gần như chìm vào im lặng — là khoảnh khắc hợp nhất với chính Đấng Nhất Thể, vượt lên trên mọi tư tưởng, vượt lên trên cả tồn tại.
+
+Quân vương đã được mời đến chứng kiến. [target_character.GetName] chỉ yêu cầu rằng giáo huấn này không bị thất truyền."
+hellenism_religion.35.a: "Ghi chép và phổ biến những lời cuối cùng của [target_character.GetHerHis]."
+hellenism_religion.35.b: "Lập một học viện mang tên [target_character.GetHerHis]."
+target_character_ascends_to_the_one_tt: "[target_character.GetName] ra đi thanh thản, sau khi đã truyền đạt mọi điều có thể nói thành lời."
+hellenism_religion.36.title: "Phe phục hưng tín ngưỡng Olympus"
+hellenism_religion.36.desc: "Không phải mọi người trong [ROOT.GetCountry.GetFlavorRank] đều chấp nhận nền thần học mới. Một phe phái trong [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] — công khai do [target_character.GetName] lãnh đạo — ngày càng lớn tiếng phản đối. Lập luận của họ giản dị và xuất phát từ cảm xúc hơn là lý trí: dân chúng cần Zeus, Athena, Ares và Poseidon. Không phải những biểu tượng. Không phải những sự hiển lộ. Cũng không phải những phương diện của một nguyên lý huyền nhiệm chẳng thể gọi tên, cầu khẩn hay làm đẹp lòng. Họ cần các vị thần Olympus với dung mạo, đền thờ và khát vọng hiến tế của mình.
+
+Đấng Nhất Thể trừu tượng, [target_character.GetSheHe] tuyên bố, không thể nghe thấy chúng ta. Các vị thần xưa thì có thể. [target_character.GetName] công khai thỉnh cầu bãi bỏ giáo lý Nhất nguyên và khôi phục việc thờ phụng truyền thống."
+hellenism_religion.36.a: "Bảo vệ giáo lý. Dẹp tan phe phái ấy."
+hellenism_religion.36.b: "Cho phép một cuộc biện luận chính thức. Hãy để cả hai bên lên tiếng."
+hellenism_religion.36.c: "Bãi bỏ giáo lý Nhất nguyên. Trở về với tín ngưỡng Olympus."
