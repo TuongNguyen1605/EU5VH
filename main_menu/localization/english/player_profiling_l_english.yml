@@ -1,15 +1,15 @@
 ﻿l_english:
  PLAYER_PROFILING_WELCOME_HEADER: "Chào mừng đến với #italic Europa Universalis V#!!"
- PLAYER_PROFILING_WELCOME: "#italic Europa Universalis V#! là trò chơi đại chiến lược lấy lịch sử làm bối cảnh, xoay quanh vận mệnh các quốc gia vào cuối thời Trung Cổ và đầu thời Cận Đại. Các nước tranh giành quyền lực toàn cầu qua chiến tranh, ngoại giao, thuộc địa hóa và những biến chuyển xã hội, kinh tế.\n\nNếu bạn mới làm quen với #italic Europa Universalis#! và các cơ chế của trò chơi, hãy chọn một trong những #W $PLAYER_PROFILING_BT$#!.\n\nNếu đã là một nhà lãnh đạo dày dạn kinh nghiệm và muốn bỏ qua hướng dẫn, hãy chọn #W $PLAYER_PROFILING_START_NEW_GAME_BT$#!."
+ PLAYER_PROFILING_WELCOME: "#italic Europa Universalis V#! là trò chơi đại chiến lược lấy lịch sử làm bối cảnh, xoay quanh vận mệnh các quốc gia vào cuối thời Trung Cổ và đầu thời Cận Đại. Các nước tranh giành quyền lực toàn cầu qua chiến tranh, ngoại giao, thuộc địa hóa và những biến chuyển xã hội, kinh tế.\n\nNếu mới làm quen với #italic Europa Universalis#! và các cơ chế của trò chơi, hãy chọn một trong những #W $PLAYER_PROFILING_BT$#!.\n\nNếu đã là nhà lãnh đạo dày dạn kinh nghiệm và muốn bỏ qua hướng dẫn, hãy chọn #W $PLAYER_PROFILING_START_NEW_GAME_BT$#!."
  PLAYER_PROFILING_PLAY: "Chơi"
  PLAYER_PROFILING_COUNTRY_DESC: "Trọng tâm quốc gia"
 
  PLAYER_PROFILING_BT: "Quốc gia được đề xuất"
  PLAYER_PROFILING_BT_2: "Chơi với quốc gia được đề xuất"
- PLAYER_PROFILING_STAGE1_TITLE: "Bạn tự đánh giá trình độ của mình trong các trò chơi chiến thuật như thế nào?"
+ PLAYER_PROFILING_STAGE1_TITLE: "Trình độ của người chơi với thể loại chiến lược ở mức nào?"
  PLAYER_PROFILING_STAGE3_TITLE: "Các quốc gia được đề xuất năm 1337"
 
- PLAYER_PROFILING_STAGE1_NEXT_STAGE: "Chọn lối chơi bạn yêu thích"
+ PLAYER_PROFILING_STAGE1_NEXT_STAGE: "Tiếp tục chọn LỐI CHƠI ưa thích"
  PLAYER_PROFILING_START_NEW_GAME: "Mở bản đồ thế giới và chọn quốc gia bất kỳ, với độ khó và luật chơi tùy chỉnh"
  PLAYER_PROFILING_START_NEW_GAME_BT: "Chọn quốc gia bất kỳ"
 
@@ -55,7 +55,7 @@
  PLAYER_RUN_PLAYTHROUGHT_DESC: "Hướng dẫn nhập môn kéo dài vài phút, giới thiệu những cơ chế cơ bản của #italic Europa Universalis V#!.\n\nBạn có thể bỏ qua bất cứ lúc nào hoặc bắt đầu lại hướng dẫn tại đây."
  PLAYER_STOP_PLAYTHROUGHT: "Thoát"
  PLAYER_STOP_PLAYTHROUGHT_TITLE: "Thoát hướng dẫn nhập môn"
- PLAYER_STOP_PLAYTHROUGHT_DESC: "Thoát hướng dẫn nhập môn sẽ làm mất tiến trình hiện tại.\n\nLưu ý: Bạn có thể bắt đầu lại hướng dẫn bất cứ lúc nào từ @agenda! #high Chương trình nghị sự#!."
+ PLAYER_STOP_PLAYTHROUGHT_DESC: "Thoát hướng dẫn nhập môn sẽ làm mất tiến trình hiện tại.\n\nLưu ý: Có thể bắt đầu lại hướng dẫn bất cứ lúc nào từ @agenda! #high Chương trình nghị sự#!."
  PLAYER_STOP_PLAYTHROUGHT_TT: "#T $PLAYER_STOP_PLAYTHROUGHT_TITLE$#!\n$PLAYER_STOP_PLAYTHROUGHT_DESC$"
  #FLAVOUR TEXTS
 

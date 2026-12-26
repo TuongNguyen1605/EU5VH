@@ -96,7 +96,7 @@
  game_concept_goods_demand_desc: "Những [goods|e] cần cho một [construction|e], một [production_method|e], [pop_needs|e] hay bất cứ việc gì đòi hỏi hàng hóa."
 
  game_concept_government_needs: "Nhu cầu chính phủ"
- game_concept_government_needs_desc: "[government_needs] là những [goods|e] mà [country|e] của bạn cần cho [constructions|e] như [buildings|e], nâng cấp [location_rank|e], chiêu mộ [armies|e] và [navies|e] hoặc chuẩn bị [explorations|e].\n\n[constructions|e] sẽ đình trệ nếu không thể đáp ứng [government_needs] tại [market|e] của [location|e], vì vậy việc đáp ứng [government_needs] nên là ưu tiên hàng đầu của mọi chính phủ."
+ game_concept_government_needs_desc: "[government_needs] là những [goods|e] mà [country|e] cần cho [constructions|e] như [buildings|e], nâng cấp [location_rank|e], chiêu mộ [armies|e] và [navies|e] hoặc chuẩn bị [explorations|e].\n\n[constructions|e] sẽ đình trệ nếu [government_needs] không được đáp ứng tại [market|e] của [location|e], vì vậy đáp ứng [government_needs] nên là ưu tiên của mọi chính quyền."
 
  game_concept_production_method: "Phương thức sản xuất"
  game_concept_production_methods: "Các phương thức sản xuất"
@@ -486,7 +486,7 @@
  game_concept_morale_i: "@morale!"
  game_concept_morale_desc: "Sĩ khí quyết định một [army|e] hay [navy|e] sẽ chiến đấu bao lâu trước khi bỏ cuộc.\n\nTrong [battle|e], mỗi [regiment|e] hay [ship|e] gây [morale_damage_done|e] lên đối phương, hiệu quả tùy theo [morale_damage_taken|e] của đối phương. Khi Sĩ khí cạn, Đạo quân hay Hạm đội sẽ [retreat|e] và thua [battle]."
  game_concept_locked: "Bị khóa"
- game_concept_locked_desc: "Một [army|e] hay [navy|e] bị khóa thì không thể nhận mệnh lệnh. Bạn phải chờ đến khi có thể điều khiển đơn vị ấy trở lại."
+ game_concept_locked_desc: "Một [army|e] hay [navy|e] bị khóa thì không thể nhận mệnh lệnh. Phải chờ đến khi có thể điều khiển đơn vị ấy trở lại."
  game_concept_trade_profit: "Lợi nhuận thương mại"
  game_concept_trade_profit_desc: "Lợi nhuận thương mại chủ yếu tùy vào chênh lệch [market_prices|e] của [goods|e] giữa [export_market|e] và [import_market|e]. Còn có phí bảo trì làm giảm lợi nhuận, và một số chuyến buôn có thể phải nộp [sound_toll|e]."
  game_concept_trade_orders: "Các lệnh thương mại"
@@ -926,7 +926,7 @@
  game_concept_peasant_enfranchisement_desc: "$MODIFIER_TYPE_DESC_global_peasant_enfranchisment$\n\nQuyền chính trị của nông dân phần lớn tùy vào [societal_value_with_icon|e] [ShowSocietyDirectionName('free_subjects')]. [towns_and_cities|e] có mức cao hơn [rural_locations|e], và một số [buildings|e] có thể làm mức này tăng hoặc giảm."
  
  game_concept_foreign: "Ngoại quốc" 
- game_concept_foreign_desc: "Đây là một [location|e] không thuộc quyền sở hữu của [country|e] mà bạn đang điều khiển."
+ game_concept_foreign_desc: "Đây là một [location|e] không thuộc quyền sở hữu của [country|e] đang điều khiển."
  game_concept_estate: "Đẳng cấp" 
  game_concept_estates: "Các đẳng cấp" 
  game_concept_estate_type: "Loại đẳng cấp" 
@@ -1059,7 +1059,7 @@
  game_concept_stability_desc: "Ổn định đo sự yên bình bên trong một [country|e]. Giá trị âm là biến loạn, giá trị dương là thái bình. Theo thời gian, ổn định sẽ dần trở về #Y 0#!, trừ khi có yếu tố khác tác động. Khai [wars|e] là một trong những hành động làm giảm ổn định quốc gia."
  game_concept_political_influence: "Ảnh hưởng chính trị"
  game_concept_political_influence_i: "@political_influence!"
- game_concept_political_influence_desc: "Chỉ số này thể hiện ảnh hưởng tích lũy mà nguyên thủ cùng nội các của họ nắm giữ đối với bộ máy chính trị của một [country|e]. Nó tăng mỗi tháng dựa trên các năng lực của [ruler|e] và tổng năng lực của các thành viên nội các, chia cho số ghế nội các bạn có. Một ghế trống được tính là không, vì vậy lấp đầy mọi ghế luôn làm tăng mức tích lũy của bạn.\n\n[political_influence|e] cao khiến [country] của bạn vận hành hiệu quả hơn."
+ game_concept_political_influence_desc: "Chỉ số này thể hiện ảnh hưởng tích lũy mà nguyên thủ cùng nội các nắm giữ đối với bộ máy chính trị của một [country|e]. Nó tăng mỗi tháng dựa trên năng lực của [ruler|e] và tổng năng lực của các thành viên nội các, chia cho số ghế nội các hiện có. Ghế trống được tính là không, vì vậy lấp đầy mọi ghế luôn làm tăng mức tích lũy.\n\n[political_influence|e] cao giúp [country] vận hành hiệu quả hơn."
  game_concept_prestige: "Uy vọng"
  game_concept_prestige_i: "@prestige!"
  game_concept_prestige_desc: "Uy vọng của một [country|e] là mức nể trọng mà nước ấy được hưởng. Uy vọng làm tăng [cultural_influence|e] của [primary_culture|e] và giúp việc [diplomacy|e] thuận lợi hơn."
@@ -1471,7 +1471,7 @@
  game_concept_spy_networks: "Các mạng lưới gián điệp" 
  game_concept_spy_network_desc: "Chỉ số này mô tả mức độ một [country|e] đã thâm nhập vào nước khác bằng một mạng lưới mật báo, gián điệp hai mang và những kẻ phản bội nói chung, từ đó cho biết họ nắm được bao nhiêu nội tình của quốc gia ấy. Nó có thể được dùng để thực hiện nhiều hành động ngoại giao ám muội khác nhau."
  game_concept_spy_network_fog: "Sương mù tình báo"
- game_concept_spy_network_fog_desc: "Một số thông tin về các [countries|e] ngoại quốc và [locations|e] của họ sẽ bị ẩn đi trừ khi bạn có đủ [spy_network|e] tại quốc gia đó. Xây dựng một mạng lưới gián điệp mạnh hơn sẽ hé lộ dữ liệu chi tiết hơn, gồm cơ cấu [population|e], sản lượng kinh tế, sức mạnh quân sự và nhiều thứ khác."
+ game_concept_spy_network_fog_desc: "Một số thông tin về [countries|e] ngoại quốc và [locations|e] của họ bị che khuất trừ khi có đủ [spy_network|e] tại nước đó. Mạng lưới gián điệp càng mạnh thì dữ liệu hé lộ càng chi tiết, gồm cơ cấu [population|e], sản lượng kinh tế, sức mạnh quân sự và nhiều điều khác."
  game_concept_favor: "Ân huệ"
  game_concept_favors_i: "@favors!"
  game_concept_favors: "Các ân huệ" 
@@ -1880,7 +1880,7 @@
 
  game_concept_zone_of_control: "Vùng kiểm soát"
  game_concept_zones_of_control: "Các vùng kiểm soát"
- game_concept_zone_of_control_desc: "Khái niệm này thể hiện khả năng phòng thủ của [fortification|e] trong việc ngăn [armies|e] của [enemy|e] di chuyển qua các [locations|e] lân cận. Một [army] xâm lược đứng tại [location] của [enemy], cạnh một [fort] của [enemy], phải [siege|e] [fort] đó trước khi có thể vượt qua để tiến vào bất kỳ [location] lân cận nào khác của [fort] đó.\n\nVùng kiểm soát của phe ta còn che chở [armies] khỏi các nguồn [attrition|e] tại địa phương, bao gồm cả [winter|e]. Sự che chở này áp dụng cả với pháo đài do [subjects|e] trực tiếp và [overlord|e] trực tiếp của bạn sở hữu."
+ game_concept_zone_of_control_desc: "Khái niệm này thể hiện khả năng phòng thủ của [fortification|e] trong việc ngăn [armies|e] của [enemy|e] di chuyển qua các [locations|e] lân cận. Một [army] xâm lược đứng tại [location] của [enemy], cạnh một [fort] của [enemy], phải [siege|e] [fort] đó trước khi có thể vượt qua để tiến vào bất kỳ [location] lân cận nào khác của [fort] đó.\n\nVùng kiểm soát của phe mình còn che chở [armies] khỏi các nguồn [attrition|e] tại địa phương, bao gồm cả [winter|e]. Sự che chở này áp dụng cả với pháo đài do [subjects|e] trực tiếp và [overlord|e] trực tiếp sở hữu."
 
  game_concept_role: "Vai trò"
  game_concept_roles: "Các vai trò"
@@ -2300,7 +2300,7 @@
 
  game_concept_child: "Trẻ em"
  game_concept_children: "Những trẻ em"
- game_concept_child_desc: "Một [character|e] trong độ tuổi từ #Y [ShowMinChildAge]#! đến #Y [ShowMaxChildAge]#! là trẻ em. Chúng không thể phục vụ [country|e] của mình, nhưng nếu thuộc [dynasty|e] của [ruler|e], bạn có thể cho chúng một [child_education|e]."
+ game_concept_child_desc: "Một [character|e] trong độ tuổi từ #Y [ShowMinChildAge]#! đến #Y [ShowMaxChildAge]#! là trẻ em. Trẻ em không thể phụng sự [country|e], nhưng nếu thuộc [dynasty|e] của [ruler|e], có thể ban cho [child_education|e]."
 
  game_concept_adolescent: "Thiếu niên"
  game_concept_adolescents: "Các thiếu niên"
@@ -2321,7 +2321,7 @@
  game_concept_exploration_progress_desc: "Mỗi [area|e] có một chi phí cần hoàn tất trước khi [explored|e] trọn vẹn. Điều này tùy vào nhiều yếu tố, nhưng chủ yếu là tay nghề của [explorer|e]." 
 
  game_concept_known_world: "Thế giới đã biết"
- game_concept_known_world_desc: "Đây là phần thế giới mà bạn hiện đã [discovered|e]. Bất kỳ lãnh thổ nào chưa được [country|e] của bạn khám phá đều được coi là [terra_incognita|e]."
+ game_concept_known_world_desc: "Đây là phần thế giới hiện đã [discovered|e]. Mọi lãnh thổ mà [country|e] chưa khám phá đều được coi là [terra_incognita|e]."
  game_concept_terra_incognita: "Terra Incognita"
  game_concept_terra_incognita_desc: "Trước khi một [location|e] được [country|e] [discovered|e] thông qua một [exploration|e] hay nguồn khác, nó không hiển thị trên bản đồ, cũng không thể được quốc gia ấy tương tác, và được gọi là Terra Incognita, tiếng Latinh nghĩa là vùng đất chưa biết."
  game_concept_discover: "Khám phá"
@@ -2426,7 +2426,7 @@
  
  game_concept_sound_toll: "Thuế eo biển"
  game_concept_sound_tolls: "Các thuế eo biển"
- game_concept_sound_toll_desc: "Trên thế giới có một số eo biển mà người kiểm soát có thể thu phí từ những [trades|e] đi ngang qua đó. Chẳng hạn:\n$BULLET_WITH_TAB$[ShowLocationName('oresund')]\n$BULLET_WITH_TAB$[ShowLocationName('gulf_izmit')]\n$BULLET_WITH_TAB$[ShowLocationName('strait_hormuz')]\n\nMỗi Thuế eo biển gắn với một [location|e] trên đất liền cụ thể mà bạn cần sở hữu để trở thành người kiểm soát eo biển, và [income|e] thu được từ thuế này sẽ tăng theo [control|e] của bạn tại [location] ấy."
+ game_concept_sound_toll_desc: "Trên thế giới có một số eo biển mà bên kiểm soát có thể thu phí từ [trades|e] đi ngang qua. Chẳng hạn:\n$BULLET_WITH_TAB$[ShowLocationName('oresund')]\n$BULLET_WITH_TAB$[ShowLocationName('gulf_izmit')]\n$BULLET_WITH_TAB$[ShowLocationName('strait_hormuz')]\n\nMỗi Thuế eo biển gắn với một [location|e] trên đất liền mà ai muốn kiểm soát eo biển phải sở hữu, và [income|e] thu từ thuế này tăng giảm theo [control|e] tại [location] ấy."
  
  game_concept_great_power_score: "$game_concept_great_power_score_short$ Cường quốc"
  game_concept_great_power_score_short: "Điểm số"
@@ -2448,7 +2448,7 @@
  game_concept_dynamic_historical_event_desc: "Đây là những [events|e] lịch sử sẽ xảy ra với một [country|e] cụ thể trong một khoảng thời gian nhất định nếu điều kiện phù hợp."
 
  game_concept_historical_option: "Lựa chọn lịch sử"
- game_concept_historical_option_desc: "Đây là một [event|e] lịch sử, và [event_option|e] này sẽ khiến bạn đưa ra quyết định giống như [country|e] đã làm trong lịch sử."
+ game_concept_historical_option_desc: "Đây là một [event|e] lịch sử, và [event_option|e] này sẽ đưa đến quyết định giống như [country|e] đã chọn trong lịch sử."
 
  game_concept_event_option: "Lựa chọn sự kiện"
  game_concept_event_option_desc: "Mỗi [event|e] đều có ít nhất một lựa chọn để người chơi chọn. Nếu sự kiện là một [dynamic_historical_event|e], nó có thể có một [historical_option|e]."
@@ -2723,7 +2723,7 @@
 
  game_concept_ai_disposition: "Thái độ quốc gia"
  game_concept_ai_dispositions: "Các thái độ quốc gia"
- game_concept_ai_disposition_upper_desc: "Thái độ của một quốc gia phản ánh cách quốc gia đó hiện đang nhìn nhận bạn, được định hình bởi sức mạnh tương quan của bạn, việc họ có yêu sách trên đất đai của bạn hay không, và bất kỳ sự đối địch chính thức nào. Thái độ được đánh giá lại liên tục và có thể thay đổi khi cán cân quyền lực biến chuyển.\n\nNhững thái độ dưới đây hiện có:"
+ game_concept_ai_disposition_upper_desc: "Thái độ của một quốc gia phản ánh cách họ đang nhìn nhận ta, được định hình bởi tương quan sức mạnh, việc họ có yêu sách trên đất đai của ta hay không, và mọi quan hệ đối địch chính thức. Thái độ được đánh giá lại liên tục và có thể đổi thay khi cán cân quyền lực biến chuyển.\n\nHiện có các thái độ sau:"
  game_concept_ai_disposition_list_title: "Danh sách thái độ quốc gia"
  game_concept_ai_disposition_desc: "$game_concept_ai_disposition_upper_desc$\n[ShowValues('ai_disposition')]"
  game_concept_country_personality: "Tính cách quốc gia"

@@ -8,7 +8,7 @@
  SCORE_NOT_RANKED: "Một [country|e] cần nằm trong nhóm $RANK|V$ quốc gia dẫn đầu ở một trong ba hạng mục."
  SCORE_DETAILS: "[score|e] được xác định dựa trên mức độ phát triển của quốc gia.\nLượng điểm nhận được sẽ tăng dần khi trò chơi tiến về các giai đoạn sau.\nHiện tại điểm của $NAME$ được nhận ở mức $VAL|+=%$."
  SCORE_HEGEMONY: "[score|e] cuối cùng được nhân với $VAL|+=%$, vì là một [hegemon|e] sẽ tăng điểm, còn liên minh với bá quyền sẽ làm giảm điểm."
- SCORE_EXTRA_DRO: "Có bảng xem chi tiết trong sổ cái để bạn theo dõi cách tính thứ hạng của từng quốc gia."
+ SCORE_EXTRA_DRO: "Sổ cái có bảng xem chi tiết cách tính thứ hạng của từng quốc gia."
  OPEN_LEDGER: "Mở sổ cái"
  SCORE_ACCUM: "[score|e] tích lũy: $VAL|0V$"
  SCORE_ACCUM_VC: "Tích lũy từ các [victory_cards|e] đang giữ: $VAL|+=0$"

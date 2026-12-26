@@ -26,7 +26,7 @@
 
  PROMOTE_INDUSTRY_HEADER: "Ngành công nghiệp đang thúc đẩy"
  BROWSE_INDUSTRIES: "Xem các ngành công nghiệp"
- BROWSE_INDUSTRIES_DESC: "Xem xét từng ngành bạn có thể thúc đẩy, sau đó chọn [area|e] để công nghiệp hóa."
+ BROWSE_INDUSTRIES_DESC: "Xem mọi ngành nghề có thể thúc đẩy, rồi chọn [area|e] để công nghiệp hóa."
  INDUSTRY_STAT_AREA_TT_TITLE: "Ngành này tại [Area.GetNameWithNoTooltip]"
  INDUSTRY_STAT_BUILDINGS_TT_TEXT: "[GetAreaIndustryLevels(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|W0] [buildings_with_icon|e] tại @area! [Area.GetName] hiện sản xuất [GetAreaIndustryTaxBase(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|+=2] [tax_base_with_icon|e] và [GetAreaIndustryIncome(InteractionTarget.GetArea, SelectInteractionTargetView.GetCurrentParams.GetTargetObjectFromFlag('target').GetIndustryType)|+=2] [income_with_icon|e]."
 
