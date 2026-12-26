@@ -1,0 +1,11 @@
+﻿l_english:
+ horde_civil_war.1.title: "Khủng hoảng kế vị của [ShowGovernmentTypeNameWithNoTooltip('steppe_horde')]"
+ horde_civil_war.1.desc: "Cái chết của nguyên thủ tiền nhiệm đã đẩy [target_country.GetLongName] vào tình thế hiểm nghèo. [target_country.Custom('GetRulerOrRegentTitle')] mới có thể đã lên ngôi [target_country.GetAdjectiveWithNoTooltip], song [target_character.GetSheHe] chưa thể quy tụ lòng trung thành và sự ủng hộ của [target_character.GetHerHis] các chiến binh. Bởi vậy, [scope_pretender.GetName], một thủ lĩnh quân sự trong cương vực chúng ta, đã bắt đầu tập hợp những người trung thành để thách thức [target_character.GetName] và đoạt lấy ngai vàng [target_character.GetHerHis]..."
+ horde_civil_war.1.a: "Hãy đóng cọc đầu [scope_pretender.GetHerHis] lên giáo cho ta!"
+ horde_civil_war.1.tt: "Một số [provinces|e] bất mãn với sự cai trị của chúng ta sẽ gia nhập lực lượng của [scope_pretender.GetNameWithNoTooltip]"
+ horde_civil_war.2.title: "Một [target_country.GetGovernment.GetRulerTitle] mới xuất hiện!"
+ horde_civil_war.2.desc: "Sau cái chết đột ngột của [dead_ruler.GetName], [target_country.GetLongName] chứng kiến một chuỗi kế vị đẫm máu diễn ra chóng vánh."
+ horde_civil_war.2.desc.normal_succession: "$horde_civil_war.2.desc$ Dẫu [target_ruler.GetName] là người kế vị chính đáng theo luật lệ của chúng ta, [target_character.GetName] lại tìm cách lợi dụng cảnh hỗn loạn trong việc kế vị để tiếm đoạt ngai vàng. Đối đầu với [target_character.GetHerHim] có thể giúp [target_ruler.GetShortNameWithNoTooltip] tránh khỏi cái chết, song sẽ dẫn đến nội chiến..."
+ horde_civil_war.2.desc.pretender_ruler: "$horde_civil_war.2.desc$ Dẫu từng là đối thủ tranh quyền với [dead_ruler.GetShortName] khi [dead_ruler.GetHerHis] còn tại thế, [target_character.GetNameWithNoTooltip] nay đã được chọn làm [target_country.GetGovernment.GetRulerTitle] chính đáng của [target_country.GetFlavorRank].\n\nThế nhưng, việc [target_character.GetHerHis] lên ngôi không tránh khỏi sự chống đối, bởi [scope_pretender.GetName] đã tập hợp các chiến binh để thúc đẩy yêu sách riêng của [scope_pretender.GetHerHis] đối với ngai vàng [target_country.GetAdjectiveWithNoTooltip]."
+ horde_civil_war.2.a: "Chỉ khi xác chúng ta mục rữa, chuyện ấy mới xảy ra!"
+ horde_civil_war.2.b: "Luật lệ thảo nguyên vốn là như vậy."
