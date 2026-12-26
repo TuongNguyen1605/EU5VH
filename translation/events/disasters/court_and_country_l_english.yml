@@ -11,7 +11,7 @@
   court_and_country.2.a: "Quốc gia đã toàn thắng!"
   court_and_country.2.b: "Có lẽ giờ đây chúng ta cuối cùng cũng có thể hợp tác."
   court_and_country.2.c: "Triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại [target_location.GetNameWithNoTooltip] đã bị tàn phá."
-  legitimacy_yields_more_crown_power_tt: "[legitimacy|e] từ nay sẽ đem lại nhiều [crown_power|e] hơn nhờ thành công của chúng ta trong thảm họa [ShowDisasterName('court_and_country')]"
+  legitimacy_yields_more_crown_power_tt: "[legitimacy|e] từ nay sẽ đem lại nhiều [crown_power|e] hơn nhờ thành công của chúng ta trong thảm họa [ShowDisasterName('court_and_country')] [disaster|e]"
 
   court_and_country.3.title: "Thế lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
   court_and_country.3.desc: "Trong khi tìm cách củng cố quyền lực trong nước, chúng ta nhận thấy cần phải kiềm chế ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Kỷ nguyên chuyên chế đang mở ra một bước chuyển lớn, rời bỏ trật tự phong kiến nơi [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nắm giữ quyền lực đáng kể tại các vùng, để hướng tới lý tưởng về một thiết chế tập quyền hùng mạnh, đặt dưới quyền tài phán tối thượng của [target_character.GetName]."
