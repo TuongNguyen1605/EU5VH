@@ -13,7 +13,7 @@
  boh_papal_reconciled: "Quy thuận phái Hussite"
  flavor_boh.2.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] dị giáo"
  flavor_boh.2.entry: "$flavor_boh.2.title$"
- flavor_boh.2.desc: "[target_character.GetName] là một tín đồ nhiệt thành của giáo phái [ShowReligionAdjective('hussite')], vì thế đối lập với Giáo hội [ShowReligionAdjective('catholic')]. [GetCountry('PAP').GetGovernment.GetRulerTitle], vốn tự xem mình là một quân chủ nhân từ, đã đề nghị hòa giải hoàn toàn với Giáo hội, thậm chí chấp nhận một số nhượng bộ nhỏ, nếu chúng ta từ bỏ [GetCharacter('boh_jan_hus').GetLastName] và trở lại với đức tin chính thống của Roma."
+ flavor_boh.2.desc: "[target_character.GetName] là một tín đồ nhiệt thành của giáo phái [ShowReligionAdjective('hussite')], khiến [target_character.GetHerselfHimself] đối lập với Giáo hội [ShowReligionAdjective('catholic')]. [GetCountry('PAP').GetGovernment.GetRulerTitle], vốn tự xem mình là một quân chủ nhân từ, đã đề nghị hòa giải hoàn toàn với Giáo hội, thậm chí chấp nhận một số nhượng bộ nhỏ, nếu chúng ta từ bỏ [GetCharacter('boh_jan_hus').GetLastName] và trở lại với đức tin chính thống của Roma."
  flavor_boh.2.a: "Quỳ gối trước Roma."
  flavor_boh.2.b: "Hãy giữ vững đức tin nơi Chúa Kitô!"
  flavor_boh.3.title: "Liên minh Zelená Hora"
@@ -79,7 +79,7 @@
  flavor_boh.16.desc: "Trong biến cố gây chấn động, những sảnh đường công lý vang lên lời tuyên cáo sẽ còn vọng mãi qua các thời đại. Nhà cải cách [ROOT.GetCountry.GetAdjective] [target_character.GetName], từng bị kết án là kẻ dị giáo, nay được hé mở con đường cứu rỗi. Ông không còn bị xem là kẻ thù của đức tin [ShowReligionAdjective('catholic')], và do đó được tự do tiếp tục truyền bá giáo huấn."
  flavor_boh.16.a: "Giáo huấn ấy hẳn sẽ lan truyền..."
 
- flavor_boh.17.title: "Đại hội Visegrad lần thứ nhất"
+ flavor_boh.17.title: "Đại hội [ShowLocationNameWithNoTooltip('visegrad')] lần thứ nhất"
  flavor_boh.17.entry: "Đại hội Visegrad lần thứ nhất"
  flavor_boh.17.desc: "Đã nhiều năm trôi qua kể từ khi các vương tộc [ROOT.GetCountry.GetAdjective], [GetCountry('HUN').GetAdjective] và [GetCountry('POL').GetAdjective] hội họp về vấn đề bành trướng của [GetCountry('HAB').GetAdjective]. Để củng cố quan hệ giữa ba quốc gia, chúng ta đã chọn từ bỏ yêu sách đối với ngai vàng của [ShowDynastyName('piast_dynasty')].\n\nĐổi lại, như một cử chỉ thiện chí, chúng ta nhận được đặc quyền độc quyền trên các tuyến thương mại, cùng sự công nhận chủ quyền của chúng ta đối với [ShowAreaName('silesia_area')]. Thỏa ước này đã khôi phục quan hệ giữa ba vương tộc và có thể trở thành quân cờ trọng yếu trong cuộc tranh giành ảnh hưởng với gia tộc [ShowDynastyName('habsburg_dynasty')]."
  flavor_boh.17.a: "Chúng ta sẽ tiếp tục tôn trọng thỏa ước này!"
@@ -168,7 +168,7 @@
 
  flavor_boh.32.title: "Số phận [GetCountry('LUX').GetNameWithNoTooltip]"
  flavor_boh.32.entry: "Số phận $LUX$"
- flavor_boh.32.desc: "Trách nhiệm của [target_character.GetName], không chỉ với tư cách [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName] mà còn là [GetCountry('LUX').GetGovernment.GetRulerTitle] của [GetCountry('LUX').GetName], gần đây đã tăng lên đáng kể sau khi [target_character.GetHerHis] được bầu làm Hoàng đế của [GetUniqueInternationalOrganization('hre').GetName]. Để củng cố bộ máy quan liêu và giúp việc quản lý các tước vị dễ dàng hơn, [target_character.GetSheHe] có thể trao [GetCountry('LUX').GetLongNameWithNoTooltip] cho [target_heir.GetName].\n\nLãnh địa của [target_character.GetNameWithNoTooltip] khi ấy sẽ dễ cai quản hơn, song lãnh thổ cũng thu hẹp lại, dù vẫn nằm dưới quyền kiểm soát của vương triều [target_character.GetDynasty.GetName]. Trái lại, nếu giữ toàn bộ làm sở hữu của [target_character.GetHerHis], chúng ta có thể bị xem là mối đe dọa vì quyền lực và tước vị tập trung quá nhiều vào [target_character.GetNameWithNoTooltip]."
+ flavor_boh.32.desc: "Trách nhiệm của [target_character.GetName], không chỉ với tư cách [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName] mà còn là [GetCountry('LUX').GetGovernment.GetRulerTitle] của [GetCountry('LUX').GetName], gần đây đã tăng lên đáng kể sau khi [target_character.GetHerHis] được bầu làm Hoàng đế của [GetUniqueInternationalOrganization('hre').GetName]. Để củng cố bộ máy quan liêu và giúp việc quản lý các tước vị của [target_character.GetHerHis] dễ dàng hơn, [target_character.GetSheHe] có thể trao [GetCountry('LUX').GetLongNameWithNoTooltip] cho [target_heir.GetName].\n\nLãnh địa của [target_character.GetNameWithNoTooltip] khi ấy sẽ dễ cai quản hơn, song lãnh thổ của [target_character.GetHerHis] cũng thu hẹp lại, dù vẫn nằm dưới quyền kiểm soát của vương triều [target_character.GetDynasty.GetName]. Trái lại, nếu giữ toàn bộ làm sở hữu của [target_character.GetHerHis], chúng ta có thể bị xem là mối đe dọa vì quyền lực và tước vị tập trung quá nhiều vào [target_character.GetNameWithNoTooltip]."
  flavor_boh.32.a: "Trao đi, trao đi, trao đi ngay."
  flavor_boh.32.b: "Tất cả đều thuộc về chúng ta!"
 
@@ -235,7 +235,7 @@
  flavor_boh.41.b.entry: "$common_string_nothing_we_can_do_about_it$"
  flavor_boh.41.historical_info: "Kutná Hora từng hứng chịu nhiều trận lụt tàn khốc trong thế kỷ XVI và XVII, khiến hoạt động khai mỏ suy giảm nghiêm trọng và không bao giờ phục hồi hoàn toàn."
  
- flavor_boh.42.title: "Đại hội Liên Slav năm [GetCurrentYear]"
+ flavor_boh.42.title: "Đại hội Liên [ShowCultureGroupNameWithNoTooltip('slavic_group')] năm [GetCurrentYear]"
  flavor_boh.42.entry: "Đại hội Liên Slav"
  flavor_boh.42.desc: "Khi tư tưởng dân tộc chủ nghĩa lan khắp [ShowContinentName('europe')] như ngọn lửa, đại diện các quốc gia [ShowCultureGroupName('slavic_group')] đã gặp nhau tại [ShowLocationName('prague')] để bàn về sự hợp tác giữa toàn thể các dân tộc Slav. Chủ nghĩa Liên Slav đang định hình thành một phong trào có ảnh hưởng, hướng đến phát triển quan hệ giữa các dân tộc [ShowCultureGroupNameWithNoTooltip('slavic_group')], cũng như gìn giữ văn hóa dân gian và truyền thống [ShowCultureGroupNameWithNoTooltip('slavic_group')]. Một số người ủng hộ cực đoan nhất thậm chí còn kêu gọi thống nhất toàn thể người Slav dưới một ngọn cờ. Với sự ủng hộ rộng khắp, phong trào này nhiều khả năng sẽ đóng vai trò quan trọng trong tương lai."
  flavor_boh.42.a: "Sláva rodu!"
@@ -292,7 +292,7 @@
  
  flavor_boh.50.title: "Pha lê [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_boh.50.entry: "$flavor_boh.50.title$"
- flavor_boh.50.desc: "Suốt nhiều thế kỷ, [ShowGoodsName('glass')] [GetCountry('VEN').GetAdjective] thống lĩnh ngành chế tác thủy tinh, trong khi những xưởng nhỏ hơn cố gắng mô phỏng trung thành các bậc thầy trên đảo Murano. [ROOT.GetCountry.GetName] đã là vùng sản xuất [ShowGoodsNameWithNoTooltip('glass')] từ thế kỷ XII, nhưng nhờ kết hợp đá phấn bản địa với kali cacbonat theo một phương pháp mới, những thợ làm [ShowGoodsNameWithNoTooltip('glass')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cuối cùng đã có thể thách thức thủy tinh [GetCountry('VEN').GetAdjectiveWithNoTooltip].\n\nDòng pha lê [ROOT.GetCountry.GetAdjectiveWithNoTooltip] mới vừa bền chắc, rực rỡ hơn, vừa có kiểu dáng khác biệt rõ rệt so với sản phẩm [GetCountry('VEN').GetAdjectiveWithNoTooltip]. Đèn chùm pha lê, trang sức thủy tinh và đồ thủy tinh chạm khắc [ShowGoodsNameWithNoTooltip('glass')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đang nhanh chóng trở nên phổ biến tại các triều đình khắp [ShowContinentName('europe')]."
+ flavor_boh.50.desc: "Suốt nhiều thế kỷ, [ShowGoodsName('glass')] [GetCountry('VEN').GetAdjective] thống lĩnh ngành chế tác thủy tinh, trong khi những xưởng nhỏ hơn cố gắng mô phỏng trung thành các bậc thầy trên đảo Murano. [ROOT.GetCountry.GetName] đã là vùng sản xuất [ShowGoodsNameWithNoTooltip('glass')] từ thế kỷ XII, nhưng nhờ kết hợp đá phấn bản địa với kali cacbonat theo một phương pháp mới, những thợ làm [ShowGoodsNameWithNoTooltip('glass')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cuối cùng đã có thể thách thức [ShowGoodsNameWithNoTooltip('glass')] [GetCountry('VEN').GetAdjectiveWithNoTooltip].\n\nDòng pha lê [ROOT.GetCountry.GetAdjectiveWithNoTooltip] mới vừa bền chắc, rực rỡ hơn, vừa có kiểu dáng khác biệt rõ rệt so với [ShowGoodsNameWithNoTooltip('glass')] [GetCountry('VEN').GetAdjectiveWithNoTooltip]. Đèn chùm pha lê, trang sức thủy tinh và đồ thủy tinh chạm khắc [ShowGoodsNameWithNoTooltip('glass')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đang nhanh chóng trở nên phổ biến tại các triều đình khắp [ShowContinentName('europe')]."
  flavor_boh.50.a: "Trong suốt như pha lê."
  flavor_boh.50.a.tt: "Mọi [location|e] thuộc sở hữu có [ShowBuildingTypeName('market_village')] hoặc [ShowBuildingTypeName('glassworks')] sẽ nhận thêm #G 20.00%#! [prosperity|e]."
  
