@@ -990,7 +990,7 @@
  
  flavor_cas.141.title: "Nhà nguyện của các Quân vương Mới"
  flavor_cas.141.entry: "$flavor_cas.141.title$"
- flavor_cas.141.desc: "Một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã đề xuất xây dựng một nhà nguyện mới tại [ShowLocationName('toledo)], làm nơi tưởng niệm vĩnh hằng cho dòng tộc [target_dynasty.GetName]. Họ viện dẫn tiền lệ những lăng mộ hoàng gia cổ xưa được đặt trong các thánh đường và cho rằng chúng ta không được tụt hậu trong việc tôn vinh dòng dõi của mình."
+ flavor_cas.141.desc: "Một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã đề xuất xây dựng một nhà nguyện mới tại [ShowLocationName('toledo')], làm nơi tưởng niệm vĩnh hằng cho dòng tộc [target_dynasty.GetName]. Họ viện dẫn tiền lệ những lăng mộ hoàng gia cổ xưa được đặt trong các thánh đường và cho rằng chúng ta không được tụt hậu trong việc tôn vinh dòng dõi của mình."
  flavor_cas.141.a: "Đặt hàng xây dựng nhà nguyện."
  flavor_cas.141.b: "Hiện không phải lúc cho sự xa hoa như vậy."
  flavor_cas.141.historical_info: "#italic Capilla de los Reyes Nuevos#!, hay Nhà nguyện của các Quân vương Mới, được Henry II xứ Castile — người sáng lập triều đại Trastámara — chủ trương xây dựng làm nhà nguyện an táng dòng tộc bên trong Nhà thờ chính tòa Toledo. Henry II mong muốn gắn triều đại của mình với quyền uy thiêng liêng và lịch sử của Castile bằng cách xây dựng nơi an nghỉ hoàng gia gần lăng mộ các quân vương tiền triều như Sancho IV và Alfonso VII."
