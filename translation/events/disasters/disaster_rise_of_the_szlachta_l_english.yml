@@ -42,5 +42,4 @@
   rise_of_the_szlachta.8.title: "Chiến thắng của Vương thất"
   rise_of_the_szlachta.8.desc: "Ít ai ngờ [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] có thể vượt qua biến cố này mà không tổn hại. Thế nhưng, trái với mọi dự liệu và trong bước ngoặt đầy kịch tính, [target_character.GetName] không những đẩy lùi ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], mà còn khôi phục niềm tin vào quyền lực trung ương, mở ra một kỷ nguyên mới cho [ROOT.GetCountry.GetName] và thần dân."
   rise_of_the_szlachta.8.a: "Cuối cùng cũng thành công!"
-  has_had_struggle_for_royal_power_disaster_tt: "Đã kết thúc thành công [disaster|e] #Y Cuộc tranh đoạt Vương quyền#!";
   has_had_struggle_for_royal_power_disaster_tt: "Đã kết thúc thành công [disaster|e] #Y Cuộc tranh đoạt Vương quyền#!"
