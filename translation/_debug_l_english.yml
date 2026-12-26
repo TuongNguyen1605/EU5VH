@@ -1,5 +1,6 @@
 ﻿l_english:
  DEBUG_HEADER: "#D GỠ LỖI:#!\n"
+ TOOLTIP_DEBUG_GENERIC: "#D $STRING$#!"
  TOOLTIP_DEBUG_KEY: "#D gỡ lỗi: Khóa = $KEY$#!"
  TOOLTIP_DEBUG_TAG: "Thẻ: $TAG$"
  TOOLTIP_DEBUG_FLAG: "Cờ: $FLAG$"
@@ -15,6 +16,7 @@
  TOOLTIP_DEBUG_IS_CONTENT_HIGHLIGHTED: "Nội dung được nổi bật: $HIGHLIGHTED$"
  TOOLTIP_DEBUG_SUBUNIT_UNIFORMITY: "#D gỡ lỗi: Uniformity = $SUBUNIT_UNIFORMITY$#!"
  johan.1.title: "tiêu đề sự kiện"
+ johan.1.desc: "[ShowSpecialStatusName('archbishop_elector')] [ShowPaymentName('imperial_contribution')] [ShowParliamentTypeName('estate_parliament')]"
  johan.1.a: "lựa chọn thứ nhất"
  johan.1.b: "lựa chọn thứ hai"
  johan.1.c: "lựa chọn thứ ba"
@@ -94,5 +96,6 @@
  show_event_target_vegetation: "Mục tiêu sự kiện: [VEGETATION.GetName] [vegetation|e]"
  show_event_target_topography: "Mục tiêu sự kiện: [TOPOGRAPHY.GetName] [topography|e]"
  angry.peasants.test.title: "Nông dân của ta đang giận"
+ angry.peasants.test.desc: "Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum"
  angry.peasants.test.a: "Ôi không, và uy vọng"
  angry.peasants.test.b: "Tính chính danh"

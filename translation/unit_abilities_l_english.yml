@@ -51,6 +51,7 @@
  raid_clan_holdings_desc: "Dù không thể chinh phục hoàn toàn lãnh địa của kẻ địch, ta vẫn chắc chắn có thể cướp bóc và tàn phá chúng."
  raid_clan_holdings_cta: "Nhấp để cướp phá lãnh địa gia tộc"
  raid_imperial_family_holdings: "Cướp phá lãnh địa hoàng thất"
+ raid_imperial_family_holdings_desc: "$raid_clan_holdings_desc$"
  raid_imperial_family_holdings_cta: "Nhấp để cướp phá lãnh địa hoàng thất"
  tun_tax_raid: "Thực hiện cướp thuế"
  tun_tax_raid_desc: "Sai đoàn maḥalla đi cướp bóc tài sản của các cộng đồng du mục và nông dân địa phương. Ta sẽ lục soát mọi kho giấu và hàng hóa tích trữ; nếu họ từ chối nộp thuế, ta sẽ cưỡng bức đòi tiền chuộc."

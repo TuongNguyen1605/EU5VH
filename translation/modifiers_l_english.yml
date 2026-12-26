@@ -16,6 +16,7 @@
  dhimmi_estate_satisfaction: "[estate_satisfaction|e] của [ShowEstateTypeName('dhimmi_estate')]"
  tribes_estate_satisfaction: "[estate_satisfaction|e] của [ShowEstateTypeName('tribes_estate')]"
  cossacks_estate_satisfaction: "[estate_satisfaction|e] của [ShowEstateTypeName('cossacks_estate')]"
+ crown_estate_power: "[crown_power|e]"
  nobles_estate_power: "[estate_power|e] của [ShowEstateTypeName('nobles_estate')]"
  clergy_estate_power: "[estate_power|e] của [ShowEstateTypeName('clergy_estate')]"
  burghers_estate_power: "[estate_power|e] của [ShowEstateTypeName('burghers_estate')]"

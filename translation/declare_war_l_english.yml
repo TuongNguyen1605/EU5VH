@@ -1,4 +1,5 @@
 ﻿l_english:
+ PRICE_ON_WAR_IMPACT_ENTRY: "@trigger_yes!$NAME$ : $PRICE$"
  PRICE_ON_WAR_ANTAGONISM: "Việc tuyên chiến cũng khiến các [countries|e] khác sinh [antagonism|e] với chúng ta; mức độ cụ thể tùy thuộc vào tầm quan trọng của cuộc chiến đối với họ:"
  PRICE_ON_WAR_ANTAGONISM_ENTRY: "$NAME$: Đối kháng cơ bản: $VAL|Y$[antagonism_i]"
  PRICE_ON_WAR_ANTAGONISM_ENTRY_LOCATION: "$NAME$ ([LOCATION.GetRank.GetIcon] [LOCATION.GetName]): Đối kháng cơ bản: $VAL|Y$[antagonism_i]"
@@ -12,6 +13,7 @@
  DECLARE_WAR_ENEMY_TAKE_OVER_WAR_LEADER: "Họ sẽ tiếp quản vai trò [war_leader|e] vì cho rằng mình mạnh hơn [DEFENDER.GetFlagIconWithNoTooltip] [DEFENDER.GetName|Y]"
  DECLARE_WAR_ENEMY_TAKE_OVER_WAR_LEADER_ALLIES: "Các bên phòng thủ tiềm năng sẽ tham chiến cùng [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y]:"
  DECLARE_WAR_ENEMY_TAKE_OVER_WAR_LEADER_NO_ALLIES: "@trigger_no! Không có bên phòng thủ nào khác tham chiến cùng [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y]."
+ DECLARE_WAR_ENEMY_TAKE_OVER_WAR_LEADER_ALLY: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] "
  DECLARE_WAR_OVERLORD_PROTECT: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] sẽ bảo vệ [DEFENDER.GetFlagIconWithNoTooltip] [DEFENDER.GetName|Y], nước [SUBJECT_TYPE.GetName] của họ."
  DECLARE_WAR_DEFENSIVE_SUPPORT: "[COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetLongName|Y] đã hứa sẽ viện trợ phòng thủ cho [DEFENDER.GetFlagIconWithNoTooltip] [DEFENDER.GetName|Y] thông qua $SCRIPTED_RELATIONS$ và sẽ tham chiến thay họ trong [war|e]."
  DECLARE_WAR_CONFIRMATION_WARGOAL: "Tuyên bố [war|e] với [DEFENDER.GetFlagIconWithNoTooltip] [DEFENDER.GetName|Y] bằng [war_goal|e] $WARGOAL|Y$"
