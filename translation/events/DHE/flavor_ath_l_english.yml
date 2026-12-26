@@ -35,7 +35,7 @@
  flavor_ath.5.c.entry: "Cưỡng bức trục xuất công ty khỏi lãnh địa."
 
  flavor_ath.6.title: "[scope_athens.GetNameWithNoTooltip] lật đổ quyền cai trị của dòng tộc [ShowDynastyNameWithNoTooltip('barcelona_dynasty')]"
- flavor_ath.6.desc: "Tin dữ đã truyền đến [ROOT.GetCountry.GetGovernment.GetCourtTitle]! [scope_ath_william.GetName] đã qua đời vì bạo bệnh; trong khoảng trống quyền lực do cái chết của ông để lại, giới tinh hoa [scope_athens.GetAdjective] đã trao [scope_athens.GetFlavorRank] cho [arg_ruler.GetName], kẻ đã từ bỏ nghĩa vụ chư hầu đối với [scope_ruler.GetName]."
+ flavor_ath.6.desc: "Tin dữ đã truyền đến [ROOT.GetCountry.GetGovernment.GetCourtTitle]! [scope_ath_william.GetName] đã qua đời vì bạo bệnh; trong khoảng trống quyền lực do cái chết của ông để lại, giới tinh hoa [scope_athens.GetAdjective] đã trao [scope_athens.GetFlavorRank] cho [arg_ruler.GetName], kẻ đã từ bỏ nghĩa vụ chư hầu của [arg_ruler.GetHisHer] đối với [scope_ruler.GetName]."
  flavor_ath.6.a: "Phải thu hồi [scope_athens.GetNameWithNoTooltip]!"
  flavor_ath.6.a.entry: "Phải thu hồi $ATH$!"
 
