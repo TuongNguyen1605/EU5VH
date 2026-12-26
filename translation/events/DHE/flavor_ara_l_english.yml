@@ -1,0 +1,38 @@
+﻿l_english:
+ flavor_ara.1.title: "Lãnh sự quán Hàng hải"
+ flavor_ara.1.entry: "$flavor_ara.1.title$"
+ flavor_ara.1.desc: "Cơ quan bán tư pháp mới của chúng ta, chịu trách nhiệm thi hành luật hàng hải và thương mại, được gọi là Lãnh sự quán Hàng hải. Cơ quan này trao cho thương nhân quyền giải quyết tranh chấp thương mại mà không chịu sự can thiệp của các tòa án hoàng gia; đổi lại, chúng ta, [GetCountry('ARA').GetLongName], nhận được sự hỗ trợ tài chính."
+ flavor_ara.1.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_ara.1.a.entry: "$common_string_brilliant$"
+ flavor_ara.1.tt: "[policy|e] [ShowPolicyName('ara_consulate_sea')] trong [ShowLawName('maritime_law')] sẽ được mở khóa cho chúng ta"
+ 
+ flavor_ara.2.title: "Sách Lãnh sự quán Hàng hải"
+ flavor_ara.2.entry: "$flavor_ara.2.title$"
+ flavor_ara.2.desc: "Tác phẩm #italic Llibre del Consolat de Mar#!, thường được biết đến rộng rãi hơn với tên gọi #italic Sách Lãnh sự quán Hàng hải#!, là tập hợp những tập tục hàng hải cổ xưa cùng các quy tắc điều hành tàu chiến. Có đề xuất rằng chúng ta tài trợ cho ấn bản mới của cuốn sách, trong đó sẽ bao gồm bộ quy tắc tố tụng hướng dẫn hoạt động của các tòa án thuộc Lãnh sự quán Hàng hải, nơi các lãnh sự làm nhiệm vụ xét xử và duy trì hệ thống luật hàng hải này."
+ flavor_ara.2.a: "Tài trợ cho bản thảo."
+ flavor_ara.2.b: "Bỏ qua bản thảo."
+ 
+ flavor_ara.3.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_ara.3.entry: "Antonio Beccadelli"
+ flavor_ara.3.desc: "Nhà thơ, luật gia giáo hội, học giả, nhà ngoại giao và sử gia người Ý [target_character.GetName] hiện đang chuyên tâm nghiên cứu ngữ văn dưới sự bảo trợ của quân chủ [ROOT.GetCountry.GetName]. Ông đã sáng lập học viện Porticus Antoniana, nơi nhiều học giả trẻ tuổi chắc chắn sẽ trở thành người hữu dụng cho [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Kiến thức uyên bác của ông có thể giúp ông trở thành một cố vấn xuất sắc; bởi vậy, tuyển dụng [target_character.GetNameWithNoTooltip] làm cố vấn mới là điều khôn ngoan."
+ flavor_ara.3.a: "Được, hãy tuyển dụng ông ấy."
+ 
+ flavor_ara.4.title: "[target_character2.GetNameWithNoTooltip]"
+ flavor_ara.4.entry: "Iovianus Pontanus"
+ flavor_ara.4.desc: "[target_character.GetName] là người đầu tiên giới thiệu học giả trẻ [target_character2.GetName] với quân chủ [ROOT.GetCountry.GetName]. [target_character2.GetNameWithNoTooltip] từng giảng dạy cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [ROOT.GetCountry.GetGovernment.GetRulerTitle], đảm nhiệm các chức vụ cố vấn chính trị, thư ký quân sự và tể tướng, song danh tiếng lớn nhất của ông vẫn thuộc về học thuật.\n\nÔng từng luận bàn những chủ đề như 'Sự hào phóng của các quân chủ', 'Sự dữ dội' hay 'Sự huy hoàng', đồng thời lập luận rằng kiến trúc và những công trình vĩ đại là dấu ấn của một quân chủ tài ba. Ông có thể diễn đạt những sự kiện của đời sống đương thời và những cảm xúc riêng tư bằng một ngôn ngữ đủ cổ điển nhưng vẫn mang đậm phong cách cá nhân.\n\nUrania là tác phẩm giáo huấn đầy tham vọng của ông, được viết bằng thể thơ sáu nhịp, thể hiện tri thức thiên văn học của thời đại và tô điểm bằng những câu chuyện thần thoại cao cả. Ông viết bằng tiếng Latin; những sáng tác thơ độc đáo nhất của ông xoay quanh đề tài cá nhân — #italic De conjugali amore#!, #italic Eridanus#!, #italic Tumuli Naeniae#!, #italic Baiae#! — nơi cảm xúc mãnh liệt được bộc lộ bằng sắc thái nồng nhiệt và chân thành."
+ flavor_ara.4.a: "Ông ấy đã không thể thành công nếu thiếu chúng ta!"
+ flavor_ara.4.b: "Thành công của ông ấy là thành công của nhân dân."
+ 
+ flavor_ara.5.title: "Tu viện Santa Maria de Sigena"
+ flavor_ara.5.entry: "$flavor_ara.5.title$"
+ flavor_ara.5.desc: "Tu viện Hoàng gia Santa María de Sigena được Nữ vương Sancha xứ Castile, phu nhân của Alfonso II xứ Aragon, sáng lập và xây dựng trong khoảng thời gian từ năm 1183 đến 1208. Dù danh tiếng và tầm quan trọng đã bắt đầu suy giảm từ một thời gian trước, tu viện vẫn là một quần thể tu viện đồ sộ, đồng thời lưu giữ bộ sưu tập tranh bích họa Romanesque tuyệt đẹp. Các nữ tu đang thỉnh cầu chúng ta hỗ trợ kinh phí cho tu viện, còn một nghệ sĩ địa phương được biết đến với tên gọi Bậc thầy Sigena đã đề nghị vẽ một bức tranh bàn thờ lớn."
+ flavor_ara.5.a: "Tài trợ cho tu viện."
+ flavor_ara.5.b: "Bỏ qua lời thỉnh cầu."
+ 
+ flavor_ara.7.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_ara.7.entry: "Baltasar Gracián"
+ flavor_ara.7.desc: "[target_character.GetName], nhà giảng đạo Dòng Tên danh tiếng kiêm viện trưởng trường Dòng Tên tại [ShowLocationName('tarragona')], đã nhận được sự ngưỡng mộ rộng khắp nhờ trí tuệ xuất chúng. Nổi tiếng bởi những bài giảng hùng hồn cùng hiểu biết sâu sắc về đạo đức và chính trị, [target_character.GetLastNameWithNoTooltip] đã chiếm được cảm tình của nhiều người trong [ROOT.GetCountry.GetName] và cả bên ngoài. Những nguyên tắc tôn giáo cùng sự khảo cứu bản tính con người đã mang lại cho ông danh tiếng vừa là người phụng sự Thiên Chúa, vừa là bậc thông tuệ thế tục.\n\nTuy nhiên, quan điểm của [target_character.GetLastNameWithNoTooltip] không phải không gây tranh cãi. Các tác phẩm triết học của ông thách thức tư tưởng thông thường và khiến một số thành viên trong [GetUniqueInternationalOrganization('catholic_church').GetName] phải xem xét. Dẫu vậy, trí tuệ sắc bén cùng khả năng ứng phó với những thực tại xã hội và chính trị phức tạp khiến ông trở thành ứng viên quý giá để phụng sự tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta."
+ flavor_ara.7.a: "Mời ông ấy đảm nhiệm một chức vụ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
+ flavor_ara.7.a.entry: "Mời ông ấy đảm nhiệm một chức vụ trong triều đình."
+ flavor_ara.7.b: "Chúng ta không cần một giáo sĩ đầy tranh cãi."
+ flavor_ara.7.historical_info: "Baltasar Gracián là một linh mục Dòng Tên, triết gia và nhà văn người Aragon. Danh tiếng của ông tại Tây Ban Nha thế kỷ XVII bắt nguồn từ khả năng kết hợp chiều sâu triết học với những sắc thái văn hóa và chính trị đương thời, khiến ông có ảnh hưởng không chỉ đối với những người cùng thời mà cả các thế hệ triết gia châu Âu sau này. Một số tác phẩm của ông gây tranh cãi và được xuất bản mà không có sự chấp thuận của cấp trên Dòng Tên. Nội dung trước tác cuối cùng khiến ông bị tước chức giảng dạy tại trường Dòng Tên và bị trục xuất khỏi Dòng."
