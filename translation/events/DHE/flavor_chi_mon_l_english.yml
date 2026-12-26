@@ -29,7 +29,7 @@
  flavor_chi_mon.4.a.entry: "Nhân vật ấy không đáng phải chịu cái chết như vậy."
  
  flavor_chi_mon.5.title: "Lời Đề Nghị Tiền Chuộc"
- flavor_chi_mon.5.desc: "Thật bất ngờ, lũ ác nhân tại [capturing_country.GetName] đã đưa ra lời đề nghị chuộc người. Chúng sẵn lòng trả một khoản vàng lớn để đổi lấy [captured_emperor.GetName], vị quân chủ thân yêu đang bị giam giữ của chúng ta. Dẫu chúng ta xem sinh mệnh của người là vô giá, cũng phải thừa nhận rằng thật đáng mừng khi kẻ thù lại định giá thấp người đến thế."
+ flavor_chi_mon.5.desc: "Thật bất ngờ, lũ ác nhân tại [capturing_country.GetName] đã đưa ra lời đề nghị chuộc người. Chúng sẵn lòng trả một khoản vàng lớn để đổi lấy [captured_emperor.GetName], vị quân chủ thân yêu đang bị giam giữ của chúng ta. Dẫu sinh mệnh của người ấy là vô giá, chúng ta cũng phải thừa nhận rằng thật đáng mừng khi kẻ thù lại định giá thấp [captured_emperor.GetHerHis] đến thế."
  flavor_chi_mon.5.a: "Chấp thuận lời đề nghị."
  flavor_chi_mon.5.b: "Đây là mưu kế! Không hồi đáp."
 
@@ -38,7 +38,7 @@
  flavor_chi_mon.6.a: "Sự kiện này sẽ được ghi vào sử sách."
 
  flavor_chi_mon.7.title: "[target_emperor.GetNameWithNoTooltip] Trở Về"
- flavor_chi_mon.7.desc: "[target_emperor.GetName], cựu quân chủ của [ROOT.GetCountry.GetName], cuối cùng đã được đưa trở về [ROOT.GetCountry.GetFlavorRank]. Dù được thần dân tại [ROOT.GetCountry.GetCapital.GetName] nồng nhiệt nghênh đón, không phải ai cũng vui mừng trước sự hồi triều của [target_emperor.GetName]. Các phe phái đã hình thành trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], một số người trong đó muốn [target_emperor.GetNameWithNoTooltip] thoái vị."
+ flavor_chi_mon.7.desc: "[target_emperor.GetName], cựu quân chủ của [ROOT.GetCountry.GetName], cuối cùng đã được đưa trở về [ROOT.GetCountry.GetFlavorRank]. Dù được thần dân tại [ROOT.GetCountry.GetCapital.GetName] nồng nhiệt nghênh đón, không phải ai cũng vui mừng trước sự hồi triều của [target_emperor.GetName], bởi [target_emperor.GetHerHis] việc trở về đã khơi dậy nhiều bất đồng. Các phe phái đã hình thành trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], một số người trong đó muốn [target_emperor.GetNameWithNoTooltip] thoái vị."
  flavor_chi_mon.7.a: "Quân chủ chính thống đã trở về."
  flavor_chi_mon.7.b: "[ROOT.GetCountry.GetGovernment.GetRulerOrHeirIfRegent.GetNameWithNoTooltip] mới nên là người trị vì."
  flavor_chi_mon.7.b.entry: "Quân chủ mới nên là người trị vì."
