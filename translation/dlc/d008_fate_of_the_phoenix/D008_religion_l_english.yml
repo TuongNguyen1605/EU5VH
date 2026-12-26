@@ -172,7 +172,7 @@
  hellenism_religion.6.b: "Hãy để uy thế ngoại giao của chúng ta thống lĩnh thế gian."
  hellenism_religion.6.c: "Kẻ thù của chúng ta sẽ bị nghiền nát!"
  hellenism_religion.7.title: "Hóa thân của [ShowGodNameWithNoTooltip('ares_god')]"
- hellenism_religion.7.desc: "Lửa cháy, diêm sinh và tiếng thét hãi hùng của những kẻ đẫm máu luôn theo bước [target_character.GetName] trên con đường chinh chiến. Từ thuở thiếu thời, [target_character.GetWomanMan] này đã nổi danh là một chiến binh tài ba; [target_character.GetHerHis] hết lần này đến lần khác chứng tỏ tài nghệ đoạt mạng quân thù.\n\nNay được binh sĩ tôn xưng là hóa thân của [ShowGodName('ares_god')], [target_character.GetSheHe] được định mệnh dẫn dắt rong ruổi khắp đất nước, gieo tai họa nhân danh [ROOT.GetCountry.GetFlavorRank] chúng ta."
+ hellenism_religion.7.desc: "Lửa cháy, diêm sinh và tiếng thét hãi hùng của những kẻ đẫm máu luôn theo bước [target_character.GetName] trên con đường chinh chiến. Từ thuở thiếu thời, [target_character.GetWomanMan] này đã nổi danh là một chiến binh tài ba; [target_character.GetHerHis] hết lần này đến lần khác chứng tỏ tài nghệ đoạt mạng quân thù bằng [target_character.GetHerHis] lưỡi gươm.\n\nNay được binh sĩ tôn xưng là hóa thân của [ShowGodName('ares_god')], [target_character.GetSheHe] được định mệnh dẫn dắt rong ruổi khắp đất nước, gieo tai họa nhân danh [ROOT.GetCountry.GetFlavorRank] chúng ta."
  hellenism_religion.7.a: "[target_character.GetSheHe|U] hiểu rằng kẻ chiến thắng là người dám hy sinh tất cả."
  hellenism_religion.7.b: "Chúng ta không thể mạo hiểm thả lỏng một sức mạnh tai họa đến thế..."
  hellenism_religion.8.title: "Trường ca về lịch sử [ShowCultureNameWithNoTooltip('greek_culture')]"
