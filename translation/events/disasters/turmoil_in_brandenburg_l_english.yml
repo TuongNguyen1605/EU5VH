@@ -68,3 +68,44 @@
  turmoil_in_brandenburg.8.desc: "Tin tức từ [target_location.GetName] cho hay [target_character.GetName] cai quản thái ấp của [target_character.GetHisHer] chẳng khác nào một [ROOT.GetCountry.GetFlavorRank] riêng biệt. Tường thành lâu đài ngày càng cao, hào lũy ngày càng rộng, và binh sĩ chỉ tuân lệnh [target_character.GetHerHim]. Những thỉnh nguyện vốn phải được trình lên [ROOT.GetCountry.GetGovernment.GetCourtTitle] lại được phán quyết ngay tại đại sảnh của [target_character.GetHisHer], còn các khoản phí và tô thuế từng nộp cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] nay lại chảy vào kho bạc của [target_character.GetHerHis]. Đối với nhiều người, ranh giới giữa lãnh thổ [ROOT.GetCountry.GetName] và lãnh địa riêng của [target_character.GetShortNameWithNoTooltip] đang trở nên mờ nhạt đến mức đáng báo động…"
  turmoil_in_brandenburg.8.a: "Trước mắt, chúng ta sẽ dung thứ việc này."
  turmoil_in_brandenburg.8.b: "Không lãnh chúa nào được đứng trên [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
+
+ tib_outcome_8_1_tt: "Các mật vụ của chúng ta sẽ bảo đảm [target_character.GetShortNameWithNoTooltip] không còn gây phiền nhiễu cho chúng ta nữa"
+ tib_outcome_8_2_tt: "[ShowEstateTypeName('nobles_estate')] tại [target_location.GetName] sẽ phẫn nộ trước sự can thiệp của chúng ta"
+ tib_outcome_8_3_tt: "Quyết định này sẽ làm tổn hại quan hệ với [ShowEstateTypeName('nobles_estate')] trên khắp vương quốc"
+
+ turmoil_in_brandenburg.9.title: "Liên minh [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] tại [target_province.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.9.desc: "Khắp vùng thôn dã của [target_province.GetName], một số gia tộc quyền thế đã liên kết với nhau thành một liên minh chính thức. Họ thề nguyện tương trợ phòng thủ, cùng xét xử công việc và đồng lòng chống lại mọi sự can thiệp thêm nữa của quan chức hoàng gia vào công việc nội bộ.\n\nĐối với nhiều cư dân địa phương, hiển nhiên quyền lực thực sự tại [target_province.GetNameWithNoTooltip] nay nằm trong tay nhóm [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] này, chứ không phải [ROOT.GetCountry.GetGovernment.GetRulerTitle] ở [ROOT.GetCountry.GetCapital.GetName]. Tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], có kẻ thì thầm rằng dung túng những liên minh như vậy chỉ càng đẩy nhanh sự suy tàn của quyền lực trung ương."
+ turmoil_in_brandenburg.9.a: "Công nhận liên minh và tranh thủ thiện cảm của họ."
+ turmoil_in_brandenburg.9.b: "Giải tán bè đảng này và khôi phục quyền uy của chúng ta."
+
+ nobles_in_target_province_gain_pop_satisfaction_extreme_bonus_tt: "[pops|e] thuộc [ShowEstateTypeName('nobles_estate')] dưới quyền cai trị của chúng ta tại [target_province.GetName] sẽ hết sức phấn khởi trước việc chúng ta công nhận liên minh của họ, nhờ đó nhận [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+ lower_class_pop_satisfaction_weak_penalty_tt: "[lower_class|e] tại [target_province.GetName] sẽ bất bình trước quyền lực không bị kiềm chế của các lãnh chúa, do đó chịu [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
+ nobles_in_target_province_may_agitate_locals_to_rebel_tt: "[ShowEstateTypeName('nobles_estate')] đã bị khuất phục tại [target_province.GetName] có thể tìm cách kích động những người lệ thuộc nổi loạn để đáp trả lập trường cứng rắn của chúng ta"
+
+ turmoil_in_brandenburg.10.title: "Thu phí qua đường trái phép tại [target_location.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.10.desc: "Các thương nhân phàn nàn rằng đường sá và cầu cống quanh [target_location.GetName] nay bị chặn nghẽn bởi những trạm thu phí mới, do các thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] táo tợn dựng lên mà không có sắc lệnh của hoàng gia. Xe hàng bị chặn lại, hàng hóa bị kiểm đếm, và tiền bạc bị đòi hỏi dưới danh nghĩa #italic bảo hộ địa phương#!.\n\nMỗi cỗ xe chấp nhận nộp những khoản thu bất chính này đều khiến [ROOT.GetCountry.GetGovernment.GetRulerTitle] thất thu và làm suy yếu niềm tin rằng pháp luật bắt nguồn từ [ROOT.GetCountry.GetGovernment.GetCourtTitle], chứ không phải từ tòa tháp lâu đài gần nhất."
+ turmoil_in_brandenburg.10.a: "Nhắm mắt làm ngơ trước những khoản phí của họ."
+ turmoil_in_brandenburg.10.b: "Phá bỏ các trạm thu phí và khẳng định quyền của chúng ta."
+
+ turmoil_in_brandenburg.11.title: "Gia tộc [target_dynasty_1.GetNameWithNoTooltip] thách thức gia tộc [target_dynasty_2.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.11.desc: "Căng thẳng đã bùng phát giữa gia tộc [target_dynasty_1.GetName] và chính gia tộc [target_dynasty_2.GetName] của chúng ta. Trong các yến tiệc, những chuyến săn bắn, và giờ đây cả tại các hội đồng, những hậu duệ hàng đầu của họ công khai chất vấn phán đoán cùng huyết thống của [ROOT.GetCountry.GetGovernment.GetRulerTitle], ngầm ám chỉ rằng dòng máu của họ cũng xứng đáng cai trị [ROOT.GetCountry.GetName] chẳng kém gì."
+ turmoil_in_brandenburg.11.a: "Kiên quyết ủng hộ [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta."
+ turmoil_in_brandenburg.11.b: "Mua lấy hòa khí bằng những nhượng bộ dành cho [target_dynasty_1.GetNameWithNoTooltip]."
+
+ target_character_2_will_challenge_the_power_nobles_tt: "[target_character_2.GetName] sẽ trực tiếp đối đầu với [ShowEstateTypeName('nobles_estate')] về những yêu sách quyền lực của họ."
+
+ turmoil_in_brandenburg.12.title: "Đầu tư tại [target_location.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.12.desc: "Các cố vấn đệ trình kế hoạch rót ngân khố hoàng gia vào [target_location.GetName] cùng những vùng đất lân cận thuộc [target_province.GetName]. Đường sá, chợ búa và công sở mới sẽ đưa sự hiện diện của [ROOT.GetCountry.GetGovernment.GetRulerTitle] tiến sâu hơn vào vùng thôn dã, nới lỏng sự khống chế của các đại quý tộc địa phương đối với thương mại và tư pháp.\n\nTuy nhiên, [ShowEstateTypeName('nobles_estate')] cho rằng những công cuộc cải thiện ấy phải được tiến hành thông qua tay họ, chứ không phải chúng ta; họ cảnh báo rằng sự can thiệp của trung ương vào lãnh địa của họ chỉ chuốc lấy phản kháng."
+ turmoil_in_brandenburg.12.a: "Đầu tư ngân khoản của Vương quyền và siết chặt quyền kiểm soát."
+ turmoil_in_brandenburg.12.b: "Dù sao, chuyện này cũng chẳng đáng để chúng ta bận tâm."
+
+ turmoil_in_brandenburg.13.title: "Sự phát triển của [target_location.GetNameWithNoTooltip]"
+ turmoil_in_brandenburg.13.desc: "Các nhân vật danh giá từ [target_location.GetName] đã đứng ra thỉnh cầu [ROOT.GetCountry.GetGovernment.GetCourtTitle] cấp ngân khoản đầu tư. Họ lập luận rằng những con phố mới, hội quán phường hội và công trình công cộng sẽ gắn kết các khu định cư tại [target_province.GetName] chặt chẽ hơn với [ROOT.GetCountry.GetName], qua đó xoa dịu bất mãn trong dân chúng địa phương.\n\nTuy nhiên, các quan coi ngân khố cảnh báo rằng sự hào phóng ấy sẽ gây sức ép lên ngân khố và có thể bị các tỉnh khác, vốn vẫn đang chờ đến lượt mình, xem là sự nuông chiều."
+ turmoil_in_brandenburg.13.a: "Phân bổ đầu tư trên khắp [target_province.GetNameWithNoTooltip]."
+ turmoil_in_brandenburg.13.b: "Tập trung nỗ lực vào [target_location.GetNameWithNoTooltip]."
+ turmoil_in_brandenburg.13.c: "Chúng ta không đủ khả năng để hào phóng đến vậy."
+
+ every_location_in_target_province_gains_center_of_urbanization_modifier_tt: "Mọi [location|e] trong [target_province.GetName] sẽ nhận [modifier|e] [GetModifier('center_of_urbanization_modifier').GetNameWithTooltip] trong [ShowNamedValue('modifier_duration_years_very_short')] năm"
+ every_location_in_target_province_gains_flourishing_capital_modifier: "Mọi [location|e] trong [target_province.GetName] sẽ nhận [modifier|e] [GetModifier('flourishing_capital_modifier').GetNameWithTooltip] trong [ShowNamedValue('modifier_duration_years_very_short')] năm"
+ every_location_in_target_province_gains_development_mild_bonus: "Mọi [location|e] trong [target_province.GetName] sẽ nhận [ShowNamedValue('development_weak_bonus')|+=] [development|e]"
+ every_location_in_target_province_gains_prosperity_extreme_bonus: "Mọi [location|e] trong [target_province.GetName] sẽ nhận [ShowNamedValue('prosperity_severe_bonus')|+=2%] [prosperity|e]."
