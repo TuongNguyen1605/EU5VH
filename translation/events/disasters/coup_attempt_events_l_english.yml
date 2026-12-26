@@ -44,7 +44,7 @@
   coup_attempt.7.c: "Giết [target_character_2.GetHerHim]!"
   coup_attempt.7.d: "Ban ân xá cho [target_character_2.GetHerHim]."
   conspirators_will_stick_around_absolved_tt: "Những kẻ âm mưu kể trên sẽ được miễn tội; tạm thời đầu chúng vẫn còn nguyên trên cổ..."
-  conspirators_will_stick_around_absolved_2_tt: "[target_character_2.GetNameWithNoTooltip] sẽ được miễn tội cho những hành vi của [target_character_2.GetHisHer]; đầu của [target_character_2.GetHisHer] tạm thời vẫn còn nguyên trên vai..."
+  conspirators_will_stick_around_absolved_2_tt: "[target_character_2.GetNameWithNoTooltip] sẽ được miễn tội cho những hành vi của [target_character_2.GetHisHer]; đầu của [target_character_2.GetHisHer] tạm thời vẫn còn nguyên trên vai của [target_character_2.GetHisHer]..."
 
   coup_attempt.8.title: "Nỗ lực ám sát"
   coup_attempt.8.desc: "Một toán sát thủ, chắc chắn được những kẻ âm mưu bí mật tài trợ, đã táo tợn mưu sát [target_character_1.GetName]! Đây là đỉnh điểm của nhiều tháng chuẩn bị; lũ bất lương ấy muốn gây bất ổn cho quyền cai trị của chúng ta và chấm dứt triều đại của [target_character_1.GetShortNameWithNoTooltip]!"
