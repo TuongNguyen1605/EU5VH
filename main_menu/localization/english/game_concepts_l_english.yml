@@ -1580,11 +1580,11 @@
  game_concept_prisoners: "Các tù binh" 
  game_concept_prisoner_desc: "Tù binh là những [regiments|e] của địch bị bắt sống sau một trận chiến. Chúng có thể được mua chuộc để làm [mercenaries|e] chiến đấu cho kẻ bắt giữ mình, được đòi tiền chuộc, hoặc đơn giản là bị loại bỏ... một cách nhân đạo hay không."
  
- game_concept_privateer_maintenance: "Phí duy trì thuyền tư nhân" 
+ game_concept_privateer_maintenance: "Phí duy trì tàu tư lược" 
  game_concept_privateer_maintenance_desc: "Dù [privateers|e] có thể làm giàu cho bản thân, họ vẫn cần một [country|e] hậu thuẫn về mặt [sailors|e]."
  
- game_concept_privateer_durability: "Độ bền thuyền tư nhân" 
- game_concept_privateer_durability_desc: "[privateers|e] có thể bị hư hại và tiêu diệt bởi [anti_piracy_warfare|e] trong [area|e] của chúng. Với Độ bền thuyền tư nhân cao hơn, chúng có thể trụ vững lâu hơn."
+ game_concept_privateer_durability: "Độ bền tàu tư lược" 
+ game_concept_privateer_durability_desc: "[privateers|e] có thể bị hư hại và tiêu diệt bởi [anti_piracy_warfare|e] trong [area|e] của chúng. Với Độ bền tàu tư lược cao hơn, chúng có thể trụ vững lâu hơn."
  
  game_concept_civil_construction: "Công trình dân sự"
  game_concept_civil_constructions: "Các công trình dân sự"
@@ -1599,9 +1599,9 @@
  game_concept_naval_strength: "Sức mạnh hải quân"
  game_concept_naval_strength_desc: "Sức mạnh hải quân của một [country|e] được tính từ [sailors|e] tối đa, quy mô [navy|e] và lực lượng [navy_levy|e]."
 
- game_concept_privateer: "Thuyền tư nhân" 
- game_concept_privateers: "Các thuyền tư nhân" 
- game_concept_privateer_desc: "Tư nhân là những con người lanh lợi đã hưởng ứng lời hiệu triệu của một [country|e] để gây rối loạn [maritime_presence|e] của bất kỳ ai có thể mang lòng [hostile|e]. Đối với những kẻ chạm trán họ, họ chẳng khác gì [pirates|e]."
+ game_concept_privateer: "Tàu tư lược" 
+ game_concept_privateers: "Các tàu tư lược" 
+ game_concept_privateer_desc: "Tàu tư lược thuộc về những kẻ ưa mạo hiểm, hưởng ứng lời hiệu triệu của một [country|e] để quấy phá [maritime_presence|e] của bất kỳ ai có thể mang lòng [hostile|e]. Với những ai chạm trán, chúng chẳng khác gì [pirates|e]."
  game_concept_pirate: "Hải tặc" 
  game_concept_pirates: "Các hải tặc" 
  game_concept_pirate_desc: "Hải tặc là những kẻ tấn công từ thuyền nhắm vào các [ships|e] khác hay vùng duyên hải, chuyên cướp đoạt [goods|e] hoặc [gold|e]."

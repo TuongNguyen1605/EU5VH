@@ -870,7 +870,7 @@
  flavor_cas.125.desc: "Các thương nhân của chúng ta tại [ShowRegionName('caribbean_region')] đang lo ngại trước sự hiện diện của [pirate_country.GetName], vốn nổi tiếng với những cuộc tập kích hạm đội thương mại và hải cảng, gây gián đoạn nghiêm trọng hoạt động thương mại của chúng ta trong khu vực. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã kiến nghị đầu tư củng cố các khu định cư ven biển nhằm ngăn chặn hải tặc tấn công."
  flavor_cas.125.a: "Đầu tư củng cố công sự."
  flavor_cas.125.b: "Chúng sẽ không bao giờ dám tấn công chúng ta."
- flavor_cas.125.historical_info: "Nạn hải tặc tại vùng Caribe là mối đe dọa lớn đối với lợi ích của Tây Ban Nha trong giai đoạn từ thế kỷ XVI đến XVIII. Các hạm đội chở kho báu khổng lồ của Tây Ban Nha, chất đầy vàng và bạc từ châu Mỹ, là những mục tiêu không thể cưỡng lại. Hải tặc tập kích các thành phố như Havana và Cartagena, thường được những cường quốc thuộc địa đối địch hậu thuẫn dưới hình thức tư nhân hóa hoạt động cướp biển."
+ flavor_cas.125.historical_info: "Nạn hải tặc tại vùng Caribe là mối đe dọa lớn đối với lợi ích của Tây Ban Nha trong giai đoạn từ thế kỷ XVI đến XVIII. Các hạm đội chở kho báu khổng lồ của Tây Ban Nha, chất đầy vàng và bạc từ châu Mỹ, là những mục tiêu không thể cưỡng lại. Hải tặc tập kích các thành phố như Havana và Cartagena, thường được những cường quốc thuộc địa đối địch hậu thuẫn dưới hình thức hoạt động tư lược."
  
  flavor_cas.126.title: "Ẩm thực phục hưng"
  flavor_cas.126.entry: "$flavor_cas.126.title$"

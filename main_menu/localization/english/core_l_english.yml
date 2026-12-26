@@ -221,7 +221,7 @@
  SCOPE_DEBUG_SUB_CONTINENT: "Tiểu lục địa $NAME$ ($ID$)"
  SCOPE_DEBUG_CONTINENT: "Châu lục $NAME$ ($ID$)"
  SCOPE_DEBUG_LANGUAGE: "Ngôn ngữ $NAME$ ($ID$)"
- SCOPE_DEBUG_PRIVATEER: "Thuyền tư nhân $NAME$ ($ID$)"
+ SCOPE_DEBUG_PRIVATEER: "Tàu tư lược $NAME$ ($ID$)"
  SCOPE_DEBUG_EXPLORATION: "Chuyến thám hiểm $NAME$ ($ID$)"
  SCOPE_DEBUG_MERCENARY: "Lính đánh thuê '$NAME$' ($ID$)"
  SCOPE_DEBUG_LOCATION: "Địa điểm '$NAME$' ($ID$)"
