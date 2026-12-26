@@ -34,6 +34,27 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 - Ngoại lệ, được giữ "chúng tôi", "tôi": người nói là nhà phát hành (điều khoản, thông báo pháp lý), câu trích dẫn, hoặc hội thoại cá nhân.
 - "bạn" với nghĩa bằng hữu (bạn bè, "bạn hay thù") không phải đại từ xưng hô, được dùng.
 
+## Tên riêng
+- Tên nhân vật, dòng tộc và phần lớn địa danh: giữ tiếng Anh.
+- Quốc gia và vùng lớn đã có tên Việt quen dùng: dùng tên Việt (Pháp, Anh, Ai Cập).
+
+## Khuôn tên chỉ số (`modifier_types`)
+| Tiếng Anh | Tiếng Việt |
+|---|---|
+| X Output / X Demand | Sản lượng X / Nhu cầu X |
+| X Cost (Modifier) | Chi phí X |
+| X Speed / X Efficiency | Tốc độ X / Hiệu suất X |
+| X Impact | Mức ảnh hưởng của X |
+| Ban Exports / Imports of X | Cấm xuất khẩu / nhập khẩu X |
+| Max Literacy for X | Tỉ lệ biết chữ tối đa của X |
+| Allow X / Cannot X | Cho phép X / Không thể X |
+| Monthly X | X hằng tháng |
+| Progress to X | Tiến về X |
+| Local X | X tại địa bàn |
+| National X, Global X | X toàn quốc ("Global" là toàn quốc gia, không phải toàn thế giới) |
+
+Mô tả: "This impacts" = Ảnh hưởng đến; "This modifies" = Điều chỉnh; "This determines" = Quyết định; "This allows us to" = Cho phép ta; "This blocks" = Ngăn; "How much / How quickly" = Mức độ / Tốc độ.
+
 ## Thuật ngữ
 `glossary/glossary.tsv` là nguồn duy nhất. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
 
