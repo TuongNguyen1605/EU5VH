@@ -1,0 +1,13 @@
+﻿l_english:
+ flavor_cas_por.1.title: "Thuế Ngũ phần Hoàng gia"
+ flavor_cas_por.1.entry: "$flavor_cas_por.1.title$"
+ flavor_cas_por.1.desc_common: "[ROOT.GetCountry.GetGovernment.GetRulerTitle], với tư cách quân chủ tối cao của [ROOT.GetCountry.GetName], có quyền hưởng toàn bộ sản vật tự nhiên và của cải nằm trong [ROOT.GetCountry.GetFlavorRank]. Bởi vậy, mọi tài nguyên do thần dân [ROOT.GetCountry.GetAdjectiveWithNoTooltip] khai thác đương nhiên thuộc về [target_character.GetName]. Tuy nhiên, nếu mọi người đều phải nộp toàn bộ sản vật cho chính quyền, sẽ chẳng còn động lực nào để tiến hành hoạt động khai mỏ. Vì lẽ đó, chúng ta đã quyết định thu thuế tài nguyên theo [ShowPolicyName('royal_fifth_law')]."
+ flavor_cas_por.1.desc: "$flavor_cas_por.1.desc_common$\n\nVấn đề thuế khóa một lần nữa được đưa ra bàn luận, bởi nó sắp trở nên quan trọng hơn nhiều khi hoạt động khai thác [target_goods.GetName] tại [target_location.GetName] ngày càng mở rộng. Các phó vương địa phương vẫn miễn cưỡng thi hành sắc thuế này, vì cho rằng nó sẽ kìm hãm sản xuất."
+ flavor_cas_por.1.a: "Thi hành [ShowPolicyNameWithNoTooltip('royal_fifth_law')]."
+ flavor_cas_por.1.b: "Đừng can thiệp vào hoạt động của họ."
+
+ flavor_cas_por.2.title: "$flavor_cas_por.1.title$"
+ flavor_cas_por.2.entry: "$flavor_cas_por.2.title$"
+ flavor_cas_por.2.desc: "$flavor_cas_por.1.desc_common$\n\nViệc phát hiện gần đây [target_goods.GetName] tại [target_location.GetName] đã khiến vấn đề thuế khóa này lại được đưa ra bàn nghị sự. Phó vương địa phương yêu cầu các chủ mỏ tuân thủ sắc thuế vốn trước đây ít được quan tâm. Một số cố vấn của [ROOT.GetCountry.GetGovernment.GetRulerTitle] lập luận rằng điều đó có thể gây tổn hại đến sản lượng tài nguyên."
+ flavor_cas_por.2.a: "$flavor_cas_por.1.a$"
+ flavor_cas_por.2.b: "Tạm thời gác việc này lại."

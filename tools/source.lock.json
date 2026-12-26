@@ -6154,6 +6154,19 @@
 "flavor_bri.1.entry": "61a75e5976",
 "flavor_bri.1.title": "0d4028d351"
 },
+"events/DHE/flavor_cas_por_l_english.yml": {
+"flavor_cas_por.1.a": "7810c00401",
+"flavor_cas_por.1.b": "2371f63fe6",
+"flavor_cas_por.1.desc": "f2aaedacf0",
+"flavor_cas_por.1.desc_common": "dc4ea03d04",
+"flavor_cas_por.1.entry": "9ceaf35148",
+"flavor_cas_por.1.title": "13496828d5",
+"flavor_cas_por.2.a": "c5f6fce132",
+"flavor_cas_por.2.b": "fd43532d83",
+"flavor_cas_por.2.desc": "1d6c4d3b25",
+"flavor_cas_por.2.entry": "c50c8b0cd3",
+"flavor_cas_por.2.title": "9ceaf35148"
+},
 "events/DHE/flavor_dah_l_english.yml": {
 "flavor_dah.1.a": "5e6881101d",
 "flavor_dah.1.a.entry": "3874ad6e03",
