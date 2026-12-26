@@ -30,7 +30,7 @@
 
   byzantine_succ_crisis.6.title: "Bỏ bê bổn phận"
   byzantine_succ_crisis.6.desc: "Ai nấy đều ngầm biết rằng [target_character2.GetName] thường xuyên trốn tránh nghĩa vụ quân sự. Không ít lần, người ta bắt gặp [target_character2.GetSheHe] chè chén trong một quán rượu tồi tàn gần đó, còn binh sĩ dưới quyền [target_character2.GetHerHis] thì không được huấn luyện, thiếu kỷ luật và hoàn toàn mất nhuệ khí. Đó là hình ảnh hết sức đáng hổ thẹn, nhất là trong thời buổi biến động này..."
-  byzantine_succ_crisis.6.a: "Chính thức khiển trách [target_character2.GetHerHim] cùng những kẻ đồng liêu!"
+  byzantine_succ_crisis.6.a: "Chính thức khiển trách [target_character2.GetHerHim] cùng những người đồng liêu của [target_character2.GetHerHis]!"
   byzantine_succ_crisis.6.b: "Phạt tiền điền trang của [target_character2.GetHerHis]."
   byzantine_succ_crisis.6.c: "Lần này có thể miễn thứ cho [target_character2.GetSheHe|U]."
   byz_character_might_cause_trouble_again_tt: "[target_character2.GetShortNameWithNoTooltip] có thể sẽ lại gây rối trong tương lai gần..."
