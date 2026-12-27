@@ -200,3 +200,18 @@ Phạm vi: `source/events/economy/banking_l_english.yml`. Các cách dịch dư�
 | Trading posts | **Thương điếm** khi chỉ cơ sở thương mại đặt tại các thành phố hoặc vùng đất khác. |
 | Age of Discovery | **Thời đại Khám phá** khi chỉ giai đoạn lịch sử hàng hải và thám hiểm. |
 | Put Augsburg on the map | **Đưa Augsburg lên bản đồ thương mại**; diễn đạt việc khiến thành phố trở nên nổi bật và có danh tiếng trong mạng lưới thương mại. |
+
+## 14. Quyết định thuật ngữ – Border Friction (đã Approved)
+
+Phạm vi: `source/events/diplomacy/border_friction_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh bất hòa ngoại giao phát sinh từ yêu sách lãnh thổ giữa các đồng minh:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Border Friction | **Căng thẳng biên giới** khi chỉ tình trạng bất hòa chính trị – ngoại giao do tranh chấp yêu sách lãnh thổ; không dùng **xung đột biên giới**, vì chưa nhất thiết xảy ra giao tranh. |
+| Faction | **Phe phái** khi chỉ một nhóm có ảnh hưởng trong một đẳng cấp hoặc thiết chế chính trị. |
+| Outrage | **Sự phẫn nộ** khi chỉ phản ứng công chúng mạnh mẽ trước một tình trạng bị xem là bất công. |
+| Positive spin | **Trình bày theo hướng có lợi** khi chỉ cách chính quyền diễn giải tình hình nhằm cải thiện dư luận; không mặc định hàm ý bóp méo sự thật. |
+| Broadsheet | **Tờ báo khổ rộng** khi chỉ ấn phẩm in được phổ biến rộng rãi và công khai bày tỏ quan điểm chính trị; không đồng nhất với truyền đơn. |
+| Invectives | **Lời lẽ công kích** khi chỉ những lời lẽ gay gắt nhằm công kích chính quyền hoặc đối phương. |
+| Renounce (territorial claim) | **Từ bỏ yêu sách** khi chủ thể chủ động tuyên bố không còn theo đuổi yêu sách lãnh thổ. |
+| Revoke (territorial claim) | **Rút lại yêu sách** khi chính quyền chính thức hủy bỏ yêu sách đã nêu hoặc duy trì trước đó. |
