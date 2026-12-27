@@ -1,0 +1,19 @@
+﻿l_english:
+ flavor_pal.1.title: "Một lựa chọn sáng suốt"
+ flavor_pal.1.entry: "$flavor_pal.1.title$"
+ flavor_pal.1.desc: "Việc ta ủng hộ [GetCountry('PAP').GetGovernment.GetRulerTitle] chính thống trong [ShowSituationName('western_schism')] đã giúp ta được [ShowLocationName('rome')] ưu ái. Điều này khiến [pope_ruler.GetName] hiển hách ban cho ta một sắc chỉ Giáo hoàng mới, cho phép xây dựng một [ShowBuildingTypeName('university')] tại [ShowLocationName('heidelberg')] theo mô hình Đại học [ShowLocationName('paris')]."
+ flavor_pal.1.a: "Khởi công xây dựng."
+ flavor_pal.1.b: "Ta không đủ khả năng trang trải khoản chi này."
+
+ flavor_pal.2.title: "Sự bách hại [target_character.GetNameWithNoTooltip]"
+ flavor_pal.2.entry: "Sự bách hại Johannes Reuchlin"
+ flavor_pal.2.desc: "[target_character.GetName] vốn là một học giả và nhà nhân văn đáng kính, song cũng nổi tiếng vì thường bất hòa với các nhà thần học [ShowReligionAdjective('catholic')]. Gần đây, ông buộc phải rời bỏ nơi làm việc trước đây sau một cuộc xung đột cá nhân với các cố vấn khác.\n\nMay thay, ông rất mong muốn phụng sự triều đình ta và hiện đã lên đường tới [ROOT.GetCountry.GetCapital.GetName]. Với tư tưởng nhân văn, ông có thể góp phần nâng cao thanh danh triều đình [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta."
+ flavor_pal.2.a: "Ông sẽ có một mái nhà mới."
+ flavor_pal.2.b: "Hãy bảo ông quay lại và tìm nơi khác."
+
+ flavor_pal.3.title: "Dời $game_concept_capital$"
+ flavor_pal.3.entry: "$flavor_pal.3.title$"
+ flavor_pal.3.desc: "Trước tình trạng căng thẳng tôn giáo kéo dài tại [ShowLocationName('heidelberg')], [target_ruler.GetName] cân nhắc dời $game_concept_capital$ đến $mannheim$ ở gần đó. Việc này có thể mở ra một khởi đầu mới và giảm bớt xung đột, song cũng có nguy cơ khiến dân chúng bất an và gây thêm gánh nặng cho ngân khố."
+ flavor_pal.3.a: "Dời kinh đô đến $mannheim$."
+ flavor_pal.3.b: "Giữ [ShowLocationNameWithNoTooltip('heidelberg')] làm $game_concept_capital$."
+ flavor_pal.3.historical_info: "Năm 1720, Tuyển hầu Karl III Philipp xứ Pfalz phải đối mặt với những xung đột tôn giáo nghiêm trọng tại Heidelberg, bắt nguồn từ căng thẳng giữa chính quyền Công giáo của ông và đa số cư dân theo đạo Tin Lành trong thành phố. Nhằm xoa dịu bất hòa và thiết lập một trung tâm quyền lực hài hòa hơn, ông quyết định dời kinh đô đến Mannheim. Cũng trong năm ấy, việc xây dựng Cung điện Mannheim được khởi công trên nền pháo đài Friedrichsburg cũ, báo hiệu một thời kỳ mới của Tuyển hầu quốc. Bước đi chiến lược này không chỉ nhằm giảm nhẹ xung đột tôn giáo mà còn đưa Mannheim trở thành một trung tâm chính trị và văn hóa ngày càng thịnh vượng trong vùng."
