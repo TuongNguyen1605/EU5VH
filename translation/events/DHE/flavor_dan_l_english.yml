@@ -36,7 +36,7 @@
  
  flavor_dan.6.title: "Một triều đại mới"
  flavor_dan.6.entry: "$flavor_dan.6.title$"
- flavor_dan.6.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta đang đối mặt với một trọng trách khó khăn. Xuất thân từ một Dòng tộc mới, không có quan hệ trực hệ với Nhà [ShowDynastyName('estrid_dynasty')], [target_character.GetHimHer] sẽ phải chứng tỏ năng lực trị vì trước giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [ShowCultureName('danish')], vốn xem vị quân chủ mới là cơ hội củng cố quyền kiểm soát [ROOT.GetCountry.GetName]. Một số đại diện của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle] với những lời đe dọa bóng gió: họ đòi mở rộng các đặc quyền được ban cấp, nếu không sẽ chống lại quyền cai trị của [target_character.GetHerHis]. [target_character.GetHeShe]"
+ flavor_dan.6.desc: "Trọng trách khó khăn đang chờ đợi [target_character.GetHimHer]. [target_character.GetHeShe] xuất thân từ một Dòng tộc mới, không có quan hệ trực hệ với Nhà [ShowDynastyName('estrid_dynasty')], và sẽ phải chứng tỏ năng lực trị vì trước giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [ShowCultureName('danish')], vốn xem vị quân chủ mới là cơ hội củng cố quyền kiểm soát [ROOT.GetCountry.GetName]. Một số đại diện của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle] với những lời đe dọa bóng gió: họ đòi mở rộng các đặc quyền được ban cấp, nếu không sẽ chống lại quyền cai trị của [target_character.GetHerHis]."
  flavor_dan.6.a: "Quý tộc phải phò tá và cố vấn, chứ không được cai trị."
  flavor_dan.6.b: "Họ chỉ đòi hỏi những gì chính đáng."
  
@@ -49,7 +49,7 @@
  
  flavor_dan.8.title: "Vấn đề kế vị của [target_character.GetNameWithNoTooltip]"
  flavor_dan.8.entry: "Nhà Oldenburg tại Đan Mạch"
- flavor_dan.8.desc: "Vì [target_character.GetName] đã cao tuổi, hội đồng hoàng gia bắt đầu tìm kiếm người thừa kế thích hợp, kể cả từ những nhánh xa. Một trong những chư hầu quyền thế nhất của chúng ta, [count_of_holstein.GetName] thuộc [GetCountry('SHL').GetName], đã đề xuất [target_heir.GetName], người con của [count_of_holstein.GetHerHis], là ứng viên xứng đáng.\n\n[count_of_holstein.GetNameWithNoTooltip] cũng tuyên bố sẽ tự bỏ tiền túi ủng hộ việc đưa [target_heir.GetNameWithNoTooltip] lên kế vị."
+ flavor_dan.8.desc: "Vì [target_character.GetName] đã cao tuổi, hội đồng hoàng gia bắt đầu tìm kiếm người thừa kế thích hợp, kể cả từ những nhánh xa. Một trong những chư hầu quyền thế nhất của chúng ta, [count_of_holstein.GetName] thuộc [GetCountry('SHL').GetName], đã đề xuất [target_heir.GetName], người con của [count_of_holstein.GetHerHis], là ứng viên xứng đáng.\n\n[count_of_holstein.GetNameWithNoTooltip] cũng tuyên bố rằng [count_of_holstein.GetSheHe] sẽ tự bỏ tiền túi ủng hộ việc đưa [target_heir.GetNameWithNoTooltip] lên kế vị."
  flavor_dan.8.a: "Một ứng viên xứng đáng."
  flavor_dan.8.b: "Chúng ta chưa thể hứa hẹn điều gì."
  
@@ -262,7 +262,7 @@
  flavor_dan.40.entry: "Tái chiếm Scania"
  flavor_dan.40.desc: "Triều đại của [GetCharacter('dan_chistopher_ii').GetName] đã đẩy [ROOT.GetCountry.GetName] đến bờ vực sụp đổ; xung đột nội bộ và ngoại xâm suýt khiến vương quốc tan rã. Cái chết của ông để lại [ROOT.GetCountry.GetNameWithNoTooltip] suy yếu, đồng thời dẫn đến việc mất [ShowAreaName('skaneland_area')], vùng đất không chỉ giàu tài nguyên mà còn gắn bó sâu sắc với văn hóa và di sản của chúng ta, vào tay [GetCountry('SWE').GetName]. Tuy nhiên, sau nhiều năm đấu tranh và kiên trì, cuối cùng chúng ta đã giành lại [ShowAreaNameWithNoTooltip('skaneland_area')], thống nhất vùng đất ấy với phần còn lại của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_dan.40.a: "Ăn mừng chiến thắng này!"
- flavor_dan.40.b.tt: "Mọi [location|e] tại [ShowAreaName('skaneland_area')] sẽ nhận [modifier|e] [ShowModifierEffect('dan_integrating_scania') trong #Y 20#! năm"
+ flavor_dan.40.b.tt: "Mọi [location|e] tại [ShowAreaName('skaneland_area')] sẽ nhận [modifier|e] [ShowModifierEffect('dan_integrating_scania')] trong #Y 20#! năm"
  flavor_dan.40.b: "Tập trung vào việc tái sáp nhập khu vực."
  
  flavor_dan.41.title: "Thời kỳ Hoàng kim hội họa [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
@@ -308,7 +308,7 @@
  
  flavor_dan.48.title: "[target_character.GetNameWithNoTooltip]"
  flavor_dan.48.entry: "Andrew Sinclair"
- flavor_dan.48.desc: "[target_character.GetName] là một sĩ quan dày dạn kinh nghiệm trong [ShowAdvanceName('dan_scanian_regiment')], nổi bật nhờ tài lãnh đạo và mưu lược chiến thuật xuất chúng. Ông đã thể hiện [target_character.GetHerselfHimself] qua tài lãnh đạo và mưu lược chiến thuật xuất chúng. Công lao của ông không bị bỏ qua, và ngày càng có nhiều người ủng hộ việc thăng [target_character.GetLastNameWithNoTooltip] lên một chức vụ cao hơn trong hàng ngũ quân đội. "
+ flavor_dan.48.desc: "[target_character.GetName] là một sĩ quan dày dạn kinh nghiệm trong [ShowAdvanceName('dan_scanian_regiment')], người đã chứng tỏ [target_character.GetHerselfHimself] là một chỉ huy xuất sắc với tài lãnh đạo và mưu lược chiến thuật phi thường. Công lao của ông không bị bỏ qua, và ngày càng có nhiều người ủng hộ việc thăng [target_character.GetLastNameWithNoTooltip] lên một chức vụ cao hơn trong hàng ngũ quân đội."
  flavor_dan.48.a: "Các đạo quân của chúng ta sẽ được lợi từ tài chỉ huy của ông."
  flavor_dan.48.b: "Đề nghị ông phụng sự [ROOT.GetCountry.GetGovernment.GetCourtTitle] thay thế."
  flavor_dan.48.b.entry: "Đề nghị ông phụng sự triều đình thay thế."
