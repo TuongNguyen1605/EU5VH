@@ -8,7 +8,7 @@
  flavor_dan_skane_war.1.b.tt: "Điều này có thể khiến quốc gia chúng ta bị [GetCountry('DAN').GetName] sáp nhập"
 
  flavor_dan_skane_war.2.title: "[target_character.GetNameWithNoTooltip] Xin Được Phụng Sự"
- flavor_dan_skane_war.2.desc: "[target_character.GetName] đã đến từ [GetCountry('SKE').GetName], nơi ông từng đứng ra bảo vệ chủ trương một lần nữa khôi phục quyền cai trị chính đáng của [ROOT.GetCountry.GetAdjective] đối với [ShowAreaName('skaneland_area')]. Có ông trong triều, chúng ta sẽ có thể vun đắp quan hệ với những thành viên [ShowCultureName('danish')] ôn hòa thuộc [GetCountry('SKE').GetAdjective] [GetCountry('SKE').GetGovernment.GetEstateName('nobles_estate')]."
+ flavor_dan_skane_war.2.desc: "[target_character.GetName] đã đến từ [GetCountry('SKE').GetNameWithNoTooltip], nơi ông từng đứng ra bảo vệ chủ trương một lần nữa khôi phục quyền cai trị chính đáng của [ROOT.GetCountry.GetAdjective] đối với [ShowAreaName('skaneland_area')]. Có ông trong triều, chúng ta sẽ có thể vun đắp quan hệ với những thành viên [ShowCultureName('danish')] ôn hòa thuộc [GetCountry('SKE').GetAdjective] [GetCountry('SKE').GetGovernment.GetEstateName('nobles_estate')]."
  flavor_dan_skane_war.2.a: "Ông ấy luôn được hoan nghênh!"
  flavor_dan_skane_war.2.a.tt: "Khi thời cơ đến, chúng ta có thể trông cậy vào sự ủng hộ của [GetCountry('SKE').GetAdjectiveWithNoTooltip]"
  flavor_dan_skane_war.2.b: "Chúng ta không cần trợ giúp."
