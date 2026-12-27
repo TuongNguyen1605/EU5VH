@@ -1,0 +1,13 @@
+﻿l_english:
+ flavor_rag.1000.title: "Kẻ thù trước cổng thành"
+ flavor_rag.1000.entry: "$flavor_rag.1000.title$"
+ flavor_rag.1000.desc: "Tin dữ đã truyền đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta: những đạo quân hùng mạnh của [GetCountry('TUR').GetAdjective] cuối cùng đã tiến đến biên giới. Rõ ràng [ROOT.GetCountry.GetFlavorRank] của ta khó lòng chống cự nổi bằng binh lực. Bởi vậy, một số quý tộc đã mạnh dạn đưa ra đề nghị: lợi ích của [GetCountry('TUR').GetNameWithNoTooltip] và [ROOT.GetCountry.GetName] vốn không đối nghịch nhau về căn bản; nếu ta công nhận quyền bá chủ của họ và nộp cống hằng năm để đổi lấy sự bảo hộ cùng quyền tự do, đó có thể là con đường giúp quốc gia tồn tại."
+ flavor_rag.1000.a: "Cử sứ giả đến thương lượng với [GetCountry('TUR').GetGovernment.GetRulerTitle]."
+ flavor_rag.1000.a.entry: "Cử sứ giả đến thương lượng với vị quân chủ ấy."
+ flavor_rag.1000.b: "Dẫu phải trả giá nào, ta cũng sẽ bảo vệ nền độc lập!"
+ flavor_rag.1000.historical_info: "Năm 1458, Cộng hòa Ragusa chính thức bước vào quan hệ triều cống với Đế quốc Ottoman. Dù thỏa thuận buộc Ragusa phải nộp khoản cống hằng năm ước chừng 12.500 ducat vàng, nước cộng hòa này vẫn giữ được quyền tự trị đáng kể, duy trì đoàn thương thuyền và tự do tiến hành ngoại giao với các nước khác. Mối quan hệ đôi bên cùng có lợi ấy kéo dài suốt nhiều thế kỷ; Ragusa tiếp tục là nước triều cống của Ottoman cho đến khi nền cộng hòa bị giải thể vào năm 1808, trong thời kỳ Chiến tranh Napoléon."
+ 
+ flavor_rag.1001.title: "Đề nghị từ [GetCountry('RAG').GetNameWithNoTooltip]"
+ flavor_rag.1001.desc: "Một sứ giả từ [GetCountry('RAG').GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], mang theo một đề nghị khiêm nhường muốn trình lên [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Vị sứ giả [GetCountry('RAG').GetAdjectiveWithNoTooltip] thừa nhận rằng [GetCountry('RAG').GetFlavorRank] của họ không thể mong chống cự nổi sức mạnh của ta, nên thay vào đó tìm kiếm một thỏa thuận thực tế. Họ đề nghị công nhận quyền bá chủ của ta và nộp cống hằng năm, đổi lại là sự bảo hộ của ta cùng quyền tự do buôn bán. Một số người cho rằng đây là thỏa thuận công bằng, có lợi cho phạm vi ảnh hưởng của ta; những kẻ khác lại chủ trương rằng một quốc gia yếu ớt như vậy nên bị chinh phục hoàn toàn."
+ flavor_rag.1001.a: "Chấp nhận khoản cống nạp của họ."
+ flavor_rag.1001.b: "Cần gì thương lượng khi ta có thể chinh phục?"
