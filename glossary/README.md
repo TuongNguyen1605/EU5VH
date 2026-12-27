@@ -146,3 +146,22 @@ Phạm vi: `source/events/DHE/flavor_gen_tun_l_english.yml`. Các cách dịch d
 | Sale (territorial transaction) | **Việc chuyển nhượng** khi chỉ giao dịch bán lãnh thổ; phân biệt với **Settlement – Thỏa thuận** trong ngữ cảnh dàn xếp/đàm phán. |
 | Acquisition (territorial) | **Sự thâu nhận** khi nói về việc thu nhận lãnh thổ vào quyền kiểm soát; không mặc định là mua lại bằng tiền. |
 | Audacity | **Sự ngang nhiên** khi nhấn mạnh hành vi táo tợn, trơ tráo của đối phương. |
+
+
+
+## 11. Quyết định thuật ngữ – Livonia flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_liv_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh Liên minh Livonia và các sự kiện văn hóa – tôn giáo:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Confederation | **Liên minh liên bang** khi chỉ thiết chế liên kết các thực thể chính trị có quyền tự trị; không giản lược thành liên minh quân sự thông thường. |
+| Subject(s) | **Nước phụ thuộc** theo glossary khi chỉ các thực thể chính trị lệ thuộc. |
+| Vassal | **Chư hầu** theo glossary khi chỉ thế lực hoặc chủ thể lệ thuộc. |
+| Landed bishop | **Giám mục lãnh địa** khi chỉ giám mục nắm giữ lãnh địa và quyền lợi gắn với lãnh địa ấy. |
+| Subservient | **Phụ thuộc** khi mô tả vị thế lệ thuộc của một đẳng cấp hoặc thiết chế. |
+| Vested power | **Thẩm quyền được trao** khi chỉ quyền lực được trao và bảo đảm trong một thiết chế chính trị. |
+| Cleric | **Giáo sĩ** khi chỉ người thuộc hàng giáo sĩ. |
+| Commission (a work of art) | **Đặt làm** khi chỉ việc thuê/đặt một tác phẩm được sáng tác. |
+| Chronicle | **Biên niên sử** khi chỉ tác phẩm ghi chép lịch sử theo trình tự thời gian. |
+| Banish | **Lưu đày** khi chỉ hình phạt buộc một người rời khỏi lãnh thổ. |
