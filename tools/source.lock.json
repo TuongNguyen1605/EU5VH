@@ -13665,6 +13665,19 @@
 "conquistador.11.desc": "38d40af14a",
 "conquistador.11.title": "a3bb827ba4"
 },
+"events/diplomacy/border_friction_l_english.yml": {
+"border_friction.1.a": "18e3143243",
+"border_friction.1.b": "dcad8a0ca5",
+"border_friction.1.c": "9169a26087",
+"border_friction.1.desc": "5cf7f9a6bf",
+"border_friction.1.title": "4c32c94377",
+"border_friction.2.a": "0a7dc575d8",
+"border_friction.2.b": "f3efba4701",
+"border_friction.2.c": "493ac03883",
+"border_friction.2.desc": "73be5f9011",
+"border_friction.2.title": "1fc682e211",
+"border_friction_from_event": "87f9af5760"
+},
 "events/disasters/ambrosian_republic_l_english.yml": {
 "ambrosian_republic.1.a": "c543e16d3e",
 "ambrosian_republic.1.b.desc": "4862a4f28e",
