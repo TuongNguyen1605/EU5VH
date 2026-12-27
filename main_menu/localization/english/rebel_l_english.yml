@@ -172,7 +172,7 @@
  enclosure_riots_country: "$enclosure_riots$"
  enclosure_riots_country_adjective: "$enclosure_riots$"
  disgruntled_factory_workers_country: "Công nhân $ADJ$"
- disgruntled_factory_workers_country_adjective: "$ADJ$ Workers"
+ disgruntled_factory_workers_country_adjective: "Công nhân $ADJ$"
  protestant_association_country: "$protestant_association$"
  protestant_association_country_adjective: "$protestant_association$"
  burhan_al_din_pretenders_country: "$burhan_al_din_pretenders$"
