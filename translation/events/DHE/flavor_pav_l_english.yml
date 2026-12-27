@@ -1,0 +1,13 @@
+﻿l_english:
+ flavor_pav.1.title: "Trục xuất dòng tộc [expelled_ruler.GetDynasty.GetNameWithNoTooltip]"
+ flavor_pav.1.entry: "Trục xuất vị quân vương bị trục xuất"
+ flavor_pav.1.desc: "Thành phố [ROOT.GetCountry.GetCapital.GetName] chìm trong biển lửa khi một cuộc nổi dậy khác chống lại dòng tộc [expelled_ruler.GetDynasty.GetName] bùng phát. Lần này, cuộc nổi dậy do giáo sĩ đầy sức lôi cuốn [pav_iacopo_bussolari_scope.GetName] lãnh đạo, người đã đoàn kết dân chúng thành phố chống lại [ROOT.GetCountry.GetGovernment.GetRulerTitle] của họ. Nếu không có biện pháp can thiệp, [expelled_ruler.GetName] sẽ buộc phải chạy trốn, có lẽ rơi vào vòng kiềm tỏa của dòng tộc [ShowDynastyName('visconti_dynasty')]."
+ flavor_pav.1.historical_info: "Năm 1356, dòng tộc Beccaria bị trục xuất khỏi Pavia trong một cuộc nổi dậy của dân chúng do tu sĩ Iacopo Bussolari lãnh đạo. Sau đó, ông còn góp phần cứu thành phố khỏi cuộc vây hãm do dòng tộc Visconti tiến hành. Những người Beccaria bị trục xuất đã liên minh với đối phương, và thành phố thất thủ trước Milan vào năm 1359. Sau đó, dòng tộc Beccaria được khôi phục một số đặc quyền, nhưng thành phố vẫn nằm dưới quyền kiểm soát của người Milan."
+ flavor_pav.1.a: "Hãy noi theo lời giảng của ông!"
+ flavor_pav.1.b: "Ta phải dẹp yên biến loạn này."
+
+ flavor_pav.2.title: "$flavor_pav.1.title$"
+ flavor_pav.2.desc: "Tin tức truyền đến triều đình ta về một cuộc nổi dậy của dân chúng tại [target_country.GetName], do nhân vật đầy sức lôi cuốn [pav_iacopo_bussolari_scope.GetName] lãnh đạo. Dưới sự dẫn dắt của [pav_iacopo_bussolari_scope.GetHisHer], dân chúng [target_country.GetCapital.GetNameWithNoTooltip] đã trục xuất dòng tộc [expelled_ruler.GetDynasty.GetName] khỏi quyền cai trị thành phố, trong đó có cả [expelled_ruler.GetName], người nay tìm đến ta cầu viện. Dù trước đây ta từng có hiềm khích với dòng tộc [expelled_ruler.GetDynasty.GetNameWithNoTooltip], đây có thể là cơ hội để ta chiếm lấy thành phố này vĩnh viễn."
+ flavor_pav.2.historical_info: "$flavor_pav.1.historical_info$"
+ flavor_pav.2.a: "Tận dụng tình thế hỗn loạn."
+ flavor_pav.2.b: "Không liên quan đến ta."
