@@ -182,3 +182,21 @@ Phạm vi: `source/events/economy/building_events_l_english.yml`. Các cách d�
 | Townsfolk | **Cư dân thị trấn** khi chỉ cộng đồng dân cư đô thị địa phương. |
 | Rights (university privileges) | **Quyền lợi** trong câu mô tả những quyền khác biệt mà sinh viên được hưởng nhờ sự bảo hộ của giới giáo sĩ. |
 | Riots | **Bạo loạn** khi chỉ tình trạng bạo lực tập thể trong đô thị. |
+
+
+## 13. Quyết định thuật ngữ – Banking events (đã Approved)
+
+Phạm vi: `source/events/economy/banking_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh lịch sử ngân hàng và thương mại của các gia tộc Augsburg:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Mercantile patriciate | **Tầng lớp quý tộc thương nhân** khi chỉ tầng lớp gia đình thương nhân giàu có nắm địa vị chính trị tại đô thị. |
+| Banking family | **Gia tộc ngân hàng** khi chỉ dòng họ duy trì hoạt động ngân hàng qua nhiều thế hệ. |
+| House of Habsburg | **Nhà Habsburg** khi chỉ dòng tộc và triều đại. |
+| Monopoly | **Thế độc quyền** khi chỉ vị thế kiểm soát gần như toàn bộ một thị trường. |
+| Boon | **Mối lợi** khi chỉ lợi ích kinh tế mà một hoạt động đem lại cho địa phương. |
+| Open for business | **Bắt đầu hoạt động kinh doanh** khi chỉ việc một gia tộc/cơ sở chính thức bước vào hoạt động tại địa điểm mới. |
+| Banking services | **Dịch vụ ngân hàng** khi chỉ các hoạt động tài chính do gia tộc/cơ sở ngân hàng cung cấp. |
+| Trading posts | **Thương điếm** khi chỉ cơ sở thương mại đặt tại các thành phố hoặc vùng đất khác. |
+| Age of Discovery | **Thời đại Khám phá** khi chỉ giai đoạn lịch sử hàng hải và thám hiểm. |
+| Put Augsburg on the map | **Đưa Augsburg lên bản đồ thương mại**; diễn đạt việc khiến thành phố trở nên nổi bật và có danh tiếng trong mạng lưới thương mại. |
