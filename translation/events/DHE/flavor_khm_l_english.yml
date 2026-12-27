@@ -1,5 +1,5 @@
 ﻿l_english:
- flavor_khm.1000.title: "Baray của [target_location.GetNameWithNoTooltip]"
+ flavor_khm.1000.title: "[ShowBuildingTypeNameWithNoTooltip('khmer_baray')] tại [target_location.GetNameWithNoTooltip]"
  flavor_khm.1000.entry: "Tu bổ hệ thống thủy lợi Angkor"
  flavor_khm.1000.desc: "[ShowBuildingTypeName('khmer_baray')] tại [target_location.GetName] cung cấp nguồn nước thiết yếu cho [target_location.GetRank.GetName]. Trong những biến loạn suốt vài thập niên qua và sau khi [target_old_ruler.GetName] kế vị, công trình đã không nhận được sự quan tâm và chăm nom cần thiết, khiến hiệu suất ngày một suy giảm. Nếu không hành động ngay, hồ chứa nước vĩ đại này có thể sẽ trở nên vô dụng trong tương lai."
  flavor_khm.1000.a: "Chi phí quá tốn kém."
