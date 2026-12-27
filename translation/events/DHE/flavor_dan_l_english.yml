@@ -94,7 +94,7 @@
  flavor_dan.14.desc: "[target_artist.GetName], người đang phụng sự Giáo hội [ROOT.GetCountry.GetName], đã xuất bản một cuốn sách nhằm phản bác làn sóng mê tín dường như đang ảnh hưởng đến cư dân [ShowLocationName('kobenhavn')]. Cuốn sách giải thích rằng những hiện tượng kỳ lạ do Thiên Chúa hay quỷ dữ tạo ra, cũng như những điều công chúng xem là phép màu, phần lớn đều bắt nguồn từ lời dối trá."
  flavor_dan.14.a: "Ủng hộ lập trường của ông."
  flavor_dan.14.b: "Mê tín đôi khi có lợi cho chúng ta."
- flavor_dan.14.historical_info: "Jens Dinesen Jersin từng giữ chức Giám mục Giáo hội Luther Đan Mạch. Ông tham gia cải cách giáo dục tại Đan Mạch và biên soạn sách ngữ pháp Latinh cho học sinh. Về sau, ông tìm cách bài trừ những điều mê tín lan tràn trong giáo phận, xuất bản cuốn #italic Về phép màu, điềm triệu, khải thị và lời giải thích chúng.#!"
+ flavor_dan.14.historical_info: "Jens Dinesen Jersin từng giữ chức Giám mục Giáo hội Luther Đan Mạch. Ông tham gia cải cách giáo dục tại Đan Mạch và biên soạn sách ngữ pháp Latinh cho học sinh. Về sau, ông tìm cách bài trừ những điều mê tín lan tràn trong giáo phận, xuất bản cuốn #italicOn Về phép màu, điềm triệu, khải thị và lời giải thích chúng.#!"
  
  flavor_dan.15.title: "[target_character.GetNameWithNoTooltip] xin được phụng sự"
  flavor_dan.15.entry: "Niels Juel xin phụng sự"
