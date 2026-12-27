@@ -113,3 +113,20 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các phân biệt dư�
 | Port | **Cảng/hải cảng** cho địa điểm hoặc cơ sở hàng hải; **thành phố cảng** khi nhấn mạnh đô thị. |
 
 Các mục đã có trong `glossary.tsv` tiếp tục giữ giá trị chuẩn hiện hành; bảng này bổ sung phạm vi nghĩa và quy tắc chọn cách dịch, không âm thầm thay thế các mục Approved trước đó. Với các từ đa nghĩa chưa có một giá trị đơn nhất thích hợp cho cột `vietnamese`, quy tắc ngữ cảnh tại đây là căn cứ áp dụng trong phạm vi đã nêu. Nếu phát hiện nghĩa mới ngoài các nhóm trên, phải ghi Pending và xin duyệt trước khi dùng như quy tắc chung.
+
+
+## 9. Quyết định thuật ngữ – Hamburg flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_ham_l_english.yml`. Các cách dịch sau được duyệt theo ngữ cảnh lịch sử ngân hàng và thương mại Hamburg:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Bank | **Ngân hàng** khi chỉ thiết chế tài chính. |
+| Merchant bank | **Ngân hàng thương nhân**; không đồng nhất với loại hình ngân hàng thương mại hiện đại. |
+| Banking house | **Nhà ngân hàng tư nhân**; chỉ cơ sở kinh doanh ngân hàng tư nhân, thường do một gia tộc điều hành. |
+| Public exchange bank | **Ngân hàng hối đoái công**; thiết chế công nhận tiền ký gửi và phục vụ thanh toán, hối đoái. |
+| Exchange (currency) | **Hối đoái** khi nói về chuyển đổi tiền tệ; dùng **trao đổi** trong nghĩa hàng hóa hoặc giao dịch thông thường. |
+| Credit | **Tín dụng** trong ngữ cảnh cấp vốn và tín dụng thương mại. |
+| Financier | **Nhà tài chính**; người hoạt động chuyên môn trong lĩnh vực vốn và tài chính. |
+| Patron (financial trustee) | **Người ủy thác** khi là người giao phó tài chính cho chủ thể khác quản lý; không dùng nghĩa **người bảo trợ** trong ngữ cảnh này. |
+| Steward (manage/protect) | **Trông coi/vun đắp** khi chỉ trách nhiệm quản lý, gìn giữ hoặc phát triển sự thịnh vượng được giao phó. |
