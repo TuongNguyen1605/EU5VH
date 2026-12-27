@@ -7,7 +7,7 @@
  flavor_ham.1.b: "Hãy xem họ có thể làm nên những gì!"
 
  flavor_ham.2.title: "$flavor_ham.1.title$"
- flavor_ham.2.desc: "Nhà ngân hàng của ta đã được thành lập tại [berenberg_bank_hq.GetName], một [berenberg_bank_hq.GetRank.GetName] lớn lao. Với mạng lưới liên kết cùng các thương nhân khắp Bắc Âu và xa hơn nữa, chúng ta đã sẵn sàng trở thành nhân tố không thể thiếu đối với hoạt động thương mại trong vùng."
+ flavor_ham.2.desc: "Nhà ngân hàng của ta đã được thành lập tại [berenberg_bank_hq.GetName], nơi giữ địa vị [berenberg_bank_hq.GetRank.GetName] trọng yếu. Với mạng lưới liên kết cùng các thương nhân khắp Bắc Âu và xa hơn nữa, ta đã sẵn sàng trở thành nhân tố không thể thiếu đối với hoạt động thương mại trong vùng."
  flavor_ham.2.a: "Của cải của ta ngày một gia tăng qua từng giao dịch."
 
  flavor_ham.3.title: "Ngân hàng Hamburg"
