@@ -80,13 +80,13 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các phân biệt dư�
 | Claim | **Quyền kế vị** trong tranh đoạt ngai vàng; **yêu sách** khi đòi hỏi lãnh thổ hoặc quyền lợi. |
 | Act | **Đạo luật** khi là văn bản pháp luật; **hành động/việc làm** khi là hành vi. |
 | Order | **Trật tự** trong nghĩa trật tự xã hội/chính trị; **mệnh lệnh** khi là chỉ thị; **dòng tu** với tổ chức tu trì; **hiệp sĩ đoàn/huân đoàn** với thiết chế hiệp sĩ như Order of the Garter; **hội/hiệp hội/đoàn** khi ngữ cảnh thực sự chỉ một tổ chức có quy chế. Không dịch máy móc mọi trường hợp thành “Hội”. |
-| Union | **Liên hiệp** khi chỉ sự hợp nhất chính trị; **hôn phối** khi chỉ sự kết hợp qua hôn nhân; **sự hợp nhất/liên kết** trong nghĩa chung. |
+| Union | **Liên hiệp** khi chỉ một thực thể hoặc mối liên kết chính trị; **hợp nhất** khi nhấn mạnh quá trình thống nhất các thực thể/chủ thể chính trị. |
 | Crown | **Vương thất** khi chỉ nhà vua và thiết chế/quyền lợi của hoàng gia; **Vương quyền** chỉ dùng khi source nói đến quyền lực cai trị, không thay thế máy móc cho Crown. |
 | Parliament | **Nghị viện** cho cơ quan; giữ cách diễn đạt tự nhiên theo ngữ cảnh khi Parliament làm chủ thể của một phiên họp, quyết nghị hoặc hành động lập pháp. |
 | Bill | **Dự luật** trong ngữ cảnh lập pháp; **hóa đơn/khoản phải thanh toán** trong ngữ cảnh tiền bạc. |
 | Commission | **Ủy ban** khi chỉ cơ quan/nhóm được lập ra; **ủy nhiệm/sự ủy thác** khi chỉ hành vi hoặc thẩm quyền được giao. Tên thiết chế riêng phải dịch theo chức năng và lịch sử của thiết chế. |
 | Office | **Chức vụ** khi chỉ vị trí công quyền; **công sở/văn phòng** khi chỉ nơi làm việc hoặc cơ quan. |
-| State | **Nhà nước/quốc gia** khi chỉ thực thể chính trị; **trạng thái/tình trạng** khi chỉ tình thế hoặc điều kiện. |
+| State | **Nhà nước** khi nhấn mạnh thiết chế, bộ máy và quyền lực công; **quốc gia** khi nhấn mạnh thực thể chính trị hoặc cộng đồng lãnh thổ. **Trạng thái/tình trạng** khi chỉ tình thế hoặc điều kiện. |
 | Subject | **Nước phụ thuộc** khi là thuật ngữ quan hệ giữa các quốc gia theo glossary; **thần dân** khi chỉ người thuộc quyền quân chủ; **đối tượng chịu quyền tài phán** trong văn cảnh pháp lý. |
 | Power | **Quyền lực/quyền hạn** khi nói về thẩm quyền; **sức mạnh/năng lực** khi nói về khả năng; **cường quốc** khi chỉ một quốc gia có thế lực. |
 | Right | **Quyền** khi chỉ quyền hợp pháp/lợi ích; **lẽ phải** khi nói về tính chính đáng; các nghĩa chỉ phương hướng phải dịch theo văn cảnh. |
@@ -233,3 +233,16 @@ Phạm vi: `source/events/DHE/flavor_kbo_l_english.yml`. Các cách dịch dư�
 | Succession war | **Chiến tranh kế vị** khi tranh chấp quyền kế vị chuyển thành chiến tranh. |
 | Reconquest | **Tái chinh phục** khi giành lại vùng đất từng bị mất. |
 | Relocation (population) | **Di dời** khi nói về việc buộc một cộng đồng dân cư chuyển nơi sinh sống; phân biệt với **Relocation – Dời đô** trong ngữ cảnh chuyển kinh đô. |
+
+
+## 16. Quyết định thuật ngữ – Union, State và Nation (đã Approved)
+
+Phạm vi: áp dụng thống nhất trong toàn bộ dự án, theo nghĩa chính trị – lịch sử của từng câu source. Không thay thế máy móc một từ tiếng Anh bằng một bản dịch duy nhất khi ngữ cảnh thay đổi.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Union | **Liên hiệp** khi chỉ một thực thể chính trị hoặc mối liên kết giữa các thực thể chính trị; **hợp nhất** khi nhấn mạnh quá trình thống nhất. |
+| State | **Nhà nước** khi nhấn mạnh thiết chế, bộ máy và quyền lực công; **quốc gia** khi nhấn mạnh thực thể chính trị hoặc cộng đồng lãnh thổ. |
+| Nation | **Dân tộc** khi nhấn mạnh cộng đồng có chung bản sắc, lịch sử hoặc văn hóa; **quốc gia** khi nhấn mạnh thực thể chính trị có lãnh thổ và chủ quyền. |
+
+Khi phân định, căn cứ vào chức năng của từ trong câu: thiết chế cai trị là **Nhà nước**; cộng đồng lịch sử – văn hóa là **dân tộc**; thực thể chính trị – lãnh thổ là **quốc gia**. Với **Union**, phân biệt tên gọi/cấu trúc liên kết (**Liên hiệp**) với hành động hoặc tiến trình thống nhất (**hợp nhất**).
