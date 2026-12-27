@@ -1,0 +1,24 @@
+﻿l_english:
+ flavor_gen_tun.1.title: "Sẵn cơ hội để chiếm lấy"
+ flavor_gen_tun.1.entry: "$flavor_gen_tun.1.title$"
+ flavor_gen_tun.1.desc: "[target_location.GetRank.GetName] cổ kính và mỹ lệ của [target_location.GetName] vươn mình bên trên [ShowLocationName('cape_tajura')]. Dẫu có ý nghĩa trọng yếu đối với nền kinh tế [ShowScriptedGeographyName('mediterranean_sea_geography')], nơi đây vẫn nằm trong tay [target_country.GetLongName], một quốc gia quá yếu kém để tự mình chống đỡ cuộc xâm lăng của chúng ta. Ta có thể đổ bộ xuống [ShowProvinceDefinitionName('tripolitania_province')], cướp phá vùng duyên hải, rồi đem những vùng đất chinh phục được bán đấu giá cho một quốc gia lân cận — hoặc thậm chí giữ lại làm lãnh thổ của chính ta."
+ flavor_gen_tun.1.a: "Một ý kiến tuyệt hảo!"
+ flavor_gen_tun.1.b: "Những cơ hội như vậy chỉ dành cho kẻ hiếu chiến."
+
+ flavor_gen_tun.2.title: "Việc chuyển nhượng $tripoli$"
+ flavor_gen_tun.2.entry: "$flavor_gen_tun.1.title$"
+ flavor_gen_tun.2.desc: "Sau khi chinh phục và cướp phá [target_location.GetName], [ROOT.GetCountry.GetFlavorRank] của ta nay sở hữu một thuộc địa khá rộng lớn trong vùng [target_location.GetArea.GetName] — miền đất khác biệt sâu sắc về văn hóa và tôn giáo so với kinh đô của ta tại [ROOT.GetCountry.GetCapital.GetName]. Có lẽ ta nên chuyển giao quyền sở hữu vùng đất ấy cho một trong những bộ tộc lân cận."
+ flavor_gen_tun.2.a: "Hãy bán vùng đất ấy cho bộ tộc Banū Ṯābit lân cận."
+ flavor_gen_tun.2.b: "Có lẽ bộ tộc Banū Makkī muốn mua lại lãnh thổ của họ."
+ flavor_gen_tun.2.c: "Ta tin rằng [tunis_location.GetOwner.GetLongNameWithNoTooltip] sẽ quan tâm đến đề nghị này."
+ flavor_gen_tun.2.d: "[target_location.GetNameWithNoTooltip] thuộc về ta!"
+ flavor_gen_tun.2.d.entry: "$tripoli$ thuộc về ta!"
+
+ sale_of_tripoli_tt: "Ta sẽ bán các thuộc địa tại [target_location.GetName] với giá [SCOPE.GetLocalVariable('proposed_price_of_sale').GetValue|+] [gold_i|e] [gold|e], đồng thời chuyển giao toàn bộ [locations|e] liên kết — tổng cộng #Y [SCOPE.GetLocalVariable('num_of_locations_to_be_sold').GetValue]#! [locations|e]"
+
+ flavor_gen_tun.3.title: "$flavor_gen_tun.2.title$"
+ flavor_gen_tun.3.desc: "Một sứ giả từ [from_country.GetName] đã đến [ROOT.GetCountry.GetCapital.GetName], ngỏ ý bán cho ta lãnh thổ của họ tại [target_location.GetName] với giá rất cao. Tuy nhiên, không thể xem nhẹ giá trị của [target_location.GetRank.GetName] — đây sẽ là một vùng đất đáng thâu nhận đối với [ROOT.GetCountry.GetFlavorRank]."
+ flavor_gen_tun.3.desc_banu_makki: "Sự ngang nhiên của [from_country.GetLongName] đáng phải chịu hình phạt trực tiếp từ [ROOT.GetCountry.GetReligion.GetGodName]! Sau khi chinh phục [target_location.GetRankAndName] tươi đẹp của chúng ta, giờ đây chúng lại trao cho ta 'cơ hội' phải trả tiền để lấy lại nơi ấy. Điều đáng căm giận nhất là ta thậm chí có thể chấp nhận lời đề nghị này..."
+ flavor_gen_tun.3.a: "Được thôi, ta chấp thuận."
+ flavor_gen_tun.3.b: "Cớ sao ta phải trả tiền cho thứ mà ta có thể chinh phục?"
+ flavor_gen_tun.3.c: "Xin thứ lỗi, nhưng ta chẳng hề bận tâm."

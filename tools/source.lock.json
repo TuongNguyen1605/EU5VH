@@ -13252,6 +13252,28 @@
 "signed_nonsuch_treaty": "9b47f15c0f",
 "signed_tagilde_treaty": "6b5dbef51b"
 },
+"events/DHE/flavor_gen_tun_l_english.yml": {
+"flavor_gen_tun.1.a": "348ac67ed6",
+"flavor_gen_tun.1.b": "e832b993b3",
+"flavor_gen_tun.1.desc": "ac91834ef4",
+"flavor_gen_tun.1.entry": "f0bfc4d1ee",
+"flavor_gen_tun.1.title": "d03e144db6",
+"flavor_gen_tun.2.a": "c2676e8148",
+"flavor_gen_tun.2.b": "662e55e90f",
+"flavor_gen_tun.2.c": "0581794562",
+"flavor_gen_tun.2.d": "71639ef6ed",
+"flavor_gen_tun.2.d.entry": "4e481e5ac4",
+"flavor_gen_tun.2.desc": "5f97b4b006",
+"flavor_gen_tun.2.entry": "f0bfc4d1ee",
+"flavor_gen_tun.2.title": "985a6dbc6e",
+"flavor_gen_tun.3.a": "c6421bd40d",
+"flavor_gen_tun.3.b": "ffe514d436",
+"flavor_gen_tun.3.c": "4a6081a687",
+"flavor_gen_tun.3.desc": "1ffe76748c",
+"flavor_gen_tun.3.desc_banu_makki": "7b60caa7a6",
+"flavor_gen_tun.3.title": "8c7e44cc26",
+"sale_of_tripoli_tt": "2f84c0908d"
+},
 "events/DHE/flavor_grm_l_english.yml": {
 "flavor_grm.1.a": "78ccb4092e",
 "flavor_grm.1.b": "e7a88ce483",
