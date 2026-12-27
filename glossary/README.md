@@ -130,3 +130,19 @@ Phạm vi: `source/events/DHE/flavor_ham_l_english.yml`. Các cách dịch sau �
 | Financier | **Nhà tài chính**; người hoạt động chuyên môn trong lĩnh vực vốn và tài chính. |
 | Patron (financial trustee) | **Người ủy thác** khi là người giao phó tài chính cho chủ thể khác quản lý; không dùng nghĩa **người bảo trợ** trong ngữ cảnh này. |
 | Steward (manage/protect) | **Trông coi/vun đắp** khi chỉ trách nhiệm quản lý, gìn giữ hoặc phát triển sự thịnh vượng được giao phó. |
+
+
+## 10. Quyết định thuật ngữ – Genoa–Tunis flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_gen_tun_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh chinh phục, cướp phá và chuyển nhượng lãnh thổ tại Tripoli:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Ripe for the Taking | **Sẵn cơ hội để chiếm lấy**; diễn tả một mục tiêu yếu thế, thuận lợi cho việc chiếm đoạt. |
+| Plunder | **Cướp phá** khi chỉ hành động cướp bóc vùng đất hoặc duyên hải sau khi đổ bộ/chinh phục. |
+| Auction off | **Đem bán đấu giá** khi chuyển nhượng chiến lợi phẩm hoặc lãnh thổ cho bên trả giá. |
+| Tribe | **Bộ tộc** khi chỉ cộng đồng chính trị – xã hội lân cận trong bối cảnh lịch sử này. |
+| Transfer ownership | **Chuyển giao quyền sở hữu** khi nói về việc trao quyền sở hữu lãnh thổ cho một chủ thể khác. |
+| Sale (territorial transaction) | **Việc chuyển nhượng** khi chỉ giao dịch bán lãnh thổ; phân biệt với **Settlement – Thỏa thuận** trong ngữ cảnh dàn xếp/đàm phán. |
+| Acquisition (territorial) | **Sự thâu nhận** khi nói về việc thu nhận lãnh thổ vào quyền kiểm soát; không mặc định là mua lại bằng tiền. |
+| Audacity | **Sự ngang nhiên** khi nhấn mạnh hành vi táo tợn, trơ tráo của đối phương. |
