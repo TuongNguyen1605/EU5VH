@@ -13294,6 +13294,27 @@
 "flavor_jol.1.title": "4d7101cdd3",
 "jol_convert_nobility_tt": "cb1488824b"
 },
+"events/DHE/flavor_khm_l_english.yml": {
+"flavor_khm.1000.a": "53ea9fe046",
+"flavor_khm.1000.b": "9da59d8901",
+"flavor_khm.1000.desc": "2784bc8198",
+"flavor_khm.1000.entry": "244d0be2ab",
+"flavor_khm.1000.title": "659672ebf4",
+"flavor_khm.1001.a": "b4380fc82c",
+"flavor_khm.1001.a.entry": "a30172d118",
+"flavor_khm.1001.desc": "af48e8d5eb",
+"flavor_khm.1001.entry": "601f9bbb0b",
+"flavor_khm.1001.title": "897e47d94e",
+"flavor_khm.1100.a": "23f27cf438",
+"flavor_khm.1100.a.entry": "b57188d608",
+"flavor_khm.1100.desc": "e145781c34",
+"flavor_khm.1100.entry": "903c7b575e",
+"flavor_khm.1100.title": "98cbe1c145",
+"flavor_khm.1101.a": "f28bc45598",
+"flavor_khm.1101.desc": "8c05922df2",
+"flavor_khm.1101.title": "fa0e9ef0f4",
+"variable_khm_baray_in_disrepair_tt": "4245db2b39"
+},
 "events/DHE/flavor_kol_l_english.yml": {
 "flavor_kol.1.a": "0310fed072",
 "flavor_kol.1.b": "064c701e5c",
