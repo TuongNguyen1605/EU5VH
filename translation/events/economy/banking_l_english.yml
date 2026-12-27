@@ -1,0 +1,11 @@
+﻿l_english:
+ banking.1.title: "Sự trỗi dậy của gia tộc Fugger"
+ banking.1.desc: "Một gia tộc mang tên Fugger, xuất thân từ tầng lớp quý tộc thương nhân ở Augsburg, đã trở thành một trong những gia tộc ngân hàng nổi bật nhất châu Âu trong thế kỷ XV và XVI. Họ kiểm soát phần lớn nền kinh tế châu Âu, rồi nắm thế độc quyền gần như tuyệt đối trên thị trường đồng. Trong lịch sử, gia tộc này có quan hệ mật thiết với Nhà Habsburg, triều đại mà họ đã tài trợ trong quá trình vươn lên thành thế lực toàn cầu."
+ banking.1.a: "Đây là mối lợi lớn cho Augsburg!"
+ banking.2.a: "Việc này có thể mang lại lợi ích cho... ta chăng?"
+ the_fuggers_appear_in_augsburg_tt: "[the_fuggers.GetName] nay đã bắt đầu hoạt động kinh doanh tại [ShowLocationName('augsburg')]"
+ banking.3.title: "Gia tộc Welser"
+ banking.3.desc: "Welser là một gia tộc thương nhân và ngân hàng người Đức ở Augsburg, tự nhận mình có tổ tiên là danh tướng Byzantine Belisarius. Họ cung cấp nhiều dịch vụ ngân hàng góp phần vào sự phát triển của Đế chế Habsburg, nhờ đó trở nên vô cùng giàu có. Đến Thời đại Khám phá, họ đã lập các thương điếm tại Antwerp, Madrid, Lisbon, Rome, Lyon cùng nhiều thành phố khác."
+ banking.3.a: "Việc này sẽ đưa Augsburg lên bản đồ thương mại!"
+ banking.4.a: "Việc này có thể mang lại lợi ích cho... ta chăng?"
+ the_welsers_appear_in_augsburg_tt: "[the_welsers.GetName] nay đã bắt đầu hoạt động kinh doanh tại [ShowLocationName('augsburg')]"
