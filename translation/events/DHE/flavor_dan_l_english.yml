@@ -6,7 +6,7 @@
  flavor_dan.1.historical_info: "Trận triều cường Burchardi xảy ra vào tháng 10 năm 1634, tàn phá bờ biển Bắc Hải của Đan Mạch và Schleswig. Do cuộc xung đột dai dẳng giữa người Tin Lành và Công giáo trong Đế chế La Mã Thần thánh khi ấy, các con đê bảo vệ vùng duyên hải Bắc Frisia đã xuống cấp và không thể chống đỡ những đợt sóng dữ. Trận lụt khiến khoảng 8.000 đến 15.000 người thiệt mạng, đồng thời để lại hậu quả lâu dài nghiêm trọng: đất canh tác bị bỏ hoang và phương ngữ Bắc Frisia cổ Nordstrand bị xóa sổ."
  variable_flood_follow_event_tt: "Đại Hồng Thủy đã giáng xuống"
  
- flavor_dan.2.title: "Giáo hoàng chuẩn thuận việc mở rộng giáo dục"
+ flavor_dan.2.title: "[GetCountry('PAP').GetAdjectiveWithNoTooltip] chuẩn thuận việc mở rộng giáo dục"
  flavor_dan.2.entry: "Đại học Copenhagen"
  flavor_dan.2.desc: "[GetCountry('PAP').GetGovernment.GetRuler.GetName] đã rộng lòng ban sắc chỉ của Giáo hoàng cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta, cho phép mở rộng các cơ sở giáo dục tại [ShowLocationName('kobenhavn')]. Nhờ sự chuẩn thuận này, chúng ta có thể củng cố cơ sở pháp lý cho việc mở rộng các phân khoa tại [ROOT.GetCountry.GetName] và dựng nên một trung tâm mới dành cho tầng lớp trí thức của đất nước."
  flavor_dan.2.a: "Tài trợ cho [ShowBuildingTypeNameWithNoTooltip('university')]!"
@@ -36,7 +36,7 @@
  
  flavor_dan.6.title: "Một triều đại mới"
  flavor_dan.6.entry: "$flavor_dan.6.title$"
- flavor_dan.6.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta đang đối mặt với một trọng trách khó khăn. Xuất thân từ một Dòng tộc mới, không có quan hệ trực hệ với Nhà [ShowDynastyName('estrid_dynasty')], [target_character.GetHimHer] sẽ phải chứng tỏ năng lực trị vì trước giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [ShowCultureName('danish)], vốn xem vị quân chủ mới là cơ hội củng cố quyền kiểm soát [ROOT.GetCountry.GetName]. Một số đại diện của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle] với những lời đe dọa bóng gió: họ đòi mở rộng các đặc quyền được ban cấp, nếu không sẽ chống lại quyền cai trị của [target_character.GetHerHis]."
+ flavor_dan.6.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta đang đối mặt với một trọng trách khó khăn. Xuất thân từ một Dòng tộc mới, không có quan hệ trực hệ với Nhà [ShowDynastyName('estrid_dynasty')], [target_character.GetHimHer] sẽ phải chứng tỏ năng lực trị vì trước giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [ShowCultureName('danish')], vốn xem vị quân chủ mới là cơ hội củng cố quyền kiểm soát [ROOT.GetCountry.GetName]. Một số đại diện của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle] với những lời đe dọa bóng gió: họ đòi mở rộng các đặc quyền được ban cấp, nếu không sẽ chống lại quyền cai trị của [target_character.GetHerHis]. [target_character.GetHeShe]"
  flavor_dan.6.a: "Quý tộc phải phò tá và cố vấn, chứ không được cai trị."
  flavor_dan.6.b: "Họ chỉ đòi hỏi những gì chính đáng."
  
@@ -243,7 +243,7 @@
  
  flavor_dan.37.title: "Sự suy tàn của [GetCountry('HSA').GetNameWithNoTooltip]"
  flavor_dan.37.entry: "Sự suy tàn của Liên minh Hanse"
- flavor_dan.37.desc: "Sau những chiến thắng quyết định trong việc chiếm giữ [ShowLocationName('lubeck')] và [ShowLocationName('hamburg')], hai hải cảng trọng yếu nhất của [GetCountry('HSA').GetName], quyền lực và ảnh hưởng của đối thủ thương mại lâu năm đã suy giảm đáng kể. Với thất bại của [GetCountry('HSA').GetAdjectiveWithNoTooltip}], ưu thế của chúng ta trong thương mại Baltic đã được củng cố, đưa chúng ta trở thành bá chủ thương mại không đối thủ trong khu vực."
+ flavor_dan.37.desc: "Sau những chiến thắng quyết định trong việc chiếm giữ [ShowLocationName('lubeck')] và [ShowLocationName('hamburg')], hai hải cảng trọng yếu nhất của [GetCountry('HSA').GetName], quyền lực và ảnh hưởng của đối thủ thương mại lâu năm đã suy giảm đáng kể. Với thất bại của [GetCountry('HSA').GetAdjectiveWithNoTooltip], ưu thế của chúng ta trong thương mại Baltic đã được củng cố, đưa chúng ta trở thành bá chủ thương mại không đối thủ trong khu vực."
  flavor_dan.37.a: "Giờ đây, của cải Baltic chỉ chảy vào ngân khố của chúng ta!"
  STATIC_MODIFIER_NAME_dan_defeated_hansa: "Đánh bại Liên minh Hanse"
  
@@ -262,7 +262,7 @@
  flavor_dan.40.entry: "Tái chiếm Scania"
  flavor_dan.40.desc: "Triều đại của [GetCharacter('dan_chistopher_ii').GetName] đã đẩy [ROOT.GetCountry.GetName] đến bờ vực sụp đổ; xung đột nội bộ và ngoại xâm suýt khiến vương quốc tan rã. Cái chết của ông để lại [ROOT.GetCountry.GetNameWithNoTooltip] suy yếu, đồng thời dẫn đến việc mất [ShowAreaName('skaneland_area')], vùng đất không chỉ giàu tài nguyên mà còn gắn bó sâu sắc với văn hóa và di sản của chúng ta, vào tay [GetCountry('SWE').GetName]. Tuy nhiên, sau nhiều năm đấu tranh và kiên trì, cuối cùng chúng ta đã giành lại [ShowAreaNameWithNoTooltip('skaneland_area')], thống nhất vùng đất ấy với phần còn lại của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_dan.40.a: "Ăn mừng chiến thắng này!"
- flavor_dan.40.b.tt: "Mọi [location|e] tại [ShowAreaName('skaneland_area')] sẽ nhận [modifier|e] [ShowModifierEffect('dan_integrating_scania'] trong #Y 20#! năm"
+ flavor_dan.40.b.tt: "Mọi [location|e] tại [ShowAreaName('skaneland_area')] sẽ nhận [modifier|e] [ShowModifierEffect('dan_integrating_scania') trong #Y 20#! năm"
  flavor_dan.40.b: "Tập trung vào việc tái sáp nhập khu vực."
  
  flavor_dan.41.title: "Thời kỳ Hoàng kim hội họa [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
@@ -294,7 +294,7 @@
  
  flavor_dan.46.title: "Mở rộng [ShowAdvanceNameWithNoTooltip('dan_royal_life_guards')]"
  flavor_dan.46.entry: "Mở rộng Đội Cận vệ Hoàng gia"
- flavor_dan.46.desc: "Kể từ khi được thành lập làm đội cận vệ riêng của quân chủ và đơn vị nghi lễ của [ROOT.GetCountry.GetName], [ShowAdvanceName('dan_royal_life_guards')] đã giữ vai trò trọng yếu trong việc bảo đảm an toàn và phẩm giá cho hoàng tộc [ROOT.GetCountry.GetGovernment.GetAdjective]. Sự hiện diện của đội quân không chỉ bảo vệ quân chủ mà còn trở thành biểu tượng cho quyền lực trường tồn của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName]. Tuy nhiên, trước những mối đe dọa ngày càng tăng cả bên trong lẫn ngoài biên giới, các cố vấn quân sự ngày càng cho rằng có thể mở rộng và tăng cường [ShowAdvanceNameWithNoTooltip('dan_royal_life_guards)]."
+ flavor_dan.46.desc: "Kể từ khi được thành lập làm đội cận vệ riêng của quân chủ và đơn vị nghi lễ của [ROOT.GetCountry.GetName], [ShowAdvanceName('dan_royal_life_guards')] đã giữ vai trò trọng yếu trong việc bảo đảm an toàn và phẩm giá cho hoàng tộc [ROOT.GetCountry.GetGovernment.GetAdjective]. Sự hiện diện của đội quân không chỉ bảo vệ quân chủ mà còn trở thành biểu tượng cho quyền lực trường tồn của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName]. Tuy nhiên, trước những mối đe dọa ngày càng tăng cả bên trong lẫn ngoài biên giới, các cố vấn quân sự ngày càng cho rằng có thể mở rộng và tăng cường [ShowAdvanceNameWithNoTooltip('dan_royal_life_guards')]."
  flavor_dan.46.a: "Điều đó chắc chắn sẽ có lợi cho chúng ta."
  flavor_dan.46.b: "[ShowAdvanceNameWithNoTooltip('dan_royal_life_guards')] hiện tại đã đủ tốt."
  
@@ -308,7 +308,7 @@
  
  flavor_dan.48.title: "[target_character.GetNameWithNoTooltip]"
  flavor_dan.48.entry: "Andrew Sinclair"
- flavor_dan.48.desc: "[target_character.GetName] là một sĩ quan dày dạn kinh nghiệm trong [ShowAdvanceName('dan_scanian_regiment')], nổi bật nhờ tài lãnh đạo và mưu lược chiến thuật xuất chúng. Công lao của ông không bị bỏ qua, và ngày càng có nhiều người ủng hộ việc thăng [target_character.GetLastNameWithNoTooltip] lên một chức vụ cao hơn trong hàng ngũ quân đội. "
+ flavor_dan.48.desc: "[target_character.GetName] là một sĩ quan dày dạn kinh nghiệm trong [ShowAdvanceName('dan_scanian_regiment')], nổi bật nhờ tài lãnh đạo và mưu lược chiến thuật xuất chúng. Ông đã thể hiện [target_character.GetHerselfHimself] qua tài lãnh đạo và mưu lược chiến thuật xuất chúng. Công lao của ông không bị bỏ qua, và ngày càng có nhiều người ủng hộ việc thăng [target_character.GetLastNameWithNoTooltip] lên một chức vụ cao hơn trong hàng ngũ quân đội. "
  flavor_dan.48.a: "Các đạo quân của chúng ta sẽ được lợi từ tài chỉ huy của ông."
  flavor_dan.48.b: "Đề nghị ông phụng sự [ROOT.GetCountry.GetGovernment.GetCourtTitle] thay thế."
  flavor_dan.48.b.entry: "Đề nghị ông phụng sự triều đình thay thế."
@@ -372,7 +372,7 @@
  
  flavor_dan.57.title: "Bảo tàng của [thorvaldsen.GetNameWithNoTooltip]"
  flavor_dan.57.entry: "Bảo tàng Thorvaldsen"
- flavor_dan.57.desc: "[thorvaldsen.GetName], nhà điêu khắc vĩ đại [ROOT.GetCountry.GetAdjective] đã đem lại danh tiếng văn hóa cho [ROOT.GetCountry.GetNameWithNoTooltip] bằng những tác phẩm của mình, nay đã qua đời. Tuy nhiên, di sản của [thorvaldsen.GetHisHer] vẫn sống mãi qua vô số kiệt tác [thorvaldsen.GetSheHe] để lại. Nhiều người trong nước kêu gọi dựng một công trình tưởng niệm nguy nga để vinh danh những cống hiến của [thorvaldsen.GetHisHer]. Phong trào ủng hộ việc mở rộng [ShowWorkOfArtName('christiansborg_palace')] để xây dựng một bảo tàng dành riêng cho nghệ thuật của [thorvaldsen.GetHisHer] ngày càng lớn mạnh, bảo đảm các thế hệ mai sau ghi nhớ và tôn vinh ảnh hưởng của [thorvaldsen.GetHisHer] đối với văn hóa [ShowCultureName('danish')]."
+ flavor_dan.57.desc: "[thorvaldsen.GetName], nhà điêu khắc vĩ đại [ROOT.GetCountry.GetAdjective] đã đem lại danh tiếng văn hóa cho [ROOT.GetCountry.GetNameWithNoTooltip] bằng những tác phẩm của mình, nay đã qua đời. Tuy nhiên, di sản của [thorvaldsen.GetHisHer|U] vẫn sống mãi qua vô số kiệt tác [thorvaldsen.GetSheHe] để lại. Nhiều người trong nước kêu gọi dựng một công trình tưởng niệm nguy nga để vinh danh những cống hiến của [thorvaldsen.GetHisHer]. Phong trào ủng hộ việc mở rộng [ShowWorkOfArtName('christiansborg_palace')] để xây dựng một bảo tàng dành riêng cho nghệ thuật của [thorvaldsen.GetHisHer] ngày càng lớn mạnh, bảo đảm các thế hệ mai sau ghi nhớ và tôn vinh ảnh hưởng của [thorvaldsen.GetHisHer] đối với văn hóa [ShowCultureName('danish')]."
  flavor_dan.57.a: "Một sự tri ân hoàn toàn xứng đáng."
  flavor_dan.57.b: "Chúng ta sẽ vinh danh [thorvaldsen.GetHimHer] theo một cách khác."
  flavor_dan.57.b.entry: "Chúng ta sẽ vinh danh ông theo một cách khác."
@@ -493,7 +493,7 @@
  
  flavor_dan.1200.title: "Một hôn lễ hoàng gia"
  flavor_dan.1200.entry: "$flavor_dan.1200.title$"
- flavor_dan.1200.desc: "[target_valdemar.GetName] đã đạt được thỏa thuận với [GetCharacter('dan_valdemar_iii').GetName] thuộc [GetCountry('SLV').GetName] để kết hôn với em gái của ông ta, [target_helvig.GetName]. Cuộc hôn nhân này không chỉ tạo thành liên minh chống lại quyền kiểm soát chính trị của [ROOT.GetCountry.GetLongName] dưới tay [GetCharacter('shl_gerhard_iii_holstein_rendsburg').GetName], mà còn trực tiếp đưa những vùng đất rộng lớn trở lại quyền sở hữu của vương thất. Thực hiện hôn ước sẽ giúp [target_valdemar.GetNameWithNoTooltip] có được vị thế quyền lực để giành lại quyền kiểm soát [ROOT.GetCountry.GetFlavorRank] của chính mình."
+ flavor_dan.1200.desc: "[target_valdemar.GetName] đã đạt được thỏa thuận với [GetCharacter('dan_valdemar_iii').GetName] thuộc [GetCountry('SLV').GetName] để kết hôn với em gái của ông ta, [GetCharacter('dan_valdemar_iii').GetShortNameWithNoTooltip], [target_helvig.GetName]. Cuộc hôn nhân này không chỉ tạo thành liên minh chống lại quyền kiểm soát chính trị của [ROOT.GetCountry.GetLongName] dưới tay [GetCharacter('shl_gerhard_iii_holstein_rendsburg').GetName], mà còn trực tiếp đưa những vùng đất rộng lớn trở lại quyền sở hữu của vương thất. Thực hiện hôn ước sẽ giúp [target_valdemar.GetNameWithNoTooltip] có được vị thế quyền lực để giành lại quyền kiểm soát [ROOT.GetCountry.GetFlavorRank] của chính mình."
  flavor_dan.1200.a: "Sắp đặt hôn lễ như đã hứa."
  flavor_dan.1200.b: "Cuộc hôn nhân này không còn đem lại lợi ích."
  flavor_dan.1200.dan.tt: "Chúng ta sẽ gửi thông điệp đến [GetCountry('SLV').GetName] để chuẩn bị hôn lễ"
