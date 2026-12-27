@@ -13379,6 +13379,24 @@
 "kol_bavarian_archbishop": "1cbeba7fdd",
 "kol_bavarian_archbishop_replaced": "30fa326f76"
 },
+"events/DHE/flavor_liv_l_english.yml": {
+"flavor_liv.1.a": "66282904dd",
+"flavor_liv.1.b": "047d7158d3",
+"flavor_liv.1.b.entry": "1cef4b74de",
+"flavor_liv.1.desc": "c29bc68e09",
+"flavor_liv.1.entry": "0941a36144",
+"flavor_liv.1.historical_info": "2549c2f640",
+"flavor_liv.1.title": "a99da08e40",
+"flavor_liv.2.a": "b98347d45b",
+"flavor_liv.2.b": "b734a29409",
+"flavor_liv.2.desc": "989c217dd8",
+"flavor_liv.2.entry": "a9fb851676",
+"flavor_liv.2.title": "ff1253d54b",
+"flavor_liv.3.a": "ddf1c86897",
+"flavor_liv.3.b": "175ed1f65a",
+"flavor_liv.3.desc": "4b3faba6e1",
+"flavor_liv.3.title": "e7dd7d8c03"
+},
 "events/DHE/flavor_loi_l_english.yml": {
 "flavor_loi.10.a": "8a136bf050",
 "flavor_loi.10.b": "454480b47e",
