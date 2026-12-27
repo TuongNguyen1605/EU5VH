@@ -16162,6 +16162,18 @@
 "earthquake_events_minor.b.tt": "869e5dfb9c",
 "earthquake_events_minor.desc": "69e2192c9d"
 },
+"events/economy/banking_l_english.yml": {
+"banking.1.a": "e6cbb3624b",
+"banking.1.desc": "bbddfbc58b",
+"banking.1.title": "db099fdaae",
+"banking.2.a": "0e9174a18b",
+"banking.3.a": "e6c897d016",
+"banking.3.desc": "bbc30d1e80",
+"banking.3.title": "360a186dba",
+"banking.4.a": "0e9174a18b",
+"the_fuggers_appear_in_augsburg_tt": "3266f96221",
+"the_welsers_appear_in_augsburg_tt": "3d3965a25f"
+},
 "events/economy/building_events_l_english.yml": {
 "building.1.a": "3b3f74fea2",
 "building.1.b": "ede6a737ae",
