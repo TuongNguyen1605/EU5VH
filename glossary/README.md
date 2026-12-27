@@ -165,3 +165,20 @@ Phạm vi: `source/events/DHE/flavor_liv_l_english.yml`. Các cách dịch dư�
 | Commission (a work of art) | **Đặt làm** khi chỉ việc thuê/đặt một tác phẩm được sáng tác. |
 | Chronicle | **Biên niên sử** khi chỉ tác phẩm ghi chép lịch sử theo trình tự thời gian. |
 | Banish | **Lưu đày** khi chỉ hình phạt buộc một người rời khỏi lãnh thổ. |
+
+## 12. Quyết định thuật ngữ – Building events (đã Approved)
+
+Phạm vi: `source/events/economy/building_events_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh xung đột giữa đại học và cộng đồng đô thị:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| University | **Đại học** khi chỉ thiết chế giáo dục bậc cao. |
+| Learning institution | **Thiết chế học thuật** khi nhấn mạnh tổ chức/thiết chế đào tạo và học thuật, không chỉ một tòa nhà trường học. |
+| Alumni | **Cựu sinh viên** khi chỉ những người từng theo học tại một đại học. |
+| Clamp down on | **Dẹp bỏ** khi chỉ hành động của chính quyền nhằm chấm dứt một phong trào hoặc hoạt động bị xem là chống đối. |
+| Education rebellion | **Cuộc phản kháng trong giáo dục** trong ngữ cảnh phong trào chống đối nảy sinh từ giới học thuật; không hàm ý khởi nghĩa chính trị. |
+| Refugees | **Người lánh nạn** khi chỉ học giả/sinh viên buộc phải rời khỏi đại học cũ; không mặc định là người tị nạn do chiến tranh. |
+| Town and Gown | **Giới học đường và cư dân thị trấn** khi chỉ quan hệ giữa cộng đồng đại học và cư dân địa phương. |
+| Townsfolk | **Cư dân thị trấn** khi chỉ cộng đồng dân cư đô thị địa phương. |
+| Rights (university privileges) | **Quyền lợi** trong câu mô tả những quyền khác biệt mà sinh viên được hưởng nhờ sự bảo hộ của giới giáo sĩ. |
+| Riots | **Bạo loạn** khi chỉ tình trạng bạo lực tập thể trong đô thị. |
