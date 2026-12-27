@@ -13301,6 +13301,25 @@
 "flavor_loi.20.title": "f26701f3fd",
 "opinion_loi_10_adopted_our_culture": "935e8ab1cd"
 },
+"events/DHE/flavor_lub_l_english.yml": {
+"flavor_lub.1.a": "347315f9f4",
+"flavor_lub.1.b": "64f48fa797",
+"flavor_lub.1.b.entry": "6e48e83e04",
+"flavor_lub.1.c": "ebc10ae12a",
+"flavor_lub.1.desc": "274bffa688",
+"flavor_lub.1.entry": "c369120dee",
+"flavor_lub.1.title": "9f54d86e45",
+"flavor_lub.2.a": "ea9a087b03",
+"flavor_lub.2.b": "8eac7a1545",
+"flavor_lub.2.desc": "7637c79117",
+"flavor_lub.2.title": "c8841bc15a",
+"flavor_lub.3.a": "0d4f5f014b",
+"flavor_lub.3.b": "1c863af2cd",
+"flavor_lub.3.desc": "7c2a4f2432",
+"flavor_lub.3.title": "4ed69e0f13",
+"opinion_financed_burgtor_modifier": "242979b18a",
+"opinion_refused_to_finance_burgtor_modifier": "3c890f766f"
+},
 "events/DHE/flavor_mai_l_english.yml": {
 "flavor_mai.1.a": "de511727d4",
 "flavor_mai.1.desc": "196ab2029e",
