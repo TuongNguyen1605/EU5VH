@@ -173,7 +173,7 @@
  COUNTRIES_WITH_CULTURE_LABEL: "Quốc gia có [culture|e] [CountryCultureLateralView.GetCulture.GetNameWithNoTooltip]"
  SELECTED_CULTURE_OUR_OPINION: "Cái nhìn của [CountryCultureLateralView.GetCulture.GetNameWithNoTooltip] về các [cultures|e] khác"
  OTHER_ON_SELECTED_CULTURE_OPINION: "Cái nhìn của các [cultures|e] khác về [culture|e] [CountryCultureLateralView.GetCulture.GetNameWithNoTooltip]"
- CULTURE_OPINION_TOOLTIP: "#T Thiện cảm Văn hóa#!\nThiện cảm của một [culture|e] đối với văn hóa khác ảnh hưởng đến cách các [countries|e] đối xử với nhau, và cách người của một [culture|e] chấp nhận sự cai trị của [culture|e] khác."
+ CULTURE_OPINION_TOOLTIP: "#T Thiện cảm Văn hóa#!\nThiện cảm của một [culture|e] đối với văn hóa khác ảnh hưởng đến cách các [countries|e] đối xử với nhau, và cách người của một văn hóa chấp nhận sự cai trị của [culture|e] khác."
  CULTURE_OPINIONS_LIST_TITLE: "Thiện cảm về các [cultures|e] khác"
  CULTURE_OPINION_LIST_ENTRY: "$NAME$: $OPINION$"
  culture_opinion_enemy: "#R Kẻ Thù#!"
