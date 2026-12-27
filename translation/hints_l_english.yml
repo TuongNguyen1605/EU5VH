@@ -377,7 +377,7 @@
  hint_has_possible_law_hint_text_2: "#T Hành động đề xuất:#!\n@arrow_bonus_tier_3! Nhấp vào Cảnh báo để chuyển qua các [laws] của ta chưa có [policy] được ban hành, và chọn lựa cẩn thận.\n@arrow_bonus_tier_3! Ngài có thể mở @government_panel! [Link('government', 'tabcontent = politics', 'lateralview_government_entry_name')] để xem [laws] hiện tại của ta.\n@automation! Ngài cũng có thể Tự động hóa Luật pháp của ta từ @automation! [Link('automation', '', 'lateralview_automation_entry_name')]."
  hint_has_possible_law_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! [policies] có thời gian thực hiện tùy theo [legislative_efficiency_with_icon|e] của ta. Hiệu ứng đầy đủ của chúng sẽ không hoạt động ngay lập tức.\n@hint! Ngài luôn có thể đổi một [policy] sau đó, tiêu tốn một ít [gold_with_icon|e] và [stability_with_icon|e]. Chi phí sẽ phụ thuộc vào [crown_power_with_icon|e] của ta.\n@hint! Nhiều [laws] và [policies] mới sẽ mở khóa trong các [ages_with_icon|e] sau."
 
- hint_has_possible_law_diplomatic: "\"Một Nhà nước không có Luật pháp chẳng khác nào một tòa nhà không cột, một cơ thể không tay chân. Thà quá nhiều còn hơn quá ít.\""
+ hint_has_possible_law_diplomatic: "\"Một Nhà nước không có Luật pháp chẳng khác nào một Công trình không cột, một cơ thể không tay chân. Thà quá nhiều còn hơn quá ít.\""
  hint_has_possible_law_administrative: "\"Luật pháp của quốc gia ta nên bảo đảm sự phát triển của các thành phố, sự bảo vệ thương nhân của ta, và việc thu thuế có trật tự.\""
  hint_has_possible_law_military: "\"Ban hành Luật pháp là quan trọng; thực thi chúng là sống còn.\""
 
