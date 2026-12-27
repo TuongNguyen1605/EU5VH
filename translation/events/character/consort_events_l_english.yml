@@ -1,0 +1,21 @@
+﻿l_english:
+ consort_events.1.title: "Lời cầu hôn"
+ consort_events.1.desc: "Các gia tộc quyền thế trong [ROOT.GetCountry.GetFlavorRank] đã không khỏi lo âu khi chứng kiến [target_ruler.GetName] để năm tháng trôi qua mà vẫn chưa tìm được người kết duyên. Nỗi lo ấy nay trở thành sự bất bình công khai: mặc dù [ROOT.GetCountry.GetFlavorRank] chưa có dòng kế vị rõ ràng, [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta dường như chẳng có ý định lập gia thất, cũng không mấy quan tâm đến những lời cầu hôn gửi tới [target_ruler.GetHerHim].\n\nTriều đình nay mong đợi [ROOT.GetCountry.GetGovernment.GetRulerTitle] chấp thuận một trong những lời đề nghị hiện có. Nếu việc bảo đảm người kế vị cứ tiếp tục bị trì hoãn, cả quốc gia sẽ lâm nguy. May thay, gia tộc [target_consort.GetDynasty.GetName], một trong những dòng họ lâu đời và danh giá nhất tại [origin_of_queens_family.GetName], đã ngỏ ý gả một người con gái cho chúng ta, kèm theo của hồi môn hậu hĩnh."
+ consort_events.1.a: "Chấp thuận lời cầu hôn."
+ consort_events.1.a.tt: "Việc chấp thuận lời cầu hôn này đồng nghĩa với việc gia tộc của người phối ngẫu mới có thể trông đợi những ân huệ nhất định trong tương lai."
+ consort_events.1.b: "[target_ruler.GetNameWithNoTooltip] nên dành [target_ruler.GetHerselfHimself] cho một mối lương duyên xứng đáng hơn."
+
+ consort_events.2.title: "Gia tộc [target_consort.GetDynasty.GetNameWithNoTooltip]"
+ consort_events.2.desc: "Qua cuộc hôn phối giữa [target_ruler.GetName] và [target_consort.GetName], chúng ta không chỉ có thêm một người phối ngẫu mà còn có được một đồng minh mới trong [ROOT.GetCountry.GetFlavorRank]. Gia tộc [target_consort.GetDynasty.GetName] vốn lâu đời và đầy thế lực; cơ nghiệp của họ tại [origin_of_queens_family.GetName] là một viên ngọc quý của [ROOT.GetCountry.GetFlavorRank].\n\nDĩ nhiên, tình giao hảo phải có đi có lại. [target_consort.GetName] được kỳ vọng sẽ lên tiếng vì thân tộc của [target_consort.GetHerHis], còn [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta cũng phải thận trọng cân nhắc những lời thỉnh cầu ấy."
+ consort_events.2.a: "Nguyện tình giao hảo trường tồn!"
+
+ consort_events.3.title: "Những kỳ vọng lớn lao"
+ consort_events.3.desc: "Hôn nhân chính trị vừa là sự kết hợp giữa các gia tộc, vừa là lời giao ước tương trợ lẫn nhau. Gia tộc [target_consort.GetDynasty.GetName] mong rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ lắng nghe lời khuyên của [ROOT.GetCountry.GetGovernment.GetConsortTitle], đồng thời chăm lo chu đáo cho quyền lợi của cả họ lẫn [target_ruler.GetName]."
+ consort_events.3.a: "Vì [ROOT.GetCountry.GetGovernment.GetConsortTitle] thân yêu, điều gì cũng có thể."
+ consort_events.3.b: "Thứ lỗi, sẽ không có đặc ân riêng."
+ consort_events.3.b.tt: "Điều này sẽ khiến gia tộc [target_consort.GetDynasty.GetName] giảm bớt sự hợp tác tại địa phương, đồng thời ghi nhớ sự bất bình ấy trong tương lai."
+
+ consort_events.4.title: "Hạnh phúc lứa đôi"
+ consort_events.4.desc: "[ROOT.GetCountry.GetGovernment.GetConsortTitle] dĩ nhiên vừa là người bạn đời luôn kề cận, vừa là một cố vấn đáng tin cậy. Song ngoài vai trò ấy, [ROOT.GetCountry.GetGovernment.GetConsortTitle] còn thay mặt [ROOT.GetCountry.GetFlavorRank] giao thiệp với gia tộc [target_consort.GetDynasty.GetName], và ngược lại. Mối liên kết này đôi khi cũng đem lại những lợi ích đáng kể.\n\nHôm nay, [target_consort.GetName] vui mừng báo tin rằng gia tộc của [target_consort.GetHerHis] đã quyết định bày tỏ sự ủng hộ đối với [ROOT.GetCountry.GetGovernment.GetRulerTitle] cùng cuộc hôn phối giữa [target_ruler.GetName] và [target_consort.GetNameWithNoTooltip]."
+ consort_events.4.a: "Nguyện cuộc hôn phối này đem lại lợi ích cho đôi bên."
+ consort_events.4.b: "Chúng ta phải tránh mang ơn gia tộc [target_consort.GetDynasty.GetNameWithNoTooltip]."
