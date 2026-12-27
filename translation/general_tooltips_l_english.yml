@@ -582,18 +582,18 @@
  LOCATION_COLONIAL_OWNED: "Quê hương của [COUNTRY.GetName]"
  LOCATION_COLONIAL_BUILDINS: "[buildings|e]: $INFO$"
  NO_PORT_TO_TRACE_FLEET_FROM: "Ta không có [port|e] để truy vết tầm hải quân."
- INSIDE_NAVAL_RANGE_TT: "Khoảng cách hải quân $VALUE|2Y$ ($PCT|0Y$% [naval_range|E] của ta) — trong tầm."
- NOT_INSIDE_NAVAL_RANGE_TT: "@trigger_no! Khoảng cách hải quân $VALUE|2R$ ($PCT|0Y$% [naval_range|E] của ta) — ngoài tầm."
+ INSIDE_NAVAL_RANGE_TT: "Khoảng cách hải quân $VALUE|2Y$ ($PCT|0Y$% [Player.GetDoubleModifierValue('naval_range','naval_range_modifier')|G] [naval_range|E] của ta) — trong tầm."
+ NOT_INSIDE_NAVAL_RANGE_TT: "@trigger_no! Khoảng cách hải quân $VALUE|2R$ ($PCT|0Y$% [Player.GetDoubleModifierValue('naval_range','naval_range_modifier')|Y] [naval_range|E] của ta) — ngoài tầm."
  NAVAL_RANGE_MAPMODE_LAND_NOT_ON_NAVAL_GRAPH_TT: "[location|e] này không phải [port|e] hoặc [seazone|e] trên bản đồ định tuyến hải quân, nên không có khoảng cách hải quân từ [country|e] của ta."
 
- INSIDE_COLONIAL_RANGE_TT: "Khoảng cách hải quân $VALUE|2Y$ nằm trong [colonial_range|E] của ta"
- NOT_INSIDE_COLONIAL_RANGE_TT: "@trigger_no! Khoảng cách hải quân $VALUE|2R$ KHÔNG nằm trong [colonial_range|E] của ta"
+ INSIDE_COLONIAL_RANGE_TT: "Khoảng cách hải quân $VALUE|2Y$ nằm trong [Player.GetDoubleModifierValue('colonial_range','colonial_range_modifier')|G] [colonial_range|E] của ta"
+ NOT_INSIDE_COLONIAL_RANGE_TT: "@trigger_no! Khoảng cách hải quân $VALUE|2R$ KHÔNG nằm trong [Player.GetDoubleModifierValue('colonial_range','colonial_range_modifier')|Y] [colonial_range|E] của ta"
 
  MAPMODE_MILITARY_ACCESS_LOCATION_TT: "$COUNTRY$ đang cho $OTHER$ [military_access|e]"
  MAPMODE_TRUCE_LOCATION_TT: "$COUNTRY$ có đình chiến với $OTHER$ đến $DATE|V$."
 
- INSIDE_TRADE_RANGE_TT: "Khoảng cách thương mại $VALUE|2Y$ từ [Market.GetName] nằm trong [trade_range|E] của ta."
- NOT_INSIDE_TRADE_RANGE_TT: "Khoảng cách thương mại $VALUE|2Y$ từ [Market.GetName] vượt [trade_range|E] của ta. Chi phí vận chuyển sẽ cao hơn cho tuyến này."
+ INSIDE_TRADE_RANGE_TT: "Khoảng cách thương mại $VALUE|2Y$ từ [Market.GetName] nằm trong [Player.GetDoubleModifierValue('trade_range','trade_range_modifier')|G] [trade_range|E] của ta."
+ NOT_INSIDE_TRADE_RANGE_TT: "Khoảng cách thương mại $VALUE|2Y$ từ [Market.GetName] vượt [Player.GetDoubleModifierValue('trade_range','trade_range_modifier')|Y] [trade_range|E] của ta. Chi phí vận chuyển sẽ cao hơn cho tuyến này."
  
  TOP_N_LOCATIONS_HEADER: "#T $NUM$ Địa điểm Hàng đầu#!"
  BOTTOM_N_LOCATIONS_HEADER: "#T $NUM$ Địa điểm Cuối#!"
