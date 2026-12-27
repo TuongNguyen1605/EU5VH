@@ -1,0 +1,85 @@
+﻿l_english:
+ flavor_kbo.2.title: "Thành lập [target_location.GetNameWithNoTooltip]"
+ flavor_kbo.2.entry: "Thành lập Ngazargamu"
+ flavor_kbo.2.desc: "Dù [ShowAreaName('bornu_area')] là vùng đất trù phú, hoàn toàn xứng đáng trở thành kinh đô vương quốc, việc phòng thủ nơi đây từ lâu vẫn luôn là vấn đề nan giải. Từ phía đông, kẻ thù lâu đời của ta là [target_country.GetName] thường xuyên tập kích lãnh thổ, trong khi những cuộc chiến kế vị liên miên cũng cho thấy sự cần thiết phải có một kinh đô kiên cố hơn.\n\nCác kế hoạch đã được lập ra nhằm xây dựng một thành trì ở phía tây hồ Chad, tại [target_location.GetName], để bảo đảm an toàn cho vương triều mai sau."
+ flavor_kbo.2.a: "Xây dựng [target_location.GetNameWithNoTooltip]."
+ flavor_kbo.2.a.entry: "Xây dựng [ShowLocationNameWithNoTooltip('ngazargamu')]."
+ flavor_kbo.2.b: "Kinh đô hiện tại đã đủ tốt."
+ 
+  
+ flavor_kbo.3.title: "Chấn chỉnh tính chính thống Hồi giáo"
+ flavor_kbo.3.entry: "$flavor_kbo.3.title$"
+ flavor_kbo.3.desc: "Dù [ROOT.GetCountry.GetFlavorRank] Hồi giáo của ta là một trong những thực thể lâu đời nhất vùng này, tôn giáo [ROOT.GetCountry.GetReligion.GetName] vẫn mang nhiều yếu tố dị giáo và dung hợp, ngay cả trong giới thượng lưu. Được khích lệ bởi đông đảo học giả tìm đến kinh đô, triều đình đã cân nhắc tiến hành thanh trừng những biểu hiện dung hợp tôn giáo, đặc biệt trong hàng quý tộc và các thành viên dòng tộc [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName]. Vì những nhánh có tư tưởng đối nghịch hơn nhận được một phần hậu thuẫn từ những người ngoại đạo, ta chỉ có thể hy vọng việc này cũng sẽ phần nào giảm bớt tình trạng bất ổn chính trị trong nước."
+ flavor_kbo.3.a: "Không còn dung hợp tôn giáo!"
+ flavor_kbo.3.b: "Chớ nên đi quá giới hạn."
+ 
+ flavor_kbo.6.title: "Những cải cách của [target_character.GetNameWithNoTooltip]"
+ flavor_kbo.6.entry: "Cải cách sau chuyến hành hương Hajj"
+ flavor_kbo.6.desc: "Lấy cảm hứng từ những điều [target_character.GetSheHe] chứng kiến trong chuyến hành hương Hajj của [target_character.GetHerHis], [target_character.GetName] quyết định rằng [ROOT.GetCountry.GetLongName] phải hiện đại hóa quân đội và kinh tế. [target_character.GetSheHe|U] đã bắt đầu củng cố lực lượng kỵ binh, mời các xạ thủ [ShowCultureName('turkish_culture')] đến phục vụ, đồng thời tiếp thu những kỹ thuật hành chính được chứng kiến nơi những huynh đệ Hồi giáo từ đây đến tận [ShowLocationName('mecca')]."
+ flavor_kbo.6.a: "Cải cách cả kinh tế lẫn quân đội."
+ flavor_kbo.6.b: "Chú trọng quân đội."
+ flavor_kbo.6.c: "Chú trọng kinh tế."
+ flavor_kbo.6.d: "Chú trọng hành chính."
+ flavor_kbo.6.historical_info: "Idris Alooma là Mai của Đế quốc Kanem–Bornu từ năm 1564 đến 1596. Ông xuất sắc cả trong chính sự lẫn quân vụ, đưa đất nước lên đỉnh cao chưa từng có. Ông tiến hành nhiều cải cách dựa trên $sharia$, tức luật Hồi giáo, cùng những đổi mới quân sự và tái tổ chức quân đội. Nhờ duy trì quan hệ ngoại giao với cả các vương triều Ottoman và Maroc, những tuyến đường từ hồ Chad đến Địa Trung Hải đã trở nên phồn thịnh về thương mại dưới triều đại ông."
+
+ flavor_kbo.7.title: "Chông gai dưới vương miện [ROOT.GetCountry.GetGovernment.GetAdjective|U]"
+ flavor_kbo.7.entry: "$flavor_kbo.7.title$"
+ flavor_kbo.7.desc: "Dẫu đang áp đảo những kẻ thù cả xưa lẫn nay, trong nước vẫn có nhiều kẻ mong muốn chứng kiến cung điện nguy nga của ta hóa thành tro bụi và dân chúng bị diệt vong. Hãy cảnh giác với lũ chó rừng ẩn mình giữa chúng ta, bởi chúng sẽ ra tay khi ta sơ hở, sẵn sàng xé nát mọi thành quả đã gây dựng. Ta phải tìm kiếm lời khuyên sáng suốt và định ra đường lối vững vàng, kẻo có ngày trở thành mồi cho lũ kền kền tham quyền."
+ flavor_kbo.7.a: "Nếu chúng muốn nội chiến, cứ để chúng đến!"
+ flavor_kbo.7.b: "Chớ liều lĩnh để xảy ra nổi loạn công khai..."
+ kbo_pop_50_everywhere_tt: "[pops|e] trên khắp lãnh thổ sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
+ kbo_location_25_control_everywhere_tt: "Mọi [location|e] thuộc quyền sở hữu của ta sẽ mất [ShowNamedValue('control_severe_penalty')|+=2%] [control|e]"
+
+ flavor_kbo.8.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] và chiến binh?"
+ flavor_kbo.8.desc: "Các [ROOT.GetCountry.GetGovernment.GetRulerTitle] của ta thường trực tiếp dẫn quân xung trận, một truyền thống ăn sâu trong văn hóa và tập tục. Lối hành xử quả cảm ấy thể hiện lòng tận tụy không lay chuyển và khích lệ binh sĩ chiến đấu hết sức dũng mãnh. Tuy nhiên, điều đó cũng khiến các [ROOT.GetCountry.GetGovernment.GetRulerTitle] phải đối mặt với hiểm nguy khôn lường, đặt tính mạng họ vào vòng nguy hiểm giữa cảnh hỗn loạn chiến trường.\n\nDẫu tiềm ẩn nhiều rủi ro, phong cách lãnh đạo này vẫn là di sản quý báu của dân chúng, tượng trưng cho danh dự, lòng dũng cảm và sự hy sinh vì đại nghĩa. Đó là minh chứng hùng hồn cho quyết tâm kiên định bảo vệ và dẫn dắt thần dân."
+ flavor_kbo.8.a: "[ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] chẳng hề khiếp sợ bất kỳ kẻ thù nào!"
+ flavor_kbo.8.a.entry: "Nguyên thủ chẳng hề khiếp sợ bất kỳ kẻ thù nào!"
+ flavor_kbo.8.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe|U] nên chú trọng mưu lược!"
+ flavor_kbo.8.b.entry: "Ngài nên chú trọng mưu lược!"
+ flavor_kbo.8.c: "[ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] có thể cùng lúc chú tâm đến nhiều việc."
+ flavor_kbo.8.c.entry: "Nguyên thủ có thể cùng lúc chú tâm đến nhiều việc."
+
+ flavor_kbo.9.title: "Thương mại xuyên Sahel"
+ flavor_kbo.9.entry: "$flavor_kbo.9.title$"
+ flavor_kbo.9.desc: "Thỉnh thoảng, những thương nhân từ phương xa mang theo vật phẩm tinh xảo và hàng hóa kỳ lạ đã tìm đến chợ của ta. Dù đã mở rộng các khu định cư về phía bắc, tiến sâu vào sa mạc, ta hầu như chưa chú trọng đưa thêm nhiều mặt hàng đa dạng lưu thông qua những hành lang này. Có lẽ đã đến lúc chuyển hướng hoạt động thương mại, tận dụng những lối mòn cát dẫn đến vùng [ShowRegionName('maghreb_region')]."
+ flavor_kbo.9.a: "Mở cửa giao thương với phương Bắc là thượng sách."
+ flavor_kbo.9.b: "Không thể để thương nhân trong nước chịu ảnh hưởng ngoại bang!"
+ kanem_presence_key: "Mở cửa các khu chợ Kanembu"
+
+ flavor_kbo.10.title: "Pháp trị và Hồi giáo tại [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_kbo.10.entry: "$flavor_kbo.10.title$"
+ flavor_kbo.10.desc: "Đại quốc của ta là một trong những nước đầu tiên trong vùng tiếp nhận [ShowReligionName('sunni')] và dung hợp nhiều phương diện của tôn giáo này vào mọi mặt đời sống xã hội. Dẫu từng có những tiếng nói phản đối, sự chuyển đổi ấy về lâu dài đã mang lại nhiều lợi ích cho dân chúng, giúp thiết lập quan hệ với các quân chủ ngoại bang cùng chí hướng và mở ra những cơ hội thương mại sinh lợi.\n\nMột lần nữa, đã đến lúc xác định ưu tiên trong việc tiếp nhận các nguyên tắc pháp trị, và quyết định liệu ta có muốn đưa chúng vào xã hội hiện tại hay không."
+ flavor_kbo.10.a: "Ta nên vun đắp định chế này."
+ flavor_kbo.10.b: "Chớ can dự vào hiện trạng..."
+
+ flavor_kbo.11.title: "Di dời người [target_pop.GetCulture.GetNameWithNoTooltip]"
+ flavor_kbo.11.entry: "Di dời người Zaghawa"
+ flavor_kbo.11.desc: "[ROOT.GetCountry.GetLongName] của ta được dựng xây trên những thành tựu trước kia của vương triều Duguwa, vốn gồm những người thuộc [target_pop.GetCulture.GetName]. Vương quốc của họ không đủ hùng mạnh và nhanh chóng sụp đổ trước tổ tiên [ShowCultureName('kanembu_culture')] của ta từ phương Bắc kéo xuống. Những người Kanembu đã thay thế nhà Duguwa và lập nên [ROOT.GetCountry.GetFlavorRank] hiện tại.\n\nTuy nhiên, vẫn còn đông đảo người [target_pop.GetCulture.GetNameWithNoTooltip] sinh sống trong biên giới, và một số kẻ có thể vin vào đó để nghi ngờ tính chính danh của quyền cai trị của ta. Tốt hơn hết là giải quyết mối họa này trước khi nó trở nên quá nghiêm trọng."
+ flavor_kbo.11.a: "Hãy dành cho họ một nơi định cư 'thay thế'."
+ flavor_kbo.11.b: "Cứ để họ yên."
+ kbo_zaghawa_angry_tt: "Mọi [pop|e] thuộc [ShowCultureName('zaghawa_culture')] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+
+ flavor_kbo.12.title: "Di sản của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
+ flavor_kbo.12.desc: "Những năm tháng gần đây đã giáng đòn nặng nề lên dân tộc vinh quang của ta. Xung đột triền miên với người [ShowCultureName('bilala_culture')] và [ShowCultureName('sao_culture')] đã gặm nhấm đất nước chẳng khác nào dịch bệnh. Đòn chí mạng cuối cùng là việc mất tỉnh [target_lost_province.GetName], vùng đất từng gắn bó mật thiết với lãnh thổ và bản sắc của [ROOT.GetCountry.GetLongNameWithNoTooltip], nay đã nằm ngoài tầm với. Nếu không còn kiểm soát [target_lost_province.GetName], liệu ta có còn xứng đáng tự xưng?"
+ flavor_kbo.12.bad.desc: "Thời kỳ đen tối đã phủ xuống. Những cuộc khủng hoảng gần đây giáng đòn nặng nề lên [ROOT.GetCountry.GetLongName] từng một thời vinh quang, và ta không thể vượt qua mà không tổn thất. Có kẻ cho rằng đất nước nay chỉ còn là cái bóng của chính mình; nhìn vào việc đánh mất [ShowProvinceDefinitionName('kanem_province')] và [ShowProvinceDefinitionName('bornu_province')], những vùng đất từng gắn bó mật thiết với lãnh thổ và bản sắc của ta, lời ấy hẳn không phải vô căn cứ. Liệu ta sẽ chìm vào quên lãng, hay có thể trỗi dậy từ tro tàn?"
+ flavor_kbo.12.a: "Ta phải chấp nhận số phận."
+ flavor_kbo.12.b: "Ta vẫn chưa lụi tàn."
+ flavor_kbo.12_become_bornu_tt: "Ta sẽ trở thành #W $BNU_ADJ$ [GetCountry('KBO').GetFlavorRank]#!"
+
+ flavor_kbo.13.title: "Tái chinh phục [ShowProvinceDefinitionName('kanem_province')]"
+ flavor_kbo.13.entry: "Tái chinh phục Kanem"
+ flavor_kbo.13.desc: "Sau khi bị trục xuất khỏi vùng đất tổ tiên [ShowProvinceDefinitionName('kanem_province')] và phải chịu nỗi nhục bị hạ xuống thành cái bóng của vinh quang xưa, cuối cùng ta đã giành lại được vùng đất ấy từ tay kẻ thù. Với tỉnh [ShowProvinceDefinitionName('kanem_province')] và [ShowLocationName('njimi')] một lần nữa nằm chắc trong tay, ta có thể khôi phục hào quang thuở trước và trở thành thế lực thống trị không ai tranh cãi tại toàn vùng quanh hồ Chad."
+ flavor_kbo.13.a: "Vinh quang thuộc về ta!"
+ variable_kbo_lost_kanem_tt: "[ShowProvinceDefinitionName('kanem_province')] đã bị mất"
+
+ flavor_kbo.14.title: "Hồ Chad và thương mại $kanembu_culture$"
+ flavor_kbo.14.entry: "$flavor_kbo.14.title$"
+ flavor_kbo.14.desc: "Suốt nhiều thế kỷ, dân tộc ta đã hưởng lợi nhờ sinh sống gần những vùng nước. Giữa các sa mạc trải dài trong lãnh thổ, những ốc đảo có nguồn nước quý giá là chốn dừng chân quan trọng, giúp thương nhân lữ hành và cư dân địa phương kiếm lời cũng như tìm nguồn sinh tồn. Khi phạm vi kiểm soát của ta quanh hồ Chad ngày càng mở rộng, thu nhập từ nhiều hoạt động thương mại ven hồ cũng tăng theo."
+ flavor_kbo.14.a: "Ta phải nắm lấy cơ hội này."
+ flavor_kbo.14.b: "Ta không thể chiều theo mong muốn của giới thương nhân..."
+
+ #Tooltips
+ gained_access_to_this_privilege_tt: "Đã được tiếp cận đặc quyền này"
+
+ 
+ 
