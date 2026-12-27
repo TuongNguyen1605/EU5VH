@@ -15,10 +15,10 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 
 ## Cú pháp (bắt buộc)
 1. File bắt đầu bằng `l_english:`, UTF-8 BOM. Mỗi dòng: ` key: "bản dịch"`.
-2. Giữ nguyên key (và số phiên bản nếu có), `[...]`, `$...$` kể cả phần sau `|`, `@...!`, `§`, `\n`, `\"`.
+2. Giữ nguyên key (và số phiên bản nếu có), `[...]`, `$...$` kể cả phần sau `|`, `@...!`, `§`, `\\n`, `\\\"`.
 3. Thẻ `#... #!` phải đủ cặp, giữ khoảng trắng sau mã mở.
 4. Mỗi chuỗi nằm trên một dòng và đóng đủ `"`. Không xuống dòng thật.
-5. Ngoặc kép bên trong chuỗi: `\"` hoặc `'...'`.
+5. Ngoặc kép bên trong chuỗi: `\\\"` hoặc `'...'`.
 6. Chỉ ghi key có trong file nguồn. Đọc file trước khi ghi, không làm mất dòng đã dịch.
 
 ## Văn phong
@@ -57,10 +57,34 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 Mô tả: "This impacts" = Ảnh hưởng đến; "This modifies" = Điều chỉnh; "This determines" = Quyết định; "This allows us to" = Cho phép ta; "This blocks" = Ngăn; "How much / How quickly" = Mức độ / Tốc độ.
 
 ## Thuật ngữ
-`glossary/glossary.tsv` là nguồn duy nhất. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
+`glossary/glossary.tsv` là nguồn duy nhất cho các thuật ngữ đã được phê duyệt. Đọc trước khi dịch, không dùng từ trong cột `avoid`.
 
-## Quy trình
-Không đẩy thẳng lên `main`: tạo nhánh, mở PR, chỉ merge khi "Build mod" đạt.
+### Rà soát thuật ngữ đa nghĩa – bắt buộc trước khi dịch
+Áp dụng cho mỗi tệp hoặc nhóm tệp mới, đặc biệt với sự kiện, quyết định, nhiệm vụ và nội dung có nhiều sắc thái lịch sử, chính trị, quân sự, kinh tế hoặc ngoại giao.
+
+1. **Trích xuất ứng viên:** đọc toàn bộ source trong phạm vi công việc; lập danh sách từ/cụm từ có khả năng mang nhiều nghĩa hoặc thay đổi sắc thái theo ngữ cảnh. Không chỉ dựa vào từ điển hay một lần xuất hiện.
+2. **Đối chiếu glossary:** phân loại mỗi ứng viên thành (a) đã có quy tắc rõ, (b) đã có nhưng thiếu phân biệt ngữ cảnh, hoặc (c) thuật ngữ mới. Không tự ý thay đổi mục đã Approved.
+3. **Phân tích ngữ cảnh:** ghi lại nghĩa trong game, chủ thể/hành động liên quan, sắc thái lịch sử-văn phong và ví dụ source tiêu biểu. Phân biệt thuật ngữ cơ chế game với cách dùng thông thường.
+4. **Đề xuất:** nêu cách dịch chính, phương án thay thế, ưu/nhược điểm, nguy cơ nhập nhằng và quy tắc chọn theo ngữ cảnh. Một từ tiếng Anh có thể có nhiều cách dịch tiếng Việt được duyệt nếu chức năng khác nhau.
+5. **Chờ phê duyệt:** các đề xuất mới hoặc thay đổi được đánh dấu Pending/Draft trong tài liệu rà soát hoặc nội dung PR; không coi chúng là chuẩn và không đưa vào glossary chính thức trước khi được người phụ trách chấp thuận.
+6. **Ghi nhận Approved:** chỉ sau khi được chấp thuận mới cập nhật `glossary/glossary.tsv`. Giữ nguyên định dạng TSV ba cột hiện hành (`english`, `vietnamese`, `avoid`) để tương thích công cụ build. Không tự ý thêm cột.
+7. **Áp dụng và kiểm tra:** trong khi dịch, dùng đúng nghĩa đã duyệt theo ngữ cảnh; trước PR, rà lại các lần xuất hiện của thuật ngữ trong tệp và kiểm tra các mục `avoid`. Nếu gặp cách dùng mới chưa được quy định, tạm đánh dấu Pending và xin quyết định thay vì đoán.
+8. **Duy trì nhất quán:** khi một quyết định thay đổi, rà các tệp đã dịch có liên quan và đề xuất sửa đồng bộ trong PR riêng hoặc phạm vi được phê duyệt.
+
+### Trạng thái quyết định
+- **Draft:** phương án đang soạn, chưa trình duyệt.
+- **Pending:** đã đưa ra để xem xét, chưa có hiệu lực.
+- **Approved:** đã được chấp thuận; chỉ trạng thái này mới được ghi vào glossary chính thức.
+- **Deprecated:** thuật ngữ/cách dịch từng được duyệt nhưng đã bị thay thế; phải ghi rõ phương án thay thế và rà soát nội dung cũ.
+
+Quy trình chi tiết, mẫu bảng rà soát và quy tắc duy trì glossary nằm tại `glossary/README.md`.
+
+## Quy trình làm việc
+1. Xác định source và phạm vi tệp cần dịch.
+2. Hoàn tất rà soát thuật ngữ đa nghĩa và xin chốt các mục Pending trước khi dịch nội dung.
+3. Dịch trong `translation/` theo glossary đã Approved và các quy tắc tại tài liệu này.
+4. Kiểm tra đủ/không thừa key, thứ tự key, token nhúng, cú pháp YAML, BOM/header và cách dùng thuật ngữ.
+5. Không đẩy thẳng lên `main`: tạo nhánh, mở PR, chỉ merge khi "Build mod" đạt.
 
 Nếu chạy được lệnh, kiểm tra bằng `python3 tools/build.py`, nhưng không commit thay đổi trong `main_menu/`.
 
