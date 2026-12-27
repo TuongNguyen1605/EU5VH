@@ -13413,6 +13413,24 @@
 "flavor_oyo.1.entry": "029cca6319",
 "flavor_oyo.1.title": "8d1259f94b"
 },
+"events/DHE/flavor_pal_l_english.yml": {
+"flavor_pal.1.a": "7c8f28742c",
+"flavor_pal.1.b": "4ace2637e7",
+"flavor_pal.1.desc": "16c448c91d",
+"flavor_pal.1.entry": "f34f2dc0ab",
+"flavor_pal.1.title": "1a1ceaa297",
+"flavor_pal.2.a": "71807ed3c6",
+"flavor_pal.2.b": "61c3af9d38",
+"flavor_pal.2.desc": "e893431f24",
+"flavor_pal.2.entry": "267e782435",
+"flavor_pal.2.title": "212db85266",
+"flavor_pal.3.a": "4047d16086",
+"flavor_pal.3.b": "c4efc546fc",
+"flavor_pal.3.desc": "8637adb92b",
+"flavor_pal.3.entry": "636c559570",
+"flavor_pal.3.historical_info": "15553eff4d",
+"flavor_pal.3.title": "ffdebc7e8a"
+},
 "events/DHE/flavor_pav_l_english.yml": {
 "flavor_pav.1.a": "458c441ddd",
 "flavor_pav.1.b": "b0aaf30767",
