@@ -215,3 +215,21 @@ Phạm vi: `source/events/diplomacy/border_friction_l_english.yml`. Các cách d
 | Invectives | **Lời lẽ công kích** khi chỉ những lời lẽ gay gắt nhằm công kích chính quyền hoặc đối phương. |
 | Renounce (territorial claim) | **Từ bỏ yêu sách** khi chủ thể chủ động tuyên bố không còn theo đuổi yêu sách lãnh thổ. |
 | Revoke (territorial claim) | **Rút lại yêu sách** khi chính quyền chính thức hủy bỏ yêu sách đã nêu hoặc duy trì trước đó. |
+
+
+## 15. Quyết định thuật ngữ – Kanem–Bornu flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_kbo_l_english.yml`. Các cách dịch dưới đây được duyệt theo ngữ cảnh lịch sử Kanem–Bornu, Hồi giáo và sự hình thành quyền lực quanh hồ Chad:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Founding | **Thành lập** khi chỉ việc lập nên một đô thị hoặc kinh đô. |
+| Fortified city | **Thành trì** khi chỉ đô thị được xây dựng và củng cố để phòng thủ. |
+| Orthodoxy (Islamic doctrine) | **Tính chính thống** khi nói về sự phù hợp với giáo lý Hồi giáo; không dùng **Chính thống giáo**, vốn dễ bị hiểu là một nhánh Kitô giáo. |
+| Syncretism (religion) | **Dung hợp tôn giáo** khi chỉ sự kết hợp các yếu tố từ nhiều tín ngưỡng. |
+| Purge (religious) | **Thanh trừng** khi chỉ việc loại bỏ những biểu hiện hoặc thành phần bị xem là đi ngược đường lối tôn giáo. |
+| Hajj | **Hajj (cuộc hành hương đến Mecca)**; giữ tên nghi lễ Hồi giáo, có thể giải nghĩa ở lần xuất hiện cần thiết. |
+| Legalism (Islamic legal principles) | **Pháp trị** trong tệp này, chỉ khuynh hướng đề cao các nguyên tắc pháp lý trong đời sống Hồi giáo; không đồng nhất với học thuyết Pháp gia Trung Hoa. |
+| Succession war | **Chiến tranh kế vị** khi tranh chấp quyền kế vị chuyển thành chiến tranh. |
+| Reconquest | **Tái chinh phục** khi giành lại vùng đất từng bị mất. |
+| Relocation (population) | **Di dời** khi nói về việc buộc một cộng đồng dân cư chuyển nơi sinh sống; phân biệt với **Relocation – Dời đô** trong ngữ cảnh chuyển kinh đô. |
