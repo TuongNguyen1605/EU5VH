@@ -1,0 +1,23 @@
+﻿l_english:
+ flavor_khm.1000.title: "Baray của [target_location.GetNameWithNoTooltip]"
+ flavor_khm.1000.entry: "Tu bổ hệ thống thủy lợi Angkor"
+ flavor_khm.1000.desc: "[ShowBuildingTypeName('khmer_baray')] tại [target_location.GetName] cung cấp nguồn nước thiết yếu cho [target_location.GetRank.GetName]. Trong những biến loạn suốt vài thập niên qua và sau khi [target_old_ruler.GetName] kế vị, công trình đã không nhận được sự quan tâm và chăm nom cần thiết, khiến hiệu suất ngày một suy giảm. Nếu không hành động ngay, hồ chứa nước vĩ đại này có thể sẽ trở nên vô dụng trong tương lai."
+ flavor_khm.1000.a: "Chi phí quá tốn kém."
+ flavor_khm.1000.b: "Tiến hành tu bổ cần thiết."
+ 
+ flavor_khm.1001.title: "Tai họa giáng xuống [ShowLocationNameWithNoTooltip('angkor')]"
+ flavor_khm.1001.entry: "Baray Angkor bị phá hủy"
+ flavor_khm.1001.desc: "[ShowBuildingTypeName('khmer_baray')] nay đã xuống cấp đến mức thảm hại, khiến ta không còn có thể sử dụng nguồn nước dự trữ khổng lồ nơi đây để cung cấp cho dân chúng."
+ flavor_khm.1001.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ flavor_khm.1001.a.entry: "$common_string_curses$"
+ variable_khm_baray_in_disrepair_tt: "Các Baray tại [ShowLocationName('angkor')] đã xuống cấp"
+ 
+ flavor_khm.1100.title: "Mất mát [target_art.GetNameWithNoTooltip]"
+ flavor_khm.1100.entry: "Phật Ngọc Lục Bảo bị chiếm đoạt"
+ flavor_khm.1100.desc: "Trong cuộc vây hãm [target_location.GetName], quân đội của [siege_leader.GetName] đã đánh cắp một trong những báu vật quý giá nhất của ta: [target_art.GetName]. Ta chẳng thể làm gì ngoài than khóc trước sự mất mát của pho tượng tuyệt mỹ, biểu trưng cho lòng thành kính tôn giáo của chúng ta."
+ flavor_khm.1100.a: "[ROOT.GetCountry.Custom('common_string_disappointing')]"
+ flavor_khm.1100.a.entry: "$common_string_this_is_disappointing$"
+ 
+ flavor_khm.1101.title: "Chiếm được [target_art.GetNameWithNoTooltip]"
+ flavor_khm.1101.desc: "Trong cuộc vây hãm [target_location.GetName], quân ta đã chiếm được một tác phẩm nghệ thuật tuyệt mỹ: [target_art.GetName]. Pho tượng lừng danh đang trên đường về kinh đô, nơi nó sẽ an vị tại chốn ngự mới ở [ROOT.GetCountry.GetCapital.GetName]."
+ flavor_khm.1101.a: "$common_string_brilliant$"
