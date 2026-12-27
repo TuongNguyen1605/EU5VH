@@ -12285,6 +12285,25 @@
 "character_events.1.title": "403dfb4d03",
 "character_events.1.title.no_event_target": "a46a8b72c9"
 },
+"events/character/consort_events_l_english.yml": {
+"consort_events.1.a": "46f7845515",
+"consort_events.1.a.tt": "4baea0ce45",
+"consort_events.1.b": "6699c820e4",
+"consort_events.1.desc": "7c505ff187",
+"consort_events.1.title": "daa299c5e0",
+"consort_events.2.a": "bdb93ec448",
+"consort_events.2.desc": "da40604590",
+"consort_events.2.title": "818be9e7d3",
+"consort_events.3.a": "65f4fca348",
+"consort_events.3.b": "ac0df5e5ca",
+"consort_events.3.b.tt": "45f81a3cfa",
+"consort_events.3.desc": "2dfbf5c03b",
+"consort_events.3.title": "15cd4690a9",
+"consort_events.4.a": "35e4a57c4d",
+"consort_events.4.b": "c23bdf3a49",
+"consort_events.4.desc": "af72998343",
+"consort_events.4.title": "33dd01f2ab"
+},
 "events/character/noble_marriage_l_english.yml": {
 "noble_marriage.1.a": "c60b7c5f4f",
 "noble_marriage.1.b": "d8608bb13c",
