@@ -68,3 +68,48 @@ Khi một thuật ngữ được thay đổi sau này, xác định các tệp c
 ## 7. Nguyên tắc cốt lõi
 
 Ưu tiên đúng nghĩa trong ngữ cảnh hơn sự nhất quán máy móc. Nhất quán có nghĩa là cùng một nghĩa được dịch thống nhất; không có nghĩa là mọi nghĩa của một từ tiếng Anh đều phải dùng chung một từ tiếng Việt.
+
+
+## 8. Quyết định thuật ngữ – England flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các phân biệt dưới đây được phê duyệt để áp dụng khi dịch tệp này. Đây là quy tắc theo ngữ cảnh, không phải yêu cầu thay một từ tiếng Anh bằng duy nhất một từ tiếng Việt trong mọi trường hợp.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Court | **Triều đình** khi chỉ thiết chế/quần thần; **triều chính** khi chỉ hoạt động chính trị trong triều; **tòa án** khi chỉ cơ quan xét xử. |
+| Claim | **Quyền kế vị** trong tranh đoạt ngai vàng; **yêu sách** khi đòi hỏi lãnh thổ hoặc quyền lợi. |
+| Act | **Đạo luật** khi là văn bản pháp luật; **hành động/việc làm** khi là hành vi. |
+| Order | **Trật tự** trong nghĩa trật tự xã hội/chính trị; **mệnh lệnh** khi là chỉ thị; **dòng tu** với tổ chức tu trì; **hiệp sĩ đoàn/huân đoàn** với thiết chế hiệp sĩ như Order of the Garter; **hội/hiệp hội/đoàn** khi ngữ cảnh thực sự chỉ một tổ chức có quy chế. Không dịch máy móc mọi trường hợp thành “Hội”. |
+| Union | **Liên hiệp** khi chỉ sự hợp nhất chính trị; **hôn phối** khi chỉ sự kết hợp qua hôn nhân; **sự hợp nhất/liên kết** trong nghĩa chung. |
+| Crown | **Vương thất** khi chỉ nhà vua và thiết chế/quyền lợi của hoàng gia; **Vương quyền** chỉ dùng khi source nói đến quyền lực cai trị, không thay thế máy móc cho Crown. |
+| Parliament | **Nghị viện** cho cơ quan; giữ cách diễn đạt tự nhiên theo ngữ cảnh khi Parliament làm chủ thể của một phiên họp, quyết nghị hoặc hành động lập pháp. |
+| Bill | **Dự luật** trong ngữ cảnh lập pháp; **hóa đơn/khoản phải thanh toán** trong ngữ cảnh tiền bạc. |
+| Commission | **Ủy ban** khi chỉ cơ quan/nhóm được lập ra; **ủy nhiệm/sự ủy thác** khi chỉ hành vi hoặc thẩm quyền được giao. Tên thiết chế riêng phải dịch theo chức năng và lịch sử của thiết chế. |
+| Office | **Chức vụ** khi chỉ vị trí công quyền; **công sở/văn phòng** khi chỉ nơi làm việc hoặc cơ quan. |
+| State | **Nhà nước/quốc gia** khi chỉ thực thể chính trị; **trạng thái/tình trạng** khi chỉ tình thế hoặc điều kiện. |
+| Subject | **Nước phụ thuộc** khi là thuật ngữ quan hệ giữa các quốc gia theo glossary; **thần dân** khi chỉ người thuộc quyền quân chủ; **đối tượng chịu quyền tài phán** trong văn cảnh pháp lý. |
+| Power | **Quyền lực/quyền hạn** khi nói về thẩm quyền; **sức mạnh/năng lực** khi nói về khả năng; **cường quốc** khi chỉ một quốc gia có thế lực. |
+| Right | **Quyền** khi chỉ quyền hợp pháp/lợi ích; **lẽ phải** khi nói về tính chính đáng; các nghĩa chỉ phương hướng phải dịch theo văn cảnh. |
+| Interest | **Lợi ích/quyền lợi** trong chính trị và ngoại giao; **tiền lãi** trong tài chính; **sự quan tâm** trong nghĩa thông thường. |
+| Settlement | **Thỏa thuận/dàn xếp** trong đàm phán; **khoản dàn xếp/bồi hoàn** trong ngữ cảnh tiền bạc; **khu định cư** khi chỉ nơi cư trú được lập mới. |
+| Movement | **Phong trào** khi chỉ vận động chính trị/tôn giáo/xã hội; **sự di chuyển** hoặc **động thái** theo nghĩa hành động/chuyển dịch. |
+| Establishment | **Sự thành lập/thiết lập** khi chỉ hành động hoặc quá trình; **giới cầm quyền/thiết chế hiện hữu** khi chỉ cơ cấu quyền lực; riêng thuật ngữ cơ chế game **Establishment** tiếp tục là **Mức vững vàng** theo glossary. |
+| Common | **Đất công/đất chung** trong ngữ cảnh quyền sử dụng đất; **thường dân** khi chỉ dân chúng; **chung/thông thường** trong nghĩa phổ thông. |
+| Land | **Đất đai/đất nông nghiệp** khi nói về đất; **lãnh thổ** khi nói về phạm vi cai trị; **điền sản** khi chỉ bất động sản/đất thuộc quyền sở hữu. |
+| Head | **Người đứng đầu** cho chức trách; **người đứng đầu Giáo hội** trong ngữ cảnh giáo quyền; dịch là **đầu** trong ngữ cảnh xử trảm hoặc bộ phận cơ thể. |
+| Title | **Tiêu đề** cho nhãn/đầu đề giao diện và sự kiện; **tước hiệu** cho địa vị quý tộc/quân chủ; **danh hiệu** cho tên gọi hoặc vinh dự. |
+| Levy | Danh từ chỉ lực lượng quân sự theo cơ chế game: **Quân trưng tập**; động từ chỉ việc huy động/áp thu phải dịch theo đối tượng, như **trưng tập** quân hoặc **đánh/thu** thuế. |
+| Regular | **Quân chính quy** khi chỉ loại quân theo glossary; **thường lệ/thường trực/chính thức** khi bổ nghĩa cho hoạt động, chức vụ hoặc quy trình, tùy câu. |
+| House | **Viện** trong House of Commons/House of Lords; **dòng tộc** khi chỉ gia tộc; **nhà** khi chỉ nơi cư trú hoặc công trình. |
+| Lord | **Lãnh chúa/quý tộc** theo địa vị và chức năng; giữ cách dịch tước hiệu/chức danh riêng theo thiết chế cụ thể, không đồng nhất mọi trường hợp. |
+| Property | **Tài sản/điền sản/bất động sản** trong ngữ cảnh sở hữu; **thuộc tính** trong ngữ cảnh đặc điểm của sự vật. |
+| Trade | **Thương mại** theo glossary khi chỉ hoạt động trao đổi, buôn bán; không dùng “giao dịch” làm cách dịch mặc định. |
+| Company | **Công ty thương mại/hội buôn** cho các tổ chức thương mại được đặc quyền trong thời kỳ; không mặc định mang nghĩa công ty hiện đại. |
+| Colony | **Thuộc địa** khi chỉ lãnh thổ dưới quyền cai trị; **khu định cư** khi nhấn mạnh nơi người dân đến định cư, tùy ngữ cảnh lịch sử. |
+| Church | **Giáo hội** khi chỉ tổ chức/tập thể tôn giáo; **nhà thờ** khi chỉ công trình hoặc địa điểm thờ phụng. |
+| Faith | **Đức tin/tín ngưỡng** theo sắc thái; các tước hiệu tôn giáo như Defender of the Faith phải diễn đạt tự nhiên theo văn phong lịch sử. |
+| Reform | **Cải cách** cho thay đổi thể chế/xã hội; **phong trào cải cách** khi chỉ một trào lưu; **sửa đổi** cho hành vi điều chỉnh cụ thể. |
+| Patronage | **Sự bảo trợ/đỡ đầu**; **bảo trợ vương thất/hoàng gia** khi chủ thể bảo trợ là quân chủ. |
+| Port | **Cảng/hải cảng** cho địa điểm hoặc cơ sở hàng hải; **thành phố cảng** khi nhấn mạnh đô thị. |
+
+Các mục đã có trong `glossary.tsv` tiếp tục giữ giá trị chuẩn hiện hành; bảng này bổ sung phạm vi nghĩa và quy tắc chọn cách dịch, không âm thầm thay thế các mục Approved trước đó. Với các từ đa nghĩa chưa có một giá trị đơn nhất thích hợp cho cột `vietnamese`, quy tắc ngữ cảnh tại đây là căn cứ áp dụng trong phạm vi đã nêu. Nếu phát hiện nghĩa mới ngoài các nhóm trên, phải ghi Pending và xin duyệt trước khi dùng như quy tắc chung.
