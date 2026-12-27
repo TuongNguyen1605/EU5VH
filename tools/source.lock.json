@@ -16162,6 +16162,16 @@
 "earthquake_events_minor.b.tt": "869e5dfb9c",
 "earthquake_events_minor.desc": "69e2192c9d"
 },
+"events/economy/building_events_l_english.yml": {
+"building.1.a": "3b3f74fea2",
+"building.1.b": "ede6a737ae",
+"building.1.desc": "2a7b889e7c",
+"building.1.title": "ef87fb8840",
+"building.2.a": "3452c4f016",
+"building.2.b": "73c6ea03a2",
+"building.2.desc": "0ea5b5b53c",
+"building.2.title": "5b6f2ffaed"
+},
 "events/economy/market_decline_l_english.yml": {
 "market_decline.1.a": "0f1433c657",
 "market_decline.1.b": "d749d3c681",

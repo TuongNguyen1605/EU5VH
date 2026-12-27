@@ -1,0 +1,10 @@
+﻿l_english:
+ building.1.title: "Đại học [new_university.GetNameWithNoTooltip]"
+ building.1.desc: "Sau một loạt cuộc tranh luận gay gắt dẫn đến bạo lực, các học giả từ Đại học [old_university.GetName] đã rời bỏ nơi ấy, lánh nạn đến [new_university.GetName] để lập nên một thiết chế học thuật đối trọng tại đó.\n\nCác cựu sinh viên của [old_university.GetNameWithNoTooltip] chiếm một bộ phận đáng kể trong hàng ngũ [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], và họ đang thỉnh cầu triều đình dẹp bỏ cuộc phản kháng trong giới giáo dục này."
+ building.1.a: "Khuyến khích thiết chế học thuật mới này."
+ building.1.b: "Ra lệnh cho những người lánh nạn trở về [old_university.GetNameWithNoTooltip]."
+ #
+ building.2.title: "Giới học đường và cư dân thị trấn"
+ building.2.desc: "Sinh viên từ Đại học [university.GetName] được [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] bảo hộ, bởi vậy họ được hưởng những quyền lợi khác biệt so với cư dân địa phương. Hai cộng đồng sống gần gũi nhau thường nảy sinh ngờ vực, song gần đây sự ngờ vực ấy đã leo thang thành những cuộc bạo loạn."
+ building.2.a: "Đứng về phía đại học."
+ building.2.b: "Đứng về phía cư dân thị trấn."
