@@ -1,0 +1,38 @@
+﻿l_english:
+ flavor_dan_corfitz_ulfeldt.1.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_dan_corfitz_ulfeldt.1.entry: "Corfits Ulfeldt"
+ flavor_dan_corfitz_ulfeldt.1.desc: "[target_character.GetName] đã trở về [ROOT.GetCountry.GetName] sau thời gian du học tại [ShowLocationName('padova')], và nhanh chóng ra mắt [target_character.GetHerselfHimself] trước vị quân chủ đáng kính [target_ruler.GetName] của chúng ta. Ông ngỏ ý phụng sự [ROOT.GetCountry.GetFlavorRank], đồng thời cam kết sẽ đem lại nhiều lợi ích."
+ flavor_dan_corfitz_ulfeldt.1.marriage.desc: "$flavor_dan_corfitz_ulfeldt.1.desc$\n\nNgoài ra, ông còn bắt đầu theo đuổi ái nữ của [ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_princess.GetName], và viễn cảnh hôn phối đang dần hiện rõ."
+ flavor_dan_corfitz_ulfeldt.1.a: "Một cuộc hôn phối ư? Quả là ý kiến tuyệt diệu."
+ flavor_dan_corfitz_ulfeldt.1.b: "Quả thực, ông ta là người tài năng."
+
+ flavor_dan_corfitz_ulfeldt.2.title: "Ảnh hưởng ngày càng lớn của [target_character.GetNameWithNoTooltip]"
+ flavor_dan_corfitz_ulfeldt.2.desc: "[target_character.GetName] không ngừng bành trướng thế lực, len lỏi vào mọi ngóc ngách chính sự và triều đình. Thế lực của [target_character.GetHerHis] cùng mối liên hệ của [target_character.GetHerHis|U] với những thành viên quyền thế trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã không còn đơn thuần là mối phiền nhiễu, mà trở thành mối đe dọa đối với chính quyền uy [ROOT.GetCountry.GetGovernment.GetAdjective]. Nếu không kiềm chế tham vọng của [target_character.GetHerHis], [target_character.GetSheHe] ắt sẽ tìm cách đoạt quyền kiểm soát toàn thể [ROOT.GetCountry.GetLongName] về tay [target_character.GetHerselfHimself]. Thậm chí, đã xuất hiện những lời cáo buộc rằng [target_character.GetHerHis] còn mưu tính ám sát các thành viên hoàng gia [ROOT.GetCountry.GetGovernment.GetAdjective]."
+ flavor_dan_corfitz_ulfeldt.2.a: "Hãy tìm cách đạt thỏa thuận với [target_character.GetHerHim]."
+ flavor_dan_corfitz_ulfeldt.2.a.entry: "Hãy tìm cách đạt thỏa thuận với ông ta."
+ flavor_dan_corfitz_ulfeldt.2.b: "Đủ rồi! [target_character.GetSheHe] là kẻ thù của [ROOT.GetCountry.GetNameWithNoTooltip]!"
+ flavor_dan_corfitz_ulfeldt.2.b.entry: "Đủ rồi! Hắn là kẻ thù của $DAN$!"
+
+ flavor_dan_corfitz_ulfeldt.3.title: "[target_character.GetNameWithNoTooltip] dâng tặng một gia tài"
+ flavor_dan_corfitz_ulfeldt.3.entry: "Corfits Ulfeldt dâng tặng một gia tài"
+ flavor_dan_corfitz_ulfeldt_flight_common: "[target_character.GetName] buộc phải trốn khỏi [target_character.GetHerHis] quê hương [GetCountry('DAN').GetLongName] vì những cáo buộc mưu đồ bất chính, ám sát và âm mưu chiếm đoạt quyền lực quốc gia. Dĩ nhiên, [target_character.GetSheHe] khẳng định mọi lời buộc tội ấy đều hoàn toàn sai sự thật và vô căn cứ."
+ flavor_dan_corfitz_ulfeldt.3.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$ Nay, để chứng tỏ [target_character.GetHerHis] thành ý, [target_character.GetSheHe] đã dâng một khoản tiền khổng lồ cho [target_ruler.GetName].\n\nNhiều khả năng số tiền này được lấy từ ngân khố [GetCountry('DAN').GetAdjectiveWithNoTooltip], song đồng thời sẽ vô cùng hữu ích để tài trợ cuộc chiến chống lại họ."
+ flavor_dan_corfitz_ulfeldt.3.a: "Thật bất ngờ, nhưng quả là món quà đáng hoan nghênh."
+ flavor_dan_corfitz_ulfeldt.3.b: "Chúng ta không thể nhận tiền từ kẻ phản trắc."
+ 
+ flavor_dan_corfitz_ulfeldt.4.title: "Nhận định của [target_character.GetNameWithNoTooltip]"
+ flavor_dan_corfitz_ulfeldt.4.entry: "Nhận định của Corfits Ulfeldt"
+ flavor_dan_corfitz_ulfeldt.4.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$\n\nKiến thức của [target_character.GetHerHis|U] về vùng đất này nay tỏ ra vô cùng hữu ích khi chúng ta đang lâm chiến với [GetCountry('DAN').GetNameWithNoTooltip]. Những tin tức [target_character.GetSheHe] cung cấp đã giúp quân ta nhanh chóng chiếm giữ [target_location.GetName] và buộc lực lượng phòng thủ đầu hàng; điều đó có thể quyết định thắng bại của cuộc chiến."
+ flavor_dan_corfitz_ulfeldt.4.a: "Một kết quả hết sức mỹ mãn."
+
+ flavor_dan_corfitz_ulfeldt.5.title: "[target_character.GetNameWithNoTooltip] dần trở thành mối họa"
+ flavor_dan_corfitz_ulfeldt.5.desc: "[target_character.GetName] từng giúp chúng ta giành lợi thế trước [GetCountry('DAN').GetLongName], nhưng kể từ đó, [target_character.GetSheHe] ngày càng gây thêm rắc rối. Xem ra những cáo buộc [target_character.GetHerHim] âm mưu tại [GetCountry('DAN').GetNameWithNoTooltip] rốt cuộc chẳng phải vô căn cứ, bởi bằng chứng đã xuất hiện cho thấy [target_character.GetHerHim] đang tìm cách tái diễn âm mưu ấy tại đây. Nếu cứ để mặc [target_character.GetHerHis], [target_character.GetSheHe] chắc chắn sẽ tìm cách đoạt lấy [ROOT.GetCountry.GetFlavorRank] cho riêng [target_character.GetHerselfHimself]."
+
+ flavor_dan_corfitz_ulfeldt.6.title: "[target_character.GetNameWithNoTooltip] đến triều đình cùng một đề nghị"
+ flavor_dan_corfitz_ulfeldt.6.desc: "[target_character.GetName] đã đến triều đình chúng ta sau khi buộc phải trốn khỏi cả [GetCountry('DAN').GetName] lẫn [origin_country.GetName], bởi những cáo buộc [target_character.GetHerHim] âm mưu chiếm đoạt quyền lực tại các quốc gia ấy. Nay, [target_character.GetSheHe] tìm đến chúng ta trong cuộc truy cầu báo thù không dứt của [target_character.GetHerHis] và đề nghị trao quyền cai trị [GetCountry('DAN').GetLongNameWithNoTooltip] để đổi lấy sự trợ giúp của chúng ta trong việc chiếm lấy vương quốc ấy."
+ flavor_dan_corfitz_ulfeldt.6.a: "Quả là một đề nghị đáng suy xét."
+ flavor_dan_corfitz_ulfeldt.6.b: "Chúng ta không thể tin một kẻ xảo trá như vậy."
+
+ flavor_dan_corfitz_ulfeldt.7.title: "Âm mưu của [target_character.GetNameWithNoTooltip] đi đến hồi kết"
+ flavor_dan_corfitz_ulfeldt.7.desc: "[target_character.GetName] đã là cái gai trong mắt chúng ta suốt một thời gian, không ngừng mưu đồ đoạt quyền kiểm soát quốc gia từ cả bên trong lẫn bên ngoài. May thay, [target_ruler.GetName] sáng suốt của [origin_country.GetLongName] đã chấm dứt những âm mưu của [target_character.GetHerHis] bằng cách khước từ lắng nghe chúng. Giờ đây, quyền thế của [target_character.GetShortNameWithNoTooltip] đã tiêu tan, và những ngày tháng của [target_character.GetHerHis] chỉ còn đếm từng ngày."
+ flavor_dan_corfitz_ulfeldt.7.a: "Một kết cục xứng đáng cho kẻ xảo trá."
