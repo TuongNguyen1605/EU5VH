@@ -1,0 +1,21 @@
+﻿l_english:
+ 
+ flavor_lub.1.title: "Cổng thành [target_location.GetNameWithNoTooltip]"
+ flavor_lub.1.entry: "Cổng thành Lübeck"
+ flavor_lub.1.desc: "Những kỹ sư tài ba nhất khắp lãnh thổ của ta đã tụ hội tại [target_location.GetName] để xúc tiến kế hoạch xây dựng một cổng thành mới cho [target_location.GetRank.GetNameWithNoTooltip] yêu dấu của ta. Theo bản thiết kế, họ muốn dựng một [ShowBuildingTypeName('hsa_burgtor')] làm cổng chính của kinh đô.\n\nĐồng thời, công trình sẽ được tô điểm bằng kiến trúc mỹ lệ. Vị trí chiến lược của nó dọc theo tuyến phòng thành hiện hữu sẽ giúp lính canh dễ dàng giám sát và kiểm soát người qua lại."
+ flavor_lub.1.a: "Ta sẽ cấp kinh phí!"
+ flavor_lub.1.b: "Hay là [target_country.GetNameWithNoTooltip] có thể chi trả phí xây dựng?"
+ flavor_lub.1.b.entry: "Hay là họ có thể chi trả phí xây dựng?"
+ flavor_lub.1.c: "Ta không màng đến khoản chi tiêu ấy."
+
+ flavor_lub.2.title: "Hỗ trợ tài chính cho [target_country2.GetNameWithNoTooltip]"
+ flavor_lub.2.desc: "Các sứ giả từ Hội đồng đô thị [target_country2.GetName] gần đây đã tìm đến giới thương nhân của ta. Họ đề xuất thắt chặt hợp tác giữa hai bên thông qua việc ta tài trợ cho dự án kỹ nghệ mới nhất của họ. Họ muốn dựng một [ShowBuildingTypeName('hsa_burgtor')] làm cổng chính của [target_location.GetRank.GetNameWithNoTooltip], và điều duy nhất họ thỉnh cầu chỉ là một khoản đóng góp khiêm tốn..."
+ flavor_lub.2.a: "Được thôi..."
+ flavor_lub.2.b: "Họ tưởng ta là kẻ khờ chắc?"
+ opinion_financed_burgtor_modifier: "Đã tài trợ $hsa_burgtor$"
+ opinion_refused_to_finance_burgtor_modifier: "Đã từ chối tài trợ $hsa_burgtor$"
+
+ flavor_lub.3.title: "Phúc đáp từ [target_country.GetNameWithNoTooltip]"
+ flavor_lub.3.desc: "Một sứ giả của Thương hội [target_country.GetName] đã đến, mang theo bức thư niêm phong ghi lại hồi đáp của giới thương nhân về việc tài trợ mà ta đề nghị. Thư từ cho thấy sự hợp tác giữa dân chúng hai bên vẫn tiếp diễn, dựa trên những lợi ích tương đồng. Bức thư kết lại bằng quyết định của Liên minh về vấn đề này..."
+ flavor_lub.3.a: "...họ sẽ tài trợ!"
+ flavor_lub.3.b: "...họ đã quyết định không tài trợ!"
