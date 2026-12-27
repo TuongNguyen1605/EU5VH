@@ -15,10 +15,10 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 
 ## Cú pháp (bắt buộc)
 1. File bắt đầu bằng `l_english:`, UTF-8 BOM. Mỗi dòng: ` key: "bản dịch"`.
-2. Giữ nguyên key (và số phiên bản nếu có), `[...]`, `$...$` kể cả phần sau `|`, `@...!`, `§`, `\\n`, `\\\"`.
+2. Giữ nguyên key (và số phiên bản nếu có), `[...]`, `$...$` kể cả phần sau `|`, `@...!`, `§`, `\n`, `\"`.
 3. Thẻ `#... #!` phải đủ cặp, giữ khoảng trắng sau mã mở.
 4. Mỗi chuỗi nằm trên một dòng và đóng đủ `"`. Không xuống dòng thật.
-5. Ngoặc kép bên trong chuỗi: `\\\"` hoặc `'...'`.
+5. Ngoặc kép bên trong chuỗi: `\"` hoặc `'...'`.
 6. Chỉ ghi key có trong file nguồn. Đọc file trước khi ghi, không làm mất dòng đã dịch.
 
 ## Văn phong
