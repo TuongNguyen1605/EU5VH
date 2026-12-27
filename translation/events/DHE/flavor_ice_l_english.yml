@@ -1,0 +1,14 @@
+﻿l_english:
+ flavor_ice.10.title: "Các giáo phận của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_ice.10.desc: "Đức tin [ROOT.GetCountry.GetReligion.GetAdjective] từ lâu đã giữ vai trò quan trọng trong đời sống của người [ROOT.GetCountry.GetAdjective]. Tuy nhiên, trên hòn đảo này có hai giáo phận riêng biệt: [target_location.GetName] và [skalholt.GetName].\n\n[target_location.GetNameWithNoTooltip], thuộc [target_location.GetProvince.GetName], nổi tiếng với tính tự trị và khả năng tự túc cao hơn, trong khi [skalholt.GetNameWithNoTooltip] tại [skalholt.GetProvince.GetName] lại được xem là có quan hệ mật thiết hơn với [overlord.GetLongName].\n\nKhi [ROOT.GetCountry.GetNameWithNoTooltip] tiến bước về phía trước, việc cân nhắc bản sắc riêng của mỗi giáo phận sẽ vô cùng quan trọng."
+ flavor_ice.10.a: "Ủng hộ [target_location.GetNameWithNoTooltip] tự trị."
+ flavor_ice.10.a.entry: "Ủng hộ [ShowLocationNameWithNoTooltip('holar')] tự trị."
+ flavor_ice.10.b: "Lấy lòng vị giám mục [overlord.GetAdjectiveWithNoTooltip]."
+ flavor_ice.10.b.entry: "Lấy lòng vị giám mục của họ."
+ opinion_opposed_our_bishop: "Phản đối giám mục của ta"
+ opinion_supported_our_bishop: "Ủng hộ giám mục của ta"
+ 
+ flavor_ice.11.title: "Huldufólk"
+ flavor_ice.11.desc: "Những câu chuyện về Huldufólk, tộc người ẩn huyền bí, đã mê hoặc người [ROOT.GetCountry.GetCulture.GetName] suốt nhiều thế kỷ. Người ta tin rằng những yêu tinh bí ẩn này cư ngụ ngay trong lòng các vách đá và núi non của Iceland.\n\nGiờ đây, một tình thế mới nảy sinh khi kế hoạch xây dựng một nhà thờ [ROOT.GetCountry.GetReligion.GetAdjective] đang được xúc tiến tại một vùng thuộc [target_location.GetName], nơi được cho là chốn ngự trị của Huldufólk.\n\n[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] lo sợ rằng việc động chạm đến những tảng đá nơi Huldufólk cư ngụ sẽ dẫn đến tai họa khôn lường. Tất nhiên, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] kịch liệt phủ nhận sự tồn tại của những sinh linh vô hình. Trách nhiệm phân xử cuộc tranh chấp tín ngưỡng này và định đoạt số phận công trình dự kiến thuộc về [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate']."
+ flavor_ice.11.a: "Tôn trọng tín ngưỡng dân gian và từ bỏ việc xây nhà thờ."
+ flavor_ice.11.b: "Gạt bỏ điều mê tín và cho xây dựng nhà thờ."
