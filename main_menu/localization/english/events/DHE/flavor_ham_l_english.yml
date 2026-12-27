@@ -1,0 +1,22 @@
+﻿l_english:
+ flavor_ham.1.title: "Ngân hàng Berenberg"
+ flavor_ham.1.entry: "$flavor_ham.1.title$"
+ flavor_ham.1.desc: "Nhiều thương nhân và nhà tài chính đã tìm đến [ROOT.GetCountry.GetFlavorRank] của ta, bị thu hút bởi sự phồn thịnh lưu chuyển khắp lãnh thổ. Trong số đó có [GetDynasty('berenberg_dynasty').GetName], những người tinh thông thương mại và tài chính, mong muốn thành lập một nhà ngân hàng tư nhân tại [berenberg_bank_hq.GetName]. Thiết chế ấy có thể trở nên vô cùng hữu ích trong việc quản lý tín dụng thương mại và tạo thuận lợi cho việc lưu thông hàng hóa qua Biển Bắc."
+ flavor_ham.1.historical_info: "Được Hans và Paul Berenberg, hai thương nhân người Flemish chạy trốn cuộc tái chiếm Antwerp của Tây Ban Nha, thành lập năm 1590, #italic Ngân hàng Berenberg#! là một trong những ngân hàng thương nhân lâu đời nhất thế giới vẫn còn hoạt động cho đến ngày nay. Đặt trụ sở tại Hamburg, ngân hàng phát triển thịnh vượng như một cơ nghiệp tư nhân của gia tộc, tài trợ cho hoạt động thương mại khắp Bắc Âu; ngân hàng vẫn nằm trong tay tư nhân và không ngừng lớn mạnh nhờ việc quản lý thận trọng tín dụng thương nhân cùng các khoản đầu tư."
+ flavor_ham.1.a: "Ta hoan nghênh mọi thương nhân tài ba."
+ flavor_ham.1.b: "Hãy xem họ có thể làm nên những gì!"
+
+ flavor_ham.2.title: "$flavor_ham.1.title$"
+ flavor_ham.2.desc: "Nhà ngân hàng của ta đã được thành lập tại [berenberg_bank_hq.GetRank.GetName] trọng yếu của [berenberg_bank_hq.GetName]. Với mạng lưới liên kết cùng các thương nhân khắp Bắc Âu và xa hơn nữa, ta đã sẵn sàng trở thành nhân tố không thể thiếu đối với hoạt động thương mại trong vùng."
+ flavor_ham.2.a: "Của cải của ta ngày một gia tăng qua từng giao dịch."
+
+ flavor_ham.3.title: "Ngân hàng Hamburg"
+ flavor_ham.3.entry: "$flavor_ham.3.title$"
+ flavor_ham.3.desc: "Lượng thương mại không ngừng gia tăng qua [hamburger_bank_hq.GetName] cho thấy nhu cầu cấp thiết về một ngân hàng hối đoái công ổn định và đáng tin cậy, có khả năng bảo đảm giá trị các đồng tiền và tạo thuận lợi cho những giao dịch thương mại quy mô lớn. Noi theo thành công của những thiết chế tương tự, một ngân hàng công tại [hamburger_bank_hq.GetNameWithNoTooltip] sẽ tạo dựng nền tảng vững chắc cho sự thịnh vượng tài chính của ta."
+ flavor_ham.3.historical_info: "#italic Ngân hàng Hamburg#! được thành lập năm 1619 tại thành bang tự do Hamburg, mô phỏng sát theo Ngân hàng Amsterdam ra đời trước đó một thập niên. Đây là một ngân hàng hối đoái công, nhận tiền ký gửi và xử lý các khoản thanh toán quốc tế bằng một đồng tiền ngân hàng đáng tin cậy. Trong hơn hai thế kỷ, ngân hàng là một trong những định chế tài chính quan trọng nhất Bắc Âu, cho đến khi được sáp nhập vào Reichsbank năm 1875."
+ flavor_ham.3.a: "Ngân hàng sẽ phụng sự lợi ích của ta."
+ flavor_ham.3.b: "Hãy để tiền bạc tuôn trào!"
+
+ flavor_ham.4.title: "$flavor_ham.3.title$"
+ flavor_ham.4.desc: "Ta được giao phó việc quản lý tài chính của những người ủy thác cùng các đối tác thương mại của họ. Sự phồn thịnh của vùng biển phương Bắc được giao cho ta vun đắp, và ta quyết không để cơ hội này trôi qua vô ích."
+ flavor_ham.4.a: "$flavor_ham.3.b$"

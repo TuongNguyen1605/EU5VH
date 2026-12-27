@@ -13259,6 +13259,26 @@
 "flavor_grm.1.historical_info": "e91a663b46",
 "flavor_grm.1.title": "0a6eb12719"
 },
+"events/DHE/flavor_ham_l_english.yml": {
+"flavor_ham.1.a": "45ada5fc7f",
+"flavor_ham.1.b": "d8ad239484",
+"flavor_ham.1.desc": "1611dd57ee",
+"flavor_ham.1.entry": "0500830728",
+"flavor_ham.1.historical_info": "0f15dd092c",
+"flavor_ham.1.title": "fc575e9df3",
+"flavor_ham.2.a": "fb3a6af778",
+"flavor_ham.2.desc": "8cda910794",
+"flavor_ham.2.title": "0500830728",
+"flavor_ham.3.a": "db70ec7854",
+"flavor_ham.3.b": "48fae91b6d",
+"flavor_ham.3.desc": "8531142ce0",
+"flavor_ham.3.entry": "1b62d4232d",
+"flavor_ham.3.historical_info": "09885a6ef8",
+"flavor_ham.3.title": "72ebdd1bb0",
+"flavor_ham.4.a": "310d084677",
+"flavor_ham.4.desc": "8f6396c853",
+"flavor_ham.4.title": "1b62d4232d"
+},
 "events/DHE/flavor_hun_ven_l_english.yml": {
 "flavor_hun_ven.1.a": "a1a2fd7989",
 "flavor_hun_ven.1.b": "1a0f091a15",
