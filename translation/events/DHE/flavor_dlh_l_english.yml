@@ -4,7 +4,7 @@
  flavor_dlh.1.entry: "$flavor_dlh.1.title$"
  flavor_dlh.1.desc: "Từ lâu phụng sự nhiều chủ nhân khác nhau tại [ShowRegionName('deccan_region')], người [ShowCultureName('marathi_culture')] đã tinh thông lối đánh du kích trên cao nguyên ấy. Ảnh hưởng ngày càng lớn của các thủ lĩnh [ShowCultureNameWithNoTooltip('marathi_culture')] trong hàng ngũ chúng ta, cùng sự phát triển của một ngôn ngữ văn chương [ShowCultureNameWithNoTooltip('marathi_culture')], đã khơi dậy tư tưởng ly khai ngày một mạnh mẽ trong lòng họ. Với nhiều người, thời khắc của họ dường như đã đến."
  flavor_dlh.1.a: "Không phải trên đất nước của chúng ta!"
- flavor_dlh.1.a.tt: "Mọi [pop|e] [ShowCultureNameWithNoTooltip('marathi_culture')] sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
+ flavor_dlh.1.a.tt: "Mọi [ShowCultureNameWithNoTooltip('marathi_culture')] [pop|e] sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  flavor_dlh.1.b: "Chấp thuận những đòi hỏi của họ."
 
  flavor_dlh.2.title: "Thống đốc [target_location.GetNameWithNoTooltip] tuyên bố độc lập!"
@@ -30,7 +30,7 @@
 
  flavor_dlh.5.title: "[target_jaunpur_revolter_scope.GetNameWithNoTooltip] thách thức quyền uy của chúng ta"
  flavor_dlh.5.entry: "Jaunpur thách thức quyền uy của chúng ta"
- flavor_dlh.5.desc: "Dù đã hết lòng ưu ái trao quyền thống đốc những lãnh thổ quanh [target_location.GetName] cho [target_character.GetName], bản tính thực sự cùng lòng ham muốn quyền lực của hắn nay đã lấn át tất cả! Những đòi hỏi ngông cuồng về quyền kiểm soát trên danh nghĩa và lời tuyên bố độc lập chống lại quyền uy của chúng ta đã khiến đông đảo nông dân cùng các lãnh chúa địa phương đứng lên hậu thuẫn kẻ tiếm quyền, ban cho hắn một ảo tưởng quyền lực."
+ flavor_dlh.5.desc: "Dù đã hết lòng ưu ái trao cho [target_character.GetName] quyền thống đốc những lãnh thổ quanh [target_location.GetName], bản tính thực sự cùng lòng ham muốn quyền lực của hắn nay đã lấn át tất cả! Những đòi hỏi ngông cuồng về quyền kiểm soát trên danh nghĩa và lời tuyên bố độc lập chống lại quyền uy của chúng ta đã khiến đông đảo nông dân cùng các lãnh chúa địa phương đứng lên hậu thuẫn kẻ tiếm quyền, ban cho hắn một ảo tưởng quyền lực."
  flavor_dlh.5.a: "Hãy dốc toàn lực tiêu diệt hắn!"
  flavor_dlh.5.b: "Cứ để hắn làm vua thêm một thời gian..."
  flavor_dlh.5.c: "$play_as_revolter$"
@@ -64,11 +64,11 @@
  flavor_dlh.9.a: "Chúng ta sẽ không làm hoen ố thanh danh của [GetCharacter('dlh_jalalat_ud_din_razia').GetHerHis]! [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] thật độc địa!"
  flavor_dlh.9.a.entry: "Chúng ta sẽ không làm hoen ố thanh danh bà! $nobles_estate$ thật độc địa!"
  flavor_dlh.9.b: "Trước mắt, hãy đưa ra vài lời hứa mơ hồ..."
- flavor_dlh.9.historical_info: "Razia là con gái của Sultan Mamluk Shamsuddin Iltutmish. Trong thời gian phụ hoàng vắng mặt vì các cuộc chinh phạt và viễn chinh ở nước ngoài, bà đã thể hiện tài năng xuất chúng trong việc điều hành quốc sự. Đương nhiên, việc bà kế vị bị nhiều thành viên danh giá của đẳng cấp quý tộc phủ quyết. May thay, Razia được dân chúng hết lòng ủng hộ; bà thậm chí còn tuyên bố người dân có thể phế truất mình nếu không đáp ứng được kỳ vọng của họ."
+ flavor_dlh.9.historical_info: "Sinh ra là con gái của Sultan $mamluk$ Shamsuddin Iltutmish, Razia đã thể hiện tài năng xuất chúng trong việc điều hành quốc sự khi phụ hoàng vắng mặt vì các cuộc chinh phạt và viễn chinh ở nước ngoài. Đương nhiên, việc bà kế vị bị nhiều thành viên danh giá của giới quý tộc phủ quyết. May thay, Razia được dân chúng hết lòng ủng hộ; điều đó thể hiện qua việc bà tuyên bố người dân có thể phế truất mình nếu không đáp ứng được kỳ vọng của họ."
 
  flavor_dlh.10.title: "Cuộc viễn chinh điên rồ chống [target_country.GetNameWithNoTooltip]"
  flavor_dlh.10.entry: "Cuộc viễn chinh điên rồ của Tughluq chống Trung Hoa"
- flavor_dlh.10.desc: "[target_character2.GetName] đã mưu tính một chiến dịch đầy tham vọng trong những tháng gần đây. Nhận thấy [target_country.GetName] suy yếu, [target_character2.GetSheHe] nay đang tập hợp binh mã cùng mọi nguồn viện trợ có thể huy động, đồng thời tìm cách mở đường chiếm [target_location.GetName] và toàn bộ [GetInternationalOrganization('middle_kingdom').GetName]. Kế hoạch này nghe chẳng khác nào chuyện điên rồ đối với [target_country2.GetAdjectiveWithNoTooltip] [target_country2.GetGovernment.GetCourtTitle], nhưng [target_character2.GetNameWithNoTooltip] quả quyết rằng đó là vì vinh quang của [target_country2.GetName]."
+ flavor_dlh.10.desc: "[target_character2.GetName] đã mưu tính một chiến dịch đầy tham vọng trong những tháng gần đây. Nhận thấy [target_country.GetName] suy yếu, [target_character2.GetSheHe] nay đang tập hợp binh mã cùng mọi nguồn viện trợ mà [target_character2.GetSheHe] có thể huy động, đồng thời tìm cách mở đường chiếm [target_location.GetName] và toàn bộ [GetInternationalOrganization('middle_kingdom').GetName]. Kế hoạch này nghe chẳng khác nào chuyện điên rồ đối với [target_country2.GetAdjectiveWithNoTooltip] [target_country2.GetGovernment.GetCourtTitle], nhưng [target_character2.GetNameWithNoTooltip] quả quyết rằng đó là vì vinh quang của [target_country2.GetName]."
  flavor_dlh.10.historical_info: "Dù chưa từng có cuộc chiến thực sự nào giữa Vương quốc Hồi quốc Delhi và triều Nguyên của Trung Hoa, Sultan Muḥammad ibn Tughlaq từng dự định vượt dãy Himalaya để chinh phục Trung Hoa. Kế hoạch ấy nhanh chóng bị cư dân Himachal ngăn chặn khi họ đánh bật đạo quân của ông."
  flavor_dlh.10.a: "Tiến về [target_location.GetNameWithNoTooltip]!"
  flavor_dlh.10.a.entry: "Tiến lên!"
@@ -83,21 +83,21 @@
  flavor_dlh.12.desc: "Là một bộ tộc nổi bật trong cộng đồng [ShowCultureName('afghan_culture')] của chúng ta, dòng tộc [GetDynasty('lodi_dynasty').GetName] đã chứng tỏ năng lực cai quản các khu định cư nhỏ trong [target_province.GetName]. Nhờ sự tận tụy ấy, [target_character2.GetName] đang cân nhắc trao quyền cai quản vùng đất này cho họ, với điều kiện họ phải tuân theo mệnh lệnh của [target_character2.GetHerHis]."
  flavor_dlh.12.a: "Cho phép họ cai quản."
  flavor_dlh.12.b: "Ta không tin tưởng giao đất đai cho họ."
- dlh_release_lodi_as_governors_tt: "Dòng tộc [GetDynasty('lodi_dynasty').GetName] sẽ được trao quyền kiểm soát toàn bộ [province|e] [target_province.GetName] với tư cách [ShowSubjectTypeName('vassal')] của chúng ta"
- dlh_all_afghani_pops_in_province_lose_30_satisfaction: "Toàn bộ [pops|e] thuộc [ShowCultureName('afghan_culture')] tại [province|e] [target_province.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
+ dlh_release_lodi_as_governors_tt: "Dòng tộc [GetDynasty('lodi_dynasty').GetName] sẽ được trao quyền kiểm soát toàn bộ [target_province.GetName] [province|e] với tư cách [ShowSubjectTypeName('vassal')] của chúng ta"
+ dlh_all_afghani_pops_in_province_lose_30_satisfaction: "Toàn bộ [ShowCultureName('afghan_culture')] [pops|e] tại [target_province.GetName] [province|e] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_dlh.13.title: "Mở rộng lãnh địa của dòng tộc [GetDynasty('lodi_dynasty').GetNameWithNoTooltip]"
  flavor_dlh.13.entry: "Mở rộng lãnh địa dòng tộc Lodi"
  flavor_dlh.13.desc: "Cùng với ảnh hưởng ngày càng gia tăng, dòng tộc [GetDynasty('lodi_dynasty').GetName] đã tập hợp thêm nhiều thế lực ủng hộ trong lãnh địa của mình, mở rộng quyền lực trên toàn bộ [target_area.GetName]. Chúng ta có thể nhượng bộ trước những đòi hỏi của họ, nhưng bộ tộc [ShowCultureName('afghan_culture')] nhỏ bé này đang dần trở thành kẻ tranh đoạt ngai vàng [ROOT.GetCountry.GetName]."
  flavor_dlh.13.a: "Có gì đáng ngại khi có thêm chư hầu trung thành?"
  flavor_dlh.13.b: "Họ đã có quá nhiều rồi."
- dlh_give_entire_area_to_lodi_tt: "Chúng ta sẽ trao toàn bộ [area|e] [target_area.GetName] cho [target_country.GetName]"
+ dlh_give_entire_area_to_lodi_tt: "Chúng ta sẽ trao toàn bộ [target_area.GetName] [area|e] cho [target_country.GetName]"
 
  flavor_dlh.14.title: "Sự sụp đổ của dòng tộc [GetDynasty('lodi_dynasty').GetNameWithNoTooltip]"
  flavor_dlh.14.desc: "Sau khi khống chế gia tộc [GetDynasty('lodi_dynasty').GetName] và tịch thu các lãnh thổ của họ, chúng ta đã khôi phục được lòng tin dành cho [target_character.GetName]. [target_character.GetSheHe] không còn phải bị xem là người cùng cai trị với những dòng tộc quyền thế khác, mà nay đã trở thành quân chủ đích thực của toàn cõi [ROOT.GetCountry.GetName]."
  flavor_dlh.14.a: "Hãy để [target_character.GetNameWithNoTooltip] nhận trọn vinh quang."
  flavor_dlh.14.b: "Nhân cơ hội này, hãy tập quyền."
- dlh_all_afghan_locations_gain_prosperity_tt: "Mọi [location|e] có [pops|e] thuộc [ShowCultureName('afghan_culture')] sẽ nhận [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
+ dlh_all_afghan_locations_gain_prosperity_tt: "Mọi [location|e] có [ShowCultureName('afghan_culture')] [pops|e] sẽ nhận [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
 
  flavor_dlh.15.title: "Việc cai trị của dòng tộc [GetDynasty('lodi_dynasty').GetNameWithNoTooltip]"
  flavor_dlh.15.entry: "Việc cai trị của dòng tộc Lodi"
@@ -120,7 +120,7 @@
  flavor_dlh.17.b: "Không nên phung phí tài nguyên vào việc này."
 
  flavor_dlh.18.title: "Cái chết của [target_character.GetNameWithNoTooltip]"
- flavor_dlh.18.desc: "Vị quân chủ tiền nhiệm của chúng ta, [target_character.GetName], vừa qua đời. Tuy nhiên, niềm say mê nghiên cứu kỹ thuật của [target_character.GetHerHis] sẽ không trở nên vô ích. [target_character2.GetName] đã dự định dựng một lăng mộ dành cho [target_character.GetHerHim], bên trong có một thư viện phong phú mở cửa cho mọi người."
+ flavor_dlh.18.desc: "Vị quân chủ tiền nhiệm của chúng ta, [target_character.GetName], vừa qua đời. Tuy nhiên, niềm say mê nghiên cứu kỹ thuật của [target_character.GetHerHis|U] sẽ không trở nên vô ích. [target_character2.GetName] đã dự định dựng một lăng mộ dành cho [target_character.GetHerHim], bên trong có một thư viện phong phú mở cửa cho mọi người."
  flavor_dlh.18.a: "Hãy để lăng mộ này trở thành đài tưởng niệm dành cho mọi học giả."
  flavor_dlh.18.b: "Không cần thêm những lăng mộ như thế."
 
@@ -131,7 +131,7 @@
 
  flavor_dlh.20.title: "$hisar_e_firoza$"
  flavor_dlh.20.entry: "$flavor_dlh.20.title$"
- flavor_dlh.20.desc: "[target_location.GetRank.GetName] tại [target_location.GetName] đã thu hút sự chú ý của [target_character.GetName]. [target_character.GetHerHis|U] say mê nơi này và xem đây là địa điểm hoàn hảo cho một trong những công trình riêng. Được dự định vừa làm cung điện vừa làm pháo đài, $hisar_e_firoza$ sẽ hội tụ mọi tiện nghi: năm cổng thành, chuồng ngựa [ROOT.GetCountry.GetGovernment.GetAdjective], một thánh đường Hồi giáo để mọi tín đồ [ShowReligionGroupAdjective('muslim')] thành kính cầu nguyện, cùng chính cung điện [ROOT.GetCountry.GetGovernment.GetAdjective]."
+ flavor_dlh.20.desc: "[target_location.GetRank.GetName] tại [target_location.GetName] đã thu hút sự chú ý của [target_character.GetName]. [target_character.GetHerHis|U] say mê nơi này, và [target_character.GetHerHis] xem đây là địa điểm hoàn hảo cho một trong những công trình riêng. Được dự định vừa làm cung điện vừa làm pháo đài, $hisar_e_firoza$ sẽ hội tụ mọi tiện nghi: năm cổng thành, chuồng ngựa [ROOT.GetCountry.GetGovernment.GetAdjective], một thánh đường Hồi giáo để mọi tín đồ [ShowReligionGroupAdjective('muslim')] thành kính cầu nguyện, cùng chính cung điện [ROOT.GetCountry.GetGovernment.GetAdjective]."
  flavor_dlh.20.a: "Hãy cho xây dựng cung điện này!"
  flavor_dlh.20.b: "Công trình này không đáng để bỏ công sức."
  flavor_dlh.20.c: "Hãy tăng gấp đôi nỗ lực xây dựng $hisar_e_firoza$."
@@ -186,9 +186,9 @@
  flavor_dlh.26.b: "Sẽ không có ngân quỹ nào được chi cho dự án này."
 
  mad_sultan_historical_info: "Triều đại của Muḥammad ibn Tughlaq nổi tiếng là một thời kỳ tai tiếng. Dù được giáo dưỡng về Hồi giáo, y học và văn chương, tính cách của ông đã dẫn đến nhiều thất bại tại Delhi. Ông đối đãi nhân hậu với đồng minh nhưng khắc nghiệt với kẻ thù, và đáp lại mọi món quà được dâng tặng bằng vật phẩm có giá trị gấp ba lần. Những đồng tiền ông đúc ra trở nên vô giá trị chẳng khác gì đá sỏi; nhiều cuộc viễn chinh của ông cũng kết thúc trong thảm họa vì công tác chuẩn bị vội vàng."
- flavor_dlh.27.title: "[ROOT.GetCountry.GetNameWithNoTooltip] và vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] điên loạn"
+ flavor_dlh.27.title: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] điên loạn của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_dlh.27.entry: "$flavor_dlh.27.title$"
- flavor_dlh.27.desc: "Khi triều đại của [target_character.GetName] tiếp diễn, những hành động của [target_character.GetHerHis] ngày càng trở nên điên rồ. Những đạo luật bất công hơn được ban hành, những thay đổi tùy tiện liên tiếp xuất hiện, các chiến dịch quân sự được phát động mà chẳng hề có kế hoạch. Dù những việc ấy vốn chẳng lạ lẫm dưới triều đại này, chúng chắc chắn sẽ vượt khỏi tầm kiểm soát chừng nào [target_character.GetNameWithNoTooltip] còn ngồi trên ngai vàng."
+ flavor_dlh.27.desc: "Khi triều đại của [target_character.GetName] tiếp diễn, những hành động của [target_character.GetHerHis] ngày càng trở nên điên rồ. [target_character.GetHerHis] liên tiếp ban hành những đạo luật bất công hơn, đưa ra những thay đổi tùy tiện và phát động các chiến dịch quân sự mà chẳng hề có kế hoạch. Dù những việc ấy vốn chẳng lạ lẫm dưới triều đại của [target_character.GetHerHis], chúng chắc chắn sẽ vượt khỏi tầm kiểm soát chừng nào [target_character.GetNameWithNoTooltip] còn ngồi trên ngai vàng."
  flavor_dlh.27.historical_info: "$mad_sultan_historical_info$"
  flavor_dlh.27.a: "Nhân danh [ROOT.GetCountry.GetReligion.GetGodName], chuyện này phải chấm dứt."
  flavor_dlh.27.a.entry: "Nhân danh Thượng đế, chuyện này phải chấm dứt."
@@ -204,11 +204,11 @@
  flavor_dlh.29.a: "Phải tăng thuế."
  flavor_dlh.29.b: "Hãy kiềm chế sự điên rồ của [target_character.GetNameWithNoTooltip]."
  flavor_dlh.29.historical_info: "$mad_sultan_historical_info$"
- dlh_every_location_in_area_gets_following_tt: "Mọi [location|e] tại [target_area.GetName] sẽ nhận [modifier|e] [ShowModifier('dlh_increased_taxes')], đồng thời mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
+ dlh_every_location_in_area_gets_following_tt: "Mọi [location|e] tại [target_area.GetName] sẽ nhận [ShowModifier('dlh_increased_taxes')] [modifier|e], đồng thời mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
 
  flavor_dlh.30.title: "Lòng mộ đạo của [target_character.GetNameWithNoTooltip]"
  flavor_dlh.30.desc: "[target_character.GetName] xem [target_character.GetHerselfHimself] là bề tôi trung thành của [ROOT.GetCountry.GetReligion.GetGodName], sẵn lòng đi đến những mức độ khó tưởng tượng để thể hiện lòng tận tụy ấy. Mong muốn tạm lui khỏi chính sự một thời gian, [target_character.GetSheHe] muốn nghiên cứu thêm kinh điển thiêng liêng, trong khi vẫn giữ vị thế thần tượng của [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
- flavor_dlh.30.a: "Hãy để [target_character.GetHerHim] làm theo ý nguyện."
+ flavor_dlh.30.a: "Hãy để [target_character.GetHerHim] làm theo điều [target_character.GetSheHe] mong muốn."
  flavor_dlh.30.historical_info: "$mad_sultan_historical_info$"
 
  flavor_dlh.31.title: "[target_area.GetNameWithNoTooltip] từ chối nộp thuế"
@@ -222,7 +222,7 @@
  flavor_dlh.32.desc: "Dù [ROOT.GetCountry.GetName] luôn cố gắng khoan dung hết mức có thể, cộng đồng [ShowReligionAdjective('shia')] trong [ROOT.GetCountry.GetFlavorRank] vẫn liên tục gây náo động. Không được dân chúng dung nạp, họ không tuân thủ phần lớn luật lệ. Chúng ta phải có biện pháp xử lý."
  flavor_dlh.32.a: "Hãy yêu cầu họ cải đạo."
  flavor_dlh.32.b: "Không cần gây thêm xung đột nội bộ."
- dlh_15_percent_of_shia_pops_convert_to_root_religion_tt: "#Y 15%#! [pops|e] theo [ShowReligionName('shia')] của chúng ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], nhưng sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
+ dlh_15_percent_of_shia_pops_convert_to_root_religion_tt: "#Y 15%#! [ShowReligionName('shia')] [pops|e] của chúng ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], nhưng sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_dlh.33.title: "Cánh tay phải của [target_character2.GetNameWithNoTooltip]"
  flavor_dlh.33.entry: "Malik Maqbul, Đại Tể tướng"
@@ -243,9 +243,9 @@
  flavor_dlh.35.desc: "Do nhiều tỉnh thuộc [ROOT.GetCountry.GetName] liên tiếp mất mùa, cư dân nơi đây giờ gần như chẳng còn lương thực. [target_character.GetName] đã đề xuất với [ROOT.GetCountry.GetGovernment.GetCourtTitle] rằng cần có biện pháp ứng phó, gửi cứu trợ đến những địa điểm cần thiết nhất."
  flavor_dlh.35.a: "Hãy giao cho [target_character.GetSheHe|U] phụ trách chính sách này."
  flavor_dlh.35.a.entry: "Ông ấy có thể phụ trách chính sách này."
- flavor_dlh.35.b: "[target_character.GetSheHe] tưởng mình là [ROOT.GetCountry.GetGovernment.GetRulerTitle] hay sao?"
+ flavor_dlh.35.b: "[target_character.GetSheHe] nghĩ [target_character.GetSheHe] là [ROOT.GetCountry.GetGovernment.GetRulerTitle] hay sao?"
  flavor_dlh.35.b.entry: "Ông ta tưởng mình là quân chủ hay sao?"
- dlh_whilst_grand_vizier_is_in_council_or_ruler_allow_combat_famine_parliament_debate_tt: "Chừng nào [target_character.GetName] còn ở trong [cabinet|e] hoặc là [ruler|e] của [ROOT.GetCountry.GetName], chúng ta có thể sử dụng [parliament_issue|e] [ShowParliamentIssueType('dlh_famine_reductions')]"
+ dlh_whilst_grand_vizier_is_in_council_or_ruler_allow_combat_famine_parliament_debate_tt: "Chừng nào [target_character.GetName] còn ở trong [cabinet|e] hoặc là [ruler|e] của [ROOT.GetCountry.GetName], chúng ta có thể sử dụng [ShowParliamentIssueType('dlh_famine_reductions')] [parliament_issue|e]"
 
  flavor_dlh.36.title: "Cấm tra tấn"
  flavor_dlh.36.entry: "$flavor_dlh.36.title$"
@@ -260,7 +260,7 @@
  flavor_dlh.37.desc: "Vì phần đông cư dân của chúng ta theo [ShowReligionAdjective('hindu')], [target_character.GetName] đề xuất áp đặt mức thuế nặng lên họ. Điều này không chỉ làm tăng nguồn thu mà còn khiến một bộ phận trong số họ cải đạo sang [ROOT.GetCountry.GetReligion.GetName]."
  flavor_dlh.37.a: "Hãy áp dụng sắc thuế mới này."
  flavor_dlh.37.b: "Đừng khiến họ bất bình."
- dlh_5_percent_of_pops_convert_to_our_religion_tt: "#Y 5%#! [pops|e] theo [ShowReligionAdjective('hindu')] sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName]"
+ dlh_5_percent_of_pops_convert_to_our_religion_tt: "#Y 5%#! [ShowReligionAdjective('hindu')] [pops|e] sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName]"
  flavor_dlh.37.historical_info: "Bất chấp sự phồn thịnh mà triều đại Fīrūz Šāh Tughlaq đem lại cho Delhi, một trong những cuộc cải cách cực đoan nhất là việc áp dụng luật $sharia$ lên thần dân Hindu, đồng thời phát động chiến dịch cưỡng bức cải đạo trên tiểu lục địa. Bất cứ ai chống cự đều phải đối mặt với quân đội của ông, những kẻ tàn sát hàng nghìn người Hindu và xúc phạm các đền thờ trong vùng."
 
  flavor_dlh.38.title: "Cuộc chính biến của [target_character2.GetNameWithNoTooltip]"
@@ -270,7 +270,7 @@
  flavor_dlh.38.a.entry: "Triều đại của ông ấy sẽ đem lại phồn vinh cho chúng ta!"
 
  flavor_dlh.39.title: "Sự sụp đổ của dòng tộc [GetDynasty('tughlaq_dynasty').GetNameWithNoTooltip]"
- flavor_dlh.39.desc: "Dòng tộc [GetDynasty('tughlaq_dynasty').GetName] đã bị loại khỏi quyền lực tại [ROOT.GetCountry.GetName]. Điều này mở đường cho sự dịch chuyển xã hội tự do hơn, giúp giải phóng nhiều nô lệ trong [ROOT.GetCountry.GetFlavorRank]. Chính [target_character.GetName] đang cổ súy thay đổi ấy, bất chấp những phản ứng dữ dội có thể xảy ra."
+ flavor_dlh.39.desc: "Dòng tộc [GetDynasty('tughlaq_dynasty').GetName] đã bị loại khỏi quyền lực tại [ROOT.GetCountry.GetName]. Điều này mở đường cho sự dịch chuyển xã hội tự do hơn, giúp giải phóng nhiều nô lệ trong [ROOT.GetCountry.GetFlavorRank]. [target_character.GetName] [target_character.GetHerselfHimself] đang cổ súy thay đổi ấy, bất chấp những phản ứng dữ dội có thể xảy ra."
  flavor_dlh.39.a: "Hãy xóa bỏ những tàn dư của quá khứ."
  dlh_20_percent_of_slaves_become_peasants_tt: "#Y 20%#! [ShowPopTypeName('slaves')] của chúng ta sẽ được thăng lên thành [ShowPopTypeName('peasants')]"
 
@@ -321,7 +321,7 @@
  flavor_dlh.47.desc: "Giới quý tộc Pashtun, những gia tộc [ShowCultureName('afghan_culture')] có ảnh hưởng lớn tại [ROOT.GetCountry.GetName], ngày càng trở nên phản loạn. Nhận thấy xã hội đang dần mất đi sự ưu ái dành cho mình, họ tập hợp lực lượng tại [target_area.GetName], đặc biệt là [target_location.GetName], với hy vọng giành thêm quyền tự trị."
  flavor_dlh.47.a: "Cứ để chúng đến."
  flavor_dlh.47.b: "Có thể ban cho họ nhiều đặc quyền hơn các quý tộc khác."
- dlh_afghan_unrest_tt: "Toàn bộ [pops|e] thuộc [ShowCultureName('afghan_culture')] tại [target_area.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
+ dlh_afghan_unrest_tt: "Toàn bộ [ShowCultureName('afghan_culture')] [pops|e] tại [target_area.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
  dlh_afghan_control_tt: "Mọi [locations|e] thuộc sở hữu tại [target_area.GetName] sẽ mất [ShowNamedValue('control_extreme_penalty')|+=2%] [control|e]."
 
  flavor_dlh.48.title: "[target_character.GetNameWithNoTooltip]"
@@ -342,12 +342,12 @@
  flavor_dlh.51.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
 
  flavor_dlh.52.title: "Bổ nhiệm một lữ khách"
- flavor_dlh.52.desc: "Tình thế của vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] [ROOT.GetCountry.GetAdjective] hiện vô cùng bấp bênh. [ROOT.GetCountry.GetFlavorRank] đang bị bủa vây bởi nhiều vấn đề nội bộ, phần lớn bắt nguồn từ quyền cai trị của những thành viên quyền thế thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Trước quyền lực và các mối liên hệ sâu rộng của họ, có lẽ nên đưa một nhân vật mới đến triều đình, chẳng hạn [target_character.GetName], một nhân vật lỗi lạc hiện đang du hành qua [ROOT.GetCountry.GetNameWithNoTooltip]. Sự trợ giúp của [target_character.GetShortNameWithNoTooltip] có thể làm suy giảm quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] hiện thời."
+ flavor_dlh.52.desc: "Tình thế của vị [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetRulerTitle] hiện vô cùng bấp bênh. [ROOT.GetCountry.GetFlavorRank] đang bị bủa vây bởi nhiều vấn đề nội bộ, phần lớn bắt nguồn từ quyền cai trị của những thành viên quyền thế thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Trước quyền lực và các mối liên hệ sâu rộng của họ, có lẽ nên đưa một nhân vật mới đến triều đình, chẳng hạn [target_character.GetName], một nhân vật lỗi lạc hiện đang du hành qua [ROOT.GetCountry.GetNameWithNoTooltip]. Sự trợ giúp của [target_character.GetShortNameWithNoTooltip] có thể làm suy giảm quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] hiện thời."
  flavor_dlh.52.a: "Được thôi, hãy bổ nhiệm [target_character.GetHerHim]."
  flavor_dlh.52.b: "Chúng ta không cần [target_character.GetNameWithNoTooltip]."
 
  flavor_dlh.53.title: "Bãi nhiệm khỏi chức vụ"
- flavor_dlh.53.desc: "Mối quan hệ giữa [target_character2.GetName] và [target_character.GetName] vốn rất thân thiện cho đến gần đây. Thế nhưng, vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] này nổi tiếng vì luôn nghi ngờ cả những thành viên trung thành nhất trong [target_character2.GetHerHis] nội các có ý định phản loạn. [target_character.GetShortNameWithNoTooltip] cũng không ngoại lệ; sau khi kín đáo bày tỏ sự bất bình với [target_character2.GetShortNameWithNoTooltip], [target_character.GetSheHe] nay bị nghi ngờ phản quốc và có thể bị bãi nhiệm, thậm chí phải bỏ mạng."
+ flavor_dlh.53.desc: "Mối quan hệ giữa [target_character2.GetName] và [target_character.GetName] vốn rất thân thiện cho đến gần đây. Thế nhưng, vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] này nổi tiếng vì [target_character2.GetHisHer] thường nghi ngờ phản loạn ngay cả trong số những thành viên trung thành nhất của [target_character2.GetHerHis] nội các. [target_character.GetShortNameWithNoTooltip] cũng không ngoại lệ; sau khi kín đáo bày tỏ sự bất bình với [target_character2.GetShortNameWithNoTooltip], [target_character.GetSheHe] nay bị nghi ngờ phản quốc và có thể bị bãi nhiệm, thậm chí phải bỏ mạng."
  flavor_dlh.53.a: "Tống khứ hắn đi!"
  flavor_dlh.53.b: "[target_character.GetNameWithNoTooltip] chẳng làm gì sai cả!"
 
@@ -357,7 +357,7 @@
  flavor_dlh.54.b: "Nếu không có bằng chứng xác thực hơn, việc tống giam có thể là hành động chuyên quyền."
 
  flavor_dlh.55.title: "Người nắm giữ [ShowLawNameWithNoTooltip('iqta_law')] không đạt định mức"
- flavor_dlh.55.desc: "Một người thu thuế của chúng ta, [target_character.GetName], được báo cáo là không hoàn thành định mức thuế [target_character.GetHerHis]. Không thể thu đủ vàng để đáp ứng yêu cầu của triều đình, [target_character.GetShortNameWithNoTooltip] lo sợ cho tính mạng vì lời đồn rằng [ShowModifier('dlh_the_mad_sultan')] sẽ trừng trị tàn bạo những kẻ làm việc kém hiệu quả. Bị dồn vào tình thế tuyệt vọng, [target_character.GetShortNameWithNoTooltip] đã cầm vũ khí tại tỉnh [target_province.GetName] của [target_character.GetHerHis], chống lại [target_character2.GetName]."
+ flavor_dlh.55.desc: "Một người thu thuế của chúng ta, [target_character.GetName], được báo cáo là không hoàn thành định mức thuế [target_character.GetHerHis]. Không thể thu đủ vàng để đáp ứng yêu cầu của triều đình, [target_character.GetShortNameWithNoTooltip] lo sợ cho [target_character.GetHerHis] tính mạng vì lời đồn rằng [ShowModifier('dlh_the_mad_sultan')] sẽ trừng trị tàn bạo những kẻ làm việc kém hiệu quả. Bị dồn vào tình thế tuyệt vọng, [target_character.GetShortNameWithNoTooltip] đã cầm vũ khí tại tỉnh [target_character.GetHerHis] [target_province.GetName], chống lại [target_character2.GetName]."
  flavor_dlh.55.a: "Chúng ta sẽ xóa sổ [target_character.GetHerHim] khỏi cõi đời!"
  flavor_dlh.55.b: "Hãy thử thương lượng với [target_character.GetNameWithNoTooltip]."
 
@@ -456,7 +456,7 @@
  flavor_dlh.1101.desc: "[target_country2.GetName] đã đề nghị trao cho chúng ta chức thống đốc [ShowRegionName('bengal_region')], qua đó cho phép chúng ta chiếm đoạt đất đai của các thống đốc còn lại."
  flavor_dlh.1101.a: "Chúng ta sẵn lòng chấp nhận cơ hội này."
  flavor_dlh.1101.b: "Đây đúng là cái cớ để nổi loạn."
- dlh_demand_annexation_of_other_bengali_subjects_tt: "Các [subjects|e] còn lại của [target_country2.GetName] tại [ShowRegionName('bengal_region')] sẽ được yêu cầu sáp nhập vào quốc gia chúng ta"
+ dlh_demand_annexation_of_other_bengali_subjects_tt: "Các vùng đất còn lại thuộc [target_country2.GetName] [subjects|e] tại [ShowRegionName('bengal_region')] sẽ được yêu cầu sáp nhập vào quốc gia chúng ta"
 
  flavor_dlh.1102.title: "$flavor_dlh_1100_title$"
  flavor_dlh.1102.desc: "[target_country.GetName] đã được tuyên bố là thống đốc [ShowRegionName('bengal_region')]. Nay họ yêu cầu chúng ta nhượng lại lãnh thổ của mình."
