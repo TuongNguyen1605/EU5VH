@@ -55,7 +55,7 @@
  flavor_kbo.12.bad.desc: "Thời kỳ đen tối đã phủ xuống. Những cuộc khủng hoảng gần đây giáng đòn nặng nề lên [ROOT.GetCountry.GetLongName] từng một thời vinh quang, và ta không thể vượt qua mà không tổn thất. Có kẻ cho rằng đất nước nay chỉ còn là cái bóng của chính mình; nhìn vào việc đánh mất [ShowProvinceDefinitionName('kanem_province')] và [ShowProvinceDefinitionName('bornu_province')], những vùng đất từng gắn bó mật thiết với lãnh thổ và bản sắc của ta, lời ấy hẳn không phải vô căn cứ. Liệu ta sẽ chìm vào quên lãng, hay có thể trỗi dậy từ tro tàn?"
  flavor_kbo.12.a: "Ta phải chấp nhận số phận."
  flavor_kbo.12.b: "Ta vẫn chưa lụi tàn."
- flavor_kbo.12_become_bornu_tt: "Ta sẽ trở thành [GetCountry('KBO').GetFlavorRank] $BNU_ADJ$ #W#!"
+ flavor_kbo.12_become_bornu_tt: "Ta sẽ trở thành #W $BNU_ADJ$ [GetCountry('KBO').GetFlavorRank]#!"
  flavor_kbo.13.title: "Tái chinh phục [ShowProvinceDefinitionName('kanem_province')]"
  flavor_kbo.13.entry: "Tái chinh phục Kanem"
  flavor_kbo.13.desc: "Sau khi bị trục xuất khỏi vùng đất tổ tiên [ShowProvinceDefinitionName('kanem_province')] và phải chịu nỗi nhục bị hạ xuống thành cái bóng của vinh quang xưa, cuối cùng ta đã giành lại được vùng đất ấy từ tay kẻ thù. Với tỉnh [ShowProvinceDefinitionName('kanem_province')] và [ShowLocationName('njimi')] một lần nữa nằm chắc trong tay, ta có thể khôi phục hào quang thuở trước và trở thành thế lực thống trị không ai tranh cãi tại toàn vùng quanh hồ Chad."
