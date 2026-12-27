@@ -13259,6 +13259,20 @@
 "flavor_grm.1.historical_info": "e91a663b46",
 "flavor_grm.1.title": "0a6eb12719"
 },
+"events/DHE/flavor_ice_l_english.yml": {
+"flavor_ice.10.a": "13286298ff",
+"flavor_ice.10.a.entry": "bf701a1c65",
+"flavor_ice.10.b": "98f4a67a7a",
+"flavor_ice.10.b.entry": "2696800a2d",
+"flavor_ice.10.desc": "130a88f321",
+"flavor_ice.10.title": "ca4097a520",
+"flavor_ice.11.a": "797fba367e",
+"flavor_ice.11.b": "387a3dbb8b",
+"flavor_ice.11.desc": "16987eca60",
+"flavor_ice.11.title": "f0d365709a",
+"opinion_opposed_our_bishop": "d0e94bdedb",
+"opinion_supported_our_bishop": "c2daa0c6f5"
+},
 "events/DHE/flavor_jap_kor_l_english.yml": {
 "flavor_jap_kor.1.a": "849a11c934",
 "flavor_jap_kor.1.b": "5577093485",
