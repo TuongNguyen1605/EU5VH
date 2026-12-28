@@ -697,7 +697,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  flavor_eng.97.a.custom: "Một bản dịch được xuất bản để tưởng niệm [john_wycliffe.GetName]"
  flavor_eng.97.a.custom2: "Việc xuất bản bản dịch Kinh Thánh bị ngăn cản"
  flavor_eng.97.tt1: "Chính sách #italic De Heretico Comburendo#! cấm việc xuất bản này; mọi nỗ lực thực hiện đều sẽ gây nên làn sóng phản đối"
- flavor_eng.97.tt2: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] bất bình trước ấn phẩm này do [policy|e] [ShowPolicyName('strict_censorship')] đang được áp dụng"
+ flavor_eng.97.tt2: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] bất bình trước ấn phẩm này do [ShowPolicyName('strict_censorship')] [policy|e] đang được áp dụng"
  flavor_eng.97.b: "Truy tìm những kẻ chủ mưu."
  flavor_eng.97.tt3: "Chính sách #italic De Heretico Comburendo#! cho phép [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] thiêu sống những kẻ đứng sau đề xuất này"
  flavor_eng.97.c: "Phản đối việc ấy."
