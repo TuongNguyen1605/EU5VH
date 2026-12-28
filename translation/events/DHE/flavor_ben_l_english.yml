@@ -14,7 +14,7 @@
 
  flavor_ben.3.title: "Kiềm chế [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
  flavor_ben.3.entry: "$flavor_ben.3.title$"
-flavor_ben.3.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã can dự vào việc quyết định người kế vị tại [ROOT.GetCountry.GetName] quá lâu. Vì tư lợi, thế lực của họ đang làm suy chuyển sự ổn định của [ROOT.GetCountry.GetFlavorRank]. [target_character.GetName] cùng phe cánh trung thành đã không còn chịu đựng nổi nền chính trị đầu sỏ này và mong muốn chấm dứt nó. Họ dự định dàn dựng vài vụ ám sát nhằm vào những nhân vật quyền thế cản trở quyền cai trị của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Tuy nhiên, hành động ấy có thể khiến họ nổi loạn chống lại quyền lực của [target_character.GetHerHis]."
+flavor_ben.3.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã can dự vào việc quyết định người kế vị tại [ROOT.GetCountry.GetName] quá lâu. Vì tư lợi, thế lực của họ đang làm suy chuyển sự ổn định của [ROOT.GetCountry.GetFlavorRank]. [target_character.GetName] cùng phe cánh trung thành đã không còn chịu đựng nổi nền chính trị đầu sỏ này và mong muốn chấm dứt nó. Họ dự định dàn dựng vài vụ ám sát nhằm vào những nhân vật quyền thế cản trở quyền cai trị của [target_character.GetHerHis] đối với [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Tuy nhiên, hành động ấy có thể khiến họ nổi loạn."
  flavor_ben.3.a: "Có thể thu xếp vài vụ 'tai nạn'."
  flavor_ben.3.b: "Không thể đối đãi với chư dân như thế!"
  ben_purge_non_innocent_nobles_tt: "#Y 5%#! [pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tại [ROOT.GetCountry.GetCapital.GetName] sẽ bị #R giết chết#!"
