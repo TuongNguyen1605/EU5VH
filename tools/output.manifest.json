@@ -182,6 +182,7 @@
 "events/earthquake_events_l_english.yml": "ec32aab085ac941f0afb9c00eff3eb7cebfdb8bd",
 "events/economy/banking_l_english.yml": "6a4fe7b41f6f7ef988ce2e8dcac477faeb45258f",
 "events/economy/building_events_l_english.yml": "3d2692ef79091ca0e1e6e579296b9ecb5356400e",
+"events/economy/corruption_event_l_english.yml": "127e7eb8f809a107fff30bfe6e8dd5292efe9a88",
 "events/economy/market_decline_l_english.yml": "83ed1d735f4a97a03ec26ff9845077a3459a1146",
 "events/economy/slave_trade_l_english.yml": "b563cdaf6f036dc30ca7670d2cbdf153afc2ee88",
 "events/economy/trade_l_english.yml": "5371457aa8546c2208f8000fe2cd52131290b092",
