@@ -267,3 +267,26 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 | Colony | **Thuộc địa** khi chỉ lãnh thổ cai trị; **khu định cư** khi nhấn mạnh nơi định cư (xem §8) — nên không đưa "khu định cư" vào cột `avoid` của *Colony*. |
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
+
+## 26. Quyết định thuật ngữ – England flavor, events 66–73 (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc thiết chế pháp lý của thợ mỏ thiếc, lịch sử văn học và triết học Trung đại, địa lý hàng hải, luật huy hiệu và xung đột quyền lực giữa quân chủ với giới quý tộc.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Stannary Court | **Tòa án Stannary** khi chỉ thiết chế pháp lý và hành chính dành cho cộng đồng thợ mỏ thiếc tại Cornwall và Devon. |
+| Commercialization | **Thương mại hóa** khi chỉ quá trình hoạt động sản xuất hoặc khai thác ngày càng vận hành theo cơ chế thương mại. |
+| Occam's Razor | **Dao cạo Occam**, nguyên tắc ưu tiên lời giải thích đơn giản nhất có đủ sức giải thích hiện tượng. |
+| Philological studies | **Bác ngữ học** khi chỉ lĩnh vực nghiên cứu ngôn ngữ, văn bản và lịch sử ngôn ngữ theo truyền thống philology. |
+| Patron (scholar) | **Người bảo trợ** khi chỉ cá nhân hỗ trợ học giả hoặc người sáng tác bằng nguồn lực và sự hậu thuẫn. |
+| Separation of Church and State | **Sự tách biệt Giáo hội và Nhà nước** khi chỉ nguyên tắc phân định thiết chế tôn giáo với quyền lực nhà nước. |
+| Silting | **Sự bồi lắng** khi chỉ quá trình trầm tích tích tụ làm nông luồng lạch hoặc cửa cảng. |
+| Coat of arms | **Gia huy** khi chỉ biểu trưng huy hiệu gắn với một cá nhân hoặc gia tộc. |
+| Armorial bearings | **Huy hiệu** khi chỉ các biểu trưng và dấu hiệu huy chương; có thể chỉ hệ thống huy hiệu nói chung. |
+| Formal complaint | **Đơn khiếu nại chính thức** khi chỉ văn bản khởi xướng việc phân xử tranh chấp. |
+| Monetary settlement | **Khoản dàn xếp bằng tiền** khi chỉ khoản tiền dùng để giải quyết tranh chấp thay cho phán quyết theo hướng phân xử một bên. |
+| Lords Appellant | **Nhóm Lãnh chúa Kháng cáo**, tên gọi nhóm quý tộc đối lập với các cận thần của Richard II; không hiểu là một cơ quan xét xử. |
+| Appeal (medieval legal procedure) | **Thủ tục truy tố** trong ngữ cảnh pháp lý Trung đại của sự kiện này: thủ tục khởi động việc truy tố người bị cáo buộc, không phải kháng cáo bản án theo nghĩa hiện đại. |
+| Nepotism | **Chủ nghĩa gia đình trị** khi chỉ việc ưu ái, trao chức vụ hoặc quyền lợi cho thân thuộc. |
+| Peers (Parliament) | **Các quý tộc** khi chỉ những thành viên quý tộc có địa vị trong Nghị viện. |
+| Merciless Parliament | **Nghị viện Tàn nhẫn**, tên gọi lịch sử của kỳ họp Nghị viện dưới triều Richard II. |
