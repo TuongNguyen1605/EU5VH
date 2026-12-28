@@ -103,7 +103,7 @@ pap_reassign_cleric_desc_specific: "Nhờ quyền tối thượng đối với m
  abdicate_past: "Đã thoái vị!"
  abdicate_act_past: "[recipient.GetName] đã thoái vị. [actor.GetGovernment.GetHeir.GetName] là [actor.GetGovernment.GetFutureRulerTitle|w] mới."
  choose_theologian_duelist: "Chọn nhà tranh luận thần học"
-choose_theologian_duelist_desc_specific: "[recipient.GetName] sẽ đại diện ta trong cuộc tranh luận tôn giáo sắp tới. Năng lực của [recipient.GetHerHis|U] sẽ quyết định vận mệnh tôn giáo quốc gia. ([recipient.GetTotalAbility])"
+choose_theologian_duelist_desc_specific: "[recipient.GetName] sẽ đại diện ta trong cuộc tranh luận tôn giáo sắp tới. Năng lực của [recipient.GetHerHis|U] [ability|e] sẽ quyết định vận mệnh tôn giáo quốc gia. ([recipient.GetTotalAbility])"
  choose_theologian_duelist_desc: "[character|e] sẽ đại diện [country|e] trong tranh luận tôn giáo và ảnh hưởng vận mệnh tôn giáo."
  choose_theologian_duelist_past: "Đã chọn [recipient.GetName]"
  choose_theologian_duelist_act_past: "[recipient.GetName] được chọn đại diện ta trong tranh luận tôn giáo. Mong năng lực [recipient.GetHerHis] mang vinh quang cho quốc gia. ([recipient.GetTotalAbility])"
