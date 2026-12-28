@@ -1,0 +1,5 @@
+﻿l_english:
+ maghrebi_cultural_change_events.1004.title: "Sự trơ tráo của những người định cư [ShowCultureNameWithNoTooltip('andalusi')]"
+ maghrebi_cultural_change_events.1004.desc: "Những năm gần đây, một làn sóng lớn người [ShowCultureName('andalusi')] đã đổ về từ [ShowRegionName('iberia_region')], chạy trốn sự bách hại tràn lan mà những người đồng đạo [ShowReligionGroupAdjective('muslim')] của ta phải chịu đựng tại đó. Dẫu [ROOT.GetCountry.GetReligion.GetGodName] đã ban cho họ một mái nhà mới, những kẻ mới đến ngông nghênh ấy vẫn trơ tráo công khai phàn nàn về mức sống tại [ShowRegionName('maghreb_region')], trong khi hết lời ca tụng những người còn ở lại trên vùng đất của các quốc gia [ShowReligionGroupAdjective('christian')] đê tiện!\n\nMột thành viên có tiếng thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], xuất thân từ [target_pop2.GetName], đã ví thái độ ấy với việc “suýt đoạn tuyệt với đức tin”."
+ maghrebi_cultural_change_events.1004.a: "Nếu [ShowRegionNameWithNoTooltip('iberia_region')] tốt đẹp đến thế, sao họ không quay về?"
+ maghrebi_cultural_change_events.1004.b: "Hãy tìm cách xoa dịu cả hai phía."

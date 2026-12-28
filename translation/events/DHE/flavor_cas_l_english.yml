@@ -1262,7 +1262,7 @@
  
  flavor_cas.1802.title: "Comuneros bị đánh bại"
  flavor_cas.1802.entry: "$flavor_cas.1802.title$"
- flavor_cas.1802.desc: "Sau khi Comuneros bị bàn tay sắt của chúng ta nghiền nát, [target_ruler.GetName] nay ở vào vị thế hoàn hảo để củng cố quyền kiểm soát đối với [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] và buộc cơ quan này trở về đúng vị trí dưới ý chí của quân chủ."
+ flavor_cas.1802.desc: "Sau khi Comuneros bị bàn tay sắt của chúng ta nghiền nát, [target_ruler.GetName] nay ở vào vị thế hoàn hảo để củng cố quyền kiểm soát của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] đối với [ROOT.GetCountry.GetGovernment.GetParliament.GetName] và buộc cơ quan này trở về đúng vị trí dưới ý chí của quân chủ."
  flavor_cas.1802.a: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] nắm quyền tối thượng!"
  flavor_cas.1802.a.entry: "Quân chủ nắm quyền tối thượng!"
  

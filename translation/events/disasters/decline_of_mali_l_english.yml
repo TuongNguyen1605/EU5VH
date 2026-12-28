@@ -59,7 +59,7 @@
  decline_of_mali.11.b: "Lập tức trả đũa!"
  decline_of_mali.12.title: "Cuộc nổi dậy của [ShowDynastyNameWithNoTooltip('diawara_dynasty')]"
  decline_of_mali.12.entry: "Cuộc nổi dậy của Dòng tộc Diawara"
- decline_of_mali.12.desc: "Ở phía Tây Bắc đất nước, người [ShowCultureName('soninke')] cư ngụ trên vùng đất từng là cái nôi của Đế quốc Ghana đã khuất bóng. Dẫu quyền thế và ảnh hưởng suy giảm, họ vẫn là một dân tộc đầy kiêu hãnh, và sự suy yếu của chúng ta không thoát khỏi mắt họ. Một thủ lĩnh trong số họ, [diawara_ruler.GetName], đã thống nhất được dân chúng của [diawara_ruler.GetHerHis], thách thức quyền cai trị của chúng ta trong vùng."
+ decline_of_mali.12.desc: "Ở phía Tây Bắc đất nước, người [ShowCultureName('soninke')] cư ngụ trên vùng đất từng là cái nôi của Đế quốc Ghana đã khuất bóng. Dẫu quyền thế và ảnh hưởng suy giảm, họ vẫn là một dân tộc đầy kiêu hãnh, và sự suy yếu của chúng ta không thoát khỏi mắt họ. Một thủ lĩnh trong số họ, [diawara_ruler.GetName], đã thống nhất dân chúng của [diawara_ruler.GetHerHis], thách thức quyền cai trị của chúng ta trong vùng."
  mal_separatists_rebels_soninke: "$soninke$ Separatists"
  decline_of_mali.12.a: "Chúng ta phải tái lập quyền uy!"
  decline_of_mali.12.a.tt: "Mọi [pop|e] người [ShowCultureName('soninke')] tại mỗi [location|e] thuộc [ShowAreaName('ghana_area')] và do văn hóa [ShowCultureName('soninke')] chi phối sẽ gia nhập [mal_separatists_rebels.GetName] và mất [ShowNamedValue('pop_satisfaction_radical_penalty')|+=2%] [pop_satisfaction|e]"

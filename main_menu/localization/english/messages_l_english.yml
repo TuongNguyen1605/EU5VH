@@ -278,11 +278,11 @@
  MONARCH_ACTION_PRES: "đã được bầu!"
  MONARCH_HOW_KING: "nổi lên ngai vàng"
  MONARCH_HOW_PRES: "đã được bầu vào chức"
- NEWMON_GOODDIP: "[CHARACTER.GetHisHerFormal|U] sự thông thái và lưỡi bạc sẽ giúp chúng ta xây dựng các liên minh chặt chẽ với bạn bè."
- NEWMON_GOODMIL: "[CHARACTER.GetHisHerFormal|U] kỹ năng lãnh đạo tốt và kiến thức chiến thuật vượt trội sẽ giúp chúng ta đánh bại những kẻ dám đứng trước chúng ta."
- NEWMON_GOODADM: "[CHARACTER.GetHisHerFormal|U] sự chú ý đến chi tiết và kỹ năng hành chính vượt trội sẽ giúp chúng ta cải cách chính quyền và tối đa hóa thuế."
+ NEWMON_GOODDIP: "Tài trí và tài ăn nói của [CHARACTER.GetHisHerFormal|U] sẽ giúp chúng ta thiết lập những liên minh vững chắc với các đồng minh."
+ NEWMON_GOODMIL: "Kỹ năng lãnh đạo cùng kiến thức chiến thuật vượt trội của [CHARACTER.GetHisHerFormal|U] sẽ giúp chúng ta đánh bại mọi kẻ dám đứng lên chống lại."
+ NEWMON_GOODADM: "Sự chú tâm của [CHARACTER.GetHisHerFormal|U] đến từng chi tiết cùng tài năng hành chính vượt trội sẽ giúp chúng ta cải cách chính quyền và tối đa hóa nguồn thu thuế."
  NEWMON_SUPERIOR: "[CHARACTER.GetHisHerFormal|U] thực sự được phúc lành."
- NEWMON_AVARAGE: "[CHARACTER.GetHisHer|U] các gia sư không thể làm nên một [CHARACTER.GetWomanMan] cao cả từ [CHARACTER.GetHimHerFormal], mặc dù chúng ta hy vọng việc cai trị [country|e] vĩ đại của chúng ta sẽ."
+ NEWMON_AVARAGE: "Các gia sư của [CHARACTER.GetHisHer|U] không thể đào luyện nên một [CHARACTER.GetWomanMan] vĩ đại từ [CHARACTER.GetHimHerFormal], song chúng ta hy vọng việc cai trị [country|e] vĩ đại của mình sẽ làm được điều ấy."
  NEWMON_INFERIOR: "Chúng ta đã bị nguyền rủa! Chúa thương xót chúng ta mọi người."
  #
 
