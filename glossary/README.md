@@ -246,3 +246,24 @@ Phạm vi: áp dụng thống nhất trong toàn bộ dự án, theo nghĩa chí
 | Nation | **Dân tộc** khi nhấn mạnh cộng đồng có chung bản sắc, lịch sử hoặc văn hóa; **quốc gia** khi nhấn mạnh thực thể chính trị có lãnh thổ và chủ quyền. |
 
 Khi phân định, căn cứ vào chức năng của từ trong câu: thiết chế cai trị là **Nhà nước**; cộng đồng lịch sử – văn hóa là **dân tộc**; thực thể chính trị – lãnh thổ là **quốc gia**. Với **Union**, phân biệt tên gọi/cấu trúc liên kết (**Liên hiệp**) với hành động hoặc tiến trình thống nhất (**hợp nhất**).
+
+## 17. Quyết định thuật ngữ – Government names (đã Approved)
+
+Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng chính thể và tước hiệu đã được ghi vào `glossary.tsv`. Bảng dưới đây bổ sung **quy tắc ngữ cảnh** cho các từ đa nghĩa mà một giá trị TSV đơn chưa biểu đạt đủ; áp dụng theo ngữ cảnh, không thay thế máy móc.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| United (tiền tố) | **Hợp chúng** trong *United States* → "Hợp chúng quốc"; **Liên hiệp** trong *United Kingdom*, *United Provinces* → "Liên hiệp". |
+| Commonwealth | **Cộng hòa Thịnh vượng chung** với British Commonwealth; **Liên bang Thịnh vượng chung** với Bohemia và Ba Lan–Litva. |
+| Prince / Princess | **Thân vương / Nữ Thân vương** (German/HRE); **Vương công / Nữ Vương công** (Russian/Slavic); **Hoàng tử / Công chúa** (phổ thông, tước hiệu ngắn). |
+| Queen | **Nữ vương** khi là nữ quân chủ trị vì (queen regnant); **Vương hậu** khi là phối ngẫu quân chủ (queen consort / *Queen-Consort*). |
+| Crown | **Vương thất** khi chỉ nhà vua và thiết chế hoàng gia (hạng `rank_kingdom_crown` = "Vương thất"); **Vương quyền** chỉ dùng khi nói quyền lực cai trị (xem §8). |
+| Order (quân) | **Dòng Hiệp sĩ** với thiết chế hiệp sĩ (Teutonic Order…); phân biệt với *Order* = trật tự/mệnh lệnh/dòng tu đã quy tắc ở §8. |
+| Theocracy | **Thần quyền quốc** khi chỉ hạng/chế độ; **thần quyền** khi làm tính từ hoặc chỉ nguyên tắc (divine sovereignty). |
+| Successor / Heir | **Người kế nhiệm** cho *Successor*; **Người kế vị** cho *Heir* (đã Approved). Không dùng "Người kế vị" cho *Successor*. |
+| Chieftain / Chief (hạng bộ tộc trong `government_names`) | **Phân biệt ngữ cảnh:** *Chieftain* nghĩa tù trưởng bộ tộc chung = **Tù trưởng** (đã Approved trong `glossary.tsv`). Riêng hạng/tước hiệu bộ tộc trong `government_names` (Chieftain/Chief/Chieftess/Chieftainess) dịch là **Thủ lĩnh / Nữ Thủ lĩnh** (quyết định B4). Mục *Chieftain → Tù trưởng* không đặt `avoid` nên hai cách dùng không mâu thuẫn; không coi "Thủ lĩnh" trong `government_names` là cách dịch sai. |
+| League | **Liên minh** (khớp "Liên minh Hanse"); tránh "Liên đoàn" khi chỉ thiết chế league. |
+| Caliphate | **Đế quốc Khalip**; tránh "Vương triều Khalip" (xung đột với *Dynasty = Dòng tộc*). |
+| Colony | **Thuộc địa** khi chỉ lãnh thổ cai trị; **khu định cư** khi nhấn mạnh nơi định cư (xem §8) — nên không đưa "khu định cư" vào cột `avoid` của *Colony*. |
+
+Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
