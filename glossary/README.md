@@ -656,3 +656,21 @@ Ghi chú: trong event 218, *The Dining Club* là hội nhóm văn chương và t
 | Radical influencer | **Nhà tư tưởng cấp tiến** – chỉ người có tư tưởng cấp tiến và khả năng cổ súy thay đổi chính trị – xã hội; tránh cách dịch hiện đại “người có ảnh hưởng”. |
 
 Ghi chú: Các nhan đề *Common Sense* và *Rights of Man* được giữ nguyên tiếng Anh. Phân biệt **Seditious libel** với **Sedition** để không làm mất yếu tố phỉ báng trong tội danh thứ nhất.
+
+## 50. Quyết định thuật ngữ – England flavor (events 230–235, đã Approved)
+
+Phạm vi: source/events/DHE/flavor_eng_l_english.yml. Các cách dịch sau được duyệt theo ngữ cảnh phát minh công nghiệp, thương mại trà, quản lý gia đình và căng thẳng tại các thuộc địa Bắc Mỹ.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Housekeeper (domestic management) | **Người nội trợ** khi chỉ người quán xuyến việc nhà và quản lý sinh hoạt gia đình; không mặc định là người làm công trong gia đình. |
+| Housewife (domestic role) | **Người nội trợ**; dùng cách gọi trung tính, không nhấn mạnh tình trạng hôn nhân. |
+| Acquitted (legal verdict) | **Được tuyên trắng án** khi tòa án tuyên bị cáo không có tội; không đồng nhất với được miễn truy tố. |
+| Mild sentence (legal penalty) | **Hình phạt nhẹ** khi bản án có mức trừng phạt không nghiêm khắc; không diễn đạt thành được miễn tội. |
+| De-escalate tensions | **Xoa dịu căng thẳng** khi chỉ hành động làm giảm mức độ đối đầu chính trị hoặc xã hội. |
+| Burden of taxation | **Gánh nặng thuế khóa** khi nói về áp lực thuế mà cư dân phải chịu. |
+| Propaganda machine | **Bộ máy tuyên truyền** khi chỉ hoạt động tuyên truyền có tổ chức của chính quyền hoặc một phe phái. |
+| Exclusive patent | **Bằng độc quyền sáng chế** khi chỉ quyền độc quyền khai thác một phát minh được cấp bằng. Phân biệt với hành động nộp đơn xin cấp bằng sáng chế. |
+
+Nhan đề The Experienced English Housekeeper được dịch là **Người nội trợ Anh giàu kinh nghiệm**. Trong ngữ cảnh tác phẩm của Elizabeth Raffald, housekeeper nói đến người quán xuyến gia đình và am hiểu việc nội trợ, không phải chức danh người làm công quản gia.
+
