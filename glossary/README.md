@@ -365,3 +365,21 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 | Crack down on | **Trấn áp** khi chỉ hành động của chính quyền nhằm mạnh tay ngăn chặn một nhóm hoặc hoạt động bị xem là đe dọa trật tự. |
 | Cadet branch | **Chi thứ** khi chỉ nhánh thứ cấp của một dòng tộc, phát sinh từ một nhánh hoặc tổ tiên chung nhưng không thuộc dòng chính kế thừa. |
 | Legitimist | **Người theo chính thống** khi chỉ người ủng hộ quyền kế vị được xem là hợp pháp theo nguyên tắc huyết thống/chính thống của một vương triều. |
+
+
+## 24. Quyết định thuật ngữ – England flavor, events 50–57 (đã Approved)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Forme of Cury | Giữ nguyên tên riêng của tuyển tập công thức nấu ăn thời Richard II: **Forme of Cury**. |
+| Order of the Garter | **Hiệp sĩ đoàn Garter**; đây là thiết chế hiệp sĩ, không phải một huân chương thông thường. |
+| Brotherhood of knights | **Huynh đệ đoàn hiệp sĩ** khi chỉ cộng đồng hiệp sĩ được tổ chức thành đoàn. |
+| Retinue | **Đoàn tùy tùng** khi chỉ nhóm người thân cận phục vụ quân chủ hoặc một nhân vật quyền quý. |
+| Fieschi Letter | **Thư Fieschi**; giữ tên riêng của văn kiện lịch sử. |
+| Ordinance of Laborers | **Sắc lệnh về người lao động**; văn bản pháp luật năm 1349. |
+| Wage and price control | **Ấn định tiền công và kiểm soát giá cả** trong ngữ cảnh biện pháp quản lý kinh tế bằng sắc lệnh. |
+| Peasants' Revolt | **Khởi nghĩa Nông dân** khi chỉ cuộc khởi nghĩa lịch sử tại Anh năm 1381. |
+| Sacking | **Cướp phá** khi chỉ hành động chiếm đoạt và phá hoại sau khi đột nhập một địa điểm. |
+| Paraphernalia (government) | **Vật dụng và trang bị công quyền** khi chỉ đồ dùng, trang bị và biểu trưng thuộc chính quyền. |
+| Valet de chambre | **Thị thần** trong ngữ cảnh chức vụ phục dịch thân cận tại triều đình. |
+| Barrister | **Luật sư tranh tụng**; phân biệt với cách gọi chung cho mọi người hành nghề luật. |
