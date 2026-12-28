@@ -1496,7 +1496,6 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  flavor_eng.188.entry: "$flavor_eng.188.title$"
  flavor_eng.188.desc: "Một nữ gia nhân tại [ShowLocationName('oxford')] vừa bị kết tội sát hại trẻ sơ sinh. Nàng khai rằng mình không hề biết bản thân mang thai cho đến khi bị sảy thai, dù người ta phát hiện nàng đang tìm cách che giấu hài cốt thai nhi. Anne Greene bị kết tội sát nhân và treo cổ tại Lâu đài Oxford, bất chấp những lời khai xác nhận rằng nàng đã gặp vấn đề sức khỏe khoảng một tháng trước khi sảy thai.\n\nDù việc giải phẫu thi thể tử tù sau khi hành quyết vốn là thông lệ, vẫn cần quyết định liệu các thầy thuốc có được phép giải phẫu thi thể nàng hay không, đồng thời phải cân nhắc sự phản đối của giới [ShowPopTypeName('clergy')] địa phương."
 
-Dù việc giải phẫu thi thể tử tù sau khi hành quyết vốn là thông lệ, vẫn cần quyết định liệu các thầy thuốc có được phép giải phẫu thi thể nàng hay không, đồng thời phải cân nhắc sự phản đối của giới [ShowPopTypeName('clergy')] địa phương."
  flavor_eng.188.a: "Một đối tượng thích hợp cho nghiên cứu giải phẫu."
  flavor_eng.188.tt1: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] hết sức bất bình trước hành vi phạm thánh khi tiến hành giải phẫu thi thể"
  flavor_eng.188.b: "Một nấm mồ vô danh là đủ."
