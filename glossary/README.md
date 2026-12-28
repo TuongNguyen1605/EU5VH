@@ -311,3 +311,23 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thu�
 | Men-at-arms | **Binh sĩ vũ trang**, chiến binh thời Trung đại được trang bị vũ khí và giáp trụ; không mặc định là lính đánh thuê. |
 | Little Ice Age | **Tiểu Băng hà**, giai đoạn khí hậu lạnh kéo dài trong lịch sử. |
 | Chalk the door | **Viết dấu phấn lên cửa**, phong tục dịp Lễ Hiển Linh, thường ghi ký hiệu và năm bằng phấn để cầu phúc cho gia đình. |
+
+## 28. Quyết định thuật ngữ – England flavor, events 84–90 (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc lịch sử tiền tệ, hoạt động hành hương và bác ái Kitô giáo, biên niên sử Trung đại, thủ tục pháp lý và phong trào nổi dậy xứ Wales.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Florin (currency) | **Đồng florin**, chỉ đồng tiền florin được sử dụng trong thương mại châu Âu; không dịch thành tên đơn vị tiền tệ hiện đại tương đương. |
+| Gold Florin | **Đồng florin vàng**, tên loại tiền vàng được đúc tại Anh dưới triều Edward III. |
+| Hospice | **Nhà lưu trú hành hương** khi chỉ cơ sở lịch sử đón tiếp và chăm sóc khách hành hương; tránh cách hiểu là bệnh viện hiện đại. |
+| Plenary indulgence | **Ân xá toàn phần**, phân biệt với **Ân xá** dùng cho *Indulgence* nói chung. |
+| Rosary | **Tràng hạt Mân Côi**, vật dụng cầu nguyện trong truyền thống Công giáo. |
+| Universal history | **Lịch sử thế giới**, chỉ lối biên soạn lịch sử bao quát toàn thể thế giới đã biết. |
+| Benedictine monk | **Tu sĩ dòng Biển Đức**, thành viên dòng tu theo tu luật Thánh Biển Đức. |
+| Chronicler | **Nhà chép sử**, người biên soạn hoặc ghi chép các sự kiện theo lối biên niên. |
+| Glyndŵr Rising | **Khởi nghĩa Glyndŵr**, tên gọi cuộc nổi dậy do Owain Glyndŵr lãnh đạo tại Wales đầu thế kỷ XV. |
+| Levy troops | **Trưng tập quân**, chỉ việc huy động người vào phục vụ quân sự. |
+| Appeal to the law courts | **Đệ đơn lên tòa án**, chỉ việc đưa vụ việc đến cơ quan xét xử; phân biệt với *Appeal (medieval legal procedure)* → **Thủ tục truy tố**. |
+| The Polychronicon | Giữ nguyên tên tác phẩm, in nghiêng; không Việt hóa nhan đề riêng. |
+
