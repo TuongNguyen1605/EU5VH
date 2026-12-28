@@ -103,7 +103,7 @@
  flavor_chi.14.desc: "Dường như [target_character.GetName], một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, đã say mê văn hóa và tri thức của các nhà truyền giáo phương Tây. Những hiểu biết [target_character.GetSheHe] thu nhận qua các mối giao thiệp [target_character.GetSheHe] đã tạo dựng quả có ích cho chúng ta, song việc [target_character.GetHerHis] cải đạo sang [ShowReligionName('catholic')] gần đây có lẽ là điều quá khó chấp nhận."
  flavor_chi.14.a: "Bãi chức [target_character.GetHerHim]."
  flavor_chi.14.a.entry: "Bãi chức ông ta."
-flavor_chi.14.b: "Miễn là [target_character.GetSheHe] vẫn chu toàn bổn phận [target_character.GetHerHis]."
+flavor_chi.14.b: "Miễn là [target_character.GetSheHe] vẫn chu toàn bổn phận của [target_character.GetHerHis]."
  flavor_chi.14.b.entry: "Miễn là ông ta vẫn làm tròn bổn phận."
 
  flavor_chi.15.title: "Sự bất tài ăn sâu"
@@ -130,7 +130,7 @@ flavor_chi.17.title: "Bạc lỏng"
  this_may_shorten_ruler_lifespan_tt: "Điều này có thể gây tổn hại nghiêm trọng đến sức khỏe của [target_character.GetShortNameWithNoTooltip] và rút ngắn tuổi thọ của người."
 
  flavor_chi.18.title: "Nỗi nhớ quê nhà"
-flavor_chi.18.desc: "Cuộc sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thường vô cùng bận rộn. Các quan hầu chuẩn bị yến tiệc sắp tới, các đại thần soạn thảo chiếu chỉ mới, khắp cung điện rộn ràng tiếng người tất bật. Dẫu được đảm nhiệm chức vụ trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] là điều nhiều người hằng mong ước, chúng ta nhận thấy [target_character2.GetShortName] gần đây ngày một u sầu.\n\nKhi được hỏi han, [target_character2.GetSheHe] nhắc đến [target_location.GetName], nơi [target_character2.GetSheHe] chào đời cách đây [ROOT.GetVariable('character_age_display_variable').GetValue] năm. Nguyện vọng [target_character2.GetHerHis|U] là được trở về, đoàn tụ cùng gia quyến [target_character2.GetHerHis] và tận hưởng cuộc sống thanh nhàn, xa rời [ROOT.GetCountry.GetCapital.GetName], đồng thời trông nom công việc hành chính địa phương tại [target_location.GetNameWithNoTooltip]..."
+flavor_chi.18.desc: "Cuộc sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thường vô cùng bận rộn. Các quan hầu chuẩn bị yến tiệc sắp tới, các đại thần soạn thảo chiếu chỉ mới, khắp cung điện rộn ràng tiếng người tất bật. Dẫu được đảm nhiệm chức vụ trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] là điều nhiều người hằng mong ước, chúng ta nhận thấy [target_character2.GetShortName] gần đây ngày một u sầu.\n\nKhi được hỏi han, [target_character2.GetSheHe] nhắc đến [target_location.GetName], nơi [target_character2.GetSheHe] chào đời cách đây [ROOT.GetVariable('character_age_display_variable').GetValue] năm. Nguyện vọng của [target_character2.GetHerHis|U] là được trở về, đoàn tụ cùng gia quyến của [target_character2.GetHerHis] và tận hưởng cuộc sống thanh nhàn, xa rời [ROOT.GetCountry.GetCapital.GetName], đồng thời trông nom công việc hành chính địa phương tại [target_location.GetNameWithNoTooltip]..."
  flavor_chi.18.a: "Gia đình là trọng yếu, hãy để [target_character2.GetHerHim] trở về."
  flavor_chi.18.a.entry: "Gia đình là trọng yếu, hãy để người ấy trở về."
  flavor_chi.18.b: "Vậy ai sẽ quán xuyến việc triều chính?"
@@ -353,7 +353,7 @@ flavor_chi.37.title: "Phá hủy [target.GetNameWithNoTooltip]"
 
  flavor_chi.53.title: "[ShowBuildingTypeNameWithNoTooltip('forbidden_city')]"
  flavor_chi.53.entry: "Tử Cấm Thành"
-flavor_chi.53.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.GetCountry.GetGovernment.GetRulerTitle] cần một cung điện mới để điều hành chính sự của [ROOT.GetCountry.GetFlavorRank]. Sau nhiều phen nghị bàn, [target_location.GetName] được chọn làm nơi dựng cung điện, bởi địa thế nơi đây vô cùng thích hợp để trở thành kinh đô phương Bắc và trung tâm quyền lực mới.\n\nVì thế, [target_character.GetName] đã lệnh cho các đại thần và kiến trúc sư [target_character.GetHerHis] thiết kế cung điện tại nơi ấy. Sau nhiều tháng miệt mài, công việc cuối cùng cũng hoàn tất, cho ra đời bản thiết kế [ShowBuildingTypeName('forbidden_city')], một quần thể đồ sộ gồm hàng trăm tòa nhà, nơi cư ngụ của hàng nghìn đại thần và gia nhân."
+flavor_chi.53.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.GetCountry.GetGovernment.GetRulerTitle] cần một cung điện mới để điều hành chính sự của [ROOT.GetCountry.GetFlavorRank]. Sau nhiều phen nghị bàn, [target_location.GetName] được chọn làm nơi dựng cung điện, bởi địa thế nơi đây vô cùng thích hợp để trở thành kinh đô phương Bắc và trung tâm quyền lực mới.\n\nVì thế, [target_character.GetName] đã lệnh cho các đại thần và kiến trúc sư của [target_character.GetHerHis] thiết kế cung điện tại nơi ấy. Sau nhiều tháng miệt mài, công việc cuối cùng cũng hoàn tất, cho ra đời bản thiết kế [ShowBuildingTypeName('forbidden_city')], một quần thể đồ sộ gồm hàng trăm tòa nhà, nơi cư ngụ của hàng nghìn đại thần và gia nhân."
  flavor_chi.53.a: "Lập tức khởi công!"
  flavor_chi.53.b: "Giá như có đủ vàng bạc, chúng ta đã có thể xây dựng."
  CHI_event_will_fire_within_10_to_20_years: "Việc hoàn thành công trình sẽ được đánh dấu bằng một [event|e] diễn ra trong vòng 10 đến 20 năm tới, với những hiệu ứng sau:"
@@ -374,7 +374,7 @@ flavor_chi.53.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.Get
 
  flavor_chi.56.title: "Tổ huấn lục"
 flavor_chi.56.entry: "$flavor_chi.56.title$"
-flavor_chi.56.desc: "[target_character.GetName|U] là một quân chủ sáng suốt, mang hoài bão lớn lao dành cho [ROOT.GetCountry.GetLongName]. Tuy nhiên, sau cái chết [target_character.GetHerHis] — điều tất yếu không thể tránh khỏi — [target_character.GetHeShe] chẳng thể bảo đảm hậu duệ [target_character.GetHerHis] sẽ uyên bác như [target_character.GetHerHim].\n\nBởi vậy, [target_character.GetShortNameWithNoTooltip] dự định biên soạn một bản khuyến giới dành cho những người kế vị [target_character.GetHerHis], để [ROOT.GetCountry.GetNameWithNoTooltip] không suy vong như những triều đại trước."
+flavor_chi.56.desc: "[target_character.GetName|U] là một quân chủ sáng suốt, mang hoài bão lớn lao dành cho [ROOT.GetCountry.GetLongName]. Tuy nhiên, sau cái chết của [target_character.GetHerHis] — điều tất yếu không thể tránh khỏi — [target_character.GetHeShe] chẳng thể bảo đảm hậu duệ của [target_character.GetHerHis] sẽ uyên bác như [target_character.GetHerHim].\n\nBởi vậy, [target_character.GetShortNameWithNoTooltip] dự định biên soạn một bản khuyến giới dành cho những người kế vị của [target_character.GetHerHis], để [ROOT.GetCountry.GetNameWithNoTooltip] không suy vong như những triều đại trước."
  flavor_chi.56.a: "Dốc hết tâm sức vào đạo trị quốc theo pháp gia."
  flavor_chi.56.b: "Biên soạn danh sách những nước tuyệt đối không được xâm phạm."
  flavor_chi.56.c: "Cảnh báo hậu duệ về gian thần nội phản."
@@ -420,7 +420,7 @@ flavor_chi.56.desc: "[target_character.GetName|U] là một quân chủ sáng su
  flavor_chi.62.a: "Đó chính là con đường dẫn đến sự sụp đổ của đế quốc."
 
  flavor_chi.63.title: "Đại thần bị hãm hại"
-flavor_chi.63.desc: "Một bè phái hoạn quan trong cung đã đề xuất bắt giam một vị đại thần tên [target_character.GetName] với cáo buộc phản nghịch. Chuyện này chẳng khiến ai ngạc nhiên, bởi trong những ngày trước đó, vị đại thần đã công khai bày tỏ sự phản đối [target_character.GetHerHis] đối với kẻ quyền thế nhất trong đám hoạn quan, rõ ràng khiến chúng nổi giận. Tuy nhiên, lời tố cáo này có thể còn căn nguyên sâu xa hơn lòng kiêu ngạo và cần được thẩm tra cặn kẽ."
+flavor_chi.63.desc: "Một bè phái hoạn quan trong cung đã đề xuất bắt giam một vị đại thần tên [target_character.GetName] với cáo buộc phản nghịch. Chuyện này chẳng khiến ai ngạc nhiên, bởi trong những ngày trước đó, vị đại thần đã công khai bày tỏ sự phản đối của [target_character.GetHerHis] đối với kẻ quyền thế nhất trong đám hoạn quan, rõ ràng khiến chúng nổi giận. Tuy nhiên, lời tố cáo này có thể còn căn nguyên sâu xa hơn lòng kiêu ngạo và cần được thẩm tra cặn kẽ."
  flavor_chi.63.a: "Hoạn quan luôn luôn đúng."
  flavor_chi.63.b: "Chống lại sự lạm quyền này!"
  flavor_chi.63.c: "Phải đánh roi những tên hoạn quan chịu trách nhiệm!"
@@ -448,7 +448,7 @@ flavor_chi.63.desc: "Một bè phái hoạn quan trong cung đã đề xuất b�
  flavor_chi.67.b.entry: "$common_string_nothing_we_can_do_about_it$"
 
  flavor_chi.68.title: "Thỉnh cầu cách chức"
-flavor_chi.68.desc: "Ngay đầu buổi chầu hôm nay tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], một nhóm quan chức cao cấp, nhiều người trong số họ cũng là hoạn quan, đã thỉnh cầu [target_character.GetName] cách chức một viên hoạn quan đầy thế lực tên [eunuch.GetName]. Họ viện dẫn sự lạm quyền, tham nhũng và hành vi nhũng nhiễu làm nguyên nhân chủ yếu. Tuy nhiên, vị quan này cũng đang đảm trách nhiều công vụ trọng yếu của triều đình, khiến việc bãi chức vụ [eunuch.GetHerHis] trở thành một quyết định đầy rủi ro về chính trị, có thể phương hại đến vị thế [eunuch.GetHerHis]."
+flavor_chi.68.desc: "Ngay đầu buổi chầu hôm nay tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], một nhóm quan chức cao cấp, nhiều người trong số họ cũng là hoạn quan, đã thỉnh cầu [target_character.GetName] cách chức một viên hoạn quan đầy thế lực tên [eunuch.GetName]. Họ viện dẫn sự lạm quyền, tham nhũng và hành vi nhũng nhiễu làm nguyên nhân chủ yếu. Tuy nhiên, vị quan này cũng đang đảm trách nhiều công vụ trọng yếu của triều đình, khiến việc bãi chức vụ của [eunuch.GetHerHis] trở thành một quyết định đầy rủi ro về chính trị, có thể phương hại đến vị thế của [eunuch.GetHerHis]."
  flavor_chi.68.a: "Họ chẳng biết gì cả!"
  flavor_chi.68.b: "Có lẽ họ nói đúng."
 
