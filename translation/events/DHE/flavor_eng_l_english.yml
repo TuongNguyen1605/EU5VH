@@ -3,7 +3,7 @@
  flavor_eng.1.entry: "Dị giáo Lollard"
  flavor_eng.1.desc: "Trong những đại sảnh linh thiêng tại [target_location.GetName], một phong trào tôn giáo mới đã xuất hiện, thách thức trật tự hiện hành. [john_wycliffe.GetName], một triết gia đáng kính, chủ trương một quan niệm cấp tiến về [ShowReligionGroupName('christian')], nhằm nâng cao vị thế của [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], đồng thời kiềm chế [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] tham nhũng cùng hệ thống phẩm trật suy đồi của họ.\n\nGiáo thuyết của ông có điểm đặc biệt là chủ trương dịch Kinh Thánh sang [ROOT.GetCountry.GetCulture.GetLanguage.GetName], để thường dân cũng có thể đọc và hiểu được.\n\nTrước mắt ta là lựa chọn thẳng tay trấn áp những kẻ dị giáo, hoặc đơn giản bỏ qua những luận thuyết vô hại ấy."
  flavor_eng.1.a: "Trấn áp những kẻ dị giáo."
- lots_of_lollards: "Nhiều [pops|e] [ShowReligionAdjective('catholic')] thuộc [ROOT.GetCountry.GetCulture.GetName] tại [ShowRegionName('great_britain_region')] sẽ cải đạo sang [ShowReligionName('lollardy')]"
+ lots_of_lollards: "Nhiều [ROOT.GetCountry.GetCulture.GetName] [ShowReligionAdjective('catholic')] [pops|e] tại [ShowRegionName('great_britain_region')] sẽ cải đạo sang [ShowReligionName('lollardy')]"
  eng_opposes_lollards: "Chống lại người Lollard"
  flavor_eng.1.b: "Cứ để mặc họ."
  flavor_eng.1.tt2: "Những nỗ lực chống đối [john_wycliffe.GetHimHer] có thể làm chậm sự lan rộng của [ShowReligionName('lollardy')]"
@@ -13,7 +13,7 @@
 
  flavor_eng.2.title: "Kết thúc Chiến tranh Trăm năm"
  flavor_eng.2.entry: "$flavor_eng.2.title$"
- flavor_eng.2.desc: "Những lãnh thổ mà [ROOT.GetCountry.GetName] từng nắm giữ tại [ShowRegionName('france_region')] nay đã mất hết, giáng một đòn nặng nề vào tham vọng khuất phục [GetCountry('FRA').GetName] và dựng nên một đế chế rộng lớn trải dài hai bờ eo biển. Ta có thể kiên trì, một lần nữa tìm cách tái chinh phục những vùng đất đã mất, hoặc chấp nhận thực tế cay đắng rằng đại kế của ta có lẽ đang dần tan biến."
+ flavor_eng.2.desc: "Những lãnh thổ mà [ShowRegionName('france_region')] từng thuộc quyền kiểm soát của [ROOT.GetCountry.GetName] nay đã mất hết, giáng một đòn nặng nề vào tham vọng khuất phục [GetCountry('FRA').GetName] và dựng nên một đế chế rộng lớn trải dài hai bờ eo biển. Ta có thể kiên trì, một lần nữa tìm cách tái chinh phục những vùng đất đã mất, hoặc chấp nhận thực tế cay đắng rằng đại kế của ta có lẽ đang dần tan biến."
  flavor_eng.2.a: "Chấp nhận điều không thể tránh khỏi."
  eng_no_english_in_france: "Không còn người Anh tại Pháp"
  flavor_eng.2.b: "Ta quyết không từ bỏ!"
