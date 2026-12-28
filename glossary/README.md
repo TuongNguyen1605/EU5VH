@@ -309,3 +309,13 @@ Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgravia
 | Supremacy (ecclesiastical authority) | **Quyền tối cao** – quyền tối cao của quân chủ đối với Giáo hội trong bối cảnh Cải cách Anh; phân biệt với *Supremacy* trong quan hệ giữa các quốc gia → **Quyền bá chủ**. |
 
 Ghi chú: trong event 111, cụm *special subsidy tax* được diễn đạt tự nhiên là **thuế đặc biệt** trong câu lựa chọn, không thiết lập một mục glossary riêng vì đây là cách diễn đạt theo câu, không phải thuật ngữ độc lập cần áp dụng xuyên suốt.
+
+## 33. Quyết định thuật ngữ – England flavor (events 118–124)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Field of the Cloth of Gold | **Hội nghị Cánh đồng Vải Vàng** – tên cuộc hội kiến ngoại giao giữa Henry VIII và Francis I năm 1520; dùng đầy đủ khi chỉ sự kiện/hội nghị, không dịch máy móc như một địa danh thông thường. |
+| Pilgrimage of Grace | **Khởi nghĩa Ân sủng** – tên cuộc nổi dậy lớn ở miền bắc nước Anh năm 1536; ưu tiên thể hiện bản chất khởi nghĩa, không dịch sát thành một cuộc hành hương. |
+| Commoner Petition | **Thỉnh nguyện thư của thường dân** – tên bản yêu sách do những người nổi dậy đệ trình trong Khởi nghĩa Ân sủng. |
+| Dissolution of the Monasteries | **Giải thể các tu viện** – chính sách và quá trình giải thể, tịch thu tài sản các tu viện dưới triều Henry VIII; phân biệt với việc phá hủy một tu viện riêng lẻ trong nghĩa vật lý. |
+| Parliamentarian | **Nghị sĩ** – thành viên Nghị viện trong bối cảnh chính trị Anh thế kỷ XVI; không dùng nghĩa phe phái Nghị viện trong Nội chiến Anh thế kỷ XVII. |
