@@ -1,0 +1,24 @@
+﻿l_english:
+ flavor_hun_ser.1000.title: "Đề nghị về [target_location.GetNameWithNoTooltip]"
+ flavor_hun_ser.1000.entry: "Đề nghị về Belgrade - Serbia"
+ flavor_hun_ser.1000.desc: "Qua nhiều thế kỷ, [target_location.GetName] đã nhiều lần đổi chủ. Trong những thời kỳ khác nhau, nhiều quốc gia từng kiểm soát địa điểm có cấp bậc [target_location.GetRank.GetName] này, vốn giữ vị trí chiến lược quan trọng, giúp họ củng cố quyền chi phối đối với toàn vùng rộng lớn quanh sông Danube. Quyền kiểm soát [target_location.GetNameWithNoTooltip] của [ROOT.GetCountry.GetAdjective] chấm dứt vào năm 1319, khi [target_location.GetRank.GetNameWithNoTooltip] bị [target_country.GetName] chiếm giữ. Nay, khi đã thiết lập liên minh với họ, có lẽ ta nên gửi [target_country.GetNameWithNoTooltip] một lời đề nghị: đổi vàng lấy [target_location.GetNameWithNoTooltip]. Nhiều người vẫn hy vọng có thể thương lượng để đưa [target_location.GetNameWithNoTooltip] trở về, bởi việc nhượng lại địa điểm này cho một đồng minh sẽ không làm phương hại đến an ninh của [target_country.GetNameWithNoTooltip]."
+ flavor_hun_ser.1000.a: "Ta chẳng có gì để mất."
+ flavor_hun_ser.1000.b: "Chớ nên làm vậy."
+ flavor_hun_ser.1000.a.tt: "Ta sẽ gửi [target_country.GetNameWithNoTooltip] lời đề nghị trao [target_location.GetNameWithNoTooltip] để đổi lấy vàng. Nếu họ chấp thuận, những điều sau đây sẽ diễn ra:"
+ 
+ flavor_hun_ser.1001.title: "Đề nghị về [target_location.GetNameWithNoTooltip]"
+ flavor_hun_ser.1001.desc: "Một đề nghị đáng chú ý từ các đồng minh [from_country.GetAdjective] của ta vừa được trình lên [ROOT.GetCountry.GetGovernment.GetCourtTitle]. [from_country.GetNameWithNoTooltip] yêu cầu trao trả địa điểm [target_location.GetRank.GetName] mang tên [target_location.GetName] cùng vùng phụ cận cho [from_country.GetNameWithNoTooltip], bởi [target_location.GetRank.GetNameWithNoTooltip] này từng thuộc về họ trước năm 1319, và họ vẫn xem mình là chủ nhân chính đáng. Họ lập luận rằng việc nhượng lại [target_location.GetRank.GetNameWithNoTooltip] cho một đồng minh sẽ không làm phương hại đến an ninh quốc gia ta."
+ flavor_hun_ser.1001.a: "Đó là một thỏa thuận tốt."
+ flavor_hun_ser.1001.b: "Không thể chấp nhận!"
+ flavor_hun_ser.1001.a.tt: "Ta sẽ chuyển giao quyền kiểm soát [target_location.GetNameWithNoTooltip] cho [from_country.GetNameWithNoTooltip]."
+ 
+ flavor_hun_ser_response_common: "Phản hồi về đề nghị đổi [target_location.GetName] lấy vàng vừa được trình lên [ROOT.GetCountry.GetGovernment.GetCourtTitle] tại kinh đô [ROOT.GetCountry.GetCapital.GetName]."
+ flavor_hun_ser.1002.title: "[target_country.GetNameWithNoTooltip] chấp thuận hoàn trả [target_location.GetNameWithNoTooltip]"
+ flavor_hun_ser.1002.desc: "$flavor_hun_ser_response_common$ May thay, các đồng minh [target_country.GetAdjective] đã chấp thuận đề nghị, và [target_location.GetNameWithNoTooltip] một lần nữa nằm dưới quyền kiểm soát của [ROOT.GetCountry.GetAdjective]."
+ flavor_hun_ser.1002.a: "Tuyệt diệu!"
+ 
+ flavor_hun_ser.1003.title: "[target_country.GetNameWithNoTooltip] từ chối hoàn trả [target_location.GetNameWithNoTooltip]"
+ flavor_hun_ser.1003.desc: "$flavor_hun_ser_response_common$ Đáng tiếc, các đồng minh [target_country.GetAdjective] đã khước từ đề nghị, và [target_location.GetNameWithNoTooltip] vẫn nằm dưới quyền kiểm soát của họ."
+ flavor_hun_ser.1003.a: "Ít ra ta cũng đã thử..."
+ flavor_hun_ser.1003.b: "Ta sẽ dùng vũ lực chiếm lấy [target_location.GetNameWithNoTooltip]!"
+ flavor_hun_ser.1003.b.entry: "Ta sẽ dùng vũ lực chiếm lấy địa điểm này!"
