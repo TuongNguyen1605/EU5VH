@@ -356,7 +356,7 @@
  flavor_dlh.54.b: "Nếu không có bằng chứng xác thực hơn, việc tống giam có thể là hành động chuyên quyền."
 
  flavor_dlh.55.title: "Người nắm giữ [ShowLawNameWithNoTooltip('iqta_law')] không đạt định mức"
- flavor_dlh.55.desc: "Một người thu thuế của chúng ta, [target_character.GetName], được báo cáo là không hoàn thành định mức thuế [target_character.GetHerHis]. Không thể thu đủ vàng để đáp ứng yêu cầu của triều đình, [target_character.GetShortNameWithNoTooltip] lo sợ cho [target_character.GetHerHis] tính mạng vì lời đồn rằng [ShowModifier('dlh_the_mad_sultan')] sẽ trừng trị tàn bạo những kẻ làm việc kém hiệu quả. Bị dồn vào tình thế tuyệt vọng, [target_character.GetShortNameWithNoTooltip] đã cầm vũ khí tại tỉnh [target_character.GetHerHis] [target_province.GetName], chống lại [target_character2.GetName]."
+ flavor_dlh.55.desc: "Một người thu thuế của chúng ta, [target_character.GetName], được báo cáo là không đạt định mức thuế của [target_character.GetHerHis]. Không thể thu đủ vàng để đáp ứng yêu cầu của triều đình, [target_character.GetShortNameWithNoTooltip] lo sợ cho tính mạng của [target_character.GetHerHis] vì lời đồn rằng [ShowModifier('dlh_the_mad_sultan')] sẽ trừng trị tàn bạo những kẻ làm việc kém hiệu quả. Bị dồn vào tình thế tuyệt vọng, [target_character.GetShortNameWithNoTooltip] đã cầm vũ khí tại địa hạt của [target_character.GetHerHis], thuộc tỉnh [target_province.GetName], chống lại [target_character2.GetName]."
  flavor_dlh.55.a: "Chúng ta sẽ xóa sổ [target_character.GetHerHim] khỏi cõi đời!"
  flavor_dlh.55.b: "Hãy thử thương lượng với [target_character.GetNameWithNoTooltip]."
 
