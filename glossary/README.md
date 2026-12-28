@@ -575,3 +575,29 @@ Ghi chú nguồn: *Philosophical Transactions* là nhan đề riêng của tạp
 | Scientific society | **Hội khoa học** – tổ chức quy tụ học giả và người nghiên cứu nhằm trao đổi, phát triển tri thức khoa học. |
 
 Ghi chú ngữ cảnh: trong event 201, “royal touch” là nghi lễ chữa bệnh gắn với quan niệm quyền lực thiêng liêng của quân chủ; “scrofula” được gọi là **bệnh tràng nhạc** để giữ sắc thái lịch sử. Trong event 203, *haberdasheries*, *glovers* và *boutiques* đều chỉ cửa hiệu trên cầu, không chỉ nghề nghiệp của người bán hàng.
+
+## 46. Quyết định thuật ngữ – England flavor (events 206–211)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Mistress (royal) | **Sủng nhân** – người tình được quân vương sủng ái; phân biệt với Vương hậu. |
+| Stage actress | **Nữ diễn viên sân khấu** – diễn viên chuyên biểu diễn trên sân khấu. |
+| Stage presence | **Phong thái biểu diễn** – sức cuốn hút và khả năng làm chủ sân khấu. |
+| Royal entertainment | **Giải trí trong cung đình** – hoạt động biểu diễn phục vụ quân vương và triều đình. |
+| Gadget Wizard | **Bậc thầy chế tác** – cách gọi tán dương nhà phát minh, không dịch sát thành pháp sư. |
+| Contraption | **Cỗ máy kỳ lạ** – thiết bị cơ khí độc đáo, chưa phổ biến. |
+| Submersible | **Tàu lặn** – phương tiện có thể lặn dưới nước; phân biệt với **Submarine → Tàu ngầm** khi chỉ loại tàu nói chung. |
+| Fathom | **Sải** – đơn vị đo chiều sâu; hai đến ba sải trong event 207. |
+| Maiden Voyage | **Chuyến hải hành đầu tiên** – chuyến thử nghiệm đầu tiên của phương tiện đường thủy. |
+| Frost Fair | **Hội chợ Băng giá** – hội chợ tổ chức trên mặt sông Thames đóng băng. |
+| Stall (market) | **Quầy hàng** – quầy bán hàng dựng tại hội chợ. |
+| Makeshift bridge | **Cầu tạm** – cây cầu dựng tạm để vượt qua sông đóng băng. |
+| Ice skating | **Trượt băng** – hoạt động giải trí trên mặt băng. |
+| Sledding | **Trượt xe kéo** – hoạt động trượt bằng xe kéo trên băng. |
+| Steam-powered | **Chạy bằng hơi nước** – mô tả thiết bị sử dụng năng lượng hơi nước. |
+| Patent (application) | **Bằng sáng chế** – trong câu nộp đơn, diễn đạt là “nộp đơn xin cấp bằng sáng chế”. |
+| Pump (machine) | **Máy bơm** – thiết bị dùng để bơm nước. |
+| Mine drainage | **Thoát nước hầm mỏ** – việc bơm nước ra khỏi hầm mỏ. |
+| Prototype | **Nguyên mẫu** – mẫu thử dùng cho nghiên cứu và cải tiến tiếp theo. |
+| Quick wit | **Trí ứng đối lanh lẹ** – khả năng đối đáp nhanh trí của Eleanor Gwyn. |
+| Comic performance | **Màn diễn hài** – tiết mục biểu diễn mang tính hài hước. |
