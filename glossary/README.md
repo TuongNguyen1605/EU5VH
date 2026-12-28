@@ -268,66 +268,11 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
 
-
-## 26. Quyết định thuật ngữ – England flavor, events 66–73 (đã Approved)
-
-Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc thiết chế pháp lý của thợ mỏ thiếc, lịch sử văn học và triết học Trung đại, địa lý hàng hải, luật huy hiệu và xung đột quyền lực giữa quân chủ với giới quý tộc.
+## 29. Quyết định thuật ngữ – England flavor (events 91–96)
 
 | Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
 |---|---|
-| Stannary Court | **Tòa án Stannary** khi chỉ thiết chế pháp lý và hành chính dành cho cộng đồng thợ mỏ thiếc tại Cornwall và Devon. |
-| Commercialization | **Thương mại hóa** khi chỉ quá trình hoạt động sản xuất hoặc khai thác ngày càng vận hành theo cơ chế thương mại. |
-| Occam's Razor | **Dao cạo Occam**, nguyên tắc ưu tiên lời giải thích đơn giản nhất có đủ sức giải thích hiện tượng. |
-| Philological studies | **Bác ngữ học** khi chỉ lĩnh vực nghiên cứu ngôn ngữ, văn bản và lịch sử ngôn ngữ theo truyền thống philology. |
-| Patron (scholar) | **Người bảo trợ** khi chỉ cá nhân hỗ trợ học giả hoặc người sáng tác bằng nguồn lực và sự hậu thuẫn. |
-| Separation of Church and State | **Sự tách biệt Giáo hội và Nhà nước** khi chỉ nguyên tắc phân định thiết chế tôn giáo với quyền lực nhà nước. |
-| Silting | **Sự bồi lắng** khi chỉ quá trình trầm tích tích tụ làm nông luồng lạch hoặc cửa cảng. |
-| Coat of arms | **Gia huy** khi chỉ biểu trưng huy hiệu gắn với một cá nhân hoặc gia tộc. |
-| Armorial bearings | **Huy hiệu** khi chỉ các biểu trưng và dấu hiệu huy chương; có thể chỉ hệ thống huy hiệu nói chung. |
-| Formal complaint | **Đơn khiếu nại chính thức** khi chỉ văn bản khởi xướng việc phân xử tranh chấp. |
-| Monetary settlement | **Khoản dàn xếp bằng tiền** khi chỉ khoản tiền dùng để giải quyết tranh chấp thay cho phán quyết theo hướng phân xử một bên. |
-| Lords Appellant | **Nhóm Lãnh chúa Kháng cáo**, tên gọi nhóm quý tộc đối lập với các cận thần của Richard II; không hiểu là một cơ quan xét xử. |
-| Appeal (medieval legal procedure) | **Thủ tục truy tố** trong ngữ cảnh pháp lý Trung đại của sự kiện này: thủ tục khởi động việc truy tố người bị cáo buộc, không phải kháng cáo bản án theo nghĩa hiện đại. |
-| Nepotism | **Chủ nghĩa gia đình trị** khi chỉ việc ưu ái, trao chức vụ hoặc quyền lợi cho thân thuộc. |
-| Peers (Parliament) | **Các quý tộc** khi chỉ những thành viên quý tộc có địa vị trong Nghị viện. |
-| Merciless Parliament | **Nghị viện Tàn nhẫn**, tên gọi lịch sử của kỳ họp Nghị viện dưới triều Richard II. |
-
-## 27. Quyết định thuật ngữ – England flavor, events 74–83 (đã Approved)
-
-Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc lịch sử quân sự và khí hậu, xung đột giữa giới học đường với cư dân đô thị, âm mưu chính trị thời Trung đại, lễ Hiển Linh và sự phát triển của quần vợt.
-
-| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
-|---|---|
-| Black Monday | **Ngày thứ Hai Đen tối**, tên gọi trận bão mưa đá dữ dội gây tổn thất cho quân đội Anh năm 1360; không liên quan đến khủng hoảng tài chính hiện đại. |
-| St Scholastica Day Riot | **Bạo loạn ngày lễ Thánh Scholastica**, cuộc xung đột lịch sử giữa sinh viên Đại học Oxford và cư dân thị trấn. |
-| Emissary | **Sứ giả**, người được cử đi truyền đạt tin tức hoặc thực hiện nhiệm vụ; không mặc định là đại sứ có tư cách ngoại giao chính thức. |
-| Establishment (political) | **Giới cầm quyền / thiết chế hiện hữu** khi chỉ cơ cấu quyền lực đang nắm ưu thế; trong event 76, dùng **giới cầm quyền trước đây**. |
-| The Whispers of the Halls | **Lời thì thầm trong cung điện**, tiêu đề sự kiện về tin đồn âm mưu trong triều đình. |
-| The Covert Insurrection | **Cuộc nổi dậy bí mật**, chỉ âm mưu nổi dậy được chuẩn bị kín đáo. |
-| Feast of Epiphany | **Lễ Hiển Linh**, ngày lễ Kitô giáo kỷ niệm việc Ba đạo sĩ đến thăm Chúa Hài Đồng. |
-| Magi | **Ba đạo sĩ**, chỉ các nhà thông thái trong câu chuyện Giáng Sinh; không dịch thành **pháp sư**. |
-| Epiphany Rising | **Khởi nghĩa Hiển Linh**, tên gọi cuộc nổi dậy lịch sử gắn với dịp Lễ Hiển Linh. |
-| Coup d'État | **Đảo chính**, hành động dùng lực lượng để bắt giữ hoặc lật đổ người đứng đầu chính quyền. |
-| Men-at-arms | **Binh sĩ vũ trang**, chiến binh thời Trung đại được trang bị vũ khí và giáp trụ; không mặc định là lính đánh thuê. |
-| Little Ice Age | **Tiểu Băng hà**, giai đoạn khí hậu lạnh kéo dài trong lịch sử. |
-| Chalk the door | **Viết dấu phấn lên cửa**, phong tục dịp Lễ Hiển Linh, thường ghi ký hiệu và năm bằng phấn để cầu phúc cho gia đình. |
-
-## 28. Quyết định thuật ngữ – England flavor, events 84–90 (đã Approved)
-
-Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc lịch sử tiền tệ, hoạt động hành hương và bác ái Kitô giáo, biên niên sử Trung đại, thủ tục pháp lý và phong trào nổi dậy xứ Wales.
-
-| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
-|---|---|
-| Florin (currency) | **Đồng florin**, chỉ đồng tiền florin được sử dụng trong thương mại châu Âu; không dịch thành tên đơn vị tiền tệ hiện đại tương đương. |
-| Gold Florin | **Đồng florin vàng**, tên loại tiền vàng được đúc tại Anh dưới triều Edward III. |
-| Hospice | **Nhà lưu trú hành hương** khi chỉ cơ sở lịch sử đón tiếp và chăm sóc khách hành hương; tránh cách hiểu là bệnh viện hiện đại. |
-| Plenary indulgence | **Ân xá toàn phần**, phân biệt với **Ân xá** dùng cho *Indulgence* nói chung. |
-| Rosary | **Tràng hạt Mân Côi**, vật dụng cầu nguyện trong truyền thống Công giáo. |
-| Universal history | **Lịch sử thế giới**, chỉ lối biên soạn lịch sử bao quát toàn thể thế giới đã biết. |
-| Benedictine monk | **Tu sĩ dòng Biển Đức**, thành viên dòng tu theo tu luật Thánh Biển Đức. |
-| Chronicler | **Nhà chép sử**, người biên soạn hoặc ghi chép các sự kiện theo lối biên niên. |
-| Glyndŵr Rising | **Khởi nghĩa Glyndŵr**, tên gọi cuộc nổi dậy do Owain Glyndŵr lãnh đạo tại Wales đầu thế kỷ XV. |
-| Levy troops | **Trưng tập quân**, chỉ việc huy động người vào phục vụ quân sự. |
-| Appeal to the law courts | **Đệ đơn lên tòa án**, chỉ việc đưa vụ việc đến cơ quan xét xử; phân biệt với *Appeal (medieval legal procedure)* → **Thủ tục truy tố**. |
-| The Polychronicon | Giữ nguyên tên tác phẩm, in nghiêng; không Việt hóa nhan đề riêng. |
-
+| Tripartite Indenture | **Khế ước Tam phân** – văn kiện thỏa thuận phân chia lãnh thổ thành ba phần; phân biệt với Treaty → Hiệp ước. |
+| Lector | **Giảng sư** – người đảm nhiệm việc giảng dạy trong môi trường học thuật hoặc tôn giáo thời Trung đại. |
+| Glazier | **Thợ lắp kính** – người gia công và lắp kính; phân biệt với stained glass artist → Nghệ nhân kính màu. |
+| Saracen (Ottoman context) | **Quân Ottoman** – dùng khi văn cảnh lịch sử xác định rõ đối tượng là lực lượng Ottoman; không áp dụng máy móc cho mọi lần xuất hiện của Saracen. |
