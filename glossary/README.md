@@ -276,3 +276,14 @@ Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgravia
 | Lector | **Giảng sư** – người đảm nhiệm việc giảng dạy trong môi trường học thuật hoặc tôn giáo thời Trung đại. |
 | Glazier | **Thợ lắp kính** – người gia công và lắp kính; phân biệt với stained glass artist → Nghệ nhân kính màu. |
 | Saracen (Ottoman context) | **Quân Ottoman** – dùng khi văn cảnh lịch sử xác định rõ đối tượng là lực lượng Ottoman; không áp dụng máy móc cho mọi lần xuất hiện của Saracen. |
+
+## 30. Quyết định thuật ngữ – England flavor (events 97–103)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Common tongue | **Tiếng phổ thông** – ngôn ngữ được đông đảo dân chúng sử dụng; trong sự kiện này đối lập với tiếng Latin của giới giáo sĩ và học giả. |
+| Gospel | **Phúc Âm** – lời giảng và giáo huấn về Chúa Kitô; phân biệt với Bible → Kinh Thánh. |
+| Remains (human remains) | **Hài cốt** – di hài của người đã khuất. |
+| Exhume | **Khai quật hài cốt** – đào hài cốt khỏi nơi chôn cất; diễn đạt đầy đủ đối tượng trong ngữ cảnh này. |
+| High Sheriff | **Quan trưởng hạt** – chức vụ công quyền cấp hạt trong lịch sử Anh. |
+
