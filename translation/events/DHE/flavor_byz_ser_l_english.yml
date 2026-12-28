@@ -9,7 +9,7 @@
 
  flavor_byz_ser.2.title: "$flavor_byz_ser.1.title$"
  flavor_byz_ser.2.entry: "$flavor_byz_ser.2.title$"
- flavor_byz_ser.2.desc: "Vùng [ShowProvinceDefinitionName('vardar_province')], từng thuộc về [ROOT.GetCountry.GetLongName] hùng mạnh, đã rơi vào tay những kẻ man di từ lâu. Nay, sau nhiều thập niên, chúng ta có thể có cơ hội thu hồi vùng đất ấy nhờ một đồng minh khó ngờ tới.\n\n[target_character.GetName] đang cai trị [origin_country.GetName] với tư cách một đại thần [target_country.GetAdjective], dường như đã biết sắp xếp [target_character.GetHerHis] các ưu tiên đâu vào đấy. Tuy trên danh nghĩa vẫn trung thành với [target_country.GetLongNameWithNoTooltip], mật thám của chúng ta báo rằng lòng trung thành của [target_character.GetHerHis] rất dễ lung lay, và [target_character.GetSheHe] có thể bị lôi kéo về phía chúng ta bằng vài thủ đoạn kín đáo."
+flavor_byz_ser.2.desc: "Vùng [ShowProvinceDefinitionName('vardar_province')], từng thuộc về [ROOT.GetCountry.GetLongName] hùng mạnh, đã rơi vào tay những kẻ man di từ lâu. Nay, sau nhiều thập niên, chúng ta có thể có cơ hội thu hồi vùng đất ấy nhờ một đồng minh khó ngờ tới.\n\n[target_character.GetName] đang cai trị [origin_country.GetName] với tư cách một đại thần [target_country.GetAdjective], dường như đã sắp xếp các ưu tiên [target_character.GetHerHis] đâu vào đấy. Tuy trên danh nghĩa vẫn trung thành với [target_country.GetLongNameWithNoTooltip], mật thám của chúng ta báo rằng lòng trung thành [target_character.GetHerHis] rất dễ lung lay, và [target_character.GetSheHe] có thể bị lôi kéo về phía chúng ta bằng vài thủ đoạn kín đáo."
  flavor_byz_ser.2.a: "Hãy dùng vàng bạc mua chuộc [target_character.GetHerHim]!"
  flavor_byz_ser.2.a.entry: "Hãy dùng vàng bạc mua chuộc y!"
 
