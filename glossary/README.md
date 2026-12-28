@@ -309,3 +309,25 @@ Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ 
 | Bestowed to the heir | **Trao cho người kế vị** khi tước hiệu được ban/truyền cho người kế vị. |
 
 Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
+
+## 58. Quyết định thuật ngữ – Knights Hospitaller và Papal States (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_kni_pap_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh Thập tự chinh Smyrna, hoạt động cướp biển tại biển Aegea và việc nhượng lại lãnh thổ ở Tây Anatolia:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Crusade | **Thập tự chinh**; cuộc viễn chinh quân sự mang danh nghĩa tôn giáo của Kitô giáo. |
+| Smyrniote Crusade | **Thập tự chinh Smyrna**; tên gọi sự kiện lịch sử gắn với Smyrna. |
+| Crusader Fervor | **Nhiệt huyết Thập tự chinh**; modifier chỉ tinh thần thúc đẩy cuộc Thập tự chinh. |
+| Holy War | **Thánh chiến**; phân biệt với **Thập tự chinh**, vốn chỉ một loại chiến dịch cụ thể. |
+| Piracy / Pirate | **Nạn cướp biển / hải tặc**; lần lượt chỉ hoạt động và người thực hiện. |
+| Shipping | **Hoạt động hàng hải**; chỉ hoạt động tàu thuyền và vận tải đường biển. |
+| Cession (territorial) | **Sự nhượng lại**; việc chuyển giao lãnh thổ từ chủ thể đang nắm giữ sang chủ thể khác. |
+| Grant (territorial) | **Sự ban tặng**; việc trao lãnh thổ như một ân huệ/biếu tặng, không hàm ý mua bán. |
+| Holy Military Order | **Dòng Hiệp sĩ Quân sự**; tổ chức quân sự-tu trì Kitô giáo. |
+| Christendom | **Kitô giới**; cộng đồng các quốc gia và tín hữu Kitô giáo, không đồng nhất với một quốc gia hay giáo hội riêng lẻ. |
+| Piety | **Lòng mộ đạo**; thái độ sùng kính và tận tâm với tôn giáo. |
+| Frontier of Christendom | **Biên cương Kitô giới**; vùng biên viễn tiếp giáp hoặc bảo vệ thế giới Kitô giáo. |
+| Scourge | **Tai họa**; cách nói hình tượng chỉ mối họa kéo dài do hải tặc gây ra. |
+
+Ghi chú: **Envoy**, **Bailiff**, **Admiral** và **Acquisition (territorial)** đã có cách dịch trong glossary hiện hành; tiếp tục áp dụng lần lượt **Sứ giả**, **Trưởng trấn**, **Đô đốc** và **Sự thâu nhận**.
