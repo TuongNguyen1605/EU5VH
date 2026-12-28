@@ -1149,7 +1149,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  flavor_eng.152.tt3: "Ông buôn lậu nô lệ trái phép đến [slave_selling_location.GetName], khiến [slave_selling_location.GetOwner.GetName] phẫn nộ"
  flavor_eng.152.b: "Ta không muốn dính líu."
  flavor_eng.152.historical_info: "John Hawkins được xem là thương nhân người Anh đầu tiên thu lợi từ Thương mại tam giác. Trong thập niên 1560, ông thành công lách lệnh cấm vận thương mại của Tây Ban Nha đối với Anh và bán nhiều nô lệ cho các thuộc địa tại vùng Caribe, nhờ đó trở nên giàu có. Ông cũng tham gia một số trận hải chiến trọng yếu, trong đó có chiến thắng trước Hạm đội Armada Tây Ban Nha, khi ông giữ chức Phó đô đốc hạm đội Anh."
- flavor_eng.153.title: "Đoàn tùy tùng của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
+ flavor_eng.153.title: "Đoàn kịch của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
  flavor_eng.153.entry: "$flavor_eng.153.title$"
  flavor_eng.153.desc: "Một đoàn kịch mong muốn dàn dựng các vở diễn dưới sự bảo trợ của [ROOT.GetCountry.GetGovernment.GetRuler.GetName]. Những buổi biểu diễn sẽ góp phần phát triển nghệ thuật sân khấu và văn học, đồng thời mang lại thú tiêu khiển cho [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Các vở kịch có thể thuộc nhiều thể loại, từ hài kịch, bi kịch đến chính kịch lịch sử."
  flavor_eng.153.a: "Sân khấu thuộc về các ngươi."
