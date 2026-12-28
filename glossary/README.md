@@ -267,3 +267,25 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 | Colony | **Thuộc địa** khi chỉ lãnh thổ cai trị; **khu định cư** khi nhấn mạnh nơi định cư (xem §8) — nên không đưa "khu định cư" vào cột `avoid` của *Colony*. |
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
+
+
+## 18. Quyết định thuật ngữ – England flavor: bổ sung (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các cách dịch và phân biệt dưới đây được phê duyệt để áp dụng trong toàn bộ tệp:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Heresy / Heretic | **Dị giáo / kẻ dị giáo** khi chỉ giáo lý hoặc người bị xem là đi ngược giáo lý chính thống của Giáo hội. |
+| Enclosure | **Phong trào rào đất** khi chỉ phong trào lịch sử; **rào đất** khi chỉ hành động rào kín đất công hoặc đất canh tác. |
+| Landowner | **Địa chủ** khi chỉ tầng lớp hoặc cá nhân sở hữu đất đai trong quan hệ kinh tế – xã hội nông thôn; tránh dùng **chủ đất** làm cách dịch mặc định. |
+| Tenant farmer | **Tá điền** khi chỉ người canh tác đất thuộc quyền sở hữu của người khác. |
+| Poll tax | **Thuế thân** khi chỉ sắc thuế đánh trực tiếp trên đầu người. |
+| Ordinance | **Sắc lệnh** khi chỉ văn bản quy phạm do nhà vua hoặc chính quyền ban hành; trong *Ordinance of Laborers* dùng **Sắc lệnh về Người lao động**. |
+| Laborer | **Người lao động** khi chỉ tầng lớp lao động trong bối cảnh luật lệ tiền công và thiếu hụt nhân lực. |
+| Serfdom | **Chế độ nông nô** khi chỉ chế độ lệ thuộc thân phận và nghĩa vụ của nông dân trong trật tự phong kiến; phân biệt với **Nông nô** là giá trị xã hội trong glossary. |
+| Justice of the Peace | **Thẩm phán hòa giải** khi chỉ chức vụ tư pháp địa phương có nhiệm vụ duy trì trật tự và giải quyết khiếu kiện nhỏ. |
+| Admiralty | **Bộ Hải quân** khi chỉ thiết chế chỉ huy và quản lý hải quân; *Board of Admiralty* dịch là **Hội đồng Hải quân**. |
+| Privateer | **Tàu tư lược** khi chỉ con tàu theo thuật ngữ hiện có; **tư nhân vũ trang được cấp phép** khi chỉ cá nhân được nhà nước cấp phép đánh phá tàu thuyền đối phương. |
+| Charter | **Hiến chương** khi chỉ văn kiện ban cấp quyền và quy định địa vị pháp lý; động từ *to charter* trong ngữ cảnh thuê tàu/phương tiện dịch theo hành động **thuê**. |
+| Prerogative | **Đặc quyền quân chủ** khi chỉ quyền riêng thuộc quân chủ, đặc biệt là quyền được thực thi theo vương quyền. |
+
