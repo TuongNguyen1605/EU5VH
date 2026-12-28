@@ -375,3 +375,24 @@ Ghi chú về *Privateer*: trong event 136 và 138, từ này chỉ **người t
 | Levant | **Levant (vùng Đông Địa Trung Hải)** – vùng địa lý lịch sử ở phía đông Địa Trung Hải; giữ tên Levant trong tên công ty và địa danh lịch sử. |
 
 Ghi chú: Trong event 141, *voice* ở cụm “original voice” chỉ phong cách/cá tính âm nhạc riêng, không phải thuật ngữ **Bè thanh nhạc**. Thuật ngữ này chỉ áp dụng cho *voice* trong ngữ cảnh cấu trúc hợp xướng của event 142.
+
+## 37. Quyết định thuật ngữ – England flavor (events 147–153)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Bullion | **Kim loại quý dạng thỏi** – vàng hoặc bạc ở dạng thỏi/nguyên liệu dùng để đúc tiền; không nhầm với tiền xu đã lưu hành. |
+| Coinage | **Việc đúc tiền** – hoạt động sản xuất tiền xu; nếu source dùng từ này để chỉ hệ thống tiền tệ hoặc tiền xu nói chung, diễn đạt theo ngữ cảnh. |
+| Debasement | **Hạ hàm lượng kim loại quý** – giảm tỷ lệ vàng hoặc bạc trong đồng tiền nhưng có thể vẫn giữ nguyên mệnh giá; không đồng nhất với việc tiền mất giá do biến động thị trường. |
+| Great Debasement | **Đợt đại hạ giá tiền tệ** – tên gọi sự kiện chính sách hạ hàm lượng kim loại quý trong tiền xu Anh dưới triều Henry VIII; cần giải thích bản chất bằng ngữ cảnh, không hiểu đơn thuần là phá giá tỷ giá. |
+| Face value | **Mệnh giá** – giá trị danh nghĩa được ghi nhận của đồng tiền, phân biệt với giá trị kim loại quý thực tế chứa trong đồng tiền. |
+| Old Coppernose | Giữ nguyên **Old Coppernose** – biệt danh của Henry VIII, bắt nguồn từ việc lớp bạc trên đồng tiền bị mòn ở phần mũi nhô trong chân dung nhà vua; không dịch sát từng chữ. |
+| Triangle Trade | **Thương mại tam giác** – mạng lưới thương mại xuyên Đại Tây Dương nối châu Âu, châu Phi và châu Mỹ; trong event 152 gắn với hoạt động buôn bán nô lệ. |
+| Seafarer | **Nhà hàng hải** – người đi biển, có kinh nghiệm hoặc chuyên môn hàng hải; không mặc định là nhà thám hiểm. |
+| Naval commander | **Chỉ huy hải quân** – người chỉ huy lực lượng hoặc hoạt động hải quân; phân biệt với chức danh quân hàm cụ thể như Đô đốc. |
+| Playing company | **Đoàn kịch** – tổ chức chuyên nghiệp gồm các diễn viên cùng biểu diễn dưới sự bảo trợ hoặc quản lý chung; không dịch là công ty theo nghĩa doanh nghiệp hiện đại. |
+| Playhouse | **Nhà hát** – công trình cố định dành cho biểu diễn sân khấu; phân biệt với *stage* là sân khấu hoặc bục diễn. |
+| Production (theatrical) | **Vở diễn** – tác phẩm được dàn dựng để biểu diễn; không dùng nghĩa sản xuất công nghiệp. |
+| Stage | **Sân khấu** – không gian hoặc bục dành cho diễn xuất; trong câu mời đoàn kịch biểu diễn có thể diễn đạt tự nhiên là “Sân khấu thuộc về các ngươi”. |
+| Provisional stage | **Sân khấu tạm** – địa điểm/bục biểu diễn được dựng tạm thời, phân biệt với nhà hát cố định. |
+
+Các thuật ngữ trên được phê duyệt cho events 147–153. Riêng *Debasement* và *Great Debasement* phải giữ rõ sự khác biệt giữa cơ chế hạ hàm lượng kim loại quý trong đồng tiền và tên gọi lịch sử của chính sách dưới triều Henry VIII.
