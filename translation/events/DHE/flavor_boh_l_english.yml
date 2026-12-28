@@ -45,7 +45,7 @@
  flavor_boh.8.b: "Chúa sẽ ở bên chúng ta!"
  boh_lutheran_king: "Vua Luther ngự trên ngai"
  flavor_boh.9.title: "[GetCountry('BOH').GetNameWithNoTooltip] có [GetCountry('BOH').GetGovernment.GetRulerTitle] [ShowReligionAdjectiveWithNoTooltip('hussite')]"
- flavor_boh.9.desc: "Một [GetCountry('BOH').GetGovernment.GetRulerTitle] mới đã bắt đầu triều đại tại [GetCountry('BOH').GetLongName], dưới quyền cai trị của [target_character.GetName]. Hẳn đã bị quỷ dữ cám dỗ, [target_character.GetName] chọn theo đức tin dị giáo [ShowReligionAdjective('hussite')], công khai thách thức mọi lẽ chính đáng. Hồng y đoàn xem đây là sự xúc phạm đối với [ShowReligionNameWithNoTooltip('catholic')] và đích thân [ROOT.GetCountry.GetGovernment.GetRuler.GetName]."
+ flavor_boh.9.desc: "Một [GetCountry('BOH').GetGovernment.GetRulerTitle] mới đã bắt đầu thời kỳ trị vì của [target_character.GetHerHis] tại [GetCountry('BOH').GetLongName]. Hẳn đã bị quỷ dữ cám dỗ, [target_character.GetName] chọn theo đức tin dị giáo [ShowReligionAdjective('hussite')], công khai thách thức mọi lẽ chính đáng. Hồng y đoàn xem đây là sự xúc phạm đối với [ShowReligionNameWithNoTooltip('catholic')] và đích thân [ROOT.GetCountry.GetGovernment.GetRuler.GetName]."
  flavor_boh.9.a: "Chúng ta phải lên án [target_character.GetNameWithNoTooltip] cùng gia tộc [target_character.GetHerHis]."
  flavor_boh.9.a.entry: "Chúng ta phải lên án hắn cùng gia tộc."
  boh_heretic_hussite: "Kẻ dị giáo Hussite"
