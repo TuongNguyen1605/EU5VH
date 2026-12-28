@@ -413,3 +413,22 @@ Các thuật ngữ trên được phê duyệt cho events 147–153. Riêng *Deb
 | Golden Speech | **Diễn văn Vàng** – tên gọi bài diễn văn Elizabeth I đọc trước Nghị viện năm 1601; dùng như tên riêng của sự kiện lịch sử. |
 
 Các thuật ngữ trên được phê duyệt cho events 154–160. Giữ nguyên nhan đề riêng *Romeo and Juliet*, *De Magnete* và *A Counterblaste to Tobacco*; bản dịch trong văn xuôi có thể giải nghĩa nội dung khi cần.
+
+## 39. Quyết định thuật ngữ – England flavor (events 161–167)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Flight of the Earls | **Cuộc lưu vong của các Bá tước** – sự kiện lịch sử năm 1607, khi các thủ lĩnh và quý tộc Gaelic rời Ireland; không dịch sát thành “chuyến bay”. |
+| Wharf (raised-earth structure) | **Bến tàu đắp cao** – kết cấu bến ven sông được đắp cao để nâng công trình khỏi mực nước lũ; diễn đạt đầy đủ theo ngữ cảnh thay vì hiểu là cầu tàu thông thường. |
+| Revetment | **Lớp kè gia cố** – lớp vật liệu bảo vệ mái bờ hoặc bờ đất trước xói lở và tác động của nước. |
+| Great Contract | **Đại Thỏa ước** – tên riêng của nỗ lực thỏa thuận tài chính giữa James I và Nghị viện; không dịch là “Hợp đồng lớn”. |
+| Wardship | **Quyền giám hộ phong kiến** – quyền của quân chủ đối với người thừa kế chưa thành niên và tài sản thừa kế theo chế độ phong kiến. |
+| Purveyance | **Quyền trưng dụng cung ứng** – quyền của Vương thất yêu cầu cung cấp hàng hóa, vật tư hoặc dịch vụ cho triều đình; không đồng nhất với quyền giám hộ. |
+| Impositions (royal revenue) | **Các khoản thu áp đặt** – những khoản thu do quân chủ đơn phương đặt ra; phân biệt với thuế quan thông thường khi ngữ cảnh yêu cầu. |
+| Astrolabe | **Thiên văn bàn** – dụng cụ đo và xác định vị trí thiên thể, từng được sử dụng trong thiên văn học và hàng hải. |
+| Sextant | **Kính lục phân** – dụng cụ đo góc, đặc biệt dùng trong hàng hải để xác định vị trí. |
+| Tidal surge | **Nước dâng do bão** – hiện tượng nước biển dâng cao bất thường do bão; không phải sóng thần. |
+| Mutiny | **Binh biến** – hành động tập thể của thủy thủ hoặc binh lính chống lại quyền chỉ huy; trong event 167 là cuộc binh biến trên tàu. |
+| Maroon (verb) | **Bỏ lại nơi hoang vắng** – cố ý bỏ người ở nơi hẻo lánh, không có phương tiện tự trở về; trong event 167 là hành động bỏ Henry Hudson và những người đi cùng tại vịnh Hudson. |
+
+Các thuật ngữ trên được phê duyệt cho events 161–167. Trong event 163, cụm *wharf of raised earth* được diễn đạt là **bến tàu đắp cao**; *revetments* là **lớp kè gia cố**. Hai thành phần không được nhập làm một. Trong event 164, **Đại Thỏa ước** là tên riêng của thỏa thuận lịch sử; *wardship*, *purveyance* và *impositions* là ba khái niệm pháp lý/tài chính riêng biệt.
