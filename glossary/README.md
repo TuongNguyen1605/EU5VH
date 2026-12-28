@@ -341,3 +341,16 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 | First Lord of the Treasury | **Đệ nhất Đại thần Ngân khố** khi chỉ chức vụ đứng đầu Ngân khố Anh. |
 | Chancellor of the Exchequer | **Đại thần Ngân khố** khi chỉ chức vụ phụ trách tài chính công và ngân sách quốc gia; phân biệt với Đệ nhất Đại thần Ngân khố. |
 
+## 22. England flavor – sự kiện 35–42
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Methuen Agreement | **Thỏa thuận Methuen** trong tên sự kiện; khi mô tả văn kiện lịch sử năm 1703 có thể dùng **Hiệp ước Methuen**. |
+| Gunpowder Plot | **Âm mưu Thuốc súng**, âm mưu năm 1605 nhằm ám sát James I và phá hủy Nghị viện. |
+| Social Contract | **Khế ước xã hội**, thuật ngữ triết học chính trị gắn với Hobbes và Locke. |
+| Free Market | **Thị trường tự do**, chỉ cơ chế trao đổi ít bị can thiệp bởi nhà nước. |
+| Natural Rights | **Quyền tự nhiên**, những quyền vốn có của con người, không phải quyền do nhà nước ban cấp. |
+| Political Economy | **Kinh tế chính trị**, lĩnh vực nghiên cứu quan hệ giữa kinh tế và tổ chức chính trị. |
+| Laissez-faire Capitalism | **Chủ nghĩa tư bản tự do kinh doanh**, có thể giữ nguyên *laissez-faire* khi cần nhấn mạnh thuật ngữ học thuật. |
+| Invisible Hand | **Bàn tay vô hình**, khái niệm kinh tế học gắn với Adam Smith. |
+
