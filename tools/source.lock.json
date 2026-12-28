@@ -14167,6 +14167,12 @@
 "conquistador.11.desc": "38d40af14a",
 "conquistador.11.title": "a3bb827ba4"
 },
+"events/culture/maghrebi_cultural_change_events_l_english.yml": {
+"maghrebi_cultural_change_events.1004.a": "8e606c3bf3",
+"maghrebi_cultural_change_events.1004.b": "dc3509d2bb",
+"maghrebi_cultural_change_events.1004.desc": "b3560b15fe",
+"maghrebi_cultural_change_events.1004.title": "c76e7feab7"
+},
 "events/diplomacy/border_friction_l_english.yml": {
 "border_friction.1.a": "18e3143243",
 "border_friction.1.b": "dcad8a0ca5",
