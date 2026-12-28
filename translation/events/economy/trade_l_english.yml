@@ -35,7 +35,7 @@
  trade.8.desc: "Với những quyền tự do rộng rãi mà ta đã ban cho giới thương nhân, rốt cuộc tình cảnh đã trở nên như thể người ta chẳng còn muốn làm lụng lương thiện nữa."
  trade.8.a: "Đây không hẳn là điều ta dự tính"
  trade.10.title: "Thiếu sự bảo hộ"
- trade.10.desc: "Quyết tâm theo đuổi tự do thương mại của ta đã khiến các thương nhân trong nước thất thế trước [rivals|e] từ những quốc gia khác. Việc [rival_country.GetName] chi phối [market|e] [ROOT.GetCountry.GetCapital.GetMarket.GetName] khiến ta vô cùng mất mặt."
+ trade.10.desc: "Quyết tâm theo đuổi tự do thương mại của ta đã khiến các thương nhân trong nước thất thế trước [rivals|e] từ những quốc gia khác. Việc [rival_country.GetName] chi phối thị trường [ROOT.GetCountry.GetCapital.GetMarket.GetName] [market|e] khiến ta vô cùng mất mặt."
  trade.10.a: "Thật không còn gì đáng hổ thẹn hơn"
  trade.11.title: "Thương nhân rời bỏ nghề"
  trade.11.desc: "Việc nới lỏng các hạn chế đối với thương nhân nước ngoài khiến một số nhà buôn trong nước cảm thấy họ không nhận được đủ sự trợ giúp từ Nhà nước, nên đã quyết định chuyển sang nghề khác."
