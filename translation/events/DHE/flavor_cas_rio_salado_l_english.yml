@@ -27,7 +27,7 @@
 
  flavor_cas_rio_salado.6.title: "Chuyến viếng thăm của [target_ruler.GetNameWithNoTooltip]"
  flavor_cas_rio_salado.6.entry: "Tu viện Guadalupe"
- flavor_cas_rio_salado.6.desc: "[target_ruler.GetName] đã viếng thăm [ShowBuildingTypeName('monastery')] tại [ShowLocationName('guadalupe')] để dâng [target_ruler.GetHerHis] lời tạ ơn Đức Mẹ Guadalupe vì chiến thắng trước quân dị giáo [GetCountry('MOR').GetAdjective] trong cuộc chiến giành [ShowLocationName('algeciras')]. Trong thời gian [target_ruler.GetHerHis] lưu lại [ShowBuildingTypeNameWithNoTooltip('monastery')], [target_ruler.GetHeShe] đã dâng tặng một số chiến lợi phẩm thu được trong trận quyết chiến và nâng cao địa vị của [ShowBuildingTypeNameWithNoTooltip('monastery')]."
+flavor_cas_rio_salado.6.desc: "[target_ruler.GetName] đã viếng thăm [ShowBuildingTypeName('monastery')] tại [ShowLocationName('guadalupe')] để dâng lời tri ân [target_ruler.GetHerHis] lên Đức Mẹ Guadalupe vì chiến thắng trước quân dị giáo [GetCountry('MOR').GetAdjective] trong cuộc chiến giành [ShowLocationName('algeciras')]. Trong thời gian lưu lại [target_ruler.GetHerHis] tại [ShowBuildingTypeNameWithNoTooltip('monastery')], [target_ruler.GetHeShe] đã dâng tặng một số chiến lợi phẩm thu được trong trận quyết chiến và nâng cao địa vị của [ShowBuildingTypeNameWithNoTooltip('monastery')]."
  flavor_cas_rio_salado.6.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_cas_rio_salado.6.a.entry: "$common_string_brilliant$"
  flavor_cas_rio_salado.6.b: "Ngân khố không thể chi trả khoản này."
