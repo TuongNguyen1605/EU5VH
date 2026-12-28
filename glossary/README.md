@@ -287,3 +287,25 @@ Phạm vi: `source/events/DHE/flavor_ire_l_english.yml`. Các thuật ngữ dư�
 | Officiate (ceremonies) | **Chủ trì**; dùng cho việc cử hành/chủ trì lễ đăng quang, hôn lễ và nghi lễ. |
 | Outmoded | **Lỗi thời**; chỉ tập tục hoặc quan niệm đã không còn phù hợp với thời đại. |
 
+
+
+## 57. Quyết định thuật ngữ – Dauphiné flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh việc chuyển nhượng Dauphiné (Viennois), quyền tự trị và địa vị của tước hiệu Dauphin:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Delphinal Statute | **Quy chế Dauphiné**; tên gọi văn kiện/quy chế gắn với Dauphiné. |
+| Dauphin title | **Tước hiệu Dauphin**; giữ nguyên danh xưng lịch sử Pháp, không dịch thành "Thái tử" trong ngữ cảnh này. |
+| Sale (territorial transaction) | **Việc chuyển nhượng**; dùng theo mục đã có trong glossary khi nói đến việc chuyển giao lãnh thổ theo thỏa thuận. |
+| Lands and titles | **Lãnh thổ và tước hiệu** khi chỉ các quyền cai trị và địa vị được chuyển nhượng cùng nhau. |
+| Exempted from taxation | **Được miễn thuế** khi chỉ điều kiện miễn nghĩa vụ thuế đối với lãnh thổ. |
+| Decrees (state) | **Sắc lệnh** khi chỉ các mệnh lệnh/quy định do Nhà nước ban hành. |
+| Bail out (financial) | **Cứu nguy về tài chính** khi chỉ việc giải quyết khó khăn tài chính hoặc gánh nợ cho một chủ thể; không dịch sát thành "bảo lãnh". |
+| Familial debt | **Nợ của gia tộc** khi chỉ khoản nợ do gia tộc để lại/thừa kế. |
+| Forfeit titles and rule | **Từ bỏ tước hiệu và quyền cai trị** khi chủ thể phải từ bỏ cả địa vị lẫn quyền cai trị lãnh địa. |
+| Junior partner (Personal union) | **Đối tác cấp dưới** khi chỉ vị thế của một quốc gia trong liên minh cá nhân. |
+| Personal union | **Liên minh cá nhân** khi hai quốc gia có chung quân chủ nhưng vẫn giữ tư cách chính trị riêng. |
+| Bestowed to the heir | **Trao cho người kế vị** khi tước hiệu được ban/truyền cho người kế vị. |
+
+Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
