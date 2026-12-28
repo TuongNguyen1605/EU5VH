@@ -1098,7 +1098,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
 
  flavor_eng.147.title: "Những chuyến thám hiểm của [walter_raleigh.GetNameWithNoTooltip]"
  flavor_eng.147.entry: "Những chuyến thám hiểm của Walter Raleigh"
- flavor_eng.147.desc: "Tân Thế giới đang được vẽ bản đồ bởi nhà thám hiểm khét tiếng [walter_raleigh.GetName], người đã rộng lòng tiếp tế cho các thuộc địa [ShowAreaName('southern_new_england_area')] của ta trên đường trở về [ROOT.GetCountry.GetName].\\n\\nĐoàn thám hiểm của ông có ít nhân lực nhưng được trang bị đầy đủ để tiếp tế cho một thuộc địa trong thời gian ngắn. Đáng tiếc, điều này cũng có nghĩa là chiến lợi phẩm thám hiểm vốn dành cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName] lại được phân phát cho dân định cư."
+ flavor_eng.147.desc: "Tân Thế giới đang được vẽ bản đồ bởi nhà thám hiểm khét tiếng [walter_raleigh.GetName], người đã rộng lòng tiếp tế cho các thuộc địa [ShowAreaName('southern_new_england_area')] của ta trên đường trở về [ROOT.GetCountry.GetName].\n\nĐoàn thám hiểm của ông có ít nhân lực nhưng được trang bị đầy đủ để tiếp tế cho một thuộc địa trong thời gian ngắn. Đáng tiếc, điều này cũng có nghĩa là chiến lợi phẩm thám hiểm vốn dành cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName] lại được phân phát cho dân định cư."
  flavor_eng.147.a: "Thật là rộng lượng."
  flavor_eng.147.tt1: "Dân cư tại các thuộc địa ở [target_colony.GetProvinceDefinition.GetName] tăng nhẹ nhờ công cuộc cứu trợ do [walter_raleigh.GetNameWithNoTooltip] thực hiện"
  flavor_eng.147.b: "$common_string_let_them_fend_for_themselves$"
@@ -1305,7 +1305,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
 
  flavor_eng.168.title: "Hội thao Cotswold"
  flavor_eng.168.entry: "$flavor_eng.168.title$"
- flavor_eng.168.desc: "Một lễ hội địa phương được đề xuất tổ chức nhằm khơi dậy thiện cảm của thường dân đối với [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Sự kiện có thể quy tụ nam nữ thuộc nhiều đẳng cấp khác nhau, với các hoạt động như đua ngựa, khiêu vũ, ném búa tạ và môn đá ống chân. [ShowGoodsName('wild_game')], [ShowGoodsName('fish')] và [ShowGoodsName('beer')] sẽ được cung cấp dồi dào cho tất cả người tham dự; các quầy hàng và lều trại cũng được dựng lên để tổ chức những trò đỏ đen với mức cược nhỏ.\\n\\nNgày tổ chức thích hợp đã được đề xuất; hai ngày thứ Năm và thứ Sáu trong tuần Lễ Ngũ Tuần là phương án được ưu tiên."
+ flavor_eng.168.desc: "Một lễ hội địa phương được đề xuất tổ chức nhằm khơi dậy thiện cảm của thường dân đối với [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Sự kiện có thể quy tụ nam nữ thuộc nhiều đẳng cấp khác nhau, với các hoạt động như đua ngựa, khiêu vũ, ném búa tạ và môn đá ống chân. [ShowGoodsName('wild_game')], [ShowGoodsName('fish')] và [ShowGoodsName('beer')] sẽ được cung cấp dồi dào cho tất cả người tham dự; các quầy hàng và lều trại cũng được dựng lên để tổ chức những trò đỏ đen với mức cược nhỏ.\n\nNgày tổ chức thích hợp đã được đề xuất; hai ngày thứ Năm và thứ Sáu trong tuần Lễ Ngũ Tuần là phương án được ưu tiên."
  flavor_eng.168.a: "Biến sự kiện này thành lễ hội thường niên."
  flavor_eng.168.tt1: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] phản đối những cuộc vui như vậy, cho rằng chúng bắt nguồn từ tà giáo"
  STATIC_MODIFIER_NAME_cotswold_olimpick_games: "Hội thao Cotswold"
