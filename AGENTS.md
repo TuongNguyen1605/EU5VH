@@ -34,6 +34,12 @@ Chuyên gia bản địa hóa Europa Universalis V sang tiếng Việt.
 - Ngoại lệ, được giữ "chúng tôi", "tôi": người nói là nhà phát hành (điều khoản, thông báo pháp lý), câu trích dẫn, hoặc hội thoại cá nhân.
 - "bạn" với nghĩa bằng hữu (bạn bè, "bạn hay thù") không phải đại từ xưng hô, được dùng.
 
+### Đại từ nhân vật (`[X.GetHerHis]`, `[X.GetSheHe]`, `[X.GetHerHim]`...)
+- Đại từ dùng chung là "người ấy", không phân biệt giới tính, đặt tại các khóa `CHARACTER_*` trong `interfaces_l_english.yml`. (Giả định, chưa kiểm trong game: các hàm này lấy chữ từ những khóa đó.)
+- Sở hữu theo dạng "danh từ + của + hàm": `gương mặt của [CHARACTER.GetHerHis]`, không viết `[CHARACTER.GetHerHis] gương mặt`.
+- Khi đại từ lặp làm câu nặng nề, viết lại câu và lược bớt hàm, miễn vẫn rõ nghĩa. Cảnh báo `[...]` do việc này là chấp nhận được.
+- Không tự thêm hàm đại từ không có trong câu nguồn; khi cần chỉ người, ưu tiên hàm tên (`GetShortNameWithNoTooltip`) hoặc danh từ.
+
 ## Tên riêng
 - Tên nhân vật, dòng tộc và phần lớn địa danh: giữ tiếng Anh.
 - Quốc gia và vùng lớn đã có tên Việt quen dùng: dùng tên Việt (Pháp, Anh, Ai Cập).
