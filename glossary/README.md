@@ -296,3 +296,16 @@ Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgravia
 | Printing press | **Máy in** – thiết bị dùng để in ấn; *printing press shop* trong event 106 diễn đạt là **xưởng in**. |
 | Cause célèbre | **Vụ việc gây chấn động** – sự việc gây tranh cãi và thu hút sự chú ý rộng rãi của công chúng; trong event 110 chỉ cuộc hôn nhân gây tranh cãi của Edward IV và Elizabeth Woodville. |
 
+
+## 32. Quyết định thuật ngữ – England flavor (events 111–117)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Chaplain | **Tuyên úy** – giáo sĩ đảm nhiệm việc phụng sự hoặc cố vấn tôn giáo; trong event 114 chỉ Thomas Wolsey khi còn là giáo sĩ cấp thấp. |
+| Lowborn | **Xuất thân bình dân** – chỉ người không thuộc tầng lớp quý tộc; diễn đạt theo xuất thân, không biến thành danh xưng hay tầng lớp xã hội cố định. |
+| Forced loans | **Các khoản vay cưỡng bức** – khoản tiền chính quyền buộc thần dân hoặc chủ thể trong nước cho vay; phân biệt với khoản vay tự nguyện. |
+| Oath of Supremacy | **Lời thề Quyền tối cao** – lời tuyên thệ buộc thần dân công nhận quyền tối cao của quân chủ đối với Giáo hội Anh. |
+| Supreme Governor | **Thống quản Tối cao** – danh xưng của quân chủ với tư cách người đứng đầu tối cao Giáo hội Anh; không dịch thành chức vụ giáo sĩ. |
+| Supremacy (ecclesiastical authority) | **Quyền tối cao** – quyền tối cao của quân chủ đối với Giáo hội trong bối cảnh Cải cách Anh; phân biệt với *Supremacy* trong quan hệ giữa các quốc gia → **Quyền bá chủ**. |
+
+Ghi chú: trong event 111, cụm *special subsidy tax* được diễn đạt tự nhiên là **thuế đặc biệt** trong câu lựa chọn, không thiết lập một mục glossary riêng vì đây là cách diễn đạt theo câu, không phải thuật ngữ độc lập cần áp dụng xuyên suốt.
