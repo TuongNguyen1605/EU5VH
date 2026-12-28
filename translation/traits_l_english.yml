@@ -241,7 +241,7 @@ triumphant_die_desc: "[CHARACTER.GetSheHe|U] từng là một trong những vị
 
  one_eyed: "Một mắt"
  desc_one_eyed: "Cá nhân này đã mất đi ân huệ thị giác ở một bên mắt."
-one_eyed_die_desc: "[CHARACTER.GetSheHe|U] đã mất thị lực ở một mắt, song điều ấy không thể khuất phục ý chí của [CHARACTER.GetHerHis]."
+one_eyed_die_desc: "[CHARACTER.GetSheHe|U] đã mất thị lực ở mắt của [CHARACTER.GetHerHis], song điều ấy không thể khuất phục ý chí của [CHARACTER.GetHerHis]."
  one_eyed_born_with: "đã sinh ra là một $TRAIT$, chỉ nhìn thế giới qua một bên mắt."
 
  maimed: "Tàn phế"
