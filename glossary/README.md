@@ -383,3 +383,22 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 | Paraphernalia (government) | **Vật dụng và trang bị công quyền** khi chỉ đồ dùng, trang bị và biểu trưng thuộc chính quyền. |
 | Valet de chambre | **Thị thần** trong ngữ cảnh chức vụ phục dịch thân cận tại triều đình. |
 | Barrister | **Luật sư tranh tụng**; phân biệt với cách gọi chung cho mọi người hành nghề luật. |
+
+## 25. Quyết định thuật ngữ – England flavor, events 58–65 (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc văn học Trung đại, Kitô giáo, kiến trúc và quy chế pháp lý của thợ mỏ thiếc tại Cornwall và Devon.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Anchoress | **Nữ ẩn tu** khi chỉ nữ tu sống biệt lập, chuyên tâm cầu nguyện trong một không gian tu hành khép kín. |
+| Passion of Christ | **Cuộc Thương khó của Chúa Kitô** khi chỉ những đau khổ và sự chịu nạn của Chúa Kitô. |
+| Patron saint | **Thánh bảo trợ** khi chỉ vị thánh được tôn làm người bảo trợ cho một quốc gia hoặc cộng đồng. |
+| Feast day | **Ngày lễ kính** khi chỉ ngày phụng vụ dành để tưởng niệm một vị thánh; phân biệt với lễ hội dân gian. |
+| Master mason | **Thợ cả xây nề** khi chỉ người thợ bậc cao phụ trách hoặc giám sát công việc xây dựng bằng đá. |
+| Stannary Law | **Luật Stannary**; giữ tên riêng của hệ thống luật và quy chế áp dụng cho thợ mỏ thiếc tại Cornwall và Devon. |
+| Tinner | **Thợ mỏ thiếc** khi chỉ người khai thác thiếc thuộc cộng đồng chịu quy chế Stannary. |
+| Chief Warden | **Chánh quan giám sát** khi chỉ chức quan đứng đầu cơ chế giám sát và tài phán đối với thợ mỏ thiếc. |
+| Legal jurisdiction | **Quyền tài phán** khi chỉ thẩm quyền xét xử một cá nhân hoặc vụ việc. |
+| Judiciary courts | **Tòa án tư pháp** khi chỉ các cơ quan xét xử được thiết lập trong hệ thống Stannary. |
+| Immunity (from other courts) | **Quyền miễn trừ tài phán** khi chỉ việc một nhóm người không thuộc thẩm quyền xét xử của các tòa án thông thường khác. |
+| Charter of Liberties | **Hiến chương về các quyền tự do** khi chỉ văn kiện ban cấp các quyền và đặc miễn pháp lý cho một cộng đồng; *Charter* vẫn dịch là **Hiến chương** trong ngữ cảnh văn kiện ban cấp quyền. |
