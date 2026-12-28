@@ -297,3 +297,14 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các cách dịch và p
 | Allegiance | **Lòng trung thành** khi chỉ sự trung thành về chính trị đối với quân chủ hoặc quốc gia; phân biệt với quan hệ phiên thuộc. |
 | The Towering Apartments | **Dinh thự uy nghi** trong tên sự kiện này, chỉ nơi ở quy mô lớn của quân chủ tại khu vực Tháp London; không dịch máy móc là căn hộ cao tầng. |
 
+## 19. Quyết định thuật ngữ – England flavor: tu viện phụ thuộc ngoại quốc (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`, sự kiện 14. Các thuật ngữ dưới đây phản ánh cơ cấu tu trì tại Anh thời Trung đại và Cận đại, đặc biệt là những cơ sở có quan hệ lệ thuộc với nhà dòng ở nước ngoài.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Alien Priory / Alien Priories | **Tu viện phụ thuộc ngoại quốc**: tu viện nằm trên lãnh thổ Anh nhưng chịu quyền kiểm soát hoặc lệ thuộc vào một nhà dòng ở nước ngoài; không dịch đơn giản thành “tu viện ngoại quốc”. |
+| Priory | **Tu viện** khi chỉ cơ sở tu trì. |
+| Prior | **Tu viện trưởng** khi chỉ người đứng đầu một priory. |
+| Religious house | **Nhà dòng** khi chỉ thiết chế hoặc cộng đồng tu trì; phân biệt với công trình tu viện. |
+| Revenue / Revenues | **Nguồn thu** khi chỉ khoản thu tài chính từ cơ sở tu trì hoặc tài sản. |
