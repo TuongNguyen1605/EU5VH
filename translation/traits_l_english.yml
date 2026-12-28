@@ -424,7 +424,7 @@ bubonic_plague_trait_die_desc: "Cái Chết Đen đã cướp đi mạng sống 
  desc_child_shrewd: "Dù đứa trẻ này ở đâu hay đang làm gì, trí óc nó luôn hoạt động sắc bén như dao. Không ai có thể thắng nó trong cuộc thi trí tuệ."
  #
  unsuited_for_army_command: "Không hợp chỉ huy lục quân"
-unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CHARACTER.GetName] may thay nay không còn là mối lo. Nhiều người vui mừng trước kết cục của [CHARACTER.GetHisHer], và không còn binh sĩ nào dưới quyền [CHARACTER.GetHimHer] phải chịu đựng những quyết định ngu xuẩn của [CHARACTER.GetHisHer] nữa."
+unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CHARACTER.GetName] may thay nay không còn là mối lo. Nhiều người vui mừng vì [CHARACTER.GetHeShe] đã gặp kết cục của [CHARACTER.GetHisHer], và không còn binh sĩ nào dưới quyền [CHARACTER.GetHimHer] phải chịu đựng những quyết định ngu xuẩn của [CHARACTER.GetHisHer] nữa."
  desc_unsuited_for_army_command: "Khả năng nắm bắt chiến lược và chiến thuật quân sự kém cỏi dẫn đến thảm họa mỗi khi một kẻ như vậy cố gắng chỉ huy quân đội, và mọi sĩ quan thân cận chỉ mong một vị tướng bất tài như thế đứng làm một bù nhìn hào nhoáng mà không ba hoa những mệnh lệnh ngu ngốc."
  unsuited_for_naval_command: "Không hợp chỉ huy hải quân"
  unsuited_for_naval_command_die_desc: "Việc [CHARACTER.GetName] không thể giữ được gì trong dạ dày mỗi khi ra biển đã liên tục chứng tỏ là một thảm họa. Tất cả thủy thủ trong nước cuối cùng thở phào nhẹ nhõm rằng [CHARACTER.GetHeShe] sẽ không còn làm bẩn boong tàu của họ nữa."
