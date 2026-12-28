@@ -624,3 +624,23 @@ Ghi chú ngữ cảnh: trong event 201, “royal touch” là nghi lễ chữa b
 | Bevvy / Bevvies | **Rượu chè** – khẩu ngữ chỉ đồ uống có cồn; trong lựa chọn *Let them have their bevvies* dùng câu **Cứ để mặc họ chè chén** để giữ sắc thái xuề xòa, xem nhẹ hậu quả. |
 
 Ghi chú: trong event 212, *Union of the Crowns* chỉ việc James VI của Scotland kế vị ngai vàng Anh năm 1603, không phải sự hợp nhất chính trị hoàn chỉnh năm 1707. Trong events 213–215, phân biệt vốn góp (*shares*) với giá giao dịch của cổ phần (*share price*). Trong event 217, *bevvies* là khẩu ngữ có sắc thái thân mật và hơi xuề xòa; bản dịch lựa chọn cần giữ sắc thái ấy thay vì dùng thuật ngữ trang trọng.
+
+## 48. Quyết định thuật ngữ – England flavor (events 218–223)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| The Dining Club / Dining Club | **Câu lạc bộ văn chương** – hội nhóm quy tụ các nhân vật văn chương và trí thức để đàm luận; không dịch sát theo hoạt động dùng bữa. |
+| Grand stylist painter | **Họa sĩ theo Đại Phong cách** – họa sĩ theo truyền thống Grand Style / Grand Manner trong hội họa. |
+| Intellectual figures | **Giới trí thức** – những nhân vật có ảnh hưởng trong đời sống tư tưởng và học thuật. |
+| Bow Street Runners | **Lực lượng tuần tra Bow Street** – tổ chức thực thi pháp luật sơ kỳ tại London; giữ nguyên địa danh Bow Street. |
+| Law enforcement | **Thực thi pháp luật** khi chỉ chức năng; **lực lượng chấp pháp** khi chỉ tổ chức hoặc lực lượng. |
+| Constable | **Viên cảnh binh** – chức danh viên chức tuần tra, giữ gìn trị an. |
+| Vigilante squad | **Đội tuần tra tự phát** – nhóm tự đứng ra tuần tra, không phải lực lượng công quyền chính thức. |
+| Jenny Spinner Riots | **Bạo loạn máy kéo sợi Jenny** – tên gọi các cuộc phản kháng của thợ dệt trước máy móc; trong historical info có thể chú giải là Bạo loạn Luddite. |
+| Stocking frame | **Máy dệt kim khung** – máy dệt kim dùng để sản xuất bít tất, không đồng nhất với khung cửi dệt vải thông thường. |
+| Sabotage | **Phá hoại** – hành vi cố ý phá hỏng máy móc hoặc cản trở hoạt động sản xuất. |
+| Naval officer | **Sĩ quan hải quân** – quân nhân thuộc hệ thống chỉ huy hải quân. |
+| Own command | **Quyền chỉ huy riêng** – quyền được giao một đơn vị hoặc lực lượng để trực tiếp chỉ huy. |
+| Trigger-happy | **Hiếu chiến, dễ nổ súng** – mô tả người có khuynh hướng sử dụng vũ lực và nổ súng quá dễ dàng. |
+
+Ghi chú: trong event 218, *The Dining Club* là hội nhóm văn chương và trí thức, không phải câu lạc bộ chỉ chuyên dùng bữa. Cụm source *Grand stylist painter* được hiểu theo truyền thống hội họa Grand Style / Grand Manner; lỗi chính tả *pompeus* trong source được diễn đạt theo nghĩa *pompous* là “phô trương, khoa trương”. Event 221 phân biệt chức năng *law enforcement* với lực lượng thực thi chức năng đó. Event 222 dùng *stocking frame* cho máy dệt kim khung và *sabotage* cho hành vi phá hoại máy móc. Event 223 dùng *own command* theo nghĩa quyền được giao quyền chỉ huy riêng; *trigger-happy* mang sắc thái chê trách một người dễ nổ súng.
