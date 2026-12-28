@@ -520,7 +520,7 @@ mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.
  deceitful_die_desc: "[CHARACTER.GetName] đã qua đời, dù một số người vẫn chưa hoàn toàn tin điều đó, vì họ đã quá quen với những lời dối trá và mưu đồ liên tục của [CHARACTER.GetHerHis]. Nhiều người gần như chờ đợi cái chết của [CHARACTER.GetHerHis] chỉ là một trong những sự bịa đặt ấy."
  desc_deceitful: "Hầu như không có điều gì cá nhân này nói là có thể tin được, và những người xung quanh luôn nghi ngờ ý định và cảnh giác sau lưng. Sự ngờ vực và hoang tưởng theo chân nhân vật này đến bất cứ đâu."
  fickle: "Hay thay đổi"
-fickle_die_desc: "Có vẻ như [CHARACTER.GetName] cuối cùng đã làm một việc dứt khoát, không thể đổi thay: cái chết của [CHARACTER.GetHerHis]. Nhiều người vẫn cầu nguyện rằng giờ đây [CHARACTER.GetSheHe] sẽ không đổi ý của [CHARACTER.GetHerHis] rồi trở lại cõi đời."
+fickle_die_desc: "Có vẻ như [CHARACTER.GetName] cuối cùng đã làm một việc dứt khoát, không thể đổi thay: cái chết của [CHARACTER.GetHerHis]. Nhiều người vẫn cầu nguyện rằng giờ đây [CHARACTER.GetSheHe] sẽ không đổi ý định của [CHARACTER.GetHerHis] rồi trở lại cõi đời."
  desc_fickle: "Cá nhân này không thể hình thành quan điểm, hoặc chỉ liên tục hình thành quá nhiều quan điểm rồi chuyển qua chuyển lại giữa chúng. Dù thế nào đi nữa, không thể mong đợi sự kiên định hay lòng trung thành với một lý tưởng từ một người như thế."
  schemer: "Kẻ mưu mô"
  schemer_die_desc: "[CHARACTER.GetName] đã qua đời, và một số người nói rằng đó có thể là hậu quả bất ngờ từ một trong những mưu đồ liên tục của [CHARACTER.GetHerHis]."
