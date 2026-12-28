@@ -538,3 +538,21 @@ Ghi chú nguồn: cụm *diseased convicts* trong event 188 có vẻ không phù
 | Succession process | **Quá trình kế vị** – tiến trình chuyển giao ngôi vị quân chủ hoặc quyền kế thừa. |
 
 Ghi chú nguồn: các lỗi đánh máy trong source của event 190 (*Coffehouse*), event 195 (*has has declined*, *ludicracy*, *parlimanetarians*, *The Exclusion Crisis were*, *deposited*) được hiểu theo ngữ cảnh khi dịch; không sửa tệp source. *Deposited* trong câu cuối được hiểu là *deposed* (bị phế truất).
+
+## 44. Quyết định thuật ngữ – England flavor (events 196, 197, 199)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Restoration Comedy | **Hài kịch thời Phục hoàng** – thể loại hài kịch sân khấu Anh phát triển sau khi các nhà hát được mở cửa trở lại dưới thời Phục hoàng. |
+| The English Restoration | **Thời kỳ Phục hoàng Anh** – giai đoạn lịch sử chính trị bắt đầu khi nền quân chủ được khôi phục năm 1660; phân biệt với tên thể loại **Hài kịch thời Phục hoàng**. |
+| Sexually explicit language | **Ngôn từ dung tục mang tính tình dục** – cách diễn đạt trực diện hoặc thô tục về tình dục; dùng trong mô tả đặc trưng của thể loại kịch. |
+| Journal (scientific) | **Tạp chí khoa học** – ấn phẩm định kỳ chuyên công bố tri thức và nghiên cứu khoa học. |
+| Original research articles | **Các bài báo nghiên cứu gốc** – bài báo trình bày kết quả nghiên cứu nguyên bản, không chỉ tổng thuật công trình đã có. |
+| Scholarly papers | **Các công trình học thuật** – bài viết nghiên cứu có tính chuyên môn; trong event 199 đặt cạnh bài báo nghiên cứu và khám phá khoa học. |
+| Literary role model | **Hình mẫu văn chương** – nhân vật có ảnh hưởng, được xem là tấm gương cho các thế hệ người viết sau này. |
+| King's Company | **Đoàn kịch King's Company** – đoàn sân khấu Anh thời Phục hoàng; giữ nguyên tên riêng của đoàn. |
+| Royal Printer | **Thợ in Hoàng gia** – người được triều đình bổ nhiệm hoặc giao trách nhiệm in ấn cho hoàng gia. |
+| Limited edition | **Ấn bản giới hạn** – ấn phẩm được phát hành với số lượng hạn chế. |
+| One-off circulation | **Một đợt phát hành duy nhất** – chỉ một lần phát hành, không hàm ý xuất bản định kỳ; trong source event 199 cụm từ bị đánh máy thành *A one of circulation*, được hiểu theo ngữ cảnh là *a one-off circulation*. |
+
+Ghi chú nguồn: *Philosophical Transactions* là nhan đề riêng của tạp chí, giữ nguyên tiếng Anh. Lỗi đánh máy *critisism* trong historical_info event 197 được hiểu là *criticism*; cụm *A one of circulation* trong event 199 được hiểu theo thuật ngữ đã duyệt là **Một đợt phát hành duy nhất**. Không sửa tệp source.
