@@ -103,7 +103,7 @@
  flavor_chi.14.desc: "Dường như [target_character.GetName], một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, đã say mê văn hóa và tri thức của các nhà truyền giáo phương Tây. Những hiểu biết [target_character.GetSheHe] thu nhận qua các mối giao thiệp [target_character.GetSheHe] đã tạo dựng quả có ích cho chúng ta, song việc [target_character.GetHerHis] cải đạo sang [ShowReligionName('catholic')] gần đây có lẽ là điều quá khó chấp nhận."
  flavor_chi.14.a: "Bãi chức [target_character.GetHerHim]."
  flavor_chi.14.a.entry: "Bãi chức ông ta."
- flavor_chi.14.b: "Chỉ cần [target_character.GetSheHe] chu toàn bổn phận được giao cho [target_character.GetHerHis]."
+flavor_chi.14.b: "Miễn là [target_character.GetSheHe] vẫn chu toàn bổn phận [target_character.GetHerHis]."
  flavor_chi.14.b.entry: "Miễn là ông ta vẫn làm tròn bổn phận."
 
  flavor_chi.15.title: "Sự bất tài ăn sâu"
@@ -130,7 +130,7 @@ flavor_chi.17.title: "Bạc lỏng"
  this_may_shorten_ruler_lifespan_tt: "Điều này có thể gây tổn hại nghiêm trọng đến sức khỏe của [target_character.GetShortNameWithNoTooltip] và rút ngắn tuổi thọ của người."
 
  flavor_chi.18.title: "Nỗi nhớ quê nhà"
- flavor_chi.18.desc: "Cuộc sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thường vô cùng bận rộn. Các quan hầu chuẩn bị yến tiệc sắp tới, các đại thần soạn thảo chiếu chỉ mới, khắp cung điện rộn ràng tiếng người tất bật. Dẫu được đảm nhiệm chức vụ trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] là điều nhiều người hằng mong ước, chúng ta nhận thấy [target_character2.GetShortName] gần đây ngày một u sầu.
+flavor_chi.18.desc: "Cuộc sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thường vô cùng bận rộn. Các quan hầu chuẩn bị yến tiệc sắp tới, các đại thần soạn thảo chiếu chỉ mới, khắp cung điện rộn ràng tiếng người tất bật. Dẫu được đảm nhiệm chức vụ trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] là điều nhiều người hằng mong ước, chúng ta nhận thấy [target_character2.GetShortName] gần đây ngày một u sầu.\n\nKhi được hỏi han, [target_character2.GetSheHe] nhắc đến [target_location.GetName], nơi [target_character2.GetSheHe] chào đời cách đây [ROOT.GetVariable('character_age_display_variable').GetValue] năm. Nguyện vọng [target_character2.GetHerHis|U] là được trở về, đoàn tụ cùng gia quyến [target_character2.GetHerHis] và tận hưởng cuộc sống thanh nhàn, xa rời [ROOT.GetCountry.GetCapital.GetName], đồng thời trông nom công việc hành chính địa phương tại [target_location.GetNameWithNoTooltip]..."
 
 Khi được hỏi han, [target_character2.GetSheHe] nhắc đến [target_location.GetName], nơi [target_character2.GetSheHe] chào đời cách đây [ROOT.GetVariable('character_age_display_variable').GetValue] năm. Điều [target_character2.GetHerHis|U] mong mỏi là được trở về, sum họp cùng gia quyến của [target_character2.GetHerHis] và tận hưởng cuộc sống thanh nhàn, xa rời [ROOT.GetCountry.GetCapital.GetName], đồng thời trông nom công việc hành chính địa phương tại [target_location.GetNameWithNoTooltip]..."
  flavor_chi.18.a: "Gia đình là trọng yếu, hãy để [target_character2.GetHerHim] trở về."
