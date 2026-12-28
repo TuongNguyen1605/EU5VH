@@ -674,3 +674,29 @@ Phạm vi: source/events/DHE/flavor_eng_l_english.yml. Các cách dịch sau đ�
 
 Nhan đề The Experienced English Housekeeper được dịch là **Người nội trợ Anh giàu kinh nghiệm**. Trong ngữ cảnh tác phẩm của Elizabeth Raffald, housekeeper nói đến người quán xuyến gia đình và am hiểu việc nội trợ, không phải chức danh người làm công quản gia.
 
+## 51. Quyết định thuật ngữ – England flavor (events 236–241, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dưới đây được duyệt theo ngữ cảnh vận chuyển tù nhân đến Australia, tội phạm tại London, luật lao động, cổ vật Ai Cập, kỹ thuật xây dựng và bạo loạn tôn giáo cuối thế kỷ XVIII.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Convict | **Tù nhân bị kết án** – người đã bị kết án và bị giam giữ hoặc đưa đi lưu đày; phân biệt với cách gọi chung “tội phạm”. |
+| Rehabilitate (convicts) | **Cải hóa** – nói về mục tiêu giúp người bị kết án hoàn lương và trở lại đời sống xã hội. |
+| The First Fleet | **Hạm đội Thứ Nhất** – tên riêng của đoàn 11 con tàu đưa tù nhân và người định cư Anh đến Australia năm 1787; viết hoa các thành tố chính, không cần định dạng nhấn mạnh. |
+| The London Monster | **Quái Nhân London** – biệt danh của kẻ tấn công phụ nữ tại London trong thập niên 1780. |
+| Fondle | **Sờ mó** – hành vi đụng chạm thân thể mang tính quấy rối trong ngữ cảnh sự kiện. |
+| Lewd comments | **Lời lẽ dâm tục** – lời nói khiếm nhã có nội dung tình dục. |
+| Collectively bargain | **Thương lượng tập thể** – người lao động cùng liên kết để đàm phán tiền công và điều kiện làm việc. |
+| Trade union | **Nghiệp đoàn** – tổ chức tập hợp người lao động để bảo vệ quyền lợi; không dùng “công đoàn” trong bản địa hóa này. |
+| Trade unions law | **Luật về nghiệp đoàn** – tên nhóm luật trong game; giữ cách gọi phân biệt với bản thân tổ chức nghiệp đoàn. |
+| The Combination Act | **Đạo luật Cấm các Nghiệp đoàn** – tên gọi theo chức năng của đạo luật hạn chế và hình sự hóa hoạt động liên kết có tổ chức của người lao động. |
+| The Rosetta Stone | **Bia đá Rosetta** – cổ vật có văn khắc bằng ba hệ chữ/ngôn ngữ, giúp giải mã chữ tượng hình Ai Cập. |
+| Pictorial symbols | **Ký hiệu hình vẽ** – mô tả trung tính các ký hiệu có dạng hình ảnh trong source; không tự xác định chúng là chữ tượng hình trước khi được giải mã. |
+| The Iron Bridge | **Cầu Sắt** – tên riêng cây cầu gang đúc lịch sử tại Shropshire. |
+| Cast iron | **Gang đúc** – vật liệu gang được đúc thành cấu kiện; phân biệt với sắt rèn. |
+| Borough (London urban district) | **Quận** – đơn vị/khu vực đô thị tại London trong ngữ cảnh sự kiện; tránh “khu phố” vì quá hẹp. |
+| The Gordon Riots | **Bạo loạn Gordon** – tên sự kiện nổi dậy chống Công giáo và chống chính quyền tại London năm 1780. |
+| Anti-Catholic sentiment | **Tâm lý bài Công giáo** – thái độ thù địch đối với người Công giáo và việc nới lỏng các hạn chế áp đặt lên họ. |
+
+Ghi chú: “Hạm đội Thứ Nhất” được viết hoa như tên riêng lịch sử, không dùng in nghiêng hoặc in đậm trong chuỗi game. “Đạo luật Cấm các Nghiệp đoàn” làm rõ đối tượng bị cấm, tránh tên gọi quá chung chung. “Ký hiệu hình vẽ” giữ đúng mức độ tri thức của văn bản sự kiện, không suy diễn thành chữ tượng hình Ai Cập. “Quận” được chọn cho *boroughs* trong London, thay vì “khu phố”.
+
