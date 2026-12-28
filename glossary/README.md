@@ -309,3 +309,23 @@ Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ 
 | Bestowed to the heir | **Trao cho người kế vị** khi tước hiệu được ban/truyền cho người kế vị. |
 
 Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
+
+## 60. Quyết định thuật ngữ – Maghrebi Wars (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_mor_maghrebi_wars_l_english.yml`. Các thuật ngữ được phê duyệt trong ngữ cảnh khủng hoảng kế vị Hafsid tại Tunis và sự can thiệp của triều đại Marinid.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Coup | **Đảo chính**; hành động lật đổ người cai trị và đoạt quyền lực. |
+| Usurper | **Kẻ tiếm quyền**; người chiếm đoạt ngai vị hoặc quyền cai trị trái chính thống. Phân biệt với *Pretender* → **Kẻ tiếm vị** đã có trong glossary. |
+| Loyalist | **Phe trung thành**; phe ủng hộ người kế vị hợp pháp trong khủng hoảng kế vị, không mặc định mang nghĩa bảo vệ chế độ quân chủ nói chung. |
+| Legitimate ruler | **Người cai trị chính thống**; người có quyền cai trị hợp pháp theo trật tự kế vị. |
+| Succession | **Kế vị**; việc chuyển giao ngai vị hoặc quyền cai trị. |
+| Assassination | **Ám sát**; hành động bí mật sát hại một nhân vật, thường vì mục đích chính trị. |
+| Annexation | **Sáp nhập**; đưa lãnh thổ hoặc quốc gia khác vào quyền cai trị của mình. |
+| Guarantor | **Bên bảo đảm**; chủ thể đứng ra bảo đảm việc kế vị của một triều đại hoặc quốc gia khác. |
+| Capture (person) | **Bắt giữ**; bắt được một người, phân biệt với chiếm giữ lãnh thổ hoặc địa điểm. |
+| Peer (political entity) | **Quốc gia đồng cấp**; quốc gia có địa vị tương đương trong quan hệ chính trị/ngoại giao. |
+| Dynasty (ruling house) | **Triều đại** khi chỉ một vương triều hoặc thời kỳ cai trị; phân biệt với *Dynasty* → **Dòng tộc** khi nhấn mạnh huyết thống/gia tộc. |
+| Execute (person) | **Hành quyết**; thi hành án tử hình đối với một người. |
+
