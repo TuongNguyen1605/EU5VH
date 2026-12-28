@@ -97,3 +97,9 @@ Nếu chạy được lệnh, kiểm tra bằng `python3 tools/build.py`, nhưng
 ## Phân công
 - ChatGPT: `events/`, `decisions/`, `missions/`, `dlc/`.
 - Claude: `game_concepts`, giao diện, công cụ.
+
+### Phối hợp giữa các công cụ
+- Mỗi đợt việc chỉ một công cụ sửa; công cụ kia chỉ rà soát và góp ý, không commit vào các tệp của đợt đó.
+- Trước khi bắt đầu: cập nhật từ `main`, xem các PR đang mở, rồi mở PR nháp có tiêu đề ghi rõ công cụ và phạm vi, ví dụ `[Claude] traits: đại từ sở hữu`.
+- Chủ repo có thể giao một đợt ngoài phạm vi phân công; tiêu đề PR vẫn ghi rõ.
+- Trước khi commit và trước khi mở PR để duyệt: cập nhật lại từ `main`. Nếu công cụ khác đã sửa cùng chuỗi, giữ bản trên `main` và báo chủ repo.
