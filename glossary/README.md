@@ -644,3 +644,15 @@ Ghi chú: trong event 212, *Union of the Crowns* chỉ việc James VI của Sco
 | Trigger-happy | **Hiếu chiến, dễ nổ súng** – mô tả người có khuynh hướng sử dụng vũ lực và nổ súng quá dễ dàng. |
 
 Ghi chú: trong event 218, *The Dining Club* là hội nhóm văn chương và trí thức, không phải câu lạc bộ chỉ chuyên dùng bữa. Cụm source *Grand stylist painter* được hiểu theo truyền thống hội họa Grand Style / Grand Manner; lỗi chính tả *pompeus* trong source được diễn đạt theo nghĩa *pompous* là “phô trương, khoa trương”. Event 221 phân biệt chức năng *law enforcement* với lực lượng thực thi chức năng đó. Event 222 dùng *stocking frame* cho máy dệt kim khung và *sabotage* cho hành vi phá hoại máy móc. Event 223 dùng *own command* theo nghĩa quyền được giao quyền chỉ huy riêng; *trigger-happy* mang sắc thái chê trách một người dễ nổ súng.
+
+## 49. Quyết định thuật ngữ – England flavor (events 224–229, đã Approved)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Common Sense | Giữ nguyên nhan đề tiếng Anh của tác phẩm Thomas Paine; trong câu có thể dùng “tác phẩm *Common Sense*”. |
+| Rights of Man | Giữ nguyên nhan đề tiếng Anh của tác phẩm Thomas Paine; trong câu có thể dùng “tác phẩm *Rights of Man*”. |
+| Seditious libel | **Tội phỉ báng kích động phản loạn** – tội danh lịch sử liên quan đến việc công bố nội dung bị xem là phỉ báng và kích động chống chính quyền; phân biệt với hành vi kích động phản loạn nói chung. |
+| Sedition | **Tội kích động phản loạn** – hành vi hoặc cáo buộc kích động chống chính quyền; không mặc nhiên hàm ý có yếu tố phỉ báng bằng văn bản. |
+| Radical influencer | **Nhà tư tưởng cấp tiến** – chỉ người có tư tưởng cấp tiến và khả năng cổ súy thay đổi chính trị – xã hội; tránh cách dịch hiện đại “người có ảnh hưởng”. |
+
+Ghi chú: Các nhan đề *Common Sense* và *Rights of Man* được giữ nguyên tiếng Anh. Phân biệt **Seditious libel** với **Sedition** để không làm mất yếu tố phỉ báng trong tội danh thứ nhất.
