@@ -16713,6 +16713,22 @@
 "market_decline.1.desc": "aaf48e7b6f",
 "market_decline.1.title": "d391a6d2c1"
 },
+"events/economy/slave_trade_l_english.yml": {
+"STATIC_MODIFIER_NAME_accepting_slave_trade": "68309fb42f",
+"STATIC_MODIFIER_NAME_protecting_against_slave_trade": "8e11b2ea29",
+"slave_trade.1.a": "fcb06ba519",
+"slave_trade.1.b": "765bbb11a8",
+"slave_trade.1.desc": "f0a169f7fe",
+"slave_trade.1.title": "a30a094dcc",
+"slave_trade.5.a": "0aba872754",
+"slave_trade.5.b": "e56f2657fe",
+"slave_trade.5.desc": "da5407def1",
+"slave_trade.5.title": "157df5079d",
+"slave_trade.6.a": "17fe9d5a3b",
+"slave_trade.6.desc": "84dc972557",
+"slave_trade.6.title": "c1a2937181",
+"slave_trade_obstructed": "3c267cba50"
+},
 "events/exploration/exploration_success_l_english.yml": {
 "exploration_success.1.a": "80efab3f9a",
 "exploration_success.1.b": "988c755c52",
