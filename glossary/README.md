@@ -354,3 +354,14 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 | Laissez-faire Capitalism | **Chủ nghĩa tư bản tự do kinh doanh**, có thể giữ nguyên *laissez-faire* khi cần nhấn mạnh thuật ngữ học thuật. |
 | Invisible Hand | **Bàn tay vô hình**, khái niệm kinh tế học gắn với Adam Smith. |
 
+## 23. England flavor – sự kiện 43–49
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Playwright | **Nhà viết kịch** khi chỉ người sáng tác kịch sân khấu. |
+| Dramatist | **Nhà soạn kịch** khi chỉ người sáng tác tác phẩm kịch; trong văn cảnh giới thiệu Shakespeare, phân biệt với *playwright* để phản ánh sắc thái rộng hơn của cách gọi nghề nghiệp/văn chương. |
+| Actor | **Diễn viên** khi chỉ người biểu diễn trên sân khấu. |
+| Sympathizer | **Người ủng hộ** khi chỉ người có cảm tình và hậu thuẫn một phong trào hoặc tư tưởng. |
+| Crack down on | **Trấn áp** khi chỉ hành động của chính quyền nhằm mạnh tay ngăn chặn một nhóm hoặc hoạt động bị xem là đe dọa trật tự. |
+| Cadet branch | **Chi thứ** khi chỉ nhánh thứ cấp của một dòng tộc, phát sinh từ một nhánh hoặc tổ tiên chung nhưng không thuộc dòng chính kế thừa. |
+| Legitimist | **Người theo chính thống** khi chỉ người ủng hộ quyền kế vị được xem là hợp pháp theo nguyên tắc huyết thống/chính thống của một vương triều. |
