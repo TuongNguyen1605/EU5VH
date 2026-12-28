@@ -184,6 +184,7 @@
 "events/economy/building_events_l_english.yml": "3d2692ef79091ca0e1e6e579296b9ecb5356400e",
 "events/economy/market_decline_l_english.yml": "83ed1d735f4a97a03ec26ff9845077a3459a1146",
 "events/economy/slave_trade_l_english.yml": "b563cdaf6f036dc30ca7670d2cbdf153afc2ee88",
+"events/economy/trade_l_english.yml": "5371457aa8546c2208f8000fe2cd52131290b092",
 "events/exploration/exploration_success_l_english.yml": "cab0a7a26175ae900e81da171352a7912c8f7c64",
 "events/flavor_iberian_union_l_english.yml": "a5bff5435d5d667ce645982d7b0af6c7a7f680a6",
 "events/free_cities_events_l_english.yml": "a121d69db6b95c6c55e278e0772662aaaae52223",
