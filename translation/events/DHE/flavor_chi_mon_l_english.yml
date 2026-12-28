@@ -38,7 +38,7 @@
  flavor_chi_mon.6.a: "Sự kiện này sẽ được ghi vào sử sách."
 
  flavor_chi_mon.7.title: "[target_emperor.GetNameWithNoTooltip] Trở Về"
- flavor_chi_mon.7.desc: "[target_emperor.GetName], cựu quân chủ của [ROOT.GetCountry.GetName], cuối cùng đã được đưa trở về [ROOT.GetCountry.GetFlavorRank]. Dù được thần dân tại [ROOT.GetCountry.GetCapital.GetName] nồng nhiệt nghênh đón, không phải ai cũng vui mừng trước sự hồi triều; [target_emperor.GetHerHis] việc trở về đã khơi dậy nhiều bất đồng. Các phe phái đã hình thành trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], một số người trong đó muốn [target_emperor.GetNameWithNoTooltip] thoái vị."
+ flavor_chi_mon.7.desc: "[target_emperor.GetName], cựu quân chủ của [ROOT.GetCountry.GetName], cuối cùng đã được đưa trở về [ROOT.GetCountry.GetFlavorRank]. Dù được thần dân tại [ROOT.GetCountry.GetCapital.GetName] nồng nhiệt nghênh đón, không phải ai cũng vui mừng trước việc hồi triều của [target_emperor.GetHerHis]. Các phe phái đã hình thành trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], một số người trong đó muốn [target_emperor.GetNameWithNoTooltip] thoái vị."
  flavor_chi_mon.7.a: "Quân chủ chính thống đã trở về."
  flavor_chi_mon.7.b: "[ROOT.GetCountry.GetGovernment.GetRulerOrHeirIfRegent.GetNameWithNoTooltip] mới nên là người trị vì."
  flavor_chi_mon.7.b.entry: "Quân chủ mới nên là người trị vì."
