@@ -36,7 +36,7 @@
  flavor_ayu.6.b: "Chúng ta đã có đủ chùa chiền."
  flavor_ayu.7.title: "Mở rộng chân trời"
  flavor_ayu.7.entry: "$flavor_ayu.7.title$"
-flavor_ayu.7.desc: "Những năm gần đây, thế giới dường như ngày càng rộng lớn, khi thương nhân từ những miền đất xa xôi thường xuyên xuất hiện giữa chúng ta. Không thể phủ nhận lợi ích mà hoạt động giao thương ấy đem lại, cả về hàng hóa lẫn kỹ nghệ. Tuy nhiên, nhiều người tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] lo ngại ảnh hưởng mà những ngoại nhân này có thể gây ra đối với [target_ruler.GetName] nếu [target_ruler.GetSheHe] lắng nghe lời nói của [target_ruler.GetHerHis]. Ta có thể đặt ra quy định để hạn chế việc buôn bán của họ, nhưng điều đó chắc chắn sẽ khiến họ bất mãn; trái lại, để họ tự do đi lại và giao thương có thể khiến chúng ta đối mặt với những rắc rối tiềm tàng từ bên trong."
+ flavor_ayu.7.desc: "Những năm gần đây, thế giới dường như ngày càng rộng lớn, khi thương nhân từ những miền đất xa xôi thường xuyên xuất hiện giữa chúng ta. Không thể phủ nhận lợi ích mà hoạt động giao thương ấy đem lại, cả về hàng hóa lẫn kỹ nghệ. Tuy nhiên, nhiều người tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] lo ngại ảnh hưởng mà những ngoại nhân này có thể gây ra đối với [target_ruler.GetName] nếu [target_ruler.GetSheHe] lắng nghe lời nói của [target_ruler.GetHerHis]. Ta có thể đặt ra quy định để hạn chế việc buôn bán của họ, nhưng điều đó chắc chắn sẽ khiến họ bất mãn; trái lại, để họ tự do đi lại và giao thương có thể khiến chúng ta đối mặt với những rắc rối tiềm tàng từ bên trong."
  flavor_ayu.7.a: "Tăng cường quy chế thương mại."
  flavor_ayu.7.b: "Để thương mại tự do lưu chuyển."
  flavor_ayu.8.title: "Dấu chân Đức Phật"
