@@ -452,7 +452,7 @@ ascetic_die_desc: "Cái chết của [CHARACTER.GetName] đến đột ngột nh
 
  mystic_seer: "Tiên tri thần bí"
  desc_mystic_seer: "Gỡ rối những sợi chỉ của số mệnh và xuyên thủng màn che tương lai chắc chắn không phải việc dễ dàng. Nhiều kẻ cố gắng bị phát điên vì những gì họ nhìn thấy, nếu họ nhìn thấy được gì đi nữa. Tuy nhiên, với những ai làm chủ được khả năng thấu thị, tương lai không còn bí mật nào."
-mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.GetHerHis] cũng không cứu nổi [CHARACTER.GetName] khỏi cái chết. Không rõ trong những linh kiến của [CHARACTER.GetHerHis], [CHARACTER.GetSheHe] có nhìn thấy trước kết cục của [CHARACTER.GetHerHis] hay không; nhưng nếu đã thấy, [CHARACTER.GetSheHe] cũng chẳng thể tránh khỏi."
+mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.GetHerHis] cũng không cứu nổi [CHARACTER.GetName] khỏi cái chết. Không rõ trong những linh kiến của [CHARACTER.GetHerHis], [CHARACTER.GetSheHe] có nhìn thấy trước kết cục của [CHARACTER.GetHerHis] hay không; nhưng nếu [CHARACTER.GetSheHe] đã thấy, thì [CHARACTER.GetSheHe] cũng chẳng thể tránh khỏi."
  
  literalist: "Nhà duy tự"
  desc_literalist: "Kinh sách thần thánh và thánh thư cổ là nền tảng của tôn giáo. Tuy nhiên, cá nhân này đẩy quan điểm đó đến cực đoan, coi chúng là nền tảng tôn giáo duy nhất. Không chỉ vậy, ngay cả bản thân văn bản cũng được xem là bất biến và không thể sai lầm, đến mức trật tự từng từ đều có chủ đích."
