@@ -450,3 +450,31 @@ Các thuật ngữ trên được phê duyệt cho events 161–167. Trong event
 | Foot the bill | **Thanh toán chi phí** – thành ngữ chỉ việc chịu trả khoản chi phí. |
 | Royal Society | **Hội Hoàng gia** – tên riêng của thiết chế khoa học Anh, không dịch thành cơ quan nhà nước. |
 
+## 41. Quyết định thuật ngữ – England flavor events 175–181 (đã Approved)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| St. Paul's Cathedral | **Nhà thờ Chính tòa Thánh Paul** |
+| Great Fire of London | **Đại hỏa hoạn London** |
+| Mother church | **Nhà thờ chính tòa** (tránh: nhà thờ mẹ) |
+| Parish | **Giáo xứ** |
+| Baroque | **Baroque** |
+| Court painter | **Họa sĩ cung đình** |
+| Van Dyck Beard | **Bộ râu Van Dyck** |
+| Goatee | **Râu dê** |
+| Mustache | **Ria mép** |
+| Clean-shaven | **Cạo nhẵn râu** |
+| Wicked Bible | **Kinh Thánh Tội lỗi** |
+| Errata | **Lỗi in ấn** |
+| Star Chamber | **Tòa án Star Chamber** |
+| Freedom of speech | **Tự do ngôn luận** |
+| Freedom of the press | **Tự do báo chí** |
+| Hudson's Bay Company | **Công ty Vịnh Hudson** |
+| Fur trade | **Thương mại da lông** |
+| Commercial monopoly | **Độc quyền thương mại** |
+| Colonial governor | **Thống đốc thuộc địa** |
+| Private investor | **Nhà đầu tư tư nhân** |
+| Feasibility | **Tính khả thi** |
+| Civilized savage | **Người man di đã được khai hóa** |
+
+Lưu ý: “người man di đã được khai hóa” là cách diễn đạt mang định kiến thực dân trong nguyên tác; giữ sắc thái này như một lời gọi miệt thị được trích dẫn, không xem đó là nhận định của bản dịch. “Kinh Thánh Tội lỗi” là biệt danh của ấn bản năm 1631 có lỗi in nghiêm trọng; “Lỗi in ấn” dùng cho errata, không phải mọi lỗi hiệu đính.
