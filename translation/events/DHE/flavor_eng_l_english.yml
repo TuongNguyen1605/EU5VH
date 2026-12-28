@@ -681,7 +681,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  variable_tripartite_indenture_tt: "Khế ước Tam phân được ký kết"
  flavor_eng.96.title: "[john_thornton.GetNameWithNoTooltip]"
  flavor_eng.96.entry: "John Thornton"
- flavor_eng.96.desc: "Trưởng kinh sĩ tại [target_location.GetName] gần đây đã đặt làm cửa kính cho [target_location.GetNameWithNoTooltip] [ShowBuildingTypeName('cathedral')], và công việc sẽ do một thợ lắp kính kiêm nghệ nhân kính màu rất được tiến cử là [john_thornton.GetName] đảm nhiệm. Ông nổi tiếng nhờ tạo tác những ô kính tuyệt mỹ nhất nước, còn những đóng góp của ông cho phong cách kiến trúc Gothic cũng đã được ghi nhận."
+ flavor_eng.96.desc: "Kinh sĩ trưởng tại [target_location.GetName] gần đây đã đặt làm cửa kính cho [target_location.GetNameWithNoTooltip] [ShowBuildingTypeName('cathedral')], và công việc sẽ do một thợ lắp kính kiêm nghệ nhân kính màu rất được tiến cử là [john_thornton.GetName] đảm nhiệm. Ông nổi tiếng nhờ tạo tác những ô kính tuyệt mỹ nhất nước, còn những đóng góp của ông cho phong cách kiến trúc Gothic cũng đã được ghi nhận."
  flavor_eng.96.a: "Truyền tụng tài nghệ xuất chúng của ông."
  flavor_eng.96.tt1: "[john_thornton.GetNameWithNoTooltip] được bổ nhiệm làm [character|e]"
  flavor_eng.96.b: "Lâu đài của ta tại [windsor.GetNameWithNoTooltip] cũng cần được tân trang."
