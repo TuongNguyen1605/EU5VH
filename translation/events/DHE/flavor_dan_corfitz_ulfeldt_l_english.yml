@@ -15,8 +15,8 @@
  
  flavor_dan_corfitz_ulfeldt.3.title: "[target_character.GetNameWithNoTooltip] dâng tặng một gia tài"
  flavor_dan_corfitz_ulfeldt.3.entry: "Corfits Ulfeldt dâng tặng một gia tài"
- flavor_dan_corfitz_ulfeldt_flight_common: "[target_character.GetName] buộc phải rời bỏ [GetCountry('DAN').GetLongName], quê hương của [target_character.GetHerHis], vì những cáo buộc mưu đồ bất chính, ám sát và âm mưu chiếm đoạt quyền lực quốc gia. Dĩ nhiên, [target_character.GetSheHe] khẳng định mọi lời buộc tội ấy đều hoàn toàn sai sự thật và vô căn cứ."
- flavor_dan_corfitz_ulfeldt.3.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$ Nay, để chứng tỏ thành ý của [target_character.GetHerHis], [target_character.GetSheHe] đã dâng một khoản tiền khổng lồ cho [target_ruler.GetName].
+flavor_dan_corfitz_ulfeldt_flight_common: "[target_character.GetName] buộc phải trốn khỏi quê hương [GetCountry('DAN').GetLongName] [target_character.GetHerHis] vì những cáo buộc mưu đồ bất chính, ám sát và âm mưu chiếm đoạt quyền lực quốc gia. Dĩ nhiên, [target_character.GetSheHe] khẳng định mọi lời buộc tội ấy đều hoàn toàn sai sự thật và vô căn cứ."
+flavor_dan_corfitz_ulfeldt.3.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$ Nay, để chứng tỏ thành ý [target_character.GetHerHis], [target_character.GetSheHe] đã dâng một khoản tiền khổng lồ cho [target_ruler.GetName].\n\nNhiều khả năng số tiền này được lấy từ ngân khố [GetCountry('DAN').GetAdjectiveWithNoTooltip], song đồng thời sẽ vô cùng hữu ích để tài trợ cuộc chiến chống lại họ."
 
 Nhiều khả năng số tiền này được lấy từ ngân khố [GetCountry('DAN').GetAdjectiveWithNoTooltip], song đồng thời sẽ vô cùng hữu ích để tài trợ cuộc chiến chống lại họ."
  flavor_dan_corfitz_ulfeldt.3.a: "Thật bất ngờ, nhưng quả là món quà đáng hoan nghênh."
