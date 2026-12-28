@@ -7,7 +7,7 @@
  eng_opposes_lollards: "Chống lại người Lollard"
  flavor_eng.1.b: "Cứ để mặc họ."
  flavor_eng.1.tt2: "Những nỗ lực chống đối [john_wycliffe.GetHimHer] có thể làm chậm sự lan rộng của [ShowReligionName('lollardy')]"
- flavor_eng.1.tt3: "Việc dung thứ cho sự hiện diện của [john_wycliffe.GetHimHer|U] tại [target_root_country.GetName] có thể góp phần thúc đẩy [ShowReligionName('lollardy')] tiếp tục lan rộng"
+ flavor_eng.1.tt3: "Việc dung thứ cho sự hiện diện của [john_wycliffe.GetHisHer|U] tại [target_root_country.GetName] có thể góp phần thúc đẩy [ShowReligionName('lollardy')] tiếp tục lan rộng"
  eng_tolerates_lollards: "Dung thứ cho người Lollard"
  flavor_eng.1.historical_info: "Phong trào Lollard là một phong trào cải cách tôn giáo tại Anh, ngày càng được ưa chuộng trong thế kỷ XIV và XV, xuất hiện trước cuộc Cải cách Kháng Cách. Chịu ảnh hưởng từ giáo thuyết của John Wycliffe, những người theo phong trào này tìm cách cải tổ những điều mà họ cho là sự tha hóa của Giáo hội Công giáo. Người Lollard phải chịu sự bách hại, và một số người đã bị hành quyết vì đức tin của mình."
 
