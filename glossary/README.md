@@ -334,3 +334,22 @@ Ghi chú: trong event 111, cụm *special subsidy tax* được diễn đạt t�
 | Topographical artist | **Họa sĩ chuyên vẽ địa hình**; người ghi họa cảnh quan, địa thế và công trình theo đặc điểm địa hình thực tế. |
 
 Các thuật ngữ trên được phê duyệt trong batch events 125–131. Phân biệt *Navigator*, *Pilot* và *Explorer* theo chức năng, không dùng thay thế lẫn nhau.
+
+## 35. Quyết định thuật ngữ – England flavor (events 132–138)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Governess | **Nữ gia sư** – người phụ trách giáo dục và dưỡng dục trẻ em trong gia đình quý tộc; thay thế cách dịch sai **Nữ thống đốc**. |
+| Ward | **Người được giám hộ** – người được giao cho người khác chăm nom, bảo hộ và chịu trách nhiệm về việc giáo dục. |
+| Royal household | **Nội đình** – bộ máy phục vụ quân chủ và các chức vụ thuộc gia đình/quyền gia chủ vương thất; *offices within the royal household* diễn đạt là **các chức vụ trong Nội đình**. |
+| Tutor | **Gia sư** – người trực tiếp giảng dạy, thường chuyên về một hoặc nhiều môn học; phân biệt với **Governess → Nữ gia sư**, người phụ trách rộng hơn việc giáo dục và dưỡng dục. |
+| Scaffold | **Đoạn đầu đài** – đài dùng để thi hành án tử hình công khai, thường bằng chém đầu trong bối cảnh Anh thời kỳ này. |
+| Nunnery | **Tu viện nữ** – cơ sở tu trì dành cho nữ tu; trong event 133 chỉ nơi Mary Tudor có thể bị buộc phải vào tu viện. |
+| Naval expert | **Chuyên gia hải quân** – người am hiểu chuyên môn về hoạt động hải quân; không mặc định là một chức vụ quân hàm. |
+| Circumnavigate | **Đi vòng quanh thế giới** – hoàn thành hải trình vòng quanh địa cầu. |
+| Spanish Main | **Vùng duyên hải thuộc Tây Ban Nha ở Tân Thế giới** – vùng duyên hải và các lãnh thổ Tây Ban Nha quanh Caribe và bờ bắc Nam Mỹ trong cách dùng lịch sử; không thu hẹp thành riêng bờ biển Tây Ban Nha. |
+| Hegemony | **Quyền bá chủ** – ưu thế chi phối của một cường quốc đối với các chủ thể khác; trong event 136 chỉ thế bá chủ của Tây Ban Nha tại Tân Thế giới. |
+| Raid / Raiding | **Tập kích / hoạt động tập kích** – cuộc tiến công bất ngờ, thường nhằm cướp phá hoặc gây thiệt hại; phân biệt với *Loot/Looted* là hành vi/kết quả chiếm đoạt của cải. |
+| Loot / Looted | **Cướp bóc / bị cướp phá** – *Loot* nhấn mạnh việc chiếm đoạt của cải; *Looted* dùng khi địa điểm hoặc tài sản là đối tượng bị cướp phá. Phân biệt với *Raid* là hành động tập kích. |
+
+Ghi chú về *Privateer*: trong event 136 và 138, từ này chỉ **người tư nhân vũ trang được cấp phép** hoạt động dưới sự ủy quyền của một quốc gia; khi chỉ con tàu, dùng **Tàu tư lược** theo mục glossary hiện hành.
