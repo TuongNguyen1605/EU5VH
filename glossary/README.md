@@ -510,3 +510,31 @@ Lưu ý: “người man di đã được khai hóa” là cách diễn đạt m
 
 Ghi chú nguồn: cụm *diseased convicts* trong event 188 có vẻ không phù hợp với ngữ cảnh lịch sử về việc giải phẫu thi thể tử tù. Bản dịch diễn đạt theo ý nghĩa ngữ cảnh là **tử tù sau khi hành quyết**, không sửa đổi tệp nguồn tiếng Anh.
 
+## 43. Quyết định thuật ngữ – England flavor (events 189, 190, 191, 193, 195)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Reprieve (from execution) | **Hoãn thi hành án tử hình** – tạm đình chỉ việc hành quyết; không đồng nghĩa với ân xá hoặc hủy bỏ bản án. |
+| Coffeehouse | **Quán cà phê** – nơi tụ họp, trao đổi tin tức và tư tưởng; dùng cho thiết chế quán cà phê ở Anh thời kỳ đầu. |
+| Establishment (coffeehouse) | **Cơ sở** khi chỉ chính quán cà phê; **việc mở quán** khi chỉ quá trình thành lập. Phân biệt với Establishment là cơ chế game **Mức vững vàng** và với nghĩa **sự thành lập/thiết lập** trong ngữ cảnh chung. |
+| Marionette show | **Tiết mục múa rối** – dùng cách gọi bao quát cho buổi trình diễn Punch and Judy, không tự ý đặc định loại hình rối dây. |
+| Puppeteer | **Nghệ nhân múa rối** – người điều khiển rối và trình diễn các nhân vật. |
+| Booth (puppet show) | **Sạp diễn rối** – kết cấu nhỏ nơi nghệ nhân điều khiển rối và trình diễn. |
+| Slapstick comedy | **Hài hình thể** – lối hài dựa trên hành động cường điệu, va chạm và trò hề trực quan. |
+| Continental tour | **Chuyến lưu diễn châu Âu** – chuyến trình diễn lưu động qua các nước thuộc lục địa châu Âu. |
+| The Principia | Giữ nhan đề riêng **_Principia_**; trong văn xuôi có thể nêu tên đầy đủ *Philosophiæ Naturalis Principia Mathematica*. |
+| Laws of motion | **Các định luật chuyển động** – những định luật Newton trình bày trong *Principia*. |
+| Universal gravitation | **Vạn vật hấp dẫn** – học thuyết cho rằng mọi vật có khối lượng đều hút lẫn nhau. |
+| Gravity | **Lực hấp dẫn** – lực hút giữa các vật có khối lượng; phân biệt với học thuyết **Vạn vật hấp dẫn**. |
+| Masterpiece | **Kiệt tác** – tác phẩm xuất sắc có giá trị nổi bật. |
+| The Exclusion Crisis | **Khủng hoảng Loại trừ** – cuộc khủng hoảng chính trị Anh cuối thế kỷ XVII xoay quanh nỗ lực ngăn James, Công tước xứ York, kế vị vì ông theo Công giáo. |
+| Oath (public office) | **Lời thề** – lời tuyên thệ bắt buộc theo luật đối với người được cân nhắc bổ nhiệm vào công vụ. |
+| Public service | **Công vụ** – hoạt động hoặc chức trách phục vụ nhà nước; trong event 195 là việc đảm nhiệm chức vụ công. |
+| Communion | **Lễ hiệp thông** – nghi thức Kitô giáo; trong event 195 là điều kiện tôn giáo được yêu cầu theo luật. |
+| Established Church | **Giáo hội chính thức** – Giáo hội được nhà nước công nhận và thiết lập địa vị chính thức. |
+| Non-conformist | **Người không tuân phục giáo luật** – người không tuân theo giáo lý, nghi thức hoặc quy định của Giáo hội chính thức. |
+| De facto ruler | **Người cai trị trên thực tế** – người nắm quyền cai trị thực tế, dù địa vị pháp lý hoặc danh nghĩa có thể khác. |
+| Exclusion (succession) | **Loại trừ** – hành động ngăn một người khỏi quyền kế vị; trong tên khủng hoảng dùng **Khủng hoảng Loại trừ**. |
+| Succession process | **Quá trình kế vị** – tiến trình chuyển giao ngôi vị quân chủ hoặc quyền kế thừa. |
+
+Ghi chú nguồn: các lỗi đánh máy trong source của event 190 (*Coffehouse*), event 195 (*has has declined*, *ludicracy*, *parlimanetarians*, *The Exclusion Crisis were*, *deposited*) được hiểu theo ngữ cảnh khi dịch; không sửa tệp source. *Deposited* trong câu cuối được hiểu là *deposed* (bị phế truất).
