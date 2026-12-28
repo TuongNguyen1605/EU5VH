@@ -601,3 +601,26 @@ Ghi chú ngữ cảnh: trong event 201, “royal touch” là nghi lễ chữa b
 | Prototype | **Nguyên mẫu** – mẫu thử dùng cho nghiên cứu và cải tiến tiếp theo. |
 | Quick wit | **Trí ứng đối lanh lẹ** – khả năng đối đáp nhanh trí của Eleanor Gwyn. |
 | Comic performance | **Màn diễn hài** – tiết mục biểu diễn mang tính hài hước. |
+
+## 47. Quyết định thuật ngữ – England flavor (events 212–217)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Union of the Crowns | **Liên hiệp hai Vương miện** – hai vương quốc cùng chung một quân chủ nhưng vẫn duy trì nghị viện và hệ thống pháp luật riêng; phân biệt với việc hợp nhất hoàn toàn hai nhà nước. |
+| Joint-stock company | **Công ty cổ phần** – doanh nghiệp huy động vốn bằng việc phát hành cổ phần cho nhiều nhà đầu tư. |
+| Share / Shares | **Cổ phần** – phần vốn góp trong công ty; khi nói về giá giao dịch trên thị trường, dùng **giá cổ phiếu**. |
+| South Sea Bubble | **Bong bóng South Sea** – tên vụ đầu cơ và sụp đổ tài chính gắn với Công ty South Sea đầu thế kỷ XVIII; giữ nguyên South Sea trong tên riêng. |
+| Bailout | **Giải cứu tài chính** – biện pháp can thiệp nhằm cứu một doanh nghiệp hoặc hệ thống khỏi khủng hoảng tài chính. |
+| The First Novel | **Cuốn tiểu thuyết đầu tiên** – tên event, không hàm ý khẳng định đây là tiểu thuyết đầu tiên trong lịch sử văn học. |
+| Castaway | **Người bị đắm tàu trôi dạt** – người sống sót sau đắm tàu và bị bỏ lại nơi xa xôi. |
+| Realistic fiction | **Văn học hư cấu hiện thực** – thể loại hư cấu mô tả đời sống và con người theo hướng gần với thực tế. |
+| Spitalfields Riots | **Bạo loạn Spitalfields** – các cuộc bạo loạn của thợ dệt tại khu Spitalfields, London. |
+| Handloom weaver | **Thợ dệt thủ công** – người dệt vải bằng khung cửi vận hành thủ công, phân biệt với lao động vận hành máy dệt cơ giới. |
+| Penal colony | **Thuộc địa lưu đày** – lãnh thổ dùng để đưa người bị kết án đến lưu đày. |
+| Gin Craze | **Cơn sốt rượu gin** – thời kỳ tiêu thụ gin quá mức và kéo theo nhiều hệ lụy xã hội tại Anh. |
+| Gin Act | **Đạo luật Gin** – tên gọi đạo luật điều tiết việc sản xuất và buôn bán gin. |
+| Licensing fees | **Phí cấp phép** – khoản phí phải nộp để được cấp phép hoạt động. |
+| Liquor | **Rượu mạnh** – đồ uống có cồn chưng cất; trong event 217 chỉ các loại rượu mạnh nhập khẩu. |
+| Bevvy / Bevvies | **Rượu chè** – khẩu ngữ chỉ đồ uống có cồn; trong lựa chọn *Let them have their bevvies* dùng câu **Cứ để mặc họ chè chén** để giữ sắc thái xuề xòa, xem nhẹ hậu quả. |
+
+Ghi chú: trong event 212, *Union of the Crowns* chỉ việc James VI của Scotland kế vị ngai vàng Anh năm 1603, không phải sự hợp nhất chính trị hoàn chỉnh năm 1707. Trong events 213–215, phân biệt vốn góp (*shares*) với giá giao dịch của cổ phần (*share price*). Trong event 217, *bevvies* là khẩu ngữ có sắc thái thân mật và hơi xuề xòa; bản dịch lựa chọn cần giữ sắc thái ấy thay vì dùng thuật ngữ trang trọng.
