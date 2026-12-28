@@ -20105,6 +20105,13 @@
 "sailor_event.5.desc": "b81136dd3f",
 "sailor_event.5.title": "4affacda09"
 },
+"events/situations/columbian_exchange_events_l_english.yml": {
+"columbian_exchange.1.a": "4622b6c955",
+"columbian_exchange.1.desc": "bbdcd4631d",
+"columbian_exchange.1.descB": "15fe21160f",
+"columbian_exchange.1.historical_info": "0127d764e7",
+"columbian_exchange.1.title": "9d868c165a"
+},
 "events/situations/diseases_events_l_english.yml": {
 "diseases.1.a": "b4380fc82c",
 "diseases.1.desc": "f1695f8989",
