@@ -1,0 +1,37 @@
+﻿l_english:
+
+ flavor_sale_of_lusatia.1000.title: "Việc cầm cố [GetCountry('SOR').GetNameWithNoTooltip]"
+ flavor_sale_of_lusatia.1000.entry: "Gia hạn việc cầm cố Lusatia"
+ flavor_sale_of_lusatia.1000.desc: "[GetCountry('SOR').GetLongName], vùng đất mà ta thừa kế sau khi [GetCharacter('bra_heinrich_ii_askanier').GetName] qua đời, chẳng có mấy giá trị đối với những tham vọng của [target_ruler.GetName] tại [ROOT.GetCountry.GetCapital.GetName]. Trước đây, ta đã đạt thỏa thuận với [GetCountry('MEI').GetLongName], đem các quyền lợi đối với [GetCountry('SOR').GetNameWithNoTooltip] cầm cố cho họ. Nay các thế lực ngoại bang đang nhòm ngó [GetCountry('SOR').GetNameWithNoTooltip] như một bàn đạp để bành trướng, việc gia hạn thỏa thuận này có thể đem lại lợi ích lớn hơn: ta có thể thu về tiền bạc ngay lúc này, thay vì phải gánh lấy trách nhiệm bảo vệ vùng đất ấy trước sự xâm lăng từ bên ngoài."
+ flavor_sale_of_lusatia.1000.a: "Phái một nhà ngoại giao đến [GetCountry('MEI').GetCapital.GetNameWithNoTooltip]!"
+ flavor_sale_of_lusatia.1000.a.entry: "Phái một nhà ngoại giao đến kinh đô!"
+ flavor_sale_of_lusatia.1000.a.tt: "[GetCountry('MEI').GetName] sẽ có thể mua quyền lợi đối với [GetCountry('SOR').GetName] với một khoản tiền đáng kể, đồng thời tiếp nhận quan hệ [subject|e] trong 10 năm. Tuy nhiên, [target_ruler.GetName] vẫn sẽ là [ruler|e] của [GetCountry('SOR').GetNameWithNoTooltip] trên danh nghĩa."
+ flavor_sale_of_lusatia.1000.b: "Ta không thể từ bỏ vùng đất ấy, dù chỉ là tạm thời."
+ flavor_sale_of_lusatia.1000.historical_info: "Phiên hầu quốc Lusatia được đem cầm cố cho Phiên hầu quốc Meißen vào năm 1353, gia hạn một thỏa thuận cầm cố trước đó từ năm 1323. Thỏa thuận có hiệu lực trong 10 năm, cho phép Meißen hưởng nguồn thu từ Lusatia, trong khi nhà Wittelsbach vẫn giữ quyền cai trị trên danh nghĩa."
+
+ flavor_sale_of_lusatia.1001.desc: "[GetCountry('BRA').GetLongName] đã đề nghị gia hạn việc cầm cố [GetCountry('SOR').GetName] trong mười năm. Dù họ đòi một khoản thanh toán đáng kể, đây có thể là cơ hội tuyệt vời để gia tăng ảnh hưởng của chúng ta tại những vùng đất xưa kia thuộc về [target_ruler_meissen.GetDynasty.GetName]."
+ flavor_sale_of_lusatia.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_sale_of_lusatia.1001.a.entry: "$common_string_brilliant$"
+ flavor_sale_of_lusatia.1001.b: "Chúng ta không cần vùng đất ấy."
+
+ flavor_sale_of_lusatia.1100.title: "Vấn đề [GetCountry('SOR').GetNameWithNoTooltip]"
+ flavor_sale_of_lusatia.1100.entry: "Gia hạn việc cầm cố Lusatia"
+ flavor_sale_of_lusatia.1100.desc_normal: "[GetCountry('SOR').GetLongName] nay lẽ ra phải trở về quyền cai trị của ta, bởi thời hạn cầm cố đã kết thúc.\n\nTuy nhiên, vùng đất ấy vẫn chẳng đem lại bao nhiêu lợi ích cho ta, và việc bán lãnh thổ có thể cung cấp nguồn hỗ trợ tài chính cần thiết cho những vấn đề quan trọng hơn. Ta có thể cân nhắc bán đứt cả tước hiệu, qua đó trút bỏ vùng đất phiền toái này. Hẳn sẽ có nhiều người muốn thâu nhận [GetCountry('SOR').GetName], và mối bang giao tốt đẹp giữa ta với [target_buyer.GetName] khiến họ trở thành một đối tác đáng tin cậy."
+ flavor_sale_of_lusatia.1100.desc_fallback: "Thời hạn cầm cố [GetCountry('SOR').GetName] đã kết thúc, nhưng đáng tiếc là vùng đất ấy không còn nằm trong tay những kẻ ngoại bang ngu muội. Giờ đây, ta có rất ít cơ sở pháp lý để đòi lại lãnh thổ."
+ flavor_sale_of_lusatia.1100.a: "Đưa đề nghị này đến [target_buyer.GetNameWithNoTooltip]."
+ flavor_sale_of_lusatia.1100.a.entry: "Đưa đề nghị đến người mua."
+ flavor_sale_of_lusatia.1100.b: "Ta sẽ không bán đất đai thêm nữa."
+ flavor_sale_of_lusatia.1100.c: "Ta sẽ giành lại lãnh thổ chính đáng thuộc về mình!"
+ flavor_sale_of_lusatia.1100.d: "Có lẽ đó chỉ là một phút hồ đồ."
+ flavor_sale_of_lusatia.1100.historical_info: "Sau khi thời hạn cầm cố năm 1353 kết thúc, Otto von Wittelsbach đã bán tước hiệu và lãnh thổ của Phiên hầu quốc Lusatia cho Vương thất Bohemia, và lời đề nghị được chấp thuận. Lusatia sáp nhập vào lãnh địa Bohemia, một lần nữa thống nhất Thượng Lusatia và Hạ Lusatia dưới cùng một quyền cai trị."
+ pledge_of_lusatia_accepted_tt: "Việc cầm cố Lusatia đã được chấp thuận"
+ pledge_of_lusatia_timeout_tt: "Thời hạn cầm cố Lusatia đã kết thúc"
+
+ flavor_sale_of_lusatia.1101.desc: "Khi việc cầm cố [GetCountry('SOR').GetName] cho [GetCountry('MEI').GetName] chấm dứt, [GetCountry('BRA').GetName] đã quyết định đề nghị bán đứt [GetCountry('SOR').GetLongNameWithNoTooltip] cho chúng ta. Giá cả quả thực rất cao, song đây có thể là một khoản đầu tư sinh lợi."
+ flavor_sale_of_lusatia.1101.a: "Ta chấp thuận!"
+ flavor_sale_of_lusatia.1101.b: "Đây có vẻ là một khoản đầu tư tồi."
+
+ flavor_sale_of_lusatia.1102.title: "Đề nghị bị khước từ"
+ flavor_sale_of_lusatia.1102.desc: "[target_buyer.GetName] đã khước từ đề nghị của ta! [GetCountry('SOR').GetName] sẽ trở lại dưới quyền cai trị của ta như đã quy định trong thỏa thuận cầm cố ban đầu, và họ sẽ lại nộp các khoản phí chư hầu cho ta."
+ flavor_sale_of_lusatia.1102.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
+ flavor_sale_of_lusatia.1102.a.entry: "$common_string_alright$"
