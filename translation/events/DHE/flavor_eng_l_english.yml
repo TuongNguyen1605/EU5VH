@@ -1462,8 +1462,6 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  flavor_eng.185.title: "Hội nghị Hampton Court"
  flavor_eng.185.entry: "$flavor_eng.185.title$"
  flavor_eng.185.desc: "Cuộc gặp giữa [ROOT.GetCountry.GetGovernment.GetRuler.GetName] và các đại diện của Giáo hội Anh, trong đó có những người Thanh giáo hàng đầu [ROOT.GetCountry.GetAdjective], dự kiến sẽ diễn ra tại [ShowWorkOfArtName('hampton_court')] để bàn về các vấn đề giáo hội. Mục tiêu là giải quyết những tranh luận tôn giáo trong Giáo hội [ROOT.GetCountry.GetName], tìm cách đoàn kết các phe phái khác nhau, đồng thời xem xét những mối quan ngại xoay quanh Sách Kinh nguyện Chung.\n\nĐáng tiếc, vị tổng giám mục đại diện cho Giáo hội đã đột ngột qua đời, còn người kế nhiệm lại ít khoan dung hơn đối với quan điểm và việc hành đạo của người Thanh giáo."
-
-Đáng tiếc, vị tổng giám mục đại diện cho Giáo hội đã đột ngột qua đời, còn người kế nhiệm lại ít khoan dung hơn đối với quan điểm và việc hành đạo của người Thanh giáo."
  flavor_eng.185.a: "Ép buộc người Thanh giáo tuân phục giáo luật."
  flavor_eng.185.tt1: "Hành động này khiến người Thanh giáo bất mãn và có thể buộc họ phải cân nhắc những lựa chọn của mình"
  flavor_eng.185.tt2: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] hài lòng với những biện pháp đã thực hiện nhằm trấn áp mọi biểu hiện chia rẽ"
