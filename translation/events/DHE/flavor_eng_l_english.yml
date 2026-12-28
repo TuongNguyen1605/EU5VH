@@ -109,7 +109,7 @@
  flavor_eng.13.historical_info: "Trong nhiều thế kỷ, Vương quốc Northumbria từng là một thế lực hùng mạnh ở miền Bắc, tách biệt với phần còn lại của nước Anh cả về văn hóa lẫn chính trị. Dẫu vương quốc ấy cuối cùng đã sụp đổ, sự chia cách văn hóa giữa miền Bắc và miền Nam vẫn còn tồn tại đến ngày nay."
 
  flavor_eng.14.title: "Việc đóng cửa các tu viện phụ thuộc ngoại quốc"
- flavor_eng.14.entry: "Việc đóng cửa các tu viện phụ thuộc ngoại quốc"
+ flavor_eng.14.entry: "$flavor_eng.14.title$"
  flavor_eng.14.desc: "Trước tình trạng thù địch dai dẳng với [GetCountry('FRA').GetLongName], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã quyết định đóng cửa toàn bộ tu viện phụ thuộc ngoại quốc tại [ROOT.GetCountry.GetName]. Tất cả các [ShowBuildingTypeName('monastery')] nói trên đều nằm dưới quyền kiểm soát của các nhà dòng [GetCountry('FRA').GetAdjectiveWithNoTooltip], và sự tồn tại của chúng bị xem là mối đe dọa đối với an nguy của lãnh địa. Các tu viện trưởng cùng tu sĩ phục vụ tại những cơ sở ấy sẽ bị trục xuất, còn chính các tu viện sẽ bị giải thể.\n\nKhi nguồn thu từ những tu viện này không còn chảy về [GetCountry('FRA').GetNameWithNoTooltip], ta có thể chuyển hướng khoản thu ấy để hỗ trợ các nhà dòng [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Hoặc, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] có thể tịch thu số thu nhập này nhằm góp phần trang trải chiến phí hiện tại."
  flavor_eng.14.a: "Tịch thu cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]."
  flavor_eng.14.a.entry: "Tịch thu cho $crown_estate$."
