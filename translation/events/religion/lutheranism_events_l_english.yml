@@ -69,7 +69,7 @@
  STATIC_MODIFIER_DESC_tolerant_monarch: "Quân chủ của chúng ta nổi tiếng vì sự am hiểu sâu sắc các đức tin khác; nhờ đó, những nhóm thiểu số tôn giáo dưới quyền cai trị được hưởng nhiều đặc quyền mà bình thường họ khó lòng có được."
 
  lutheranism_events.16.title: "Lương tâm của [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
-lutheranism_events.16.desc: "Năm tháng trôi qua, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã chứng tỏ mình là một quân chủ công bằng và chính trực. Hàng giáo sĩ không còn lo sợ một cuộc chính biến Công giáo bất ngờ, và lòng thù ghét phái Giáo hoàng đã dịu bớt nhờ sự thấu hiểu tôn giáo ấy của [ROOT.GetCountry.GetGovernment.GetRuler.GetName].\n\nTuy nhiên, chính [ROOT.GetCountry.GetGovernment.GetRuler.GetName] — bản thân [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] — lại đang day dứt. Qua năm tháng, [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] nhận ra đức tin riêng [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] gần với người Công giáo — những người mà [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã hết lòng che chở — hơn là với Giáo hội Quốc gia giáo điều của [ROOT.GetCountry.GetName]."
+lutheranism_events.16.desc: "Năm tháng trôi qua, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã chứng tỏ mình là một quân chủ công bằng và chính trực. Hàng giáo sĩ không còn lo sợ một cuộc chính biến Công giáo bất ngờ, và lòng thù ghét phái Giáo hoàng đã dịu bớt nhờ sự thấu hiểu tôn giáo ấy của [ROOT.GetCountry.GetGovernment.GetRuler.GetName].\n\nTuy nhiên, chính [ROOT.GetCountry.GetGovernment.GetRuler.GetName] — bản thân [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] — lại đang day dứt. Qua năm tháng, [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] nhận ra đức tin riêng của [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] gần với người Công giáo — những người mà [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã hết lòng che chở — hơn là với Giáo hội Quốc gia giáo điều của [ROOT.GetCountry.GetName]."
  lutheranism_events.16.a: "Thoái vị là giải pháp duy nhất."
  lutheranism_events.16.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] đành tiếp tục sống với lương tâm giày vò."
  STATIC_MODIFIER_NAME_plagued_conscience: "Lương tâm giày vò"
@@ -77,7 +77,7 @@ lutheranism_events.16.desc: "Năm tháng trôi qua, [ROOT.GetCountry.GetGovernme
 
  lutheranism_events.17.title: "Mâu thuẫn giữa [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] và [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
  lutheranism_events.17.desc: "Mối quan tâm của [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đối với Công giáo dường như chỉ tăng lên theo năm tháng; [ROOT.GetCountry.GetGovernment.GetHeir.GetSheHe] nay vây quanh [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] bằng các triết gia, học giả và nghệ sĩ đến từ thế giới Công giáo. Điều này đã trở thành nỗi bẽ bàng. Với tư cách người đứng đầu Giáo hội [ROOT.GetCountry.GetName], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] có bổn phận gìn giữ những giá trị của phong trào Cải cách. Nếu không thể thuyết phục [ROOT.GetCountry.GetGovernment.GetHeir.GetName] thay đổi, quyền uy của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] đối với Giáo hội có thể bị tổn hại."
-lutheranism_events.17.a: "Buộc [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] thay đổi lối sống [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis]."
+lutheranism_events.17.a: "Buộc [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] thay đổi lối sống của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis]."
  lutheranism_events.17.b: "Chấp nhận bất đồng."
 
  lutheranism_events.18.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] nhận ra sai lầm của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis]"
@@ -85,7 +85,7 @@ lutheranism_events.17.a: "Buộc [ROOT.GetCountry.GetGovernment.GetHeir.GetNameW
  lutheranism_events.18.a: "Tạ ơn Thiên Chúa!"
 
  lutheranism_events.20.title: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] không chịu nhượng bộ"
-lutheranism_events.20.desc: "Dù chúng ta đã hết sức giải thích những kỳ vọng đặt lên người kế vị hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng duy trì lòng say mê tai hại [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] đối với Giáo hội Công giáo. Tại kinh đô, những kẻ tuyên truyền và châm biếm đã bắt đầu phát tán truyền đơn, chế giễu rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] còn chẳng thể kiểm soát nổi thân quyến của mình, huống hồ bảo vệ các tín hữu trong vương quốc."
+lutheranism_events.20.desc: "Dù chúng ta đã hết sức giải thích những kỳ vọng đặt lên người kế vị hoàng gia, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] vẫn khăng khăng duy trì lòng say mê tai hại của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] đối với Giáo hội Công giáo. Tại kinh đô, những kẻ tuyên truyền và châm biếm đã bắt đầu phát tán truyền đơn, chế giễu rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] còn chẳng thể kiểm soát nổi thân quyến của mình, huống hồ bảo vệ các tín hữu trong vương quốc."
  lutheranism_events.20.a: "Chẳng còn gì có thể làm được."
  lutheranism_events.20.b: "Chúng ta buộc phải tước quyền kế vị của [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip]!"
  STATIC_MODIFIER_NAME_disinherited: "Bị tước quyền kế vị"
