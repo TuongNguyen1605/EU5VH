@@ -1269,7 +1269,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  
  flavor_eng.165.title: "[thomas_harriot.GetNameWithNoTooltip]"
  flavor_eng.165.entry: "Thomas Harriot"
- flavor_eng.165.desc: "Nhà thiên văn học và toán học xuất chúng [thomas_harriot.GetName] hiện đang theo học tại [ShowLocationName('oxford']], nơi có [ShowBuildingTypeName('university')]. Sử dụng những dụng cụ như thiên văn bàn và kính lục phân, ông ngày càng quan tâm đến ngành hàng hải và công cuộc thám hiểm Tân Thế giới.\n\nÔng có thể toàn tâm theo đuổi niềm đam mê này, hoặc được giao tiếp tục nghiên cứu trong những lĩnh vực thuộc chuyên ngành cử nhân của mình."
+ flavor_eng.165.desc: "Nhà thiên văn học và toán học xuất chúng [thomas_harriot.GetName] hiện đang theo học tại [ShowLocationName('oxford')], nơi có [ShowBuildingTypeName('university')]. Sử dụng những dụng cụ như thiên văn bàn và kính lục phân, ông ngày càng quan tâm đến ngành hàng hải và công cuộc thám hiểm Tân Thế giới.\n\nÔng có thể toàn tâm theo đuổi niềm đam mê này, hoặc được giao tiếp tục nghiên cứu trong những lĩnh vực thuộc chuyên ngành cử nhân của mình."
  flavor_eng.165.a: "Ông ấy rất cần thiết cho chuyến thám hiểm sắp tới."
  flavor_eng.165.tt1: "[thomas_harriot.GetNameWithNoTooltip] được bổ nhiệm làm một [explorer|e]"
  flavor_eng.165.tt2: "Khả năng phiên dịch của ông giúp cải thiện đáng kể tốc độ và tỉ lệ thành công của các cuộc thám hiểm"
