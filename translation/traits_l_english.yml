@@ -444,7 +444,7 @@ unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CH
 
  reverend_teacher: "Bậc thầy đáng kính"
  desc_reverend_teacher: "Có ít người được xem là giếng tri thức, nhưng những người ấy luôn được tìm kiếm vì sự dạy dỗ và chỉ bảo của họ. Chẳng bao lâu họ tập hợp được một nhóm đệ tử trung thành, và những bậc thầy vĩ đại này được giữ trong lòng tôn kính và kính trọng cao độ."
-reverend_teacher_die_desc: "Tri thức uyên bác của [CHARACTER.GetName] cũng không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng, đông đảo môn đồ của [CHARACTER.GetHerHis] đau buồn trước sự ra đi của [CHARACTER.GetHerHis], và thế gian vì thế cũng vơi đi đôi phần minh triết."
+reverend_teacher_die_desc: "Tri thức uyên bác của [CHARACTER.GetName] cũng không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng của [CHARACTER.GetHerHis], đông đảo môn đồ của [CHARACTER.GetHerHis] đau buồn trước sự ra đi của [CHARACTER.GetHerHis], và thế gian vì thế cũng vơi đi đôi phần minh triết."
 
  ascetic: "Khổ hạnh"
  desc_ascetic: "Mục đích của đời sống tu hành là hiến mình cho đức tin chứ không phải đắm chìm trong thú vui trần tục. Cá nhân này khắc sâu những giáo huấn ấy vào lòng, từ chối tham gia bất kỳ thú vui nào, thích sống với càng ít của cải vật chất càng tốt."
