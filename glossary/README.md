@@ -287,3 +287,12 @@ Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgravia
 | Exhume | **Khai quật hài cốt** – đào hài cốt khỏi nơi chôn cất; diễn đạt đầy đủ đối tượng trong ngữ cảnh này. |
 | High Sheriff | **Quan trưởng hạt** – chức vụ công quyền cấp hạt trong lịch sử Anh. |
 
+## 31. Quyết định thuật ngữ – England flavor (events 104–110)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Jinx | **Điềm gở** – lời chỉ người bị cho là đem lại vận rủi; trong event 104 là lời chê bai Margaret Beaufort. |
+| Loyalist | **Người trung thành** – người ủng hộ và trung thành với một dòng tộc hoặc phe phái chính trị; không mặc định là quan chức hay quân nhân. |
+| Printing press | **Máy in** – thiết bị dùng để in ấn; *printing press shop* trong event 106 diễn đạt là **xưởng in**. |
+| Cause célèbre | **Vụ việc gây chấn động** – sự việc gây tranh cãi và thu hút sự chú ý rộng rãi của công chúng; trong event 110 chỉ cuộc hôn nhân gây tranh cãi của Edward IV và Elizabeth Woodville. |
+
