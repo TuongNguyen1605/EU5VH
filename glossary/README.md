@@ -353,3 +353,25 @@ Các thuật ngữ trên được phê duyệt trong batch events 125–131. Ph�
 | Loot / Looted | **Cướp bóc / bị cướp phá** – *Loot* nhấn mạnh việc chiếm đoạt của cải; *Looted* dùng khi địa điểm hoặc tài sản là đối tượng bị cướp phá. Phân biệt với *Raid* là hành động tập kích. |
 
 Ghi chú về *Privateer*: trong event 136 và 138, từ này chỉ **người tư nhân vũ trang được cấp phép** hoạt động dưới sự ủy quyền của một quốc gia; khi chỉ con tàu, dùng **Tàu tư lược** theo mục glossary hiện hành.
+
+## 36. Quyết định thuật ngữ – England flavor (events 139–145)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Spymaster | **Quan mật vụ** – người đứng đầu mạng lưới tình báo và hoạt động mật vụ của quân chủ; không dịch thành gián điệp (chỉ điệp viên cá nhân). |
+| Resupply | **Tiếp tế** – bổ sung lương thực, vật tư hoặc hàng hóa cho thuộc địa và lực lượng ở xa. |
+| Firm hand | **Bàn tay sắt** – cách cai trị nghiêm khắc, cứng rắn; trong event 140 gắn với việc trấn áp nổi loạn tại Ireland. |
+| Chapel Royal | **Nhà nguyện Vương thất** – thiết chế phụng tự gắn với triều đình và quân chủ Anh. |
+| Composer | **Nhà soạn nhạc** – người sáng tác âm nhạc; phân biệt với nhạc công/người biểu diễn. |
+| Choral works | **Tác phẩm hợp xướng** – sáng tác dành cho dàn hợp xướng. |
+| Polyphony | **Phức điệu** – kỹ thuật âm nhạc kết hợp nhiều tuyến giai điệu độc lập; không đồng nhất với thể loại motet. |
+| Motet | **Motet** – thể loại hợp xướng phức điệu, giữ tên thể loại và giải nghĩa khi cần. |
+| Voice (musical part) | **Bè thanh nhạc** – một tuyến/bè trong kết cấu hợp xướng; với *Spem in alium*, 40 voices là 40 bè được chia thành tám dàn hợp xướng, không phải 40 ca sĩ độc tấu. |
+| Soprano / Alto | **Giọng nữ cao / Giọng nữ trầm** – hai bè/loại giọng nữ trong phân chia hợp xướng. |
+| Tenor / Baritone / Bass | **Giọng nam cao / Giọng nam trung / Giọng nam trầm** – ba bè/loại giọng nam trong phân chia hợp xướng. |
+| Plantation (Ulster context) | **Định cư thuộc địa** – việc đưa dân từ nơi khác đến định cư trên đất bị tịch thu hoặc tái phân chia; không mang nghĩa đồn điền nông nghiệp. |
+| Plantation of Ulster | **Cuộc thực dân hóa Ulster** – chương trình định cư có tổ chức do Vương thất Anh hậu thuẫn, gắn với tịch thu và phân chia lại đất đai tại Ulster. |
+| Anglicize | **Anh hóa** – làm cho một vùng đất hoặc cộng đồng chịu ảnh hưởng/ngả theo văn hóa và thiết chế Anh. |
+| Levant | **Levant (vùng Đông Địa Trung Hải)** – vùng địa lý lịch sử ở phía đông Địa Trung Hải; giữ tên Levant trong tên công ty và địa danh lịch sử. |
+
+Ghi chú: Trong event 141, *voice* ở cụm “original voice” chỉ phong cách/cá tính âm nhạc riêng, không phải thuật ngữ **Bè thanh nhạc**. Thuật ngữ này chỉ áp dụng cho *voice* trong ngữ cảnh cấu trúc hợp xướng của event 142.
