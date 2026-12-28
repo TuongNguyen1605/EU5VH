@@ -33,8 +33,8 @@
  pirate_prefix: "Hải tặc"
  pirate_ADJ: "hải tặc"
  #
- country_rank_league: "Liên đoàn"
- country_rank_league_ADJ: "liên đoàn"
+ country_rank_league: "Liên minh"
+ country_rank_league_ADJ: "liên minh"
  #
  country_rank_people: "Nhân dân"
  country_rank_people_ADJ: "nhân dân"
@@ -366,7 +366,7 @@
  rank_kingdom_celtic_ruler_male: "Đại Vương"
  rank_kingdom_celtic_ruler_female: "Đại Nữ vương"
  #
- rank_kingdom_united_states: "Quốc"
+ rank_kingdom_united_states: "quốc"
  rank_kingdom_united_states_prefix: "Hợp chúng"
  rank_kingdom_united_states_ADJ: "tổng thống"
  rank_kingdom_united_states_ruler_male: "Tổng thống"
@@ -449,7 +449,7 @@
  rank_kingdom_theocracy_dharmic_ruler_male: "$character_title_guru$"
  rank_kingdom_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
  #
- rank_kingdom_theocracy: "Thần quyền"
+ rank_kingdom_theocracy: "Thần quyền quốc"
  rank_kingdom_theocracy_prefix: "Đại"
  rank_kingdom_theocracy_ADJ: "thần quyền"
  rank_kingdom_theocracy_ruler_male: "Đại Tư tế"
@@ -673,7 +673,7 @@
  rank_duchy_irechikwa_ruler_male: "Irecha"
  rank_duchy_irechikwa_ruler_female: "$rank_duchy_irechikwa_ruler_male$"
  #
- rank_duchy_turkish: "Beylik"
+ rank_duchy_turkish: "Tiểu vương quốc"
  rank_duchy_turkish_ruler_suffix_male: "Bey"
  rank_duchy_turkish_ruler_suffix_female: "Begum"
  #
@@ -723,12 +723,12 @@
  rank_duchy_persian_ruler_male: "Malik"
  rank_duchy_persian_ruler_female: "Malikah"
  #
- rank_duchy_andalusi: "Taifa"
+ rank_duchy_andalusi: "Tiểu vương quốc"
  rank_duchy_andalusi_ruler_male: "Hajib"
  rank_duchy_andalusi_ruler_female: "Hajibah"
  rank_duchy_andalusi_ADJ: "taifal"
  #
- rank_duchy_muslim: "Vương quốc Emir"
+ rank_duchy_muslim: "Tiểu vương quốc"
  rank_duchy_muslim_prefix: "[ROOT.GetCountry.GetDynasticPrefix]"
  rank_duchy_muslim_ruler_male: "'Amīr"
  rank_duchy_muslim_ruler_female: "'Amīra"
@@ -739,8 +739,8 @@
  rank_duchy_tribe_haudenosaunee_ruler_female: "Iakoianes"
  #
  rank_duchy_tribe: "Bộ tộc"
- rank_duchy_tribe_ruler_male: "Tù trưởng"
- rank_duchy_tribe_ruler_female: "Nữ Tù trưởng"
+ rank_duchy_tribe_ruler_male: "Thủ lĩnh"
+ rank_duchy_tribe_ruler_female: "Nữ Thủ lĩnh"
  #
  rank_duchy_theocracy_dharmic: "$rank_duchy_theocracy$"
  rank_duchy_theocracy_dharmic_prefix: "$rank_duchy_theocracy_prefix$"
@@ -748,7 +748,7 @@
  rank_duchy_theocracy_dharmic_ruler_male: "$character_title_guru$"
  rank_duchy_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
  #
- rank_duchy_theocracy: "Thần quyền"
+ rank_duchy_theocracy: "Thần quyền quốc"
  rank_duchy_theocracy_prefix: "Thượng"
  rank_duchy_theocracy_ruler_male: "Thượng Tư tế"
  rank_duchy_theocracy_ruler_female: "Nữ Thượng Tư tế"
@@ -906,7 +906,7 @@
  rank_county_theocracy_dharmic_ruler_male: "$character_title_guru$"
  rank_county_theocracy_dharmic_ruler_female: "$character_title_guru_female$"
  #
- rank_county_theocracy: "Thần quyền"
+ rank_county_theocracy: "Thần quyền quốc"
  rank_county_theocracy_ADJ: "thần quyền"
  rank_county_theocracy_ruler_male: "Tư tế"
  rank_county_theocracy_ruler_female: "Nữ Tư tế"
@@ -970,8 +970,8 @@
  rank_county_tribe: "Bộ tộc"
  rank_county_tribe_prefix: "Tiểu"
  rank_county_tribe_ADJ: "bộ tộc"
- rank_county_tribe_ruler_male: "Tù trưởng"
- rank_county_tribe_ruler_female: "Nữ Tù trưởng"
+ rank_county_tribe_ruler_male: "Thủ lĩnh"
+ rank_county_tribe_ruler_female: "Nữ Thủ lĩnh"
  #
  rank_county_order_german: "Ballei"
  rank_county_order_german_ruler_male: "Landkomtur"
@@ -1178,7 +1178,7 @@
  tribe: "Bộ tộc"
  steppe_horde: "Hãn quốc thảo nguyên"
  republic: "Cộng hòa"
- theocracy: "Thần quyền"
+ theocracy: "Thần quyền quốc"
  #
  # Ranks
  country_rank_effects_list_title: "[CountryRank.GetNameWithNoTooltip] có các hiệu ứng sau:"
@@ -1260,8 +1260,8 @@
  republic_female_rank_county_pirate_brethren_reform_dalmatian_dialect: "Capitana"
  republic_male_rank_county_pirate_brethren_reform_dalmatian_dialect: "Capitan"
  #
- republic_male_rank_duchy_pirate_brethren_reform: "Đề đốc"
- republic_female_rank_duchy_pirate_brethren_reform: "Đề đốc"
+ republic_male_rank_duchy_pirate_brethren_reform: "Chuẩn đô đốc"
+ republic_female_rank_duchy_pirate_brethren_reform: "Chuẩn đô đốc"
  #
  republic_male_rank_kingdom_pirate_brethren_reform: "Đô đốc"
  republic_female_rank_kingdom_pirate_brethren_reform: "Đô đốc"
@@ -1269,15 +1269,15 @@
  #
  monarchy_male_rank_empire_celtic_traditions_reform: "Đại Vương"
  monarchy_male_rank_kingdom_celtic_traditions_reform: "Quốc vương"
- monarchy_male_rank_duchy_celtic_traditions_reform: "Tù trưởng"
- monarchy_male_rank_county_celtic_traditions_reform: "Tù trưởng"
+ monarchy_male_rank_duchy_celtic_traditions_reform: "Thủ lĩnh"
+ monarchy_male_rank_county_celtic_traditions_reform: "Thủ lĩnh"
  monarchy_male_rank_kingdom_celtic_traditions_reform_brythonic_language: "Brenin"
  monarchy_female_rank_kingdom_celtic_traditions_reform_brythonic_language: "Brenhines"
  monarchy_male_rank_duchy_celtic_traditions_reform_brythonic_language: "Twysog"
  monarchy_female_rank_duchy_celtic_traditions_reform_brythonic_language: "Tywysoges"
  monarchy_male_celtic_traditions_reform_gaelic_language: "Taoiseach"
  monarchy_female_celtic_traditions_reform_gaelic_language: "Bantaoiseach"
- monarchy_female_celtic_traditions_reform: "Nữ Tù trưởng"
- monarchy_male_celtic_traditions_reform: "Tù trưởng"
+ monarchy_female_celtic_traditions_reform: "Nữ Thủ lĩnh"
+ monarchy_male_celtic_traditions_reform: "Thủ lĩnh"
  #
  #
