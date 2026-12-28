@@ -556,3 +556,22 @@ Ghi chú nguồn: các lỗi đánh máy trong source của event 190 (*Coffehou
 | One-off circulation | **Một đợt phát hành duy nhất** – chỉ một lần phát hành, không hàm ý xuất bản định kỳ; trong source event 199 cụm từ bị đánh máy thành *A one of circulation*, được hiểu theo ngữ cảnh là *a one-off circulation*. |
 
 Ghi chú nguồn: *Philosophical Transactions* là nhan đề riêng của tạp chí, giữ nguyên tiếng Anh. Lỗi đánh máy *critisism* trong historical_info event 197 được hiểu là *criticism*; cụm *A one of circulation* trong event 199 được hiểu theo thuật ngữ đã duyệt là **Một đợt phát hành duy nhất**. Không sửa tệp source.
+
+## 45. Quyết định thuật ngữ – England flavor (events 200–205)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Queen Mother | **Thái hậu** – mẹ của quân chủ đang trị vì; trong event 200 chỉ Isabella, mẹ của Edward III. |
+| Royal Touch | **Phép chạm chữa bệnh của quân vương** – nghi lễ quân chủ đặt tay lên người mắc bệnh với niềm tin rằng quyền năng thần thánh có thể chữa lành; không dịch như hành động chạm thông thường. |
+| Scrofula | **Bệnh tràng nhạc** – tên gọi lịch sử của bệnh lao hạch, phù hợp với văn cảnh nghi lễ Royal Touch. |
+| Bridge warden | **Người giám quản cầu** – người chịu trách nhiệm trông coi, kiểm tra và bảo quản cầu. |
+| Haberdashery | **Hiệu đồ may mặc** – cửa hiệu bán các mặt hàng may mặc và phụ liệu. |
+| Glover (shop) | **Hiệu găng tay** – cửa hiệu chuyên bán găng tay; phân biệt với *glover* chỉ người thợ làm găng tay. |
+| Boutique | **Hiệu buôn sang trọng** – cửa hiệu bán hàng hóa thời thượng, cao cấp; tránh sắc thái quá hiện đại của “cửa hiệu thời trang” trong bối cảnh này. |
+| Rags to riches | **Từ nghèo khó trở nên giàu sang** – thành ngữ chỉ sự đổi đời, vươn lên từ cảnh nghèo khó. |
+| Experimental science | **Khoa học thực nghiệm** – nghiên cứu khoa học dựa trên thí nghiệm và quan sát. |
+| Inverse relationship | **Mối quan hệ tỉ lệ nghịch** – khi một đại lượng tăng thì đại lượng kia giảm theo quan hệ nghịch; trong event 205 chỉ quan hệ giữa áp suất và thể tích khí. |
+| Boyle's Law | **Định luật Boyle** – định luật mô tả quan hệ giữa áp suất và thể tích của một lượng khí xác định khi nhiệt độ không đổi. |
+| Scientific society | **Hội khoa học** – tổ chức quy tụ học giả và người nghiên cứu nhằm trao đổi, phát triển tri thức khoa học. |
+
+Ghi chú ngữ cảnh: trong event 201, “royal touch” là nghi lễ chữa bệnh gắn với quan niệm quyền lực thiêng liêng của quân chủ; “scrofula” được gọi là **bệnh tràng nhạc** để giữ sắc thái lịch sử. Trong event 203, *haberdasheries*, *glovers* và *boutiques* đều chỉ cửa hiệu trên cầu, không chỉ nghề nghiệp của người bán hàng.
