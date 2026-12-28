@@ -12,7 +12,7 @@
  
  flavor_bul.2.title: "Cuộc kế vị đầy bất trắc"
  flavor_bul.2.entry: "$flavor_bul.2.title$"
- flavor_bul.2.desc: "Khi [target_ruler.GetName] ngày càng cao tuổi, tâm trí [target_ruler.GetHisHer] thường hướng về vận mệnh của [ROOT.GetCountry.GetName] sau khi [target_ruler.GetHisHer] qua đời. [ROOT.GetCountry.GetGovernment.GetRulerTitle] bày tỏ mối lo ngại sâu sắc rằng một khi [target_ruler.GetSheHe] không còn, sự tranh chấp giữa [target_ruler.GetHisHer] các hoàng tử có thể đẩy [ROOT.GetCountry.GetFlavorRank] vào nội chiến. Để ngăn ngừa tai họa ấy, có đề nghị giao những vùng đất phía tây bắc quanh [ShowLocationName('vidin')] cho [targer_brother.GetName], đồng thời xác nhận [target_heir.GetName] là [ROOT.GetCountry.GetGovernment.GetHeirTitle] kế vị ngai vàng tại [ROOT.GetCountry.GetCapital.GetName]."
+flavor_bul.2.desc: "Khi [target_ruler.GetName] ngày càng cao tuổi, những suy tư [target_ruler.GetHisHer] thường hướng về vận mệnh của [ROOT.GetCountry.GetName] sau khi [target_ruler.GetHisHer] qua đời. [ROOT.GetCountry.GetGovernment.GetRulerTitle] bày tỏ mối lo ngại sâu sắc rằng một khi [target_ruler.GetSheHe] không còn, sự tranh chấp giữa các hoàng tử [target_ruler.GetHisHer] có thể đẩy [ROOT.GetCountry.GetFlavorRank] vào nội chiến. Để ngăn ngừa tai họa ấy, có đề nghị giao những vùng đất phía tây bắc quanh [ShowLocationName('vidin')] cho [targer_brother.GetName], đồng thời xác nhận [target_heir.GetName] là [ROOT.GetCountry.GetGovernment.GetHeirTitle] kế vị ngai vàng tại [ROOT.GetCountry.GetCapital.GetName]."
  flavor_bul.2.a: "Để mỗi hoàng tử cai trị trong yên ổn."
  flavor_bul.2.b: "Chỉ có thể có một ngai vàng."
  flavor_bul.2.c: "Ta sẽ trị vì từ [ShowLocationNameWithNoTooltip('vidin')]."
