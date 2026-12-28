@@ -267,3 +267,23 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 | Colony | **Thuộc địa** khi chỉ lãnh thổ cai trị; **khu định cư** khi nhấn mạnh nơi định cư (xem §8) — nên không đưa "khu định cư" vào cột `avoid` của *Colony*. |
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
+
+## 56. Quyết định thuật ngữ – Ireland flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_ire_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử Ireland trong tệp này.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Bard | **Thi sĩ**; trong ngữ cảnh Ireland trung đại, chỉ người sáng tác và ngâm/xướng thơ, thường phụng sự thủ lĩnh hoặc quý tộc. |
+| Bardic poetry | **Thi ca của các thi sĩ**; phân biệt với thơ ca nói chung. |
+| Bardic caste | **Đẳng cấp thi sĩ**; chỉ một tầng lớp xã hội có vị thế và chức năng riêng. |
+| Chronicle | **Biên niên sử**; cách dịch đã có trong glossary. |
+| Bloodline | **Dòng dõi**; nhấn mạnh huyết thống và tính chính danh của gia tộc. |
+| Brehon Law | **Luật Brehon**; giữ tên gọi lịch sử của hệ thống luật Ireland truyền thống. |
+| Gallowglass | Giữ nguyên **Gallowglass**; tên gọi lịch sử của lực lượng chiến binh đánh thuê Ireland, không dịch thành một cấp bậc quân đội phổ thông. |
+| Priestly class | **Giới giáo sĩ**; chỉ tầng lớp xã hội, không phải một chức danh riêng lẻ. |
+| Genealogy | **Phả hệ**; trong câu số nhiều có thể diễn đạt tự nhiên là việc ghi chép phả hệ. |
+| Gone Native | **Hòa nhập với người bản địa**; chỉ sự biến đổi tập quán và bản sắc sau nhiều thế hệ chung sống. |
+| Officiate (ceremonies) | **Chủ trì**; dùng cho việc cử hành/chủ trì lễ đăng quang, hôn lễ và nghi lễ. |
+| Outmoded | **Lỗi thời**; chỉ tập tục hoặc quan niệm đã không còn phù hợp với thời đại. |
+
