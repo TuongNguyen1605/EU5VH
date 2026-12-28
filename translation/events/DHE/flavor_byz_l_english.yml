@@ -302,7 +302,7 @@
 
  flavor_byz.41.title: "[target_artist.GetNameWithNoTooltip]"
  flavor_byz.41.entry: "Lịch sử dòng họ Palaiologoi"
-flavor_byz.41.desc: "Ngày càng có nhiều sử gia quan tâm đến lịch sử [target_country.GetName]; một số người đã nghĩ đến việc biên soạn biên niên sử về dòng họ [target_character.GetDynasty.GetName], trong đó có [target_artist.GetName], để hậu thế ghi nhớ công trạng của [target_character.GetName] cùng những việc gia tộc của [target_character.GetHerHis] đã làm."
+ flavor_byz.41.desc: "Ngày càng có nhiều sử gia quan tâm đến lịch sử [target_country.GetName]; một số người đã nghĩ đến việc biên soạn biên niên sử về dòng họ [target_character.GetDynasty.GetName], trong đó có [target_artist.GetName], để hậu thế ghi nhớ công trạng của [target_character.GetName] cùng những việc gia tộc của [target_character.GetHerHis] đã làm."
  flavor_byz.41.a: "Cứ để ông tự do ghi chép lịch sử."
  flavor_byz.41.b: "Chúng ta có thể bảo trợ các trước tác của ông."
 
