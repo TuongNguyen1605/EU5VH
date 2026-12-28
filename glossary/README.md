@@ -308,3 +308,19 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`, sự kiện 14. Các th
 | Prior | **Tu viện trưởng** khi chỉ người đứng đầu một priory. |
 | Religious house | **Nhà dòng** khi chỉ thiết chế hoặc cộng đồng tu trì; phân biệt với công trình tu viện. |
 | Revenue / Revenues | **Nguồn thu** khi chỉ khoản thu tài chính từ cơ sở tu trì hoặc tài sản. |
+
+
+## 20. Quyết định thuật ngữ – England flavor (sự kiện 21–27, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ được duyệt cho nội dung về thị trường chứng khoán, độc quyền thương mại, quyền của Nghị viện, hàng hải và chính sách tôn giáo.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Speculator | **Nhà đầu cơ** khi chỉ người tham gia đầu cơ hàng hóa hoặc tài sản. |
+| Stockbroker | **Nhà môi giới chứng khoán** khi chỉ người môi giới giao dịch chứng khoán. |
+| Stock Exchange | **Sở giao dịch chứng khoán** khi chỉ thiết chế/thị trường có tổ chức để giao dịch chứng khoán. |
+| Bawdy Trading | **Giao dịch hỗn tạp**: tên modifier chỉ hoạt động giao dịch ồn ào, lộn xộn, thiếu quy củ tại các cơ sở công cộng. |
+| Petition of Right(s) | **Thỉnh nguyện thư về quyền**: văn kiện đệ trình lên quân chủ nhằm xác lập và bảo vệ các quyền, giới hạn quyền lực hoàng gia. |
+| Navigation Act | **Đạo luật Hàng hải**: đạo luật điều tiết vận tải và thương mại đường biển, đặc biệt là quy định tàu thuyền được phép chuyên chở hàng hóa. |
+| Declaration of Indulgence | **Tuyên bố Khoan dung**: tuyên bố của quân chủ nhằm nới lỏng các hạn chế tôn giáo. |
+| Test Act | **Đạo luật Thử thách**: đạo luật buộc người giữ chức vụ công phải đáp ứng điều kiện tuyên thệ/tín ngưỡng; trong bối cảnh Anh thế kỷ XVII, dùng để loại người Công giáo và những người không theo Anh giáo khỏi chức vụ công. |
