@@ -478,3 +478,35 @@ Các thuật ngữ trên được phê duyệt cho events 161–167. Trong event
 | Civilized savage | **Người man di đã được khai hóa** |
 
 Lưu ý: “người man di đã được khai hóa” là cách diễn đạt mang định kiến thực dân trong nguyên tác; giữ sắc thái này như một lời gọi miệt thị được trích dẫn, không xem đó là nhận định của bản dịch. “Kinh Thánh Tội lỗi” là biệt danh của ấn bản năm 1631 có lỗi in nghiêm trọng; “Lỗi in ấn” dùng cho errata, không phải mọi lỗi hiệu đính.
+
+## 42. Quyết định thuật ngữ – England flavor (events 182–188)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| A Fur-ocious Competitor | **Đối thủ đáng gờm trong ngành da lông** – giữ ý chơi chữ fur/ferocious theo hướng tự nhiên, không dịch sát cấu tạo từ. |
+| Outcompete | **Cạnh tranh vượt trội** – giành ưu thế trước đối thủ trong hoạt động thương mại. |
+| Chart (uncharted area) | **Lập hải đồ** – khảo sát và ghi nhận vùng biển/vùng đất chưa được lập bản đồ trong ngữ cảnh thám hiểm. |
+| The Great Compromise | **Đại Thỏa hiệp** – tên riêng của thỏa hiệp chính trị trong event 184; phân biệt với **Great Contract → Đại Thỏa ước** ở event 164. |
+| Legislative matters | **Công việc lập pháp** – các vấn đề liên quan đến hoạt động xây dựng và thông qua luật. |
+| Cabinet member | **Thành viên Nội các** – thành viên của cơ cấu cố vấn/chính quyền cấp cao; trong event 184 là người đại diện Giáo hội. |
+| Puritan | **Người Thanh giáo** – tín đồ thuộc phong trào Thanh giáo trong Giáo hội Anh. |
+| Conform (religious) | **Tuân phục giáo luật** – chấp nhận và tuân theo giáo lý, nghi thức cùng quy định của Giáo hội Anh; trong event 185 là sức ép buộc người Thanh giáo tuân theo chuẩn mực giáo hội. |
+| Hampton Court Conference | **Hội nghị Hampton Court** – hội nghị tôn giáo được James I triệu tập năm 1604. |
+| Book of Common Prayer | **Sách Kinh nguyện Chung** – sách phụng vụ chính thức của Giáo hội Anh. |
+| Thirty-Nine Articles | **Ba mươi chín Tín điều** – bản tuyên tín quy định giáo lý và thực hành của Giáo hội Anh. |
+| The Great Migration | **Cuộc Đại Di cư** – làn sóng di cư của người Thanh giáo khỏi Anh trong giai đoạn 1620–1640. |
+| Exodus (mass emigration) | **Cuộc di cư ồ ạt** – dùng khi chỉ làn sóng đông đảo rời khỏi một quốc gia; không dùng nghĩa Xuất hành trong Kinh Thánh nếu không phải ngữ cảnh tôn giáo. |
+| Chartered fleet | **Hạm đội thuê chuyến** – hạm đội được thuê theo hợp đồng để chuyên chở người/hàng; trong event 186 diễn đạt tự nhiên là “thuê bao một hạm đội lớn”. |
+| Naval rules and regulations | **Quy chế hải quân** – bộ quy tắc điều chỉnh tổ chức và hoạt động hải quân. |
+| Overhaul (naval tactics) | **Cải tổ toàn diện** – thay đổi sâu rộng hệ thống chiến thuật hiện hành. |
+| Naval tactics | **Chiến thuật hải quân** – phương thức tổ chức và tiến hành giao chiến trên biển. |
+| Infanticide | **Tội sát hại trẻ sơ sinh** – hành vi giết trẻ sơ sinh; trong event 188 là tội danh được cáo buộc. |
+| Miscarriage | **Sảy thai** – chấm dứt thai kỳ ngoài ý muốn trước khi thai có khả năng sống độc lập. |
+| Fetus | **Thai nhi** – bào thai đang phát triển trong tử cung. |
+| Dissection | **Giải phẫu thi thể** – mổ xẻ thi thể để nghiên cứu cấu trúc cơ thể; phân biệt với phẫu thuật trên người sống. |
+| Anatomical studies | **Nghiên cứu giải phẫu** – nghiên cứu cấu trúc cơ thể người, trong event 188 thông qua giải phẫu thi thể. |
+| Sacrilegious | **Phạm thánh** – hành vi bị xem là xúc phạm điều thiêng liêng hoặc giáo vật. |
+| Reprieve (from execution) | **Hoãn thi hành án tử hình** – tạm đình chỉ việc hành quyết; không đồng nghĩa với ân xá hoặc hủy bỏ bản án. |
+
+Ghi chú nguồn: cụm *diseased convicts* trong event 188 có vẻ không phù hợp với ngữ cảnh lịch sử về việc giải phẫu thi thể tử tù. Bản dịch diễn đạt theo ý nghĩa ngữ cảnh là **tử tù sau khi hành quyết**, không sửa đổi tệp nguồn tiếng Anh.
+
