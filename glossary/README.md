@@ -319,3 +319,18 @@ Ghi chú: trong event 111, cụm *special subsidy tax* được diễn đạt t�
 | Commoner Petition | **Thỉnh nguyện thư của thường dân** – tên bản yêu sách do những người nổi dậy đệ trình trong Khởi nghĩa Ân sủng. |
 | Dissolution of the Monasteries | **Giải thể các tu viện** – chính sách và quá trình giải thể, tịch thu tài sản các tu viện dưới triều Henry VIII; phân biệt với việc phá hủy một tu viện riêng lẻ trong nghĩa vật lý. |
 | Parliamentarian | **Nghị sĩ** – thành viên Nghị viện trong bối cảnh chính trị Anh thế kỷ XVI; không dùng nghĩa phe phái Nghị viện trong Nội chiến Anh thế kỷ XVII. |
+
+## 34. Quyết định thuật ngữ – England flavor (events 125–131)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| State religion | **Quốc giáo** khi chỉ tôn giáo được nhà nước chính thức bảo trợ hoặc xác lập. |
+| Printmaker | **Nghệ nhân khắc in**; chỉ người tạo bản in bằng kỹ thuật khắc, phân biệt với họa sĩ. |
+| Pamphlet | **Ấn phẩm nhỏ**; ấn phẩm in ngắn, thường có tính luận bàn hoặc vận động. Trong ngữ cảnh Holbein, diễn đạt theo chức năng là ấn phẩm nhỏ về tôn giáo nhằm cổ súy Cải cách. |
+| Ambassador | **Đại sứ**; đại diện ngoại giao được cử đến triều đình hoặc quốc gia khác. |
+| Anamorphosis | **Phép biến dạng phối cảnh**; kỹ thuật tạo hình biến dạng, chỉ hiện ra đúng hình dạng khi nhìn từ góc độ nhất định. |
+| Navigator | **Nhà hàng hải**; người có chuyên môn hàng hải và định hướng hải trình. **Pilot → Hoa tiêu** dành cho người dẫn tàu qua luồng lạch hoặc vùng biển cụ thể. |
+| Explorer | **Nhà thám hiểm**; người thực hiện hành trình khảo sát, khám phá vùng đất hoặc vùng biển mới. |
+| Topographical artist | **Họa sĩ chuyên vẽ địa hình**; người ghi họa cảnh quan, địa thế và công trình theo đặc điểm địa hình thực tế. |
+
+Các thuật ngữ trên được phê duyệt trong batch events 125–131. Phân biệt *Navigator*, *Pilot* và *Explorer* theo chức năng, không dùng thay thế lẫn nhau.
