@@ -324,3 +324,20 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ đư
 | Navigation Act | **Đạo luật Hàng hải**: đạo luật điều tiết vận tải và thương mại đường biển, đặc biệt là quy định tàu thuyền được phép chuyên chở hàng hóa. |
 | Declaration of Indulgence | **Tuyên bố Khoan dung**: tuyên bố của quân chủ nhằm nới lỏng các hạn chế tôn giáo. |
 | Test Act | **Đạo luật Thử thách**: đạo luật buộc người giữ chức vụ công phải đáp ứng điều kiện tuyên thệ/tín ngưỡng; trong bối cảnh Anh thế kỷ XVII, dùng để loại người Công giáo và những người không theo Anh giáo khỏi chức vụ công. |
+
+## 21. Quyết định thuật ngữ – England flavor (sự kiện 28–34, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dưới đây thuộc chủ đề tài chính công, phong trào Jacobite, chính trị Anh thế kỷ XVIII, sự kiện Jenkins và thương mại Đông Ấn.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| National Bank | **Ngân hàng quốc gia** khi chỉ thiết chế ngân hàng được thành lập để phục vụ tài chính của quốc gia. |
+| Government Stocks | **Công trái chính phủ** khi chỉ chứng khoán nợ do chính phủ phát hành để huy động vốn. |
+| Bond | **Trái phiếu** khi chỉ công cụ nợ, đặc biệt là công cụ nợ dài hạn có thể được bán cho nhà đầu tư. |
+| Jacobite | **Phe Jacobite** khi chỉ phong trào hoặc lực lượng chính trị ủng hộ dòng Stuart; **người Jacobite** khi chỉ cá nhân tham gia phong trào. |
+| Statecraft | **Nghệ thuật trị quốc** khi chỉ năng lực và phương thức điều hành quốc gia, kết hợp ngoại giao và quyền lực chính trị. |
+| Jenkins' Ear | **Tai của thuyền trưởng Jenkins** trong tên sự kiện lịch sử năm 1731, gắn với vụ việc được viện dẫn làm cớ cho Chiến tranh Jenkins' Ear. |
+| East India Company | **Công ty Đông Ấn** khi chỉ công ty thương mại Anh hoạt động tại châu Á. |
+| First Lord of the Treasury | **Đệ nhất Đại thần Ngân khố** khi chỉ chức vụ đứng đầu Ngân khố Anh. |
+| Chancellor of the Exchequer | **Đại thần Ngân khố** khi chỉ chức vụ phụ trách tài chính công và ngân sách quốc gia; phân biệt với Đệ nhất Đại thần Ngân khố. |
+
