@@ -432,3 +432,21 @@ Các thuật ngữ trên được phê duyệt cho events 154–160. Giữ nguy�
 | Maroon (verb) | **Bỏ lại nơi hoang vắng** – cố ý bỏ người ở nơi hẻo lánh, không có phương tiện tự trở về; trong event 167 là hành động bỏ Henry Hudson và những người đi cùng tại vịnh Hudson. |
 
 Các thuật ngữ trên được phê duyệt cho events 161–167. Trong event 163, cụm *wharf of raised earth* được diễn đạt là **bến tàu đắp cao**; *revetments* là **lớp kè gia cố**. Hai thành phần không được nhập làm một. Trong event 164, **Đại Thỏa ước** là tên riêng của thỏa thuận lịch sử; *wardship*, *purveyance* và *impositions* là ba khái niệm pháp lý/tài chính riêng biệt.
+
+
+## 40. Quyết định thuật ngữ – England flavor (events 168–174)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Cotswold Olimpick Games | **Hội thao Cotswold** – lễ hội thể thao dân gian thường niên tại vùng Cotswolds; tránh đồng nhất với Thế vận hội hiện đại. |
+| Whitsun | **Lễ Ngũ Tuần** – lễ Kitô giáo diễn ra vào tuần thứ bảy sau Phục Sinh; dùng làm mốc thời gian trong event 168. |
+| Shin-kicking | **Môn đá ống chân** – trò thi đấu dân gian trong đó người tham gia đá vào ống chân đối thủ. |
+| Masque | **Vũ kịch hóa trang** – loại hình trình diễn cung đình kết hợp thơ, âm nhạc, vũ đạo, hóa trang và cảnh trí sân khấu. |
+| Anti-masque | **Màn diễn đối nghịch** – phần trình diễn tương phản với masque chính, thường khắc họa sự hỗn loạn hoặc những thế lực xấu trước khi trật tự được tái lập. |
+| Surveyor-General | **Tổng Giám sát Công trình** – chức vụ giám sát các công trình của Vương thất; dùng cho chức danh của Inigo Jones trong event 169. |
+| Surveyor of Works | **Quan Giám sát Công trình** – chức vụ giám sát công trình xây dựng của Vương thất; giữ phân biệt với Surveyor-General trong event 174. |
+| Tonnage and Poundage | **Thuế trọng tải và thuế trị giá** – hai khoản thuế quan lịch sử: *tonnage* tính theo trọng lượng hoặc dung tích hàng hóa, *poundage* tính theo tỷ lệ giá trị hàng hóa. |
+| Customs duties | **Thuế quan** – thuế đánh vào hàng hóa xuất nhập khẩu; phân biệt với Excise tax → Thuế tiêu thụ nội địa. |
+| Foot the bill | **Thanh toán chi phí** – thành ngữ chỉ việc chịu trả khoản chi phí. |
+| Royal Society | **Hội Hoàng gia** – tên riêng của thiết chế khoa học Anh, không dịch thành cơ quan nhà nước. |
+
