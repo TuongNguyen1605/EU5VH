@@ -396,3 +396,20 @@ Ghi chú: Trong event 141, *voice* ở cụm “original voice” chỉ phong c�
 | Provisional stage | **Sân khấu tạm** – địa điểm/bục biểu diễn được dựng tạm thời, phân biệt với nhà hát cố định. |
 
 Các thuật ngữ trên được phê duyệt cho events 147–153. Riêng *Debasement* và *Great Debasement* phải giữ rõ sự khác biệt giữa cơ chế hạ hàm lượng kim loại quý trong đồng tiền và tên gọi lịch sử của chính sách dưới triều Henry VIII.
+
+## 38. Quyết định thuật ngữ – England flavor (events 154–160)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Factory (East India context) | **Thương điếm** – cơ sở thương mại của các công ty châu Âu tại châu Á thời kỳ đầu cận đại; không phải nhà máy công nghiệp. |
+| Spice Islands | **Quần đảo Gia vị** – tên gọi lịch sử chỉ quần đảo Moluccas, nổi tiếng với các loại gia vị có giá trị cao. |
+| Scurvy | **Bệnh scorbut** – bệnh do thiếu vitamin C, thường gặp ở thủy thủ trong những chuyến hải trình dài ngày. |
+| Excise tax | **Thuế tiêu thụ nội địa** – thuế đánh vào hàng hóa tiêu thụ trong nước; phân biệt với thuế quan đánh vào hàng nhập khẩu. |
+| Treatise | **Luận thuyết** – tác phẩm trình bày có hệ thống về một vấn đề; phân biệt với sách hoặc văn bản thông thường. |
+| Proselytizing | **Truyền đạo** – hoạt động vận động người khác cải đạo; trong event 160 là hoạt động truyền bá Công giáo. |
+| Incarcerated | **Bị giam giữ** – chỉ tình trạng bị giam, không mặc định người đó đã bị kết án. |
+| Enlightened (descriptive) | **Uyên bác** – chỉ người có trí tuệ và hiểu biết sâu rộng; không mặc định thuộc phong trào Khai sáng. |
+| Citrus | **Quả có múi** – nhóm trái cây có múi, bao gồm cam, chanh và các loại tương tự. |
+| Golden Speech | **Diễn văn Vàng** – tên gọi bài diễn văn Elizabeth I đọc trước Nghị viện năm 1601; dùng như tên riêng của sự kiện lịch sử. |
+
+Các thuật ngữ trên được phê duyệt cho events 154–160. Giữ nguyên nhan đề riêng *Romeo and Juliet*, *De Magnete* và *A Counterblaste to Tobacco*; bản dịch trong văn xuôi có thể giải nghĩa nội dung khi cần.
