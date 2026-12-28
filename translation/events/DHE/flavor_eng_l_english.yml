@@ -1075,7 +1075,7 @@ flavor_eng.91.title: "Quý tộc bị [owain_glyndwr.GetNameWithNoTooltip] bắt
  flavor_eng.142.historical_info: "#italic Spem in alium #! được nhà soạn nhạc người Anh Thomas Tallis sáng tác vào khoảng năm 1570, được xem là một tác phẩm hợp xướng đồ sộ và đỉnh cao của âm nhạc phức điệu thời Phục hưng. Tác phẩm vừa phô diễn tài nghệ sáng tác của ông, vừa chứng minh khả năng biểu đạt của nghệ thuật hợp xướng Anh."
  flavor_eng.143.title: "[francis_drake.GetNameWithNoTooltip] trở về"
  flavor_eng.143.entry: "Francis Drake trở về"
- flavor_eng.143.desc: "Nhà phiêu lưu lừng danh [francis_drake.GetName] trở về với khoang tàu của [francis_drake.GetHisHer] chất đầy của cải. Trong chuyến hải hành gần đây của [francis_drake.GetHisHer] đến Tân Thế giới, [francis_drake.GetHimHer] đã thu được tổng cộng #Y [ROOT.GetVariable('drake_loot').GetValue]#! đồng ducat, sẽ được nộp vào ngân khố như đã thỏa thuận."
+ flavor_eng.143.desc: "Nhà phiêu lưu lừng danh [francis_drake.GetName] trở về với khoang tàu của [francis_drake.GetHisHer] chất đầy của cải. Chuyến hải hành gần đây của [francis_drake.GetHisHer|U] đến Tân Thế giới đã giúp [francis_drake.GetHimHer] thu được tổng cộng #Y [ROOT.GetVariable('drake_loot').GetValue]#! đồng ducat, sẽ được nộp vào ngân khố như đã thỏa thuận."
  flavor_eng.143.a: "Tiếp tục lên đường, hỡi nhà thám hiểm vĩ đại."
  flavor_eng.143.tt1: "[francis_drake.GetNameWithNoTooltip] có thể tiếp tục tập kích mọi thuộc địa sơ hở mà ông bắt gặp nếu được giao nhiệm vụ thám hiểm Tân Thế giới"
  flavor_eng.143.b: "Chấm dứt các cuộc tập kích."
