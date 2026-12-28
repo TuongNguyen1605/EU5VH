@@ -52,7 +52,7 @@
  royal_jewelry_rights: "Quyền chế tác trang sức"
  royal_jewelry_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('jewelry')], mang lại lợi thế cạnh tranh lớn."
 
- royal_weaponry_rights: "Quyền sản xuất vũ khí"
+ royal_weaponry_rights: "Quyền sản xuất binh khí"
  royal_weaponry_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('weaponry')], [ShowGoodsName('firearms')] và [ShowGoodsName('cannons')], mang lại lợi thế cạnh tranh lớn."
 
  royal_book_rights: "Quyền in ấn"
@@ -67,11 +67,11 @@
  royal_textile_rights: "Quyền dệt may"
  royal_textile_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('cloth')] và [ShowGoodsName('fine_cloth')], mang lại lợi thế cạnh tranh lớn."
  
- royal_naval_rights: "Quyền vật tư hải quân"
+ royal_naval_rights: "Quyền vật liệu đóng tàu"
  royal_naval_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('naval_supplies')] và [ShowGoodsName('tar')], mang lại lợi thế cạnh tranh lớn."
  not_forcefully_revoked_last_10_years_tt: "Quyền đô thị chưa bị cưỡng chế thu hồi trong 10 năm qua."
  
- royal_masonry_rights: "Quyền xây nề & kính"
+ royal_masonry_rights: "Quyền gạch đá xây"
  royal_masonry_rights_desc: "[location|e] này được ban đặc quyền pháp lý về sản xuất và phân phối [ShowGoodsName('masonry')] và [ShowGoodsName('glass')], mang lại lợi thế cạnh tranh lớn."
 
  royal_market_rights: "Quyền đại thương trường"
@@ -86,13 +86,13 @@
  jewelry_charter: "Hiến chương trang sức"
  jewelry_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('jewelry')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
- naval_charter: "Hiến chương vật tư hải quân"
+ naval_charter: "Hiến chương vật liệu đóng tàu"
  naval_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('naval_supplies')] và [ShowGoodsName('tar')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
  textile_charter: "Hiến chương dệt may"
  textile_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('cloth')] và [ShowGoodsName('fine_cloth')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
- weaponry_charter: "Hiến chương vũ khí"
+ weaponry_charter: "Hiến chương binh khí"
  weaponry_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('weaponry')], [ShowGoodsName('firearms')] và [ShowGoodsName('cannons')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
  book_charter: "Hiến chương in ấn"
@@ -104,7 +104,7 @@
  brewing_charter: "Hiến chương đồ uống"
  brewing_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('liquor')], [ShowGoodsName('beer')] và [ShowGoodsName('wine')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
- masonry_charter: "Hiến chương xây nề"
+ masonry_charter: "Hiến chương gạch đá xây"
  masonry_charter_desc: "[location|e] này được cấp hiến chương sản xuất và phân phối [ShowGoodsName('masonry')] và [ShowGoodsName('glass')]. Quyền đô thị đầy đủ có thể được ban sau khi hoàng gia chính thức hóa các đặc quyền rộng hơn."
 
 
