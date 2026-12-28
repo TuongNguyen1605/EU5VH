@@ -289,3 +289,11 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các cách dịch và p
 | Charter | **Hiến chương** khi chỉ văn kiện ban cấp quyền và quy định địa vị pháp lý; động từ *to charter* trong ngữ cảnh thuê tàu/phương tiện dịch theo hành động **thuê**. |
 | Prerogative | **Đặc quyền quân chủ** khi chỉ quyền riêng thuộc quân chủ, đặc biệt là quyền được thực thi theo vương quyền. |
 
+| Manorial system | **Chế độ trang viên** khi chỉ hệ thống kinh tế – xã hội nông thôn xoay quanh trang viên; không đồng nhất hoàn toàn với chế độ phong kiến nói chung. |
+| Indentured servant | **Người lao động khế ước** khi chỉ người phải lao động trong một thời hạn theo khế ước để hoàn thành nghĩa vụ; phân biệt với nô lệ. |
+| Cinque Ports | **Ngũ Cảng** là tên gọi lịch sử của liên minh các cảng ở miền Đông Nam nước Anh. |
+| Lord Warden | **Quan trấn thủ Ngũ Cảng** là chức vụ lịch sử gắn với việc đứng đầu và đại diện cho Ngũ Cảng; không mặc định dịch là thống đốc. |
+| Portsmen | **Cư dân Ngũ Cảng** khi chỉ cộng đồng gắn với các cảng thuộc liên minh này. |
+| Allegiance | **Lòng trung thành** khi chỉ sự trung thành về chính trị đối với quân chủ hoặc quốc gia; phân biệt với quan hệ phiên thuộc. |
+| The Towering Apartments | **Dinh thự uy nghi** trong tên sự kiện này, chỉ nơi ở quy mô lớn của quân chủ tại khu vực Tháp London; không dịch máy móc là căn hộ cao tầng. |
+
