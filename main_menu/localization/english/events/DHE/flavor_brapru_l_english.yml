@@ -238,7 +238,7 @@
  flavor_brapru.35.title: "Di chúc cuối cùng của [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  flavor_brapru.35.entry: "$flavor_brapru.35.title$"
  flavor_brapru.35.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] già yếu của chúng ta đã quyết định viết di chúc cuối cùng, khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] vô cùng kinh ngạc. [target_ruler.GetName] tuyên bố người con trai út của [target_ruler.GetHisHer], [favorite_child.GetName], nên kế vị thay [target_ruler.GetHimHer], bất chấp truyền thống thừa kế theo thứ tự con trưởng đã được thiết lập từ lâu. [target_ruler.GetSheHe|U] lập luận trong văn bản rằng [target_heir.GetName] thiếu đức tính của người lãnh đạo, trong khi [favorite_child.GetNameWithNoTooltip] có sự tiết chế và khôn ngoan để cai trị. Nhiều người lo sợ rằng nếu điều này được chấp nhận, [ShowEstateTypeName('nobles_estate')] có thể sẽ rất bất bình."
- flavor_brapru.35.a: "Danh dự [target_ruler.GetHisHer] sẽ."
+ flavor_brapru.35.a: "Tôn trọng di nguyện của [target_ruler.GetHisHer]."
  flavor_brapru.35.a.entry: "Hãy tôn trọng di chúc của ông ấy."
  flavor_brapru.35.b: "Điều này vi phạm luật thừa kế!"
  flavor_brapru.35.historical_info: "Friedrich I, vị Tuyển hầu tước đầu tiên của Brandenburg thuộc dòng họ Hohenzollern, đã gây xôn xao dư luận với bản di chúc gây tranh cãi của mình khi chỉ định con trai thứ hai, Friedrich II, làm người kế vị thay vì con trai cả. Quyết định này đã phá vỡ luật thừa kế theo thứ tự con trưởng, quy định rằng người thừa kế nam lớn tuổi nhất sẽ được thừa kế tất cả các tước hiệu và đất đai."
