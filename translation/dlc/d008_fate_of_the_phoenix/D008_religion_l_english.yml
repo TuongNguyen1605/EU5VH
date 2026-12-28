@@ -172,7 +172,9 @@
  hellenism_religion.6.b: "Hãy để uy thế ngoại giao của chúng ta thống lĩnh thế gian."
  hellenism_religion.6.c: "Kẻ thù của chúng ta sẽ bị nghiền nát!"
  hellenism_religion.7.title: "Hóa thân của [ShowGodNameWithNoTooltip('ares_god')]"
- hellenism_religion.7.desc: "Lửa cháy, diêm sinh và tiếng thét hãi hùng của những kẻ đẫm máu luôn theo bước [target_character.GetName] trên con đường chinh chiến. Từ thuở thiếu thời, [target_character.GetWomanMan] này đã nổi danh là một chiến binh tài ba; hết lần này đến lần khác, [target_character.GetHerHis] đã chứng tỏ tài nghệ đoạt mạng quân thù bằng lưỡi gươm.
+ hellenism_religion.7.desc: "Lửa cháy, diêm sinh và tiếng thét hãi hùng của những kẻ đẫm máu luôn theo bước [target_character.GetName] trên con đường chinh chiến của [target_character.GetHerHis]. Từ thuở thiếu thời, [target_character.GetWomanMan] này đã nổi danh là một chiến binh tài ba; [target_character.GetHerHis] đã nhiều lần chứng tỏ tài nghệ tiêu diệt những kẻ thù của [target_character.GetHerHis].
+
+Nay được binh sĩ tôn xưng là hóa thân của [ShowGodName('ares_god')], [target_character.GetSheHe] được định mệnh dẫn dắt rong ruổi khắp đất nước, gieo tai họa nhân danh [ROOT.GetCountry.GetFlavorRank] chúng ta."
 
 Nay được binh sĩ tôn xưng là hóa thân của [ShowGodName('ares_god')], [target_character.GetSheHe] được định mệnh dẫn dắt rong ruổi khắp đất nước, gieo tai họa nhân danh [ROOT.GetCountry.GetFlavorRank] chúng ta."
  hellenism_religion.7.a: "[target_character.GetSheHe|U] hiểu rằng kẻ chiến thắng là người dám hy sinh tất cả."
@@ -293,7 +295,9 @@ hellenism_religion.32.desc: "Một triết gia tại [ROOT.GetCountry.GetGovernm
 hellenism_religion.32.a: "Đặt làm nhiều bản sao và phổ biến rộng rãi."
 hellenism_religion.32.b: "Hãy để tư tưởng tự chứng minh giá trị."
 hellenism_religion.33.title: "Vấn đề Kitô giáo"
-hellenism_religion.33.desc: "Một giám mục uyên bác đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], không mang theo gươm giáo hay oán hận — chỉ mang theo những câu hỏi. [target_character.GetName] đã dành cả cuộc đời cho triết học Platon và điềm tĩnh quả quyết rằng Thiên Chúa của người Kitô giáo và nguyên lý đầu tiên của các triết gia chỉ là một. [target_character.GetSheHe] lập luận rằng Chúa Ba Ngôi chẳng qua chính là bộ ba Đấng Nhất Thể, Nous và Linh hồn, được khoác lên bằng những danh xưng khác nhau.
+hellenism_religion.33.desc: "Một giám mục uyên bác đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], không mang theo gươm giáo hay oán hận — chỉ mang theo những câu hỏi. [target_character.GetName] đã dành trọn cuộc đời của [target_character.GetHerHis] cho triết học Platon và điềm tĩnh quả quyết rằng Thiên Chúa của người Kitô giáo và nguyên lý đầu tiên của các triết gia chỉ là một. [target_character.GetSheHe] lập luận rằng Chúa Ba Ngôi chẳng qua chính là bộ ba Đấng Nhất Thể, Nous và Linh hồn, được khoác lên bằng những danh xưng khác nhau.
+
+Lập luận ấy không phải không có sức thuyết phục, và [target_character.GetSheHe] nói bằng sự điềm đạm cẩn trọng của người đã nghe qua mọi phản biện. Dù ta tiếp nhận hay khước từ, chuyến viếng thăm của [target_character.GetHerHis] sẽ không thể trôi qua vô thanh vô tức, cả tại [ROOT.GetCountry.GetCapital.GetName] lẫn những miền xa xôi."
 
 Lập luận ấy không phải không có sức thuyết phục, và [target_character.GetSheHe] nói bằng sự điềm đạm cẩn trọng của người đã nghe qua mọi phản biện. Dù ta tiếp nhận hay khước từ, chuyến viếng thăm của [target_character.GetHerHis] sẽ không thể trôi qua vô thanh vô tức, cả tại [ROOT.GetCountry.GetCapital.GetName] lẫn những miền xa xôi."
 hellenism_religion.33.a: "Hoan nghênh cuộc đối thoại. Tư tưởng chẳng phải dịch bệnh."
