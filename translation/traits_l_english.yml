@@ -191,11 +191,11 @@
  desc_mamluk: "Vị tướng này là một trong những $mamluks$ được huấn luyện bài bản và chuyên môn hóa cao. Ban đầu họ bị bắt làm nô lệ và mua bán, nhưng thiên bẩm chiến đấu khiến họ nổi bật đến mức chủ nhân huấn luyện họ thành đội ngũ chiến binh chuyên nghiệp."
  eunuch: "Thái giám"
  desc_eunuch: "Nhân vật này đã bị thiến trước tuổi dậy thì, hoặc vốn sinh ra đã như vậy. Trong các triều đình thuộc xã hội đa thê, thái giám thường đảm nhận những chức năng xã hội đặc thù dành cho những người không thể sinh con nối dõi."
-eunuch_die_desc: "[CHARACTER.GetSheHe|U] có tài mưu lược chẳng kém ai; cả những người từng là đối thủ lẫn đồng minh của [CHARACTER.GetHerHis] đều sẽ vô cùng thương tiếc [CHARACTER.GetSheHe]."
+ eunuch_die_desc: "[CHARACTER.GetSheHe|U] có tài mưu lược chẳng kém ai; cả những người từng là đối thủ lẫn đồng minh của [CHARACTER.GetHerHis] đều sẽ vô cùng thương tiếc [CHARACTER.GetSheHe]."
  eunuch_born_with: "đáng tiếc đã sinh ra là một $TRAIT$, một dị tật cơ thể khiến họ vĩnh viễn không thể có con riêng."
  raised_by_eunuchs: "Được thái giám nuôi dưỡng"
  desc_raised_by_eunuchs: "Nhân vật này đã được vây quanh bởi các thái giám từ khi còn rất nhỏ và vô cùng đồng cảm với họ."
-raised_by_eunuchs_die_desc: "[CHARACTER.GetSheHe|U] đã sống trọn cuộc đời khốn khổ của [CHARACTER.GetHerHis] như một con rối trong tay phe Thái giám đầy quyền thế."
+ raised_by_eunuchs_die_desc: "[CHARACTER.GetSheHe|U] đã sống trọn cuộc đời khốn khổ của [CHARACTER.GetHerHis] như một con rối trong tay phe Thái giám đầy quyền thế."
  dragon_tiger: "Tướng Long Hổ"
  desc_dragon_tiger: "Danh tiếng của vị chỉ huy này vang khắp miền Đông [ShowContinentNameWithNoTooltip('asia')], khiến ông được biệt danh là một $dragon_tiger$."
  dragon_tiger_die_desc: "[CHARACTER.GetSheHe|U] từng được xem là một Tướng Long Hổ. Liệu sẽ có ai từng đánh bại được [CHARACTER.GetHerHim] trên chiến trường?"
@@ -204,7 +204,7 @@ raised_by_eunuchs_die_desc: "[CHARACTER.GetSheHe|U] đã sống trọn cuộc đ
  hussar_commander_die_desc: "[CHARACTER.GetSheHe|U] là một thủ lĩnh kỵ binh Hussar đáng sợ và là người chiến thắng nhiều trận đánh. Không có [CHARACTER.GetHerHim], kỵ binh của ta có lẽ sẽ không bao giờ đạt được vinh quang ấy lần nữa."
  triumphant: "Khải hoàn"
  desc_triumphant: "Một vị tướng mang đặc điểm này đã được Viện Nguyên lão nước mình nâng lên hàng vinh dự sau khi trở về từ một chiến dịch thành công, và được ban tôn vinh cao nhất mà một sĩ quan quân đội có thể nhận, giành được cả sự kính trọng lẫn ngưỡng mộ của mọi người."
-triumphant_die_desc: "[CHARACTER.GetSheHe|U] từng là một trong những vị tướng được quốc gia ta kính trọng và vinh danh nhất. Chắc chắn triều đình lẫn dân chúng sẽ vô cùng thương tiếc tài năng và tài thao lược của [CHARACTER.GetHerHis]."
+ triumphant_die_desc: "[CHARACTER.GetSheHe|U] từng là một trong những vị tướng được quốc gia ta kính trọng và vinh danh nhất. Chắc chắn triều đình lẫn dân chúng sẽ vô cùng thương tiếc tài năng và tài thao lược của [CHARACTER.GetHerHis]."
  #
  # Artists
  #
@@ -241,21 +241,21 @@ triumphant_die_desc: "[CHARACTER.GetSheHe|U] từng là một trong những vị
 
  one_eyed: "Một mắt"
  desc_one_eyed: "Cá nhân này đã mất đi ân huệ thị giác ở một bên mắt."
-one_eyed_die_desc: "[CHARACTER.GetSheHe|U] đã mất thị lực ở mắt của [CHARACTER.GetHerHis], song điều ấy không thể khuất phục ý chí của [CHARACTER.GetHerHis]."
+ one_eyed_die_desc: "[CHARACTER.GetSheHe|U] đã mất thị lực ở mắt của [CHARACTER.GetHerHis], song điều ấy không thể khuất phục ý chí của [CHARACTER.GetHerHis]."
  one_eyed_born_with: "đã sinh ra là một $TRAIT$, chỉ nhìn thế giới qua một bên mắt."
 
  maimed: "Tàn phế"
  desc_maimed: "Cá nhân này đã chịu những thương tích nghiêm trọng, dẫn đến mất đi tay hoặc chân."
-maimed_die_desc: "Sau một biến cố kinh hoàng, [CHARACTER.GetSheHe] đã sống nốt quãng đời của [CHARACTER.GetHerHis] trong cảnh tàn phế."
+ maimed_die_desc: "Sau một biến cố kinh hoàng, [CHARACTER.GetSheHe] đã sống nốt quãng đời của [CHARACTER.GetHerHis] trong cảnh tàn phế."
  maimed_born_with: "đáng tiếc đã sinh ra là một $TRAIT$, với một chi thể dị tật sẽ cản trở họ suốt cuộc đời."
 
  scarred: "Sẹo"
  desc_scarred: "Cá nhân này đã sống sót sau một vết thương nhẹ trên mặt, để lại một vết sẹo đẹp đẽ khó quên."
-scarred_die_desc: "[CHARACTER.GetSheHe|U] nổi tiếng bởi vết sẹo đầy ấn tượng, càng làm tôn thêm dung mạo của [CHARACTER.GetHerHis]."
+ scarred_die_desc: "[CHARACTER.GetSheHe|U] nổi tiếng bởi vết sẹo đầy ấn tượng, càng làm tôn thêm dung mạo của [CHARACTER.GetHerHis]."
 
  disfigured: "Hủy dung"
  desc_disfigured: "Cá nhân này hầu như không sống sót sau chấn thương nặng ở vùng mặt, để lại một sự hủy dung khủng khiếp."
-disfigured_die_desc: "[CHARACTER.GetSheHe|U] nổi tiếng bởi dung mạo biến dạng khủng khiếp, vết tích đã chi phối phần gương mặt còn lại của [CHARACTER.GetHerHis]."
+ disfigured_die_desc: "[CHARACTER.GetSheHe|U] nổi tiếng bởi dung mạo biến dạng khủng khiếp, vết tích đã chi phối phần gương mặt còn lại của [CHARACTER.GetHerHis]."
 
  castrated: "Bị thiến"
  desc_castrated: "Cá nhân này đã bị thiến, nghĩa là không thể sinh con nữa."
@@ -263,7 +263,7 @@ disfigured_die_desc: "[CHARACTER.GetSheHe|U] nổi tiếng bởi dung mạo bi�
 
  sickly: "Ốm yếu"
  desc_sickly: "Cá nhân này có sức khỏe kém và thường xuyên đau ốm."
-sickly_die_desc: "[CHARACTER.GetSheHe|U] đã phải chống chọi bệnh tật suốt cuộc đời của [CHARACTER.GetHerHis]."
+ sickly_die_desc: "[CHARACTER.GetSheHe|U] đã phải chống chọi bệnh tật suốt cuộc đời của [CHARACTER.GetHerHis]."
  sickly_born_with: "đã sinh ra là một $TRAIT$, thân thể yếu ớt và thường hay lên cơn ho, khiến mọi người chăm sóc đứa trẻ đều lo sợ điều tồi tệ nhất."
 
  healthy: "Khỏe mạnh"
@@ -273,21 +273,21 @@ sickly_die_desc: "[CHARACTER.GetSheHe|U] đã phải chống chọi bệnh tật
 
  hunchback: "Gù lưng"
  desc_hunchback: "Cá nhân này sinh ra với cột sống dị tật, ảnh hưởng đến tư thế và diện mạo."
-hunchback_die_desc: "[CHARACTER.GetSheHe|U] mang tật gù lưng; dáng đi tập tễnh cùng vóc hình đặc trưng của [CHARACTER.GetHerHis] sẽ còn được ghi nhớ."
+ hunchback_die_desc: "[CHARACTER.GetSheHe|U] mang tật gù lưng; dáng đi tập tễnh cùng vóc hình đặc trưng của [CHARACTER.GetHerHis] sẽ còn được ghi nhớ."
  hunchback_born_with: "đã sinh ra là một $TRAIT$, với cột sống dị tật sẽ theo họ suốt cuộc đời."
 
  smallpox_trait: "Bệnh đậu mùa"
  desc_smallpox_trait: "Cá nhân này đã mắc bệnh đậu mùa. Sốt, nôn mửa và những mụn nước rỉ dịch bao phủ khắp cơ thể — một căn bệnh kéo dài và đau đớn tột cùng."
-smallpox_trait_die_desc: "Bệnh đậu mùa cuối cùng đã cướp đi mạng sống của [CHARACTER.GetHerHis]; cơn sốt cùng những mụn nước rốt cuộc đã khuất phục [CHARACTER.GetHerHim]."
+ smallpox_trait_die_desc: "Bệnh đậu mùa cuối cùng đã cướp đi mạng sống của [CHARACTER.GetHerHis]; cơn sốt cùng những mụn nước rốt cuộc đã khuất phục [CHARACTER.GetHerHim]."
  smallpox_trait_lost_title: "Không còn mắc Bệnh đậu mùa"
 
  pockmarked_trait: "Rỗ mặt"
  desc_pockmarked_trait: "Bệnh đậu mùa đã để lại dấu vết trên cá nhân này, với những vết sẹo lớn và lỗ rỗ bao phủ gương mặt — một lời nhắc nhở vĩnh viễn về lần chạm trán với bệnh đậu mùa."
-pockmarked_trait_die_desc: "[CHARACTER.GetSheHe|U] mang theo những vết rỗ của [CHARACTER.GetHerHis] xuống mồ; đó là dấu tích lâu bền của lần mắc bệnh đậu mùa."
+ pockmarked_trait_die_desc: "[CHARACTER.GetSheHe|U] mang theo những vết rỗ của [CHARACTER.GetHerHis] xuống mồ; đó là dấu tích lâu bền của lần mắc bệnh đậu mùa."
 
  bubonic_plague_trait: "Bệnh dịch hạch"
  desc_bubonic_plague_trait: "Cá nhân này đã mắc Cái Chết Đen. Căn bệnh khủng khiếp tàn phá cơ thể họ — những khối sưng đen, cơn sốt dữ dội và cái chết cận kề."
-bubonic_plague_trait_die_desc: "Cái Chết Đen đã cướp đi mạng sống của [CHARACTER.GetHerHis], như đã cướp đi biết bao sinh mạng khác."
+ bubonic_plague_trait_die_desc: "Cái Chết Đen đã cướp đi mạng sống của [CHARACTER.GetHerHis], như đã cướp đi biết bao sinh mạng khác."
  bubonic_plague_trait_lost_title: "Không còn mắc Bệnh dịch hạch"
  #
  just_die_desc: "Cõi nước của ta sẽ thương nhớ những phán quyết công bằng và vô tư của [CHARACTER.GetHerHis]."
@@ -424,7 +424,7 @@ bubonic_plague_trait_die_desc: "Cái Chết Đen đã cướp đi mạng sống 
  desc_child_shrewd: "Dù đứa trẻ này ở đâu hay đang làm gì, trí óc nó luôn hoạt động sắc bén như dao. Không ai có thể thắng nó trong cuộc thi trí tuệ."
  #
  unsuited_for_army_command: "Không hợp chỉ huy lục quân"
-unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CHARACTER.GetName] may thay nay không còn là mối lo. Nhiều người vui mừng vì [CHARACTER.GetHeShe] đã gặp kết cục của [CHARACTER.GetHisHer], và không còn binh sĩ nào dưới quyền [CHARACTER.GetHimHer] phải chịu đựng những quyết định ngu xuẩn của [CHARACTER.GetHisHer] nữa."
+ unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CHARACTER.GetName] may thay nay không còn là mối lo. Nhiều người vui mừng vì [CHARACTER.GetHeShe] đã gặp kết cục của [CHARACTER.GetHisHer], và không còn binh sĩ nào dưới quyền [CHARACTER.GetHimHer] phải chịu đựng những quyết định ngu xuẩn của [CHARACTER.GetHisHer] nữa."
  desc_unsuited_for_army_command: "Khả năng nắm bắt chiến lược và chiến thuật quân sự kém cỏi dẫn đến thảm họa mỗi khi một kẻ như vậy cố gắng chỉ huy quân đội, và mọi sĩ quan thân cận chỉ mong một vị tướng bất tài như thế đứng làm một bù nhìn hào nhoáng mà không ba hoa những mệnh lệnh ngu ngốc."
  unsuited_for_naval_command: "Không hợp chỉ huy hải quân"
  unsuited_for_naval_command_die_desc: "Việc [CHARACTER.GetName] không thể giữ được gì trong dạ dày mỗi khi ra biển đã liên tục chứng tỏ là một thảm họa. Tất cả thủy thủ trong nước cuối cùng thở phào nhẹ nhõm rằng [CHARACTER.GetHeShe] sẽ không còn làm bẩn boong tàu của họ nữa."
@@ -444,15 +444,15 @@ unsuited_for_army_command_die_desc: "Những chiến lược sai lầm của [CH
 
  reverend_teacher: "Bậc thầy đáng kính"
  desc_reverend_teacher: "Có ít người được xem là giếng tri thức, nhưng những người ấy luôn được tìm kiếm vì sự dạy dỗ và chỉ bảo của họ. Chẳng bao lâu họ tập hợp được một nhóm đệ tử trung thành, và những bậc thầy vĩ đại này được giữ trong lòng tôn kính và kính trọng cao độ."
-reverend_teacher_die_desc: "Tri thức uyên bác của [CHARACTER.GetName] cũng không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng của [CHARACTER.GetHerHis], đông đảo môn đồ của [CHARACTER.GetHerHis] đau buồn trước sự ra đi của [CHARACTER.GetHerHis], và thế gian vì thế cũng vơi đi đôi phần minh triết."
+ reverend_teacher_die_desc: "Tri thức uyên bác của [CHARACTER.GetName] cũng không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng của [CHARACTER.GetHerHis], đông đảo môn đồ của [CHARACTER.GetHerHis] đau buồn trước sự ra đi của [CHARACTER.GetHerHis], và thế gian vì thế cũng vơi đi đôi phần minh triết."
 
  ascetic: "Khổ hạnh"
  desc_ascetic: "Mục đích của đời sống tu hành là hiến mình cho đức tin chứ không phải đắm chìm trong thú vui trần tục. Cá nhân này khắc sâu những giáo huấn ấy vào lòng, từ chối tham gia bất kỳ thú vui nào, thích sống với càng ít của cải vật chất càng tốt."
-ascetic_die_desc: "Cái chết của [CHARACTER.GetName] đến đột ngột nhưng không ngoài dự liệu. Sự khước từ mọi vật chất, kể cả thức ăn, của [CHARACTER.GetHerHis|U] hẳn đã để lại hậu quả; dẫu vậy, nhiều môn đồ của [CHARACTER.GetHerHis] vẫn ngưỡng mộ và noi theo những thực hành của [CHARACTER.GetHerHis], và sự hiện diện của [CHARACTER.GetHerHis] sẽ được nhớ tiếc sâu sắc."
+ ascetic_die_desc: "Cái chết của [CHARACTER.GetName] đến đột ngột nhưng không ngoài dự liệu. Sự khước từ mọi vật chất, kể cả thức ăn, của [CHARACTER.GetHerHis|U] hẳn đã để lại hậu quả; dẫu vậy, nhiều môn đồ của [CHARACTER.GetHerHis] vẫn ngưỡng mộ và noi theo những thực hành của [CHARACTER.GetHerHis], và sự hiện diện của [CHARACTER.GetHerHis] sẽ được nhớ tiếc sâu sắc."
 
  mystic_seer: "Tiên tri thần bí"
  desc_mystic_seer: "Gỡ rối những sợi chỉ của số mệnh và xuyên thủng màn che tương lai chắc chắn không phải việc dễ dàng. Nhiều kẻ cố gắng bị phát điên vì những gì họ nhìn thấy, nếu họ nhìn thấy được gì đi nữa. Tuy nhiên, với những ai làm chủ được khả năng thấu thị, tương lai không còn bí mật nào."
-mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.GetHerHis] cũng không cứu nổi [CHARACTER.GetName] khỏi cái chết. Không rõ trong những linh kiến của [CHARACTER.GetHerHis], [CHARACTER.GetSheHe] có nhìn thấy trước kết cục của [CHARACTER.GetHerHis] hay không; nhưng nếu [CHARACTER.GetSheHe] đã thấy, thì [CHARACTER.GetSheHe] cũng chẳng thể tránh khỏi."
+ mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.GetHerHis] cũng không cứu nổi [CHARACTER.GetName] khỏi cái chết. Không rõ trong những linh kiến của [CHARACTER.GetHerHis], [CHARACTER.GetSheHe] có nhìn thấy trước kết cục của [CHARACTER.GetHerHis] hay không; nhưng nếu [CHARACTER.GetSheHe] đã thấy, thì [CHARACTER.GetSheHe] cũng chẳng thể tránh khỏi."
  
  literalist: "Nhà duy tự"
  desc_literalist: "Kinh sách thần thánh và thánh thư cổ là nền tảng của tôn giáo. Tuy nhiên, cá nhân này đẩy quan điểm đó đến cực đoan, coi chúng là nền tảng tôn giáo duy nhất. Không chỉ vậy, ngay cả bản thân văn bản cũng được xem là bất biến và không thể sai lầm, đến mức trật tự từng từ đều có chủ đích."
@@ -520,7 +520,7 @@ mystic_seer_die_desc: "Ngay cả tài tiên kiến lừng danh của [CHARACTER.
  deceitful_die_desc: "[CHARACTER.GetName] đã qua đời, dù một số người vẫn chưa hoàn toàn tin điều đó, vì họ đã quá quen với những lời dối trá và mưu đồ liên tục của [CHARACTER.GetHerHis]. Nhiều người gần như chờ đợi cái chết của [CHARACTER.GetHerHis] chỉ là một trong những sự bịa đặt ấy."
  desc_deceitful: "Hầu như không có điều gì cá nhân này nói là có thể tin được, và những người xung quanh luôn nghi ngờ ý định và cảnh giác sau lưng. Sự ngờ vực và hoang tưởng theo chân nhân vật này đến bất cứ đâu."
  fickle: "Hay thay đổi"
-fickle_die_desc: "Có vẻ như [CHARACTER.GetName] cuối cùng đã làm một việc dứt khoát, không thể đổi thay: cái chết của [CHARACTER.GetHerHis]. Nhiều người vẫn cầu nguyện rằng giờ đây [CHARACTER.GetSheHe] sẽ không đổi ý định của [CHARACTER.GetHerHis] rồi trở lại cõi đời."
+ fickle_die_desc: "Có vẻ như [CHARACTER.GetName] cuối cùng đã làm một việc dứt khoát, không thể đổi thay: cái chết của [CHARACTER.GetHerHis]. Nhiều người vẫn cầu nguyện rằng giờ đây [CHARACTER.GetSheHe] sẽ không đổi ý định của [CHARACTER.GetHerHis] rồi trở lại cõi đời."
  desc_fickle: "Cá nhân này không thể hình thành quan điểm, hoặc chỉ liên tục hình thành quá nhiều quan điểm rồi chuyển qua chuyển lại giữa chúng. Dù thế nào đi nữa, không thể mong đợi sự kiên định hay lòng trung thành với một lý tưởng từ một người như thế."
  schemer: "Kẻ mưu mô"
  schemer_die_desc: "[CHARACTER.GetName] đã qua đời, và một số người nói rằng đó có thể là hậu quả bất ngờ từ một trong những mưu đồ liên tục của [CHARACTER.GetHerHis]."
