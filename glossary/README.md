@@ -267,3 +267,13 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 | Colony | **Thuộc địa** khi chỉ lãnh thổ cai trị; **khu định cư** khi nhấn mạnh nơi định cư (xem §8) — nên không đưa "khu định cư" vào cột `avoid` của *Colony*. |
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
+
+
+## 55. Quyết định thuật ngữ – Hungary–Serbia flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hun_ser_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh đề nghị trao đổi và hoàn trả lãnh thổ giữa Hungary và Serbia:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Transfer control | **Chuyển giao quyền kiểm soát** khi chỉ việc chuyển quyền kiểm soát một địa điểm giữa các quốc gia; phân biệt với **Transfer ownership – Chuyển giao quyền sở hữu**, nhấn mạnh quyền sở hữu. |
+| Return (territory) | **Hoàn trả** khi nói về việc trao lại lãnh thổ hoặc địa điểm từng thuộc về một quốc gia. |
