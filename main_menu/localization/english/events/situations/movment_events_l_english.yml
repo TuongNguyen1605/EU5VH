@@ -1,0 +1,12 @@
+﻿l_english:
+ movements.10.title: "Tinh thần La-tinh"
+ movements.10.desc: "Để mừng ngày trở về với Đế quốc La Mã vĩ đại, những công dân trung thành nói tiếng thuộc [ShowLanguageFamilyName('romance_language_family')] tại [target_location.GetName] đã tìm lại nhiệt huyết với ngôn ngữ [ShowLanguageName('latin_language')] và nền văn hóa [ShowCultureName('roman_culture')] cổ xưa.\n\nNhững người La Mã mới này mong muốn khôi phục vinh quang của Đế quốc La Mã. Họ tự hào về di sản của mình và hăm hở truyền bá văn hóa cùng ảnh hưởng của mình khắp thế gian."
+ movements.10.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ movements.10.b: "Chúng ta cũng là người [ShowCultureNameWithNoTooltip('roman_culture')]!"
+ movements.10.tt: "[ShowMovementDefinitionName('roman_culture_movement')] xuất hiện tại [target_location.GetName]"
+
+ movements.20.title: "Sự lưu xuất từ Nhất Thể"
+ movements.20.desc: "Một nhóm học giả và triết gia thuộc [ShowMovementDefinitionName('hellenism_religion_movement')] bắt đầu giảng rằng chân lý tối cao không nằm trong kinh điển mà ở lý trí: mọi sự tồn tại đều lưu xuất từ Nhất Thể, qua những tầng bậc trí tuệ thần linh, rồi giáng xuống thế giới vật chất của chúng ta.\n\nDựa trên tư tưởng của Plato, Plotinus và Proclus, những nhà tư tưởng này thận trọng chỉ ra những điểm tương đồng với [ShowReligionGroupName('christian')]. Theo họ, Nhất Thể chẳng khác Thiên Chúa là bao: vĩnh hằng, vượt ngoài mọi thuộc tính có thể quy gán, và là cội nguồn của mọi tồn tại.\n\nThế nhưng, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] bắt đầu cảnh giác, lên án đó là thứ tà giáo [ShowReligionAdjective('hellenism_religion')] thấp hèn.\n\nLiệu ta sẽ cho phép sự phục hưng triết học này phát triển rực rỡ, hay tìm cách dập tắt nó?"
+ movements.20.a: "Con đường tìm kiếm Nhất Thể dẫn tới chân lý."
+ movements.20.b: "Triết thuyết này dẫn dắt các linh hồn lầm đường."
+ movements.20.tt: "[ShowMovementDefinitionName('hellenism_religion_movement')] lan rộng tại [ROOT.GetCountry.GetCapital.GetName]"

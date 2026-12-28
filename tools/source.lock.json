@@ -20117,6 +20117,18 @@
 "diseases.1.desc": "f1695f8989",
 "diseases.1.title": "ad9116e5f8"
 },
+"events/situations/movment_events_l_english.yml": {
+"movements.10.a": "3903530782",
+"movements.10.b": "c062708bee",
+"movements.10.desc": "898955758f",
+"movements.10.title": "db9bfc9638",
+"movements.10.tt": "8fb35cc52a",
+"movements.20.a": "b49357fc54",
+"movements.20.b": "6fdbf11c27",
+"movements.20.desc": "9da4ad2027",
+"movements.20.title": "4d3dd55b79",
+"movements.20.tt": "3e3418dc5a"
+},
 "events/thalassocracy_events_l_english.yml": {
 "thalassocracy_events.1.a": "ebbf773899",
 "thalassocracy_events.1.b": "6c2ac4d194",
