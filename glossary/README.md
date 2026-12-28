@@ -746,3 +746,53 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 | Industrial Painter | **Họa sĩ theo lối công nghiệp** trong sự kiện này, chỉ mô hình sản xuất tranh chân dung theo quy trình khuôn mẫu để tăng tốc độ thực hiện. |
 | Act of Supremacy | **Đạo luật Quyền tối cao**, chỉ đạo luật xác lập quân chủ là người đứng đầu tối cao của Giáo hội tại Anh. |
 
+
+
+## 54. Quyết định thuật ngữ – England flavor (các khóa còn thiếu đã Approved)
+
+Phạm vi: các khóa rải rác trong `source/events/DHE/flavor_eng_l_english.yml`, ngoài chuỗi event 1–250 đã rà soát. Các thuật ngữ dưới đây được duyệt theo ngữ cảnh chính trị Anh cuối thời Trung đại, thương mại, khoa học, văn hóa và Cách mạng Công nghiệp.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Suppressing Heresy | **Trấn áp dị giáo** – hành động của chính quyền nhằm ngăn chặn hoặc đàn áp giáo thuyết bị coi là dị giáo. |
+| Birth of Blanche of Lancaster | **Sự ra đời của Blanche xứ Lancaster** – tên sự kiện; giữ nguyên tên riêng Blanche và dòng tộc Lancaster. |
+| Supporters of the rebellious Lords | **Những người ủng hộ các Lãnh chúa nổi loạn** – chỉ những người đứng về phía nhóm lãnh chúa nổi loạn, không dùng làm tên gọi của bản thân nhóm. |
+| Lollard Rebels | **Phiến quân Lollard** – chỉ lực lượng nổi dậy thuộc phong trào Lollard. |
+| Restricted Wine/Wool/Fur Import | **Hạn chế nhập khẩu rượu vang/len/da lông thú** – nhãn modifier chỉ biện pháp hạn chế nhập khẩu, không mặc định là lệnh cấm hoàn toàn. |
+| Restricted Cloth/Fine Cloth Export | **Hạn chế xuất khẩu vải/vải cao cấp** – nhãn modifier chỉ biện pháp hạn chế xuất khẩu. |
+| Trade Impaired | **Thương mại bị đình trệ** – tình trạng hoạt động thương mại bị gián đoạn hoặc suy giảm. |
+| Supporters of Henry Tudor | **Những người ủng hộ Henry Tudor** – chỉ lực lượng chính trị ủng hộ Henry Tudor. |
+| Pilgrimage of Grace Rebellion | **Cuộc nổi dậy Hành hương Ân sủng** – tên cuộc nổi dậy tại miền Bắc nước Anh năm 1536; giữ cấu trúc tên lịch sử. |
+| The antiscorbutic effects of citrus juice | **Tác dụng chống bệnh hoại huyết của nước ép cam quýt** – phát hiện liên quan đến việc phòng bệnh hoại huyết cho thủy thủ. |
+| Tobacco Imports Banned / Taxed Tobacco | **Cấm nhập khẩu thuốc lá / Đánh thuế thuốc lá** – phân biệt biện pháp cấm nhập khẩu với biện pháp đánh thuế. |
+| Compensating For Tobacco Addiction | **Bù đắp tác động của chứng nghiện thuốc lá** – diễn đạt ý bù đắp hệ quả của chứng nghiện, không phải chữa khỏi nghiện. |
+| Popularization of Tobacco | **Sự phổ biến của thuốc lá** – chỉ quá trình thuốc lá ngày càng được sử dụng rộng rãi. |
+| The Angel Coffee House | **Quán cà phê Thiên Thần** – tên cơ sở kinh doanh cà phê lịch sử tại Oxford. |
+| Opposed Parliament | **Chống đối Nghị viện** – nhãn modifier chỉ lập trường đối kháng với Nghị viện. |
+| Philosophical Transactions of the Royal Society | **Giữ nguyên nhan đề tiếng Anh** – tên riêng của tập san khoa học do Hội Hoàng gia xuất bản. |
+| Capetian Queen Mother | **Thái hậu nhà Capet** – chỉ hoàng thái hậu thuộc dòng tộc Capet; không dịch tên dòng tộc. |
+| London Bridge — Wood and Clay / Iron and Stone / Silver and Gold | **Cầu London — Gỗ và đất sét / Sắt và đá / Bạc và vàng** – các phương án vật liệu tu sửa cầu. |
+| Rumored To Be Paved With Gold / Actually Paved With Gold | **Bị đồn là lát bằng vàng / Thực sự được lát bằng vàng** – phân biệt lời đồn với tình trạng thực tế. |
+| Cost of Paving With Gold | **Chi phí lát đường bằng vàng** – chi phí của việc lát đường bằng vàng trong câu chuyện dân gian. |
+| Influential Figure / Absence of Influential Figure | **Nhân vật có ảnh hưởng / Sự vắng mặt của nhân vật có ảnh hưởng** – chỉ vai trò của một nhân vật có ảnh hưởng trong đời sống sân khấu; source có lỗi chính tả *Absense*, không sửa key. |
+| Rampant Crime | **Tội phạm tràn lan** – tình trạng tội phạm gia tăng và phổ biến. |
+| Improved Working Conditions for Cloth Makers | **Cải thiện điều kiện làm việc của thợ dệt** – chỉ điều kiện lao động của người làm nghề dệt. |
+| Water Frame | **Khung kéo sợi dùng sức nước** – máy kéo sợi vận hành bằng năng lượng nước, gắn với Richard Arkwright. |
+| Disgruntled Factory Workers | **Công nhân nhà máy bất mãn** – chỉ công nhân bất bình trước điều kiện lao động và chính sách của giới chủ. |
+| Modernized Textile/Food Production | **Hiện đại hóa sản xuất dệt may / lương thực** – nhãn modifier chỉ việc hiện đại hóa các lĩnh vực sản xuất tương ứng. |
+| Iron Bridge Construction / The Iron Bridge has been Built | **Xây dựng Cầu Sắt / Cầu Sắt đã được xây dựng** – tên công trình lịch sử tại Ironbridge; viết hoa như tên riêng. |
+| The Gordon Riots | **Bạo loạn Gordon** – tên cuộc bạo loạn chống Công giáo tại London năm 1780. |
+| Oppressing Catholic Population | **Đàn áp dân cư Công giáo** – source viết sai *Opressing*; giữ nguyên key và dịch theo nghĩa dự định. |
+| Protestant Association | **Hiệp hội Tin Lành** – tổ chức chính trị – tôn giáo gắn với phong trào chống Công giáo tại Anh. |
+| Stannary Law | **Luật Stannary** – hệ thống luật và quyền tài phán đặc thù liên quan đến hoạt động khai thác thiếc tại Cornwall và Devon; giữ nguyên tên riêng Stannary. |
+| The Epiphany Prequel | **Tiền truyện Lễ Hiển Linh** – nhãn biến sự kiện, không phải tên một tác phẩm độc lập. |
+| The Cornish Rebellion | **Cuộc nổi dậy Cornwall** – chỉ cuộc nổi dậy tại Cornwall. |
+| Sir Francis Drake's Plundered Treasure / Sir Francis Drake's Raids are Ongoing | **Kho báu cướp được của Sir Francis Drake / Các cuộc càn quét của Sir Francis Drake vẫn tiếp diễn** – giữ nguyên tên riêng Sir Francis Drake. |
+| Restoration Comedy Theatre is Permitted | **Sân khấu hài kịch Phục hưng được phép hoạt động** – chỉ việc cho phép loại hình sân khấu hài kịch thời kỳ Phục hưng Anh. |
+| Spinning Jenny | **Máy kéo sợi Jenny** – máy kéo sợi nhiều suốt chỉ gắn với Cách mạng Công nghiệp. |
+| Samuel Pepys Diary Entries | **Các ghi chép nhật ký của Samuel Pepys** – chỉ các mục ghi chép trong nhật ký của Samuel Pepys. |
+| James Lancaster Exists / James Lancaster Leads the Expedition | **James Lancaster hiện diện / James Lancaster chỉ huy đoàn thám hiểm** – tooltip xác định sự hiện diện và vai trò chỉ huy của nhân vật. |
+| Ruling Commission of England Established | **Ủy ban Cai trị Anh được thành lập** – chỉ việc thành lập thiết chế cai trị được đề cập trong sự kiện Lords Appellant. |
+| The Experienced English Housekeeper | **Người nội trợ Anh giàu kinh nghiệm** – nhan đề ấn phẩm, đã duyệt trong nhóm sự kiện trước; ghi nhận bổ sung để chuẩn hóa glossary. |
+
+Ghi chú: các tên riêng và nhan đề được giữ nguyên khi có giá trị nhận diện lịch sử. Lỗi chính tả trong source như *Absense* và *Opressing* không được sửa ở key; glossary ghi dạng tiếng Anh chuẩn và nêu rõ dạng lỗi để tránh tái tạo lỗi trong nội dung dịch.
