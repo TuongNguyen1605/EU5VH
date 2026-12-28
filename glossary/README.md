@@ -731,3 +731,18 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ sau 
 | Pride and Prejudice | **Kiêu hãnh và định kiến** – nhan đề tiếng Việt thông dụng của tiểu thuyết Jane Austen. |
 
 Ghi chú: **Estate (landed property)** là điền trang, không thay thế mục **Estate → Đẳng cấp** đã có trong glossary. “Hội Tất Xanh” được dùng nhất quán cho Blue Stockings Society; “salonnière” chỉ nữ chủ nhân tổ chức salon văn chương, không phải người tham dự thông thường. “Sự kiện bất khả kháng” giữ sắc thái pháp lý của *Act of God* trong phần historical info về Trận lụt bia London.
+
+## 53. Quyết định thuật ngữ – England flavor (events 248–250, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dưới đây được duyệt theo ngữ cảnh y học thế kỷ XVIII, nghệ thuật chân dung và quyền tối cao của quân chủ đối với Giáo hội Anh.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Cowpox | **Bệnh đậu bò**, phân biệt với *Smallpox* (**Bệnh đậu mùa**); không dịch cả hai thành một tên bệnh chung. |
+| Vaccination | **Chủng ngừa** khi chỉ phương pháp tạo miễn dịch bằng cách đưa tác nhân gây bệnh đậu bò vào cơ thể để phòng bệnh đậu mùa. |
+| Physician | **Thầy thuốc** trong văn cảnh lịch sử; tránh sắc thái nghề nghiệp hiện đại của một số cách gọi khác. |
+| Portraitist | **Họa sĩ chân dung**; *Portraiture* → **Nghệ thuật vẽ chân dung**. |
+| Patronage (arts) | **Sự bảo trợ** khi chỉ việc hỗ trợ nghệ sĩ hoặc hoạt động nghệ thuật; phân biệt *Patronage* trong tài chính/kinh doanh → **Tài trợ**. |
+| Industrial Painter | **Họa sĩ theo lối công nghiệp** trong sự kiện này, chỉ mô hình sản xuất tranh chân dung theo quy trình khuôn mẫu để tăng tốc độ thực hiện. |
+| Act of Supremacy | **Đạo luật Quyền tối cao**, chỉ đạo luật xác lập quân chủ là người đứng đầu tối cao của Giáo hội tại Anh. |
+
