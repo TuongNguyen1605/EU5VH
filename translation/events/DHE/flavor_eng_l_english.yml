@@ -38,15 +38,15 @@
 
  flavor_eng.7.title: "Đạo luật Tối cao"
  flavor_eng.7.entry: "$flavor_eng.7.title$"
- flavor_eng.7.desc: "Việc [current_wife.GetName] không thể sinh hạ người kế vị nam vẫn là mối ưu tư lớn đối với [ROOT.GetCountry.GetGovernment.GetRuler.GetName], người đã dần mất kiên nhẫn và đem lòng say mê [anne_boleyn.GetName] đầy kiên định. Muốn cưới được nàng, [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã phái sứ giả đến gặp [GetCountry('PAP').GetGovernment.GetRulerTitle], xin chuẩn thuận việc hủy bỏ cuộc hôn nhân hiện tại của mình; song lời thỉnh cầu lập tức bị bác bỏ theo giáo luật. Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] nóng lòng ấy nay đang cân nhắc những biện pháp quyết liệt hơn để thành toàn cuộc hôn nhân, kể cả đoạn tuyệt hoàn toàn với quyền uy của [GetCountry('PAP').GetAdjective]."
+ flavor_eng.7.desc: "Việc [current_wife.GetName] không thể sinh hạ người kế vị nam vẫn là mối ưu tư lớn đối với [ROOT.GetCountry.GetGovernment.GetRuler.GetName], người đã dần mất kiên nhẫn và đem lòng say mê [anne_boleyn.GetName] đầy kiên định. Muốn cưới được nàng, [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] đã phái sứ giả đến gặp [GetCountry('PAP').GetGovernment.GetRulerTitle], xin chuẩn thuận việc hủy bỏ cuộc hôn nhân hiện tại của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer]; song lời thỉnh cầu lập tức bị bác bỏ theo giáo luật. Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] nóng lòng ấy nay đang cân nhắc những biện pháp quyết liệt hơn để thành toàn cuộc hôn nhân, kể cả đoạn tuyệt hoàn toàn với quyền uy của [GetCountry('PAP').GetAdjective]."
  flavor_eng.7.a: "Nắm quyền kiểm soát Giáo hội."
- flavor_eng.7.a.tooltip: "Nhiều [pops|e] [ShowReligionAdjective('catholic')] cải đạo sang [ShowReligionName('anglican')]"
+ flavor_eng.7.a.tooltip: "Nhiều [ShowReligionAdjective('catholic')] [pops|e] cải đạo sang [ShowReligionName('anglican')]"
  flavor_eng.7.tt1: "[anne_boleyn.GetName] được bổ nhiệm làm một [character|e]"
  flavor_eng.7.tt2: "Bản tính quyết đoán, tham vọng cùng sự can dự vào chính sự triều đình của [anne_boleyn.GetHimHer|U] khiến [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] bất bình"
  flavor_eng.7.b: "Thừa nhận quyền tối cao của [GetCountry('PAP').GetNameWithNoTooltip]."
  flavor_eng.7.b.entry: "Thừa nhận quyền tối cao của $PAP$."
  flavor_eng.7.tt3: "Việc [anne_boleyn.GetHimHer|U] bị đưa khỏi triều đình lại phục vụ mưu đồ của [thomas_wolsey.GetName], khiến thế lực của [thomas_wolsey.GetHisHer] ngày càng lớn mạnh"
- flavor_eng.7.tt4: "Khi viễn cảnh hôn nhân tan thành mây khói, vị [target_root_country.GetGovernment.GetRulerTitle] đau khổ đã ruồng bỏ tình nhân khốn khổ của mình"
+ flavor_eng.7.tt4: "Khi viễn cảnh hôn nhân tan thành mây khói, vị [target_root_country.GetGovernment.GetRulerTitle] đau khổ đã ruồng bỏ tình nhân khốn khổ của [target_root_country.GetGovernment.GetRuler.GetHisHer]"
  accepted_supremacy_of_rome: "Đã thừa nhận quyền tối cao của Giáo hoàng"
  flavor_eng.7.historical_info: "Năm 1521, Henry VIII của Anh được Giáo hoàng phong tặng tước hiệu Người Bảo vệ Đức tin nhờ cuốn sách nhỏ chống Luther. Đến năm 1529, mối quan tâm của ông chuyển sang vấn đề kế vị, khi Giáo triều Giáo hoàng bác bỏ đề nghị ly hôn với Catherine xứ Aragon. Sau đó, Henry tước bỏ chức vụ và tài sản của Hồng y Wolsey, sứ thần của Giáo hoàng, đồng thời buộc hàng giáo sĩ Anh thừa nhận ông là người đứng đầu tối cao của Giáo hội. Sau khi được giải quyết việc hôn nhân vào năm 1533, Henry cưới Anne Boleyn, người vợ thứ hai trong sáu cuộc hôn nhân của ông. Ngày 3 tháng 11 năm 1534, Nghị viện Anh thông qua Đạo luật Tối cao, củng cố quyền lực của nhà vua đối với Giáo hội Anh."
 
@@ -66,7 +66,7 @@
  flavor_eng.9.b: "Yêu cầu dỡ bỏ mọi hàng rào."
  flavor_eng.9.tt3: "Giới địa chủ thuộc tầng lớp quý tộc phản đối hành vi xâm phạm các đặc quyền điền sản của họ"
  flavor_eng.9.historical_info: "Cuộc nổi dậy Kett là một cuộc khởi nghĩa quần chúng tại Norfolk, nước Anh. Nguyên nhân bắt nguồn từ phong trào rào đất nông nghiệp trên khắp nước Anh, khiến quyền tiếp cận đất đai bị hạn chế và làm nảy sinh bất bình về kinh tế – xã hội. Nghĩa quân chiếm được Norwich, nhưng cuối cùng bị đánh bại khi quân đội Hoàng gia phá vỡ tường thành."
- every_location_norfolk_kett_rebellion_tt: "Mọi [location|e] thuộc quyền sở hữu tại [ShowProvinceDefinitionName('norfolk_province')] nhận [ShowModifier('kett_rebellion')] trong #W 5 năm#!"
+ every_location_norfolk_kett_rebellion_tt: "Mọi [location|e] thuộc quyền sở hữu tại [ShowProvinceDefinitionName('norfolk_province')] nhận [ShowModifier('kett_rebellion')] trong #W 5 years#!"
 
  flavor_eng.10.title: "Dinh thự uy nghi"
  flavor_eng.10.entry: "$flavor_eng.10.title$"
