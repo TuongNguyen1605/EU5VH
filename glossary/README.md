@@ -700,3 +700,34 @@ Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dư�
 
 Ghi chú: “Hạm đội Thứ Nhất” được viết hoa như tên riêng lịch sử, không dùng in nghiêng hoặc in đậm trong chuỗi game. “Đạo luật Cấm các Nghiệp đoàn” làm rõ đối tượng bị cấm, tránh tên gọi quá chung chung. “Ký hiệu hình vẽ” giữ đúng mức độ tri thức của văn bản sự kiện, không suy diễn thành chữ tượng hình Ai Cập. “Quận” được chọn cho *boroughs* trong London, thay vì “khu phố”.
 
+
+## 52. Quyết định thuật ngữ – England flavor (events 242–247, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ sau được duyệt theo ngữ cảnh tranh chấp thuộc địa Anh, sinh hoạt trí thức và giáo dục của phụ nữ, thảm họa công nghiệp tại London, cùng văn học Anh cuối thế kỷ XVIII.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| The Gaspee Affair | **Vụ việc Gaspee** – tên sự kiện liên quan đến việc dân định cư thuộc địa đốt tàu tuần tra hải quan Gaspee. |
+| Customs schooner | **Tàu buồm tuần tra hải quan** – tàu buồm nhỏ được sử dụng để tuần tra và thực thi quy định hải quan, thương mại. |
+| Sovereignty | **Chủ quyền** – quyền tối cao của quốc gia đối với lãnh thổ và việc cai trị. |
+| Rule of law | **Pháp quyền** – nguyên tắc quyền lực công phải được thực thi theo pháp luật. |
+| Petition | **Thỉnh nguyện thư** – văn bản chính thức trình lên chính quyền để bày tỏ nguyện vọng hoặc yêu cầu. |
+| Olive Branch Petition | **Thỉnh nguyện thư Cành Ô liu** – tên riêng của bản thỉnh nguyện thuộc địa gửi Anh năm 1775, thể hiện mong muốn hòa giải. |
+| Statesman | **Chính khách** – người có vai trò và uy tín trong hoạt động chính trị, công vụ. |
+| Estate (landed property) | **Điền trang** – bất động sản hoặc khu đất thuộc sở hữu của một gia đình; phân biệt với **Estate → Đẳng cấp** trong cơ chế xã hội của game. |
+| Literary gathering | **Buổi hội họp văn chương** – cuộc gặp gỡ quy tụ người viết, nghệ sĩ và học giả để trao đổi học thuật, văn chương. |
+| Blue Stockings Society | **Hội Tất Xanh** – hội trí thức và văn chương do Elizabeth Montagu tổ chức, thúc đẩy giáo dục và sự tham gia của phụ nữ. |
+| Salonnière | **Nữ chủ nhân salon văn chương** – người phụ nữ chủ trì các buổi hội họp trí thức, văn chương tại tư gia. |
+| Equal education opportunities | **Cơ hội giáo dục bình đẳng** – nhấn mạnh quyền tiếp cận giáo dục bình đẳng cho phụ nữ. |
+| Intellectual endeavors | **Hoạt động trí tuệ** – các hoạt động như đọc sách, viết lách và trao đổi học thuật. |
+| The London Beer Flood | **Trận lụt bia London** – tên thảm họa vỡ bồn chứa bia tại London năm 1814. |
+| Vat | **Thùng chứa lớn** – bồn/thùng dung tích lớn dùng để chứa chất lỏng; trong sự kiện này là bia. |
+| Brewery | **Nhà máy bia** – cơ sở sản xuất bia. |
+| Act of God | **Sự kiện bất khả kháng** – thuật ngữ pháp lý chỉ sự kiện ngoài khả năng kiểm soát, không quy trách nhiệm hình sự cho chủ thể liên quan. |
+| Pseudonym | **Bút danh** – tên giả được tác giả dùng khi công bố tác phẩm. |
+| Marriage market | **Thị trường hôn nhân** – cách nói phê phán về những quy tắc và áp lực xã hội chi phối việc tìm kiếm hôn phối. |
+| The Timeless Lady | **Người phụ nữ vượt thời gian** – nhan đề sự kiện gợi đến nữ văn sĩ Jane Austen và sức sống lâu bền của tác phẩm. |
+| Page-turner | **Tác phẩm cuốn hút** – tác phẩm khiến độc giả muốn đọc tiếp; không dịch sát nghĩa đen “lật trang”. |
+| Pride and Prejudice | **Kiêu hãnh và định kiến** – nhan đề tiếng Việt thông dụng của tiểu thuyết Jane Austen. |
+
+Ghi chú: **Estate (landed property)** là điền trang, không thay thế mục **Estate → Đẳng cấp** đã có trong glossary. “Hội Tất Xanh” được dùng nhất quán cho Blue Stockings Society; “salonnière” chỉ nữ chủ nhân tổ chức salon văn chương, không phải người tham dự thông thường. “Sự kiện bất khả kháng” giữ sắc thái pháp lý của *Act of God* trong phần historical info về Trận lụt bia London.
