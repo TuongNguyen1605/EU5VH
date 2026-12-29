@@ -24,7 +24,7 @@
 
  flavor_vol.4.title: "Biên niên sử được tìm thấy"
  flavor_vol.4.entry: "$flavor_vol.4.title$"
- flavor_vol.4.desc: "[target_character.GetName], một thành viên thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của ta, vừa có một phát hiện đáng chú ý trong thời gian làm việc tại một tu viện. [target_character.GetName] tìm thấy một bộ thủ bản viết bằng [ShowLanguageName('church_slavonic_language')], tập hợp nhiều cuốn biên niên sử ghi chép và thuật lại lịch sử của người Rus' Kyiv xưa, từ thời [GetCharacter('kie_rurik').GetName] trở về trước.\n\nTa phải lập tức triệu [target_character.GetNameWithNoTooltip] cùng phát hiện ấy đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], đồng thời bảo đảm tư liệu lịch sử quý giá về người [ShowCultureName('ruthenian')] này sẽ được lưu truyền qua nhiều thế kỷ."
+ flavor_vol.4.desc: "Một thành viên thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của ta, [target_character.GetName], vừa có một phát hiện đáng chú ý trong thời gian làm việc tại một tu viện. [target_character.GetName] tìm thấy một bộ thủ bản viết bằng [ShowLanguageName('church_slavonic_language')], tập hợp nhiều cuốn biên niên sử ghi chép và thuật lại lịch sử của người Rus' Kyiv xưa, từ thời [GetCharacter('kie_rurik').GetName] trở về trước.\n\nTa phải lập tức triệu [target_character.GetNameWithNoTooltip] cùng phát hiện ấy đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], đồng thời bảo đảm tư liệu lịch sử quý giá về người [ShowCultureName('ruthenian')] này sẽ được lưu truyền qua nhiều thế kỷ."
  flavor_vol.4.a: "Một câu chuyện thật hấp dẫn về những năm tháng đã qua."
  flavor_vol.4.b: "Chuyện này nghe không đáng tin."
 
@@ -51,7 +51,7 @@
 
  flavor_vol.1002.title: "Tôn giáo của [target_ruler.GetNameWithNoTooltip]"
  flavor_vol.1002.entry: "Yêu sách của giới quý tộc – Tôn giáo của quân chủ"
- flavor_vol.1002.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của ta vẫn hết sức lo ngại trước việc hành đạo của [target_ruler.GetName]. Do [target_ruler.GetNameWithNoTooltip] tỏ ra ưu ái những ảnh hưởng [ShowReligionAdjective('catholic')] từ ngoại bang, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] theo [ShowReligionAdjective('orthodox')] trong [ROOT.GetCountry.GetFlavorRank] lo sợ rằng [target_ruler.GetNameWithNoTooltip] đang mưu tính truyền bá đức tin [ShowReligionAdjectiveWithNoTooltip('catholic')] tại [ROOT.GetCountry.GetName]. Công khai cải đạo sang [ShowReligionNameWithNoTooltip('orthodox')] sẽ xoa dịu họ, nhưng đồng thời làm tổn hại quan hệ với các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')]."
+ flavor_vol.1002.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của ta vẫn hết sức lo ngại trước việc hành đạo của [target_ruler.GetName]. Do sự ưu ái mà [target_ruler.GetName] dành cho những ảnh hưởng [ShowReligionAdjective('catholic')] từ ngoại bang, [ShowReligionAdjective('orthodox')] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] trong [ROOT.GetCountry.GetFlavorRank] lo sợ rằng [target_ruler.GetNameWithNoTooltip] đang mưu tính truyền bá đức tin [ShowReligionAdjectiveWithNoTooltip('catholic')] tại [ROOT.GetCountry.GetName]. Công khai cải đạo sang [ShowReligionNameWithNoTooltip('orthodox')] sẽ xoa dịu họ, nhưng đồng thời làm tổn hại quan hệ với các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')]."
  flavor_vol.1002.historical_info: "Là một tín đồ Công giáo cai trị xứ sở Chính thống giáo, Quốc vương Yuri II xứ Ruthenia thường xuyên vấp phải sự chống đối của giới quý tộc và giáo sĩ Galicia, nhất là khi ông tìm cách đưa Công giáo vào vương quốc. Cuối cùng, điều này khiến một số boyar công khai bất mãn và dẫn đến vụ ám sát ông."
  flavor_vol.1002.a: "[target_ruler.GetNameWithNoTooltip] sẽ không khuất phục trước những đòi hỏi nhỏ nhen ấy."
  flavor_vol.1002.a.entry: "Quốc vương sẽ không khuất phục trước những đòi hỏi nhỏ nhen ấy."
@@ -63,7 +63,7 @@
 
  flavor_vol.1003.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] bất phục"
  flavor_vol.1003.entry: "$flavor_vol.1003.title$"
- flavor_vol.1003.desc: "[target_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng phẫn nộ bởi những quyết định của [target_ruler.GetName] và sự thiên vị của [target_ruler.GetHisHer] dành cho các thế lực [ShowReligionAdjective('catholic')]. Trong nỗ lực tuyệt vọng nhằm giành lại phần nào thiện cảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], ta có thể mở rộng các đặc quyền của họ và hy vọng điều đó sẽ cải thiện quan hệ đôi bên."
+ flavor_vol.1003.desc: "[target_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng phẫn nộ bởi những lựa chọn của [target_ruler.GetHisHer] và sự thiên vị dành cho các thế lực [ShowReligionAdjective('catholic')]. Trong nỗ lực tuyệt vọng nhằm giành lại phần nào thiện cảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], ta có thể mở rộng các đặc quyền của họ và hy vọng điều đó sẽ cải thiện quan hệ đôi bên."
  flavor_vol.1003.a: "Ban thêm đặc quyền cho họ."
  flavor_vol.1003.b: "Điều này không thể chấp nhận!"
 
