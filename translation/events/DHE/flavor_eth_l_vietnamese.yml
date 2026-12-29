@@ -268,7 +268,7 @@ l_vietnamese:
 
  flavor_eth.240.title: "Ánh sao mới rực rỡ trên bầu trời"
  flavor_eth.240.entry: "$flavor_eth.240.title$"
- flavor_eth.240.desc: "Trong chuyến tuần du đến lãnh địa của mình tại [ShowLocationName('debra_berhan')], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã chứng kiến một vì sao mới xuất hiện trên bầu trời. Những biến chuyển trên thiên cầu khiến người dân [ROOT.GetCountry.GetAdjective] không khỏi lo âu, nhưng [ROOT.GetCountry.GetGovernment.GetRulerTitle] lại xem đó là điềm lành từ Thiên Chúa, báo hiệu Người đang ưu ái [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_eth.240.desc: "Trong chuyến tuần du đến lãnh địa của [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] tại [ShowLocationName('debra_berhan')], [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã chứng kiến một vì sao mới xuất hiện trên bầu trời. Những biến chuyển trên thiên cầu khiến người dân [ROOT.GetCountry.GetAdjective] không khỏi lo âu, nhưng [ROOT.GetCountry.GetGovernment.GetRulerTitle] lại xem đó là điềm lành từ Thiên Chúa, báo hiệu Người đang ưu ái [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_eth.240.a: "Hãy mở lễ mừng để đón điềm lành này."
  flavor_eth.240.b: "Hãy dựng một nhà thờ tại nơi này để tôn vinh Người."
  flavor_eth.240.c: "Hãy lập một thành phố mới tại nơi này."
@@ -308,8 +308,8 @@ l_vietnamese:
  flavor_eth_270_title_common: "[target_character2.GetNameWithNoTooltip] nổi dậy"
 
  flavor_eth.270.title: "$flavor_eth_270_title_common$"
- flavor_eth.270.entry: "Người cai trị IFA nổi dậy"
- flavor_eth.270.desc: "Do dân cư theo [ShowReligionGroupAdjective('muslim')] tại [ROOT.GetCountry.GetName] ngày càng đông đảo, vị thống đốc vùng đất này là [target_character2.GetName], một tín đồ [ShowReligionGroupNameWithNoTooltip('muslim')], đang muốn nổi dậy chống lại [GetCountry('ETH').GetName]. [target_character2.GetSheHe|U] đã sẵn sàng cầm gươm chống lại kẻ thù của mình."
+ flavor_eth.270.entry: "Người cai trị $IFA$ nổi dậy"
+ flavor_eth.270.desc: "Do dân cư theo [ShowReligionGroupAdjective('muslim')] tại [ROOT.GetCountry.GetName] ngày càng đông đảo, vị thống đốc vùng đất này là [target_character2.GetName], một tín đồ [ShowReligionGroupNameWithNoTooltip('muslim')], đang muốn nổi dậy chống lại [GetCountry('ETH').GetName]. [target_character2.GetSheHe|U] đã sẵn sàng cầm gươm chống lại kẻ thù của [target_character2.GetHerHis]."
  flavor_eth.270.a: "Ta sẽ giành lấy độc lập."
  flavor_eth.270.b: "Cuộc nổi dậy này không đáng để tiến hành."
 
@@ -322,4 +322,15 @@ l_vietnamese:
  variable_tt_portuguese_embassy: "Đại sứ quán Bồ Đào Nha được thành lập tại Ethiopia"
  variable_tt_not_eth_autonomous_church: "Giáo hội Chính thống Ethiopia chưa được tự trị khỏi Alexandria"
  variable_tt_not_abandoned_stele_construction: "Việc dựng bia đá tại Aksum chưa bị đình chỉ"
+ flavor_eth.22.title: "Viện trợ từ phương Tây"
+ flavor_eth.22.entry: "$flavor_eth.22.title$"
+ flavor_eth.22.desc: "Một hạm đội nhỏ chở theo binh khí và binh sĩ đã cập bờ biển của chúng ta. Người chỉ huy đoàn quân [GetCountry('POR').GetAdjective] mang theo thư của quân chủ nước mình, trong đó viết: \"Chúng ta đều là những quân vương Kitô giáo, cùng chung chí hướng trong cuộc đấu tranh chống lại những kẻ ngoại đạo.\""
+ flavor_eth.22.a: "Thiên Chúa thật nhân từ!"
+ STATIC_MODIFIER_NAME_eth_mil_aid_from_portugal: "Viện trợ quân sự từ Bồ Đào Nha"
+ STATIC_MODIFIER_DESC_eth_mil_aid_from_portugal: "Viện trợ quân sự từ những huynh đệ cùng đức tin, để chống lại kẻ thù chung của chúng ta"
+
+ flavor_eth.23.title: "Chúng ta đã bị bỏ rơi"
+ flavor_eth.23.entry: "$flavor_eth.23.title$"
+ flavor_eth.23.desc: "Không còn sứ bộ nào từ [GetCountry('POR').GetName], cũng chẳng còn thương nhân nào tìm đến, và lời thỉnh cầu viện trợ của chúng ta vẫn không được hồi đáp."
+ flavor_eth.23.a: "Chúng ta chỉ còn đơn độc!"
 
