@@ -316,7 +316,7 @@ flavor_ira.45.title: "Các bộ tộc [ShowDynastyNameWithNoTooltip('qajar_dynas
  flavor_ira.47.title: "Sự trỗi dậy của triều đại [ShowDynastyNameWithNoTooltip('safavid_dynasty')]"
  flavor_ira.47.desc: "Dòng tu [ShowReligiousSchoolName('safavid_school')] đã thiết lập cơ sở tại [target_location.GetName]. Dưới sự lãnh đạo của [target_character.GetName], họ đã chứng tỏ lòng sùng đạo đối với đức tin [ShowReligionAdjective('shia')], truyền bá tín lý Thập nhị Imam đến những vùng đất lân cận. Nay, khi họ đã hiện diện tại [ROOT.GetCountry.GetName] và ta cũng đồng thuận với giáo lý của họ, có lẽ đã đến lúc ban cho họ vùng [target_area.GetName] làm nơi cư trú. Dĩ nhiên, họ sẽ hoạt động như một nước phụ thuộc của ta; đổi lại, ta có thể kiểm soát họ và ảnh hưởng của họ chặt chẽ hơn."
  flavor_ira.47.a: "Hãy trao vùng đất ấy cho dòng tu [ShowDynastyNameWithNoTooltip('safavid_dynasty')]."
- flavor_ira.47.a.tt: "[GetCountry('ABL').GetLongName] sẽ được thiết lập thành [ShowSubjectTypeName('vassal')] của ta tại [target_area.GetName], với [target_character.GetName] làm người cai trị. Ta sẽ chuyển quyền sở hữu vùng đất cùng các vùng lõi của ta tại đó cho họ"
+ flavor_ira.47.a.tt: "[GetCountry('ABL').GetLongName] sẽ trở thành [ShowSubjectTypeName('vassal')] của ta tại [target_area.GetName], dưới quyền cai trị của [target_character.GetName]. Ta sẽ chuyển quyền sở hữu vùng đất cùng các vùng lõi của ta tại đó cho họ"
  flavor_ira.47.b: "Họ sẽ không được chiếm hữu đất đai của ta."
  flavor_ira.47.c: "Lề lối của dòng tu [ShowReligiousSchoolNameWithNoTooltip('safavid_school')] khiến ta tò mò..."
 
