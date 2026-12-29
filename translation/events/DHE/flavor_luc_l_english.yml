@@ -7,10 +7,10 @@
  
  flavor_luc.2.entry: "$flavor_luc.2.title$"
  flavor_luc.2.title: "Thương mại [ShowGoodsNameWithNoTooltip('fine_cloth')] tại [ShowLocationNameWithNoTooltip('lucca')]"
- flavor_luc.2.desc: "[ShowLocationName('lucca')] tự hào có ngành sản xuất [ShowGoodsName('fine_cloth')] nổi danh. Nhiều thành thị khác tại [ShowRegionName('italy_region')] có sản lượng vượt xa ta, song không nơi nào sánh được với phẩm chất tuyệt hảo của thứ vải do những thương nhân lành nghề nhất, dày dạn kinh nghiệm tạo nên. Ngay cả những người giàu có nhất cũng xem y phục kiểu [ROOT.GetCountry.GetAdjective] là một món xa xỉ; điều ấy đã thúc đẩy sản lượng tăng lên để đáp ứng nhu cầu."
+ flavor_luc.2.desc: "[ShowLocationName('lucca')] tự hào có ngành sản xuất [ShowGoodsName('fine_cloth')] nổi danh. Nhiều thành thị khác tại [ShowRegionName('italy_region')] có sản lượng vượt xa ta, song không nơi nào sánh được với phẩm chất tuyệt hảo của thứ vải do những người thợ thủ công lành nghề nhất, dày dạn kinh nghiệm tạo nên. Ngay cả những người giàu có nhất cũng xem y phục kiểu [ROOT.GetCountry.GetAdjective] là một món xa xỉ; điều ấy đã thúc đẩy sản lượng tăng lên để đáp ứng nhu cầu."
  flavor_luc.2.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_luc.2.a.entry: "Thật tuyệt!"
- luc_fine_cloth_demand: "Nhu cầu vải cao cấp"
+ luc_fine_cloth_demand: "Nhu cầu vải thượng hạng"
  
  flavor_luc.3.entry: "$flavor_luc.3.title$"
  flavor_luc.3.title: "Vươn tới [ShowLocationNameWithNoTooltip('london')]"
@@ -32,7 +32,7 @@
  
  flavor_luc.1000.entry: "$flavor_luc.1000.title$"
  flavor_luc.1000.title: "Việc chuyển nhượng [GetCountry('LUC').GetNameWithNoTooltip]"
- flavor_luc.1000.desc: "Cuộc chiến mà [target_country.GetName] đang tiến hành đã mở ra cho ta cơ hội thay đổi quốc gia mà mình phụng sự, nếu ta mong muốn. Thay vì dùng binh lực để đạt được điều ấy, nhiều người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề xuất bán nước phụ thuộc của ta cho [GetCountry('PIS').GetName], vừa để thu lợi về tiền bạc, vừa nhằm thể hiện thiện chí."
+ flavor_luc.1000.desc: "Cuộc chiến mà [target_country.GetName] đang tiến hành đã mở ra cho ta cơ hội thay đổi tông chủ mà mình phụng sự, nếu ta mong muốn. Thay vì dùng binh lực để đạt được điều ấy, nhiều người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề xuất bán nước phụ thuộc của ta cho [GetCountry('PIS').GetName], vừa để thu lợi về tiền bạc, vừa nhằm thể hiện thiện chí."
  flavor_luc.1000.a: "Hãy đề nghị việc này với [target_country.GetNameWithNoTooltip]."
  flavor_luc.1000.a.entry: "Hãy đề nghị việc này với tông chủ của ta."
  flavor_luc.1000.b: "Nếu muốn giành độc lập, ta chỉ có thể dùng đến chiến tranh."
