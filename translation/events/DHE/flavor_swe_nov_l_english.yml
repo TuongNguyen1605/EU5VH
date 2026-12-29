@@ -47,7 +47,7 @@
  flavor_swe_nov.8.desc.nov_is_dead: "Nhà nước [GetCountry('NOV').GetName] đã bị xóa sổ khỏi thế gian! Mọi hy vọng tổ chức cuộc Tranh biện thần học, mọi nỗ lực củng cố ảnh hưởng của Chúa đều đã kết thúc sớm hơn dự định."
  flavor_swe_nov.8.a: "Nguyện người biện luận xuất sắc hơn giành chiến thắng!"
  flavor_swe_nov.8.a.tt: "[novgorodian_theologian.GetName] và [swedish_theologian.GetName] sẽ tiến hành cuộc #Y Tranh biện thần học#! kéo dài #Y 3 ngày#!"
- flavor_swe_nov.8.b: "Lạy Chúa, xin nhận lấy lòng tri ân vĩnh cửu của chúng con vì chiến thắng này!"
+ flavor_swe_nov.8.b: "Lạy Chúa, xin nhận lấy lòng tri ân vĩnh cửu của ta vì chiến thắng này!"
  flavor_swe_nov.8.b.tt: "Cuộc tranh biện kết thúc với chiến thắng thuộc về [sweden_country.GetName]"
  flavor_swe_nov.8.c: "Sao có thể xảy ra chuyện này?"
  flavor_swe_nov.8.c.tt: "Cuộc tranh biện kết thúc với chiến thắng thuộc về [novgorod_country.GetName]"
