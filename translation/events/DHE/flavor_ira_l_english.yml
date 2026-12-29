@@ -282,7 +282,7 @@
 
  flavor_ira.43.title: "Thánh địa [ShowLocationNameWithNoTooltip('qom')]"
  flavor_ira.43.entry: "Thánh địa Qom"
- flavor_ira.43.desc: "[target_location.GetRank.GetName] tại [target_location.GetName] từ lâu đã là thánh địa quan trọng đối với mọi tín đồ [ShowReligionAdjective('shia')]. Thế nhưng, nơi đây lại bị người dân [ROOT.GetCountry.GetAdjective] lãng quên, nhất là những người cư ngụ tại các vùng khác trong [ROOT.GetCountry.GetFlavorRank]. Muốn thể hiện đức tin của mình, [target_character.GetName] mong muốn góp sức phát triển [target_location.GetRank.GetNameWithNoTooltip], biến nơi đây thành một trung tâm thịnh vượng, nơi mọi nền văn hóa và tín ngưỡng trong [ROOT.GetCountry.GetFlavorRank] đều có thể hội tụ."
+ flavor_ira.43.desc: "[target_location.GetRank.GetName] tại [target_location.GetName] từ lâu đã là thánh địa quan trọng đối với mọi tín đồ [ShowReligionAdjective('shia')]. Thế nhưng, nơi đây lại bị người dân [ROOT.GetCountry.GetAdjective] lãng quên, nhất là những người cư ngụ tại các vùng khác trong [ROOT.GetCountry.GetFlavorRank]. Để thể hiện đức tin của [target_character.GetHerHis], [target_character.GetName] mong muốn góp sức phát triển [target_location.GetRank.GetNameWithNoTooltip], biến nơi đây thành một trung tâm thịnh vượng, nơi mọi nền văn hóa và tín ngưỡng trong [ROOT.GetCountry.GetFlavorRank] đều có thể hội tụ."
  flavor_ira.43.a: "Hãy góp sức xây dựng nơi ấy."
  flavor_ira.43.b: "Cứ để [target_location.GetRank.GetNameWithNoTooltip] tự tồn tại."
  flavor_ira.43.b.entry: "Cứ để thành phố ấy tự tồn tại."
