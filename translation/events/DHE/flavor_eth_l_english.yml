@@ -37,7 +37,7 @@
  flavor_eth.30.title: "Những cải cách tập quyền của [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip]"
  flavor_eth.30.entry: "$flavor_eth.30.title$"
  flavor_eth.30.desc: "Dưới sự trị vì của triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], [ROOT.GetCountry.GetName] đã trở thành một lãnh địa hùng mạnh. Tuy nhiên, các vùng miền đa dạng nằm dưới quyền cai trị của ta lại thiếu một ngôn ngữ, tôn giáo hay hệ thống hành chính chung.\n\n[ROOT.GetCountry.GetGovernment.GetRuler.GetName], vị quân chủ tài năng bậc nhất mà [ROOT.GetCountry.GetNameWithNoTooltip] từng có trong nhiều năm qua, đã chuẩn bị một loạt cải cách, góp phần đáng kể vào việc xây dựng một nhà nước thống nhất hơn."
- flavor_eth.30.a: "Ta phải tập quyền nhà nước."
+ flavor_eth.30.a: "Ta phải đẩy mạnh sự tập quyền."
  flavor_eth.30.b: "Việc tập quyền có thể để sau."
 
  flavor_eth.40.title: "Kinh đô lưu động"
@@ -65,7 +65,7 @@
 
  flavor_eth.80.title: "Số phận của người [ShowCultureNameWithNoTooltip('lower_egyptian_culture')] theo [ShowReligionAdjectiveWithNoTooltip('miaphysite')]"
  flavor_eth.80.entry: "Số phận người Copt Ai Cập"
- flavor_eth.80.desc: "Tin tức từ [ShowRegionName('egypt_region')] cho hay [GetCountry('MAM').GetAdjective] [GetCountry('MAM').GetGovernment.GetRulerTitle] đang bách hại những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ của mình. Là một lãnh địa cùng thuộc Tòa Thượng phụ tại [ShowLocationName('alexandria')], ta có bổn phận phải hành động. Tuy nhiên, việc chính vị Thượng phụ đang nằm trong tay [GetCountry('MAM').GetAdjectiveWithNoTooltip] khiến tình thế thêm phức tạp; một cuộc tấn công trực diện có thể đặt nền móng Giáo hội của ta vào vòng nguy khốn."
+ flavor_eth.80.desc: "Tin tức từ [ShowRegionName('egypt_region')] cho hay [GetCountry('MAM').GetAdjective] [GetCountry('MAM').GetGovernment.GetRulerTitle] đang bách hại những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ của mình. Là một quốc gia cùng chịu quyền quản hạt của Tòa Thượng phụ tại [ShowLocationName('alexandria')], ta có bổn phận phải hành động. Tuy nhiên, việc chính vị Thượng phụ đang nằm trong tay [GetCountry('MAM').GetAdjectiveWithNoTooltip] khiến tình thế thêm phức tạp; một cuộc tấn công trực diện có thể đặt nền móng Giáo hội của ta vào vòng nguy khốn."
  flavor_eth.80.a: "Gửi một bức thư với lời lẽ cứng rắn đến [GetCountry('MAM').GetGovernment.GetRulerTitle]."
  flavor_eth.80.a.entry: "Gửi một bức thư với lời lẽ cứng rắn đến người ấy."
  flavor_eth.80.b: "Tránh nguy cơ khiến [GetCountry('MAM').GetNameWithNoTooltip] nổi giận."
