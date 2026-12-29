@@ -498,8 +498,8 @@
 
 #Burgher Privileges
 
- reduced_trade_regulations: "Reduced Mercantile Regulations"
- reduced_trade_regulations_desc: "Stifling the flow of commerce from abroad is by no means wise. We should ensure that any potential trading partners feel welcome in our lands in order to safeguard a steady flow of their valuable goods into our markets."
+ reduced_trade_regulations: "Giảm Quy định Thương mại"
+ reduced_trade_regulations_desc: "Việc cản trở dòng lưu thông thương mại từ nước ngoài hoàn toàn không phải là điều khôn ngoan. Ta nên bảo đảm rằng mọi đối tác thương mại tiềm năng đều cảm thấy được chào đón tại lãnh thổ ta, để duy trì dòng hàng hóa giá trị của họ chảy đều vào thị trường ta."
 
  increased_trade_regulations: "Increased Trade Regulations"
  increased_trade_regulations_desc: "We must not allow foreign [ShowEstateTypeName('burghers_estate')] to dominate our markets! Increasing our regulatory oversight will curb the influence of foreign merchants and provide a competitive advantage to our own."
@@ -806,10 +806,10 @@
  novi_fori_desc: "Derived from the original set of privileges given to the city of [ShowLocationName('magdeburg')], this legal framework has grown to encompass Western concepts of urban planning, as well as a set of criminal and civil laws, when it spread beyond the core [ShowCultureGroupName('german_group')] lands."
  shooting_societies: "Shooting Societies"
  shooting_societies_desc: "Organized militia of [ShowEstateTypeName('burghers_estate')] and craftsmen aimed at practicing drills and defending their city against all outside invaders. These associations are permitted by the [ShowEstateTypeName('crown_estate')] to don special uniforms and display emblems that are otherwise only permitted to the [ShowEstateTypeName('nobles_estate')]."
- reduced_responsibilities_for_the_nobles: "Reduced Responsibilities for the Elites"
- reduced_responsibilities_for_the_nobles_desc: "In an effort to secure the favor and allegiance of our society's upper echelons, we have decided to grant them this this privilege, alleviating them of many of their responsibilities."
- reduced_taxation_for_the_nobles: "Reduced Taxation for the Elites"
- reduced_taxation_for_the_nobles_desc: "The upper echelons of our society hold significant influence and power and, as such, their whims and opinions carry great weight. If we do not want them to tip the balance of power towards their estate, we must allow them certain tax concessions."
+ reduced_responsibilities_for_the_nobles: "Giảm Nghĩa vụ cho Giới tinh hoa"
+ reduced_responsibilities_for_the_nobles_desc: "Nhằm giành được ân sủng và lòng trung thành của giới thượng lưu xã hội ta, ta đã quyết định ban cho họ đặc quyền này, qua đó giảm bớt nhiều nghĩa vụ của họ."
+ reduced_taxation_for_the_nobles: "Giảm Thuế cho Giới tinh hoa"
+ reduced_taxation_for_the_nobles_desc: "Giới thượng lưu trong xã hội ta nắm giữ ảnh hưởng và quyền lực đáng kể, vì vậy ý thích và quan điểm của họ có trọng lượng rất lớn. Nếu không muốn họ làm nghiêng cán cân quyền lực về phía đẳng cấp của chính họ, ta phải dành cho họ một số ưu đãi thuế nhất định."
  habshi_advisors_privilege: "Ḥabshī Advisors"
  habshi_advisors_privilege_desc: "Known for their prolific and influential presence in matters of state, these slaves come from the shores of [ShowSubContinentName('east_africa')]. Educated in matters of administration and warfare, they provide a great service in exchange for political influence and, potentially, freedom after religious conversion."
 #Bavaria
