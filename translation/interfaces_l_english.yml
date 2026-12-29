@@ -5901,7 +5901,7 @@
  MAPMODE_LITERACY: "#T $mapmode_literacy_name$ #! \n $mapmode_common_start$ [literacy|e] trung bình hiện tại."
  mapmode_international_organization_name: "Tổ chức Quốc tế"
  MAPMODE_INTERNATIONAL_ORGANIZATION: "#T $mapmode_international_organization_name$ #! \nĐiều này tô màu lãnh thổ của [international_organization|e] hiện được chọn . Màu sắc khác nhau tùy thuộc vào loại hình tổ chức."
- mapmode_imperial_circles_name: "Vòng tròn Hoàng gia"
+ mapmode_imperial_circles_name: "Đế khu"
  MAPMODE_IMPERIAL_CIRCLES: "#T $mapmode_imperial_circles_name$ #! \nCác vị trí được tô màu bởi lãnh đạo [imperial_circle|e] của quốc gia sở hữu họ. Được chọn tự động khi tab phụ HRE Circles được mở và các vòng kết nối đã được hình thành."
  mapmode_privateering_name: "Hoạt động tư lược"
  MAPMODE_PRIVATEERING: "#T $mapmode_privateering_name$ #! \n $mapmode_common_start$ liệu có [privateer|e] trên đó hay không."
