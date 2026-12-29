@@ -16,7 +16,6 @@
  nap_papal_state_exposed: "Giáo quyền bị vạch trần"
  STATIC_MODIFIER_NAME_nap_exposed_papacy: "$nap_papal_state_exposed$"
  NAP_increase_reform_desire: "Quyết định công bố công trình này có thể làm tăng [reform_desire|e] lên đến #g +100.0%#!, tùy thuộc vào số lượng [nations|e] lựa chọn lên án [GetCountry('PAP').GetName]."
- nap_harsher_effect_on_excommunication_but_less_likely_and_excom: "Quyết định này làm giảm #g -50.0%#! khả năng các quốc gia khác lên án ta, nhưng đồng thời làm tăng #r +50.0%#! tác động đối với [reform_desire|e]."
  nap_every_catholic_country_gets_to_choose: "Mỗi quốc gia [ShowReligionAdjective('catholic')] đều được quyền quyết định có lên án ta hay không. Nếu lựa chọn lên án, quốc gia ấy sẽ làm tăng [reform_desire|e] tương ứng với tỉ lệ [provinces|e] [ShowReligionAdjective('catholic')] mà mình sở hữu."
  STATIC_MODIFIER_NAME_nap_donation_of_contantine_exposed: "Sắc thư hiến tặng Constantine bị vạch trần"
 
@@ -26,6 +25,7 @@
  flavor_nap_pap.3.a: "Tuyệt thông [lorenzo_valla_scope.GetShortNameWithNoTooltip] cùng tất cả những kẻ liên can!"
  flavor_nap_pap.3.a.entry: "Tuyệt thông $Valla$ cùng tất cả những kẻ liên can!"
  flavor_nap_pap.3.b: "Giả vờ như không hay biết."
+ nap_harsher_effect_on_excommunication_but_less_likely_and_excom: "Quyết định này làm giảm #g -50.0%#! khả năng các quốc gia khác lên án ta, nhưng đồng thời làm tăng #r +50.0%#! tác động đối với [reform_desire|e]."
  nap_every_catholic_country_gets_to_choose: "Mỗi quốc gia [ShowReligionAdjective('catholic')] đều được quyền quyết định có lên án ta hay không. Nếu lựa chọn lên án, quốc gia ấy sẽ làm tăng [reform_desire|e] tương ứng với tỉ lệ [provinces|e] [ShowReligionAdjective('catholic')] mà mình sở hữu."
 
  flavor_nap_pap.4.title: "$flavor_nap_pap.3.title$"
