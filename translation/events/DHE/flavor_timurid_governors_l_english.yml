@@ -1,11 +1,11 @@
 ﻿l_english:
  flavor_tim_governor.1.title: "Quân chủ băng hà"
- flavor_tim_governor.1.desc: "Sau khi quân chủ của chúng ta băng hà, [target_area.GetName] nay thuộc quyền cai quản hợp pháp của [target_country.GetName]. Vì vậy, [target_character2.GetName] đã yêu cầu quân chủ hiện tại trao trả vùng đất này về tay [target_country.GetAdjectiveWithNoTooltip]."
+ flavor_tim_governor.1.desc: "Sau khi quân chủ của ta băng hà, [target_area.GetName] nay thuộc quyền cai quản hợp pháp của [target_country.GetName]. Vì vậy, [target_character2.GetName] đã yêu cầu quân chủ hiện tại trao trả vùng đất này về tay [target_country.GetAdjectiveWithNoTooltip]."
  flavor_tim_governor.1.a: "Thời kỳ làm thống đốc của ta đã kết thúc."
  flavor_tim_governor.1.b: "Hay ta có thể thương lượng để gia hạn?"
 
  flavor_tim_governor.2.title: "Yêu cầu từ [prev_country.GetNameWithNoTooltip]"
- flavor_tim_governor.2.desc: "Sau khi [target_character3.GetName] qua đời, vùng đất của [prev_country.GetName] nay thuộc về chúng ta. Tuy nhiên, [target_character2.GetName] đã yêu cầu [target_character2.GetSheHe] được tiếp tục cai quản vùng đất ấy."
+ flavor_tim_governor.2.desc: "Sau khi [target_character3.GetName] qua đời, vùng đất của [prev_country.GetName] nay thuộc về ta. Tuy nhiên, [target_character2.GetName] đã yêu cầu [target_character2.GetSheHe] được tiếp tục cai quản vùng đất ấy."
  flavor_tim_governor.2.a: "Ta không quan tâm."
  flavor_tim_governor.2.b: "Việc đó có thể thu xếp được."
  tim_governor_maintain_governance_tt: "[prev_country.GetName] sẽ tiếp tục kiểm soát [target_area.GetName]"
@@ -23,7 +23,7 @@
  timurid_governor_no_demand_tt: "Sẽ không gửi yêu cầu nào đến [target_country.GetName]"
 
  flavor_tim_governor.4.title: "Yêu cầu từ [prev_country.GetNameWithNoTooltip]"
- flavor_tim_governor.4.desc: "Gần đây, [prev_country.GetName] lâm vào cảnh khốn khó. Họ đã cầu viện chúng ta. Ta có thể giúp đỡ họ, đổi lại họ sẽ tiếp tục giữ chức vụ hiện tại thêm một thời gian."
+ flavor_tim_governor.4.desc: "Gần đây, [prev_country.GetName] lâm vào cảnh khốn khó. Họ đã cầu viện ta. Ta có thể giúp đỡ họ, đổi lại họ sẽ tiếp tục giữ chức vụ hiện tại thêm một thời gian."
  flavor_tim_governor.4.a: "Ta sẽ phái binh lính đến cho họ."
  flavor_tim_governor.4.b: "Họ sẽ nhận được số vàng mình mong muốn."
  flavor_tim_governor.4.c: "[target_character3.GetNameWithNoTooltip] sẽ đến phục vụ họ."
@@ -31,7 +31,7 @@
  flavor_tim_governor.4.d: "Chúng ta sẽ không viện trợ cho họ."
 
  flavor_tim_governor.5.title: "Nhân tài mới tìm đến [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
- flavor_tim_governor.5.desc: "Khi quyền cai quản của ta đã được củng cố vững chắc, nhiều người mới quyết định tham gia vào sự nghiệp của chúng ta. Một người trong số đó tên là [target_character.GetName], một [target_character.GetWomanMan] sở hữu nhiều tài năng. Người này xuất thân từ cộng đồng [target_religion.GetAdjective] [target_culture.GetName], và có nhiều sở trường mà ta có thể tận dụng."
+ flavor_tim_governor.5.desc: "Khi quyền cai quản của ta đã được củng cố vững chắc, nhiều người mới quyết định tham gia vào sự nghiệp của ta. Một người trong số đó tên là [target_character.GetName], một [target_character.GetWomanMan] sở hữu nhiều tài năng. Người này xuất thân từ cộng đồng [target_religion.GetAdjective] [target_culture.GetName], và có nhiều sở trường mà ta có thể tận dụng."
  flavor_tim_governor.5.a: "Hãy tuyển dụng người này."
  flavor_tim_governor.5.b: "Người này sẽ là một gia sư xuất sắc cho ta."
  flavor_tim_governor.5.c: "Vẫn còn một mối oán cần thanh toán..."
@@ -48,7 +48,7 @@
  flavor_tim_governor.7.title: "Chính sách kinh tế phản tác dụng tại [target_area.GetNameWithNoTooltip]"
  flavor_tim_governor.7.desc: "Dù [target_character.GetName] đã nỗ lực hết sức để biến [target_area.GetName] thành viên ngọc quý, [target_character.GetSheHe] vẫn gặp phải trở ngại. Một số chính sách kinh tế được áp đặt tại [target_area.GetNameWithNoTooltip] đã khiến các hộ kinh doanh và phường hội phải đóng cửa, kéo theo sự suy thoái."
  flavor_tim_governor.7.a: "Nhân danh [ROOT.GetCountry.GetReligion.GetGodName], thật tai hại!"
- flavor_tim_governor.7.a.entry: "Nhân danh thần linh của chúng ta, thật tai hại!"
+ flavor_tim_governor.7.a.entry: "Nhân danh thần linh của ta, thật tai hại!"
  flavor_tim_governor.7.b: "Ta nên bãi bỏ những chính sách này."
  timurid_governor_decrease_development_in_area_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ mất [ShowNamedValue('development_weak_penalty')|+=] [development|e]"
 
@@ -58,15 +58,15 @@
  flavor_tim_governor.8.b: "Mối thù báo phục này liệu có đáng giá?"
 
  flavor_tim_governor.9.title: "[target_country.GetGovernment.GetRulerTitle] mới"
- flavor_tim_governor.9.desc: "Sau khi quân chủ của chúng ta qua đời, [target_country.GetName] đã có một người cai trị mới. Dù sự kiện này không gây ra nhiều bất ổn, những cơ hội mới để giành lấy [target_country.GetNameWithNoTooltip] đã xuất hiện. Chỉ dựa vào nguồn lực từ [target_area.GetName], đây sẽ là một chiến dịch đầy rủi ro. Thế nhưng, nỗi lưu đày mà dân chúng phải chịu đựng vẫn chưa phai nhạt; mối thù này chỉ có thể được giải quyết khi [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] nắm quyền kiểm soát toàn bộ [target_country.GetAdjectiveWithNoTooltip] [target_country.GetFlavorRank]."
+ flavor_tim_governor.9.desc: "Sau khi quân chủ của ta qua đời, [target_country.GetName] đã có một người cai trị mới. Dù sự kiện này không gây ra nhiều bất ổn, những cơ hội mới để giành lấy [target_country.GetNameWithNoTooltip] đã xuất hiện. Chỉ dựa vào nguồn lực từ [target_area.GetName], đây sẽ là một chiến dịch đầy rủi ro. Thế nhưng, nỗi lưu đày mà dân chúng phải chịu đựng vẫn chưa phai nhạt; mối thù này chỉ có thể được giải quyết khi [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] nắm quyền kiểm soát toàn bộ [target_country.GetAdjectiveWithNoTooltip] [target_country.GetFlavorRank]."
  flavor_tim_governor.9.a: "Tiến về [target_country.GetCapital.GetNameWithNoTooltip]!"
  flavor_tim_governor.9.a.entry: "Tiến về kinh đô!"
  flavor_tim_governor.9.b: "Vẫn chưa phải thời cơ."
 
  flavor_tim_governor.10.title: "Kẻ lưu đày nơi [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
- flavor_tim_governor.10.desc: "Do những cuộc lưu đày gần đây tại kinh đô [target_country.GetName], tức [target_country.GetCapital.GetName], ngày càng có nhiều người tìm đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta; một trong số đó là [target_character2.GetName]. [target_character.GetName] muốn tuyển dụng người này, dù việc ấy chắc chắn sẽ khiến [target_country.GetNameWithNoTooltip] tức giận."
+ flavor_tim_governor.10.desc: "Do những cuộc lưu đày gần đây tại kinh đô [target_country.GetName], tức [target_country.GetCapital.GetName], ngày càng có nhiều người tìm đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta; một trong số đó là [target_character2.GetName]. [target_character.GetName] muốn tuyển dụng người này, dù việc ấy chắc chắn sẽ khiến [target_country.GetNameWithNoTooltip] tức giận."
  flavor_tim_governor.10.a: "Nếu họ lưu đày người của ta, ta sẽ tiếp nhận tất cả những kẻ lưu vong vào [ROOT.GetCountry.GetGovernment.GetCourtTitle] của mình."
- flavor_tim_governor.10.a.entry: "Nếu họ lưu đày chúng ta, ta sẽ tiếp nhận tất cả những kẻ lưu vong vào triều đình."
+ flavor_tim_governor.10.a.entry: "Nếu họ lưu đày ta, ta sẽ tiếp nhận tất cả những kẻ lưu vong vào triều đình."
  flavor_tim_governor.10.b: "Hành quyết [target_character2.GetNameWithNoTooltip] để đổi lấy chút ân huệ."
  flavor_tim_governor.10.b.entry: "Hành quyết người ấy để đổi lấy chút ân huệ."
 
