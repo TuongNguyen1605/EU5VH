@@ -236,7 +236,7 @@
  flavor_ira.35.b: "Có lẽ cứ để vấn đề tự giải quyết."
  ira_currency_reforms: "Cải cách tiền tệ"
 
- 
+
  flavor_ira.37.title: "Ảnh hưởng của [ShowCultureNameWithNoTooltip('armenian_culture')]"
  flavor_ira.37.entry: "$flavor_ira.37.title$"
  flavor_ira.37.desc: "Người [ShowCultureName('armenian_culture')] tuy chỉ là thiểu số trong [ROOT.GetCountry.GetFlavorRank], song không ai có thể phủ nhận ảnh hưởng của họ đối với [ROOT.GetCountry.GetName]. Được [ROOT.GetCountry.GetGovernment.GetCourtTitle] ưu ái, họ có thể phát triển thịnh vượng trong [ROOT.GetCountry.GetFlavorRank], lập nên nhiều cộng đồng khắp lãnh thổ. Nhờ thế lực của mình, họ mong muốn đưa những người như [target_character2.GetName] vào [ROOT.GetCountry.GetGovernment.GetCabinetTitle]. Dẫu điều này có thể làm hài lòng cộng đồng thiểu số ấy, một bộ phận thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] sẽ coi đó là sự xúc phạm đối với chính nền văn hóa [ROOT.GetCountry.GetCulture.GetName]."
