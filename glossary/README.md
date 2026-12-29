@@ -310,6 +310,39 @@ Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ 
 
 Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
 
+## 9. Quyết định thuật ngữ – Hansa flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử và thiết chế của Hansa:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Hansa | **Hansa** – tên riêng của liên minh/thực thể thương mại; giữ nguyên. |
+| Hanseatic League | **Liên minh Hanse** – tên gọi đầy đủ của liên minh các thành thị thương mại. |
+| Tagfahrt | **Hội nghị Hansa** – cuộc hội nghị trung tâm có sự tham dự của các thành viên liên minh. |
+| Ratssendeboten | **Sứ giả hội đồng thành thị** – đại diện do các cộng đồng thành viên cử đến hội nghị để trình bày lập trường và đồng thuận địa phương. Giữ nguyên dạng gốc khi được dùng như danh xưng trong ngoặc nghiêng ở source. |
+| Einung | **Nguyên tắc đồng thuận** – truyền thống Hạ Saxon về việc hình thành đồng thuận trong nghị bàn; không dịch thành một cơ quan hay hội nghị. |
+| Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
+| Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
+
+## 10. Quyết định thuật ngữ – Venice–Ottoman conflict (Approved)
+
+Phạm vi: `source/events/DHE/flavor_ven_tur_conflict_l_english.yml`. Các cách dịch sau được duyệt cho ngữ cảnh xung đột thương mại và lãnh thổ giữa Venice với Ottoman:
+
+| Thuật ngữ | Cách dịch đã duyệt | Quy tắc ngữ cảnh |
+|---|---|---|
+| Trade port | **Cảng thương mại** | Cảng có vai trò trong mạng lưới thương mại; dùng nhất quán với nội dung yêu cầu nhượng cảng để bù đắp tổn thất. |
+| Commercial empire | **Đế chế thương mại** | Hệ thống các vị thế, cơ sở và lợi ích thương mại của Venice; không hàm ý nhất thiết là một đế quốc chính trị. |
+| Trade lanes | **Tuyến thương mại** | Các tuyến giao thương, trong ngữ cảnh này chủ yếu là tuyến hàng hải. |
+| Morean Confrontation | **Đối đầu tại Morea** | Tên modifier gắn với yêu sách và tình trạng đối đầu quanh bán đảo Morea; không mở rộng nghĩa thành một cuộc chiến đã diễn ra. |
+
+## 55. Quyết định thuật ngữ – Hungary–Serbia flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hun_ser_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh đề nghị trao đổi và hoàn trả lãnh thổ giữa Hungary và Serbia:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Transfer control | **Chuyển giao quyền kiểm soát** khi chỉ việc chuyển quyền kiểm soát một địa điểm giữa các quốc gia; phân biệt với **Transfer ownership – Chuyển giao quyền sở hữu**, nhấn mạnh quyền sở hữu. |
+| Return (territory) | **Hoàn trả** khi nói về việc trao lại lãnh thổ hoặc địa điểm từng thuộc về một quốc gia. |
 
 ## 59. Quyết định thuật ngữ – Lusatian Pledge (đã Approved)
 
