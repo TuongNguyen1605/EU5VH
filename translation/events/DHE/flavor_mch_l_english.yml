@@ -1,5 +1,5 @@
 ﻿l_english:
- flavor_mch.1.title: "[target_character.GetShortNameWithNoTooltip]'s Reforms"
+ flavor_mch.1.title: "Những cải cách của [target_character.GetShortNameWithNoTooltip]"
  flavor_mch.1.entry: "Cải cách nhà nước Mãn Châu"
  flavor_mch.1.desc: "[target_character.GetShortName] đã đưa ra đề án cải cách [ROOT.GetCountry.GetLongName]. [target_character.GetSheHe|U] muốn cải tổ chính quyền, bộ máy hành chính và hệ thống tư pháp theo mô hình $china$."
  flavor_mch.1.a: "Chọn đường lối cải cách canh tân."
@@ -32,7 +32,7 @@
  mch_lifan_yuan_modifier_trigger: "[location|e] có [dominant_culture|e] không được chấp nhận và cũng không thuộc [ShowCultureGroupName('chinese_group')] hoặc [ShowCultureGroupName('jurchen_group')] [culture_group|e]."
  unlocked_warring_state: "Đã mở khóa $warring_state$"
  
- map_QNG: "$QNG$ Hoàng"
+ map_QNG: "$QNG$ Vàng"
  
  flavor_mch.6.title: "[ShowLawNameWithNoTooltip('mch_queue_hair')]"
  flavor_mch.6.entry: "$mch_queue_hair$"
