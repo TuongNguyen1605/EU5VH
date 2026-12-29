@@ -1,0 +1,98 @@
+﻿l_english:
+ VER_benefits_from_winning_the_war: "Trong [target_war.GetName], [peace_offer|e] [ShowPeaceTreatyTypeName('scaligeri_victory')] sẽ khả dụng với ta"
+ ver_remove_antagonism: "[THIS.GetCountry.GetName] sẽ không còn gây [antagonism|e] từ các yêu sách trong [peace_treaty|e] đối với mọi [countries|e]"
+ ver_add_integration_in_every_location: "Mọi [location|e] [owned|e] thuộc [ShowScriptedGeographyName('scaligeri_conquests_geography')] sẽ nhận #G +100.0%#! [integration|e]"
+ SCALIGER_WAR_NAME: "Chiến tranh Scaliger"
+
+ ver_demands_start: "Ta sẽ yêu cầu"
+ ver_demands_end: "trong khuôn khổ hòa ước của [target_war.GetName]"
+ ver_demands_FLO_pescia_demand: "$ver_demands_start$ [ShowLocationName('pescia')] $ver_demands_end$"
+ ver_demands_FLO_lucca_demand: "$ver_demands_start$ [ShowProvinceDefinitionName('lucca_province')] $ver_demands_end$"
+ ver_demands_VEN_mestre_demand: "$ver_demands_start$ [ShowLocationName('mestre')] $ver_demands_end$"
+ ver_demands_VEN_treviso_demand: "$ver_demands_start$ [ShowProvinceDefinitionName('venice_province')] $ver_demands_end$"
+ ver_demands_MLO_brescia_demand: "$ver_demands_start$ [ShowProvinceDefinitionName('brescia_province')] $ver_demands_end$"
+ ver_demands_MLO_parma_demand: "$ver_demands_start$ [ShowProvinceDefinitionName('parma_province')] $ver_demands_end$"
+
+ ver_effect_depends_on_scope: "Hiệu quả của [peace_treaty|e] này sẽ tùy thuộc vào phương án được chọn trong một [event|e]"
+ VER_benefits_for_coalition_members: "Các bên tấn công trong [target_war.GetName] sẽ nhận được [events|e] để đưa ra yêu sách đối với nhiều vùng biên giới; không thể chiếm lãnh thổ bằng những phương thức khác"
+ VER_cannot_take_territory_besides_scripted_peace_deal: "Lãnh thổ phải được thâu chiếm thông qua các hòa ước đặc biệt, vốn sẽ xuất hiện qua [events|e] trong diễn biến của Chiến tranh Scaliger"
+
+ scaligeri_war_historical_info: "Chiến tranh Scaliger khởi đầu vào giữa năm 1336 do những bất hòa giữa nhà Scaliger và Venice. Nguyên nhân sâu xa của cuộc xung đột là việc Verona dựng các dây xích chắn đường thủy để thu phí qua lại, trực tiếp đe dọa hoạt động thương mại của Cộng hòa Thanh bình. Dù hai bên đã tiến hành đàm phán nhằm giải quyết bất hòa trong hòa bình, Viện nguyên lão Venice vẫn cứng rắn lập trường, đình chỉ xuất khẩu muối, khiến nhà Scaliger tại Padua phải tự lập các cơ sở sản xuất muối. Xung đột chính thức bùng nổ ngày 22 tháng 6, khi Florence và Venice ký thỏa thuận, theo đó Florence sẽ gánh hai phần ba chi phí chiến tranh."
+
+
+ flavor_ver.1.title: "[target_war.GetNameWithNoTooltip]"
+ flavor_ver.1.desc: "Lãnh địa của dòng tộc [target_dynasty.GetName], được gây dựng bằng máu và mồ hôi của [target_character.GetName] kính mến, những năm gần đây đã trở thành mục tiêu của một đại liên minh gồm các tiểu quốc yếu hèn ở miền bắc [ShowRegionName('italy_region')]. Ban đầu, liên minh ấy chỉ gồm [GetCountry('VEN').GetLongName] và [GetCountry('FLO').GetLongName]. Nay, nỗ lực cầu hòa gần đây của ta đã bị chính những người đứng ra phân xử phản bội, khi họ chọn đứng về phía kẻ thù. Dẫu vậy, chúng cũng sẽ phải chịu trừng phạt thích đáng vì hành vi ấy."
+ flavor_ver.1.historical_info: "$scaligeri_war_historical_info$"
+ flavor_ver.1.a: "Ta sẽ quét sạch lũ yếu hèn."
+
+ flavor_ver.2.title: "[target_war.GetNameWithNoTooltip]"
+ flavor_ver.2.desc: "Dòng tộc hiếu chiến [target_dynasty.GetName] đã trở thành mục tiêu của một đại liên minh do [anti_scaligeri_leader.GetLongName] đứng đầu. Ta đang đứng trước cơ hội xoay chuyển cục diện [target_war.GetName], song muốn thành công cần có sự trợ giúp của các đồng minh mới. Khi [mlo_army.GetName] của [mlo_participant.GetAdjective] đang tập kết tại biên giới với [target_ver.GetName], [flo_participant.GetLongName] đứng ra tài trợ cuộc chiến, còn đạo quân của ta do [target_character.GetName] chỉ huy, kẻ thù [target_ver.GetAdjectiveWithNoTooltip] ắt sẽ sớm bị đánh bại, và [ShowRegionName('italy_region')] một lần nữa được hưởng thái bình."
+ flavor_ver.2.historical_info: "$scaligeri_war_historical_info$"
+ flavor_ver.2.a: "Quỷ dữ Scaligeri sẽ bị thanh trừng!"
+
+ ver_owner_is_an_defender: "[owner|e] của [THIS.GetLocation.GetName] là một quốc gia thuộc phe [defender|e] trong [target_war.GetName]"
+ ver_controller_is_an_attacker: "[controller|e] của [THIS.GetLocation.GetName] là một quốc gia thuộc phe [attacker|e] trong [target_war.GetName]"
+
+ flavor_ver.3.title: "Yêu sách của ta đối với [target_province.GetNameWithNoTooltip]"
+ flavor_ver.3.desc: "[target_war.GetName] chống lại dòng tộc [target_dynasty.GetName] tại [target_country.GetName] đang diễn tiến thuận lợi. Quân ta vừa giành quyền kiểm soát [target_province.GetName], một tỉnh nằm sâu trong phạm vi ảnh hưởng của dòng tộc [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetDynasty.GetName] tại [ROOT.GetCountry.GetName]. Có lẽ ta nên đưa ra yêu sách đối với vùng đất ấy, để các đồng minh tại [war_leader.GetName] hiểu rõ những gì ta mong muốn từ lãnh địa của dòng tộc [target_dynasty.GetNameWithNoTooltip]."
+ flavor_ver.3.entry: "Yêu sách của $MLO_ADJ$ trong Chiến tranh Scaliger"
+ flavor_ver.3.a: "Đưa ra yêu sách."
+ flavor_ver.3.b: "Còn [ShowProvinceDefinitionNameWithNoTooltip('parma_province')] thì sao?"
+
+ flavor_ver.4.title: "Yêu sách của ta đối với [target_location.GetNameWithNoTooltip]"
+ flavor_ver.4.desc: "Nhờ nỗ lực của ta cùng các đồng minh, quyền bá chủ của dòng tộc [target_dynasty.GetName] tại miền bắc [ShowRegionName('italy_region')] đang dần sụp đổ. Khi chiến tranh giành thắng lợi, [ROOT.GetCountry.GetLongName], quốc gia từng phải gánh hai phần ba chi phí vào năm 1336, sẽ khẳng định quyền lợi của mình trong cuộc chiến này. Còn lợi ích của ta ư? Ta chỉ nhắm đến [target_country.GetName] của nhà Scaliger — một quốc gia từ lâu đã chống lại quyền tông chủ của [ShowLocationName('florence')]."
+ flavor_ver.4.entry: "Yêu sách của $FLO_ADJ$ trong Chiến tranh Scaliger"
+ flavor_ver.4.a: "Đưa [ShowLocationNameWithNoTooltip('pescia')] vào yêu sách."
+ flavor_ver.4.b: "Toàn bộ [target_country.GetCapital.GetRank.GetNameWithNoTooltip] phải thuộc về ta!"
+ flavor_ver.4.b.entry: "Toàn bộ thành phố phải thuộc về ta!"
+
+ flavor_ver.5.title: "Yêu sách của ta đối với [target_province.GetNameWithNoTooltip]"
+ flavor_ver.5.desc: "Chiến tranh chẳng đem lại lợi lộc gì... hay là có?\n\nDẫu đã đổ biết bao máu xương và công sức, [target_war.GetName] cuối cùng cũng bắt đầu hứa hẹn những lợi ích thiết thực cho ta. Mục tiêu chính thức của cuộc chiến có thể là giải thể nhà nước của dòng tộc [target_dynasty.GetName], nhưng nhờ đó, ta có cơ hội giành lấy những vùng đất mà chính chúng từng chiếm đoạt qua các cuộc chiến đẫm máu. [target_location.GetName] cùng vùng tỉnh [target_province.GetName] rộng lớn hơn có thể là hướng bành trướng thích hợp, bởi những vùng đất ấy phù hợp về mặt văn hóa với [ROOT.GetCountry.GetFlavorRank]."
+ flavor_ver.5.entry: "Yêu sách của $VEN_ADJ$ trong Chiến tranh Scaliger"
+ flavor_ver.5.a: "[target_location.GetNameWithNoTooltip] sẽ thuộc về ta!"
+ flavor_ver.5.a.entry: "Mestre sẽ thuộc về ta!"
+ flavor_ver.5.b: "[target_province.GetNameWithNoTooltip] sẽ là nền tảng cho #italic Terraferma#!."
+ flavor_ver.5.b.entry: "Veneto thuộc Verona sẽ là nền tảng cho #italic Terraferma#!."
+
+ flavor_ver.6.title: "Yêu sách của [from_country.GetNameWithNoTooltip]"
+ flavor_ver.6.desc: "Một sứ giả từ [from_country.GetLongName] đã đến thông báo với ta về những yêu cầu của họ đối với dòng tộc [target_dynasty.GetName] tại [war_enemy.GetName]. Khi soạn thảo các điều khoản hòa ước cho [target_war.GetName], ta nên cân nhắc [target_peace_treaty.GetName]; bằng không, các sứ giả [from_country.GetAdjectiveWithNoTooltip] sẽ xem đó là lời hứa bị bội ước."
+ flavor_ver.6.a: "Đến lúc thích hợp, ta sẽ đáp ứng yêu cầu của họ."
+
+ ver_peace_treaty_has_become_available: "[target_peace_treaty.GetName] đã khả dụng trong [target_war.GetName]"
+
+ flavor_ver.7.title: "Khải hoàn"
+ flavor_ver.7.desc: "Cuối cùng, sau nhiều năm xung đột đẫm máu, $SCALIGER_WAR_NAME$ đã kết thúc. Hôm nay, quân đội [ROOT.GetCountry.GetAdjective] khải hoàn tại [target_location.GetName], bởi kẻ thù đã bị đánh bại. Cuộc chiến này không chỉ nhằm giành quyền bá chủ miền bắc [ShowRegionName('italy_region')], mà còn là cuộc đấu tranh vì danh dự của [target_character.GetName], người khai lập nên [ROOT.GetCountry.GetLongName] ngày nay. Chính di sản của [target_character.GetHerHis] mà ta đã bảo vệ."
+ flavor_ver.7.a: "Vinh quang thuộc về dòng tộc [target_dynasty.GetNameWithNoTooltip]!"
+
+ flavor_ver.8.title: "Liên minh chiến thắng"
+ flavor_ver.8.desc: "Số phận của những kẻ xâm lược thuộc dòng tộc [target_dynasty.GetName] cuối cùng đã được định đoạt — quỷ dữ Scaligeri đã bị đánh bại, còn các lãnh địa của [target_character.GetName] nay chỉ còn là đống đổ nát. Miền bắc [ShowRegionName('italy_region')] sẽ không còn bị một bạo chúa duy nhất thống trị. Chiến thắng này chắc chắn sẽ được ghi nhớ như một trong những bước ngoặt trọng đại nhất trong lịch sử [ROOT.GetCountry.GetName]!"
+ flavor_ver.8.a: "Thật đáng đời!"
+
+ flavor_ver.1000.title: "Thân nhân của [target_character2.GetNameWithNoTooltip]"
+ flavor_ver.1000.desc: "Vị quân chủ bị phế truất của [target_country.GetName], đồng thời là thân nhân của [target_character2.GetName], [target_character.GetName], vẫn nắm giữ quyền lực tại [target_country.GetCapital.GetRankAndName] với tư cách một viên đại diện cai quản. Dẫu trên danh nghĩa vẫn trung thành với dòng tộc [target_dynasty.GetName], [target_character.GetShortNameWithNoTooltip] vẫn được lòng dân tại lãnh địa cũ của [target_character.GetHisHer], và hẳn còn ôm mối oán hận vì những hành vi của nhà Scaliger đối với dòng tộc [target_character.GetDynasty.GetName]. Ta cũng biết [target_character.GetHerHis] dành tình cảm đặc biệt cho [target_character2.GetShortNameWithNoTooltip] đáng mến của ta, một condottiero đang phục vụ dưới trướng. Nếu ta đem quân vây hãm [target_character.GetHerHis] [target_country.GetCapital.GetRank.GetName], [target_character.GetSheHe] chắc chắn sẽ đổi phe."
+ flavor_ver.1000.a: "Thật khéo léo... và hiểm độc."
+
+ ver_padua_incident_rules: "Nếu [ShowLocationName('padova')] bị chiếm trước #W 1339.1.1#!, [target_country.GetName] sẽ đổi phe trong [target_war.GetName] và giành độc lập"
+
+ flavor_ver.1001.title: "Mầm mống phản bội?"
+ flavor_ver.1001.desc: "Gián điệp của ta tại [target_location.GetName] báo cáo rằng kẻ thù có thể đang bí mật đàm phán ngay dưới mắt chúng ta: Có kẻ trong [target_country.GetLongName] đang trao đổi thư từ với địch thủ của ta trong [target_war.GetName]. Dường như ta không còn có thể hoàn toàn tin tưởng vào lòng trung thành lâu dài của [target_country.GetAdjective]. Trong lúc đó, ta đã phái mật vụ truy tìm kẻ chủ mưu — nhưng liệu họ có thể tìm ra hắn kịp thời hay không vẫn còn chưa rõ."
+ flavor_ver.1001.desc_pad: "Gián điệp của ta tại kinh đô báo cáo rằng kẻ thù có thể đang bí mật đàm phán ngay dưới mắt chúng ta: Có kẻ đang trao đổi thư từ với địch thủ của ta trong [target_war.GetName]. Nếu không hành động, [target_location.GetName] có thể bị đe dọa bởi một cuộc tập kích từ bên trong! Trong lúc đó, ta đã phái mật vụ truy tìm kẻ chủ mưu — nhưng liệu họ có thể tìm ra hắn kịp thời hay không vẫn còn chưa rõ."
+ flavor_ver.1001.a: "Phải tận diệt mầm họa!"
+
+ flavor_ver.1002.title: "Đã tìm ra kẻ chủ mưu!"
+ flavor_ver.1002.entry: "$flavor_ver.1002.title$"
+ flavor_ver.1002.desc: "[target_character.GetName] đã bị giải đến trước mặt [target_character2.GetName] và bị buộc tội âm mưu cấu kết với kẻ thù của dòng tộc [target_dynasty.GetName]. Suốt nhiều tháng, [target_character.GetShortNameWithNoTooltip] đã trao đổi thư từ với kẻ thù của ta trong [target_war.GetName]. Nguyên do của tất cả chuyện này ư? Mối oán hận bắt nguồn từ việc [target_character.GetHerHis] bị phế truất cách đây một thập niên."
+ flavor_ver.1002.a: "Xử tử!"
+
+ flavor_ver.1003.title: "Cổng thành đã mở!"
+ flavor_ver.1003.desc: "Trong những thời khắc cuối cùng của cuộc vây hãm, [target_character.GetName], đồng minh của ta tại [target_location.GetName], đã lệnh cho quân đồn trú chống trả đợt nghi binh ở một cổng thành, đồng thời mở [target_location.GetRank.GetName] cho quân ta tại cổng còn lại. Địa điểm ấy đã bị chiếm, và [target_character.GetNameWithNoTooltip] được tuyên bố là người cai trị [target_country.GetName], giữa tiếng reo mừng của [target_estate.GetName] địa phương. Đây là bước ngoặt quan trọng trong [target_war.GetName], bởi dòng tộc [target_dynasty.GetName] vừa đánh mất một lãnh địa quý giá."
+ flavor_ver.1003.a: "Tiến tới những thắng lợi tiếp theo!"
+
+ flavor_ver.1004.title: "Đồng minh lâm nguy"
+ flavor_ver.1004.desc: "Tin dữ vừa truyền đến! Đồng minh của ta là [target_character.GetName], cựu quân chủ của [target_country.GetName], đã bị dòng tộc [target_dynasty.GetName] phát hiện bí mật cấu kết với ta. [target_character.GetShortNameWithNoTooltip] bị binh lính [target_country2.GetAdjective] bắt giữ bằng vũ lực và giải đến trước mặt [target_character2.GetName], nơi [target_character.GetSheHe] bị tuyên án tử hình."
+ flavor_ver.1004.a: "Ta đã mất đi một đồng minh lớn."
+
+ flavor_ver.1005.title: "Thất thủ [ShowLocationNameWithNoTooltip('padova')]"
+ flavor_ver.1005.desc: "Kẻ chủ mưu tại [target_country.GetName] hóa ra chính là [target_character.GetName]! Tên khốn này, kẻ từng bị [target_character2.GetName] phế truất cách đây chừng một thập niên, dẫu vẫn giữ chức đại diện cai quản, từ lâu đã nuôi mối hận với dòng tộc [target_dynasty.GetName]. Nay [target_character.GetSheHe] cuối cùng đã trả được thù, dâng [target_location.GetRank.GetName] cho kẻ thù của ta và chiếm quyền kiểm soát [target_country.GetNameWithNoTooltip]."
+ flavor_ver.1005.a: "Dù có [target_country.GetNameWithNoTooltip] hay không, ta vẫn sẽ chiến thắng."
+ ver_will_join_target_war: "[THIS.GetCountry.GetName] sẽ tham chiến trong [target_war.GetName] về phe tấn công"
