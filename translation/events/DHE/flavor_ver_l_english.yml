@@ -1,7 +1,7 @@
 ﻿l_english:
- VER_benefits_from_winning_the_war: "Trong [target_war.GetName], [peace_offer|e] [ShowPeaceTreatyTypeName('scaligeri_victory')] sẽ khả dụng với ta"
+ VER_benefits_from_winning_the_war: "Trong [target_war.GetName], [ShowPeaceTreatyTypeName('scaligeri_victory')] sẽ được cung cấp cho ta dưới dạng [peace_offer|e]"
  ver_remove_antagonism: "[THIS.GetCountry.GetName] sẽ không còn gây [antagonism|e] từ các yêu sách trong [peace_treaty|e] đối với mọi [countries|e]"
- ver_add_integration_in_every_location: "Mọi [location|e] [owned|e] thuộc [ShowScriptedGeographyName('scaligeri_conquests_geography')] sẽ nhận #G +100.0%#! [integration|e]"
+ ver_add_integration_in_every_location: "Mọi [owned|e] [location|e] trong [ShowScriptedGeographyName('scaligeri_conquests_geography')] sẽ nhận #G +100.0%#! [integration|e]"
  SCALIGER_WAR_NAME: "Chiến tranh Scaliger"
 
  ver_demands_start: "Ta sẽ yêu cầu"
@@ -26,7 +26,7 @@
  flavor_ver.1.a: "Ta sẽ quét sạch lũ yếu hèn."
 
  flavor_ver.2.title: "[target_war.GetNameWithNoTooltip]"
- flavor_ver.2.desc: "Dòng tộc hiếu chiến [target_dynasty.GetName] đã trở thành mục tiêu của một đại liên minh do [anti_scaligeri_leader.GetLongName] đứng đầu. Ta đang đứng trước cơ hội xoay chuyển cục diện [target_war.GetName], song muốn thành công cần có sự trợ giúp của các đồng minh mới. Khi [mlo_army.GetName] của [mlo_participant.GetAdjective] đang tập kết tại biên giới với [target_ver.GetName], [flo_participant.GetLongName] đứng ra tài trợ cuộc chiến, còn đạo quân của ta do [target_character.GetName] chỉ huy, kẻ thù [target_ver.GetAdjectiveWithNoTooltip] ắt sẽ sớm bị đánh bại, và [ShowRegionName('italy_region')] một lần nữa được hưởng thái bình."
+ flavor_ver.2.desc: "Dòng tộc hiếu chiến [target_dynasty.GetName] đã trở thành mục tiêu của một đại liên minh do [anti_scaligeri_leader.GetLongName] đứng đầu. Ta đang đứng trước cơ hội xoay chuyển cục diện [target_war.GetName], song muốn thành công cần có sự trợ giúp của các đồng minh mới. Khi [mlo_participant.GetAdjective] [mlo_army.GetName] đang tập kết tại biên giới với [target_ver.GetName], [flo_participant.GetLongName] đứng ra tài trợ cuộc chiến, còn đạo quân của ta do [target_character.GetName] chỉ huy, kẻ thù [target_ver.GetAdjectiveWithNoTooltip] ắt sẽ sớm bị đánh bại, và [ShowRegionName('italy_region')] một lần nữa được hưởng thái bình."
  flavor_ver.2.historical_info: "$scaligeri_war_historical_info$"
  flavor_ver.2.a: "Quỷ dữ Scaligeri sẽ bị thanh trừng!"
 
@@ -55,7 +55,7 @@
  flavor_ver.5.b.entry: "Veneto thuộc Verona sẽ là nền tảng cho #italic Terraferma#!."
 
  flavor_ver.6.title: "Yêu sách của [from_country.GetNameWithNoTooltip]"
- flavor_ver.6.desc: "Một sứ giả từ [from_country.GetLongName] đã đến thông báo với ta về những yêu cầu của họ đối với dòng tộc [target_dynasty.GetName] tại [war_enemy.GetName]. Khi soạn thảo các điều khoản hòa ước cho [target_war.GetName], ta nên cân nhắc [target_peace_treaty.GetName]; bằng không, các sứ giả [from_country.GetAdjectiveWithNoTooltip] sẽ xem đó là lời hứa bị bội ước."
+ flavor_ver.6.desc: "Một sứ giả từ [from_country.GetLongName] đã đến thông báo với ta về những yêu cầu của họ đối với dòng tộc [target_dynasty.GetName] tại [war_enemy.GetName]. Khi soạn thảo các điều khoản hòa ước, ta nên cân nhắc [target_peace_treaty.GetName] trong [target_war.GetName]; bằng không, các sứ giả [from_country.GetAdjectiveWithNoTooltip] sẽ xem đó là lời hứa bị bội ước."
  flavor_ver.6.a: "Đến lúc thích hợp, ta sẽ đáp ứng yêu cầu của họ."
 
  ver_peace_treaty_has_become_available: "[target_peace_treaty.GetName] đã khả dụng trong [target_war.GetName]"
@@ -75,7 +75,7 @@
  ver_padua_incident_rules: "Nếu [ShowLocationName('padova')] bị chiếm trước #W 1339.1.1#!, [target_country.GetName] sẽ đổi phe trong [target_war.GetName] và giành độc lập"
 
  flavor_ver.1001.title: "Mầm mống phản bội?"
- flavor_ver.1001.desc: "Gián điệp của ta tại [target_location.GetName] báo cáo rằng kẻ thù có thể đang bí mật đàm phán ngay dưới mắt chúng ta: Có kẻ trong [target_country.GetLongName] đang trao đổi thư từ với địch thủ của ta trong [target_war.GetName]. Dường như ta không còn có thể hoàn toàn tin tưởng vào lòng trung thành lâu dài của [target_country.GetAdjective]. Trong lúc đó, ta đã phái mật vụ truy tìm kẻ chủ mưu — nhưng liệu họ có thể tìm ra hắn kịp thời hay không vẫn còn chưa rõ."
+ flavor_ver.1001.desc: "Gián điệp của ta tại [target_location.GetName] báo cáo rằng kẻ thù có thể đang bí mật đàm phán ngay trước mắt ta: Có kẻ trong [target_country.GetLongName] đang trao đổi thư từ với địch thủ của ta trong [target_war.GetName]. Dường như ta không còn có thể hoàn toàn tin tưởng vào lòng trung thành lâu dài của [target_country.GetAdjective]. Trong lúc đó, ta đã phái mật vụ truy tìm kẻ chủ mưu — nhưng liệu họ có thể tìm ra hắn kịp thời hay không vẫn còn chưa rõ."
  flavor_ver.1001.desc_pad: "Gián điệp của ta tại kinh đô báo cáo rằng kẻ thù có thể đang bí mật đàm phán ngay dưới mắt chúng ta: Có kẻ đang trao đổi thư từ với địch thủ của ta trong [target_war.GetName]. Nếu không hành động, [target_location.GetName] có thể bị đe dọa bởi một cuộc tập kích từ bên trong! Trong lúc đó, ta đã phái mật vụ truy tìm kẻ chủ mưu — nhưng liệu họ có thể tìm ra hắn kịp thời hay không vẫn còn chưa rõ."
  flavor_ver.1001.a: "Phải tận diệt mầm họa!"
 
@@ -93,6 +93,6 @@
  flavor_ver.1004.a: "Ta đã mất đi một đồng minh lớn."
 
  flavor_ver.1005.title: "Thất thủ [ShowLocationNameWithNoTooltip('padova')]"
- flavor_ver.1005.desc: "Kẻ chủ mưu tại [target_country.GetName] hóa ra chính là [target_character.GetName]! Tên khốn này, kẻ từng bị [target_character2.GetName] phế truất cách đây chừng một thập niên, dẫu vẫn giữ chức đại diện cai quản, từ lâu đã nuôi mối hận với dòng tộc [target_dynasty.GetName]. Nay [target_character.GetSheHe] cuối cùng đã trả được thù, dâng [target_location.GetRank.GetName] cho kẻ thù của ta và chiếm quyền kiểm soát [target_country.GetNameWithNoTooltip]."
+ flavor_ver.1005.desc: "Kẻ chủ mưu tại [target_country.GetName] hóa ra chính là [target_character.GetName]! Tên khốn này, kẻ từng bị [target_character2.GetName] phế truất cách đây chừng một thập niên, dẫu vẫn giữ chức đại diện cai quản lãnh địa của [target_character.GetHerHis], từ lâu đã nuôi mối hận với dòng tộc [target_dynasty.GetName]. Nay [target_character.GetSheHe] cuối cùng đã trả được mối thù ấy, dâng [target_character.GetHerHis] [target_location.GetRank.GetName] cho kẻ thù của ta và chiếm quyền kiểm soát [target_country.GetNameWithNoTooltip]."
  flavor_ver.1005.a: "Dù có [target_country.GetNameWithNoTooltip] hay không, ta vẫn sẽ chiến thắng."
  ver_will_join_target_war: "[THIS.GetCountry.GetName] sẽ tham chiến trong [target_war.GetName] về phe tấn công"
