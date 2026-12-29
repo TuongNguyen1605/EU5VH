@@ -51,7 +51,7 @@ l_vietnamese:
  flavor_eth.70.b: "Chúng ta không được tự trói buộc mình vào một nơi."
  flavor_eth.80.title: "Số phận của người [ShowCultureNameWithNoTooltip('lower_egyptian_culture')] theo [ShowReligionAdjectiveWithNoTooltip('miaphysite')]"
  flavor_eth.80.entry: "Số phận người Copt Ai Cập"
- flavor_eth.80.desc: "Tin tức từ [ShowRegionName('egypt_region')] cho hay [GetCountry('MAM').GetAdjective] [GetCountry('MAM').GetGovernment.GetRulerTitle] đang bách hại những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ của [GetCountry('MAM').GetHerHis]. Là một lãnh địa cùng thuộc Tòa Thượng phụ tại [ShowLocationName('alexandria')], chúng ta có bổn phận phải hành động. Tuy nhiên, việc chính vị Thượng phụ đang nằm trong tay [GetCountry('MAM').GetAdjective] khiến tình thế thêm phức tạp; một cuộc tấn công trực diện có thể đặt nền móng Giáo hội của chúng ta vào vòng nguy khốn."
+ flavor_eth.80.desc: "Tin tức từ [ShowRegionName('egypt_region')] cho hay [GetCountry('MAM').GetAdjective] [GetCountry('MAM').GetGovernment.GetRulerTitle] đang bách hại những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ của mình. Là một lãnh địa cùng thuộc Tòa Thượng phụ tại [ShowLocationName('alexandria')], chúng ta có bổn phận phải hành động. Tuy nhiên, việc chính vị Thượng phụ đang nằm trong tay [GetCountry('MAM').GetAdjectiveWithNoTooltip] khiến tình thế thêm phức tạp; một cuộc tấn công trực diện có thể đặt nền móng Giáo hội của chúng ta vào vòng nguy khốn."
  flavor_eth.80.a: "Gửi một bức thư với lời lẽ cứng rắn đến [GetCountry('MAM').GetGovernment.GetRulerTitle]."
  flavor_eth.80.a.entry: "Gửi một bức thư với lời lẽ cứng rắn đến người ấy."
  flavor_eth.80.b: "Tránh nguy cơ khiến [GetCountry('MAM').GetNameWithNoTooltip] nổi giận."
@@ -69,7 +69,7 @@ l_vietnamese:
  flavor_eth.82.a: "Chúng chẳng dám đâu."
 
  flavor_eth.83.title: "Sứ giả của [target_mam.GetLongNameWithNoTooltip]"
- flavor_eth.83.desc: "Hôm nay, một sứ giả từ [target_mam.GetName] đã đến triều đình chúng ta, mang theo lời hồi đáp của [target_mam_ruler.GetName] trước những quan ngại của chúng ta về tình cảnh những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ [target_mam_ruler.GetHerHis].\n\nThế nhưng, lời hồi đáp ấy khác xa lời xin lỗi mà chúng ta mong đợi. [target_mam.GetGovernment.GetRulerTitle] đã tỏ rõ thái độ khinh miệt đối với triều đình [ROOT.GetCountry.GetAdjective], đồng thời chế giễu mọi hình thức trừng phạt mà chúng ta có thể áp dụng."
+ flavor_eth.83.desc: "Hôm nay, một sứ giả từ [target_mam.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, mang theo lời hồi đáp của [target_mam_ruler.GetName] trước những quan ngại của chúng ta về tình cảnh những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ [target_mam_ruler.GetHerHis].\n\nThế nhưng, lời hồi đáp ấy khác xa lời xin lỗi mà chúng ta mong đợi. [target_mam.GetGovernment.GetRulerTitle] đã tỏ rõ thái độ khinh miệt đối với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle], đồng thời [target_mam_ruler.GetSheHe] chế giễu mọi hình thức trừng phạt mà chúng ta có thể áp dụng."
  flavor_eth.83.a: "Tống giam sứ giả."
  flavor_eth.83.b: "Đây chính là cớ gây chiến!"
  flavor_eth.83.c: "Thôi, hãy bỏ qua chuyện này."
@@ -82,13 +82,13 @@ l_vietnamese:
 
  flavor_eth.85.title: "Đại sứ bị câu lưu"
  flavor_eth.85.entry: "$flavor_eth.85.title$"
- flavor_eth.85.desc: "[target_from_country.GetAdjective] [target_from_country.GetGovernment.GetRulerTitle] đã vô cùng bất bình trước lời hồi đáp của chúng ta đối với bức thư của [target_ruler.GetHerHis], đến mức ra lệnh câu lưu sứ giả của chúng ta."
+ flavor_eth.85.desc: "[target_from_country.GetAdjective] [target_from_country.GetGovernment.GetRulerTitle] đã vô cùng bất bình trước lời hồi đáp của chúng ta đối với bức thư của [target_ruler.GetHerHis], đến mức [target_ruler.GetSheHe] ra lệnh câu lưu sứ giả của chúng ta."
  flavor_eth.85.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_eth.85.a.entry: "$common_string_alright$"
 
  flavor_eth.90.title: "Giám mục qua đời"
  flavor_eth.90.entry: "$flavor_eth.90.title$"
- flavor_eth.90.desc.a: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjective] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới là người nắm quyền. [target_ruler.GetName] của [target_country.GetNameWithNoTooltip] đã ráo riết theo đuổi chính sách cải đạo đối với các thần dân [ShowReligionName('sunni')] của [target_ruler.GetHerHis], đồng thời vẫn giam giữ vị sứ giả mà chúng ta từng phái đến để khiển trách [target_ruler.GetHerHis] vào lần trước."
+ flavor_eth.90.desc.a: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjectiveWithNoTooltip] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới là người nắm quyền. [target_ruler.GetName] của [target_country.GetNameWithNoTooltip] đã ráo riết theo đuổi chính sách cải đạo đối với các thần dân [ShowReligionName('sunni')] của [target_ruler.GetHerHis], đồng thời [target_ruler.GetSheHe] vẫn giam giữ vị sứ giả mà chúng ta từng phái đến để khiển trách [target_ruler.GetHerHis] vào lần trước."
  flavor_eth.90.desc.b: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjectiveWithNoTooltip] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để gửi đi một thông điệp, đồng thời cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới thực sự là người nắm quyền."
  flavor_eth.90.a: "Ngăn cản việc bổ nhiệm Giám mục mới."
  flavor_eth.90.b: "Ta không nên can thiệp vào những việc này."
@@ -100,7 +100,7 @@ l_vietnamese:
  flavor_eth.91.a.entry: "$common_string_alright$"
  flavor_eth.100.title: "Các dòng tu"
  flavor_eth.100.entry: "$flavor_eth.100.title$"
- flavor_eth.100.desc: "Một trong những thế mạnh lớn nhất của Giáo hội [ROOT.GetCountry.GetAdjective] là số lượng đông đảo các tu viện thịnh vượng trải khắp lãnh thổ quốc gia. Các dòng tu đã góp phần làm nên sự hưng thịnh của đất nước bằng cách lập tu viện mới tại những vùng đất vừa chinh phục và truyền bá đức tin chân chính tại đó. Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip] còn là nơi đào luyện giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip], giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng các viên chức hành chính; nhờ vậy, họ đã góp phần lớn lao vào công cuộc phục hưng Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trong những năm qua.\n\nTuy nhiên, mặt trái của vấn đề là các tu viện cùng những dòng tu điều hành chúng đã trở nên vừa giàu có vừa tự trị."
+ flavor_eth.100.desc: "Một trong những thế mạnh lớn nhất của Giáo hội [ROOT.GetCountry.GetAdjective] là số lượng đông đảo các tu viện thịnh vượng trải khắp lãnh thổ quốc gia. Các dòng tu đã góp phần làm nên sự hưng thịnh của đất nước bằng cách lập tu viện mới tại những vùng đất vừa chinh phục và truyền bá đức tin chân chính tại đó. Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip] còn là nơi đào luyện giới [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng các viên chức hành chính; nhờ vậy, họ đã góp phần lớn lao vào công cuộc phục hưng Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trong những năm qua.\n\nTuy nhiên, mặt trái của vấn đề là các tu viện cùng những dòng tu điều hành chúng đã trở nên vừa giàu có vừa tự trị."
  flavor_eth.100.a: "Tìm cách kiềm chế họ."
  flavor_eth.100.b: "Bảo toàn các đặc quyền của những dòng tu."
 
