@@ -7,7 +7,7 @@
  
  flavor_mch.2.title: "Bảy mối oán hận"
  flavor_mch.2.entry: "$flavor_mch.2.title$"
- flavor_mch.2.desc: "Suốt nhiều thế kỷ, dân tộc ta phải sống dưới ách thống trị của triều đại đang cai trị [target_country.GetName]. Suốt nhiều thế kỷ, chúng ta phải khuất phục trước quyền lực của họ và chịu đựng những mệnh lệnh nhục nhã từ các triều đình xa xôi, trái ngược với bản tính và căn cốt của dân tộc ta.\\n\\nGiờ đây, dân ta đã đoàn kết và sẵn sàng xoay chuyển cục diện. Bản tuyên cáo ghi rõ bảy mối oán hận mà dân ta phải chịu đựng đã được [ROOT.GetCountry.GetGovernment.GetRulerTitle] long trọng đọc trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], tuyên bố rằng chẳng bao lâu nữa, ta sẽ khai chiến với [target_country.GetNameWithNoTooltip].\\n\\nChỉ có ta hoặc họ."
+ flavor_mch.2.desc: "Suốt nhiều thế kỷ, dân tộc ta phải sống dưới ách thống trị của triều đại đang cai trị [target_country.GetName]. Suốt nhiều thế kỷ, ta phải khuất phục trước quyền lực của họ và chịu đựng những mệnh lệnh nhục nhã từ các triều đình xa xôi, trái ngược với bản tính và căn cốt của dân tộc ta.\\n\\nGiờ đây, dân ta đã đoàn kết và sẵn sàng xoay chuyển cục diện. Bản tuyên cáo ghi rõ bảy mối oán hận mà dân ta phải chịu đựng đã được [ROOT.GetCountry.GetGovernment.GetRulerTitle] long trọng đọc trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], tuyên bố rằng chẳng bao lâu nữa, ta sẽ khai chiến với [target_country.GetNameWithNoTooltip].\\n\\nChỉ có ta hoặc họ."
  flavor_mch.2.a: "Ta đã sẵn sàng tiến công."
  
  flavor_mch.3.title: "Cải cách quân đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
@@ -106,12 +106,12 @@
  
  flavor_mch.18.title: "Văn tự [GetCountry('MCH').GetAdjectiveWithNoTooltip]"
  flavor_mch.18.entry: "Văn tự $MCH_ADJ$"
- flavor_mch.18.desc: "Thuở trước, tiếng [ShowLanguageName('jurchen_language')] từng được ghi chép bằng một hệ văn tự riêng, được sáng tạo dưới triều Kim và phỏng theo văn tự Khiết Đan. Thế nhưng, sau khi triều đại ấy sụp đổ, hệ chữ này dần bị mai một, buộc chúng ta phải ghi lại lịch sử bằng những phương thức xa lạ với mình. Vì lẽ đó, [target_character.GetName] đã ban chiếu cải biên văn tự [ShowLanguageName('mongolian_language')] cho phù hợp với nhu cầu của dân tộc ta, đồng thời lập nó làm văn tự mới của người [ROOT.GetCountry.GetAdjective]."
+ flavor_mch.18.desc: "Thuở trước, tiếng [ShowLanguageName('jurchen_language')] từng được ghi chép bằng một hệ văn tự riêng, được sáng tạo dưới triều Kim và phỏng theo văn tự Khiết Đan. Thế nhưng, sau khi triều đại ấy sụp đổ, hệ chữ này dần bị mai một, buộc ta phải ghi lại lịch sử bằng những phương thức xa lạ với mình. Vì lẽ đó, [target_character.GetName] đã ban chiếu cải biên văn tự [ShowLanguageName('mongolian_language')] cho phù hợp với nhu cầu của dân tộc ta, đồng thời lập nó làm văn tự mới của người [ROOT.GetCountry.GetAdjective]."
  flavor_mch.18.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_mch.18.a.entry: "$common_string_brilliant$"
  
  flavor_mch.19.title: "Tiếp nhận bản sắc mới"
  flavor_mch.19.entry: "$flavor_mch.19.title$"
- flavor_mch.19.desc: "Dẫu nguồn gốc [ShowCultureGroupName('jurchen_group')] là niềm tự hào của nhiều người trong chúng ta, không thể phủ nhận rằng [ROOT.GetCountry.GetAdjective] [GetInternationalOrganization('middle_kingdom').GetName] từng có quá khứ là nước phụ thuộc người [ShowCultureGroupName('chinese_group')], một điều đáng hổ thẹn. Vì vậy, có đề nghị xóa bỏ quá khứ ấy và thay vào đó tiếp nhận bản sắc mới với danh xưng $MCH$."
+ flavor_mch.19.desc: "Dẫu nguồn gốc [ShowCultureGroupName('jurchen_group')] là niềm tự hào của nhiều người trong dân ta, không thể phủ nhận rằng [ROOT.GetCountry.GetAdjective] [GetInternationalOrganization('middle_kingdom').GetName] từng có quá khứ là nước phụ thuộc người [ShowCultureGroupName('chinese_group')], một điều đáng hổ thẹn. Vì vậy, có đề nghị xóa bỏ quá khứ ấy và thay vào đó tiếp nhận bản sắc mới với danh xưng $MCH$."
  flavor_mch.19.a: "Nguồn gốc [ShowCultureGroupNameWithNoTooltip('jurchen_group')] của ta là mối đe dọa đối với tính chính danh."
  flavor_mch.19.b: "Ta sẽ không để truyền thống của mình bị bôi nhọ."
