@@ -31,3 +31,28 @@
  flavor_ira.4.a: "Cứ để các thị tộc tự tranh đấu."
  flavor_ira.4.b: "Ta phải kiềm chế các thị tộc trước khi tình hình vượt khỏi tầm kiểm soát."
  flavor_ira.4.b.tt: "Mọi [ShowUnitDefinitionName('a_discovery_qizilbash')] đều bị #R giải tán#!"
+
+ flavor_ira.5.title: "Tranh tiểu họa của người [target_country.GetCulture.GetNameWithNoTooltip]"
+ flavor_ira.5.entry: "Tranh tiểu họa Ba Tư"
+ flavor_ira.5.desc: "Trong nghệ thuật [target_country.GetCulture.GetName], lệnh cấm khắc họa hình thể con người chưa bao giờ được áp dụng nghiêm ngặt đối với văn chương thế tục. Từ lâu, giới [target_country.GetCulture.GetNameWithNoTooltip] thuộc [target_country.GetGovernment.GetEstateName('nobles_estate')] đã đặt làm những bản thảo được trang trí công phu, điểm xuyết các bức tranh tiểu họa tinh xảo và vô cùng đắt giá. Cùng với sự phục hưng của [target_country.GetLongName], ngành hội họa tiểu họa nay đang phát triển rực rỡ. Tác phẩm của các bậc thầy trong trường phái không chỉ thu hút người mua trong nước mà còn được xuất khẩu khắp thế giới [ShowReligionGroupAdjective('muslim')]."
+ flavor_ira.5.a: "Hãy khuyến khích các họa sĩ sáng tác thêm những bức tranh này."
+ flavor_ira.5.a.tt: "#Y 3#! [ShowArtistTypeName('painter')] tài hoa nhất của ta sẽ bắt đầu sáng tác [ShowWorkOfArtTypeName('miniature_painting')] [works_of_art|e]"
+ flavor_ira.5.b: "Đây quả là những bức họa minh họa đẹp mắt."
+
+ flavor_ira.6.title: "[target_character.GetNameWithNoTooltip]"
+ flavor_ira.6.entry: "Iskandar Munshi, nhà chép sử"
+ flavor_ira.6.desc: "[target_character.GetName] xuất thân từ [target_country.Custom('GetQizilbashEstateName')]. Thế nhưng, ông lại quyết định gia nhập bộ máy hành chính của [target_country.GetFlavorRank]. Tài năng của ông có thể giúp [target_country.GetName] thêm hưng thịnh, song việc chiêu dụng ông cũng như nhiều nhân sự khác đòi hỏi một khoản vàng bạc."
+ flavor_ira.6.a: "Ông ấy sẽ phụng sự đắc lực trong triều đình."
+ flavor_ira.6.b: "Ta không đủ ngân khoản để chiêu dụng ông ấy."
+
+ flavor_ira.7.title: "Tārīkh-e 'Ālam-ārā-ye [target_ruler.GetNameWithNoTooltip]"
+ flavor_ira.7.entry: "Tārīkh-e 'Ālam-ārā-ye"
+ flavor_ira.7.desc: "Sau cả đời phụng sự trong bộ máy hành chính [target_country.GetGovernment.GetAdjective], [target_character.GetName] đã hoàn thành một bộ biên niên sử đồ sộ về lịch sử nhà nước ta. Bắt đầu từ buổi khai lập [target_country.GetFlavorRank], [target_character.GetLastName] thuật lại sự nghiệp của từng vị quân chủ kế tiếp, đặc biệt nhấn mạnh đến [target_ruler.GetName]. Những phần gần đây trong bộ biên niên sử được ghi chép dựa trên chính những trải nghiệm phong phú của [target_character.GetLastNameWithNoTooltip] trong thời gian [target_character.GetHerHis] phụng sự [target_country.Custom('GetSeatOfPower')]."
+ flavor_ira.7.a: "Quả là một thiên thuật sử tuyệt diệu!"
+ variable_iskander_munshi_tt: "Eskandar Beg Munshi chép lại triều đại"
+
+ flavor_ira.8.title: "An-Najaf al-Ashraf"
+ flavor_ira.8.entry: "$flavor_ira.8.title$"
+ flavor_ira.8.desc: "Thật phúc đức khi ta được giao phó việc trông coi An-Najaf al-Ashraf, trung tâm của [target_location.GetName] và là một trong những thánh địa linh thiêng bậc nhất thế gian. Đây là nơi an nghỉ của Imām 'Alī. Trong những năm gần đây, giữa các cuộc khủng hoảng tại [ShowSubContinentName('middle_east')], [GetCountry('JAL').GetLongName] cùng các quốc gia giao chiến khác, thành phố và những thánh điện nơi đây đã phần nào bị bỏ bê. Bổn phận của ta là chấn chỉnh tình trạng ấy."
+ flavor_ira.8.a: "Ta phải tận lực tô điểm Najaf cùng các thánh điện."
+ flavor_ira.8.b: "Hãy bảo vệ Najaf, nhưng chớ phung phí ngân khố."
