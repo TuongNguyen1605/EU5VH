@@ -1,16 +1,16 @@
 ﻿l_english:
  flavor_mug.1.title: "[ShowReligiousSchoolNameWithNoTooltip('din_i_ilahi_school')]"
  flavor_mug.1.entry: "Din I Ilahi School"
- flavor_mug.1.desc: "Với [ROOT.GetCountry.GetFlavorRank] [ROOT.GetCountry.GetAdjective] là nơi hội tụ của nhiều tín ngưỡng khác nhau, [target_character.GetName] đã suy nghĩ đến việc từ bỏ con đường của [target_religious_school.GetName]. Thay vào đó, [target_character.GetSheHe] mong muốn sáng lập một học phái riêng. Học phái này sẽ gần như một tôn giáo mới, nơi mọi giáo phái đều được xem là một thể thống nhất. Được gọi là [ShowReligiousSchoolName('din_i_ilahi_school')], học phái ấy nhằm đoàn kết cư dân trong [ROOT.GetCountry.GetFlavorRank]."
+ flavor_mug.1.desc: "Với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetFlavorRank] là nơi hội tụ của nhiều tín ngưỡng khác nhau, [target_character.GetName] đã suy nghĩ đến việc từ bỏ con đường của [target_religious_school.GetName]. Thay vào đó, [target_character.GetSheHe] mong muốn sáng lập [target_character.GetHerHis] một học phái riêng. Học phái này sẽ gần như một tôn giáo mới, nơi mọi giáo phái đều được xem là một thể thống nhất. Được gọi là [ShowReligiousSchoolName('din_i_ilahi_school')], học phái ấy nhằm đoàn kết cư dân trong [ROOT.GetCountry.GetFlavorRank]."
  flavor_mug.1.historical_info: "Tính đa văn hóa và đa tôn giáo của đế quốc Mughal là dấu ấn nổi bật trong triều đại Akbar Đại đế. Ông tiến hành nhiều cải cách nhằm củng cố tinh thần ấy, thậm chí còn sáng lập một tín ngưỡng riêng. Tín ngưỡng này mang tên Dīn-i Ilāhī, nghĩa là Tôn giáo của Thượng đế, có cách vận hành tương tự Yasa-e Changezi của người Timur, xem mọi giáo phái là một thể thống nhất."
  flavor_mug.1.a: "Một tôn giáo dành cho toàn thể thần dân là điều lý tưởng nhất."
  flavor_mug.1.b: "Tại sao phải từ bỏ con đường của [ROOT.GetCountry.GetReligiousSchool.GetNameWithNoTooltip]?"
  flavor_mug.1.b.entry: "Tại sao phải từ bỏ học phái của chúng ta?"
- mug_enable_din_i_ilahi_school_tt: "[ShowReligiousSchoolName('din_i_ilahi_school')] sẽ được mở khóa cho mọi [countries|e] theo [ShowReligionAdjective('sunni')] và [ShowReligionAdjective('ibadi')]"
+ mug_enable_din_i_ilahi_school_tt: "[ShowReligiousSchoolName('din_i_ilahi_school')] sẽ được mở khóa cho mọi [ShowReligionAdjective('sunni')] và [ShowReligionAdjective('ibadi')] [countries|e]"
  
  flavor_mug.2.title: "Sự ra đời của [ShowLawNameWithNoTooltip('dahsala_system')]"
  flavor_mug.2.entry: "Sự ra đời của Chế độ Dahsala"
- flavor_mug.2.desc: "Hệ thống thuế khóa hiện hành đã trở nên phức tạp bởi những luật lệ địa phương khác nhau mà chúng ta tiếp nhận sau các cuộc chinh phạt. Có thể nói hệ thống này đang thiếu trật tự và cần được cải cách để khắc phục tình trạng ấy. [target_character.GetName] mong muốn thống nhất mọi quy định thành [ShowLawName('dahsala_system')]. Hệ thống này nhằm tổ chức việc thu thuế đối với những người không theo [ROOT.GetCountry.GetReligion.GetAdjective] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] một cách quy củ, thay vì tiếp tục tuân theo luật lệ địa phương của họ."
+ flavor_mug.2.desc: "Hệ thống thuế khóa hiện hành đã trở nên phức tạp bởi những luật lệ địa phương khác nhau mà chúng ta tiếp nhận sau các cuộc chinh phạt. Có thể nói hệ thống này đang thiếu trật tự và cần được cải cách để khắc phục tình trạng ấy. [target_character.GetName] mong muốn thống nhất mọi quy định thành [ShowLawName('dahsala_system')]. Hệ thống này nhằm tổ chức việc thu thuế đối với những người không theo [ROOT.GetCountry.GetReligion.GetGroup.GetAdjective] trong [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] một cách quy củ, thay vì tiếp tục tuân theo luật lệ địa phương của họ."
  flavor_mug.2.historical_info: "Dưới triều Akbar, hệ thống thuế khóa hỗn loạn và thiếu quy củ đã khiến đế quốc Mughal thất thoát nhiều nguồn thu từ đất đai. Vì lẽ đó, đại thần tài chính đương thời là Raja Todar Mal quyết định cải tổ toàn bộ thành một hệ thống tinh giản hơn, gọi là Dahsala. Có ba phương thức đánh thuế một vùng: Zabiti, Nasaq và Galla-Bakshi."
  flavor_mug.2.a: "Hệ thống này sẽ giúp ta thu thuế [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] một cách quy củ."
  flavor_mug.2.a.entry: "Hệ thống này sẽ giúp ta thu thuế $peasants_estate$ một cách quy củ."
@@ -85,10 +85,10 @@ flavor_mug.12.b: "Ta nên dành tâm sức cho những việc hệ trọng hơn.
  
 flavor_mug.13.title: "Đề cao [ShowLanguageNameWithNoTooltip('rajasthani_language')]"
  flavor_mug.13.entry: "Đề cao tiếng Rajasthani"
-flavor_mug.13.desc: "Ngôn ngữ [ShowLanguageName('rajasthani_language')] đã giữ vị thế nổi bật tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] [ROOT.GetCountry.GetAdjective]. Dẫu vậy, triều đình vẫn thiếu những người thông thạo binh pháp. Ta có thể đề bạt họ vào các chức vị trong [ROOT.GetCountry.GetFlavorRank], nhưng điều đó có nguy cơ khiến giới tinh hoa đã bám rễ trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] bất mãn."
+flavor_mug.13.desc: "Ngôn ngữ [ShowLanguageName('rajasthani_language')] đã giữ vị thế nổi bật tại [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Dẫu vậy, [ROOT.GetCountry.GetGovernment.GetCourtTitle] vẫn thiếu những người thông thạo binh pháp. Ta có thể đề bạt họ vào các chức vị trong [ROOT.GetCountry.GetFlavorRank], nhưng điều đó có nguy cơ khiến giới tinh hoa đã bám rễ trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] bất mãn."
 flavor_mug.13.a: "Hãy đề bạt họ."
 flavor_mug.13.b: "Không cần xoa dịu các cộng đồng thiểu số."
-mug_all_rajput_pops_lose_satisfaction_tt: "Mọi [pops|e] sử dụng ngôn ngữ [ShowLanguageName('rajasthani_language')] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
+mug_all_rajput_pops_lose_satisfaction_tt: "Mọi [pops|e] sử dụng ngôn ngữ [ShowLanguageName('rajasthani_language')] [language|e] sẽ mất [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
  
 flavor_mug.14.title: "Tu bổ Đại lộ Trục chính"
  flavor_mug.14.entry: "$flavor_mug.14.title$"
