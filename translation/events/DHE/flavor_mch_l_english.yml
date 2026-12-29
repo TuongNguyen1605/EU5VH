@@ -81,7 +81,7 @@
  
  flavor_mch.13.title: "Phát triển [target_location.GetNameWithNoTooltip]"
  flavor_mch.13.entry: "Phát triển Hách Đồ A Lạp"
- flavor_mch.13.desc: "Tham vọng của [target_character.GetName] hướng đến trung tâm của [GetInternationalOrganization('middle_kingdom').GetName]. Tuy nhiên, mục tiêu ấy vẫn còn xa vời, bởi [ROOT.GetCountry.GetName] hiện quá yếu để thâu tóm $china$. Thay vào đó, khôn ngoan hơn cả là củng cố [ROOT.GetCountry.GetFlavorRank] của [target_character.GetHerHis] bằng cách dựng nên một thành thị mới từ nền móng; [target_character.GetHerHis] [ROOT.GetCountry.GetFlavorRank] sẽ được củng cố tại [target_location.GetName]."
+ flavor_mch.13.desc: "Tham vọng của [target_character.GetName] hướng đến trung tâm của [GetInternationalOrganization('middle_kingdom').GetName]. Tuy nhiên, mục tiêu ấy vẫn còn xa vời, bởi [ROOT.GetCountry.GetName] hiện quá yếu để thâu tóm $china$. Thay vào đó, khôn ngoan hơn cả là để [target_character.GetHerHis] [ROOT.GetCountry.GetFlavorRank] được củng cố bằng cách dựng nên một thành thị mới từ nền móng; địa điểm được chọn là [target_location.GetName]."
  flavor_mch.13.a: "Hãy xây dựng nơi ấy."
  flavor_mch.13.b: "Đó chỉ là mối bận tâm nhất thời."
  
