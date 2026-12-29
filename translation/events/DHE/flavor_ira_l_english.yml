@@ -244,8 +244,8 @@
  flavor_ira.37.a.entry: "Người tài đều có thể tham gia nội các của ta."
  flavor_ira.37.b: "Ta sẽ không xúc phạm [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] của mình."
  flavor_ira.37.b.entry: "Ta sẽ không xúc phạm $nobles_estate$ của mình."
- ira_all_armenian_pops_gain_satisfaction: "Toàn thể [pops|e] thuộc [ShowCultureName('armenian_culture')] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]"
- ira_all_armenian_pops_lose_satisfaction: "Toàn thể [pops|e] thuộc [ShowCultureName('armenian_culture')] của ta sẽ bị giảm [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+ ira_all_armenian_pops_gain_satisfaction: "Toàn thể [ShowCultureName('armenian_culture')] [pops|e] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]"
+ ira_all_armenian_pops_lose_satisfaction: "Toàn thể [ShowCultureName('armenian_culture')] [pops|e] của ta sẽ bị giảm [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_ira.38.title: "$ali_qapu_palace$"
  flavor_ira.38.entry: "$flavor_ira.38.title$"
@@ -255,7 +255,7 @@
 
  flavor_ira.39.title: "Lệnh cấm rượu"
  flavor_ira.39.entry: "$flavor_ira.39.title$"
- flavor_ira.39.desc: "Dẫu [ROOT.GetCountry.GetFlavorRank] của chúng ta theo [ShowReligionGroupAdjective('muslim')] đã ban hành lệnh cấm rượu, vẫn có những tín ngưỡng khác trong [ROOT.GetCountry.GetName] sử dụng các thức uống như [ShowGoodsName('beer')] hay [ShowGoodsName('wine')]. Với nhiều người, những thức uống ấy là một phần đời sống thường nhật, giúp họ khuây khỏa sau những ngày tồi tệ hoặc tai ương. Tuy nhiên, [ShowReligionGroupNameWithNoTooltip('muslim')] nghiêm cấm việc tiêu thụ chúng, điều mà [target_character.GetName] nay đã hiểu rõ. Cho rằng việc phần còn lại của [ROOT.GetCountry.GetFlavorRank] buông mình theo những thức uống ấy là [ROOT.GetCountry.GetReligion.GetSinName], [target_character.GetSheHe] dự định cấm hoàn toàn việc tiêu thụ rượu. Song đạo luật như vậy chắc chắn sẽ gây tranh cãi và khiến nhiều người thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('dhimmi_estate')] của ta bất mãn."
+ flavor_ira.39.desc: "Dẫu [ShowReligionGroupAdjective('muslim')] [ROOT.GetCountry.GetFlavorRank] của chúng ta đã ban hành lệnh cấm rượu, vẫn có những tín ngưỡng khác trong [ROOT.GetCountry.GetName] sử dụng các thức uống như [ShowGoodsName('beer')] hay [ShowGoodsName('wine')]. Với nhiều người, những thức uống ấy là một phần đời sống thường nhật, giúp họ khuây khỏa sau những ngày tồi tệ hoặc tai ương. Tuy nhiên, [ShowReligionGroupNameWithNoTooltip('muslim')] nghiêm cấm việc tiêu thụ chúng, điều mà [target_character.GetName] nay đã hiểu rõ. Cho rằng việc buông mình theo những thức uống ấy là [ROOT.GetCountry.GetReligion.GetSinName] đối với phần còn lại của [ROOT.GetCountry.GetFlavorRank], [target_character.GetSheHe] dự định cấm hoàn toàn việc tiêu thụ rượu. Song đạo luật như vậy chắc chắn sẽ gây tranh cãi và khiến nhiều người thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('dhimmi_estate')] của ta bất mãn."
  flavor_ira.39.a: "Hãy ban hành lệnh cấm rượu."
  flavor_ira.39.b: "Ta sẽ tôn trọng quyền được sử dụng rượu."
 
@@ -264,5 +264,5 @@
  flavor_ira.40.desc: "Người theo [ShowReligionAdjective('zoroastrian')] vốn là cư dân bản địa của [ShowRegionName('persia_region')], song đức tin [ROOT.GetCountry.GetReligion.GetAdjective] của chúng ta đã thống trị vùng đất này suốt nhiều thế kỷ, và nếp sống của ta chi phối [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Dẫu vậy, vẫn còn một số người tuân theo giáo huấn của [ShowReligionNameWithNoTooltip('zoroastrian')], khước từ lời răn của Nhà Tiên tri, cầu xin bình an cho Người. Dù được [ROOT.GetCountry.GetGovernment.GetEstateName('dhimmi_estate')] bảo hộ, [target_character.GetName] vẫn muốn cưỡng ép họ cải đạo. Việc ấy không chỉ nhắc nhở họ rằng chính [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] mới là thế lực cai trị, mà còn làm hài lòng [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng ta."
  flavor_ira.40.a: "Họ sẽ phải học theo giáo luật của [ShowReligionGroupNameWithNoTooltip('muslim')]."
  flavor_ira.40.b: "Ta sẽ không chà đạp quyền lợi của người theo [ShowReligionAdjectiveWithNoTooltip('zoroastrian')]."
- ira_conversion_of_zoroastrians_tt: "Một bộ phận đông đảo [pops|e] theo [ShowReligionAdjective('zoroastrian')] của ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], song toàn thể [pops|e] theo [ShowReligionAdjective('zoroastrian')] sẽ bị giảm [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
- ira_satisfaction_for_zoroastrians_tt: "Toàn thể [pops|e] theo [ShowReligionAdjective('zoroastrian')] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+ ira_conversion_of_zoroastrians_tt: "Một bộ phận đông đảo [ShowReligionAdjective('zoroastrian')] [pops|e] của ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], song toàn thể [ShowReligionAdjective('zoroastrian')] [pops|e] sẽ bị giảm [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+ ira_satisfaction_for_zoroastrians_tt: "Toàn thể [ShowReligionAdjective('zoroastrian')] [pops|e] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
