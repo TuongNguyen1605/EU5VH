@@ -343,3 +343,20 @@ Phạm vi: `source/events/DHE/flavor_hun_ser_l_english.yml`. Các thuật ngữ 
 |---|---|
 | Transfer control | **Chuyển giao quyền kiểm soát** khi chỉ việc chuyển quyền kiểm soát một địa điểm giữa các quốc gia; phân biệt với **Transfer ownership – Chuyển giao quyền sở hữu**, nhấn mạnh quyền sở hữu. |
 | Return (territory) | **Hoàn trả** khi nói về việc trao lại lãnh thổ hoặc địa điểm từng thuộc về một quốc gia. |
+
+## 59. Quyết định thuật ngữ – Lusatian Pledge (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh việc cầm cố quyền lợi tại Lusatia trong thời hạn, gia hạn thỏa thuận, rồi cân nhắc chuyển nhượng hoàn toàn lãnh thổ và tước hiệu:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Pledge (territorial) | **Sự cầm cố** khi quyền lợi/nguồn thu từ lãnh thổ được giao cho bên khác trong một thời hạn; không đồng nghĩa với chuyển nhượng quyền cai trị hoàn toàn. |
+| Lusatian Pledge | **Việc cầm cố Lusatia** khi chỉ thỏa thuận lịch sử cụ thể. |
+| Renew the Pledge | **Gia hạn việc cầm cố** khi kéo dài hiệu lực của thỏa thuận. |
+| Inheritance | **Thừa kế** khi lãnh thổ được tiếp nhận do quyền thừa kế. |
+| Nominal ruler | **Người cai trị trên danh nghĩa** khi chủ thể vẫn giữ địa vị cai trị chính thức nhưng quyền hưởng lợi tức đã được giao cho bên nhận cầm cố. |
+| Sell the title and lands | **Bán tước hiệu và lãnh thổ** khi chuyển nhượng toàn bộ quyền và đất đai, khác với cầm cố có thời hạn. |
+| Return into our fold | **Trở về quyền cai trị của ta** khi lãnh thổ hết thời hạn cầm cố và quay lại quyền cai trị của chủ thể ban đầu. |
+| Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
+
+Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
