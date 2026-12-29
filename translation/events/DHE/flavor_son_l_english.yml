@@ -66,7 +66,7 @@
 
  flavor_son.11.title: "Lời mời dành cho các học giả [ShowReligionGroupNameWithNoTooltip('muslim')]"
  flavor_son.11.entry: "Lời mời dành cho các học giả Hồi giáo"
- flavor_son.11.desc: "Khi ta vươn lên thành thế lực hàng đầu tại [ShowRegionName('guinea_region')], nhiều học giả [ShowReligionGroupAdjective('muslim')] bắt đầu quan tâm đến [ROOT.GetCountry.GetName]. [target_character.GetName] cùng [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang dự định mời một số học giả ấy đến, đưa [ROOT.GetCountry.GetNameWithNoTooltip] trở thành một trong những thành viên có thế lực nhất của [ShowReligionGroupNameWithNoTooltip('muslim')]."
+ flavor_son.11.desc: "Khi ta vươn lên thành thế lực hàng đầu tại [ShowRegionName('guinea_region')], nhiều học giả [ShowReligionGroupAdjective('muslim')] bắt đầu quan tâm đến [ROOT.GetCountry.GetName]. [target_character.GetName] cùng [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang dự định mời một số học giả ấy đến, đưa [ROOT.GetCountry.GetNameWithNoTooltip] trở thành một trong những thế lực hùng mạnh nhất trong thế giới [ShowReligionGroupNameWithNoTooltip('muslim')]."
  flavor_son.11.a: "Hãy trọng dụng họ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta."
  flavor_son.11.a.entry: "Hãy trọng dụng họ trong triều đình ta."
  flavor_son.11.b: "Ta không cần những học giả như thế."
@@ -95,7 +95,7 @@
  flavor_son.1002.b: "Đoàn lữ hành cần tiếp tục lên đường, không phải dừng lại bố thí."
 
  flavor_son.1003.title: "Các học giả tại [target_location.GetNameWithNoTooltip]"
- flavor_son.1003.desc: "[target_location.GetName] là địa điểm vĩ đại bậc nhất trong toàn vùng [ShowRegionName('egypt_region')]. Cũng như khi [target_character3.GetName] và đoàn Hajj của [target_character3.GetHisHer] được đón tiếp nồng hậu, giờ đây chúng ta cũng được chào đón như vậy. Các học giả đang đổ về phía ta, sẵn lòng gia nhập. Ta có thể dùng vài thỏi vàng để thuyết phục họ ở lại lâu dài."
+ flavor_son.1003.desc: "[target_location.GetName] là địa điểm vĩ đại bậc nhất trong toàn vùng [ShowRegionName('egypt_region')]. Cũng như khi [target_character3.GetName] cùng đoàn Hajj của [target_character3.GetHisHer] từng được đón tiếp nồng hậu, nay ta cũng được chào đón như vậy. Các học giả đang đổ về phía ta, sẵn lòng gia nhập. Ta có thể dùng vài thỏi vàng để thuyết phục họ ở lại lâu dài."
  flavor_son.1003.a: "Ta có thừa vàng để dành cho họ."
  flavor_son.1003.b: "Ta không có thời gian lãng phí tại [target_location.GetNameWithNoTooltip]."
  flavor_son.1003.b.entry: "Ta không có thời gian lãng phí tại địa điểm này."
