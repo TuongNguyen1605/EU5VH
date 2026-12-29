@@ -294,7 +294,7 @@
  flavor_ira.44.b: "Ta sẽ không tìm cách đưa nghệ nhân ngoại quốc đến đây."
  flavor_ira.44.c: "Hãy để thời kỳ phục hưng này lan tỏa khắp [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ira.44.c.entry: "Hãy để thời kỳ phục hưng này lan tỏa khắp đất nước ta."
-flavor_ira.45.title: "Các bộ tộc [ShowDynastyNameWithNoTooltip('qajar_dynasty')]"
+ flavor_ira.45.title: "Các bộ tộc [ShowDynastyNameWithNoTooltip('qajar_dynasty')]"
  flavor_ira.45.entry: "Các bộ tộc thuộc triều Qajar"
  flavor_ira.45.desc: "Cuộc di cư gần đây của các bộ tộc [ShowDynastyName('qajar_dynasty')] trong [ROOT.GetCountry.GetName] đã gây ra tình trạng bất ổn trong [ROOT.GetCountry.GetFlavorRank]. Dẫu vậy, hai thủ lĩnh bộ tộc là [target_character.GetName] và [target_character2.GetName] đã chứng tỏ mình là những nhà chiến lược và nhà quản trị tài ba. Tuy không được lòng hầu hết mọi người trong [ROOT.GetCountry.GetFlavorRank], họ vẫn có thể được giữ lại trong chính quyền hiện tại của ta, để tận dụng kinh nghiệm của họ và có lẽ cả sự trợ lực từ bộ tộc của họ."
  flavor_ira.45.historical_info: "Là những người kế tục triều Safavid, gia tộc Qâjâr ban đầu chủ yếu phò tá các vị shah Iran. Khi Âqâ Mohammad Xân-e Qâjâr trỗi dậy trong vùng và lãnh địa Safavid tan rã, gia tộc Qâjâr đã có thể tự xưng làm shah, từng bước chinh phục nhiều bộ tộc khác chống lại tính chính danh của họ. Triều đại của họ kéo dài đến năm 1925, khi một cuộc đảo chính lật đổ họ và đưa triều Pahlavi lên thay."
