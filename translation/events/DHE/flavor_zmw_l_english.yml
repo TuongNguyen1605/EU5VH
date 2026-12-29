@@ -34,7 +34,7 @@
 
  flavor_zmw.1001.title: "Những nhà phiêu lưu hưởng ứng lời hiệu triệu"
  flavor_zmw.1001.entry: "$flavor_zmw.1001.title$"
- flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [target_country.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] của quốc gia này để [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
+ flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra [target_character.GetHerHis] lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [target_country.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] của quốc gia này để [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
  flavor_zmw.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_zmw.1001.a.entry: "$common_string_brilliant$"
  flavor_zmw.1001.a.tt: "Một [character|e] mới xuất hiện tại [target_country.GetName]"
