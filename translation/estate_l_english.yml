@@ -422,38 +422,38 @@
  jaysh_armies: "Jaysh Armies"
  jaysh_armies_desc: "Organized by the local administration to perform garrison and auxiliary duties, these fighters were hired to suppress local revolts and ensure the constant flow of reinforcements into our army, while also suppressing rebellions in their home territories."
 
- tribes_in_administration: "Tribal Cabinet"
- tribes_in_administration_desc: "Our tribal communities are an important cornerstone of our state. It is only right that we allow those willing to contribute to our administration to serve in high positions."
+ tribes_in_administration: "Nội các Bộ tộc"
+ tribes_in_administration_desc: "Các cộng đồng bộ tộc của ta là một trụ cột quan trọng của quốc gia. Việc cho phép những người sẵn lòng đóng góp vào công việc hành chính của quốc gia đảm nhiệm các chức vụ cao là điều hoàn toàn chính đáng."
 
- tribes_land_rights: "Tribal Land Rights"
- tribes_land_rights_desc: "Expanding and respecting the land rights of the many tribal communities in our realm is an excellent way to ensure their continued cooperation."
+ tribes_land_rights: "Quyền Đất đai Bộ tộc"
+ tribes_land_rights_desc: "Mở rộng và tôn trọng quyền đất đai của các cộng đồng bộ tộc trong lãnh địa là một phương cách rất hữu hiệu để bảo đảm họ tiếp tục hợp tác với triều đình."
 
  tribes_fosterage: "Fosterage"
- tribes_fosterage_desc: "By fostering the next generation of tribal members in neighboring families, their unique knowledge will be passed down, and bonds of kinship and alliance between communities will be strengthened."
+ tribes_fosterage_desc: "Bằng việc gửi thế hệ trẻ của các bộ tộc đến sống và trưởng thành trong những gia đình thuộc cộng đồng lân cận, tri thức đặc thù của họ sẽ được truyền lại, đồng thời các mối quan hệ thân tộc và liên minh giữa những cộng đồng sẽ thêm bền chặt."
 
  tribes_manrent: "Manrent"
- tribes_manrent_desc: "By engaging in contractual conscription work, many members of our tribal communities enter into the service of our most influential families."
+ tribes_manrent_desc: "Bằng việc tham gia các khế ước phục vụ quân sự, nhiều thành viên trong cộng đồng bộ tộc của ta trở thành người phục vụ cho những gia tộc có thế lực nhất trong lãnh địa."
 
- tribes_allow_gatherings: "Allow Gatherings"
- tribes_allow_gatherings_desc: "Regular gatherings of our tribal communities are an excellent forum in which to discuss politics, exchange information, and negotiate the flow of business to many settlements across our realm. Therefore, we shall allow them."
+ tribes_allow_gatherings: "Cho phép Tụ họp"
+ tribes_allow_gatherings_desc: "Các cuộc tụ họp thường kỳ của các cộng đồng bộ tộc của ta là diễn đàn thuận lợi để thảo luận chính sự, trao đổi tin tức và thương lượng việc làm ăn giữa nhiều khu dân cư trên khắp lãnh địa. Vì vậy, ta sẽ cho phép những cuộc tụ họp ấy."
 
  tribes_creach: "Creach"
- tribes_creach_desc: "The cultivation and husbandry of [ShowGoodsName('livestock')] we have procured through warfare and raiding is an excellent way to safeguard the prosperity of our tribal people."
+ tribes_creach_desc: "Việc gây dựng và chăn nuôi [ShowGoodsName('livestock')] thu được qua chiến tranh và các cuộc đột kích là một phương cách hữu hiệu để bảo đảm sự thịnh vượng của các cộng đồng bộ tộc."
 
- tribes_pasture_access: "Pasture Access"
- tribes_pasture_access_desc: "By granting pasture access to our tribal communities, we can utilize their advanced knowledge about growing crops and raising [ShowGoodsName('livestock')]."
+ tribes_pasture_access: "Quyền Tiếp cận Đồng cỏ"
+ tribes_pasture_access_desc: "Bằng việc trao quyền tiếp cận đồng cỏ cho các cộng đồng bộ tộc của ta, ta có thể tận dụng hiểu biết sâu rộng của họ về việc trồng trọt và chăn nuôi [ShowGoodsName('livestock')]."
 
- tribes_tribal_levies: "Allow Tribal Levies"
- tribes_tribal_levies_desc: "Our tribal warriors are famed for their warfare experience. To employ these hard men within our armies will only serve to empower our forces and further secure our domain."
+ tribes_tribal_levies: "Cho phép Quân trưng tập Bộ tộc"
+ tribes_tribal_levies_desc: "Các chiến binh bộ tộc của ta nổi tiếng nhờ kinh nghiệm trận mạc. Việc đưa những chiến binh dày dạn này vào hàng ngũ quân đội sẽ giúp tăng cường sức mạnh lực lượng và củng cố hơn nữa quyền kiểm soát lãnh địa."
 
- tribes_tribal_registry: "Expanded Registry"
- tribes_tribal_registry_desc: "Despite our local tribal communities living a life largely detached from that of our mainstream society, we should nevertheless ensure that they are properly accounted for in our registry."
+ tribes_tribal_registry: "Mở rộng Sổ Đăng ký"
+ tribes_tribal_registry_desc: "Mặc dù các cộng đồng bộ tộc địa phương của ta phần lớn sống tách biệt với xã hội chính thống, ta vẫn cần bảo đảm họ được ghi nhận đầy đủ trong sổ đăng ký."
 
- tribes_protected_faith: "Protected Tribal Faith"
- tribes_protected_faith_desc: "Those who dwell in the wildest stretches of our land sometimes subscribe to different beliefs. As they are loyal subjects under our banner, we would do well to respect their religious differences."
+ tribes_protected_faith: "Đức tin Bộ tộc được Bảo hộ"
+ tribes_protected_faith_desc: "Những người sinh sống tại những vùng xa xôi, hoang vu nhất trong lãnh địa đôi khi theo những đức tin khác biệt. Vì họ là những thần dân trung thành dưới quyền cai trị của ta, ta nên tôn trọng sự khác biệt về tín ngưỡng của họ."
  
- tribes_respect_tribal_traditions: "Respected Tribal Traditions"
- tribes_respect_tribal_traditions_desc: "The fascinating traditions followed by members of the tribal communities in our society should be respected, and supported by the state."
+ tribes_respect_tribal_traditions: "Truyền thống Bộ tộc được Tôn trọng"
+ tribes_respect_tribal_traditions_desc: "Những truyền thống đặc sắc của các thành viên thuộc cộng đồng bộ tộc trong xã hội ta cần được tôn trọng và nhà nước phải có trách nhiệm gìn giữ, hỗ trợ."
  
 
  #Cossacks Privileges
@@ -731,8 +731,8 @@
  autonomous_scottish_clans: "Autonomous $scottish_clans$"
  autonomous_scottish_clans_desc: "$scottish_clans_desc$"
  gaelic_clans_pop_assignment_tt: "Dân cư nói tiếng [ShowLanguageName('gaelic_language')] thuộc nhóm văn hóa [ShowCultureGroupName('celtic_group')] được xếp vào [ShowEstateTypeName('tribes_estate')]"
- tribes_scotland_gaelic_heritage: "United [ShowCultureGroupNameWithNoTooltip('scottish_group')] Heritage"
- tribes_scotland_gaelic_heritage_desc: "For generations, the clans of the rural northern highlands have retained their [ShowLanguageName('gaelic_language')] identity, while the clans of the lowlands have largely developed their own [ShowCultureGroupName('scottish_group')] culture. Despite differing practices, the clans of the highlands and lowlands will nevertheless set aside their differences to fight foreign adversaries that threaten [GetCountry('SCO').GetName]."
+ tribes_scotland_gaelic_heritage: "Di sản [ShowCultureGroupNameWithNoTooltip('scottish_group')] Thống nhất"
+ tribes_scotland_gaelic_heritage_desc: "Qua nhiều thế hệ, các thị tộc ở vùng cao nguyên phía bắc đã giữ vững bản sắc [ShowLanguageName('gaelic_language')], trong khi các thị tộc vùng thấp phần lớn đã phát triển nền văn hóa [ShowCultureGroupName('scottish_group')] riêng. Dẫu có những tập tục khác biệt, các thị tộc vùng cao và vùng thấp vẫn sẽ gác lại bất đồng để cùng chống lại những kẻ thù ngoại bang đe dọa [GetCountry('SCO').GetName]."
  autonomous_tribes_scotland_gaelic_heritage: "Autonomous $tribes_scotland_gaelic_heritage$"
  autonomous_tribes_scotland_gaelic_heritage_desc: "$tribes_scotland_gaelic_heritage_desc$"
  sco_statutes_of_iona: "Statutes of Iona"
