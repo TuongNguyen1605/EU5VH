@@ -142,7 +142,7 @@
 
 flavor_ira.21.title: "Thành phố mà muôn người khao khát"
  flavor_ira.21.entry: "$flavor_ira.21.title$"
- flavor_ira.21.desc: "[target_location.GetName]: kinh đô của biết bao đối thủ nay đã nằm trong tay [ROOT.GetCountry.GetAdjective]. Từ thời Đế quốc La Mã cổ đại, [target_location.GetNameWithNoTooltip] luôn là một thành phố trọng yếu về chiến lược và văn hóa đối với cả thế giới [ShowReligionGroupAdjective('christian')] lẫn [ShowReligionGroupAdjective('muslim')].\n\nMột số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng có thể phát triển [target_location.GetNameWithNoTooltip] thành "Kinh đô thứ hai" của ta trên đất châu Âu; số khác lại chủ trương chuyển của cải tại [target_location.GetNameWithNoTooltip] về [target_capital.GetName]."
+ flavor_ira.21.desc: "[target_location.GetName]: kinh đô của biết bao đối thủ nay đã nằm trong tay [ROOT.GetCountry.GetAdjective]. Từ thời Đế quốc La Mã cổ đại, [target_location.GetNameWithNoTooltip] luôn là một thành phố trọng yếu về chiến lược và văn hóa đối với cả thế giới [ShowReligionGroupAdjective('christian')] lẫn [ShowReligionGroupAdjective('muslim')].\n\nMột số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng có thể phát triển [target_location.GetNameWithNoTooltip] thành 'Kinh đô thứ hai' của ta trên đất châu Âu; số khác lại chủ trương chuyển của cải tại [target_location.GetNameWithNoTooltip] về [target_capital.GetName]."
  flavor_ira.21.a: "Hãy biến [target_location.GetNameWithNoTooltip] thành Kinh đô thứ hai của ta."
  flavor_ira.21.a.entry: "Hãy biến [ShowLocationNameWithNoTooltip('constantinople')] thành Kinh đô thứ hai của ta."
  flavor_ira.21.b: "[target_location.GetNameWithNoTooltip] sẽ chỉ là một tỉnh khác thuộc [ROOT.GetCountry.GetFlavorRank] của ta."
