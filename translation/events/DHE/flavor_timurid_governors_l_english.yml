@@ -71,7 +71,7 @@
  flavor_tim_governor.10.b.entry: "Hành quyết người ấy để đổi lấy chút ân huệ."
 
  flavor_tim_governor.11.title: "Cai trị hiệu quả tại [target_area.GetNameWithNoTooltip]"
- flavor_tim_governor.11.desc: "Nhờ những chính sách hiệu quả mà [target_character.GetName] áp dụng tại [target_area.GetName], vùng đất này nay đang thịnh vượng. Đường phố [ROOT.GetCountry.GetCapital.GetName] giờ đây tràn ngập những thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cần mẫn và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] an cư dưới sự cai quản của [target_character.GetHerHis]. Ta có thể tiếp tục đầu tư vào nơi này, hoặc thu hưởng những thành quả hiện tại."
+ flavor_tim_governor.11.desc: "Nhờ [target_character.GetName] cùng năng lực của [target_character.GetHerHis], những chính sách hiệu quả được áp dụng tại [target_area.GetName], khiến vùng đất này nay đang thịnh vượng. Đường phố [ROOT.GetCountry.GetCapital.GetName] giờ đây tràn ngập những thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cần mẫn và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] an cư. Ta có thể tiếp tục đầu tư vào nơi này, hoặc thu hưởng những thành quả hiện tại."
  flavor_tim_governor.11.a: "Hãy chi thêm để thịnh vượng hơn nữa."
  flavor_tim_governor.11.b: "Thay vì tiêu vàng, hãy tận hưởng tình thế hiện tại."
  timurid_governor_increase_prosperity_and_satisfaction_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ nhận [ShowNamedValue('prosperity_weak_bonus')|+=2%] [prosperity|e] và [pops|e] tại đó sẽ nhận [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
