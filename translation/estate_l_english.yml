@@ -412,7 +412,7 @@
 
  dhimmi_mazalim_court: "Maẓālim Courts"
  dhimmi_mazalim_court_desc: "Parallel to the authority and existence of religio-judicial administration and $sharia$ courts, the Maẓālim operate secularly for the affairs of the unbelievers. This grants our [ShowEstateTypeName('dhimmi_estate')] subjects standing before a court where they may appeal against the abuses of officials and the verdicts of the qāḍī. Their sessions can take place at the Palace of Justice (#italic dār al-'adl#!) or a ceremonial hall within the citadel walls (#italic īwan kabīr#!)."
- reduces_mazalim_court_bureaucracy_negative_tt: "Reduces [ShowBureaucracyTypeName('mazalim_court_bureaucracy')] [bureaucracy|e] negative effect by #G 20%#!"
+ reduces_mazalim_court_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('mazalim_court_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
 
 #Tribes Privileges
  local_tribal_strongholds: "Tribal Strongholds"
@@ -730,7 +730,7 @@
  scottish_clans_desc: "The people of [GetCountry('SCO').GetName] have been traditionally organized in multiple clans, each one united in both terms of kinship and geographical location, and owing allegiance to their own clan chief. Clan gatherings and interrelation among them is what drives [GetCountry('SCO').GetAdjective] politics."
  autonomous_scottish_clans: "Autonomous $scottish_clans$"
  autonomous_scottish_clans_desc: "$scottish_clans_desc$"
- gaelic_clans_pop_assignment_tt: "[ShowLanguageName('gaelic_language')]-speaking pops of the [ShowCultureGroupName('celtic_group')] culture group are assigned to the [ShowEstateTypeName('tribes_estate')]"
+ gaelic_clans_pop_assignment_tt: "Dân cư nói tiếng [ShowLanguageName('gaelic_language')] thuộc nhóm văn hóa [ShowCultureGroupName('celtic_group')] được xếp vào [ShowEstateTypeName('tribes_estate')]"
  tribes_scotland_gaelic_heritage: "United [ShowCultureGroupNameWithNoTooltip('scottish_group')] Heritage"
  tribes_scotland_gaelic_heritage_desc: "For generations, the clans of the rural northern highlands have retained their [ShowLanguageName('gaelic_language')] identity, while the clans of the lowlands have largely developed their own [ShowCultureGroupName('scottish_group')] culture. Despite differing practices, the clans of the highlands and lowlands will nevertheless set aside their differences to fight foreign adversaries that threaten [GetCountry('SCO').GetName]."
  autonomous_tribes_scotland_gaelic_heritage: "Autonomous $tribes_scotland_gaelic_heritage$"
@@ -879,7 +879,7 @@
 #Mamluks
  mam_muhtasibs: "Muḥtasib Inspectors"
  mam_muhtasibs_desc: "The #italic Muḥtasib#! oversee marketplace integrity by inspecting [ShowEstateTypeName('burghers_estate')], publicly punishing financial criminals, and developing manuals to identify and prevent fraud."
- reduces_hisba_bureaucracy_negative_tt: "Reduces [ShowBureaucracyTypeName('hisba_bureaucracy')] [bureaucracy|e] negative effect by #G 20%#!"
+ reduces_hisba_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('hisba_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
 
  # Delhi
  heritable_iqta: "Heritable [ShowLawNameWithNoTooltip('iqta_law')]"
@@ -914,13 +914,13 @@
 
  tun_ungovernable_agriculturalists: "Ungovernable Agriculturalists"
  tun_ungovernable_agriculturalists_desc: "Our state's [ShowSocietyDirectionName('decentralization')] has left the [ShowDynastyName('hafsid_dynasty')] rulers unable to enforce their taxes on the [ShowEstateTypeName('peasants_estate')]. Faced with such a dilemma, we have no choice but to launch armed tax raids against the disloyal tribes."
- enables_tax_raids_action: "Enables [ShowUnitAbilityName('tun_tax_raid')] [unit_ability|e]"
+ enables_tax_raids_action: "Cho phép [ShowUnitAbilityName('tun_tax_raid')] [unit_ability|e]"
  tun_arab_bedouins: "Privileged 'Arab Tribes"
  tun_arab_bedouins_desc: "The [ShowRegionName('maghreb_region')] is inhabited by a plethora of [ShowCultureGroupName('arabic_group')] and [ShowCultureGroupName('amazigh_group')] tribes alike. [ShowScriptedGeographyName('ifriqiya_geography')] however, is an exception to this norm, being mostly populated by [ShowCultureGroupNameWithNoTooltip('arabic_group')] people. Those tribes have accrued much influence, subsequently reinforcing the [ShowSocietyDirectionName('decentralization')] of the [ShowDynastyName('hafsid_dynasty')] states."
- disables_tribal_cabinet_action: "Disables the [ShowCabinetActionName('settle_tribesmen')] [cabinet_action|e]"
+ disables_tribal_cabinet_action: "Vô hiệu hóa [cabinet_action|e] [ShowCabinetActionName('settle_tribesmen')]"
  andalusi_elite: "[ShowCultureNameWithNoTooltip('andalusi')] Elites"
  andalusi_elite_desc: "The [ShowReligionGroupAdjective('christian')] advance in [ShowFormableCountryName('ADU_f')] has led to a talent drain of skilled [ShowCultureName('andalusi')] notables from [ShowRegionName('iberia_region')]. We are but one of the states who is willing to welcome those refugees with open arms and open positions in the government."
- allows_recruitment_of_andalusis_tt: "Periodically, #Y $flavor_tun.18.title$#! [event|e] will fire to create a\n[ShowCultureName('andalusi')] cabinet [character|e]"
+ allows_recruitment_of_andalusis_tt: "Thỉnh thoảng, #Y $flavor_tun.18.title$#! [event|e] sẽ kích hoạt, tạo ra một\nnhân vật nội các [character|e] thuộc [ShowCultureName('andalusi')]"
 
  statutes_of_piotrkow: "Statutes of Piotrkow"
  statutes_of_piotrkow_desc: "These statutes are a symbol of the [ShowEstateTypeName('nobles_estate')]'s efforts to consolidate their privileges, and the grip that serfdom and aristocracy have on power. Through the weakening of the lower social classes and towns, the $nobles_estate$ seek to assert their influence."
