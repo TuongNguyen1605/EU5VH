@@ -334,4 +334,18 @@
  flavor_ira.49.b: "Hãy tôn trọng quyền lợi của họ."
  ira_convert_christian_people_tt: "Một bộ phận [ShowReligionGroupAdjective('christian')] [pops|e] của ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], song toàn thể [ShowReligionGroupAdjectiveWithNoTooltip('christian')] [pops|e] sẽ bị giảm [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
  ira_happier_christians_tt: "Toàn thể [ShowReligionGroupAdjective('christian')] [pops|e] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+ flavor_ira.50.title: "Sự trỗi dậy của triều đại [ShowDynastyNameWithNoTooltip('safavid_dynasty')]"
+ flavor_ira.50.entry: "Sự trỗi dậy của triều đại Safavid"
+ flavor_ira.50.desc: "Ảnh hưởng của ta tại [ShowRegionName('persia_region')] chưa đạt đến mức mong muốn, song nhiều người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] muốn thay đổi tình thế ấy. [target_character.GetName] cũng muốn tập hợp quân đội của [target_character.GetHerHis], nhằm củng cố ảnh hưởng của triều đại [ShowDynastyName('safavid_dynasty')] tại [ShowRegionName('persia_region')]. Là một nhà chỉ huy quân sự tài năng, [target_character.GetSheHe] được nhiều người kỳ vọng sẽ đem lại vinh quang cho [ROOT.GetCountry.GetName], thậm chí giúp [ROOT.GetCountry.GetFlavorRank] trở thành bá chủ khu vực."
+ flavor_ira.50.a: "Hãy đưa quốc gia tiến bước đến chiến thắng."
+ flavor_ira.50.b: "Tốt hơn hết là nên tập trung vào việc nội trị."
+
+ flavor_ira.51.title: "Nghệ thuật triều [ShowDynastyNameWithNoTooltip('qajar_dynasty')]"
+ flavor_ira.51.entry: "Nghệ thuật triều Qajar"
+ flavor_ira.51.desc: "Kể từ khi các bộ tộc [ShowDynastyName('qajar_dynasty')] giành được ngai vàng [ROOT.GetCountry.GetName], họ đã chú trọng đưa một làn sóng nghệ thuật mới vào [ROOT.GetCountry.GetFlavorRank], thay thế những phong cách cũ. Thay vào đó, họ cổ súy một phong cách nghệ thuật lý tưởng hóa, tôn vinh [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] thay vì chỉ khắc họa những thần dân tầm thường. Bởi vậy, nhiều họa sĩ đã vẽ chân dung [target_character.GetName] cùng toàn thể triều đại [ShowDynastyNameWithNoTooltip('qajar_dynasty')]. Có lẽ ta nên trợ giúp những nghệ sĩ này, để củng cố hơn nữa phong cách nghệ thuật mới đang chi phối [ROOT.GetCountry.GetFlavorRank]."
+ flavor_ira.51.a: "Hãy để phong cách ấy tự nhiên ảnh hưởng đến văn hóa của ta."
+ flavor_ira.51.b: "Hãy sử dụng các họa sĩ này để sáng tác cho toàn thể [ROOT.GetCountry.GetFlavorRank]."
+ flavor_ira.51.b.entry: "Hãy sử dụng các họa sĩ này để sáng tác cho toàn cõi."
+ flavor_ira.51.c: "Các họa sĩ này sẽ phụng sự [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
+ flavor_ira.51.c.entry: "Các họa sĩ này sẽ phụng sự triều đình."
 
