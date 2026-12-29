@@ -154,7 +154,7 @@
 
  flavor_eth.151.title: "Các tu sĩ lưu đày trở về"
  flavor_eth.151.entry: "$flavor_eth.151.title$"
- flavor_eth.151.desc: "Dưới triều đại của [target_character3.GetName], lối sống khác thường của ông đã khiến những tu sĩ như [target_character.GetName] căm ghét và lên tiếng chỉ trích. Vì vậy, [target_character.GetName] cùng một số tu sĩ khác đã bị lưu đày. Nay [target_character3.GetNameWithNoTooltip] đã qua đời, có lẽ [target_character2.GetName] có thể hủy bỏ án lưu đày của họ."
+ flavor_eth.151.desc: "Dưới triều đại của [target_character3.GetName], lối sống khác thường của ông đã khiến những tu sĩ như [target_character.GetName] căm ghét và lên tiếng chỉ trích. Vì vậy, vị tu sĩ này cùng một số tu sĩ khác đã bị lưu đày. Nay [target_character3.GetNameWithNoTooltip] đã qua đời, có lẽ [target_character2.GetName] có thể hủy bỏ án lưu đày của họ."
  flavor_eth.151.a: "Việc lưu đày ông ấy là bất công. Hãy để ông ấy trở về."
  flavor_eth.151.b: "Chừng nào ông ấy còn sống, ông ấy sẽ không được trở về."
 
