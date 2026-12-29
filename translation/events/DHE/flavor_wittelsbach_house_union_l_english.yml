@@ -17,10 +17,10 @@
 
  flavor_wittelsbach_house_union.3.title: "[GetCountry('PAL').GetNameWithNoTooltip] rơi vào tay ta"
  flavor_wittelsbach_house_union.3.entry: "Nhánh Palatinate tuyệt tự"
- flavor_wittelsbach_house_union.3.desc: "Sau cái chết của [target_character.GetName], dòng tộc [target_character.GetDynasty.GetName] tại [GetCountry('PAL').GetName] đã tuyệt tự, khiến ngai vàng bỏ trống. Chiếu theo những thỏa thuận trong Hiệp ước Pavia xưa, ta có cơ sở vững chắc để đưa ra yêu sách đối với lãnh thổ của họ, đồng thời có thể thúc đẩy việc thống nhất những vùng đất cổ xưa của dòng tộc [target_ruler.GetDynasty.GetName] thành một quốc gia duy nhất."
+ flavor_wittelsbach_house_union.3.desc: "Sau cái chết của [target_character.GetName], dòng tộc [target_character.GetDynasty.GetName] tại [GetCountry('PAL').GetName] đã tuyệt tự, khiến ngai vàng bỏ trống. Chiếu theo những thỏa thuận trong Hiệp ước tại [ShowLocationName('pavia')] xưa, ta có cơ sở vững chắc để đưa ra yêu sách đối với lãnh thổ của họ, đồng thời có thể thúc đẩy việc thống nhất những vùng đất cổ xưa của dòng tộc [target_ruler.GetDynasty.GetName] thành một quốc gia duy nhất."
  flavor_wittelsbach_house_union.3.a: "Lãnh thổ của dòng tộc [target_ruler.GetDynasty.GetNameWithNoTooltip] tuyệt đối không được chia cắt thêm lần nào nữa."
  flavor_wittelsbach_house_union.3.a.entry: "Lãnh thổ của dòng tộc ấy tuyệt đối không được chia cắt thêm lần nào nữa."
- flavor_wittelsbach_house_union.3.historical_info: "Năm 1777, Tuyển hầu Bayern kiêm Công tước Maximillian III Joseph qua đời mà không để lại người thừa kế nam để kế tục gia sản. Theo Hiệp ước Pavia cùng một số hiệp ước dòng tộc khác giữa Bayern và Palatinate, các tước hiệu của ông nay thuộc về Karl IV Theodor, thuộc nhánh Palatinate của Nhà Wittelsbach. Dù sự kiện này châm ngòi cho Chiến tranh Kế vị Bayern, một nhà nước mới hợp thành từ hai tuyển hầu quốc trước đó đã ra đời. Thực thể tuyển hầu thống nhất này về sau chuyển mình thành Vương quốc Bayern."
+ flavor_wittelsbach_house_union.3.historical_info: "Năm 1777, Tuyển hầu Bayern kiêm Công tước Maximillian III Joseph qua đời mà không để lại người thừa kế nam để kế tục gia sản. Theo Hiệp ước Pavia cùng một số hiệp ước dòng tộc khác giữa Bayern và Palatinate, các tước hiệu của ông nay thuộc về Karl IV Theodor, thuộc nhánh Palatinate của Nhà Wittelsbach. Dù sự kiện này châm ngòi cho Chiến tranh Kế vị Bayern, một nhà nước mới hợp thành từ hai tuyển hầu quốc trước đó đã ra đời. Tuyển hầu quốc hợp nhất này về sau chuyển mình thành Vương quốc Bayern."
 
  flavor_wittelsbach_house_union.4.title: "Cái chết của [GetCountry('BAV').GetGovernment.GetRulerTitle] [GetCountry('BAV').GetAdjectiveWithNoTooltip]"
  flavor_wittelsbach_house_union.4.entry: "Nhánh Bayern tuyệt tự"
@@ -28,14 +28,14 @@
  flavor_wittelsbach_house_union.4.a: "Đã đến lúc thống nhất các vùng đất của dòng tộc [target_ruler.GetDynasty.GetNameWithNoTooltip]!"
  flavor_wittelsbach_house_union.4.a.entry: "Đã đến lúc thống nhất các vùng đất của dòng tộc ấy!"
 
- flavor_wittelsbach_house_union.5.title: "Sự khuất phục của nhánh [palatine_country.GetAdjectiveWithNoTooltip]"
- flavor_wittelsbach_house_union.5.entry: "Sự khuất phục của nhánh Palatinate"
+ flavor_wittelsbach_house_union.5.title: "Nhánh [palatine_country.GetAdjectiveWithNoTooltip] trở thành nước phụ thuộc"
+ flavor_wittelsbach_house_union.5.entry: "Nhánh Palatinate trở thành nước phụ thuộc"
  flavor_wittelsbach_house_union.5.desc: "Thế cục chính trị phức tạp trong [GetInternationalOrganization('hre').GetName] đã đổi thay. [palatine_country.GetName], vốn do một nhánh của dòng tộc [bavaria_ruler.GetDynasty] cai trị, nay đã trở thành nước phụ thuộc của [bavaria_country.GetName]. Sự tập trung quyền lực này đặt ra một vấn đề quan trọng về vị thế đại diện của dòng tộc [bavaria_ruler.GetDynasty] trong [GetInternationalOrganization('hre').GetName]. Nay [palatine_country.GetName] đã nằm dưới quyền kiểm soát của [bavaria_country.GetAdjectiveWithNoTooltip], người ta quyết định chuyển tước vị [ShowSpecialStatusName('elector')] sang cho [bavaria_country.GetName]."
  flavor_wittelsbach_house_union.5.a: "Hãy để [bavaria_country.GetNameWithNoTooltip] đảm nhận vị trí chính đáng của một [ShowSpecialStatusName('elector')]."
  flavor_wittelsbach_house_union.5.a.entry: "Hãy để họ đảm nhận vị trí chính đáng của một [ShowSpecialStatusNameWithNoTooltip('elector')]."
 
- flavor_wittelsbach_house_union.6.title: "Sự khuất phục của nhánh [bavaria_country.GetAdjectiveWithNoTooltip]"
- flavor_wittelsbach_house_union.6.entry: "Sự khuất phục của nhánh Bayern"
+ flavor_wittelsbach_house_union.6.title: "Nhánh [bavaria_country.GetAdjectiveWithNoTooltip] trở thành nước phụ thuộc"
+ flavor_wittelsbach_house_union.6.entry: "Nhánh Bayern trở thành nước phụ thuộc"
  flavor_wittelsbach_house_union.6.desc: "Thế cân bằng quyền lực mong manh trong [GetInternationalOrganization('hre').GetName] đã thay đổi. [bavaria_country.GetName], vốn do một nhánh của dòng tộc [palatine_ruler.GetDynasty] cai trị, nay đã bị [palatine_country.GetName] đặt dưới quyền cai trị. Sự đảo chiều này đặt ra một vấn đề then chốt về vị thế đại diện của dòng tộc [palatine_ruler.GetDynasty] trong [GetInternationalOrganization('hre').GetName]. Nay [bavaria_country.GetName] đã nằm dưới quyền kiểm soát của [palatine_country.GetAdjectiveWithNoTooltip], người ta quyết định chuyển tước vị [ShowSpecialStatusName('elector')] sang cho [bavaria_country.GetName]."
  flavor_wittelsbach_house_union.6.a: "Hãy để [palatine_country.GetNameWithNoTooltip] đảm nhận vị trí chính đáng của một [ShowSpecialStatusName('elector')]."
  flavor_wittelsbach_house_union.6.a.entry: "Hãy để $PAL$ đảm nhận vị trí chính đáng của một [ShowSpecialStatusNameWithNoTooltip('elector')]."
