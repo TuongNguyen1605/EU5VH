@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_lat.1.title: "Thiết lập Bộ máy hành chính [latin_country.GetAdjectiveWithNoTooltip] mới"
  flavor_lat.1.entry: "Bộ máy hành chính mới của Đế quốc Latin"
- flavor_lat.1.desc: "Nay quyền cai trị của Ta tại [constantinople_location.GetName] đã được khôi phục, nhiều người thuộc tầng lớp tinh hoa [latin_country.GetAdjective] đang đặt nền móng cho một bộ máy hành chính mới, thay thế hệ thống [GetCountry('BYZ').GetAdjectiveWithNoTooltip] đã suy tàn. Một trong những khiếm khuyết của [ROOT.GetCountry.GetLongNameWithNoTooltip] thuở trước là những sức ép địa phương đương thời đã ngăn cản [ROOT.GetCountry.GetFlavorRank] hình thành một cơ cấu cai trị thống nhất.\n\nDưới sự lãnh đạo của [scope_ruler.GetName], [ROOT.GetCountry.GetFlavorRank] có thể chọn một con đường khác, xây dựng một bộ máy hành chính [ROOT.GetCountry.GetCulture.GetName] thống nhất."
+ flavor_lat.1.desc: "Nay quyền cai trị của Ta tại [constantinople_location.GetName] đã được khôi phục, nhiều người thuộc tầng lớp tinh hoa trong xã hội [latin_country.GetAdjective] đang đặt nền móng cho một bộ máy hành chính mới, thay thế hệ thống [GetCountry('BYZ').GetAdjectiveWithNoTooltip] đã suy tàn. Một trong những khiếm khuyết của [ROOT.GetCountry.GetLongNameWithNoTooltip] thuở trước là những sức ép địa phương đương thời đã ngăn cản [ROOT.GetCountry.GetFlavorRank] hình thành một cơ cấu cai trị thống nhất.\n\nDưới sự lãnh đạo của [scope_ruler.GetName], [ROOT.GetCountry.GetFlavorRank] có thể chọn một con đường khác, xây dựng một bộ máy hành chính [ROOT.GetCountry.GetCulture.GetName] thống nhất."
  flavor_lat.1.a: "Thiết lập một bộ máy hành chính [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] riêng biệt."
  flavor_lat.1.a.entry: "Thiết lập một bộ máy hành chính riêng biệt."
  flavor_lat.1.b: "Lấy các quốc gia Thập tự chinh xưa làm khuôn mẫu cho bộ máy hành chính mới."
@@ -21,7 +21,7 @@
  flavor_lat.5.entry: "Tái lập quyền kiểm soát Anatolia"
  flavor_lat.5.desc: "Ban đầu, việc này được xem là nhiệm vụ đầy gian nan đối với [ROOT.GetCountry.GetLongName] vừa phục hưng, song binh sĩ của Ta đã đạt được những bước tiến lớn trong việc xác lập quyền bá chủ tại [ShowRegionName('anatolia_region')]. Dẫu vẫn còn một số quốc gia [ShowCultureName('turkish_culture')] trong [ShowRegionNameWithNoTooltip('anatolia_region')], chúng sẽ không còn là mối đe dọa nghiêm trọng đối với [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_lat.5.a: "Vinh quang thuộc về [ROOT.GetCountry.GetLongNameWithNoTooltip]!"
- flavor_lat.5.a.entry: "Vinh quang thuộc về chúng ta!"
+ flavor_lat.5.a.entry: "Vinh quang thuộc về Ta!"
  flavor_lat_anatolia_secured: "Mọi [location|e] tại [ShowRegionName('anatolia_region')] thuộc quyền sở hữu của [ROOT.GetCountry.GetName] hoặc các [subjects|e] của Ta sẽ nhận [ShowModifier('lat_improved_location_integration')] [modifier|e] trong #Y 15#! năm"
 
  flavor_lat.6.title: "Chiến dịch tiến vào [target_country.GetNameWithNoTooltip] thành công"
