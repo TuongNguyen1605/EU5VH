@@ -5,7 +5,7 @@
  flavor_tim_governor.1.b: "Hay ta có thể thương lượng để gia hạn?"
 
  flavor_tim_governor.2.title: "Yêu cầu từ [prev_country.GetNameWithNoTooltip]"
- flavor_tim_governor.2.desc: "Sau khi [target_character3.GetName] qua đời, vùng đất của [prev_country.GetName] nay thuộc về chúng ta. Tuy nhiên, [target_character2.GetName] đã yêu cầu được tiếp tục cai quản vùng đất ấy."
+ flavor_tim_governor.2.desc: "Sau khi [target_character3.GetName] qua đời, vùng đất của [prev_country.GetName] nay thuộc về chúng ta. Tuy nhiên, [target_character2.GetName] đã yêu cầu [target_character2.GetSheHe] được tiếp tục cai quản vùng đất ấy."
  flavor_tim_governor.2.a: "Ta không quan tâm."
  flavor_tim_governor.2.b: "Việc đó có thể thu xếp được."
  tim_governor_maintain_governance_tt: "[prev_country.GetName] sẽ tiếp tục kiểm soát [target_area.GetName]"
@@ -22,7 +22,7 @@
  tim_governor_overlord_must_accept_tt: "[target_country.GetName] phải chấp thuận thì các hiệu ứng mới có hiệu lực"
  timurid_governor_no_demand_tt: "Sẽ không gửi yêu cầu nào đến [target_country.GetName]"
 
- flavor_tim_governor.4.title: "Yêu cầu từ [prev_country.GetName]"
+ flavor_tim_governor.4.title: "Yêu cầu từ [prev_country.GetNameWithNoTooltip]"
  flavor_tim_governor.4.desc: "Gần đây, [prev_country.GetName] lâm vào cảnh khốn khó. Họ đã cầu viện chúng ta. Ta có thể giúp đỡ họ, đổi lại họ sẽ tiếp tục giữ chức vụ hiện tại thêm một thời gian."
  flavor_tim_governor.4.a: "Ta sẽ phái binh lính đến cho họ."
  flavor_tim_governor.4.b: "Họ sẽ nhận được số vàng mình mong muốn."
@@ -58,7 +58,7 @@
  flavor_tim_governor.8.b: "Mối thù báo phục này liệu có đáng giá?"
 
  flavor_tim_governor.9.title: "[target_country.GetGovernment.GetRulerTitle] mới"
- flavor_tim_governor.9.desc: "Sau khi quân chủ của chúng ta qua đời, [target_country.GetName] đã có một người cai trị mới. Dù sự kiện này không gây ra nhiều bất ổn, những cơ hội mới để giành lấy [target_country.GetNameWithNoTooltip] đã xuất hiện. Chỉ dựa vào nguồn lực từ [target_area.GetName], đây sẽ là một chiến dịch đầy rủi ro. Thế nhưng, nỗi lưu đày mà dân chúng phải chịu đựng vẫn chưa phai nhạt; mối thù này chỉ có thể được giải quyết khi [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] nắm quyền kiểm soát toàn bộ [target_country.GetFlavorRank] của [target_country.GetAdjectiveWithNoTooltip]."
+ flavor_tim_governor.9.desc: "Sau khi quân chủ của chúng ta qua đời, [target_country.GetName] đã có một người cai trị mới. Dù sự kiện này không gây ra nhiều bất ổn, những cơ hội mới để giành lấy [target_country.GetNameWithNoTooltip] đã xuất hiện. Chỉ dựa vào nguồn lực từ [target_area.GetName], đây sẽ là một chiến dịch đầy rủi ro. Thế nhưng, nỗi lưu đày mà dân chúng phải chịu đựng vẫn chưa phai nhạt; mối thù này chỉ có thể được giải quyết khi [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] nắm quyền kiểm soát toàn bộ [target_country.GetAdjectiveWithNoTooltip] [target_country.GetFlavorRank]."
  flavor_tim_governor.9.a: "Tiến về [target_country.GetCapital.GetNameWithNoTooltip]!"
  flavor_tim_governor.9.a.entry: "Tiến về kinh đô!"
  flavor_tim_governor.9.b: "Vẫn chưa phải thời cơ."
@@ -71,16 +71,16 @@
  flavor_tim_governor.10.b.entry: "Hành quyết người ấy để đổi lấy chút ân huệ."
 
  flavor_tim_governor.11.title: "Cai trị hiệu quả tại [target_area.GetNameWithNoTooltip]"
- flavor_tim_governor.11.desc: "Nhờ những chính sách hiệu quả mà [target_character.GetName] áp dụng tại [target_area.GetName], vùng đất này nay đang thịnh vượng. Đường phố [ROOT.GetCountry.GetCapital.GetName] giờ đây tràn ngập những thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cần mẫn và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] an cư. Ta có thể tiếp tục đầu tư vào nơi này, hoặc thu hưởng những thành quả hiện tại."
+ flavor_tim_governor.11.desc: "Nhờ những chính sách hiệu quả mà [target_character.GetName] áp dụng tại [target_area.GetName], vùng đất này nay đang thịnh vượng. Đường phố [ROOT.GetCountry.GetCapital.GetName] giờ đây tràn ngập những thành viên [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cần mẫn và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] an cư dưới sự cai quản của [target_character.GetHerHis]. Ta có thể tiếp tục đầu tư vào nơi này, hoặc thu hưởng những thành quả hiện tại."
  flavor_tim_governor.11.a: "Hãy chi thêm để thịnh vượng hơn nữa."
  flavor_tim_governor.11.b: "Thay vì tiêu vàng, hãy tận hưởng tình thế hiện tại."
- timurid_governor_increase_prosperity_and_satisfaction_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ nhận [ShowNamedValue('prosperity_weak_bonus')|+=2%] [prosperity|e] và dân cư tại đó sẽ nhận [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
+ timurid_governor_increase_prosperity_and_satisfaction_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ nhận [ShowNamedValue('prosperity_weak_bonus')|+=2%] [prosperity|e] và [pops|e] tại đó sẽ nhận [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
 
- flavor_tim_governor.12.title: "Chính sách của thống đốc phản tác dụng tại [target_area.GetName]"
+ flavor_tim_governor.12.title: "Chính sách của thống đốc phản tác dụng tại [target_area.GetNameWithNoTooltip]"
  flavor_tim_governor.12.desc: "Những chính sách gần đây do [target_character.GetName] ban hành đã phản tác dụng. Thay vì mang lại sự thịnh vượng như [target_character.GetSheHe] kỳ vọng, chúng lại khiến năng suất của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] suy giảm. Tuy vậy, vẫn chưa quá muộn; ta có thể thử bãi bỏ một số chính sách, dù điều đó có thể gây bất ổn trong [ROOT.GetCountry.GetName]."
  flavor_tim_governor.12.a: "Gieo nhân nào, gặt quả nấy."
  flavor_tim_governor.12.b: "Hãy nhanh chóng bãi bỏ chúng."
- timurid_governor_decrease_prosperity_and_satisfaction_in_area_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ mất [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e] và dân cư tại đó sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+ timurid_governor_decrease_prosperity_and_satisfaction_in_area_tt: "Mọi [location|e] thuộc quyền sở hữu trong [target_area.GetName] sẽ mất [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e] và [pops|e] tại đó sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_tim_governor.13.title: "Phát triển cảng tại [target_location.GetNameWithNoTooltip]"
  flavor_tim_governor.13.desc: "Chức vụ thống đốc của [target_character.GetName] đã đem lại sự thịnh vượng cho cảng [target_location.GetName]. Thương nhân từ khắp [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetName] đổ về, khiến [target_location.GetRank.GetName] có lẽ trở thành một trong những hải cảng lớn nhất toàn cõi [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetFlavorRank]."
