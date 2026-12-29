@@ -324,3 +324,16 @@ Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dư�
 | Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
 | Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
 
+## 58. Quyết định thuật ngữ – Achaea flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_ach_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt theo ngữ cảnh lịch sử Đế quốc Latin, Công quốc Achaea và các tranh chấp quyền cai trị tại Hy Lạp:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Titular | **Trên danh nghĩa** khi chức vị hoặc quyền cai trị chỉ còn được duy trì về mặt danh nghĩa, không đồng nghĩa với quyền lực thực tế. |
+| Titular Emperor | **Hoàng đế trên danh nghĩa** khi chỉ người vẫn giữ tước hiệu Hoàng đế nhưng không còn thực quyền tương ứng. |
+| Titular Empire | **Đế chế trên danh nghĩa** khi chỉ thực thể đế chế tồn tại chủ yếu qua tước hiệu và yêu sách kế thừa. |
+| Latin Empire | **Đế quốc Latin** khi chỉ thực thể chính trị lịch sử hình thành sau cuộc Thập tự chinh thứ tư. |
+| Catalan Company | **Đại đội Catalan** khi chỉ lực lượng quân sự đánh thuê người Catalan hoạt động tại Hy Lạp; không dịch thành công ty thương mại. |
+| Domain | **Lãnh địa** khi chỉ vùng đất thuộc quyền cai trị hoặc quyền sở hữu của một quân chủ/chủ thể; không mặc định là một đơn vị hành chính. |
+| Frankish yoke | **Ách thống trị của người Frank** trong cách diễn đạt mang sắc thái chính trị về sự cai trị của người Frank. |
