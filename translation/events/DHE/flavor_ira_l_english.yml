@@ -76,8 +76,8 @@
  flavor_ira.16.a: "Đỉnh cao của văn hóa và mỹ thuật [ROOT.GetCountry.GetAdjectiveWithNoTooltip]!"
  flavor_ira.16.a.entry: "Đỉnh cao của văn hóa và mỹ thuật nước ta!"
 
- flavor_ira.17.title: "Đồ sứ lam trắng [target_country.GetAdjectiveWithNoTooltip]"
+ flavor_ira.17.title: "Đồ sứ lam trắng [target_country.GetAdjectiveWithNoTooltip] [ShowGoodsNameWithNoTooltip('porcelain')]"
  flavor_ira.17.entry: "Đồ sứ lam trắng Đông Á"
- flavor_ira.17.desc: "Thành công mang lại của cải, mà của cải thường đi cùng uy thế, tính chính danh và quyền lực. Vì lẽ đó, nhiều thương nhân ưa phiêu lưu của ta đã xuôi ngược đến những cung điện huyền thoại của [target_country.GetLongName], rồi trở về triều đình và các thương trường với đủ loại hàng dệt cùng vật liệu ngoại quốc kỳ lạ nhưng đẹp đến mê hoặc. Trong số ấy, món đồ sứ lam trắng do [target_character.GetName] dành tặng riêng cho [root_character.GetName] là vật phẩm quý giá. Thứ [ShowGoodsNameWithNoTooltip('porcelain')] này chắc chắn sẽ tô điểm lăng tẩm và cung điện của ta, đem lại vẻ chính danh cùng địa vị mới!"
+ flavor_ira.17.desc: "Thành công mang lại của cải, mà của cải thường đi cùng uy thế, tính chính danh và quyền lực. Vì lẽ đó, nhiều thương nhân ưa phiêu lưu của ta đã xuôi ngược đến những cung điện huyền thoại của [target_country.GetLongName], rồi trở về triều đình và các thương trường với đủ loại hàng dệt cùng vật liệu ngoại quốc kỳ lạ nhưng đẹp đến mê hoặc. Trong số ấy, món [ShowGoodsName('porcelain')] lam trắng được dành riêng cho [root_character.GetName] làm quà tặng bởi [target_character.GetName] là vật phẩm quý giá. Thứ [ShowGoodsNameWithNoTooltip('porcelain')] này chắc chắn sẽ tô điểm lăng tẩm và cung điện của ta, đem lại vẻ chính danh cùng địa vị mới!"
  flavor_ira.17.a: "Một vật phẩm xứng đáng với [root_country.GetGovernment.GetRulerTitle]."
  flavor_ira.17.a.entry: "Một vật phẩm xứng đáng với quân chủ."
