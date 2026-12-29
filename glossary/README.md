@@ -309,3 +309,18 @@ Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ 
 | Bestowed to the heir | **Trao cho người kế vị** khi tước hiệu được ban/truyền cho người kế vị. |
 
 Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
+
+## 9. Quyết định thuật ngữ – Hansa flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử và thiết chế của Hansa:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Hansa | **Hansa** – tên riêng của liên minh/thực thể thương mại; giữ nguyên. |
+| Hanseatic League | **Liên minh Hanse** – tên gọi đầy đủ của liên minh các thành thị thương mại. |
+| Tagfahrt | **Hội nghị Hansa** – cuộc hội nghị trung tâm có sự tham dự của các thành viên liên minh. |
+| Ratssendeboten | **Sứ giả hội đồng thành thị** – đại diện do các cộng đồng thành viên cử đến hội nghị để trình bày lập trường và đồng thuận địa phương. Giữ nguyên dạng gốc khi được dùng như danh xưng trong ngoặc nghiêng ở source. |
+| Einung | **Nguyên tắc đồng thuận** – truyền thống Hạ Saxon về việc hình thành đồng thuận trong nghị bàn; không dịch thành một cơ quan hay hội nghị. |
+| Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
+| Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
+
