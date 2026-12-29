@@ -274,4 +274,52 @@ l_vietnamese:
  flavor_eth.240.c: "Hãy lập một thành phố mới tại nơi này."
  flavor_eth.240.d: "Tại đây, ta sẽ dựng nên một thành phố mới cùng nhà thờ xứng đáng với Người."
  can_revoke_double_sabbath_tt: "Đẳng cấp Giáo sĩ có thế lực gấp đôi Đẳng cấp Nông dân, hoặc Đẳng cấp Nông dân có thế lực dưới 10%"
+ flavor_eth_250_shared: "Thỉnh cầu nghệ nhân"
+
+ flavor_eth.250.title: "$flavor_eth_250_shared$"
+ flavor_eth.250.entry: "$flavor_eth.250.title$"
+ flavor_eth.250.desc: "Dù văn hóa [ROOT.GetCountry.GetCulture.GetName] đã góp phần tạo nên nhiều công trình lớn lao tại [ROOT.GetCountry.GetName], đôi khi ta vẫn cần đến sự trợ giúp từ bên ngoài. [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề nghị ta thỉnh cầu [target_country.GetName] cử các nghệ nhân đến giúp sức."
+ flavor_eth.250.a: "Dù có phương hại đến văn hóa [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip], tiến bộ vẫn quan trọng hơn."
+ flavor_eth.250.a.entry: "Dù có phương hại đến văn hóa của ta, tiến bộ vẫn quan trọng hơn."
+ flavor_eth.250.b: "Ta có thể tự lo liệu mà không cần đến họ."
+ eth_target_country_must_accept_tt: "[target_country.GetName] phải chấp thuận thì các hiệu quả mới được thực thi"
+
+ flavor_eth.251.title: "$flavor_eth_250_shared$"
+ flavor_eth.251.entry: "$flavor_eth.251.title$"
+ flavor_eth.251.desc: "Các sứ giả từ [target_country2.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta, thỉnh cầu một số nghệ nhân sang phục vụ tại [target_country2.GetFlavorRank] của họ."
+ flavor_eth.251.a: "Hãy cử một số người sang đó."
+ flavor_eth.251.b: "Đuổi đám ăn mày này về đi."
+
+ flavor_eth_260_shared: "Bí mật của Naft"
+
+ flavor_eth.260.title: "$flavor_eth_260_shared$"
+ flavor_eth.260.entry: "$flavor_eth.260.title$"
+ flavor_eth.260.desc: "Dù đã nhiều lần xung đột với các quốc gia [ShowReligionGroupAdjective('muslim')], điều đó không có nghĩa là ta không thể học hỏi từ họ. Một phát minh hiếm có của họ, chất naft, đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Triều đình nay muốn thuê các cố vấn từ [target_country.GetName] để truyền dạy bí quyết chế tạo và sử dụng thứ chất này trong quân đội."
+ flavor_eth.260.a: "Hãy thỉnh cầu họ."
+ flavor_eth.260.b: "Ta không cần đến những phát minh của họ."
+ eth_no_offer_tt: "Sẽ không có lời đề nghị nào được gửi đến [target_country.GetName]"
+
+ flavor_eth.261.title: "$flavor_eth_260_shared$"
+ flavor_eth.261.entry: "$flavor_eth.261.title$"
+ flavor_eth.261.desc: "[target_country2.GetName] đã đề nghị trả cho ta một khoản tiền để mua một số binh khí của ta, cụ thể là chất naft. Ta có thể chấp thuận, nhưng như vậy cũng đồng nghĩa với việc họ có thể sử dụng thứ vũ khí ấy để chống lại ta."
+ flavor_eth.261.a: "Việc ấy chẳng thể nào phản tác dụng."
+ flavor_eth.261.b: "Chúng sẽ không có được binh khí của ta!"
+
+ flavor_eth_270_title_common: "[target_character2.GetNameWithNoTooltip] nổi dậy"
+
+ flavor_eth.270.title: "$flavor_eth_270_title_common$"
+ flavor_eth.270.entry: "Người cai trị IFA nổi dậy"
+ flavor_eth.270.desc: "Do dân cư theo [ShowReligionGroupAdjective('muslim')] tại [ROOT.GetCountry.GetName] ngày càng đông đảo, vị thống đốc vùng đất này là [target_character2.GetName], một tín đồ [ShowReligionGroupNameWithNoTooltip('muslim')], đang muốn nổi dậy chống lại [GetCountry('ETH').GetName]. [target_character2.GetSheHe|U] đã sẵn sàng cầm gươm chống lại kẻ thù của mình."
+ flavor_eth.270.a: "Ta sẽ giành lấy độc lập."
+ flavor_eth.270.b: "Cuộc nổi dậy này không đáng để tiến hành."
+
+ flavor_eth.271.title: "$flavor_eth_270_title_common$"
+ flavor_eth.271.desc: "[target_character2.GetName] thuộc [target_country.GetName] đã tuyên bố vùng đất của [target_character2.GetHerHis] độc lập khỏi quyền cai trị của ta, đồng thời công bố [ShowReligionGroupName('muslim')] là tôn giáo chính thức của vùng này."
+ flavor_eth.271.a: "Ta quyết không để chúng thoát khỏi quyền cai trị!"
+ flavor_eth.271.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+ flavor_eth.271.b.entry: "$common_string_nothing_we_can_do_about_it$"
+
+ variable_tt_portuguese_embassy: "Đại sứ quán Bồ Đào Nha được thành lập tại Ethiopia"
+ variable_tt_not_eth_autonomous_church: "Giáo hội Chính thống Ethiopia chưa được tự trị khỏi Alexandria"
+ variable_tt_not_abandoned_stele_construction: "Việc dựng bia đá tại Aksum chưa bị đình chỉ"
 
