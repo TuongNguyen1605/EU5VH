@@ -1,0 +1,23 @@
+l_vietnamese:
+ flavor_eth.10.title: "[pero_covilha.GetNameWithNoTooltip]"
+ flavor_eth.10.entry: "Pêro da Covilhã"
+ flavor_eth.10.desc: "Một người lạ vừa đặt chân lên bờ cõi của chúng ta, nhưng không đi theo tuyến đường qua [ShowAreaName('red_sea_area')] mà ngoại nhân thường dùng để đến đây. Người ấy nói mình thuộc một đoàn thám hiểm từ phương nam, một hải trình mà theo những gì chúng ta biết, chưa từng có ai thực hiện trước đó. Người ấy mang theo lời chào từ những quân vương Kitô giáo đồng đạo, dù cách cầu nguyện của họ khác hẳn những gì chúng ta từng chứng kiến. Chúng ta nên đối đãi với người này ra sao?"
+ flavor_eth.10.a: "Trọng đãi y, nhưng không cho phép rời đi!"
+ flavor_eth.10.a.desc: "Chẳng bao lâu nữa, sẽ có thêm sứ giả từ [GetCountry('POR').GetName] đến đây."
+ flavor_eth.10.b: "Trục xuất y!"
+
+ flavor_eth.20.title: "Sứ bộ đã đến!"
+ flavor_eth.20.entry: "$flavor_eth.20.title$"
+ flavor_eth.20.desc: "[francisco_alvares.GetName], đại diện cho chính quốc gia từng phái sứ giả trước đó, mong muốn bàn bạc về những việc mà hai chính thể chúng ta có thể cùng nhau thực hiện. Ông nói mình đang tìm kiếm một vị #italic Prester John#!, và dường như quốc gia chúng ta chính là nơi ông muốn tìm đến. Chúng ta có nên bắt đầu bang giao hay không?"
+ flavor_eth.20.a: "Cầu viện chống lại [GetCountry('MAM').GetNameWithNoTooltip]!"
+ flavor_eth.20.a.entry: "Cầu viện chống lại $MAM$!"
+ flavor_eth.20.tt: "Sẽ gửi lời thỉnh cầu viện trợ quân sự đến [GetCountry('POR').GetName]"
+ flavor_eth.20.b: "Đề nghị trao đổi văn hóa chăng?"
+ flavor_eth.20.c: "Có lẽ nên xúc tiến một hiệp định thương mại?"
+
+ flavor_eth.21.title: "Prester John?"
+ flavor_eth.21.desc: "Vị [GetCountry('ETH').GetGovernment.GetRulerTitle] của [GetCountry('ETH').GetName], người có thể chính là vị Prester John huyền thoại, dường như đang lâm vào cảnh khốn cùng và khẩn khoản cầu xin chúng ta giúp [GetCountry('ETH').GetGovernment.GetRuler.GetHerHim] khôi phục lãnh thổ của [GetCountry('ETH').GetGovernment.GetRuler.GetHerHis]. [GetCountry('ETH').GetGovernment.GetRuler.GetSheHe] đã phái một đại sứ tên là [scope_mattheus.GetName]. [scope_mattheus.GetNameWithNoTooltip] là một tín đồ Kitô giáo, tuy thuộc một giáo phái mà chúng ta chưa từng biết đến, và đang khẩn cầu chúng ta khôi phục những lãnh địa chính đáng của chủ nhân mình. Thế nhưng, thế lực của [GetCountry('MAM').GetAdjective] vẫn là mối đe dọa, và việc này dường như là một canh bạc lớn để đổi lấy lợi ích chưa rõ ràng. Chúng ta có nên giúp [scope_mattheus.GetNameWithNoTooltip] hay không?"
+ flavor_eth.21.a: "Deus Vult!"
+ opinion_military_aid: "Viện trợ quân sự"
+ flavor_eth.21.b: "Ta cứ ngỡ Prester John sẽ giúp chúng ta, chứ đâu phải ngược lại?"
+ opinion_refused_military_aid: "Từ chối viện trợ"
