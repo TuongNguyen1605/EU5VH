@@ -112,6 +112,6 @@
  
  flavor_mch.19.title: "Tiếp nhận bản sắc mới"
  flavor_mch.19.entry: "$flavor_mch.19.title$"
- flavor_mch.19.desc: "Dẫu nguồn gốc [ShowCultureGroupName('jurchen_group')] là niềm tự hào của nhiều người trong chúng ta, không thể phủ nhận rằng việc dựng lập [ROOT.GetCountry.GetAdjective] [GetInternationalOrganization('middle_kingdom').GetName] có quá khứ thần phục người [ShowCultureGroupName('chinese_group')], một nỗi hổ thẹn lớn lao. Vì vậy, có đề nghị xóa bỏ quá khứ ấy và thay vào đó tiếp nhận bản sắc mới với danh xưng $MCH$."
+ flavor_mch.19.desc: "Dẫu nguồn gốc [ShowCultureGroupName('jurchen_group')] là niềm tự hào của nhiều người trong chúng ta, không thể phủ nhận rằng [ROOT.GetCountry.GetAdjective] [GetInternationalOrganization('middle_kingdom').GetName] từng có quá khứ là nước phụ thuộc người [ShowCultureGroupName('chinese_group')], một điều đáng hổ thẹn. Vì vậy, có đề nghị xóa bỏ quá khứ ấy và thay vào đó tiếp nhận bản sắc mới với danh xưng $MCH$."
  flavor_mch.19.a: "Nguồn gốc [ShowCultureGroupNameWithNoTooltip('jurchen_group')] của ta là mối đe dọa đối với tính chính danh."
  flavor_mch.19.b: "Ta sẽ không để truyền thống của mình bị bôi nhọ."
