@@ -324,3 +324,13 @@ Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dư�
 | Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
 | Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
 
+
+
+## Quyết định thuật ngữ – Mutapa và Rozvi flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_zmw_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh chính trị – xã hội của Mutapa và Rozvi:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Council of Senior Wives | **Hội đồng các Lão Phu nhân**; chỉ hội đồng gồm các phu nhân có địa vị cao trong hoàng gia, được đề xuất tham gia trực tiếp vào việc nghị bàn và chính quyền. |
+| Conqueror of Man | **Người chinh phục xứ Man**; danh hiệu mà Nyatsimba Mutota dự định tự xưng, giữ sắc thái tước hiệu chinh phục thay vì diễn giải trừu tượng thành “nhân thế”. |
