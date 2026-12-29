@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_ira.1.title: "Cải cách của [target_character.GetNameWithNoTooltip]"
  flavor_ira.1.entry: "Những cuộc cải cách của một vị quân chủ Ba Tư"
- flavor_ira.1.desc: "[target_character.GetName] đã chứng tỏ bản lĩnh của một người thống nhất [ShowRegionName('persia_region')]. Tuy nhiên, cuộc chinh phục vùng đất này của người [ShowCultureName('mongolian_culture')], dẫn đến sự hình thành [GetInternationalOrganizationType('ilkhanate').GetName], cùng những cuộc xâm lăng khác từ bên ngoài, đã cho thấy [target_country.GetLongName] cần tiến hành những cải cách sâu rộng nếu muốn [target_country.GetFlavorRank] trường tồn với thời gian."
+ flavor_ira.1.desc: "[target_character.GetName] đã chứng tỏ [target_character.GetHerHis] bản lĩnh khi thống nhất [ShowRegionName('persia_region')]. Tuy nhiên, cuộc chinh phục vùng đất này của người [ShowCultureName('mongolian_culture')], dẫn đến sự hình thành [GetInternationalOrganizationType('ilkhanate').GetName], cùng những cuộc xâm lăng khác từ bên ngoài, đã cho thấy [target_country.GetLongName] cần tiến hành những cải cách sâu rộng nếu muốn [target_country.GetFlavorRank] trường tồn với thời gian."
  flavor_ira.1.a: "Hãy tập trung tái thiết các thành thị."
  flavor_ira.1.b: "Quân đội đang hết sức cần được cải tổ."
  flavor_ira.1.c: "Cải tổ toàn diện luật pháp quốc gia."
@@ -18,7 +18,7 @@
 
  flavor_ira.3.title: "Cố vấn từ phương Tây"
  flavor_ira.3.entry: "$flavor_ira.3.title$"
- flavor_ira.3.desc: "Hai lữ khách từ phương xa đã đến [root_country.GetGovernment.GetCourtTitle] của ta. Họ tự xưng là [root_country.Custom('GetSiblings')] thuộc dòng tộc [first_sibling.GetDynasty.GetName], đồng thời thuật lại những tiến bộ kỹ thuật tại [ShowContinentName('europe')]. Trong khi [second_sibling.GetName] không định lưu lại mà chỉ mong thiết lập quan hệ thương mại giữa [root_country.GetName] và [target_country.GetName], [first_sibling.GetName] đề nghị đem tài năng của mình ra phụng sự ta — dĩ nhiên, để đổi lấy vàng bạc."
+ flavor_ira.3.desc: "Hai lữ khách từ phương xa đã đến [root_country.GetGovernment.GetCourtTitle] của ta. Họ tự xưng thuộc dòng tộc [first_sibling.GetDynasty.GetName], là [root_country.Custom('GetSiblings')], đồng thời thuật lại những tiến bộ kỹ thuật tại [ShowContinentName('europe')]. Trong khi [second_sibling.GetName] không định lưu lại mà chỉ mong thiết lập quan hệ thương mại giữa [root_country.GetName] và [target_country.GetName], [first_sibling.GetName] đề nghị đem tài năng của mình ra phụng sự ta — dĩ nhiên, để đổi lấy vàng bạc."
  flavor_ira.3.historical_info: "$rank_kingdom_persian_ruler_male$ $abbas_the_great$ hết sức ngưỡng mộ tài nghệ quân sự của người Tây Âu và sẵn lòng tiếp đón các nhà truyền giáo Kitô giáo đến lãnh địa mình, thậm chí còn giả vờ như bản thân sắp cải đạo. Cuối cùng, $rank_kingdom_persian_ruler_male$ đã chiêu mộ được hai người Anh — Anthony và Robert Sherley — để cải tổ quân đội và hải quân Ba Tư. Thành quả nhanh chóng xuất hiện. 'Abbās chiếm Bahrain từ tay người Bồ Đào Nha và cướp phá căn cứ của họ tại Hormuz."
  flavor_ira.3.a: "Thuê vị cố vấn người [first_sibling.GetCulture.GetNameWithNoTooltip]."
  flavor_ira.3.a.entry: "Thuê cố vấn của họ."
@@ -26,7 +26,7 @@
 
  flavor_ira.4.title: "Biến động chính trị"
  flavor_ira.4.entry: "$flavor_ira.4.title$"
- flavor_ira.4.desc: "Dưới quyền cai trị của [great_ruler.GetName], [target_country.Custom('GetQizilbashEstateName')] đã được thu phục dưới sự giám sát chặt chẽ của [great_ruler.GetHerHis], rồi được sử dụng làm lực lượng chống lại kẻ thù của [target_country.GetName]. Thế nhưng, nay [target_character.GetName] đã nắm quyền kiểm soát [target_country.GetGovernment.GetCourtTitle] [target_country.GetAdjectiveWithNoTooltip], một lần nữa mở đường cho xung đột giữa các bộ tộc."
+ flavor_ira.4.desc: "Dưới quyền cai trị của [great_ruler.GetName], [target_country.Custom('GetQizilbashEstateName')] đã được thu phục dưới sự giám sát chặt chẽ của [great_ruler.GetHerHis], rồi được sử dụng làm lực lượng chống lại kẻ thù của [target_country.GetName]. Thế nhưng, nay [target_character.GetName] đã nắm quyền kiểm soát [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetCourtTitle], một lần nữa mở đường cho xung đột giữa các bộ tộc."
  flavor_ira.4.historical_info: "Quyền lực Safavid dựa trên các chiến binh bộ tộc $qizilbash$ tại Tiểu Á, lực lượng từng đánh bại Aq Qoyunlu. Tuy nhiên, các thị tộc tranh giành quyền kiểm soát $rank_kingdom_persian_ruler_male$. Dưới thời $abbas_the_great$, họ bị kiềm chế nghiêm ngặt; nhưng sau khi ông qua đời, Ba Tư lại chìm trong những cuộc tranh chấp nội bộ giữa họ. Cuối cùng, thế lực của họ suy yếu, song đến thế kỷ XVIII, họ chỉ bị thay thế bởi những lãnh chúa quân sự nổi loạn từ Afghanistan và Baluchistan."
  flavor_ira.4.a: "Cứ để các thị tộc tự tranh đấu."
  flavor_ira.4.b: "Ta phải kiềm chế các thị tộc trước khi tình hình vượt khỏi tầm kiểm soát."
