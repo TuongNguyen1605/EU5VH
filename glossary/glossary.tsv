@@ -348,7 +348,7 @@ Incense (goods)	Hương trầm
 Wild Game (goods)	Thú săn	
 Liquor (goods)	Rượu mạnh	
 Dyes (goods)	Phẩm nhuộm	
-Slaves (goods)	Nô lệ	
+Slaves (goods)	Nô lệ
 Columbian Exchange	Trao đổi Colombo	
 Old World	Cựu Thế giới	
 New World	Tân Thế giới	
@@ -381,7 +381,7 @@ Authority (political power)	Quyền lực
 Unsanctioned Raid	Cuộc càn quét trái phép	
 Power Base	Cơ sở quyền lực	
 Restore Order	Lập lại trật tự	
-Slave Center	Trung tâm buôn bán nô lệ	
+Slave Center	Trung tâm buôn bán nô lệ
 Lord of the Seas	Chúa tể biển cả	
 Respect our flag	Tôn trọng quốc kỳ	
 Skirmish	Cuộc đụng độ	
@@ -450,7 +450,8 @@ Dogaressa	Nữ Tổng trấn
 Viceroy	Phó vương	
 Vicereine	Nữ phó vương	
 Governor	Thống đốc	
-Governess	Nữ gia sư	
+Governess	Nữ thống đốc	
+Governess (private tutor)	Nữ gia sư	
 Consul	Chấp chính quan	
 Consuless	Nữ Chấp chính quan	
 President	Tổng thống	
