@@ -5,7 +5,7 @@
  noble_marriage.1.b: "Một quý tộc tầm thường sao có thể trở thành [ROOT.GetCountry.GetGovernment.GetConsortTitle]?"
 
  noble_marriage.2.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] tương lai!"
- noble_marriage.2.desc: "Vì [ROOT.GetCountry.GetGovernment.GetHeirTitle] của chúng ta vẫn chưa thành hôn, giới quý tộc đã bày tỏ mối lo về sự kế tục của vương triều. Một trong những quý tộc quyền thế nhất, [target.GetDynasty.GetDynastyHead.GetName], đã đề nghị [ROOT.GetCountry.GetGovernment.GetHeirTitle] kết duyên cùng [target.GetName]."
+ noble_marriage.2.desc: "Vì [ROOT.GetCountry.GetGovernment.GetHeirTitle] của ta vẫn chưa thành hôn, giới quý tộc đã bày tỏ mối lo về sự kế tục của vương triều. Một trong những quý tộc quyền thế nhất, [target.GetDynasty.GetDynastyHead.GetName], đã đề nghị [ROOT.GetCountry.GetGovernment.GetHeirTitle] kết duyên cùng [target.GetName]."
  noble_marriage.2.a: "Đây quả là một giải pháp thỏa đáng!"
  noble_marriage.2.b: "Đây là một sự xúc phạm đối với [ROOT.GetCountry.GetGovernment.GetHeirTitle] của ta."
 
