@@ -17,7 +17,7 @@
  flavor_zmw.2.b: "Chúng ta sẽ nghiền nát kẻ tiếm vị ngông cuồng này."
  flavor_zmw.2.historical_info: "Đế chế Rozvi hình thành tại những vùng đất quanh Butua, một trong các tỉnh thuộc Vương quốc Mutapa. Dưới sự lãnh đạo của Dombo Changamire, người Rozvi đã giành chiến thắng quyết định trước sự hiện diện của người Bồ Đào Nha tại Zimbabwe vào năm 1660 và lập nên triều đại cai trị cao nguyên Zimbabwe."
  rozwi_rebels: "Cuộc nổi dậy của $RZW$"
- rozwi_rebels_joining: "Toàn bộ [pops|e] [ShowPopTypeName('peasants')] tại [ShowProvinceDefinitionName('shangani_province')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và gia nhập [target_rozwi_rebels.GetName]."
+ rozwi_rebels_joining: "Toàn bộ [ShowPopTypeName('peasants')] [pops|e] tại [ShowProvinceDefinitionName('shangani_province')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và gia nhập [target_rozwi_rebels.GetName]."
 
  flavor_zmw.3.title: "[ShowGovernmentReformNameWithNoTooltip('zmw_council_of_senior_wives')]"
  flavor_zmw.3.entry: "Hội đồng các Lão Phu nhân"
@@ -30,11 +30,11 @@
  flavor_zmw.1000.entry: "$flavor_zmw.1000.title$"
  flavor_zmw.1000.desc: "Vùng lõi của [target_country.GetName] tập trung quanh [target_location.GetRank.GetName] [target_location.GetName]. Thế nhưng, những tài nguyên quý giá như [ShowGoodsName('salt')] đang dần cạn kiệt. [target_character.GetName] đã ban bố lời hiệu triệu, yêu cầu tất cả những ai muốn tìm kiếm vận hội phiêu lưu lập tức trình diện tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] để khai khẩn những vùng đất lân cận còn hoang sơ."
  flavor_zmw.1000.a: "Chúng ta cần mọi bàn tay trợ giúp có thể tìm được."
- flavor_zmw.1000.a.tt: "Chúng ta mở khóa [event|e] '#Y $flavor_zmw.1001.title$#!', sự kiện thu hút [courtiers|e] mới hằng năm nếu số lượng của họ thấp hơn 10"
+ flavor_zmw.1000.a.tt: "Chúng ta mở khóa '#Y $flavor_zmw.1001.title$#!' [event|e], sự kiện thu hút [courtiers|e] mới hằng năm nếu số lượng của họ thấp hơn 10"
 
  flavor_zmw.1001.title: "Những nhà phiêu lưu hưởng ứng lời hiệu triệu"
  flavor_zmw.1001.entry: "$flavor_zmw.1001.title$"
- flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [target_country.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] để [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
+ flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [target_country.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] của quốc gia này để [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
  flavor_zmw.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_zmw.1001.a.entry: "$common_string_brilliant$"
  flavor_zmw.1001.a.tt: "Một [character|e] mới xuất hiện tại [target_country.GetName]"
