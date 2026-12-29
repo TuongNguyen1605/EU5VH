@@ -1,0 +1,62 @@
+﻿l_english:
+ banu_al_wad: "Bānu 'Abd āl-Wād"
+ FATE_OF_TLEMCEN: "Số phận của [ShowLocationNameWithNoTooltip('tlemcen')]"
+
+ flavor_tle.1.title: "[target_war.GetNameWithNoTooltip]"
+ flavor_tle.1.desc: "[ShowRegionName('maghreb_region')] đang đứng trước bước ngoặt sinh tử — cuộc [target_siege.GetName] đang diễn ra quyết liệt, trong khi quân tiếp viện của [tle_scope.GetAdjective] sắp kéo đến. Bởi vậy, vận mệnh của [ShowSubContinentName('north_africa')] có thể được định đoạt chỉ trong vài ngày tới. Liệu [target_location.GetRank.GetName] có trụ vững trước [mor_ruler.GetName] và [mor_ruler.GetHerHis] [mor_scope.GetAdjective] quân đội, hay [target_location.GetName] sẽ thất thủ, định đoạt số phận của [tle_ruler.GetName] và [tle_ruler.GetHerHis] [tle_scope.GetFlavorRank]?"
+ flavor_tle.1.a: "Cầm vũ khí!"
+
+ tle_morrocan_tlemcen_war: "Nếu [target_location.GetName] bị [mor_scope.GetLongName] chiếm đóng trong cuộc [target_war.GetName], [mor_scope.GetName] sẽ có thể cưỡng ép biến [tle_scope.GetName] thành một [ShowSubjectTypeName('fiefdom')]"
+ tle_additional_warning: "Phải giải vây [target_siege.GetName] càng sớm càng tốt!"
+
+ flavor_tle.2.title: "Sự thất thủ của [target.GetNameWithNoTooltip]"
+ flavor_tle.2.desc: "[target.GetName], viên ngọc quý của [target.GetArea.GetName], cuối cùng đã khuất phục trước cuộc vây hãm của Ta và đầu hàng đạo quân hùng mạnh của Ta. Khi cổng thành mở ra, quân ta tràn vào [target.GetRank.GetName], tìm cách chiếm giữ thành nội, mong đoạt lấy chiến lợi phẩm và bắt giữ tù binh. Trong thành nội có nhiều thành viên thuộc dòng tộc [target_country.GetGovernment.GetAdjective], những người nhanh chóng bị binh sĩ của ta bắt giữ và giải đến trước các tướng lĩnh [from_country.GetAdjective]. Phải chăng đây chính là hồi kết của cuộc [target_war.GetName]?"
+ flavor_tle.2.a: "Đừng để dòng tộc [target_dynasty.GetNameWithNoTooltip] trở thành chướng ngại."
+ flavor_tle.2.b: "Tiến lên, hướng tới [ShowLocationNameWithNoTooltip('oran')]!"
+ TLE_once_truce_ends_zayyanid_pretenders_tt: "Khi [truce|e] với [target_country.GetName] kết thúc, họ sẽ có thể sử dụng [ShowDecisionName('zayyanid_pretenders_decision')] [decision|e], qua đó tuyên bố một cuộc [ShowCasusBelliName('cb_independence_war')] [war|e] đặc biệt"
+
+ flavor_tle.3.title: "$flavor_tle.2.title$"
+ flavor_tle.3.desc: "Kinh đô của [ROOT.GetCountry.GetFlavorRank] thân yêu của Ta, [target.GetName], đã rơi vào tay quân thù tàn bạo từ [from_country.GetLongName]. Bi kịch càng thêm chồng chất khi nhiều thành viên dòng tộc [target_dynasty.GetName] thân yêu của Ta đã bỏ mạng trong trận công thành.\n\nTai họa này gieo rắc làn sóng tuyệt vọng khắp [ROOT.GetCountry.GetLongName], khiến việc tiếp tục chiến tranh gần như trở thành điều bất khả. Bản thân những vụ thảm sát chưa đủ làm tê liệt quốc gia, nhưng sự mất lòng tin đối với giới lãnh đạo thì quả thực đã như vậy. Bị các đồng minh bộ tộc bỏ rơi, sĩ khí của Ta nay xuống đến mức thấp nhất; lại chẳng có phong trào kháng cự nào được tổ chức, cuộc [target_war.GetName] đành đi đến hồi kết."
+ flavor_tle.3.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ TLE_as_per_the_warning: "Ta đã không nghe theo lời cảnh báo, để [target.GetName] thân yêu rơi vào tay quân chiếm đóng. Dòng tộc [target_dynasty.GetName] đã bị thảm sát, và giờ đây Ta trở thành một [ShowSubjectTypeName('fiefdom')] của [from_country.GetName]."
+
+ zayyanid_pretenders_decision.title: "Đưa một vương tử thuộc [ShowDynastyNameWithNoTooltip('zayyanid_dynasty')] lên ngai"
+ zayyanid_pretenders_decision.desc: "Sự cai trị của [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetName] tệ nhất là chuyên quyền bạo ngược, còn ít ra cũng gây bất tiện cho [ROOT.GetCountry.GetLongName]. Hãy mời một vương tử thuộc [ShowDynastyName('zayyanid_dynasty')] trở lại trị vì, và đoàn kết toàn thể [ShowEstateTypeName('tribes_estate')] chống lại kẻ thù chung."
+ zayyanid_pretenders_decision.desc.entry: "Sự cai trị của tông chủ quả thực chuyên quyền bạo ngược. Điều ấy làm lung lay tận gốc địa vị ưu việt của các bộ tộc $banu_al_wad$. Hãy mời một vương tử thuộc [ShowDynastyName('zayyanid_dynasty')] trở lại trị vì, và đoàn kết toàn thể [ShowEstateTypeName('tribes_estate')] chống lại kẻ thù chung."
+ zayyanid_pretenders_decision.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ zayyanid_pretenders_decision.a.entry: "$common_string_great$"
+ zayyanid_prince_takes_over: "Một vương tử thuộc [ShowDynastyName('zayyanid_dynasty')] [dynasty|e] lên nắm quyền"
+ tle_has_no_truce_with_overlord: "Không có [truce|e] với [overlord|e]"
+
+ flavor_tle.4.title: "$flavor_tle.7.title$"
+ flavor_tle.4.desc: "Tình thế tại [from_country.GetName] mỗi ngày một thêm khó khăn, không thể duy trì lâu hơn. Nhiều kẻ tiếm vị thuộc dòng tộc [target_dynasty.GetName] đã rời nơi ẩn náu và tích cực tìm kiếm sự ủng hộ từ các bộ tộc [ShowCultureName('zenati')] trong vùng. Nếu không xoa dịu được các đẳng cấp địa phương, [target_location.GetName] có thể trở thành ổ phản loạn trong dân chúng, chấm dứt quyền bá chủ của Ta tại [ShowRegionName('maghreb_region')]. Liệu [target_country.GetName] có thể vượt qua cơn sóng dữ này?"
+ flavor_tle.4.a: "Ta phải lưu tâm đến những lời cảnh báo này."
+ tle_rules_for_zayyanid_pretenders: "Nếu [target_country.GetName] không giữ được lòng trung thành của [from_country.GetLongName] [subject_loyalty|e] ở mức trên #Y 30#! trong bất kỳ thời điểm nào của #Y 20#! năm tiếp theo, [from_country.GetName] sẽ có thể tuyên bố [ShowCasusBelliName('cb_independence_war')] [war|e] thông qua [ShowDecisionName('zayyanid_pretenders_decision')] [decision|e]"
+ tle_rules_part_two: "Nếu điều đó xảy ra, [from_country.GetName] sẽ nhận được những khoản tăng cường đáng kể cho sức mạnh quân sự, còn [target_country.GetName] sẽ phải chịu những điều sau:"
+
+ flavor_tle.5.title: "[ShowDynastyNameWithNoTooltip('zayyanid_dynasty')] trở lại [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]!"
+ flavor_tle.5.desc: "[target_character.GetName], kẻ tiếm vị ngai vàng [from_country.GetAdjective], vừa tiến vào [ROOT.GetCountry.GetCapital.GetName] giữa tiếng tung hô của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cùng các đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('tribes_estate')]. Hành động này chẳng khác nào một lời tuyên chiến công khai của [from_country.GetName] nhằm vào [target_country.GetLongName], quốc gia đã cai trị [ROOT.GetCountry.GetCapital.GetName] quá lâu. [target_character.GetShortNameWithNoTooltip] nhận được sự ủng hộ rộng khắp tại [from_country.GetNameWithNoTooltip], nhưng quan trọng hơn cả, người ấy đã giành được [ShowModifier('tle_zayyanid_tribe_support')]: sự hậu thuẫn của bộ tộc [ShowCultureName('zenati')] lớn mạnh nhất [ROOT.GetCountry.GetFlavorRank], cũng chính là bộ tộc quê hương của dòng tộc [target_dynasty.GetName].\n\nTa sẽ cho lũ [target_country.GetAdjectiveWithNoTooltip] khốn kiếp ấy biết ai mới là kẻ chiến thắng trong cuộc [target_war.GetName]!"
+ flavor_tle.5.a: "Vinh danh [ROOT.GetCountry.GetReligion.GetGodName]!"
+
+ zayyanid_pretender_effect: "Ta sẽ tuyên bố [ShowCasusBelliName('cb_independence_war')] với [overlord|e] của mình, đồng thời nhận thêm những lợi ích từ sự kiện sau:"
+
+ flavor_tle.6.title: "Nổi loạn tại [from_country.GetLongNameWithNoTooltip]!"
+ flavor_tle.6.desc: "Mọi nỗ lực tận tâm của Ta — ban đặc quyền, cử sứ đoàn ngoại giao, trao tặng lễ vật xa hoa, bổ nhiệm chức vị — đều hóa thành công cốc. Các bộ tộc tại [from_country.GetName] vẫn chọn ủng hộ kẻ chuyên quyền bạo ngược [target_character.GetName] thuộc dòng tộc [target_dynasty.GetName], thay vì nền cai trị nhân từ hơn của [target_country.GetAdjective].\n\nĐã vậy thì cứ thế đi! Hãy để chúng phải đối mặt với cơn thịnh nộ của quân đội Ta! Ta sẽ giáng hình phạt thiêng liêng của [ROOT.GetCountry.GetReligion.GetGodName] xuống đầu chúng và giành chiến thắng trong cuộc [target_war.GetName]!"
+ flavor_tle.6.a: "Quyền bá chủ của Ta tại [ShowRegionNameWithNoTooltip('maghreb_region')] quyết không thể bị lật đổ!"
+
+ flavor_tle.7.title: "Những kẻ tiếm vị thuộc dòng tộc [target_dynasty.GetNameWithNoTooltip]"
+ flavor_tle.7.entry: "Những kẻ tiếm vị thuộc [ShowDynastyNameWithNoTooltip('zayyanid_dynasty')]"
+ flavor_tle.7.desc: "Trong vài năm qua, nhiều thành viên còn sống sót của dòng tộc [target_dynasty.GetName] đã rời nơi ẩn náu, tìm cách tranh đoạt [target_location.GetName] cùng ngai vàng [from_country.GetAdjective]. Họ nhận được sự ủng hộ dè dặt từ dân chúng và [target_country.GetGovernment.GetEstateName('tribes_estate')], trong khi tình cảm của dân chúng đang dần nghiêng về phía họ. Nếu các tông chủ tại [target_country.GetLongName] tiếp tục làm trầm trọng thêm cuộc khủng hoảng ở [target_location.GetProvince.GetName], rất có thể dòng tộc [target_dynasty.GetNameWithNoTooltip] sẽ trở lại nắm quyền."
+ flavor_tle.7.a: "Điều này có thể mang lại lợi ích cho Ta."
+
+ flavor_tle.11.title: "Đã củng cố được lòng trung thành"
+ flavor_tle.11.desc: "Nhiều thập niên đã trôi qua kể từ khi [target_country.GetAdjective] khuất phục [from_country.GetName], và những lời đồn về sự trở lại của [ShowDynastyName('zayyanid_dynasty')] phần lớn đã lắng xuống. Dường như cuối cùng Ta đã chế ngự được [ShowCultureName('zenati')] [from_country.GetGovernment.GetEstateName('tribes_estate')] cùng bộ tộc $banu_al_wad$ đứng đầu trong số họ. Một khi các lãnh thổ ấy được sáp nhập, Ta sẽ mở ra một kỷ nguyên thịnh vượng mới cho [ShowRegionName('maghreb_region')]."
+ flavor_tle.11.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ tle_secured: "[from_country.GetName] sẽ không còn có thể nổi dậy thông qua [ShowDecisionName('zayyanid_pretenders_decision')]"
+
+ flavor_tle.13.title: "[ShowLocationNameWithNoTooltip('oran')] phát triển"
+ flavor_tle.13.entry: "$flavor_tle.13.title$"
+ flavor_tle.13.desc: "Nếu [target_location2.GetName] là cửa ngõ giao thương của Ta với [ShowScriptedGeographyName('sahara_desert_geography')], thì [target_location.GetName] chính là cánh cửa mở ra hoạt động thương mại với [ShowContinentName('europe')]. Không hải cảng nào có vai trò trọng yếu hơn cảng tại [target_location.GetNameWithNoTooltip], nơi kết nối chủ yếu giữa Ta và các đối tác hàng hải tại [ShowScriptedGeographyName('mediterranean_sea_geography')]. Có lẽ [target_location.GetRank.GetName] xứng đáng được hưởng thêm đặc quyền để củng cố thế lực của [target_estate.GetName] địa phương."
+ flavor_tle.13.a: "Một ý kiến tuyệt diệu!"
+ flavor_tle.13.b: "[target_location.GetNameWithNoTooltip] không xứng đáng được đối đãi đặc biệt."
