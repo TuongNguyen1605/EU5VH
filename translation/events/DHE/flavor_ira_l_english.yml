@@ -348,4 +348,12 @@
  flavor_ira.51.b.entry: "Hãy sử dụng các họa sĩ này để sáng tác cho toàn cõi."
  flavor_ira.51.c: "Các họa sĩ này sẽ phụng sự [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_ira.51.c.entry: "Các họa sĩ này sẽ phụng sự triều đình."
-
+ flavor_ira.1000.title: "[target_country.GetAdjectiveWithNoTooltip]-[root_country.GetAdjectiveWithNoTooltip] Rivalry"
+ flavor_ira.1000.entry: "Mối kình địch Ba Tư–Ottoman"
+ flavor_ira.1000.desc: "Từ thời cổ đại, các đế quốc [GetCountry('BYZ').GetName] và [GetCountry('ERA').GetName] đã nhiều lần giao tranh nhằm tranh giành quyền bá chủ tại [ShowSubContinentName('middle_east')]. Dường như lịch sử đang lặp lại, khi [root_character.GetName] của [root_country.GetLongName] và [target_character.GetName] của [target_country.GetLongName] cùng tranh giành một vùng địa lý. Quan hệ giữa hai quốc gia đang căng thẳng, và chỉ còn là vấn đề thời gian trước khi quân đội đôi bên chạm trán trên chiến trường..."
+ flavor_ira.1000.historical_info: "Quan hệ giữa Safavid và Ottoman luôn mang tính kình địch, cạnh tranh kể từ khi Đế quốc Safavid ra đời. Xung đột tôn giáo, cuộc tranh giành quyền bá chủ thương mại tại Trung Đông và mối đe dọa thường trực đối với nhau khiến hai bên không thể hòa giải. Kể từ trận Chaldiran năm 1514, hai đế quốc thuốc súng Hồi giáo đã tiến hành tổng cộng 11 cuộc chiến, và cuộc đối đầu chỉ khép lại bằng chiến thắng của Ba Tư trong Chiến tranh 1821–1823."
+ flavor_ira.1000.a: "Mối kình địch này là di sản của chúng ta..."
+ flavor_ira.1000.a.tt: "Chúng ta sẽ mở khóa thêm các [events|e] khiến quan hệ với [target_country.GetName] thêm đối địch"
+ flavor_ira.1000.b: "...nhưng đó không nhất thiết phải là định mệnh của chúng ta."
+ variable_strongest_beylik_variable_tt: "Chúng ta là beylik hùng mạnh nhất"
+ flavor_ira.1001.a: "Rồi sẽ đến lúc chúng phải cúi đầu trước chúng ta."
