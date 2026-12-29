@@ -59,7 +59,7 @@
 
  flavor_eth.70.title: "[ShowLocationNameWithNoTooltip('gonder')] — Kinh đô mới"
  flavor_eth.70.entry: "Gondar — Kinh đô mới"
- flavor_eth.70.desc: "[target_character.GetName] nhận thấy [target_character.GetHerselfHimself] ngày càng dành nhiều thời gian bên những tu viện quanh [ShowLocationName('lake_tana')]. Nhờ sự bảo trợ liên tục của [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thị trấn chợ nhỏ đã bắt đầu hình thành trong vùng và một số người đã gọi nơi đây là kinh đô thứ hai của [ROOT.GetCountry.GetFlavorRank].\n\nÝ tưởng ấy ngày càng được những người tin rằng việc lập một kinh đô cố định tại đây sẽ mở đường cho một di sản tâm linh và kiến trúc mới đón nhận."
+ flavor_eth.70.desc: "[target_character.GetName] nhận thấy [target_character.GetHerselfHimself] ngày càng dành nhiều thời gian bên những tu viện quanh [ShowLocationName('lake_tana')]. Nhờ sự bảo trợ liên tục của [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thị trấn chợ nhỏ đã bắt đầu hình thành trong vùng và một số người đã gọi nơi đây là kinh đô thứ hai của [ROOT.GetCountry.GetFlavorRank].\n\nÝ tưởng ấy ngày càng được những người tin rằng việc lập một kinh đô cố định tại đây sẽ mở đường cho một di sản tâm linh và kiến trúc mới ủng hộ."
  flavor_eth.70.a: "Hãy dựng kinh đô tại đây."
  flavor_eth.70.b: "Ta không được tự trói buộc mình vào một nơi."
 
