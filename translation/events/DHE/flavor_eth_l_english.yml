@@ -102,7 +102,7 @@
 
  flavor_eth.90.title: "Giám mục qua đời"
  flavor_eth.90.entry: "$flavor_eth.90.title$"
- flavor_eth.90.desc.a: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjectiveWithNoTooltip] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới là người nắm quyền. [target_ruler.GetName] của [target_country.GetNameWithNoTooltip] đã ráo riết theo đuổi chính sách cải đạo đối với các thần dân [ShowReligionName('sunni')] của [target_ruler.GetHerHis], đồng thời [target_ruler.GetSheHe] vẫn giam giữ vị sứ giả mà ta từng phái đến để khiển trách [target_ruler.GetHerHis] vào lần trước."
+ flavor_eth.90.desc.a: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjectiveWithNoTooltip] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới là người nắm quyền. [target_ruler.GetName] của [target_country.GetNameWithNoTooltip] đã ráo riết theo đuổi chính sách cải đạo đối với các thần dân [ShowReligionName('sunni')] của [target_ruler.GetHerHis], đồng thời [target_ruler.GetSheHe] vẫn giam giữ vị sứ giả mà ta từng phái đến để khiển trách [target_ruler.GetHerHis] trước đây."
  flavor_eth.90.desc.b: "Vị Giám mục của [target_country.GetName] đã qua đời, và Giáo hội [target_country.GetAdjectiveWithNoTooltip] đã thỉnh cầu vị Thượng phụ [ShowReligionAdjective('miaphysite')] tại [ShowLocationName('alexandria')] cử người kế nhiệm.\n\nDù Thượng phụ đã chọn được người kế nhiệm, đây sẽ là cơ hội tốt để gửi đi một thông điệp, đồng thời cho dân chúng [target_country.GetAdjectiveWithNoTooltip] thấy ai mới thực sự là người nắm quyền."
  flavor_eth.90.a: "Ngăn cản việc bổ nhiệm Giám mục mới."
  flavor_eth.90.b: "Ta không nên can thiệp vào những việc này."
@@ -247,8 +247,8 @@
  flavor_eth.201.d: "Tốt, giờ ta không còn phải bận tâm đến ông ấy."
 
  flavor_eth.202.title: "Bảy môn đồ của [ewostatewos.GetNameWithNoTooltip]"
- flavor_eth.202.desc: "Những người theo [ewostatewos.GetName], vị tu sĩ bất mãn, gần như đã tan tác trong thời gian thầy mình vắng mặt. Ta hầu như đã quên mất ông, đến nỗi sự trở về của họ cũng không được hay biết.\n\nTrong thời gian ấy, họ đã tái thiết tu viện cũ của ông và bắt đầu dựng nên những tu viện riêng. Phe phái tu trì mới này đã lấy tên là #italic Nhà [ewostatewos.GetNameWithNoTooltip]#!"
- house_of_ewostatewos_name: "Nhà Ewostatewos"
+ flavor_eth.202.desc: "Những người theo [ewostatewos.GetName], vị tu sĩ bất mãn, gần như đã tan tác trong thời gian thầy mình vắng mặt. Ta hầu như đã quên mất ông, đến nỗi sự trở về của họ cũng không được hay biết.\n\nTrong thời gian ấy, họ đã tái thiết tu viện cũ của ông và bắt đầu dựng nên những tu viện riêng. Phe phái tu trì mới này đã lấy tên là #italic Dòng tu [ewostatewos.GetNameWithNoTooltip]#!"
+ house_of_ewostatewos_name: "Dòng tu Ewostatewos"
  flavor_eth.202.a: "Cử giáo sĩ [anorewos.GetNameWithNoTooltip] đến gặp họ."
  flavor_eth.202.a.entry: "Cử giáo sĩ $name_anorewos$ đến gặp họ."
  flavor_eth.202.b: "Chúng dám chống lệnh [ROOT.GetCountry.GetGovernment.GetRulerTitle]! Không thể dung thứ lần thứ hai!"
@@ -264,10 +264,10 @@
  flavor_eth.203.b: "Kẻ nào xúc phạm sứ giả của ta cũng chính là xúc phạm ta. Hãy thiêu rụi tu viện!"
  flavor_eth.203.b.tt: "[ewostatewos.GetNameWithNoTooltip] trở thành người tử đạo, và tư tưởng của ông sẽ lan rộng ra ngoài các tu viện"
 
- flavor_eth.204.title: "Nhà [ewostatewos.GetNameWithNoTooltip]"
- flavor_eth.204.desc: "Ảnh hưởng của các tu viện thuộc #italic Nhà [ewostatewos.GetNameWithNoTooltip]#! ngày càng gia tăng, bởi giáo lý của họ phù hợp với truyền thống của người dân [ROOT.GetCountry.GetAdjective] hơn những giáo điều do Tòa Thượng phụ tại [ShowLocationName('alexandria')] áp đặt. Công cuộc giáo dục và cứu tế dành cho những người bên lề xã hội cũng giúp họ có được hình ảnh tốt đẹp trong mắt dân chúng.\n\nAbun của ta cảnh báo rằng tình trạng này không thể kéo dài. Nếu để dị giáo tiếp tục lan rộng, ta có thể bị Thượng phụ rút phép thông công; tệ hơn nữa, [ROOT.GetCountry.GetFlavorRank] có nguy cơ chìm vào nội chiến."
+ flavor_eth.204.title: "Dòng tu [ewostatewos.GetNameWithNoTooltip]"
+ flavor_eth.204.desc: "Ảnh hưởng của các tu viện thuộc #italic Dòng tu [ewostatewos.GetNameWithNoTooltip]#! ngày càng gia tăng, bởi giáo lý của họ phù hợp với truyền thống của người dân [ROOT.GetCountry.GetAdjective] hơn những giáo điều do Tòa Thượng phụ tại [ShowLocationName('alexandria')] áp đặt. Công cuộc giáo dục và cứu tế dành cho những người bên lề xã hội cũng giúp họ có được hình ảnh tốt đẹp trong mắt dân chúng.\n\nAbun của ta cảnh báo rằng tình trạng này không thể kéo dài. Nếu để dị giáo tiếp tục lan rộng, ta có thể bị Thượng phụ rút phép thông công; tệ hơn nữa, [ROOT.GetCountry.GetFlavorRank] có nguy cơ chìm vào nội chiến."
  flavor_eth.204.a: "Phải chấm dứt chuyện này. Hãy thiêu rụi các tu viện."
- flavor_eth.204.a.tt: "Những người theo #italic Nhà [ewostatewos.GetNameWithNoTooltip]#! sẽ nổi giận"
+ flavor_eth.204.a.tt: "Những người theo #italic Dòng tu [ewostatewos.GetNameWithNoTooltip]#! sẽ nổi giận"
  flavor_eth.204.b: "Sẽ không có nội chiến. Ta đứng về phía dân chúng."
 
  flavor_eth.210.title: "Bia đá tôn vinh [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới"
