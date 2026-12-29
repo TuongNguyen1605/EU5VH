@@ -25,7 +25,7 @@
  flavor_swe_nov.4.b.tt: "[swedish_theologian.GetName] cùng các giáo sĩ khác sẽ đến [target_location.GetName] để tranh biện tôn giáo với giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của [byzantium_country.GetName]"
  flavor_swe_nov.5.title: "Giáo sĩ [sweden_country.GetAdjectiveWithNoTooltip] đến thăm"
  flavor_swe_nov.5.desc: "Một nhân vật thú vị vừa xuất hiện tại triều đình của ta. [swedish_theologian.GetName] là một giáo sĩ [sweden_country.GetAdjective], được [novgorod_country.GetNameWithNoTooltip] chuyển đến đây để tranh biện xem đâu mới là tín phái chân chính duy nhất của Chúa Kitô, dựa trên danh tiếng uyên bác của các giáo sĩ [GetCountry('BYZ').GetAdjective] trong những vấn đề đức tin này."
- flavor_swe_nov.5.a: "Hãy giải thích cho người ấy về [ShowReligionNameWithNoTooltip('orthodox']."
+ flavor_swe_nov.5.a: "Hãy giải thích cho người ấy về [ShowReligionNameWithNoTooltip('orthodox')]."
  flavor_swe_nov.5.a.at: "[swedish_theologian.GetName] chấp nhận thất bại trong cuộc tranh biện và cải đạo sang [ROOT.GetCountry.GetReligion.GetName].\n[swedish_theologian.GetSheHe|U] trở về [sweden_country.GetName] để truyền bá đức tin của ta."
  flavor_swe_nov.5.b: "Thú vị đấy."
  swe_theologian_visit_received: "Đã tiếp đón giáo sĩ"
