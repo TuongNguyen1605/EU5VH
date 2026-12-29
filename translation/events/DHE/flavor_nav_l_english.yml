@@ -179,3 +179,30 @@
  flavor_nav.60.a: "Di nguyện của mẫu hậu phải được tuân theo."
  flavor_nav.60.b: "Ta còn có những việc hữu ích hơn để dành khoản tiền ấy."
  flavor_nav.60.historical_info: "Khi Nữ hoàng Jeanne II qua đời vì Cái chết Đen năm 1349, di chúc cuối cùng của bà được công bố. Trong số những nguyện vọng, bà yêu cầu con trai Charles II tài trợ xây dựng một nhà nguyện trong nhà thờ Gothic Santa Maria La Real de Olite.\n\nNhà thờ này được nhà Évreux sử dụng trong các nghi lễ tôn giáo, và phong cách kiến trúc chịu ảnh hưởng từ Nhà thờ Đức Bà Paris."
+
+ # Decisions
+ navarre_charles_ii_claim_to_france.title: "Yêu sách chính đáng đối với [GetCountry('FRA').GetNameWithNoTooltip]"
+ navarre_charles_ii_claim_to_france.desc: "Dù [GetCharacter('nav_jeanne_ii_capet').GetName] đã từ bỏ yêu sách đối với [GetCountry('FRA').GetNameWithNoTooltip], [GetCharacter('nav_charles_ii_evreux').GetName] vẫn có huyết thống trực hệ với [GetCharacter('fra_louis_x_capet').GetName] thuộc dòng dõi cũ. Ngay cả khi [ShowHeirSelectionName('salic_law')] tuyên bố một cách bất công rằng [GetCharacter('nav_charles_ii_evreux').GetNameWithNoTooltip] không đủ tư cách kế vị, yêu sách của [GetCharacter('nav_charles_ii_evreux').GetNameWithNoTooltip] vẫn vững chắc hơn yêu sách của các quân chủ hiện tại tại [GetCountry('FRA').GetNameWithNoTooltip]!"
+ navarre_charles_ii_claim_to_france.a: "Đã đến lúc khẳng định yêu sách chính đáng của Ta đối với [GetCountry('FRA').GetNameWithNoTooltip]!"
+
+ navarre_charles_ii_claim_to_france_appanage_route.title: "$navarre_charles_ii_claim_to_france.title$"
+ navarre_charles_ii_claim_to_france_appanage_route.desc: "$navarre_charles_ii_claim_to_france.desc$"
+ navarre_charles_ii_claim_to_france_appanage_route.a: "Đã đến lúc phát động nội chiến để đoạt lấy ngai vàng!"
+ nav_appanage_willingness_to_join_tt: "Đạt #G +150#! quan hệ với các nước phụ thuộc Phiên phong khác của [GetCountry('FRA').GetNameWithNoTooltip] sẽ khiến họ có khuynh hướng ủng hộ Ta trong cuộc chiến chống [GetCountry('FRA').GetNameWithNoTooltip] nhằm đoạt lấy ngai vàng"
+
+ nav_coercing_of_normandy.title: "Ép buộc [GetCountry('NRM').GetNameWithNoTooltip]"
+ nav_coercing_of_normandy.desc: "Sau khi đứng ở tuyến đầu trong [ShowSituationNameWithNoTooltip('hundred_years_war')], nhiều lãnh chúa [GetCountry('NRM').GetName] đã bất mãn với quân chủ hiện tại của [GetCountry('FRA').GetName]. Nhờ thừa kế các lãnh địa của [GetCharacter('nav_philip_iii_evreux').GetName], [GetCharacter('nav_charles_ii_evreux').GetName] duy trì quan hệ mật thiết với nhiều người trong [GetCountry('NRM').GetFlavorRank], một số người trong đó có thể sẵn lòng chấp nhận [GetCharacter('nav_philip_iii_evreux').GetShortNameWithNoTooltip] làm tông chủ mới."
+ nav_coercing_of_normandy.a: "Đoạt quyền kiểm soát [GetCountry('NRM').GetNameWithNoTooltip]!"
+
+ nav_end_the_blood_feuds.title: "Chấm dứt các mối thù truyền kiếp"
+ nav_end_the_blood_feuds.desc: "Kể từ khi [ShowDisasterName('castilian_civil_war')] kết thúc, phần lớn [GetCountry('NAV').GetName] đã chìm trong những mối thù đẫm máu kéo dài giữa các gia tộc, vốn trở nên táo tợn khi ảnh hưởng [GetCountry('CAS').GetAdjectiveWithNoTooltip] trong vùng suy yếu. Nay ảnh hưởng của [GetCountry('NAV').GetAdjectiveWithNoTooltip] đã được củng cố, Ta có thể tận dụng thế lực ấy để chấm dứt những mối thù này một lần và mãi mãi."
+ nav_end_the_blood_feuds.a: "Trật tự đã được khôi phục!"
+
+ nav_sow_division_in_the_borderlands.title: "Gieo rắc chia rẽ tại vùng biên thùy"
+ nav_sow_division_in_the_borderlands.desc: "Ảnh hưởng của [GetCountry('CAS').GetAdjective] tại [ShowScriptedGeographyName('nav_contested_basque_borderlands')] nay chỉ còn là cái bóng so với trước kia. Những mối thù đang tiếp diễn giữa các gia tộc trung thành với [GetCountry('NAV').GetName] trong vùng có thể trở nên hữu ích nếu Ta khuyến khích họ công khai giao chiến với các gia tộc còn trung thành với [GetCountry('CAS').GetNameWithNoTooltip]. Dù nỗ lực này có thể rất tốn kém, [ShowScriptedGeographyNameWithNoTooltip('nav_contested_basque_borderlands')] có thể một lần nữa hợp nhất với [GetCountry('NAV').GetNameWithNoTooltip]."
+ nav_sow_division_in_the_borderlands.a: "Cho phép san bằng các lãnh địa của gia tộc đối địch."
+ nav_sow_division_in_the_borderlands.b: "Thiêu rụi vùng ngoại vi biên thùy."
+ nav_sow_division_in_the_borderlands.c: "Gieo rắc nghi kỵ trong các vùng đất do [GetCountry('CAS').GetAdjectiveWithNoTooltip] kiểm soát."
+ nav_sow_division_in_the_borderlands_a_tt: "Mọi [location|e] [owned|e] bởi [GetCountry('CAS').GetName] tại [ShowScriptedGeographyName('nav_contested_basque_borderlands')] sẽ nhận [ShowModifier('nav_feud_crossfire')] trong 3 năm và chịu tổn thất nặng nề về [prosperity|e] cùng [pop_satisfaction|e]"
+ nav_sow_division_in_the_borderlands_b_tt: "Mọi [location|e] [owned|e] bởi [GetCountry('CAS').GetName] tại [ShowScriptedGeographyName('nav_contested_basque_borderlands')] sẽ nhận [ShowModifier('nav_destructive_feuds')] trong 3 năm và chịu tổn thất vừa phải về [prosperity|e], [pop_satisfaction|e] cùng [development|e]"
+ nav_sow_division_in_the_borderlands_c_tt: "Mọi [location|e] [owned|e] bởi [GetCountry('CAS').GetName] tại [ShowScriptedGeographyName('nav_contested_basque_borderlands')] sẽ nhận [ShowModifier('nav_widespread_distrust_caused_by_feuds')] trong 3 năm và chịu tổn thất vừa phải về [prosperity|e], [pop_satisfaction|e] cùng [control|e]"
