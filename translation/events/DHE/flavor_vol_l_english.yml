@@ -30,7 +30,7 @@
 
  flavor_vol.1000.title: "Việc kế vị của [target_ruler.GetNameWithNoTooltip]"
  flavor_vol.1000.entry: "Chỉ định Casimir làm người kế vị"
- flavor_vol.1000.desc: "[ROOT.GetCountry.GetName|U] và [target_ruler.GetName] đang đối mặt với tương lai bất định do thiếu người kế vị cùng tình hình chính trị bất ổn. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] yêu cầu phải chỉ định một người trong hàng ngũ của họ làm ứng viên kế vị, chừng nào [target_ruler.GetNameWithNoTooltip] vẫn chưa có con trai. Trước sức ép ngày càng lớn mà [target_ruler.GetNameWithNoTooltip] phải chịu từ cả [GetCountry('POL').GetName] lẫn [GetCountry('LIT').GetName], đây dường như là tình thế nan giải, khó lòng tháo gỡ mà không khiến ít nhất một bên nổi giận."
+ flavor_vol.1000.desc: "[ROOT.GetCountry.GetName|U] và [target_ruler.GetName] đang đối mặt với tương lai bất định do thiếu người kế vị cùng tình hình chính trị bất ổn. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] yêu cầu phải chỉ định một người trong hàng ngũ của họ làm ứng viên kế vị, chừng nào [target_ruler.GetNameWithNoTooltip] vẫn chưa có con trai ruột của [target_ruler.GetHisHer]. Trước sức ép ngày càng lớn mà [target_ruler.GetNameWithNoTooltip] phải chịu từ cả [GetCountry('POL').GetName] lẫn [GetCountry('LIT').GetName], đây dường như là tình thế nan giải, khó lòng tháo gỡ mà không khiến ít nhất một bên nổi giận."
  flavor_vol.1000.historical_info: "Là thành viên của dòng tộc Piast Ba Lan, Quốc vương Yuri II xứ Ruthenia còn kết hôn với con gái của Đại Công tước Lithuania Gediminas, người cũng là chị em gái của vương hậu Kazimierz III xứ Ba Lan. Năm 1338, Yuri đề nghị trao quyền kế vị ngai vàng Galicia cho Kazimierz. Tuy nhiên, Lithuania cũng có yêu sách đối với vùng đất này, khiến Chiến tranh Galicia–Volhynia bùng nổ sau vụ ám sát Yuri năm 1340."
  flavor_vol.1000.a: "[GetCharacter('pol_casimir_iii_piast').GetNameWithNoTooltip] sẽ là ứng viên của ta."
  flavor_vol.1000.a.entry: "$name_casimir$ $Piast$ sẽ là ứng viên của ta."
@@ -63,7 +63,7 @@
 
  flavor_vol.1003.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] bất phục"
  flavor_vol.1003.entry: "$flavor_vol.1003.title$"
- flavor_vol.1003.desc: "[target_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng phẫn nộ bởi những quyết định và sự thiên vị dành cho các thế lực [ShowReligionAdjective('catholic')]. Trong nỗ lực tuyệt vọng nhằm giành lại phần nào thiện cảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], ta có thể mở rộng các đặc quyền của họ và hy vọng điều đó sẽ cải thiện quan hệ đôi bên."
+ flavor_vol.1003.desc: "[target_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng phẫn nộ bởi những quyết định của [target_ruler.GetName] và sự thiên vị của [target_ruler.GetHisHer] dành cho các thế lực [ShowReligionAdjective('catholic')]. Trong nỗ lực tuyệt vọng nhằm giành lại phần nào thiện cảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], ta có thể mở rộng các đặc quyền của họ và hy vọng điều đó sẽ cải thiện quan hệ đôi bên."
  flavor_vol.1003.a: "Ban thêm đặc quyền cho họ."
  flavor_vol.1003.b: "Điều này không thể chấp nhận!"
 
