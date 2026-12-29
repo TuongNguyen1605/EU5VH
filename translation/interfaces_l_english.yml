@@ -1006,7 +1006,7 @@
  UNION_CONTRIBUTION_PAYMENT_MULTIPLIER: "Nhân với 0,5% của Tổng [monthly_income_trade_and_tax|e] cho tất cả thành viên"
  TATAR_YOKE_CONTRIBUTION_PAYMENT_MULTIPLIER: "Nhân với 1% của Tổng [monthly_income_trade_and_tax|e] cho tất cả thành viên"
  HRE_CONTRIBUTION_MILITARY_MULTIPLIER: "Tổng [monthly_manpower|e] của các thành viên cụ thể"
- HRE_IMPERIAL_AUTORHITY_BONUS: "Tiền thưởng Quyền lực Hoàng gia"
+ HRE_IMPERIAL_AUTORHITY_BONUS: "Tiền thưởng Uy quyền Đế chế"
  ITALIAN_LEAGUE_SPONSOR_GOLD_MULTIPLIER: "Hệ số vàng của nhà tài trợ giải đấu"
  ITALIAN_LEAGUE_SPONSOR_MANPOWER_MULTIPLIER: "Hệ số nhân lực nhà tài trợ giải đấu"
  TITHE_PAYMENT_MULTIPLIER: "Tổng thu nhập từ bất động sản chịu thuế"
