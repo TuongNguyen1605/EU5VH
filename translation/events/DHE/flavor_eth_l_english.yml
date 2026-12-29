@@ -174,7 +174,7 @@ l_english:
  flavor_eth.157.b: "Kinh đô cố định vẫn là tốt nhất."
  flavor_eth.160.title: "$book_of_light$"
  flavor_eth.160.entry: "$flavor_eth.160.title$"
- flavor_eth.160.desc: "Vốn ham học hỏi, [target_character.GetName] đã được khơi nguồn cảm hứng từ nhiều trước tác khác, đặc biệt là những tác phẩm tại [ShowContinentName('europe')], và mong muốn dành thời gian của [target_character.GetHerHis] để biên soạn một loạt sách, khởi đầu với $book_of_light$. [target_character.GetSheHe|U] hy vọng những tác phẩm ấy sẽ cổ súy [ROOT.GetCountry.GetReligion.GetName] tại [ROOT.GetCountry.GetName]. Tuy nhiên, việc trước tác như vậy sẽ không cho phép [target_character.GetSheHe] cai trị một cách hiệu quả như trước, dù [target_character.GetHerHim] vẫn có thể viết nên những tác phẩm có giá trị."
+ flavor_eth.160.desc: "Vốn ham học hỏi, [target_character.GetName] đã được khơi nguồn cảm hứng từ nhiều trước tác khác, đặc biệt là những tác phẩm tại [ShowContinentName('europe')], và mong muốn dành thời gian của [target_character.GetHerHis] để biên soạn một loạt sách, khởi đầu với $book_of_light$. [target_character.GetSheHe|U] hy vọng những tác phẩm ấy sẽ cổ súy [ROOT.GetCountry.GetReligion.GetName] tại [ROOT.GetCountry.GetName]. Tuy nhiên, việc trước tác như vậy sẽ khiến [target_character.GetSheHe] khó lòng cai trị hiệu quả như trước."
  flavor_eth.160.a: "[target_character.GetSheHe|U] sẽ tạo nên một kiệt tác!"
  flavor_eth.160.a.entry: "Ông ấy sẽ tạo nên một kiệt tác!"
  flavor_eth.160.b: "[target_character.GetNameWithNoTooltip] phải cai trị, chứ không phải viết sách."
