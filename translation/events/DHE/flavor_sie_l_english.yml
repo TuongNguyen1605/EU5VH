@@ -50,7 +50,7 @@
  flavor_sie.8.a: "Ta không e ngại ảnh hưởng của một cá nhân đơn lẻ."
  flavor_sie.8.b: "Có rất nhiều cách hữu hiệu để khiến một kẻ biết thân biết phận..."
  flavor_sie.8.c: "Gia tộc này bị lưu đày ắt phải có nguyên do."
- sie_triumphant_return_means_possibility_of_coup: "Khi [target_character.GetName] trở về [ROOT.GetCountry.GetName], chắc chắn [target_character.GetSheHe] sẽ tìm cách đoạt quyền nếu trở thành [ruler|e] của ta"
+ sie_triumphant_return_means_possibility_of_coup: "Khi [target_character.GetName] trở về [ROOT.GetCountry.GetName], nếu [target_character.GetSheHe] trở thành [ruler|e] của ta, [target_character.GetSheHe] chắc chắn sẽ tìm cách đoạt quyền"
  
  flavor_sie.9.entry: "$flavor_sie.9.title$"
  flavor_sie.9.title: "Vươn lên nắm quyền"
