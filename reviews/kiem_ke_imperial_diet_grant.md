@@ -155,3 +155,14 @@ PR đang mở (#128, #132, #133, #136, #139, #140, #141, #143, #146): phần th�
 | `events/hre_events_l_english.yml` | `hre.6.title` | Perpetual Diet Passed | Thông qua Nghị hội Thường trực |
 | `events/hre_events_l_english.yml` | `hre.7.title` | The Perpetual Diet of [diet_location.GetNameWithNoTooltip] | Nghị hội Thường trực tại [diet_location.GetNameWithNoTooltip] |
 | `hre_circles_l_english.yml` | `bribe_imperial_circle_act` | …target').GetName] to back our Diet proposal. | …etName] để ủng hộ đề xuất tại Nghị viện của ta. |
+
+## 7. Quyết định bổ sung sau kiểm kê (2026-12-29)
+
+Phần 1–6 giữ nguyên như lúc kiểm kê.
+
+- **P6 mở rộng:** Landfriede áp dụng cả `free_cities.13/14/15/17.desc`.
+- **Diet rút gọn:** "Nghị viện" khi ngữ cảnh nguồn chỉ rõ Imperial Diet; không áp dụng máy móc cho mọi từ "Diet". `bribe_imperial_circle_act` đúng ngữ cảnh, giữ nguyên.
+- **Phân công:** ChatGPT: `hre_events`, `static_modifiers`. Claude: glossary, `hre_circles`, `modifier_types`, `interfaces`.
+- **Chưa giao:** `free_cities` (4 khóa), `flavor_bav.28/29.historical_info` (2 khóa).
+- **Khóa `hre_events` do ChatGPT:** 11 khóa P1, thêm `hre.6.title`, `hre.7.title` (Diet rút gọn).
+- **P5 (Empire):** Pending.
