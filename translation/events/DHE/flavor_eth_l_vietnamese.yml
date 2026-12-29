@@ -21,3 +21,32 @@ l_vietnamese:
  opinion_military_aid: "Viện trợ quân sự"
  flavor_eth.21.b: "Ta cứ ngỡ Prester John sẽ giúp chúng ta, chứ đâu phải ngược lại?"
  opinion_refused_military_aid: "Từ chối viện trợ"
+ flavor_eth.30.title: "Những cải cách tập quyền của [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip]"
+ flavor_eth.30.entry: "$flavor_eth.30.title$"
+ flavor_eth.30.desc: "Dưới sự trị vì của triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], [ROOT.GetCountry.GetName] đã trở thành một lãnh địa hùng mạnh. Tuy nhiên, các vùng miền đa dạng nằm dưới quyền cai trị của chúng ta lại thiếu một ngôn ngữ, tôn giáo hay hệ thống hành chính chung.\n\n[ROOT.GetCountry.GetGovernment.GetRuler.GetName], vị quân chủ tài năng bậc nhất mà [ROOT.GetCountry.GetNameWithNoTooltip] từng có trong nhiều năm qua, đã chuẩn bị một loạt cải cách, góp phần đáng kể vào việc xây dựng một nhà nước thống nhất hơn."
+ flavor_eth.30.a: "Chúng ta phải tập quyền nhà nước."
+ flavor_eth.30.b: "Việc tập quyền có thể để sau."
+
+ flavor_eth.40.title: "Kinh đô lưu động"
+ flavor_eth.40.entry: "$flavor_eth.40.title$"
+ flavor_eth.40.desc: "Để cai quản [ROOT.GetCountry.GetLongName] rộng lớn và đa dạng, triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName] chưa bao giờ lập một kinh đô cố định. Thay vào đó, triều đình thường xuyên di chuyển từ tù trưởng này sang tù trưởng khác, cứ vài tháng lại đổi nơi dừng chân.\n\nTrong hoàn cảnh ấy, việc duy trì sự liên tục trong công tác hành chính quả là khó khăn, song triều đình lưu động cũng có những lợi ích riêng. Những chuyến tuần du thường xuyên của triều đình đến khắp các miền trong Đế quốc đang góp phần hình thành một nền văn hóa tinh hoa chung trên lãnh thổ."
+ flavor_eth.40.a: "Từ xưa đến nay vẫn luôn như vậy."
+ flavor_eth.40.b: "Chủ động khuyến khích sự chuyển biến văn hóa tại vùng thôn quê."
+
+ flavor_eth.50.title: "[ShowLocationNameWithNoTooltip('debra_berhan')] — Núi Ánh Sáng"
+ flavor_eth.50.entry: "Debre Berhan — Núi Ánh Sáng"
+ flavor_eth.50.desc: "[ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã có một khải thị, trong đó [ROOT.GetCountry.GetGovernment.GetRulerSheHe] nhìn thấy một ngọn núi rực sáng, nơi sẽ dựng nên kinh đô mới của [ROOT.GetCountry.GetName]. Một [ShowBuildingTypeName('temple')] đã được xây dựng tại địa điểm ấy; giờ đây, Nhà nước phải biến giấc mộng của [ROOT.GetCountry.GetGovernment.GetRulerTitle] thành hiện thực."
+ flavor_eth.50.a: "Đã đến lúc lập một kinh đô cố định."
+ flavor_eth.50.b: "Chớ nên đoạn tuyệt với truyền thống."
+
+ flavor_eth.60.title: "[ShowLocationNameWithNoTooltip('debra_berhan')] bị cướp phá"
+ flavor_eth.60.entry: "Debre Berhan bị cướp phá"
+ flavor_eth.60.desc: "Tập tục xưa vốn khó lòng mai một. Khi vùng thôn quê quanh [ShowLocationName('debra_berhan')] bị cướp phá, kinh đô mới bị mọi người bỏ hoang, từ các cận thần cho đến người giữ ngựa thấp hèn nhất. Chúng ta không còn lựa chọn nào khác ngoài việc khôi phục tục lệ triều đình lưu động."
+ flavor_eth.60.a: "Chúng ta phải dời triều đình về các tỉnh."
+
+ flavor_eth.70.title: "[ShowLocationNameWithNoTooltip('gonder')] — Kinh đô mới"
+ flavor_eth.70.entry: "Gondar — Kinh đô mới"
+ flavor_eth.70.desc: "[target_character.GetName] nhận thấy mình ngày càng dành nhiều thời gian bên những tu viện quanh [ShowLocationName('lake_tana')]. Nhờ sự bảo trợ liên tục của [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thị trấn chợ nhỏ đã bắt đầu hình thành trong vùng, và một số người đã gọi nơi đây là kinh đô thứ hai của [ROOT.GetCountry.GetFlavorRank].\n\nÝ tưởng ấy ngày càng được những người tin rằng việc lập một kinh đô cố định tại đây sẽ mở đường cho một di sản tâm linh và kiến trúc mới đón nhận."
+ flavor_eth.70.a: "Hãy dựng kinh đô tại đây."
+ flavor_eth.70.b: "Chúng ta không được tự trói buộc mình vào một nơi."
+
