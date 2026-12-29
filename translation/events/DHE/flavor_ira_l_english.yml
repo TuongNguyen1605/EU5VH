@@ -213,7 +213,7 @@
  flavor_ira.31.a: "Ta sẽ cải thiện cơ sở hạ tầng quân sự."
  flavor_ira.31.b: "Ta sẽ chú trọng nâng cao chất lượng và công tác huấn luyện binh sĩ."
  flavor_ira.31.c: "Đã đến lúc tuyển mộ thêm binh sĩ."
- ira_grant_prosperity_to_armory_building_locations: "Mọi [location|e] có công trình #Y Quân sự#! thuộc loại [building|e] sẽ nhận [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
+ ira_grant_prosperity_to_armory_building_locations: "Mọi [location|e] có #Y Quân sự#! [building|e] sẽ nhận [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
 
  flavor_ira.32.title: "$imamzadeh_hossein$"
  flavor_ira.32.entry: "$flavor_ira.32.title$"
@@ -223,7 +223,7 @@
  flavor_ira.32.b: "Đây quả là một dự án quá tốn kém."
 
  flavor_ira.34.title: "Đỉnh cao nghệ thuật của dòng tộc [target_character.GetDynasty.GetNameWithNoTooltip]"
- flavor_ira.34.entry: "Đỉnh cao nghệ thuật triều đại Ba Tư"
+ flavor_ira.34.entry: "Đỉnh cao nghệ thuật của dòng tộc Ba Tư"
  flavor_ira.34.desc: "Những khoản đầu tư của ta vào nghệ thuật và văn hóa đã khiến nhiều người tin rằng dòng tộc [target_character.GetDynasty.GetName] đang đi tiên phong trong phần lớn những trào lưu nghệ thuật mới tại [ROOT.GetCountry.GetName]. [target_character.GetName] cũng nhận thấy điều ấy; vốn là người [target_character.GetWomanMan] say mê những cơ hội học thuật như vậy, nhân vật này mong muốn gia tăng tối đa ngân khoản dành cho cuộc phục hưng nghệ thuật [ROOT.GetCountry.GetAdjectiveWithNoTooltip]."
  flavor_ira.34.a: "Ta sẽ tài trợ cho mọi nghệ sĩ trong [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ira.34.a.entry: "Ta sẽ tài trợ cho mọi nghệ sĩ trong nước."
