@@ -12,7 +12,7 @@
 | Status | **Approved** |
 | Decision note | Chủ repo duyệt "Đế khu" khi chốt thuật ngữ static_modifiers; PR này áp dụng đồng bộ |
 
-## Cụm phái sinh (Pending, chưa đưa vào glossary)
+## Cụm phái sinh (ghép từ thuật ngữ đã duyệt)
 
 | English | Đang dùng trong bản dịch |
 |---|---|
