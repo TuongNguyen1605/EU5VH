@@ -268,6 +268,72 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
 
+## 56. Quyết định thuật ngữ – Ireland flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_ire_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử Ireland trong tệp này.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Bard | **Thi sĩ**; trong ngữ cảnh Ireland trung đại, chỉ người sáng tác và ngâm/xướng thơ, thường phụng sự thủ lĩnh hoặc quý tộc. |
+| Bardic poetry | **Thi ca của các thi sĩ**; phân biệt với thơ ca nói chung. |
+| Bardic caste | **Đẳng cấp thi sĩ**; chỉ một tầng lớp xã hội có vị thế và chức năng riêng. |
+| Chronicle | **Biên niên sử**; cách dịch đã có trong glossary. |
+| Bloodline | **Dòng dõi**; nhấn mạnh huyết thống và tính chính danh của gia tộc. |
+| Brehon Law | **Luật Brehon**; giữ tên gọi lịch sử của hệ thống luật Ireland truyền thống. |
+| Gallowglass | Giữ nguyên **Gallowglass**; tên gọi lịch sử của lực lượng chiến binh đánh thuê Ireland, không dịch thành một cấp bậc quân đội phổ thông. |
+| Priestly class | **Giới giáo sĩ**; chỉ tầng lớp xã hội, không phải một chức danh riêng lẻ. |
+| Genealogy | **Phả hệ**; trong câu số nhiều có thể diễn đạt tự nhiên là việc ghi chép phả hệ. |
+| Gone Native | **Hòa nhập với người bản địa**; chỉ sự biến đổi tập quán và bản sắc sau nhiều thế hệ chung sống. |
+| Officiate (ceremonies) | **Chủ trì**; dùng cho việc cử hành/chủ trì lễ đăng quang, hôn lễ và nghi lễ. |
+| Outmoded | **Lỗi thời**; chỉ tập tục hoặc quan niệm đã không còn phù hợp với thời đại. |
+
+
+
+## 57. Quyết định thuật ngữ – Dauphiné flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh việc chuyển nhượng Dauphiné (Viennois), quyền tự trị và địa vị của tước hiệu Dauphin:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Delphinal Statute | **Quy chế Dauphiné**; tên gọi văn kiện/quy chế gắn với Dauphiné. |
+| Dauphin title | **Tước hiệu Dauphin**; giữ nguyên danh xưng lịch sử Pháp, không dịch thành "Thái tử" trong ngữ cảnh này. |
+| Sale (territorial transaction) | **Việc chuyển nhượng**; dùng theo mục đã có trong glossary khi nói đến việc chuyển giao lãnh thổ theo thỏa thuận. |
+| Lands and titles | **Lãnh thổ và tước hiệu** khi chỉ các quyền cai trị và địa vị được chuyển nhượng cùng nhau. |
+| Exempted from taxation | **Được miễn thuế** khi chỉ điều kiện miễn nghĩa vụ thuế đối với lãnh thổ. |
+| Decrees (state) | **Sắc lệnh** khi chỉ các mệnh lệnh/quy định do Nhà nước ban hành. |
+| Bail out (financial) | **Cứu nguy về tài chính** khi chỉ việc giải quyết khó khăn tài chính hoặc gánh nợ cho một chủ thể; không dịch sát thành "bảo lãnh". |
+| Familial debt | **Nợ của gia tộc** khi chỉ khoản nợ do gia tộc để lại/thừa kế. |
+| Forfeit titles and rule | **Từ bỏ tước hiệu và quyền cai trị** khi chủ thể phải từ bỏ cả địa vị lẫn quyền cai trị lãnh địa. |
+| Junior partner (Personal union) | **Đối tác cấp dưới** khi chỉ vị thế của một quốc gia trong liên minh cá nhân. |
+| Personal union | **Liên minh cá nhân** khi hai quốc gia có chung quân chủ nhưng vẫn giữ tư cách chính trị riêng. |
+| Bestowed to the heir | **Trao cho người kế vị** khi tước hiệu được ban/truyền cho người kế vị. |
+
+Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
+
+## 9. Quyết định thuật ngữ – Hansa flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử và thiết chế của Hansa:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Hansa | **Hansa** – tên riêng của liên minh/thực thể thương mại; giữ nguyên. |
+| Hanseatic League | **Liên minh Hanse** – tên gọi đầy đủ của liên minh các thành thị thương mại. |
+| Tagfahrt | **Hội nghị Hansa** – cuộc hội nghị trung tâm có sự tham dự của các thành viên liên minh. |
+| Ratssendeboten | **Sứ giả hội đồng thành thị** – đại diện do các cộng đồng thành viên cử đến hội nghị để trình bày lập trường và đồng thuận địa phương. Giữ nguyên dạng gốc khi được dùng như danh xưng trong ngoặc nghiêng ở source. |
+| Einung | **Nguyên tắc đồng thuận** – truyền thống Hạ Saxon về việc hình thành đồng thuận trong nghị bàn; không dịch thành một cơ quan hay hội nghị. |
+| Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
+| Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
+
+## 10. Quyết định thuật ngữ – Venice–Ottoman conflict (Approved)
+
+Phạm vi: `source/events/DHE/flavor_ven_tur_conflict_l_english.yml`. Các cách dịch sau được duyệt cho ngữ cảnh xung đột thương mại và lãnh thổ giữa Venice với Ottoman:
+
+| Thuật ngữ | Cách dịch đã duyệt | Quy tắc ngữ cảnh |
+|---|---|---|
+| Trade port | **Cảng thương mại** | Cảng có vai trò trong mạng lưới thương mại; dùng nhất quán với nội dung yêu cầu nhượng cảng để bù đắp tổn thất. |
+| Commercial empire | **Đế chế thương mại** | Hệ thống các vị thế, cơ sở và lợi ích thương mại của Venice; không hàm ý nhất thiết là một đế quốc chính trị. |
+| Trade lanes | **Tuyến thương mại** | Các tuyến giao thương, trong ngữ cảnh này chủ yếu là tuyến hàng hải. |
+| Morean Confrontation | **Đối đầu tại Morea** | Tên modifier gắn với yêu sách và tình trạng đối đầu quanh bán đảo Morea; không mở rộng nghĩa thành một cuộc chiến đã diễn ra. |
 
 ## 55. Quyết định thuật ngữ – Hungary–Serbia flavor (đã Approved)
 
