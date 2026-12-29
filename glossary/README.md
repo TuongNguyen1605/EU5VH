@@ -796,3 +796,26 @@ Phạm vi: các khóa rải rác trong `source/events/DHE/flavor_eng_l_english.y
 | The Experienced English Housekeeper | **Người nội trợ Anh giàu kinh nghiệm** – nhan đề ấn phẩm, đã duyệt trong nhóm sự kiện trước; ghi nhận bổ sung để chuẩn hóa glossary. |
 
 Ghi chú: các tên riêng và nhan đề được giữ nguyên khi có giá trị nhận diện lịch sử. Lỗi chính tả trong source như *Absense* và *Opressing* không được sửa ở key; glossary ghi dạng tiếng Anh chuẩn và nêu rõ dạng lỗi để tránh tái tạo lỗi trong nội dung dịch.
+
+## 26. Quyết định thuật ngữ – England flavor, events 66–73 (đã Approved) — bổ sung từ PR #132
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc thiết chế pháp lý của thợ mỏ thiếc, lịch sử văn học và triết học Trung đại, địa lý hàng hải, luật huy hiệu và xung đột quyền lực giữa quân chủ với giới quý tộc.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Stannary Court | **Tòa án Stannary** khi chỉ thiết chế pháp lý và hành chính dành cho cộng đồng thợ mỏ thiếc tại Cornwall và Devon. |
+| Commercialization | **Thương mại hóa** khi chỉ quá trình hoạt động sản xuất hoặc khai thác ngày càng vận hành theo cơ chế thương mại. |
+| Occam's Razor | **Dao cạo Occam**, nguyên tắc ưu tiên lời giải thích đơn giản nhất có đủ sức giải thích hiện tượng. |
+| Philological studies | **Bác ngữ học** khi chỉ lĩnh vực nghiên cứu ngôn ngữ, văn bản và lịch sử ngôn ngữ theo truyền thống philology. |
+| Patron (scholar) | **Người bảo trợ** khi chỉ cá nhân hỗ trợ học giả hoặc người sáng tác bằng nguồn lực và sự hậu thuẫn. |
+| Separation of Church and State | **Sự tách biệt Giáo hội và Nhà nước** khi chỉ nguyên tắc phân định thiết chế tôn giáo với quyền lực nhà nước. |
+| Silting | **Sự bồi lắng** khi chỉ quá trình trầm tích tích tụ làm nông luồng lạch hoặc cửa cảng. |
+| Coat of arms | **Gia huy** khi chỉ biểu trưng huy hiệu gắn với một cá nhân hoặc gia tộc. |
+| Armorial bearings | **Huy hiệu** khi chỉ các biểu trưng và dấu hiệu huy chương; có thể chỉ hệ thống huy hiệu nói chung. |
+| Formal complaint | **Đơn khiếu nại chính thức** khi chỉ văn bản khởi xướng việc phân xử tranh chấp. |
+| Monetary settlement | **Khoản dàn xếp bằng tiền** khi chỉ khoản tiền dùng để giải quyết tranh chấp thay cho phán quyết theo hướng phân xử một bên. |
+| Lords Appellant | **Nhóm Lãnh chúa Kháng cáo**, tên gọi nhóm quý tộc đối lập với các cận thần của Richard II; không hiểu là một cơ quan xét xử. |
+| Appeal (medieval legal procedure) | **Thủ tục truy tố** trong ngữ cảnh pháp lý Trung đại của sự kiện này: thủ tục khởi động việc truy tố người bị cáo buộc, không phải kháng cáo bản án theo nghĩa hiện đại. |
+| Nepotism | **Chủ nghĩa gia đình trị** khi chỉ việc ưu ái, trao chức vụ hoặc quyền lợi cho thân thuộc. |
+| Peers (Parliament) | **Các quý tộc** khi chỉ những thành viên quý tộc có địa vị trong Nghị viện. |
+| Merciless Parliament | **Nghị viện Tàn nhẫn**, tên gọi lịch sử của kỳ họp Nghị viện dưới triều Richard II. |
