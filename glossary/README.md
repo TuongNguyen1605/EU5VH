@@ -339,10 +339,10 @@ Các thuật ngữ trên được phê duyệt trong batch events 125–131. Ph�
 
 | Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
 |---|---|
-| Governess | **Nữ gia sư** – người phụ trách giáo dục và dưỡng dục trẻ em trong gia đình quý tộc; thay thế cách dịch sai **Nữ thống đốc**. |
+| Governess (private tutor) | **Nữ gia sư** – người phụ trách giáo dục và dưỡng dục trẻ em trong gia đình quý tộc; dùng mục `Governess (private tutor)`. Nghĩa cai quản lãnh địa giữ **Nữ thống đốc** (mục `Governess`). |
 | Ward | **Người được giám hộ** – người được giao cho người khác chăm nom, bảo hộ và chịu trách nhiệm về việc giáo dục. |
 | Royal household | **Nội đình** – bộ máy phục vụ quân chủ và các chức vụ thuộc gia đình/quyền gia chủ vương thất; *offices within the royal household* diễn đạt là **các chức vụ trong Nội đình**. |
-| Tutor | **Gia sư** – người trực tiếp giảng dạy, thường chuyên về một hoặc nhiều môn học; phân biệt với **Governess → Nữ gia sư**, người phụ trách rộng hơn việc giáo dục và dưỡng dục. |
+| Tutor | **Gia sư** – người trực tiếp giảng dạy, thường chuyên về một hoặc nhiều môn học; phân biệt với **Governess (private tutor) → Nữ gia sư**, người phụ trách rộng hơn việc giáo dục và dưỡng dục. |
 | Scaffold | **Đoạn đầu đài** – đài dùng để thi hành án tử hình công khai, thường bằng chém đầu trong bối cảnh Anh thời kỳ này. |
 | Nunnery | **Tu viện nữ** – cơ sở tu trì dành cho nữ tu; trong event 133 chỉ nơi Mary Tudor có thể bị buộc phải vào tu viện. |
 | Naval expert | **Chuyên gia hải quân** – người am hiểu chuyên môn về hoạt động hải quân; không mặc định là một chức vụ quân hàm. |
