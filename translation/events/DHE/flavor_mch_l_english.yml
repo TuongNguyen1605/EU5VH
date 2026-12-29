@@ -86,7 +86,7 @@
  flavor_mch.13.b: "Đó chỉ là mối bận tâm nhất thời."
  
  flavor_mch.14.title: "Kinh đô xứng tầm [GetInternationalOrganization('middle_kingdom').GetNameWithNoTooltip]"
- flavor_mch.14.entry: "Kinh đô xứng tầm Thiên triều"
+ flavor_mch.14.entry: "Kinh đô xứng tầm Trung Hoa"
  flavor_mch.14.desc: "Việc chiếm được [target_location.GetName] gần đây đã khơi dậy niềm phấn khởi lớn lao, bởi đây không phải một [target_location.GetRank.GetName] tầm thường: nơi ấy từng là kinh đô của nhiều triều đại hiển hách. Nếu [ROOT.GetCountry.GetName] muốn trở thành hoàng đế mới của $china$, dời đô đến [target_location.GetNameWithNoTooltip] hẳn là lựa chọn xứng đáng nhất."
  flavor_mch.14.a: "Cứ quyết định như vậy."
  flavor_mch.14.b: "Ta sẽ tự định nghĩa lại chuẩn mực ấy."
