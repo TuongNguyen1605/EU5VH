@@ -28,23 +28,19 @@ jobs:
           checked=0
 
           # Paradox localization uses a YAML-like version marker (key:0 "value").
-          # Normalize only that marker in an in-memory parser input; never rewrite source files.
+          # Normalize only that marker in parser input; never rewrite source files.
           ruby - <<'RUBY'
           require "yaml"
 
-          def parse_localization(text, label)
-            normalized = text.gsub(/^([ \\t]*[^#\\s][^:]*):(\\d+)([ \\t]+)/, "\\1:\\3")
+          def parse_localization(text)
+            normalized = text.gsub(/^([ \t]*[^#\s][^:]*):(\d+)([ \t]+)/, "\\1:\\3")
             YAML.parse_stream(normalized)
-          rescue Psych::SyntaxError => error
-            abort "YAML syntax error in #{label}: #{error.message}"
           end
 
-          parse_localization("l_english:\\n key_name:0 \"Valid text\"\\n", "valid Paradox fixture")
+          parse_localization("l_english:\n key_name:0 \"Valid text\"\n")
           begin
-            parse_localization("l_english:\\n key_name:0 \"Unclosed text\\n", "invalid Paradox fixture")
-            abort "Parser self-test failed: malformed quoted scalar was accepted"
-          rescue SystemExit
-            raise
+            parse_localization("l_english:\n key_name:0 \"Unclosed text\n")
+            abort "Parser self-test failed: malformed Paradox scalar was accepted"
           rescue Psych::SyntaxError
             puts "Parser self-test: malformed Paradox scalar rejected."
           end
@@ -58,8 +54,12 @@ jobs:
           require "yaml"
           path = ARGV.fetch(0)
           text = File.read(path, encoding: "bom|utf-8")
-          normalized = text.gsub(/^([ \\t]*[^#\\s][^:]*):(\\d+)([ \\t]+)/, "\\1:\\3")
-          YAML.parse_stream(normalized)
+          normalized = text.gsub(/^([ \t]*[^#\s][^:]*):(\d+)([ \t]+)/, "\\1:\\3")
+          begin
+            YAML.parse_stream(normalized)
+          rescue Psych::SyntaxError => error
+            abort "YAML syntax error in #{path}: #{error.message}"
+          end
           puts "YAML syntax OK: #{path}"
           RUBY
             checked=$((checked + 1))
