@@ -48,7 +48,7 @@ PR đang mở (#128, #132, #133, #136, #139, #140, #141, #143, #146): phần th�
 
 1. **P6 ngoài `hre_circles`:** `free_cities.13/14/15/17.desc` nguồn "imperial peace", đang dịch "hòa bình Đế quốc". Toàn repo (đã dịch 11): Landfriede 5, hòa bình Đế quốc 4, Hòa bình Đế chế 2.
 2. **"Diet" rút gọn:** `hre.6.title`, `hre.7.title` ("Nghị hội Thường trực", trong khi thành tích dùng "Nghị viện thường trực"); `flavor_bav.28/29.historical_info` ("Nghị hội Regensburg"); `bribe_imperial_circle_act` ("Nghị viện của ta").
-3. **Ngoài commission:** `HRE_IMPERIAL_AUTHORITY_BONUS` (`interfaces`) đang là "Tiền thưởng Quyền lực Hoàng gia", trái mục Imperial Authority đã duyệt.
+3. **Ngoài commission:** `HRE_IMPERIAL_AUTORHITY_BONUS` (`interfaces`) đang là "Tiền thưởng Quyền lực Hoàng gia", trái mục Imperial Authority đã duyệt. Khóa bản dịch cũ lệch chính tả so với nguồn nên chưa được áp dụng.
 
 ## 5. Glossary
 
