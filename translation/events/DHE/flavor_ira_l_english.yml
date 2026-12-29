@@ -265,7 +265,7 @@
  flavor_ira.40.a: "Họ sẽ phải học theo giáo luật của [ShowReligionGroupNameWithNoTooltip('muslim')]."
  flavor_ira.40.b: "Ta sẽ không chà đạp quyền lợi của người theo [ShowReligionAdjectiveWithNoTooltip('zoroastrian')]."
  ira_conversion_of_zoroastrians_tt: "Một bộ phận đông đảo [ShowReligionAdjective('zoroastrian')] [pops|e] của ta sẽ cải đạo sang [ROOT.GetCountry.GetReligion.GetName], song toàn thể [ShowReligionAdjective('zoroastrian')] [pops|e] sẽ bị giảm [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
- ira_satisfaction_for_zoroastrians_tt: "Toàn thể [ShowReligionAdjective('zoroastrian')] [pops|e] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"\n
+ ira_satisfaction_for_zoroastrians_tt: "Toàn thể [ShowReligionAdjective('zoroastrian')] [pops|e] của ta sẽ được tăng [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
  
  flavor_ira.41.title: "Phong cách nghệ thuật Farangī-Sāzī"
  flavor_ira.41.entry: "$flavor_ira.41.title$"
