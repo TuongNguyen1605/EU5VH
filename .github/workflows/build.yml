@@ -17,7 +17,28 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/build.py
+        with:
+          fetch-depth: 0
+      - name: Kiểm tra cú pháp YAML độc lập
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          changed_files="$(git diff --name-only "${BASE_SHA}...HEAD" -- translation)"
+          checked=0
+          while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            [[ "$file" == *.yml || "$file" == *.yaml ]] || continue
+            ruby -e 'require "yaml"; path = ARGV.fetch(0); YAML.parse_stream(File.read(path, encoding: "bom|utf-8")); puts "YAML syntax OK: #{path}"' "$file"
+            checked=$((checked + 1))
+          done <<< "$changed_files"
+          if [ "$checked" -eq 0 ]; then
+            echo "No changed translation YAML files; parser check not applicable."
+          else
+            echo "Independently parsed $checked changed translation YAML file(s)."
+          fi
+      - name: Kiểm tra bộ build và token
+        run: python3 tools/build.py
 
   build:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
