@@ -98,4 +98,22 @@ l_vietnamese:
  flavor_eth.91.desc: "Đã khá lâu kể từ khi vị Giám mục cuối cùng của [ROOT.GetCountry.GetName] qua đời và chúng ta thỉnh cầu [ShowLocationName('alexandria')] cử người kế nhiệm. Liệu [GetCountry('MAM').GetName] có đang can thiệp vào việc này?"
  flavor_eth.91.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_eth.91.a.entry: "$common_string_alright$"
+ flavor_eth.100.title: "Các dòng tu"
+ flavor_eth.100.entry: "$flavor_eth.100.title$"
+ flavor_eth.100.desc: "Một trong những thế mạnh lớn nhất của Giáo hội [ROOT.GetCountry.GetAdjective] là số lượng đông đảo các tu viện thịnh vượng trải khắp lãnh thổ quốc gia. Các dòng tu đã góp phần làm nên sự hưng thịnh của đất nước bằng cách lập tu viện mới tại những vùng đất vừa chinh phục và truyền bá đức tin chân chính tại đó. Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip] còn là nơi đào luyện giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip], giới [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng các viên chức hành chính; nhờ vậy, họ đã góp phần lớn lao vào công cuộc phục hưng Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trong những năm qua.\n\nTuy nhiên, mặt trái của vấn đề là các tu viện cùng những dòng tu điều hành chúng đã trở nên vừa giàu có vừa tự trị."
+ flavor_eth.100.a: "Tìm cách kiềm chế họ."
+ flavor_eth.100.b: "Bảo toàn các đặc quyền của những dòng tu."
+
+ flavor_eth.110.title: "Thoát khỏi quyền lệ thuộc Tòa Thượng phụ"
+ flavor_eth.110.entry: "$flavor_eth.110.title$"
+ flavor_eth.110.desc: "Sự lệ thuộc của Giáo hội [ROOT.GetCountry.GetAdjective] vào Tòa Thượng phụ tại [ShowLocationName('alexandria')] từ lâu đã là một mối bất lợi đối với đất nước chúng ta. Có lẽ thuở trước, việc tiếp nhận giám mục, giáo sĩ và sự chỉ dẫn tâm linh từ bên ngoài là điều thiết thực; song qua nhiều thế kỷ mở rộng, Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] nay đã có thể tự đào luyện giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], đồng thời sở hữu một hệ thống cơ sở tôn giáo vững mạnh với nhà thờ và tu viện khắp lãnh thổ.\n\nTrong khi Tòa Thượng phụ Ai Cập bị những kẻ chinh phục theo [ShowReligionGroupAdjective('muslim')] khống chế, chúng ta thường phải chờ đợi rất lâu từ khi một giám mục qua đời cho đến lúc người kế nhiệm được bổ nhiệm. Sẽ hiệu quả hơn nhiều nếu chọn hàng giáo phẩm lãnh đạo tôn giáo ngay trong giới [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] của chúng ta."
+ flavor_eth.110.a: "Chúng ta không thể phụ lòng vị Thượng phụ."
+ flavor_eth.110.b: "Giáo hội của chúng ta phải thoát khỏi ảnh hưởng ngoại bang."
+
+ flavor_eth.120.title: "Kebra Nagast"
+ flavor_eth.120.entry: "$flavor_eth.120.title$"
+ flavor_eth.120.desc: "#italic Kebra Nagast#!, còn được gọi là Vinh quang của các vị Vua, là thiên sử thi dân tộc của [ROOT.GetCountry.GetName]. Tác phẩm do Nebure Id Ishaq xứ Axum biên soạn dưới sự giám sát của Giám mục Abba Giyorgis. Đây là nơi lưu giữ những tình cảm dân tộc và tín ngưỡng của chúng ta, mang ý nghĩa lịch sử và văn hóa vô cùng to lớn.\n\nNgười ta tin rằng văn bản #italic Kebra Nagast#! đã có từ nhiều thế kỷ trước; tác phẩm giữ một vị trí đặc biệt trong văn chương và văn hóa [ROOT.GetCountry.GetAdjectiveWithNoTooltip], kết hợp khéo léo lịch sử, tôn giáo và nguồn gốc của triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], vốn có ý nghĩa trọng đại đối với Giáo hội [ShowReligionAdjective('miaphysite')] [ROOT.GetCountry.GetAdjectiveWithNoTooltip].\n\n#italic Kebra Nagast#! thuật lại đầy cuốn hút cuộc gặp gỡ giữa Nữ hoàng Sheba và Vua Solomon. Tác phẩm còn kể câu chuyện kỳ thú về việc con trai họ, Menelik I (Menyelek), đã đưa Hòm Giao Ước linh thiêng đến [ShowRegionName('ethiopia_region')] như thế nào. Bên cạnh những chuyện tích phi thường ấy, thiên sử thi còn khảo cứu sự chuyển biến sâu sắc trong tín ngưỡng của dân chúng, từ việc thờ phụng các thiên thể sang đức tin vào #italic Chúa Tể, Thiên Chúa của Israel#!."
+ flavor_eth.120.a: "Tìm hiểu cách tổ tiên chúng ta cai quản lãnh địa."
+ flavor_eth.120.b: "Nghiên cứu cách đối đãi với thần dân."
+ flavor_eth.120.c: "Vận dụng những chiến thuật cổ xưa được ghi chép trong sách vào các vấn đề ngày nay."
 
