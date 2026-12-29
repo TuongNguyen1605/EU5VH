@@ -1,13 +1,13 @@
 ﻿l_english:
  flavor_zmw.1.title: "Sự trỗi dậy của $MTP$"
  flavor_zmw.1.entry: "$flavor_zmw.1.title$"
- flavor_zmw.1.desc: "Việc mở rộng lãnh thổ vào [ShowProvinceDefinitionName('upper_mazowe_province')] đã tạo nên một trung tâm kinh tế mới, nay nằm trong tay [target_character.GetName]. Nhờ của cải dần tích lũy từ lợi nhuận thu được tại [ShowProvinceDefinitionNameWithNoTooltip('upper_mazowe_province')], người này đang mưu tính thâu tóm thêm quyền lực tại [ROOT.GetCountry.GetName] và tự xưng là 'Người chinh phục xứ Man'."
+ flavor_zmw.1.desc: "Việc mở rộng lãnh thổ vào [ShowProvinceDefinitionName('upper_mazowe_province')] đã tạo nên một trung tâm kinh tế mới, nay nằm trong tay [target_character.GetName]. Nhờ của cải dần tích lũy từ lợi nhuận thu được tại [ShowProvinceDefinitionNameWithNoTooltip('upper_mazowe_province')], người này đang mưu tính thâu tóm thêm quyền lực tại [ROOT.GetCountry.GetName] và tự xưng là [target_character.GetHerselfHimself] 'Người chinh phục xứ Man'."
  flavor_zmw.1.a: "[target_character.GetNameWithNoTooltip] sẽ dẫn dắt chúng ta."
  flavor_zmw.1.a.entry: "Nhân vật này sẽ dẫn dắt chúng ta."
  flavor_zmw.1.b: "Cuộc nổi loạn đáng khinh của hắn sẽ bị dẹp tan."
  flavor_zmw.1.historical_info: "Nyatsimba Mutota, vị vua đầu tiên của Mutapa, là một quý tộc Zimbabwe đã dẫn đầu cuộc bành trướng vương quốc về các vùng đất phía bắc nhằm tìm kiếm nguồn tài nguyên mới. Tại đó, ông thiết lập một căn cứ quyền lực mới cho triều đại của mình, dần lấn át vương quốc cũ và thay thế quyền cai trị trước đó."
  mutapa_rebels: "Cuộc nổi dậy của $MTP$"
- mutapa_rebels_joining: "Toàn bộ [pops|e] [ShowPopTypeName('peasants')] tại [ShowProvinceDefinitionName('upper_mazowe_province')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và gia nhập [target_mutapa_rebels.GetName]."
+ mutapa_rebels_joining: "Toàn bộ [ShowPopTypeName('peasants')] [pops|e] tại [ShowProvinceDefinitionName('upper_mazowe_province')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và gia nhập [target_mutapa_rebels.GetName]."
 
  flavor_zmw.2.title: "Sự trỗi dậy của $RZW$"
  flavor_zmw.2.entry: "$flavor_zmw.2.title$"
@@ -34,7 +34,7 @@
 
  flavor_zmw.1001.title: "Những nhà phiêu lưu hưởng ứng lời hiệu triệu"
  flavor_zmw.1001.entry: "$flavor_zmw.1001.title$"
- flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [target_country.GetAdjective], mong được [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
+ flavor_zmw.1001.desc: "Kể từ khi [target_character.GetName] đưa ra lời hiệu triệu, những người đàn ông khát khao phiêu lưu đã ùn ùn kéo đến [target_country.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] để [ShowCabinetActionName('settle_the_frontier')] vì quốc gia mình."
  flavor_zmw.1001.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_zmw.1001.a.entry: "$common_string_brilliant$"
  flavor_zmw.1001.a.tt: "Một [character|e] mới xuất hiện tại [target_country.GetName]"
