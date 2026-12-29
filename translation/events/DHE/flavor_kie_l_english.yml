@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_kie.1.title: "Học viện Văn hóa [ShowLocationNameWithNoTooltip('kyiv')]"
  flavor_kie.1.entry: "Học viện Kyiv-Mohyla"
- flavor_kie.1.desc: "Nhằm gìn giữ những trụ cột lịch sử và truyền thống của [ShowCultureName('ruthenian')], [target_ruler.GetName] đã đề nghị [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] tại [ShowLocationName('kyiv')] tài trợ xây dựng một [ShowBuildingTypeName('university')] mới trong [target_location.GetRank.GetName]. Huynh đệ đoàn Kyiv dự kiến sẽ là nơi đặt thiết chế học thuật này, mở ra cơ hội để đông đảo cư dân trong [ROOT.GetCountry.GetName] cũng như từ phương xa được học hỏi lịch sử của [target_location.GetRank.GetNameWithNoTooltip].\n\nĐiều này chắc chắn sẽ củng cố [ShowRegionName('ruthenia_region')], song cũng là một công cuộc tốn kém. Có lẽ [target_ruler.GetNameWithNoTooltip] nên để [ShowBuildingTypeNameWithNoTooltip('university')] ấy được xây dựng dần theo thời gian, không cần [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đứng ra tài trợ."
+ flavor_kie.1.desc: "Nhằm gìn giữ những trụ cột lịch sử và truyền thống của [ShowCultureName('ruthenian')], [target_ruler.GetName] đã đề nghị [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] tại [ShowLocationName('kyiv')] tài trợ xây dựng một [ShowBuildingTypeName('university')] mới trong [target_location.GetRank.GetName]. Huynh đệ đoàn Kyiv tại [ShowLocationNameWithNoTooltip('kyiv')] dự kiến sẽ là nơi đặt thiết chế học thuật này, mở ra cơ hội để đông đảo cư dân trong [ROOT.GetCountry.GetName] cũng như từ phương xa được học hỏi lịch sử của [target_location.GetRank.GetNameWithNoTooltip].\n\nĐiều này chắc chắn sẽ củng cố [ShowRegionName('ruthenia_region')], song cũng là một công cuộc tốn kém. Có lẽ [target_ruler.GetNameWithNoTooltip] nên để [ShowBuildingTypeNameWithNoTooltip('university')] ấy được xây dựng dần theo thời gian, không cần [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đứng ra tài trợ."
  flavor_kie.1.historical_info: "Được Huynh đệ đoàn Kyiv thành lập năm 1615, Học viện Kyiv-Mohyla là một trong số ít trường thần học dành cho tín hữu Chính thống giáo tại Ruthenia. Dù ban đầu chưa được công nhận là đại học, Hiệp ước Hadiach năm 1658 đã nâng địa vị của học viện lên thành đại học. Sau khi Nga chinh phục thành phố, Pyotr Đại đế không những quyết định giữ lại học viện mà còn cho phép học giả từ Saint Petersburg đến Hy Lạp theo học tại đây. Học viện chỉ bị đóng cửa vào năm 1817; đến năm 1834, Sa hoàng Nicholas I cho thành lập một trường đại học mới tại địa điểm ấy, tức Đại học Saint Vladimir."
  flavor_kie.1.a: "Ngân khố của ta luôn sẵn sàng phục vụ sự phát triển của [ShowLocationNameWithNoTooltip('kyiv')]."
  flavor_kie.1.b: "Họ không được phép xây dựng công trình ấy."
@@ -48,7 +48,7 @@
 
  flavor_kie.6.title: "Đô thành của toàn cõi Rus'"
  flavor_kie.6.entry: "$flavor_kie.6.title$"
- flavor_kie.6.desc: "Sự phát triển của [target_location.GetName] đã thu hút đông đảo tín hữu [ShowReligionAdjective('orthodox')] và [ShowReligionAdjective('catholic')]. Dù cả hai cùng tin vào [ROOT.GetCountry.GetReligion.GetGodName], giáo lý tôn giáo từ lâu đã ngăn cản họ chung sống hòa thuận, thường dẫn đến tranh chấp về tín điều Chúa Ba Ngôi. [target_character.GetName] mong muốn hóa giải tình trạng ấy, thay vào đó củng cố Giáo hội [ShowReligionNameWithNoTooltip('orthodox')] của người [ShowCultureName('ruthenian')], tách biệt Giáo hội này khỏi ảnh hưởng của [ShowCultureGroupName('russian_group')]."
+ flavor_kie.6.desc: "Sự phát triển của [target_location.GetName] đã thu hút đông đảo tín hữu [ShowReligionAdjective('orthodox')] và [ShowReligionAdjective('catholic')]. Dù cả hai cùng tin vào [ROOT.GetCountry.GetReligion.GetGodName], giáo lý tôn giáo từ lâu đã ngăn cản họ chung sống hòa thuận, thường dẫn đến tranh chấp về tín điều Chúa Ba Ngôi. [target_character.GetName] mong muốn hóa giải tình trạng ấy, thay vào đó củng cố Giáo hội [ShowCultureName('ruthenian')] [ShowReligionNameWithNoTooltip('orthodox')], tách biệt Giáo hội này khỏi ảnh hưởng của [ShowCultureGroupName('russian_group')]."
  flavor_kie.6.a: "Hãy củng cố [target_location.GetRank.GetNameWithNoTooltip]."
  flavor_kie.6.a.entry: "Hãy củng cố thành phố."
  flavor_kie.6.b: "Tốt hơn hết hãy để việc này thuộc về giới giáo sĩ."
@@ -59,7 +59,7 @@
  flavor_kie.7.a: "Ta sẽ giữ vững lập trường tại [target_location.GetNameWithNoTooltip]."
  flavor_kie.7.a.entry: "Ta sẽ giữ vững lập trường tại [ShowLocationNameWithNoTooltip('kyiv')]."
  flavor_kie.7.b: "Có lẽ đã đến lúc nới lỏng sự kiểm soát của ta đối với vị Đô chủ giáo."
- kie_all_kiev_pops_become_angrier_tt: "Toàn thể [pops|e] theo [ShowReligionAdjective('orthodox')] tại [target_location.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
+ kie_all_kiev_pops_become_angrier_tt: "Toàn thể [ShowReligionAdjective('orthodox')] [pops|e] tại [target_location.GetName] sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_kie.8.title: "Vị Đô chủ giáo mới cho [ShowLocationNameWithNoTooltip('kyiv')]"
  flavor_kie.8.entry: "Vị Đô chủ giáo mới cho Kyiv"
