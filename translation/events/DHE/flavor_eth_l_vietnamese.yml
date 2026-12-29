@@ -116,4 +116,17 @@ l_vietnamese:
  flavor_eth.120.a: "Tìm hiểu cách tổ tiên chúng ta cai quản lãnh địa."
  flavor_eth.120.b: "Nghiên cứu cách đối đãi với thần dân."
  flavor_eth.120.c: "Vận dụng những chiến thuật cổ xưa được ghi chép trong sách vào các vấn đề ngày nay."
+ flavor_eth.130.title: "$lalibela_cross$"
+ flavor_eth.130.entry: "$flavor_eth.130.title$"
+ flavor_eth.130.desc: "$lalibela_cross$, một trong những bảo vật tôn giáo và lịch sử quý giá nhất của quốc gia chúng ta, là cây thánh giá rước lớn, được trang trí vô cùng tinh xảo và lưu giữ tại Bet Medhane Alem ở [ShowLocationName('lalibela')]. Các giáo sĩ thường dùng thánh giá này để ban phước hoặc chữa lành cho tín hữu bằng cách nhẹ nhàng áp thánh giá lên người họ.\n\nĐược chế tác từ một khối kim loại duy nhất, thánh giá làm bằng đồng và vàng; phần thân thánh giá ở chính giữa có nhánh dưới kéo dài cùng các đầu nhánh xòe rộng thanh nhã, tất cả đều được trang trí bằng những hoa văn tinh vi. Một đặc điểm riêng biệt của thánh giá là hình tượng #italic cánh tay của Adam#! ở phần chân, vào những dịp lễ hội thường được tô điểm bằng những mảnh vải rực rỡ sắc màu, càng làm tăng vẻ huy hoàng và ý nghĩa của bảo vật."
+ flavor_eth.130.a: "Chúng ta nên đưa thánh tích này về kinh đô."
+ flavor_eth.130.b: "Hãy khởi hành cuộc hành hương như bổn phận vốn có."
+ flavor_eth.130.c: "Hãy khiến nhà thờ lưu giữ thánh tích này trở nên nguy nga hơn nữa."
+ flavor_eth.130.a.tt: "Các thần dân có nguồn gốc [ShowCultureName('agaw_culture')] sẽ vô cùng bất mãn"
+
+ flavor_eth.140.title: "Công lý của các vị Vua"
+ flavor_eth.140.entry: "$flavor_eth.140.title$"
+ flavor_eth.140.desc: "#italic Fetha Negest#!, còn được gọi là #italic Công lý của các vị Vua#!, là bộ luật thần quyền được Abu'l-Fada'il ibn al-Assal, một tác giả Kitô giáo Ai Cập, biên soạn bằng tiếng Ả Rập vào khoảng năm 1240. Ông xây dựng các điều luật dựa trên trước tác của các Tông đồ và những bộ luật trước đó của các quân vương Byzantine.\n\nLịch sử văn bản của #italic Fetha Negest#! cho thấy tác phẩm gồm hai phần riêng biệt. Phần thứ nhất chủ yếu bàn về các vấn đề thuộc Giáo hội, trình bày cơ cấu phẩm trật Giáo hội và các bí tích. Phần này kết hợp những yếu tố từ Kinh Thánh, trước tác của các Giáo phụ thời kỳ đầu như Thánh Basil và Thánh Hippolytus, cùng các giáo luật được thiết lập tại những công đồng như Công đồng Nicaea và Công đồng Antioch.\n\nPhần thứ hai của #italic Fetha Negest#! đề cập đến những vấn đề liên quan đến giáo dân, bao gồm luật gia đình, nợ nần và quản trị dân sự. Tuy dựa trên cùng những nguồn tư liệu như phần đầu, phần này phần lớn được quy cho bốn bộ sách hợp thành tác phẩm mang tên #italic Giáo luật của các Hoàng đế#!. Bốn bộ sách ấy gồm #italic Procheiron#! (còn gọi là #italic Procheiros Nomos#!), bản tiếng Ả Rập của #italic Bộ luật Syro-La Mã#!, bản tiếng Ả Rập của #italic Ecloga#! và #italic Giới luật Cựu Ước#!.\n\nSuốt nhiều thế kỷ, #italic Fetha Negest#! đã là bộ chỉ dẫn pháp luật có thẩm quyền đối với các tín đồ Kitô giáo theo [ShowReligionAdjective('miaphysite')] tại [ShowRegionName('egypt_region')]. Nay bộ luật đã được dịch sang [ROOT.GetCountry.GetCulture.GetLanguage.GetName] tại [ShowRegionName('ethiopia_region')] và bổ sung thêm những điều luật địa phương. Một số thẩm phán trong lãnh địa muốn biết liệu chúng ta có nên ban hành bộ luật này hay không; đa số thuộc giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đều ủng hộ việc ấy."
+ flavor_eth.140.a: "Chúng ta nên điều chỉnh và áp dụng bộ luật này."
+ flavor_eth.140.b: "Hiện chưa phải thời điểm thích hợp."
 
