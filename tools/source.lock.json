@@ -15009,6 +15009,28 @@
 "hsa_bernt_notke_tt": "5593875993",
 "opinion_diplomacy_with_the_hansa_modifier": "c9ce1b8ab0"
 },
+"events/DHE/flavor_hun_ser_l_english.yml": {
+"flavor_hun_ser.1000.a": "3f9b80e692",
+"flavor_hun_ser.1000.a.tt": "d31c6a9a2c",
+"flavor_hun_ser.1000.b": "cea9c7dc0d",
+"flavor_hun_ser.1000.desc": "7950b5e5e0",
+"flavor_hun_ser.1000.entry": "393e13ae27",
+"flavor_hun_ser.1000.title": "4e526b20f6",
+"flavor_hun_ser.1001.a": "ea8390cc29",
+"flavor_hun_ser.1001.a.tt": "d112c8a1fb",
+"flavor_hun_ser.1001.b": "fd7cb31ca4",
+"flavor_hun_ser.1001.desc": "fc897c30d7",
+"flavor_hun_ser.1001.title": "4e526b20f6",
+"flavor_hun_ser.1002.a": "e65e8c7504",
+"flavor_hun_ser.1002.desc": "8ec672ad56",
+"flavor_hun_ser.1002.title": "2e52df1776",
+"flavor_hun_ser.1003.a": "90dc3b49d2",
+"flavor_hun_ser.1003.b": "40927041f9",
+"flavor_hun_ser.1003.b.entry": "5847914205",
+"flavor_hun_ser.1003.desc": "cafa440e3f",
+"flavor_hun_ser.1003.title": "a533e32a56",
+"flavor_hun_ser_response_common": "d8c26bb979"
+},
 "events/DHE/flavor_hun_ven_l_english.yml": {
 "flavor_hun_ven.1.a": "a1a2fd7989",
 "flavor_hun_ven.1.b": "1a0f091a15",
