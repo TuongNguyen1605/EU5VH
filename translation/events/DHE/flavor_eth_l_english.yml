@@ -210,7 +210,7 @@
 
  flavor_eth.163.title: "[ShowBuildingTypeNameWithNoTooltip('debere_meshwae')]"
  flavor_eth.163.entry: "Debre Meshwa'e"
- flavor_eth.163.desc: "Những thành tựu trong thời gian trị vì đã khơi nguồn cảm hứng cho [target_character.GetName] kiến tạo [ShowBuildingTypeName('debere_meshwae')], một nhà thờ vượt trội hơn mọi công trình khác. Việc ấy có thể rất tốn kém, nhưng nếu tìm cách ngăn cản [target_character.GetHerHim] thực hiện dự án này, giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] có thể quay sang chống lại ta."
+ flavor_eth.163.desc: "Những thành tựu trong thời gian trị vì đã khơi nguồn cảm hứng cho [target_character.GetName], khiến [target_character.GetSheHe] kiến tạo [ShowBuildingTypeName('debere_meshwae')], một nhà thờ vượt trội hơn mọi công trình khác. Việc ấy có thể rất tốn kém, nhưng nếu tìm cách ngăn cản [target_character.GetHerHim] thực hiện dự án này, giới [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] có thể quay sang chống lại ta."
  flavor_eth.163.a: "Hãy khởi công xây dựng."
  flavor_eth.163.b: "[ROOT.GetCountry.GetNameWithNoTooltip] cần bao nhiêu nhà thờ nữa đây?"
  flavor_eth.163.b.entry: "Ta cần bao nhiêu nhà thờ nữa đây?"
