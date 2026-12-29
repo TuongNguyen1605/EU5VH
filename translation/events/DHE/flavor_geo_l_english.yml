@@ -28,7 +28,7 @@
 
  flavor_geo.4.title: "Thư từ với [target_country2.GetGovernment.GetRulerTitle]"
  flavor_geo.4.entry: "Thư từ với Sultan Mamluk"
- flavor_geo.4.desc: "Trong thời buổi hiểm nguy như hiện nay, kết giao với những thế lực ngang hàng thường là điều khôn ngoan. Khi tình thế vô cùng cấp bách, việc vượt qua khác biệt tôn giáo để tìm kiếm lợi ích chung thậm chí còn thiết yếu hơn. Vì lẽ đó, có ý kiến cho rằng ta nên chủ động liên hệ với [target_country2.GetGovernment.GetRulerTitle] của [target_country2.GetLongName]. Đó là một lãnh địa hùng mạnh và phồn thịnh, nơi các đô thị có đông đảo tín đồ [ShowReligionGroupAdjective('christian')]. Nếu hứa hẹn liên minh và bang giao hữu hảo, ta có thể giúp họ được đối xử tốt hơn..."
+ flavor_geo.4.desc: "Trong thời buổi hiểm nguy như hiện nay, kết giao với những thế lực ngang hàng thường là điều khôn ngoan. Khi tình thế vô cùng cấp bách, việc vượt qua khác biệt tôn giáo để tìm kiếm lợi ích chung thậm chí còn thiết yếu hơn. Vì lẽ đó, có ý kiến cho rằng ta nên chủ động liên hệ với [target_country2.GetGovernment.GetRulerTitle] của [target_country2.GetLongName]. Đó là một xứ sở hùng mạnh và phồn thịnh, nơi nhiều đô thị có đông tín đồ [ShowReligionGroupAdjective('christian')]. Nếu hứa hẹn liên minh và bang giao hữu hảo, ta có thể giúp họ được đối xử tốt hơn..."
  flavor_geo.4.a: "Hãy gửi thư cho họ."
  flavor_geo.4.b: "Ta còn nhiều việc hệ trọng hơn."
  flavor_geo.4.historical_info: "Trong lịch sử, George V của Georgia và Quốc vương Philip VI của Pháp duy trì mối quan hệ thân thiện qua nhiều năm thư từ. Trong một bức thư, George V bày tỏ mong muốn hợp lực cùng Philip VI vì một đại nghiệp cao cả: giải phóng Thánh Địa Jerusalem. Ông cam kết với Quốc vương Pháp, đề nghị đưa 30.000 binh sĩ tham gia sự nghiệp ấy."
@@ -58,12 +58,12 @@
 
  flavor_geo.8.title: "Thư gửi [target_character2.GetNameWithNoTooltip]"
  flavor_geo.8.entry: "Thư gửi Triều đình Pháp"
- flavor_geo.8.desc: "Ở miền Tây xa xôi có một [target_country2.GetGovernment.GetCourtTitle] hùng mạnh, sở hữu những hiệp sĩ hào hiệp cùng khối tài sản dường như vô tận. Dẫu cách trở muôn trùng, chúng ta vẫn chung một đại nghiệp.\n\nViệc bảo vệ [target_location.GetName], nơi một lần nữa rơi vào tay ngoại đạo, phải là ưu tiên tối thượng của cả họ lẫn ta. Nhiều thành viên hội đồng đã thỉnh cầu mở đường liên lạc với [target_country2.GetLongName], mong nhận được viện trợ cho sự nghiệp thập tự chinh..."
+ flavor_geo.8.desc: "Ở miền Tây xa xôi có một [target_country2.GetGovernment.GetCourtTitle] hùng mạnh, sở hữu những hiệp sĩ hào hiệp cùng khối tài sản dường như vô tận. Dẫu cách trở muôn trùng, ta vẫn chung một đại nghiệp.\n\nViệc bảo vệ [target_location.GetName], nơi một lần nữa rơi vào tay ngoại đạo, phải là ưu tiên tối thượng của cả họ lẫn ta. Nhiều thành viên hội đồng đã thỉnh cầu mở đường liên lạc với [target_country2.GetLongName], mong nhận được viện trợ cho sự nghiệp thập tự chinh..."
  flavor_geo.8.a: "Hãy gửi thư thỉnh cầu viện trợ."
  flavor_geo.8.b: "Ta không có thời gian cho việc này!"
 
  flavor_geo.9.title: "[ShowReligionGroupNameWithNoTooltip('christian')] tại phương Đông"
- flavor_geo.9.desc: "Hôm nay đã xuất hiện một đoàn khách vô cùng bất ngờ! Họ tự nhận là sứ giả từ một [ShowReligionGroupAdjective('christian')] [target_country.GetFlavorRank] quanh [ShowRegionName('caucasus_region')]. Họ trình ra một con dấu được chạm khắc tinh xảo, mang những cây thập tự mà xưa kia chúng ta từng đeo và dựng lên khắp [target_location.GetName]...\n\nBức thư nhấn mạnh tầm quan trọng của việc giành chỗ đứng tại Thánh Địa, đồng thời thỉnh cầu viện trợ cho sự nghiệp của họ."
+ flavor_geo.9.desc: "Hôm nay đã xuất hiện một đoàn khách vô cùng bất ngờ! Họ tự nhận là sứ giả từ một [ShowReligionGroupAdjective('christian')] [target_country.GetFlavorRank] quanh [ShowRegionName('caucasus_region')]. Họ trình ra một con dấu được chạm khắc tinh xảo, mang hình những cây thập tự mà xưa kia ta từng mang theo và dựng lên khắp [target_location.GetName]...\n\nBức thư nhấn mạnh tầm quan trọng của việc giành chỗ đứng tại Thánh Địa, đồng thời thỉnh cầu viện trợ cho sự nghiệp của họ."
  flavor_geo.9.a: "Cấp ngân khoản cho sự nghiệp của họ!"
  flavor_geo.9.b: "Các hiệp sĩ của ta sẽ trợ giúp họ!"
  flavor_geo.9.c: "Ta không có thời gian cho những lời hứa suông..."
@@ -98,7 +98,7 @@
  flavor_geo.14.title: "Xưởng đúc tiền Elegir"
  flavor_geo.14.entry: "$flavor_geo.14.title$"
  flavor_geo.14.desc: "Tiền tệ là ngôn ngữ của quyền lực và ảnh hưởng. Khi mở rộng lãnh địa và thiết lập chỗ đứng xa hơn về phía Đông, nhu cầu tiền bạc để duy trì thành lũy và quân đội ngày càng tăng. Một mỏ kim loại quý mới được phát hiện tại [target_location.GetName], kéo theo hàng loạt kế hoạch của các cố vấn nhằm khai thác và phát triển tối đa phát hiện quý giá này."
- flavor_geo.14.historical_info: "Dù vị trí địa lý chính xác của xưởng đúc tiền vẫn còn gây tranh cãi, xưởng đúc Elegir được xem là một trong những nền tảng quan trọng của nhiều quốc gia lớn; nơi đây bắt đầu hoạt động từ khoảng năm 740. Chính tại đây, tiền xu Jalayarid được đúc dưới thời Chobanid cai trị vùng Transcaucasia."
+ flavor_geo.14.historical_info: "Dù vị trí địa lý chính xác của xưởng đúc tiền vẫn còn gây tranh cãi, xưởng đúc Elegir được xem là một cơ sở trọng yếu đối với nhiều quốc gia lớn; nơi đây bắt đầu hoạt động từ khoảng năm 740. Chính tại đây, tiền xu Jalayarid được đúc dưới thời Chobanid cai trị vùng Transcaucasia."
  flavor_geo.14.a: "Lấp lánh thay!"
  flavor_geo.14.b: "Đừng để lòng tham chi phối; hãy giúp đỡ dân địa phương..."
 
@@ -119,7 +119,7 @@
  flavor_geo.17.title: "Sứ giả từ [target_country.GetLongNameWithNoTooltip]"
  flavor_geo.17.entry: "Sứ giả từ Giáo quyền"
  flavor_geo.17.desc_common: "Kể từ khi ta thành lập [ShowBuildingTypeName('missionary_building')] tại [target_location1.GetName], quan hệ giữa ta và [target_character.GetName] vẫn luôn tốt đẹp."
- flavor_geo.17.desc: "$flavor_geo.17.desc_common$ Tuy nhiên, những năm gần đây chứng kiến quan hệ đáng buồn suy thoái, mà đỉnh điểm là việc các lãnh địa của ta trên khắp [target_country.GetLongName] bị phá bỏ..."
+ flavor_geo.17.desc: "$flavor_geo.17.desc_common$ Tuy nhiên, trong những năm gần đây, quan hệ đôi bên đã suy thoái đáng buồn; đỉnh điểm là việc các cơ sở của ta trên khắp [target_country.GetLongName] bị phá hủy..."
  flavor_geo.17.a: "Thật điên rồ!"
 
  flavor_geo.18.desc: "$flavor_geo.17.desc_common$ Trong một bước ngoặt bất ngờ, [target_character1.GetShortNameWithNoTooltip] đã đồng ý đón nhận đức tin chân chính, đưa ánh sáng [ShowReligionName('catholic')] lan tỏa khắp [ShowRegionNameWithNoTooltip('caucasus_region')]."
