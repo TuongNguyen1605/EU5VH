@@ -46,7 +46,7 @@ l_vietnamese:
 
  flavor_eth.70.title: "[ShowLocationNameWithNoTooltip('gonder')] — Kinh đô mới"
  flavor_eth.70.entry: "Gondar — Kinh đô mới"
- flavor_eth.70.desc: "[target_character.GetName] nhận thấy mình ngày càng dành nhiều thời gian bên những tu viện quanh [ShowLocationName('lake_tana')]. Nhờ sự bảo trợ liên tục của [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thị trấn chợ nhỏ đã bắt đầu hình thành trong vùng, và một số người đã gọi nơi đây là kinh đô thứ hai của [ROOT.GetCountry.GetFlavorRank].\n\nÝ tưởng ấy ngày càng được những người tin rằng việc lập một kinh đô cố định tại đây sẽ mở đường cho một di sản tâm linh và kiến trúc mới đón nhận."
+ flavor_eth.70.desc: "[target_character.GetName] nhận thấy [target_character.GetHerselfHimself] ngày càng dành nhiều thời gian bên những tu viện quanh [ShowLocationName('lake_tana')]. Nhờ sự bảo trợ liên tục của [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thị trấn chợ nhỏ đã bắt đầu hình thành trong vùng và một số người đã gọi nơi đây là kinh đô thứ hai của [ROOT.GetCountry.GetFlavorRank].\n\nÝ tưởng ấy ngày càng được những người tin rằng việc lập một kinh đô cố định tại đây sẽ mở đường cho một di sản tâm linh và kiến trúc mới đón nhận."
  flavor_eth.70.a: "Hãy dựng kinh đô tại đây."
  flavor_eth.70.b: "Chúng ta không được tự trói buộc mình vào một nơi."
  flavor_eth.80.title: "Số phận của người [ShowCultureNameWithNoTooltip('lower_egyptian_culture')] theo [ShowReligionAdjectiveWithNoTooltip('miaphysite')]"
@@ -59,7 +59,7 @@ l_vietnamese:
  flavor_eth.80.c: "Đây chính là cớ gây chiến!"
 
  flavor_eth.81.title: "Thư từ [target_from_country.GetNameWithNoTooltip]"
- flavor_eth.81.desc: "Hôm nay, chúng ta nhận được thư của [target_ruler.GetName], quân chủ [target_from_country.GetLongName]. Bức thư kể chi tiết về nhiều hành vi mà [target_ruler.GetNameWithNoTooltip] cho là sai trái của [ROOT.GetCountry.GetFlavorRank] đối với những người theo [ShowReligionAdjective('miaphysite')] đang cư ngụ trong lãnh thổ chúng ta.\n\nTuy nhiên, có lẽ chẳng có gì đáng lo ngại, bởi vị Thượng phụ chung của những tín đồ [ShowReligionAdjectiveWithNoTooltip('miaphysite')] tại cả [ShowRegionName('egypt_region')] lẫn [ShowRegionName('ethiopia_region')] hiện đang nằm trong tay chúng ta. Dường như [target_ruler.GetNameWithNoTooltip] khó lòng liều lĩnh để mặc vị Thượng phụ của [target_ruler.GetHerHis] gặp nguy hiểm chỉ vì chuyện này."
+ flavor_eth.81.desc: "Chúng ta nhận được thư của [target_ruler.GetName], quân chủ [target_from_country.GetLongName], trong đó kể chi tiết về nhiều hành vi mà [target_ruler.GetNameWithNoTooltip] cho là sai trái của [ROOT.GetCountry.GetFlavorRank] đối với những người theo [ShowReligionAdjective('miaphysite')] đang cư ngụ trong lãnh thổ chúng ta.\n\nTuy nhiên, có lẽ chẳng có gì đáng lo ngại, bởi vị Thượng phụ chung của những tín đồ [ShowReligionAdjectiveWithNoTooltip('miaphysite')] tại cả [ShowRegionName('egypt_region')] lẫn [ShowRegionName('ethiopia_region')] hiện đang nằm trong tay chúng ta. Dường như [target_ruler.GetNameWithNoTooltip] khó lòng liều lĩnh để mặc vị Thượng phụ của [target_ruler.GetHerHis] gặp nguy hiểm chỉ vì chuyện này."
  flavor_eth.81.a: "Gửi thư hồi đáp đầy vẻ mỉa mai."
  flavor_eth.81.b: "Thử xin lỗi và hàn gắn bang giao."
  opinion_improved_relations: "Bang giao được cải thiện"
@@ -69,7 +69,7 @@ l_vietnamese:
  flavor_eth.82.a: "Chúng chẳng dám đâu."
 
  flavor_eth.83.title: "Sứ giả của [target_mam.GetLongNameWithNoTooltip]"
- flavor_eth.83.desc: "Hôm nay, một sứ giả từ [target_mam.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, mang theo lời hồi đáp của [target_mam_ruler.GetName] trước những quan ngại của chúng ta về tình cảnh những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ [target_mam_ruler.GetHerHis].\n\nThế nhưng, lời hồi đáp ấy khác xa lời xin lỗi mà chúng ta mong đợi. [target_mam.GetGovernment.GetRulerTitle] đã tỏ rõ thái độ khinh miệt đối với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle], đồng thời [target_mam_ruler.GetSheHe] chế giễu mọi hình thức trừng phạt mà chúng ta có thể áp dụng."
+ flavor_eth.83.desc: "Hôm nay, một sứ giả từ [target_mam.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, mang theo lời hồi đáp của [target_mam_ruler.GetName] trước những quan ngại của chúng ta về tình cảnh những người theo [ShowReligionAdjective('miaphysite')] trên lãnh thổ [target_mam_ruler.GetHerHis].\n\nThế nhưng, lời hồi đáp ấy khác xa lời xin lỗi mà chúng ta mong đợi. [target_mam.GetGovernment.GetRulerTitle] đã tỏ rõ thái độ khinh miệt đối với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle], và [target_mam_ruler.GetSheHe] chế giễu mọi hình thức trừng phạt mà chúng ta có thể áp dụng."
  flavor_eth.83.a: "Tống giam sứ giả."
  flavor_eth.83.b: "Đây chính là cớ gây chiến!"
  flavor_eth.83.c: "Thôi, hãy bỏ qua chuyện này."
