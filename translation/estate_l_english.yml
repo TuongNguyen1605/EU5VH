@@ -457,38 +457,38 @@
  
 
  #Cossacks Privileges
- cossacks_land_rights: "Cossack Land Rights"
- cossacks_land_rights_desc: "The Cossacks live in their own communities with their own organization. By guaranteeing the autonomy of their territories, we will ensure that they remain loyal to us."
+ cossacks_land_rights: "Quyền Đất đai Cossack"
+ cossacks_land_rights_desc: "Người Cossack sinh sống trong những cộng đồng có cơ cấu tổ chức riêng. Bằng việc bảo đảm quyền tự trị trên lãnh thổ của họ, ta sẽ củng cố lòng trung thành của họ đối với triều đình."
  
- cossacks_sanctioned_atamans: "Sanctioned Atamans"
- cossacks_sanctioned_atamans_desc: "An #italic ataman#! is the leader of a Cossack group. By officially sanctioning their leadership, we will tie them to our rule, albeit at the cost of giving them more authority."
+ cossacks_sanctioned_atamans: "Ataman được Công nhận"
+ cossacks_sanctioned_atamans_desc: "Một #italic ataman#! là thủ lĩnh của một nhóm Cossack. Bằng việc chính thức chuẩn nhận quyền lãnh đạo của họ, ta sẽ ràng buộc họ với quyền cai trị của triều đình, dù phải đánh đổi bằng việc trao cho họ thêm thẩm quyền."
 
- cossacks_allowed_free_roaming: "Allowed Free Roaming"
- cossacks_allowed_free_roaming_desc: "Cossacks are traditionally semi-nomadic, not permanently settling in any fixed place for long. Allowing them to retain mobility will go far in preserving their way of life... and in keeping them willing to work for us."
+ cossacks_allowed_free_roaming: "Cho phép Tự do Đi lại"
+ cossacks_allowed_free_roaming_desc: "Theo truyền thống, người Cossack sống theo lối bán du mục, không định cư lâu dài tại bất kỳ địa điểm cố định nào. Việc cho phép họ duy trì tính cơ động sẽ góp phần đáng kể vào việc bảo tồn lối sống ấy... đồng thời giữ cho họ tiếp tục sẵn lòng phụng sự ta."
  
- cossacks_government_positions: "Cossack Government Positions"
- cossacks_government_positions_desc: "The harsh life that the Cossacks lead breeds resilient individuals. Instead of permitting them to freely roam our lands, we could recruit the most talented and hardy among them to the administration."
+ cossacks_government_positions: "Chức vụ Chính quyền Cossack"
+ cossacks_government_positions_desc: "Cuộc sống khắc nghiệt mà người Cossack trải qua đã tôi luyện nên những con người kiên cường. Thay vì để họ tự do đi lại trong lãnh địa, ta có thể tuyển chọn những người tài năng và bền bỉ nhất trong số họ để đảm nhiệm các chức vụ trong bộ máy hành chính."
 
- cossacks_military_service: "Cossack Military Service"
- cossacks_military_service_desc: "The Cossacks live in a highly militarized society. Instead of allowing them to freely roam the countryside, we shall incorporate them into our military system so that we may take advantage of their battle prowess."
+ cossacks_military_service: "Phục vụ Quân sự Cossack"
+ cossacks_military_service_desc: "Người Cossack sinh sống trong một xã hội có tính quân sự hóa cao. Thay vì để họ tự do đi lại nơi thôn dã, ta sẽ đưa họ vào hệ thống quân đội để tận dụng tài nghệ chiến trận của họ."
 
- cossacks_protected_faith: "Protected Faith of the Cossacks"
- cossacks_protected_faith_desc: "The Cossacks are traditionally diverse in their religious beliefs, albeit mostly sharing the same faith. By respecting their personal beliefs, we can avoid breeding religious tensions — not only among themselves, but also between them and us."
+ cossacks_protected_faith: "Đức tin của người Cossack được Bảo hộ"
+ cossacks_protected_faith_desc: "Người Cossack theo truyền thống có tín ngưỡng đa dạng, dù phần lớn cùng theo một đức tin. Bằng việc tôn trọng tín ngưỡng riêng của họ, ta có thể tránh làm nảy sinh những căng thẳng tôn giáo — không chỉ giữa chính họ, mà còn giữa họ và triều đình."
 
- cossacks_respected_traditions: "Respected Cossack Traditions"
- cossacks_respected_traditions_desc: "The Cossacks have their own traditions and social organization. We need to respect these foundational aspects of their culture if we wish them to truly feel like equal members of our society."
+ cossacks_respected_traditions: "Truyền thống Cossack được Tôn trọng"
+ cossacks_respected_traditions_desc: "Người Cossack có những truyền thống và cơ cấu tổ chức xã hội riêng. Nếu muốn họ thực sự cảm thấy mình là những thành viên bình đẳng trong xã hội ta, ta cần tôn trọng những nền tảng cốt yếu ấy trong văn hóa của họ."
 
- cossacks_rada_autonomy: "Rada Autonomy"
- cossacks_rada_autonomy_desc: "The administration of the Cossacks centers around the #italic Rada#!, meaning assembly or council, where they decide upon all matters both military and civil. By giving these Rada legal autonomy from our own administration, we can delegate the governance of their territories to themselves, at the same time as we ensure their complacency."
+ cossacks_rada_autonomy: "Quyền tự trị Rada"
+ cossacks_rada_autonomy_desc: "Bộ máy quản trị của người Cossack xoay quanh #italic Rada#!, tức hội đồng hay đại hội, nơi họ quyết định mọi vấn đề quân sự lẫn dân sự. Bằng việc trao cho các Rada này quyền tự trị pháp lý, tách biệt khỏi bộ máy hành chính của ta, ta có thể giao quyền quản trị lãnh thổ cho chính họ, đồng thời bảo đảm họ không bất mãn với sự cai trị của ta."
 
- cossacks_register: "Registered Cossacks"
- cossacks_register_desc: "Not only shall the Cossacks serve in our military, but shall also be organized with a specific register and their own specific officer ranks, so that they can most efficiently fight in our wars."
+ cossacks_register: "Cossack Đăng ký"
+ cossacks_register_desc: "Người Cossack không chỉ phục vụ trong quân đội ta, mà còn được tổ chức theo một sổ đăng ký riêng, với hệ thống cấp bậc sĩ quan riêng biệt, để họ có thể tham chiến một cách hiệu quả nhất."
 
- cossacks_explorers: "Exploration by the Cossacks"
- cossacks_explorers_desc: "The Cossacks are used to a roaming life, which has taught them to traverse and thrive in almost every type of terrain. We can use these abilities to send them out on expeditions into the unknown, where they will discover new lands for us to take."
+ cossacks_explorers: "Cuộc Khám phá của người Cossack"
+ cossacks_explorers_desc: "Người Cossack vốn quen với lối sống nay đây mai đó, nhờ vậy họ có khả năng vượt qua và thích nghi với hầu hết mọi loại địa hình. Ta có thể tận dụng những khả năng ấy để phái họ thực hiện các cuộc thám hiểm đến những vùng đất chưa được biết đến, nơi họ sẽ khám phá những miền đất mới để ta chinh phục."
  
- cossacks_colonization: "Colonization by the Cossacks"
- cossacks_colonization_desc: "The freeroaming lifestyle of the Cossacks makes them ideal candidates to send into unclaimed regions and make preparations for establishing permanent settlements."
+ cossacks_colonization: "Cuộc Khai phá Lãnh thổ của người Cossack"
+ cossacks_colonization_desc: "Lối sống tự do di chuyển của người Cossack khiến họ trở thành lực lượng lý tưởng để phái đến những vùng lãnh thổ chưa có chủ, chuẩn bị cho việc thiết lập các khu dân cư lâu dài."
 
  plc_cossack_treaty_of_hadiach: "Treaty of Hadiach"
  plc_cossack_treaty_of_hadiach_desc: "The $plc_cossack_treaty_of_hadiach$ concedes many powers and rights to the Cossacks, the most important concession of which being the inclusion of their nation in the Commonwealth, forming the Polish-Lithuanian-Ruthenian state."
