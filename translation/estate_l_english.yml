@@ -378,8 +378,8 @@
  promote_cultural_unity: "Thúc đẩy sự thống nhất văn hóa"
  promote_cultural_unity_desc: "Nền tảng của một xã hội vững mạnh và gắn kết chính là việc đề cao một nền văn hóa chung, quy tụ toàn thể dân chúng và bảo vệ họ trước những ảnh hưởng ngoại bang."
 
- embellish_great_works_of_faith: "Embellish Great Works of Faith"
- embellish_great_works_of_faith_desc: "There is no better way to display our magnanimity and strength of faith than to erect major works or architectural splendor, dedicated to the purity of divinity."
+ embellish_great_works_of_faith: "Tôn tạo các công trình tín ngưỡng vĩ đại"
+ embellish_great_works_of_faith_desc: "Không gì thể hiện rõ hơn lòng quảng đại và đức tin mạnh mẽ của chúng ta bằng việc dựng nên những công trình kiến trúc nguy nga, dâng hiến cho sự thuần khiết của thần linh."
 
 # dhimmi privileges
 
@@ -493,8 +493,8 @@
  plc_cossack_treaty_of_hadiach: "Hiệp ước Hadiach"
  plc_cossack_treaty_of_hadiach_desc: "Hiệp ước $plc_cossack_treaty_of_hadiach$ nhượng lại nhiều quyền lực và quyền lợi cho người Cossack; quan trọng nhất là việc đưa quốc gia của họ vào Khối Thịnh vượng chung, qua đó hình thành nhà nước Ba Lan–Litva–Rus'."
 
- cossack_identity: "Cossack Identity"
- cossack_identity_desc: "The Cossacks have a distinct and proud identity, with their own traditions and customs. They do not easily abandon them due to outside influences, but stand firm and follow their own way of living."
+ cossack_identity: "Bản sắc Cossack"
+ cossack_identity_desc: "Người Cossack có bản sắc riêng đầy kiêu hãnh, cùng những truyền thống và phong tục của mình. Họ không dễ dàng từ bỏ những điều ấy trước ảnh hưởng bên ngoài, mà vẫn kiên định gìn giữ và sống theo nếp riêng."
 
 #Burgher Privileges
 
@@ -531,8 +531,8 @@
  nobility_council: "Hội đồng giới tinh hoa"
  nobility_council_desc: "Trong thời đại mà giới tinh hoa nắm giữ ảnh hưởng vô cùng lớn — đủ sức làm nên hoặc khiến các triều đại suy vong — việc trao cho họ một số chức vụ then chốt trong hội đồng hành chính là điều hết sức khôn ngoan."
 
- manorial_courts: "Manorial Courts"
- manorial_courts_desc: "The right to hold court, despite not actually being rulers, is quite a valuable privilege for the [ShowEstateTypeName('nobles_estate')]. By emulating their liege and claiming the power to arbitrate disputes, levy fines and taxes, and enforce their own laws, they can amass great wealth and command higher authority across their domain — for better or for worse…"
+ manorial_courts: "Tòa án lãnh địa"
+ manorial_courts_desc: "Dù không thực sự nắm ngôi cai trị, quyền mở phiên xét xử vẫn là một đặc quyền hết sức quý giá đối với [ShowEstateTypeName('nobles_estate')]. Noi theo lãnh chúa của mình và tự nhận quyền phân xử tranh chấp, thu tiền phạt cùng thuế khóa, cũng như thi hành luật lệ riêng, họ có thể tích lũy của cải lớn và gia tăng quyền uy trên khắp lãnh địa — dù kết quả có tốt hay xấu…"
 
  increased_civic_engagement: "Tăng Sự tham gia của Công dân"
  increased_civic_engagement_desc: "Khuyến khích công chúng tham gia vào các vấn đề chính trị - xã hội là một cách tuyệt vời để bảo vệ sức khỏe của quốc gia. Nếu họ tham gia sâu hơn vào chính trị và hành chính của đất nước, chắc chắn họ sẽ nỗ lực hơn để bảo đảm tương lai thịnh vượng của đất nước."
@@ -540,8 +540,8 @@
  inherited_offices: "Chức vụ thế tập"
  inherited_offices_desc: "Dù phần lớn các quốc gia có bộ máy hành chính tương tự thường tổ chức bầu chọn người đảm nhiệm chức vụ nhà nước, chúng ta nhận thấy rằng để bảo đảm lòng trung thành của giới tinh hoa, cần dành riêng cho họ quyền nắm giữ các chức vụ được truyền thừa theo dòng dõi."
 
- recognized_communes: "Recognized Communes"
- recognized_communes_desc: "Many of our settlements, both urban and rural, have become increasingly autonomous under their landholding elite. While recognizing these breakaways as legitimate entities may reduce our control over their affairs, it will nevertheless please the [ShowEstateTypeName('nobles_estate')]."
+ recognized_communes: "Các cộng đồng tự quản được công nhận"
+ recognized_communes_desc: "Nhiều khu định cư của chúng ta, cả ở thành thị lẫn nông thôn, ngày càng giành được quyền tự trị dưới sự chi phối của giới tinh hoa sở hữu đất đai. Việc công nhận những cộng đồng ly khai này là các thực thể hợp pháp có thể làm suy giảm quyền kiểm soát của chúng ta đối với công việc của họ, song chắc chắn sẽ làm hài lòng [ShowEstateTypeName('nobles_estate')]."
 
 #Clergy Privileges - Republic
 
@@ -556,11 +556,11 @@
 
 #Burgher Privileges - Republic
 
- toll_and_tariff_exemptions: "Toll & Tariff Exemptions"
- toll_and_tariff_exemptions_desc: "The exemption of merchant vessels from paying dues to transport their goods will certainly go a long way towards ensuring that the [ShowEstateTypeName('burghers_estate')] approve of our administration."
+ toll_and_tariff_exemptions: "Miễn phí qua lại và thuế quan"
+ toll_and_tariff_exemptions_desc: "Việc miễn cho tàu buôn các khoản phí phải nộp khi vận chuyển hàng hóa chắc chắn sẽ góp phần đáng kể bảo đảm sự ủng hộ của [ShowEstateTypeName('burghers_estate')] đối với triều chính của chúng ta."
 
- dedicated_merchant_courts: "Dedicated Merchant Courts"
- dedicated_merchant_courts_desc: "These courts are dedicated to resolving disputes between our [ShowEstateTypeName('burghers_estate')]. They are a powerful branch of our government, and exert enormous influence over commercial and mercantile matters."
+ dedicated_merchant_courts: "Các tòa án thương mại chuyên trách"
+ dedicated_merchant_courts_desc: "Những tòa án này chuyên giải quyết các tranh chấp giữa các thành viên thuộc [ShowEstateTypeName('burghers_estate')]. Đây là một nhánh quyền lực trong bộ máy nhà nước, có ảnh hưởng sâu rộng đến mọi vấn đề thương mại và buôn bán."
 
  noble_patronage: "Sự bảo trợ tinh hoa"
  noble_patronage_desc: "Sự hiện diện thương mại của ta không được mai một. Để đảm bảo dòng thương mại vững mạnh và liên tục, trách nhiệm ấy đặt lên vai [ShowEstateTypeName('nobles_estate')] trong việc đứng ra bảo trợ cho [ShowEstateTypeName('burghers_estate')] của ta, đồng thời đảm bảo họ có đủ tiền chuyên chở hàng hóa."
@@ -977,5 +977,4 @@
  cas_mercedes_enriquenas_desc: "Through a permanent confirmation of vast concessions of lands and titles, we shall ensure the loyalty of those who placed us on the throne."
  lon_principado_de_asturias: "Principado de Asturias"
  lon_principado_de_asturias_desc: "The Principality of Asturias is the formal title granted to the heir apparent of the crown, binding the nobles to recognize the legitimate succession and invest the heir with the symbolic authority of the realm's oldest Christian kingdom."
-
 
