@@ -413,3 +413,16 @@
  flavor_ira.1202.a: "Hãy chào đón những huynh đệ của chúng ta."
  flavor_ira.1202.a.tt: "Mọi [country|e] đã được biết đến theo [ShowReligionAdjective('shia')] hoặc có [location|e] với [ShowReligionAdjectiveWithNoTooltip('shia')] [dominant_religion|e] sẽ giảm [ShowBiasValue('opinion_irritated')|-=0] [opinion|e] đối với chúng ta"
  flavor_ira.1202.b: "Chúng ta không thể tiếp nhận tất cả mọi người."
+
+ flavor_ira.1300.title: "[target_location.GetNameWithNoTooltip]"
+ flavor_ira.1300.entry: "Dời Kinh đô đến Isfahan"
+ flavor_ira.1300.desc: "Muốn kiến lập một quốc gia thực sự [ROOT.GetCountry.GetAdjective], chúng ta phải dựng nên một kinh đô xứng đáng, thực sự [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. [target_location.GetName] là một [target_location.GetRank.GetName] cổ kính, nằm ngay trung tâm vùng đất [ShowRegionName('persia_region')], rất phù hợp với hoài bão của chúng ta.\n\nCác kiến trúc sư tài hoa từ khắp lãnh thổ đã sẵn sàng biến [target_location.GetRank.GetNameWithNoTooltip] cổ kính này thành biểu tượng xứng đáng cho quyền lực của chúng ta. Tuy nhiên, công cuộc này sẽ vô cùng tốn kém và mất nhiều thời gian."
+ flavor_ira.1300.a: "Hãy khởi công!"
+ flavor_ira.1300.b: "[ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] chính là kinh đô của quốc gia này."
+ flavor_ira.1300.b.entry: "Chúng ta đã có kinh đô."
+
+ flavor_ira.1301.title: "[target_location.GetNameWithNoTooltip] – Nesf-e-Jahān"
+ flavor_ira.1301.entry: "Isfahan, Nửa thế giới"
+ flavor_ira.1301.desc: "Công cuộc xây dựng trung tâm [ROOT.GetCountry.GetGovernment.GetAdjective] mới tại [target_location.GetName] cuối cùng đã hoàn tất, và trước mắt chúng ta giờ đây là một trong những đô thị vĩ đại nhất thế gian. Từ đại lộ Čârbâğ đến quảng trường Maidān-e Naghsh-e Jahān rộng lớn, mọi thiết chế hành chính của [ROOT.GetCountry.GetFlavorRank] chúng ta nay đã được quy tụ về một nơi.\n\nQuảng trường Maidān tại [target_location.GetNameWithNoTooltip] tựa như một tiểu vũ trụ thu nhỏ của [ROOT.GetCountry.GetFlavorRank], một quảng trường mênh mông với những quầy hàng của thương nhân từ khắp lãnh thổ, nổi bật giữa đó là thánh đường Masjid-e Šāh nguy nga, khu Chợ [ROOT.GetCountry.GetGovernment.GetAdjective] và cung điện 'Ālī Qāpū. Trong quá trình tái thiết đô thị, nhiều kỹ thuật xây dựng mới đã ra đời từ nhu cầu thực tiễn, còn một thế hệ thợ thủ công và kiến trúc sư đã phát triển tay nghề vượt xa những gì trước đây người ta từng hình dung."
+ flavor_ira.1301.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ flavor_ira.1301.a.entry: "$common_string_brilliant$"
