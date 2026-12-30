@@ -290,8 +290,8 @@
  peasants_no_poll_tax_privilege: "Miễn trừ Thuế thân"
  peasants_no_poll_tax_privilege_desc: "Sau cuộc khởi nghĩa của Wat Tyler, thứ thuế thân mang tính trừng phạt đã bị bãi bỏ, đồng thời triều đình đưa ra cam kết rằng sắc thuế ấy sẽ không bao giờ được tái áp dụng."
 
- land_owning_farmers: "Land-Owning Peasants"
- land_owning_farmers_desc: "[GetCountry('SWE').GetAdjective] peasants hold a uniquely strong position compared to their peers in much of feudal [ShowContinentName('europe')]. They own their land outright, pay taxes directly to the crown, and often have a voice in local assemblies, giving them a degree of autonomy and legal protection. These farmers were not serfs; many are armed and serve in levies. Their rights are rooted in ancient customary law, and their relative independence is a foundational element of Swedish rural society."
+ land_owning_farmers: "Nông dân Sở hữu Ruộng đất"
+ land_owning_farmers_desc: "Nông dân [GetCountry('SWE').GetAdjective] có địa vị đặc biệt vững chắc so với những người cùng giai cấp ở phần lớn [ShowContinentName('europe')] phong kiến. Họ sở hữu đất đai trọn quyền, nộp thuế trực tiếp cho Vương thất, và thường có tiếng nói trong các hội đồng địa phương, qua đó đem lại cho họ một mức độ quyền tự trị và sự bảo hộ pháp lý. Những nông dân này không phải nông nô; nhiều người được vũ trang và phục vụ trong quân trưng tập. Quyền của họ bắt nguồn từ luật tập quán cổ xưa, và nền độc lập tương đối của họ là yếu tố nền tảng của xã hội nông thôn Thụy Điển."
  
  #Frankokratia
  lat_compromise_with_greek_populace: "Compromise with the [ShowCultureNameWithNoTooltip('greek_culture')] people"
@@ -504,8 +504,8 @@
  increased_trade_regulations: "Tăng Quy định Thương mại"
  increased_trade_regulations_desc: "Ta không được để [ShowEstateTypeName('burghers_estate')] nước ngoài chi phối thị trường ta! Tăng cường giám sát việc thực thi quy định của ta sẽ kiềm chế ảnh hưởng của thương nhân nước ngoài và mang lại lợi thế cạnh tranh cho thương nhân của ta."
  
- land_of_commerce: "Land of Commerce"
- land_of_commerce_desc: "We pride ourselves on being a nation that takes great care of its [ShowEstateTypeName('burghers_estate')], assuring they have access to legal representation, can move around swiftly as needed, and have the freedom to transport their goods as they see fit."
+ land_of_commerce: "Xứ sở Thương mại"
+ land_of_commerce_desc: "Ta tự hào là một quốc gia đặc biệt chăm lo cho [ShowEstateTypeName('burghers_estate')] của mình, bảo đảm họ có quyền được đại diện về mặt pháp lý, có thể di chuyển nhanh chóng khi cần, và có tự do vận chuyển hàng hóa theo ý muốn của họ."
 
  treasury_rights: "Treasury Rights"
  treasury_rights_desc: "By granting the oversight of our treasury to wealthy, powerful members of our society, we will secure their interests and increase their loyalty to us, albeit at the expense of losing some tax revenue."
