@@ -19,7 +19,7 @@ Không tạo locale `l_vietnamese` ở giai đoạn này.
 2. Rà soát thuật ngữ đa nghĩa theo `glossary/README.md`; chốt các mục Pending trước khi dịch.
 3. Dịch trong `translation/` theo `AGENTS.md` và chỉ sử dụng thuật ngữ Approved trong `glossary/glossary.tsv`.
 4. Kiểm tra key, token, cú pháp, BOM/header và tính nhất quán thuật ngữ.
-5. Mở PR; chỉ merge khi kiểm tra "Build mod" đạt.
+5. Mở PR; thực hiện Independent Review và Merge theo các chính sách trong `docs/workflows/`. Build đạt là điều kiện cần, không thay thế Review.
 
 Khi phát hiện nghĩa mới hoặc cách dịch chưa được quy định, tạm dừng quyết định thuật ngữ đó, lập đề xuất Pending và xin phê duyệt. Không tự ý sửa glossary đã duyệt.
 
@@ -39,3 +39,8 @@ Chép `.metadata/` và `main_menu/` vào
 - Đã chạy thử trên 1.4.10 (đủ DLC): hiện tiếng Việt, không lỗi font. Chưa kiểm `error.log` và chưa rà toàn bộ giao diện.
 - `source/` chưa được đối chiếu với file của bản 1.4.10.
 - `source/dlc/` được giả định khớp đường dẫn `english/dlc/` của game.
+
+
+## Review và Merge
+
+Quy trình chuẩn dành cho OpenCode được quy định tại [`docs/workflows/`](docs/workflows/): tiêu chuẩn Review, checklist, chính sách Merge, chuyển cấp và mẫu báo cáo. OpenCode chỉ được tự Merge PR Routine sau khi Founder phê duyệt giai đoạn ủy quyền tương ứng; trong giai đoạn thử nghiệm chỉ Review, không Merge.
