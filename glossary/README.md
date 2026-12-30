@@ -318,7 +318,7 @@ Phạm vi: `source/events/DHE/flavor_mor_maghrebi_wars_l_english.yml`. Các thu�
 |---|---|
 | Coup | **Đảo chính**; hành động lật đổ người cai trị và đoạt quyền lực. |
 | Usurper | **Kẻ tiếm quyền**; người chiếm đoạt ngai vị hoặc quyền cai trị trái chính thống. Phân biệt với *Pretender* → **Kẻ tiếm vị** đã có trong glossary. |
-| Loyalist | **Phe trung thành**; phe ủng hộ người kế vị hợp pháp trong khủng hoảng kế vị, không mặc định mang nghĩa bảo vệ chế độ quân chủ nói chung. |
+| Loyalist (succession crisis) | **Phe trung thành**; phe ủng hộ người kế vị hợp pháp trong khủng hoảng kế vị, không mặc định mang nghĩa bảo vệ chế độ quân chủ nói chung. |
 | Legitimate ruler | **Người cai trị chính thống**; người có quyền cai trị hợp pháp theo trật tự kế vị. |
 | Succession | **Kế vị**; việc chuyển giao ngai vị hoặc quyền cai trị. |
 | Assassination | **Ám sát**; hành động bí mật sát hại một nhân vật, thường vì mục đích chính trị. |
