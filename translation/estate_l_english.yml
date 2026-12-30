@@ -727,7 +727,7 @@
 
 #Scotland
  scottish_clans: "[ShowCultureGroupNameWithNoTooltip('scottish_group')] Clans"
- scottish_clans_desc: "The people of [GetCountry('SCO').GetName] have been traditionally organized in multiple clans, each one united in both terms of kinship and geographical location, and owing allegiance to their own clan chief. Clan gatherings and interrelation among them is what drives [GetCountry('SCO').GetAdjective] politics."
+ scottish_clans_desc: "Người dân [GetCountry('SCO').GetName] từ lâu được tổ chức thành nhiều thị tộc, mỗi thị tộc gắn kết với nhau bởi quan hệ huyết thống và địa bàn cư trú, đồng thời trung thành với vị thủ lĩnh riêng. Những cuộc hội họp và mối quan hệ giữa các thị tộc là động lực định hình chính trường [GetCountry('SCO').GetAdjective]."
  autonomous_scottish_clans: "$scottish_clans$ Tự trị"
  autonomous_scottish_clans_desc: "$scottish_clans_desc$"
  gaelic_clans_pop_assignment_tt: "Dân cư nói tiếng [ShowLanguageName('gaelic_language')] thuộc nhóm văn hóa [ShowCultureGroupName('celtic_group')] được xếp vào [ShowEstateTypeName('tribes_estate')]"
@@ -735,8 +735,8 @@
  tribes_scotland_gaelic_heritage_desc: "Qua nhiều thế hệ, các thị tộc ở vùng cao nguyên phía bắc đã giữ vững bản sắc [ShowLanguageName('gaelic_language')], trong khi các thị tộc vùng thấp phần lớn đã phát triển nền văn hóa [ShowCultureGroupName('scottish_group')] riêng. Dẫu có những tập tục khác biệt, các thị tộc vùng cao và vùng thấp vẫn sẽ gác lại bất đồng để cùng chống lại những kẻ thù ngoại bang đe dọa [GetCountry('SCO').GetName]."
  autonomous_tribes_scotland_gaelic_heritage: "$tribes_scotland_gaelic_heritage$ Tự trị"
  autonomous_tribes_scotland_gaelic_heritage_desc: "$tribes_scotland_gaelic_heritage_desc$"
- sco_statutes_of_iona: "Statutes of Iona"
- sco_statutes_of_iona_desc: "Through these Statutes, the clans of the rural highlands are expected to send their heirs to be educated in the schools of the lowlands. While this will bring about a more educated generation of highland [ShowEstateTypeName('nobles_estate')], it risks eroding centuries of cultural heritage."
+ sco_statutes_of_iona: "Các đạo luật Iona"
+ sco_statutes_of_iona_desc: "Theo các đạo luật này, các thị tộc tại vùng Cao nguyên nông thôn phải gửi những người thừa kế của mình đến học tập tại các trường ở vùng Đất thấp. Điều đó tuy sẽ tạo nên một thế hệ [ShowEstateTypeName('nobles_estate')] vùng Cao nguyên được giáo dưỡng tốt hơn, nhưng cũng có nguy cơ làm mai một di sản văn hóa đã tồn tại suốt nhiều thế kỷ."
 
 #Muscovy/Russia
  salt_tax_exemption: "[ShowGoodsNameWithNoTooltip('salt')] Tax Exemption"
