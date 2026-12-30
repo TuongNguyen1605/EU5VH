@@ -507,11 +507,11 @@
  land_of_commerce: "Xứ sở Thương mại"
  land_of_commerce_desc: "Ta tự hào là một quốc gia đặc biệt chăm lo cho [ShowEstateTypeName('burghers_estate')] của mình, bảo đảm họ có quyền được đại diện về mặt pháp lý, có thể di chuyển nhanh chóng khi cần, và có tự do vận chuyển hàng hóa theo ý muốn của họ."
 
- treasury_rights: "Treasury Rights"
- treasury_rights_desc: "By granting the oversight of our treasury to wealthy, powerful members of our society, we will secure their interests and increase their loyalty to us, albeit at the expense of losing some tax revenue."
+ treasury_rights: "Quyền quản lý ngân khố"
+ treasury_rights_desc: "Bằng cách giao việc giám sát ngân khố cho những thành viên giàu có và đầy thế lực trong xã hội, chúng ta sẽ bảo đảm lợi ích của họ và gia tăng lòng trung thành đối với triều đình, dù phải chấp nhận thất thu một phần thuế khóa."
 
- urban_development_grants: "Urban Development Grants"
- urban_development_grants_desc: "It has become clear to us that the future will dawn within city walls. To promote and usher in this new era of urbanization, city-dwellers will be given several grants to promote urbanization across our realm."
+ urban_development_grants: "Các khoản trợ cấp phát triển đô thị"
+ urban_development_grants_desc: "Chúng ta đã nhận thấy tương lai sẽ được định hình sau những bức tường thành. Để thúc đẩy và mở đường cho thời đại đô thị hóa mới này, cư dân đô thị sẽ được cấp nhiều khoản trợ cấp nhằm khuyến khích quá trình đô thị hóa trên khắp lãnh địa."
 
  sponsor_maritime_contracts: "Hợp đồng Hàng hải được Bảo trợ"
  sponsor_maritime_contracts_desc: "Thương mại hàng hải là nguồn thu nhập quý giá cho ngân khố của ta. Bằng việc cấp hợp đồng độc quyền cho [ShowEstateTypeName('burghers_estate')] của ta, ta có thể điều tiết thương mại đồng thời đảm bảo nguồn thu thuế đều đặn từ vận tải biển và thương mại."
@@ -519,17 +519,17 @@
  control_over_the_coinage: "Kiểm soát Việc Đúc Tiền"
  control_over_the_coinage_desc: "Việc đúc và lưu hành tiền xu mới đạt chất lượng cần thiết là một quá trình phức tạp nhưng thiết yếu cho sự phát triển của một dân tộc có chủ quyền. Bằng việc nắm quyền kiểm soát việc đúc tiền, ta sẽ tăng cường nền tảng kinh tế và củng cố thẩm quyền của mình."
 
- shipwright_contracts: "Shipwright Contracts"
- shipwright_contracts_desc: "Granting favorable state-sponsored contracts to wealthy members of our society will allow us to adopt a more efficient grasp on our shipwright processes and cut down on the regulatory red tape around the industry."
+ shipwright_contracts: "Hợp đồng đóng tàu"
+ shipwright_contracts_desc: "Việc trao các hợp đồng ưu đãi do nhà nước bảo trợ cho những thành viên giàu có trong xã hội sẽ giúp chúng ta tổ chức hoạt động đóng tàu hiệu quả hơn, đồng thời cắt giảm những thủ tục quản lý rườm rà đang cản trở ngành này."
 
  allow_trade_center_sponsorship: "Cho phép Bảo trợ Trung tâm Thương mại"
  allow_trade_center_sponsorship_desc: "Bằng việc bảo trợ nhiều trung tâm thương mại khắp lãnh địa của ta, ta sẽ bảo đảm rằng [ShowEstateTypeName('burghers_estate')] và giới giàu có có đầy đủ cơ sở vật chất để trao đổi hàng hóa và thiết lập dòng thương mại thông suốt."
 
- market_fairs: "Market Fairs"
- market_fairs_desc: "The financing and development of merchant centers will surely attract higher trade traffic, while simultaneously amassing great wealth, ample quantities of various exotic goods, and a reputation for security."
+ market_fairs: "Hội chợ thương mại"
+ market_fairs_desc: "Việc tài trợ và phát triển các trung tâm thương mại chắc chắn sẽ thu hút thêm nhiều hoạt động buôn bán, đồng thời đem lại nguồn của cải dồi dào, lượng lớn hàng hóa ngoại quốc đa dạng và danh tiếng về sự an toàn."
 
- nobility_council: "Elite Council"
- nobility_council_desc: "At a time where the elites are extremely influential — and can precipitate the rise and fall dynasties — it is fundamentally wise to give them certain key positions in the administrative council."
+ nobility_council: "Hội đồng giới tinh hoa"
+ nobility_council_desc: "Trong thời đại mà giới tinh hoa nắm giữ ảnh hưởng vô cùng lớn — đủ sức làm nên hoặc khiến các triều đại suy vong — việc trao cho họ một số chức vụ then chốt trong hội đồng hành chính là điều hết sức khôn ngoan."
 
  manorial_courts: "Manorial Courts"
  manorial_courts_desc: "The right to hold court, despite not actually being rulers, is quite a valuable privilege for the [ShowEstateTypeName('nobles_estate')]. By emulating their liege and claiming the power to arbitrate disputes, levy fines and taxes, and enforce their own laws, they can amass great wealth and command higher authority across their domain — for better or for worse…"
@@ -537,8 +537,8 @@
  increased_civic_engagement: "Tăng Sự tham gia của Công dân"
  increased_civic_engagement_desc: "Khuyến khích công chúng tham gia vào các vấn đề chính trị - xã hội là một cách tuyệt vời để bảo vệ sức khỏe của quốc gia. Nếu họ tham gia sâu hơn vào chính trị và hành chính của đất nước, chắc chắn họ sẽ nỗ lực hơn để bảo đảm tương lai thịnh vượng của đất nước."
 
- inherited_offices: "Inherited Offices"
- inherited_offices_desc: "While it is true that most other realms with administrations like ours tend to hold elections for government roles, we have come to realize that if we are to secure the loyalty of the elites, we must allow them exclusive access to hereditary offices."
+ inherited_offices: "Chức vụ thế tập"
+ inherited_offices_desc: "Dù phần lớn các quốc gia có bộ máy hành chính tương tự thường tổ chức bầu chọn người đảm nhiệm chức vụ nhà nước, chúng ta nhận thấy rằng để bảo đảm lòng trung thành của giới tinh hoa, cần dành riêng cho họ quyền nắm giữ các chức vụ được truyền thừa theo dòng dõi."
 
  recognized_communes: "Recognized Communes"
  recognized_communes_desc: "Many of our settlements, both urban and rural, have become increasingly autonomous under their landholding elite. While recognizing these breakaways as legitimate entities may reduce our control over their affairs, it will nevertheless please the [ShowEstateTypeName('nobles_estate')]."
