@@ -13,17 +13,16 @@ Bằng chứng phê duyệt của Founder cho từng thuật ngữ. Mô tả PR 
 | #140 | Nominal ruler | Người cai trị trên danh nghĩa | Founder | 2026-12-30 |
 | #140 | Sell the title and lands | Bán tước hiệu và lãnh thổ | Founder | 2026-12-30 |
 | #146 | March (subject type) | Phiên trấn | Founder | 2026-12-30 |
+| #140 | Pledge (territorial) | Sự cầm cố | Founder | 2026-12-30 |
+| #140 | Lusatian Pledge | Việc cầm cố Lusatia | Founder | 2026-12-30 |
+| #140 | Renew the Pledge | Gia hạn việc cầm cố | Founder | 2026-12-30 |
+| #140 | Return into our fold | Trở về quyền cai trị của ta | Founder | 2026-12-30 |
+| #140 | Vassal fees | Khoản phí chư hầu | Founder | 2026-12-30 |
+| #146 | Dismounting (Moldavia founding legend) | Sự Hạ Mã | Founder | 2026-12-30 |
+| #146 | Voivode | Voivode | Founder | 2026-12-30 |
+
+Quyết định 7 mục thêm sau (Pledge, Lusatian Pledge, Renew the Pledge, Return into our fold, Vassal fees, Dismounting, Voivode): Issue #217.
 
 ## Pending
 
-Các mục này đã nằm trong `glossary.tsv` từ trước nhưng chưa được Founder phê duyệt.
-
-| PR nguồn | Thuật ngữ | Bản dịch đang đề xuất |
-|---|---|---|
-| #140 | Pledge (territorial) | Sự cầm cố |
-| #140 | Lusatian Pledge | Việc cầm cố Lusatia |
-| #140 | Renew the Pledge | Gia hạn việc cầm cố |
-| #140 | Return into our fold | Trở về quyền cai trị của ta |
-| #140 | Vassal fees | Khoản phí chư hầu |
-| #146 | Dismounting (Moldavia founding legend) | Sự Hạ Mã |
-| #146 | Voivode | Voivode |
+Hiện không có mục nào trong sổ này.
