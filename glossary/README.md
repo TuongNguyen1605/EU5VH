@@ -310,6 +310,57 @@ Phạm vi: `source/events/DHE/flavor_fra_dau_l_english.yml`. Các thuật ngữ 
 
 Ghi chú: **Autonomy** tiếp tục dùng **Quyền tự trị** theo glossary hiện hành; trong câu mô tả kết quả thỏa thuận có thể diễn đạt tự nhiên là **duy trì quyền tự trị**.
 
+## 9. Quyết định thuật ngữ – Hansa flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hsa_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử và thiết chế của Hansa:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Hansa | **Hansa** – tên riêng của liên minh/thực thể thương mại; giữ nguyên. |
+| Hanseatic League | **Liên minh Hanse** – tên gọi đầy đủ của liên minh các thành thị thương mại. |
+| Tagfahrt | **Hội nghị Hansa** – cuộc hội nghị trung tâm có sự tham dự của các thành viên liên minh. |
+| Ratssendeboten | **Sứ giả hội đồng thành thị** – đại diện do các cộng đồng thành viên cử đến hội nghị để trình bày lập trường và đồng thuận địa phương. Giữ nguyên dạng gốc khi được dùng như danh xưng trong ngoặc nghiêng ở source. |
+| Einung | **Nguyên tắc đồng thuận** – truyền thống Hạ Saxon về việc hình thành đồng thuận trong nghị bàn; không dịch thành một cơ quan hay hội nghị. |
+| Syndic | **Quan chức pháp chế** – viên chức thường trực được đào tạo luật pháp, phụ trách bảo vệ và mở rộng các thỏa thuận ngoại giao của những thành thị thành viên. Giữ nguyên tên chức danh gốc khi cần nhận diện thiết chế lịch sử. |
+| Staple | **Trung tâm trung chuyển hàng hóa** – đầu mối thương mại được thiết lập tại điểm cuối hoặc trên tuyến buôn bán; không dịch theo nghĩa ghim/kẹp hay vật dụng. |
+
+## 10. Quyết định thuật ngữ – Venice–Ottoman conflict (Approved)
+
+Phạm vi: `source/events/DHE/flavor_ven_tur_conflict_l_english.yml`. Các cách dịch sau được duyệt cho ngữ cảnh xung đột thương mại và lãnh thổ giữa Venice với Ottoman:
+
+| Thuật ngữ | Cách dịch đã duyệt | Quy tắc ngữ cảnh |
+|---|---|---|
+| Trade port | **Cảng thương mại** | Cảng có vai trò trong mạng lưới thương mại; dùng nhất quán với nội dung yêu cầu nhượng cảng để bù đắp tổn thất. |
+| Commercial empire | **Đế chế thương mại** | Hệ thống các vị thế, cơ sở và lợi ích thương mại của Venice; không hàm ý nhất thiết là một đế quốc chính trị. |
+| Trade lanes | **Tuyến thương mại** | Các tuyến giao thương, trong ngữ cảnh này chủ yếu là tuyến hàng hải. |
+| Morean Confrontation | **Đối đầu tại Morea** | Tên modifier gắn với yêu sách và tình trạng đối đầu quanh bán đảo Morea; không mở rộng nghĩa thành một cuộc chiến đã diễn ra. |
+
+## 55. Quyết định thuật ngữ – Hungary–Serbia flavor (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_hun_ser_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh đề nghị trao đổi và hoàn trả lãnh thổ giữa Hungary và Serbia:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Transfer control | **Chuyển giao quyền kiểm soát** khi chỉ việc chuyển quyền kiểm soát một địa điểm giữa các quốc gia; phân biệt với **Transfer ownership – Chuyển giao quyền sở hữu**, nhấn mạnh quyền sở hữu. |
+| Return (territory) | **Hoàn trả** khi nói về việc trao lại lãnh thổ hoặc địa điểm từng thuộc về một quốc gia. |
+
+## 59. Quyết định thuật ngữ – Lusatian Pledge (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuật ngữ được duyệt theo ngữ cảnh việc cầm cố quyền lợi tại Lusatia trong thời hạn, gia hạn thỏa thuận, rồi cân nhắc chuyển nhượng hoàn toàn lãnh thổ và tước hiệu:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Pledge (territorial) | **Sự cầm cố** khi quyền lợi/nguồn thu từ lãnh thổ được giao cho bên khác trong một thời hạn; không đồng nghĩa với chuyển nhượng quyền cai trị hoàn toàn. |
+| Lusatian Pledge | **Việc cầm cố Lusatia** khi chỉ thỏa thuận lịch sử cụ thể. |
+| Renew the Pledge | **Gia hạn việc cầm cố** khi kéo dài hiệu lực của thỏa thuận. |
+| Inheritance | **Thừa kế** khi lãnh thổ được tiếp nhận do quyền thừa kế. |
+| Nominal ruler | **Người cai trị trên danh nghĩa** khi chủ thể vẫn giữ địa vị cai trị chính thức nhưng quyền hưởng lợi tức đã được giao cho bên nhận cầm cố. |
+| Sell the title and lands | **Bán tước hiệu và lãnh thổ** khi chuyển nhượng toàn bộ quyền và đất đai, khác với cầm cố có thời hạn. |
+| Return into our fold | **Trở về quyền cai trị của ta** khi lãnh thổ hết thời hạn cầm cố và quay lại quyền cai trị của chủ thể ban đầu. |
+| Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
+
+Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
+
 ## 60. Quyết định thuật ngữ – Maghrebi Wars (đã Approved)
 
 Phạm vi: `source/events/DHE/flavor_mor_maghrebi_wars_l_english.yml`. Các thuật ngữ được phê duyệt trong ngữ cảnh khủng hoảng kế vị Hafsid tại Tunis và sự can thiệp của triều đại Marinid.
@@ -328,4 +379,3 @@ Phạm vi: `source/events/DHE/flavor_mor_maghrebi_wars_l_english.yml`. Các thu�
 | Peer (political entity) | **Quốc gia đồng cấp**; quốc gia có địa vị tương đương trong quan hệ chính trị/ngoại giao. |
 | Dynasty (ruling house) | **Triều đại** khi chỉ một vương triều hoặc thời kỳ cai trị; phân biệt với *Dynasty* → **Dòng tộc** khi nhấn mạnh huyết thống/gia tộc. |
 | Execute (person) | **Hành quyết**; thi hành án tử hình đối với một người. |
-
