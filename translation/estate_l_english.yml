@@ -490,8 +490,8 @@
  cossacks_colonization: "Cuộc Khai phá Lãnh thổ của người Cossack"
  cossacks_colonization_desc: "Lối sống tự do di chuyển của người Cossack khiến họ trở thành lực lượng lý tưởng để phái đến những vùng lãnh thổ chưa có chủ, chuẩn bị cho việc thiết lập các khu dân cư lâu dài."
 
- plc_cossack_treaty_of_hadiach: "Treaty of Hadiach"
- plc_cossack_treaty_of_hadiach_desc: "The $plc_cossack_treaty_of_hadiach$ concedes many powers and rights to the Cossacks, the most important concession of which being the inclusion of their nation in the Commonwealth, forming the Polish-Lithuanian-Ruthenian state."
+ plc_cossack_treaty_of_hadiach: "Hiệp ước Hadiach"
+ plc_cossack_treaty_of_hadiach_desc: "Hiệp ước $plc_cossack_treaty_of_hadiach$ nhượng lại nhiều quyền lực và quyền lợi cho người Cossack; quan trọng nhất là việc đưa quốc gia của họ vào Khối Thịnh vượng chung, qua đó hình thành nhà nước Ba Lan–Litva–Rus'."
 
  cossack_identity: "Cossack Identity"
  cossack_identity_desc: "The Cossacks have a distinct and proud identity, with their own traditions and customs. They do not easily abandon them due to outside influences, but stand firm and follow their own way of living."
@@ -823,9 +823,9 @@
 #Poland
 
  nihil_novi: "Nihil Novi"
- nihil_novi_desc: "The elite members of our society have secured the right to not have any laws made without their consent. Not only that, this privilege also forbids freedom of movement of the serfs and limits rights of the townsfolk."
- privilege_of_koszyce: "Privilege of Koszyce"
- privilege_of_koszyce_desc: "The elite members of our society have been bestowed with a wide range of rights, in exchange for allowing a foreign heir rule the state. Furthermore, they will no longer be burdened with taxes without their consent."
+ nihil_novi_desc: "Những thành viên tinh hoa trong xã hội chúng ta đã giành được quyền không ban hành bất kỳ đạo luật nào nếu chưa có sự chấp thuận của họ. Không những vậy, đặc quyền này còn cấm nông nô tự do đi lại và hạn chế quyền của cư dân đô thị."
+ privilege_of_koszyce: "Đặc quyền Koszyce"
+ privilege_of_koszyce_desc: "Giới tinh hoa trong xã hội chúng ta được ban cấp nhiều quyền lợi rộng lớn, đổi lại việc chấp thuận để một người thừa kế ngoại quốc lên trị vì đất nước. Hơn nữa, họ sẽ không còn bị áp đặt thuế khóa nếu chưa có sự chấp thuận của mình."
  plc_empower_orthodox_nobility: "Empower [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
  plc_empower_orthodox_nobility_desc: "This privilege grants the [ShowReligionAdjective('orthodox')] [ShowEstateTypeName('nobles_estate')] many of the privileges and assurances that have been granted exclusively to the rest of our elites."
  
@@ -922,8 +922,8 @@
  andalusi_elite_desc: "The [ShowReligionGroupAdjective('christian')] advance in [ShowFormableCountryName('ADU_f')] has led to a talent drain of skilled [ShowCultureName('andalusi')] notables from [ShowRegionName('iberia_region')]. We are but one of the states who is willing to welcome those refugees with open arms and open positions in the government."
  allows_recruitment_of_andalusis_tt: "Thỉnh thoảng, #Y $flavor_tun.18.title$#! [event|e] sẽ kích hoạt, tạo ra một\nnhân vật nội các [character|e] thuộc [ShowCultureName('andalusi')]"
 
- statutes_of_piotrkow: "Statutes of Piotrkow"
- statutes_of_piotrkow_desc: "These statutes are a symbol of the [ShowEstateTypeName('nobles_estate')]'s efforts to consolidate their privileges, and the grip that serfdom and aristocracy have on power. Through the weakening of the lower social classes and towns, the $nobles_estate$ seek to assert their influence."
+ statutes_of_piotrkow: "Các đạo luật Piotrków"
+ statutes_of_piotrkow_desc: "Các đạo luật này là biểu tượng cho nỗ lực của [ShowEstateTypeName('nobles_estate')] nhằm củng cố các đặc quyền của mình, đồng thời phản ánh sự chi phối của chế độ nông nô và giới quý tộc đối với quyền lực. Bằng cách làm suy yếu các tầng lớp xã hội thấp hơn và cư dân đô thị, $nobles_estate$ tìm cách khẳng định ảnh hưởng của mình."
 
  noble_private_armies_privilege: "Đạo quân tư nhân của quý tộc"
  noble_private_armies_privilege_desc: "Các gia tộc quý tộc hùng mạnh nhất đã đủ giàu để gây dựng đội cận vệ và các trung đoàn tư nhân riêng, được duy trì bằng chi phí của chính họ và cam kết bảo vệ vương quốc. Sự độc lập ấy khiến họ tự phụ và khó điều động, nhưng sự hiện diện của họ trên chiến trường có thể là yếu tố quyết định."
