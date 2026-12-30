@@ -278,8 +278,8 @@
  milanese_cloth_guilds_privileges: "Các phường hội vải vóc Milan"
  milanese_cloth_guilds_privileges_desc: "Nền công nghiệp vải vóc quý giá của ta dựa vào đôi tay những thợ thủ công tài hoa bậc nhất khắp [ShowRegionName('italy_region')]. Bằng việc giao phó quy định và các khâu sản xuất cho [ShowEstateTypeName('burghers_estate')] của ta, ta sẽ đạt được lợi nhuận và năng suất cao chưa từng có, chỉ phải đánh đổi bằng việc trao cho các phường hội thương nhân một phần ảnh hưởng."
 
- novgorod_ivans_hundred: "Ivan's Hundred"
- novgorod_ivans_hundred_desc: "The heads of the Ivan's Hundred, our local merchant guild, are permanent members of the commerce court of [ShowLocationName('novgorod')] and the ruling council of the Novgorod Republic. With their political presence and the agreements they have made with the [ShowEstateTypeName('nobles_estate')], our nation will surely enjoy continued, successful trade."
+ novgorod_ivans_hundred: "Hội Ivan's Hundred"
+ novgorod_ivans_hundred_desc: "Các thủ lĩnh của Hội Ivan's Hundred, phường hội thương nhân địa phương của chúng ta, là thành viên thường trực của Tòa Thương mại tại [ShowLocationName('novgorod')] và hội đồng cai trị của Cộng hòa Novgorod. Với sự hiện diện chính trị cùng những thỏa thuận họ đã đạt được với [ShowEstateTypeName('nobles_estate')], quốc gia chúng ta chắc chắn sẽ tiếp tục thịnh vượng trong hoạt động thương mại."
  
  ordinance_of_laborers: "Ordinance of Laborers"
  ordinance_of_laborers_desc: "To the great dismay of the lowborn, this ordinance has been passed to prevent the spiraling salary costs of the [ShowEstateTypeName('peasants_estate')], effectively fixing wages to pre-plague levels. Employers are also prevented from hiring excess workers, and it is mandatory that all those under the age of sixty must work."
