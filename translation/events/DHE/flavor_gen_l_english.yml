@@ -97,8 +97,7 @@
  flavor_gen.14.b: "Chúng ta có thể và sẽ tự mình bảo vệ Gazaria!"
  variable_gen_had_fall_of_constantinople_tt: "[ShowLocationName('constantinople')] đã thất thủ"
  
- flavor_gen.15.title: "Maona tại Chios và Phocaea"
- flavor_gen.15.entry: "$flavor_gen.15.title$"
+ flavor_gen.15.title: "Maona tại Chios và Phocaea" flavor_gen.15.entry: "$flavor_gen.15.title$"
  flavor_gen.15.desc: "[ShowLocationName('chios')] và [ShowLocationName('foca')] từng nằm dưới chủ quyền [ROOT.GetCountry.GetAdjective] cho đến khi [GetCharacter('byz_andronikos_ii_palaiologos').GetName] thu hồi hòn đảo cho [GetCountry('BYZ').GetName] vào năm 1329. Maona tại Chios và Phocaea, được thành lập bởi một nhóm nhà đầu tư có thế lực, rất mong muốn giành lại [ShowLocationNameWithNoTooltip('chios')], thiết lập chỗ đứng trên đảo và bảo vệ những mỏ phèn trù phú tại [ShowLocationNameWithNoTooltip('foca')]. Song để thực hiện kế hoạch ấy, họ cần thêm hỗ trợ tài chính."
  flavor_gen.15.a: "Cấp cho họ ngân quỹ và quyền lợi."
  flavor_gen.15.b: "Họ phải tự xoay xở."
@@ -197,8 +196,7 @@
  flavor_gen.31.a.entry: "$common_string_brilliant$"
  flavor_gen.31.b: "Hãy ủng hộ trường học ấy."
  
- flavor_gen.32.title: "[sampieru_corso.GetNameWithNoTooltip]"
- flavor_gen.32.entry: "Sampieru Corso"
+ flavor_gen.32.title: "[sampieru_corso.GetNameWithNoTooltip]" flavor_gen.32.entry: "Sampieru Corso"
  flavor_gen.32.desc: "Xuất thân là một thường dân, [sampieru_corso.GetName] đã lập nên sự nghiệp thành công với tư cách một #italic chỉ huy lính đánh thuê#! trong các cuộc Chiến tranh Ý, nhờ đó tích lũy được một gia sản lớn. Bị trục xuất khỏi quê hương Corsica, ông bắt đầu mưu tính, dự định dùng tài sản và các mối quan hệ của mình để đẩy [ROOT.GetCountry.GetLongName] khỏi hòn đảo, với sự hậu thuẫn của một cường quốc."
  flavor_gen.32.a: "Ai mà biết được chuyện gì sẽ xảy ra..."
  flavor_gen.32.b: "Hãy để ông ta trở về; chúng ta sẽ dập tắt cuộc nổi loạn trước khi nó trở thành mối họa."
@@ -273,7 +271,7 @@
  flavor_gen.43.a.entry: "$common_string_brilliant$"
  flavor_gen.44.title: "Cái Chết Đen lan rộng!"
  flavor_gen.44.entry: "$flavor_gen.44.title$"
- flavor_gen.44.desc: "Cuộc vây hãm [ShowLocationName('kaffa')] đã gây nên biết bao đau thương và khổ sở cho cư dân nơi đây, song đó mới chỉ là khởi đầu. Quân vây hãm đã dùng những thi thể nhiễm dịch hạch để đẩy nhanh cuộc vây hãm; dù cư dân [ShowLocationName('kaffa')] cố sức tiêu hủy xác chết nhanh nhất có thể, dịch bệnh vẫn lan sang người sống.\\n\\nLánh nạn chiến tranh, dân chúng từ các thuộc địa của chúng ta đã mang chính [ShowSituationName('black_death')] vào tận nhà cửa, xứ sở của chúng ta!"
+ flavor_gen.44.desc: "Cuộc vây hãm [ShowLocationName('kaffa')] đã gây nên biết bao đau thương và khổ sở cho cư dân nơi đây, song đó mới chỉ là khởi đầu. Quân vây hãm đã dùng những thi thể nhiễm dịch hạch để đẩy nhanh cuộc vây hãm; dù cư dân [ShowLocationName('kaffa')] cố sức tiêu hủy xác chết nhanh nhất có thể, dịch bệnh vẫn lan sang người sống.\n\nLánh nạn chiến tranh, dân chúng từ các thuộc địa của chúng ta đã mang chính [ShowSituationName('black_death')] vào tận nhà cửa, xứ sở của chúng ta!"
  flavor_gen.44.a: "$common_string_the_end_is_nigh$"
  variable_genoese_plague_bringer_tt: "Tàu Genova đang gieo rắc dịch hạch"
 
