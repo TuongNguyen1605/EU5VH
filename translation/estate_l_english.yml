@@ -263,11 +263,11 @@
  reduced_from_military_obligations: "Nghĩa vụ quân sự giảm bớt"
  reduced_from_military_obligations_desc: "Để đổi lấy lòng trung thành của họ với chính quyền trung ương, ta có thể giảm hoặc bãi bỏ nghĩa vụ quân sự cho những người sống cuộc đời đức tin trong vòng tay thần thánh."
 
- office_of_the_sankar_zouma_privilege: "Office of the Sankar-Zouma"
- office_of_the_sankar_zouma_privilege_desc: "The Sankar-Zouma is a prestigious office granted to the [GetCountry('MAL').GetGovernment.GetEstateName('nobles_estate')] by the highest authority in the land. Its role, much like the Farima-Soura, revolves around exercising authority along all trade routes across the southern border."
+ office_of_the_sankar_zouma_privilege: "Chức quan Sankar-Zouma"
+ office_of_the_sankar_zouma_privilege_desc: "Sankar-Zouma là một chức quan danh giá do quyền lực tối cao trong nước ban cấp cho [GetCountry('MAL').GetGovernment.GetEstateName('nobles_estate')]. Cũng như Farima-Soura, chức quan này thực thi quyền hành trên toàn bộ các tuyến thương mại dọc biên giới phía Nam."
 
- office_of_the_farima_soura_privilege: "Office of the Farima-Soura"
- office_of_the_farima_soura_privilege_desc: "Charged with guarding the northern border, the Farima-Soura monitors traffic across the Saharan border, and oversees the safety and swift passage of all mercantile traffic in and out of our borders."
+ office_of_the_farima_soura_privilege: "Chức quan Farima-Soura"
+ office_of_the_farima_soura_privilege_desc: "Được giao trọng trách bảo vệ biên giới phía Bắc, Farima-Soura giám sát việc đi lại qua vùng biên giới Sahara, đồng thời bảo đảm an toàn và sự lưu thông thông suốt của mọi đoàn thương nhân ra vào lãnh thổ chúng ta."
  
  liberum_veto: "Liberum Veto"
  liberum_veto_desc: "This introduces the requirement for unanimous voting in the $country_flavor_parliament_sejm$. Any noble could stop any vote or legislation by standing up and shouting #italic Sisto activitatem!#! ('I stop the activity!') in Latin, or #italic Nie pozwalam!#! ('I do not allow!') in Polish."
