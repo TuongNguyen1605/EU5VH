@@ -780,14 +780,14 @@
  dhimmi_abrahamic_communities_desc: "Các cộng đồng [ShowReligionGroupAdjective('christian')] và [ShowReligionGroupAdjective('israelite_group')] được gọi là #italic Ḏimmī#! trong một quốc gia [ShowReligionGroupAdjective('muslim')]. Theo truyền thống, trách nhiệm của một nhà cai trị chính nghĩa là bảo vệ những cộng đồng này, đồng thời giữ họ tách biệt khỏi đa số [ShowReligionGroupAdjectiveWithNoTooltip('muslim')]. Đổi lại, cộng đồng #italic Ḏimmī#! phải thề trung thành với quốc gia mà không đe dọa các truyền thống của [ShowReligionGroupName('muslim')]."
  dhimmi_in_administration: "Quan lại Dhimmi"
  dhimmi_in_administration_desc: "Một số quan lại xuất sắc nhất trong nước ta theo những đức tin khác với đức tin của ta, nhưng vẫn là những thành viên chính trực và trung thành của quốc gia. Loại trừ những người sẵn lòng phụng sự ta và quốc gia sẽ là một sai lầm nghiêm trọng, và ta cần khắc phục điều này ngay lập tức."
- dharmic_dhimmi_communities: "Dharmic Ḏimmī Communities"
- dharmic_dhimmi_communities_desc: "Originally a term reserved for [ShowReligionGroupAdjective('christian')] and [ShowReligionGroupAdjective('israelite_group')] communities, the #italic Ḏimmī#! refers to the [ShowReligionAdjective('hindu')] and other [ShowReligionGroupAdjective('dharmic')] believers living in the [ShowReligionGroupAdjective('muslim')] world. Traditionally, it is the responsibility of the ruler to protect them. However, this is not always as easy, as the #italic Ḏimmī#! constitute the majority of the population. But, with the support of the true faith, the #italic Ḏimmī#! shall swear loyalty to the state without threatening the tenets of [ShowReligionGroupNameWithNoTooltip('muslim')]."
- clergy_in_administration: "$clergy_estate$ in Administration"
- clergy_in_administration_desc: "The servants of the faith already possess many skills we look for in administrators. They are well-educated, experienced scribes who follow a higher calling. In many ways, allying ourselves with them would create an efficient and very strong cadre of administrators."
- rajput_society: "Rajput Society"
- rajput_society_desc: "The Rajputs are an ancient caste of honorable warriors and proud nobles. While the rugged land of [ShowAreaName('rajputana_area')] is the heart of their power, Rajput [ShowEstateTypeName('nobles_estate')] can be found throughout northern $india$, and many great Rajas claim Rajput descent.\n\n#italic Modifier scales with the percentage amount of [ShowCultureName('mewari')], [ShowCultureName('harauti')], [ShowCultureName('dhundhari')], [ShowCultureName('shekhawati')], and [ShowCultureName('mewati')] present in our country + extra 100%.#!"
- zamindar_tax_privilege: "Zamindar Tax Privilege"
- zamindar_tax_privilege_desc: "$mug_zamindar_system_desc$ In times of war, it is the right of the Zamindar to collect taxes to support our war efforts. Granting this privilege will greatly increase our income — but also the power of the [ShowEstateTypeName('nobles_estate')]..."
+ dharmic_dhimmi_communities: "Các cộng đồng Ḏimmī thuộc tín ngưỡng Dharmic"
+ dharmic_dhimmi_communities_desc: "Vốn là thuật ngữ dành riêng cho các cộng đồng [ShowReligionGroupAdjective('christian')] và [ShowReligionGroupAdjective('israelite_group')], #italic Ḏimmī#! nay chỉ những tín đồ [ShowReligionAdjective('hindu')] và các tín ngưỡng [ShowReligionGroupAdjective('dharmic')] khác sinh sống trong thế giới [ShowReligionGroupAdjective('muslim')]. Theo truyền thống, bảo hộ họ là trách nhiệm của quân vương. Tuy nhiên, điều ấy không phải lúc nào cũng dễ dàng, bởi cộng đồng #italic Ḏimmī#! chiếm đa số dân cư. Song, với sự hậu thuẫn của chính tín, cộng đồng #italic Ḏimmī#! sẽ thề trung thành với quốc gia mà không đe dọa các tín điều của [ShowReligionGroupNameWithNoTooltip('muslim')]."
+ clergy_in_administration: "$clergy_estate$ trong bộ máy hành chính"
+ clergy_in_administration_desc: "Những người phụng sự đức tin vốn đã sở hữu nhiều phẩm chất mà chúng ta tìm kiếm ở các nhà quản trị. Họ được giáo dục chu đáo, là những thư lại giàu kinh nghiệm và phụng sự một thiên chức cao cả. Trên nhiều phương diện, liên kết với họ sẽ giúp hình thành một đội ngũ quan lại hữu hiệu và hết sức vững mạnh."
+ rajput_society: "Xã hội Rajput"
+ rajput_society_desc: "Người Rajput là một đẳng cấp cổ xưa gồm những chiến binh chính trực và giới quý tộc đầy kiêu hãnh. Vùng đất hiểm trở [ShowAreaName('rajputana_area')] là căn cứ quyền lực của họ, song giới [ShowEstateTypeName('nobles_estate')] Rajput hiện diện khắp miền Bắc $india$, và nhiều vị Raja vĩ đại nhận mình có dòng dõi Rajput.\n\n#italic Hiệu ứng tăng theo tỷ lệ hiện diện trong quốc gia của các nền văn hóa [ShowCultureName('mewari')], [ShowCultureName('harauti')], [ShowCultureName('dhundhari')], [ShowCultureName('shekhawati')] và [ShowCultureName('mewati')], cộng thêm 100%.#!"
+ zamindar_tax_privilege: "Đặc quyền thu thuế của Zamindar"
+ zamindar_tax_privilege_desc: "$mug_zamindar_system_desc$ Trong thời chiến, Zamindar có quyền thu thuế để chu cấp cho nỗ lực chiến tranh của chúng ta. Ban cấp đặc quyền này sẽ gia tăng đáng kể nguồn thu, song đồng thời cũng củng cố thế lực của [ShowEstateTypeName('nobles_estate')]..."
  corruption_desc: "trên khắp lãnh địa của ta từ lâu đã bén rễ, len lỏi vào ngân khố và các tòa án, khiến những kẻ liên quan nắm giữ các chức vị ít chịu sự giám sát và tiếp tục gieo rắc tình trạng trì trệ, tham nhũng."
  consolidated_corruption_of_the_burghers: "Tham nhũng Ăn sâu trong Giới giàu có"
  consolidated_corruption_of_the_burghers_desc: "Tầng lớp trung lưu và thượng lưu cố hữu $corruption_desc$"
@@ -810,15 +810,15 @@
  reduced_responsibilities_for_the_nobles_desc: "Nhằm giành được ân sủng và lòng trung thành của giới thượng lưu xã hội ta, ta đã quyết định ban cho họ đặc quyền này, qua đó giảm bớt nhiều nghĩa vụ của họ."
  reduced_taxation_for_the_nobles: "Giảm Thuế cho Giới tinh hoa"
  reduced_taxation_for_the_nobles_desc: "Giới thượng lưu trong xã hội ta nắm giữ ảnh hưởng và quyền lực đáng kể, vì vậy ý thích và quan điểm của họ có trọng lượng rất lớn. Nếu không muốn họ làm nghiêng cán cân quyền lực về phía đẳng cấp của chính họ, ta phải dành cho họ một số ưu đãi thuế nhất định."
- habshi_advisors_privilege: "Ḥabshī Advisors"
- habshi_advisors_privilege_desc: "Known for their prolific and influential presence in matters of state, these slaves come from the shores of [ShowSubContinentName('east_africa')]. Educated in matters of administration and warfare, they provide a great service in exchange for political influence and, potentially, freedom after religious conversion."
+ habshi_advisors_privilege: "Các cố vấn Ḥabshī"
+ habshi_advisors_privilege_desc: "Nổi tiếng vì sự hiện diện rộng khắp và ảnh hưởng sâu sắc trong chính sự, những nô lệ này có xuất thân từ vùng duyên hải [ShowSubContinentName('east_africa')]. Được đào tạo về hành chính và quân sự, họ phụng sự đắc lực để đổi lấy ảnh hưởng chính trị và, trong một số trường hợp, cơ hội được giải phóng sau khi cải đạo."
 #Bavaria
  bavarian_share_of_land: "[GetCountry('BAV').GetAdjectiveWithNoTooltip] Land Division"
  bavarian_share_of_land_desc: "We have divided our dynastic lands justly and in accordance to the law. This will lead to further fragmentation of our lands and a heavily decentralized administration. To emerge as a powerful contender among the princes of the [GetUniqueInternationalOrganization('hre').GetName], we will have to assert our control and central authority once more."
 
 #Jurchen/Manchu/Qing:
- mch_tribal_favor: "Tribal Favor"
- mch_tribal_favor_desc: "The [ShowCultureNameWithNoTooltip('jurchen_culture')] elites are given primacy in state affairs, and are grateful for our refusal to adopt foreign customs."
+ mch_tribal_favor: "Sự ưu đãi dành cho các bộ tộc"
+ mch_tribal_favor_desc: "Giới tinh hoa [ShowCultureNameWithNoTooltip('jurchen_culture')] được dành vị thế ưu tiên trong các công việc quốc gia, và họ cảm kích vì chúng ta khước từ việc tiếp nhận các phong tục ngoại bang."
 
 #Poland
 
@@ -826,8 +826,8 @@
  nihil_novi_desc: "Những thành viên tinh hoa trong xã hội chúng ta đã giành được quyền không ban hành bất kỳ đạo luật nào nếu chưa có sự chấp thuận của họ. Không những vậy, đặc quyền này còn cấm nông nô tự do đi lại và hạn chế quyền của cư dân đô thị."
  privilege_of_koszyce: "Đặc quyền Koszyce"
  privilege_of_koszyce_desc: "Giới tinh hoa trong xã hội chúng ta được ban cấp nhiều quyền lợi rộng lớn, đổi lại việc chấp thuận để một người thừa kế ngoại quốc lên trị vì đất nước. Hơn nữa, họ sẽ không còn bị áp đặt thuế khóa nếu chưa có sự chấp thuận của mình."
- plc_empower_orthodox_nobility: "Empower [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
- plc_empower_orthodox_nobility_desc: "This privilege grants the [ShowReligionAdjective('orthodox')] [ShowEstateTypeName('nobles_estate')] many of the privileges and assurances that have been granted exclusively to the rest of our elites."
+ plc_empower_orthodox_nobility: "Trao thêm quyền cho giới quý tộc [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
+ plc_empower_orthodox_nobility_desc: "Đặc quyền này trao cho [ShowReligionAdjective('orthodox')] [ShowEstateTypeName('nobles_estate')] nhiều quyền lợi và sự bảo đảm vốn trước đây chỉ dành riêng cho các tầng lớp tinh hoa khác trong quốc gia."
  
  #Castile
  cas_fuero_viejo: "Fuero Viejo de Castilla"
@@ -844,8 +844,8 @@
  royal_factories_privilege_desc: "Các công xưởng Hoàng gia là những cơ sở sản xuất do nhà nước bảo trợ nhưng thuộc sở hữu tư nhân, được ban cấp đặc quyền và đặt dưới sự giám sát của quân vương. Hoạt động dưới sự chuẩn thuận chính thức, chúng củng cố nền công nghiệp trong nước mà vẫn duy trì quyền tự chủ thương mại."
 
 #Austria
- austrian_monastery_reform_melk: "Monastery Reform of [ShowLocationNameWithNoTooltip('melk')]"
- austrian_monastery_reform_melk_desc: "Following the advice of our best clerical advisors, we have reformed our monasteries in accordance with [ShowReligionAdjective('catholic')] principles."
+ austrian_monastery_reform_melk: "Cuộc cải cách tu viện tại [ShowLocationNameWithNoTooltip('melk')]"
+ austrian_monastery_reform_melk_desc: "Theo lời khuyên của những cố vấn giáo sĩ ưu tú nhất, chúng ta đã cải tổ các tu viện theo những nguyên tắc [ShowReligionAdjective('catholic')]."
  vienna_concordat_privilege: "Concordat of [ShowLocationNameWithNoTooltip('vienna')]"
  vienna_concordat_privilege_desc: "Our agreement with the [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] will stabilize our relations. However, we will have to cede some power to the [ShowEstateTypeName('clergy_estate')] in order to appease the [GetCountry('PAP').GetAdjective] forces."
  hab_tractatus_incorporalibus: "Tractatus de Iuribus Incorporalibus"
@@ -855,26 +855,26 @@
  kannada_literature_aid: "[ShowLanguageNameWithNoTooltip('kannada_language')] Literature Aid"
  kannada_literature_aid_desc: "By allowing the wealthy members of our society rights over the matters of the [ShowLanguageName('kannada_language')] language, we can ensure that our literary oeuvre does not fall into obscurity."
  
- vij_patronization_of_local_gods: "Patronization Rights of Minor Deities"
- vij_patronization_of_local_gods_desc: "The [ShowReligionName('hindu')] deities are numerous, and it is better for our people if we grant them rights to worship whichever gods they prefer."
+ vij_patronization_of_local_gods: "Quyền thờ phụng các vị thần thứ yếu"
+ vij_patronization_of_local_gods_desc: "Các vị thần [ShowReligionName('hindu')] vô cùng phong phú, và thần dân sẽ được hưởng lợi hơn nếu họ được trao quyền thờ phụng những vị thần mà mình lựa chọn."
  
- vij_allowance_of_religious_practices: "Allow Religious Practices"
- vij_allowance_of_religious_practices_desc: "Instead of focusing only on the [ShowReligionNameWithNoTooltip('hindu')] aspect of our nation, we should allow our other religious minorities the right to publically practice their faith."
+ vij_allowance_of_religious_practices: "Cho phép thực hành tín ngưỡng"
+ vij_allowance_of_religious_practices_desc: "Thay vì chỉ chú trọng đến khía cạnh [ShowReligionNameWithNoTooltip('hindu')] của quốc gia, chúng ta nên cho phép các cộng đồng thiểu số tôn giáo khác công khai thực hành đức tin của họ."
 
 #Songhai
- promotion_of_muslim_scholars: "Promotion of [ShowReligiousGroupAdjectiveWithNoTooltip('muslim')] Scholars"
- promotion_of_muslim_scholars_desc: "To further elevate [ROOT.GetCountry.GetName] as the center of [ShowReligionGroupAdjective('muslim')] learning, we must ensure more scholars enter our administration, despite the allegiances they might have."
+ promotion_of_muslim_scholars: "Trọng dụng học giả [ShowReligiousGroupAdjectiveWithNoTooltip('muslim')]"
+ promotion_of_muslim_scholars_desc: "Để nâng cao hơn nữa vị thế của [ROOT.GetCountry.GetName] như một trung tâm học thuật [ShowReligionGroupAdjective('muslim')], chúng ta phải bảo đảm ngày càng có nhiều học giả tham gia bộ máy hành chính, bất chấp những mối trung thành riêng mà họ có thể mang theo."
 
  #Persia
  ira_iranian_art_patronage: "[ShowCultureGroupNameWithNoTooltip('iranian_group')] Art Patronage"
  ira_iranian_art_patronage_desc: "Patronage of the arts by our [ShowCultureGroupName('iranian_group')] elites has made it possible for extraordinary new styles of art to develop and flourish."
 
- ira_clerical_aristocracy: "Clerical Aristocracy"
- ira_clerical_aristocracy_desc: "A union between the wealthy landowners and the [ShowEstateTypeName('clergy_estate')], wherein legal ownership of the land is transferred to the $clergy_estate$ to ensure said property can never be confiscated by the nation."
+ ira_clerical_aristocracy: "Giới quý tộc giáo sĩ"
+ ira_clerical_aristocracy_desc: "Đây là sự liên kết giữa các địa chủ giàu có và [ShowEstateTypeName('clergy_estate')], theo đó quyền sở hữu hợp pháp đối với đất đai được chuyển giao cho $clergy_estate$ nhằm bảo đảm quốc gia không bao giờ có thể tịch thu những điền sản ấy."
  
 #Latin Empire
- lat_protector_of_the_constantinople_patriarchate: "Protector of the Patriarchate of [ShowLocationNameWithNoTooltip('constantinople')]"
- lat_protector_of_the_constantinople_patriarchate_desc: "The return of the Crusaders to [ShowLocationName('constantinople')] has seen the Patriarchate restored once again. With a strengthened [ShowReligionAdjective('catholic')] presence in [ShowLocationNameWithNoTooltip('constantinople')], the Patriarchate will serve to become the symbol of [ShowReligionAdjectiveWithNoTooltip('catholic')] rule in [ShowScriptedGeographyName('greece_geography')] once more."
+ lat_protector_of_the_constantinople_patriarchate: "Người bảo hộ Tòa Thượng phụ tại [ShowLocationNameWithNoTooltip('constantinople')]"
+ lat_protector_of_the_constantinople_patriarchate_desc: "Sự trở lại của quân Thập tự tại [ShowLocationName('constantinople')] đã giúp Tòa Thượng phụ được khôi phục một lần nữa. Với sự hiện diện [ShowReligionAdjective('catholic')] được củng cố tại [ShowLocationNameWithNoTooltip('constantinople')], Tòa Thượng phụ sẽ một lần nữa trở thành biểu tượng cho quyền cai trị [ShowReligionAdjectiveWithNoTooltip('catholic')] tại [ShowScriptedGeographyName('greece_geography')]."
 
 #Mamluks
  mam_muhtasibs: "Muḥtasib Inspectors"
