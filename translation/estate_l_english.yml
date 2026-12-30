@@ -513,8 +513,8 @@
  urban_development_grants: "Urban Development Grants"
  urban_development_grants_desc: "It has become clear to us that the future will dawn within city walls. To promote and usher in this new era of urbanization, city-dwellers will be given several grants to promote urbanization across our realm."
 
- sponsor_maritime_contracts: "Sponsored Maritime Contracts"
- sponsor_maritime_contracts_desc: "Maritime trade is a valuable source of revenue for our treasury. By granting exclusive contracts to our [ShowEstateTypeName('burghers_estate')], we can regulate commerce while ensuring consistent tax income from shipping and trade."
+ sponsor_maritime_contracts: "Hợp đồng Hàng hải được Bảo trợ"
+ sponsor_maritime_contracts_desc: "Thương mại hàng hải là nguồn thu nhập quý giá cho ngân khố của ta. Bằng việc cấp hợp đồng độc quyền cho [ShowEstateTypeName('burghers_estate')] của ta, ta có thể điều tiết thương mại đồng thời đảm bảo nguồn thu thuế đều đặn từ vận tải biển và thương mại."
 
  control_over_the_coinage: "Control over the Coinage"
  control_over_the_coinage_desc: "Cutting and circulating new coins of adequate quality is a complicated, yet essential process for the development of a sovereign people. By taking control of the coinage, we will strengthen our economic foundations and consolidate our authority."
@@ -572,8 +572,8 @@
  
  control_of_the_borderlands: "Control of the Borderlands"
  control_of_the_borderlands_desc: "Protecting the faithful who live far from our capital is an arduous task. By commanding the [ShowEstateTypeName('nobles_estate')] in those lands to protect their people, we will shield our people against heathens and heretical foes."
- sponsor_printing_of_religious_texts: "Sponsor Printing of Religious Texts"
- sponsor_printing_of_religious_texts_desc: "Circulating printed religious texts is an excellent way to spread literacy and entrench the teachings of our faith firmly within our people's hearts. These efforts to distribute religious literature will educate our people and remind them of their religious responsibilities."
+ sponsor_printing_of_religious_texts: "Bảo trợ In ấn Kinh sách Tôn giáo"
+ sponsor_printing_of_religious_texts_desc: "Việc lưu hành kinh sách tôn giáo in ấn là một cách tuyệt vời để phổ cập chữ nghĩa và khắc sâu giáo lý đức tin của ta vào tận trái tim dân tộc. Những nỗ lực phân phối kinh sách tôn giáo này sẽ giáo dục dân tộc ta và nhắc nhở họ về nghĩa vụ tôn giáo của mình."
  printing_of_religious_texts: "Religious Text Printing"
  printing_of_religious_texts_desc: "Establishing procedures to print, commercialize, and distribute religious texts are the necessary next steps towards increasing our piety and literacy!\n\nUnlocks the [ShowEstatePrivilegeName('sponsor_printing_of_religious_texts')] privilege."
 
