@@ -331,7 +331,7 @@
 #Papacy
 
  powerful_italian_families: "Các gia tộc [ShowCultureGroupNameWithNoTooltip('italian_group')] hùng mạnh"
- powerful_italian_families.tt: "Our Capital is NOT in the Region of [ShowRegionNameWithNoTooltip('italy_region')]"
+ powerful_italian_families.tt: "Thủ đô của chúng ta KHÔNG nằm trong khu vực [ShowRegionNameWithNoTooltip('italy_region')]"
  powerful_italian_families_desc: "Tình trạng vô chính phủ và sự bất tuân tại thành phố [ShowLocationName('rome')] cùng các lãnh địa khác thuộc [ShowCultureGroupName('italian_group')] gia tăng đáng kể sau khi [GetCountry('PAP').GetGovernment.GetRulerTitle] dời triều đình đến [ShowLocationName('avignon')]. Hiện nay, những vùng đất ấy nằm dưới quyền kiểm soát của các gia tộc Ý hùng mạnh như nhà Colonna và [ShowDynastyName('orsini_dynasty')], những gia tộc gần như hoàn toàn độc lập với [GetCountry('PAP').GetGovernment.GetRulerTitle]."
 
  french_cardinals: "Các Hồng y [ShowCultureGroupNameWithNoTooltip('french_group')]"
@@ -594,8 +594,8 @@
  polish_merchant_seal: "Ấn tín thương nhân [GetCountry('POL').GetAdjectiveWithNoTooltip]"
  polish_merchant_seal_desc: "Được đóng ấn bằng huy hiệu của chính quyền trung ương, văn kiện này cho phép [ShowEstateTypeName('burghers_estate')] tự do đi lại không bị cản trở, giúp họ cùng hàng hóa lưu thông thuận tiện hơn giữa các thành thị, đổi lại một khoản thuế phụ thu nhỏ."
 
- privateer_contracts: "Privateer Contracts"
- privateer_contracts_desc: "In order to expand our naval capabilities without having to maintain a large standing fleet, we shall regulate and officially oversee acts of piracy that benefit the nation. Our privateers operate under official sanction, sharing their plunder with the crown in exchange for legal protection. However, the fine line between privateering and piracy requires us to be cautious if we do not wish to damage our international reputation…"
+ privateer_contracts: "Các khế ước tàu tư lược"
+ privateer_contracts_desc: "Để mở rộng năng lực hải quân mà không phải duy trì một hạm đội thường trực quy mô lớn, chúng ta sẽ quản lý và chính thức giám sát những hoạt động tư lược phục vụ lợi ích quốc gia. Các tàu tư lược hoạt động dưới sự chuẩn thuận của nhà nước, chia chiến lợi phẩm với vương quyền để đổi lấy sự bảo hộ hợp pháp. Tuy nhiên, ranh giới mong manh giữa hoạt động tư lược và cướp biển đòi hỏi chúng ta phải thận trọng, nếu không muốn tổn hại thanh danh trên trường quốc tế…"
 
  noble_armies: "Đạo quân quý tộc"
  noble_armies_desc: "Việc cho phép [ShowEstateTypeName('nobles_estate')] duy trì đạo quân riêng là cách tuyệt vời để đảm bảo họ đóng góp khi ta lập ra các đạo quân nhà nước lớn hơn, đồng thời giúp gia tăng thêm ảnh hưởng."
@@ -637,16 +637,16 @@
  ius_teutonicum_desc: "Kể từ thời các vùng biên thùy phía đông của Đế quốc Carolingian, các dân tộc [ShowCultureGroupName('german_group')] đã không ngừng mở rộng lãnh thổ và định cư xa hơn về phía đông. Được biết đến với tên gọi #italic Ostsiedlung#!, làn sóng người định cư [ShowCultureGroupNameWithNoTooltip('german_group')] này thường được các nhà cai trị địa phương khuyến khích nhằm khai khẩn những vùng đất thưa dân. Những người định cư ấy chịu sự điều chỉnh của một loại luật đặc biệt, gọi là #italic $ius_teutonicum$#!, theo đó họ được hưởng những đặc quyền như miễn thuế và quyền thành lập các đô thị tự quản."
 
  kormlenije: "Kormlenije"
- kormlenije_desc: "The Kormlenije System is a mechanism to address the financial and material needs of the $RUS_ADJ$ [ShowEstateTypeName('nobles_estate')], establishing a financial dependency among the elites. This dependency, in turn, plays a crucial role in securing their unwavering loyalty."
+ kormlenije_desc: "Hệ thống Kormlenije là cơ chế đáp ứng các nhu cầu tài chính và vật chất của $RUS_ADJ$ [ShowEstateTypeName('nobles_estate')], qua đó thiết lập sự lệ thuộc về tài chính giữa các tầng lớp tinh hoa. Chính mối lệ thuộc này đóng vai trò thiết yếu trong việc bảo đảm lòng trung thành không lay chuyển của họ."
 
- haudenosaunee_labor_division: "Haudenosaunee Labor Division"
- haudenosaunee_labor_division_desc: "Our people have clearly defined roles within their communities. Tasks are distributed and assigned for the collective benefit of the group, with those sharing the same tasks working together. Men and women fulfill complementary roles through their respective assignments, creating a holistic division of labor."
+ haudenosaunee_labor_division: "Sự phân công lao động của người Haudenosaunee"
+ haudenosaunee_labor_division_desc: "Trong cộng đồng chúng ta, mỗi người đều có vai trò được xác định rõ ràng. Công việc được phân chia và giao phó vì lợi ích chung; những người đảm nhiệm cùng một công việc sẽ hợp sức với nhau. Nam giới và nữ giới thực hiện những nhiệm vụ bổ trợ cho nhau, tạo nên một cơ cấu phân công lao động hài hòa."
  manifesto_of_freedom: "Manifesto of Freedom"
- manifesto_of_freedom_desc: "Following a period of political turmoil, the elite members of our society are granted extensive civil liberties to ensure their continued loyalty.\n\nThe manifesto remains in effect for the entirety of the current rule, and may prove challenging to revoke."
+ manifesto_of_freedom_desc: "Sau một thời kỳ biến động chính trị, các thành viên thuộc tầng lớp tinh hoa trong xã hội được ban cấp những quyền tự do dân sự rộng rãi nhằm bảo đảm lòng trung thành của họ.\n\nTuyên ngôn này có hiệu lực trong suốt triều đại hiện tại và có thể sẽ rất khó thu hồi."
 
 #Bohemia
- inaugural_diplomas: "Inaugural Diplomas"
- inaugural_diplomas_desc: "In a bid to forge strong ties with the elite members of our society, we have granted them a series of benefits under the agreement of the $inaugural_diplomas$. Among the concessions are reduced levy obligations to the [ShowEstateTypeName('crown_estate')] and the right to reduced taxation."
+ inaugural_diplomas: "Các sắc thư khai lập"
+ inaugural_diplomas_desc: "Nhằm thiết lập mối liên kết bền chặt với tầng lớp tinh hoa trong xã hội, chúng ta đã ban cho họ một loạt lợi ích theo thỏa thuận mang tên $inaugural_diplomas$. Trong số những nhượng bộ ấy có việc giảm nghĩa vụ cung ứng binh dịch cho [ShowEstateTypeName('crown_estate')] và quyền được giảm thuế."
 
  district_paving_privilege: "Quyền thu thuế đường sá"
  district_paving_privilege_desc: "Việc duy tu những con đường nối liền các khu vực của [ShowLocationName('prague')] từ lâu đã là vấn đề gây tranh luận trong giới tinh hoa. Trao cho họ quyền thu thuế đối với việc lát những con đường mới tất yếu sẽ thúc đẩy sự kết nối giữa các khu vực trong lãnh thổ của chúng ta."
@@ -657,57 +657,57 @@
  commons_petition: "Bản thỉnh nguyện của dân chúng"
  commons_petition_desc: "Bản liệt kê những điều bất bình được đệ trình sau cuộc nổi dậy Pilgrimage of Grace."
 
- austere_monastic_life: "Austere Monastic Life"
- austere_monastic_life_desc: "Life in our religious orders has finally returned to its cloistered, austere ideal. The accumulation of wealth is restricted, and monastic focus is entirely set on contemplation and prayer.\n\nAdditional monasteries may be created."
+ austere_monastic_life: "Đời sống tu viện khắc khổ"
+ austere_monastic_life_desc: "Đời sống trong các dòng tu của chúng ta cuối cùng đã trở lại với lý tưởng tu viện khép kín và khắc khổ. Việc tích lũy của cải bị hạn chế, còn đời sống tu viện chỉ tập trung vào chiêm niệm và cầu nguyện.\n\nCó thể thành lập thêm các tu viện."
 
 #Aztec Estate Privileges
  warrior_tribunal: "Tòa án của giới chiến binh"
  warrior_tribunal_desc: "Một khuôn khổ pháp lý được áp dụng trên khắp lãnh thổ, trao thẩm quyền xét xử nhiều loại tội phạm."
- ceremonial_tax_exemptions: "Ceremonial Tax Exemptions"
- ceremonial_tax_exemptions_desc: "The preparation of tributes, sacrifices, and festivals is a great honor for our [ShowEstateTypeName('burghers_estate')]. In exchange for this responsibility, they shall be exempt from regular taxation."
+ ceremonial_tax_exemptions: "Miễn thuế cho các nghi lễ"
+ ceremonial_tax_exemptions_desc: "Việc chuẩn bị lễ vật triều cống, vật hiến tế và các lễ hội là một vinh dự lớn dành cho [ShowEstateTypeName('burghers_estate')] của chúng ta. Đổi lại trách nhiệm ấy, họ sẽ được miễn các khoản thuế thông thường."
 
 #Incas
  mita_system: "Mit'a System"
- mita_system_desc: "With the implementation of the #italic mit'a#! system, all males from the ages of fifteen to fifty are required to provide one year of free labor to the government. The labor is regulated so that it does not conflict with each person's ability to provide for their family."
+ mita_system_desc: "Với việc áp dụng chế độ #italic mit'a#!, mọi nam giới từ mười lăm đến năm mươi tuổi đều phải cung ứng một năm lao dịch không công cho chính quyền. Lao dịch được điều phối sao cho không cản trở khả năng chu cấp cho gia đình của mỗi người."
 
 #Teutons
  kulm_law: "Luật Kulm"
  kulm_law_desc: "Là một biến thể cải biên của Luật Magdeburg, Luật Kulm ban cho mọi thành thị thuộc [ShowAreaName('prussia_area')], nơi đã bảo đảm được lợi ích thương mại của các phường hội thương nhân đô thị, quyền tự trị đáng kể trước các tông chủ."
  invite_german_settlers: "Mời gọi người định cư [ShowCultureGroupNameWithNoTooltip('german_group')]"
  invite_german_settlers_desc: "Bằng cách chào đón người di cư đến định cư trong quốc gia, chúng ta sẽ xây dựng được một đất nước hùng mạnh, hưởng lợi từ sự gia tăng dân số và những chuyển biến trong cục diện khu vực."
- invite_german_settlers.tt: "Waves of German migrants will start to regularly arrive in our country"
+ invite_german_settlers.tt: "Những làn sóng di dân Đức sẽ bắt đầu thường xuyên đổ đến đất nước chúng ta"
 
 #The Knights
  autonomous_local_commanders: "Chỉ huy Địa phương Tự trị"
  autonomous_local_commanders_desc: "Các chỉ huy địa phương đảm nhiệm các chức vụ trong Dòng của ta từ lâu đã đòi tăng thêm quyền tự trị, nhân danh tự quản hiệu quả và lòng trung thành với sự nghiệp của ta."
- apostolic_tax_privilege: "Apostolic Tax"
- apostolic_tax_privilege_desc: "Our servitude to the highest authority of the [ShowReligionAdjective('catholic')] faith can never be mere promises. By committing to support the [GetCountry('PAP').GetGovernment.GetRulerTitle], we are sure to win his favor."
+ apostolic_tax_privilege: "Thuế Tông tòa"
+ apostolic_tax_privilege_desc: "Sự phụng sự của chúng ta đối với thẩm quyền tối cao của đức tin [ShowReligionAdjective('catholic')] không thể chỉ dừng lại ở lời hứa. Bằng cách cam kết hậu thuẫn [GetCountry('PAP').GetGovernment.GetRulerTitle], chúng ta chắc chắn sẽ giành được thiện cảm của ngài."
 
 #Hungary
  golden_bull_of_1222: "Kim sắc chỉ năm 1222"
  golden_bull_of_1222_desc: "Văn kiện nền tảng này ghi nhận các quyền và đặc quyền của [ShowEstateTypeName('nobles_estate')]. Theo hiệp ước ấy, họ được miễn thuế trực thu, không phải gánh chịu bất kỳ nghĩa vụ tài chính nào từ những yêu cầu của nhà nước. Hơn nữa, đặc quyền này còn giới hạn nghĩa vụ cung cấp binh lực của họ, qua đó bảo vệ các quyền tự do và củng cố ảnh hưởng của họ trong vương quốc."
 
- monetary_fiefs: "Monetary Fiefs"
- monetary_fiefs_desc: "Rather than granting permanent hereditary fiefs to [ShowEstateTypeName('nobles_estate')], the crown retains direct ownership of most lands and appoints temporary administrators to manage them. These officials enjoy the revenues and authority of their territories only while holding office; upon their death or dismissal, control reverts to the crown. This prevents powerful hereditary aristocracies from forming and bolsters administrative loyalty."
+ monetary_fiefs: "Các lãnh địa cấp bổng bằng tiền"
+ monetary_fiefs_desc: "Thay vì ban cấp những lãnh địa thế tập vĩnh viễn cho [ShowEstateTypeName('nobles_estate')], vương quyền giữ quyền sở hữu trực tiếp đối với phần lớn đất đai và bổ nhiệm các viên chức quản lý tạm thời. Những viên chức này chỉ được hưởng nguồn thu và quyền lực tại lãnh địa trong thời gian tại chức; khi họ qua đời hoặc bị bãi nhiệm, quyền kiểm soát sẽ trở về tay vương quyền. Cách thức này ngăn cản sự hình thành của các tầng lớp quý tộc thế tập hùng mạnh và củng cố lòng trung thành của bộ máy hành chính."
 
 #Ottomans
- ghazi_privilege: "Ghazi Lords"
- ghazi_privilege_desc: "Warriors for the faith, these devoted fighters campaign across distant frontiers in pursuit of plunder, honor, and divine purpose. Comprised of zealous volunteers and tribal raiders, they guard our borders through relentless raids and conquests, spreading both influence and fear in equal measure."
+ ghazi_privilege: "Các lãnh chúa Ghazi"
+ ghazi_privilege_desc: "Là những chiến binh phụng sự đức tin, các võ sĩ tận tụy này chinh chiến nơi những vùng biên viễn xa xôi để tìm kiếm chiến lợi phẩm, danh dự và mục đích thiêng liêng. Gồm những tình nguyện quân cuồng tín cùng các toán kỵ binh bộ lạc, họ bảo vệ biên cương bằng những cuộc tập kích và chinh phạt không ngừng, đồng thời gieo rắc cả ảnh hưởng lẫn nỗi khiếp sợ."
  autonomous_kadiluks: "Kadiluk Tự trị"
  autonomous_kadiluks_desc: "#italic Qāḍī#! nên được trao thêm thẩm quyền trong các địa hạt tài phán #italic Kadiluk#! được phân định cho họ, nhằm phát huy trí tuệ tốt hơn vì lợi ích quốc gia."
- ayans_privilege: "Ayan Notables"
- ayans_privilege_desc: "No one knows the complex power dynamics of far-flung provinces better than the elites who already reside there. Given status as Ayans, they are trusted to govern with only limited oversight from the state."
+ ayans_privilege: "Giới hào mục Ayan"
+ ayans_privilege_desc: "Không ai thấu hiểu những thế lực phức tạp tại các tỉnh xa xôi hơn chính tầng lớp tinh hoa đang cư trú tại đó. Khi được trao địa vị Ayan, họ được tin cậy giao quyền cai quản với sự giám sát hạn chế từ nhà nước."
 
 # Brandenburg / Prussia
  bra_kreditwerk: "Kreditwerk"
- bra_kreditwerk_desc: "The #italic Kreditwerk#! controls large parts of our finances, hindering our financial capabilities."
- bra_kreditwerk_reformed: "Reformed Kreditwerk"
- bra_kreditwerk_reformed_desc: "The #italic Kreditwerk#!, now reformed under the direct control of the [ShowEstateTypeName('crown_estate')], will enable us to more efficiently finance our projects."
+ bra_kreditwerk_desc: "#italic Kreditwerk#! kiểm soát phần lớn tài chính của chúng ta, làm suy giảm năng lực tài chính của quốc gia."
+ bra_kreditwerk_reformed: "Kreditwerk được cải tổ"
+ bra_kreditwerk_reformed_desc: "#italic Kreditwerk#!, nay được cải tổ dưới quyền kiểm soát trực tiếp của [ShowEstateTypeName('crown_estate')], sẽ giúp chúng ta tài trợ các công trình và dự án một cách hiệu quả hơn."
 
 #Tribal Chieftains
 
- share_of_the_spoils: "Share of the Spoils"
- share_of_the_spoils_desc: "Victory always tastes sweeter when our great clan hoards the spoils. However, by sharing them, we will breed goodwill with other powerful clans, which can be used to our advantage later."
+ share_of_the_spoils: "Chia phần chiến lợi phẩm"
+ share_of_the_spoils_desc: "Chiến thắng luôn ngọt ngào hơn khi thị tộc hùng mạnh của chúng ta độc chiếm chiến lợi phẩm. Tuy nhiên, nếu biết chia phần, chúng ta sẽ gây dựng thiện cảm với các thị tộc quyền thế khác, điều có thể đem lại lợi thế cho chúng ta về sau."
 
  tribal_host: "Đạo quân Bộ tộc"
  tribal_host_desc: "Việc nhân giống những con ngựa mạnh nhất sẽ là nền tảng của đạo quân hùng mạnh của ta. Bằng việc giao phó việc này cho [ShowEstateTypeName('nobles_estate')] của ta, ta sẽ bảo đảm không bao giờ thiếu ngựa cưỡi cho những chiến binh huyền thoại."
@@ -739,8 +739,8 @@
  sco_statutes_of_iona_desc: "Theo các đạo luật này, các thị tộc tại vùng Cao nguyên nông thôn phải gửi những người thừa kế của mình đến học tập tại các trường ở vùng Đất thấp. Điều đó tuy sẽ tạo nên một thế hệ [ShowEstateTypeName('nobles_estate')] vùng Cao nguyên được giáo dưỡng tốt hơn, nhưng cũng có nguy cơ làm mai một di sản văn hóa đã tồn tại suốt nhiều thế kỷ."
 
 #Muscovy/Russia
- salt_tax_exemption: "[ShowGoodsNameWithNoTooltip('salt')] Tax Exemption"
- salt_tax_exemption_desc: "The scarcity and high price of [ShowGoodsName('salt')] has resulted in economic hardships for the [ShowEstateTypeName('peasants_estate')]. They are hereby exempt from any tax on [ShowGoodsNameWithNoTooltip('salt')] in order to quickly alleviate economic hardships and reduce social unrest."
+ salt_tax_exemption: "Miễn thuế [ShowGoodsNameWithNoTooltip('salt')]"
+ salt_tax_exemption_desc: "Sự khan hiếm và giá cả đắt đỏ của [ShowGoodsName('salt')] đã gây nên nhiều khó khăn kinh tế cho [ShowEstateTypeName('peasants_estate')]. Vì vậy, họ được miễn mọi khoản thuế đánh vào [ShowGoodsNameWithNoTooltip('salt')] nhằm nhanh chóng giảm bớt gánh nặng kinh tế và xoa dịu bất ổn xã hội."
  charter_of_the_nobility: "Hiến chương Quý tộc"
  charter_of_the_nobility_desc: "Sau cuộc nổi dậy Pugachev, một bản hiến chương được ban hành nhằm củng cố các đặc quyền của [ShowEstateTypeName('nobles_estate')] và nhấn mạnh vai trò của họ trong việc duy trì trật tự."
 
@@ -749,10 +749,10 @@
  villes_franches_desc: "Trong những thập niên gần đây, một số thị trấn chợ của chúng ta đã phát triển đáng kể. Vì thế, chúng trở thành biểu tượng cho sự mở rộng quyền lực của Vương quyền trên khắp vương quốc, đối trọng với các lãnh chúa phong kiến đang thống trị vùng nông thôn."
 
  residence_in_versailles: "Residence in Versailles"
- residence_in_versailles_desc: "The [GetCountry('FRA').GetGovernment.GetAdjective] family has extended an offer of residence for members of the prominent [ShowEstateTypeName('nobles_estate')] dynasties to live in the palace of Versailles."
+ residence_in_versailles_desc: "Gia tộc [GetCountry('FRA').GetGovernment.GetAdjective] đã ngỏ lời mời các thành viên thuộc những dòng tộc [ShowEstateTypeName('nobles_estate')] danh giá đến cư trú tại cung điện Versailles."
 
- permanent_residence_in_versailles: "Permanent Residence in Versailles"
- permanent_residence_in_versailles_desc: "Expansions have been made to Versailles allowing for members of the [GetCountry('FRA').GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] to take up permanent residence at the palace alongside the [GetCountry('FRA').GetGovernment.GetAdjective] family. While those not of the [GetCountry('FRA').GetGovernment.GetAdjective] family enjoy the luxuries of the palace, it has come at the cost of greatly diminished political influence, in order to maintain the favor of the [GetCountry('FRA').GetGovernment.GetRulerTitle]. This abandonment of their personal estates has also left less room for political intrigue and plotting, making them beholden to the rule of Versailles."
+ permanent_residence_in_versailles: "Quyền cư trú thường trực tại Versailles"
+ permanent_residence_in_versailles_desc: "Cung điện Versailles đã được mở rộng để các thành viên [GetCountry('FRA').GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] có thể thường trú tại đây bên cạnh gia tộc [GetCountry('FRA').GetGovernment.GetAdjective]. Dù những người không thuộc gia tộc [GetCountry('FRA').GetGovernment.GetAdjective] được hưởng sự xa hoa của cung điện, họ phải đánh đổi bằng việc suy giảm đáng kể ảnh hưởng chính trị để duy trì thiện cảm của [GetCountry('FRA').GetGovernment.GetRulerTitle]. Việc từ bỏ lãnh địa riêng cũng khiến họ có ít cơ hội hơn để tham gia mưu đồ và tranh đoạt chính trị, qua đó lệ thuộc vào triều đình Versailles."
  
  great_offices_of_the_crown_of_france: "Các đại chức vụ của Vương triều [GetCountry('FRA').GetNameWithNoTooltip]"
  great_offices_of_the_crown_of_france_desc: "Những chức vụ quan trọng nhất trong chính quyền trung ương của chúng ta được dành riêng cho [ShowEstateTypeName('nobles_estate')] trong vương quốc."
@@ -760,8 +760,8 @@
  fra_marcel_great_ordinance: "Đại Sắc lệnh"
  fra_marcel_great_ordinance_desc: "Trước sức ép mạnh mẽ của Étienne Marcel, [GetCountry('FRA').GetName] hiện được cai trị theo các điều khoản trong Đại Sắc lệnh của ông. Đổi lại việc trao cho ông quyền ảnh hưởng lớn, nhà nước nhận được sự hậu thuẫn của Nghị hội các Đẳng cấp để tăng thuế."
  
- fra_leadership_of_marcel: "Leadership of Étienne Marcel"
- fra_leadership_of_marcel_desc: "Étienne Marcel's influence has made the [ShowEstateTypeName('burghers_estate')] a powerful force in the Estates-General."
+ fra_leadership_of_marcel: "Vai trò lãnh đạo của Étienne Marcel"
+ fra_leadership_of_marcel_desc: "Ảnh hưởng của Étienne Marcel đã biến [ShowEstateTypeName('burghers_estate')] thành một thế lực hùng mạnh trong Hội nghị Đẳng cấp Toàn quốc."
  
  fra_marcel_compromise_ordinance: "Sắc lệnh Thỏa hiệp"
  fra_marcel_compromise_ordinance_desc: "Đây là thỏa thuận thỏa hiệp giữa [ShowEstateTypeName('crown_estate')] và Étienne Marcel, theo đó $crown_estate$ nhượng lại một phần quyền lực cho Marcel. Đổi lại, Nghị hội các Đẳng cấp đã chấp thuận yêu cầu tăng thuế."
@@ -770,12 +770,12 @@
  fra_papacy_pragmatic_sanctions_desc: "Thông qua những sắc lệnh này, Giáo hội [ShowReligionAdjective('catholic')] tại [GetCountry('FRA').GetName] giành được quyền tự chủ hành chính lớn hơn trước [GetCountry('PAP').GetName], bởi các chức vụ Giáo hội có thể được bổ nhiệm bằng hình thức bầu cử thông qua một đại công đồng. Dù những sắc lệnh này làm hài lòng [ShowEstateTypeName('clergy_estate')], ảnh hưởng và mối bang giao của chúng ta với Tòa Thánh có thể bị tổn hại."
 
  #India
- vij_tamil_trading_rights: "[ShowCultureNameWithNoTooltip('tamil')] Trading Rights"
- vij_tamil_trading_rights_desc: "The [ShowAreaName('tamil_land_area')] is home to many great mercantile cities of the [ShowCultureName('tamil')] people. By granting them trade and autonomy privileges, we can ensure their loyalty and value to the state."
- jain_banking_rights: "[ShowReligionAdjectiveWithNoTooltip('jain')] Banking Rights"
- jain_banking_rights_desc: "[ShowReligionName('jain')] is no longer a dominant or politically favored faith in $india$, but the [ShowReligionAdjectiveWithNoTooltip('jain')] people are far from irrelevant. They have found a niche in moneylending and bureaucracy that makes them an asset to any state willing to offer them patronage."
+ vij_tamil_trading_rights: "Đặc quyền thương mại của người [ShowCultureNameWithNoTooltip('tamil')]"
+ vij_tamil_trading_rights_desc: "[ShowAreaName('tamil_land_area')] là nơi tọa lạc của nhiều đô thị thương mại lớn của người [ShowCultureName('tamil')]. Bằng cách ban cho họ các đặc quyền thương mại và quyền tự trị, chúng ta có thể bảo đảm lòng trung thành cũng như giá trị đóng góp của họ đối với nhà nước."
+ jain_banking_rights: "Đặc quyền ngân hàng của người [ShowReligionAdjectiveWithNoTooltip('jain')]"
+ jain_banking_rights_desc: "[ShowReligionName('jain')] không còn là tín ngưỡng chiếm ưu thế hay được ưu ái về mặt chính trị tại $india$, nhưng cộng đồng [ShowReligionAdjectiveWithNoTooltip('jain')] vẫn không hề mất đi vai trò. Họ đã tìm được chỗ đứng trong hoạt động cho vay và bộ máy hành chính, trở thành nguồn lực quý giá đối với bất kỳ nhà nước nào sẵn lòng bảo trợ họ."
  jain_scholars: "[ShowReligionAdjectiveWithNoTooltip('jain')] Scholars"
- jain_scholars_desc: "While [ShowReligionName('jain')] itself has lost its prominence, it is still a religion with an active minority to consider. Practitioners of this faith are educated and wise scholars who may be a boon our government if we promote them into the administration."
+ jain_scholars_desc: "Dù bản thân [ShowReligionName('jain')] đã mất đi vị thế nổi bật, đây vẫn là một tôn giáo có cộng đồng thiểu số năng động cần được quan tâm. Những người theo tín ngưỡng này là các học giả uyên bác, có học vấn, có thể trở thành nguồn lực quý báu cho chính quyền nếu được trọng dụng trong bộ máy hành chính."
  dhimmi_abrahamic_communities: "Các Cộng đồng Abraham"
  dhimmi_abrahamic_communities_desc: "Các cộng đồng [ShowReligionGroupAdjective('christian')] và [ShowReligionGroupAdjective('israelite_group')] được gọi là #italic Ḏimmī#! trong một quốc gia [ShowReligionGroupAdjective('muslim')]. Theo truyền thống, trách nhiệm của một nhà cai trị chính nghĩa là bảo vệ những cộng đồng này, đồng thời giữ họ tách biệt khỏi đa số [ShowReligionGroupAdjectiveWithNoTooltip('muslim')]. Đổi lại, cộng đồng #italic Ḏimmī#! phải thề trung thành với quốc gia mà không đe dọa các truyền thống của [ShowReligionGroupName('muslim')]."
  dhimmi_in_administration: "Quan lại Dhimmi"
@@ -813,8 +813,8 @@
  habshi_advisors_privilege: "Các cố vấn Ḥabshī"
  habshi_advisors_privilege_desc: "Nổi tiếng vì sự hiện diện rộng khắp và ảnh hưởng sâu sắc trong chính sự, những nô lệ này có xuất thân từ vùng duyên hải [ShowSubContinentName('east_africa')]. Được đào tạo về hành chính và quân sự, họ phụng sự đắc lực để đổi lấy ảnh hưởng chính trị và, trong một số trường hợp, cơ hội được giải phóng sau khi cải đạo."
 #Bavaria
- bavarian_share_of_land: "[GetCountry('BAV').GetAdjectiveWithNoTooltip] Land Division"
- bavarian_share_of_land_desc: "We have divided our dynastic lands justly and in accordance to the law. This will lead to further fragmentation of our lands and a heavily decentralized administration. To emerge as a powerful contender among the princes of the [GetUniqueInternationalOrganization('hre').GetName], we will have to assert our control and central authority once more."
+ bavarian_share_of_land: "Việc phân chia lãnh địa [GetCountry('BAV').GetAdjectiveWithNoTooltip]"
+ bavarian_share_of_land_desc: "Chúng ta đã phân chia công bằng các lãnh địa thế tập theo đúng luật lệ. Điều này sẽ khiến lãnh thổ tiếp tục phân mảnh và bộ máy hành chính trở nên phi tập trung sâu sắc. Muốn vươn lên thành thế lực đáng gờm giữa các quân vương của [GetUniqueInternationalOrganization('hre').GetName], chúng ta sẽ phải một lần nữa khẳng định quyền kiểm soát và quyền lực trung ương."
 
 #Jurchen/Manchu/Qing:
  mch_tribal_favor: "Sự ưu đãi dành cho các bộ tộc"
@@ -830,8 +830,8 @@
  plc_empower_orthodox_nobility_desc: "Đặc quyền này trao cho [ShowReligionAdjective('orthodox')] [ShowEstateTypeName('nobles_estate')] nhiều quyền lợi và sự bảo đảm vốn trước đây chỉ dành riêng cho các tầng lớp tinh hoa khác trong quốc gia."
  
  #Castile
- cas_fuero_viejo: "Fuero Viejo de Castilla"
- cas_fuero_viejo_desc: "We have compiled the scattered laws and customs of our [ShowEstateTypeName('nobles_estate')]. This codification of their privileges shall serve as the cornerstone of their elevated status in our realm."
+ cas_fuero_viejo: "Bộ luật cổ Castilla"
+ cas_fuero_viejo_desc: "Chúng ta đã tập hợp những luật lệ và tập quán rời rạc của [ShowEstateTypeName('nobles_estate')]. Việc pháp điển hóa các đặc quyền của họ sẽ trở thành nền tảng cho địa vị cao quý hơn của giới quý tộc trong vương quốc."
 
  cas_caballeros_villanos: "Hiệp sĩ thị dân"
  cas_caballeros_villanos_desc: "Dưới những #italic fueros#! riêng, các thị trấn thuộc [ShowAreaName('castile_area')] và [ShowAreaName('leon_area')] tự huy động #italic hueste concejil#! mỗi khi hội đồng đô thị triệu tập họ cầm vũ khí, thay vì phải đáp ứng lệnh của quân vương hay các đại lãnh chúa."
@@ -847,13 +847,13 @@
  austrian_monastery_reform_melk: "Cuộc cải cách tu viện tại [ShowLocationNameWithNoTooltip('melk')]"
  austrian_monastery_reform_melk_desc: "Theo lời khuyên của những cố vấn giáo sĩ ưu tú nhất, chúng ta đã cải tổ các tu viện theo những nguyên tắc [ShowReligionAdjective('catholic')]."
  vienna_concordat_privilege: "Concordat of [ShowLocationNameWithNoTooltip('vienna')]"
- vienna_concordat_privilege_desc: "Our agreement with the [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] will stabilize our relations. However, we will have to cede some power to the [ShowEstateTypeName('clergy_estate')] in order to appease the [GetCountry('PAP').GetAdjective] forces."
+ vienna_concordat_privilege_desc: "Thỏa thuận của chúng ta với [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] sẽ giúp ổn định quan hệ đôi bên. Tuy nhiên, [ShowEstateTypeName('clergy_estate')] sẽ phải được trao thêm quyền lực nhằm xoa dịu các thế lực [GetCountry('PAP').GetAdjective]."
  hab_tractatus_incorporalibus: "Tractatus de Iuribus Incorporalibus"
  hab_tractatus_incorporalibus_desc: "Việc quy định các mối quan hệ giữa địa chủ và [ShowEstateTypeName('peasants_estate')] sẽ đem lại một mức độ bảo hộ pháp lý nhất định cho đẳng cấp thấp nhất của chúng ta, dù điều này sẽ khiến việc mở rộng nền kinh tế nông nghiệp trở nên khó khăn hơn."
 
 #Vijayanagar
- kannada_literature_aid: "[ShowLanguageNameWithNoTooltip('kannada_language')] Literature Aid"
- kannada_literature_aid_desc: "By allowing the wealthy members of our society rights over the matters of the [ShowLanguageName('kannada_language')] language, we can ensure that our literary oeuvre does not fall into obscurity."
+ kannada_literature_aid: "Hỗ trợ văn học [ShowLanguageNameWithNoTooltip('kannada_language')]"
+ kannada_literature_aid_desc: "Bằng cách trao cho những thành viên giàu có trong xã hội quyền định đoạt các vấn đề liên quan đến ngôn ngữ [ShowLanguageName('kannada_language')], chúng ta có thể bảo đảm di sản văn chương của mình không bị chìm vào quên lãng."
  
  vij_patronization_of_local_gods: "Quyền thờ phụng các vị thần thứ yếu"
  vij_patronization_of_local_gods_desc: "Các vị thần [ShowReligionName('hindu')] vô cùng phong phú, và thần dân sẽ được hưởng lợi hơn nếu họ được trao quyền thờ phụng những vị thần mà mình lựa chọn."
@@ -866,8 +866,8 @@
  promotion_of_muslim_scholars_desc: "Để nâng cao hơn nữa vị thế của [ROOT.GetCountry.GetName] như một trung tâm học thuật [ShowReligionGroupAdjective('muslim')], chúng ta phải bảo đảm ngày càng có nhiều học giả tham gia bộ máy hành chính, bất chấp những mối trung thành riêng mà họ có thể mang theo."
 
  #Persia
- ira_iranian_art_patronage: "[ShowCultureGroupNameWithNoTooltip('iranian_group')] Art Patronage"
- ira_iranian_art_patronage_desc: "Patronage of the arts by our [ShowCultureGroupName('iranian_group')] elites has made it possible for extraordinary new styles of art to develop and flourish."
+ ira_iranian_art_patronage: "Sự bảo trợ nghệ thuật của [ShowCultureGroupNameWithNoTooltip('iranian_group')]"
+ ira_iranian_art_patronage_desc: "Sự bảo trợ nghệ thuật của tầng lớp tinh hoa [ShowCultureGroupName('iranian_group')] đã tạo điều kiện cho những phong cách nghệ thuật mới lạ và phi thường phát triển, hưng thịnh."
 
  ira_clerical_aristocracy: "Giới quý tộc giáo sĩ"
  ira_clerical_aristocracy_desc: "Đây là sự liên kết giữa các địa chủ giàu có và [ShowEstateTypeName('clergy_estate')], theo đó quyền sở hữu hợp pháp đối với đất đai được chuyển giao cho $clergy_estate$ nhằm bảo đảm quốc gia không bao giờ có thể tịch thu những điền sản ấy."
@@ -877,8 +877,8 @@
  lat_protector_of_the_constantinople_patriarchate_desc: "Sự trở lại của quân Thập tự tại [ShowLocationName('constantinople')] đã giúp Tòa Thượng phụ được khôi phục một lần nữa. Với sự hiện diện [ShowReligionAdjective('catholic')] được củng cố tại [ShowLocationNameWithNoTooltip('constantinople')], Tòa Thượng phụ sẽ một lần nữa trở thành biểu tượng cho quyền cai trị [ShowReligionAdjectiveWithNoTooltip('catholic')] tại [ShowScriptedGeographyName('greece_geography')]."
 
 #Mamluks
- mam_muhtasibs: "Muḥtasib Inspectors"
- mam_muhtasibs_desc: "The #italic Muḥtasib#! oversee marketplace integrity by inspecting [ShowEstateTypeName('burghers_estate')], publicly punishing financial criminals, and developing manuals to identify and prevent fraud."
+ mam_muhtasibs: "Các viên chức giám sát Muḥtasib"
+ mam_muhtasibs_desc: "Các #italic Muḥtasib#! giám sát sự liêm chính của thị trường bằng cách kiểm tra [ShowEstateTypeName('burghers_estate')], công khai trừng phạt những kẻ phạm tội tài chính, đồng thời biên soạn cẩm nang nhận diện và ngăn ngừa gian lận."
  reduces_hisba_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('hisba_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
 
  # Delhi
@@ -898,8 +898,8 @@
  ukr_kholop_protection: "Quyền bảo hộ Kholop"
  ukr_kholop_protection_desc: "Thay vì để tầng lớp thấp kém bị giới giàu có bóc lột, chúng ta sẽ ban cấp và bảo đảm những quyền căn bản cho [ShowEstateTypeName('peasants_estate')]."
 
- tur_banned_weaponry_for_peasants: "Banned Weapons for [GetEstateNameWithNoTooltip('peasants_estate')]"
- tur_banned_weaponry_for_peasants_desc: "Our realm is home to a diverse population, which occasionally leads to conflict. If we permit our people to remain armed, these minor squabbles could explode into all-out war. It is for that reason our [ShowEstateTypeName('peasants_estate')] may no longer carry any weapons on their persons."
+ tur_banned_weaponry_for_peasants: "Cấm vũ khí đối với [GetEstateNameWithNoTooltip('peasants_estate')]"
+ tur_banned_weaponry_for_peasants_desc: "Vương quốc chúng ta có dân cư đa dạng, điều đôi khi dẫn đến xung đột. Nếu cho phép thần dân tiếp tục mang vũ khí, những tranh chấp nhỏ nhặt này có thể bùng phát thành chiến tranh toàn diện. Vì lẽ đó, [ShowEstateTypeName('peasants_estate')] của chúng ta từ nay không được phép mang theo bất kỳ loại vũ khí nào."
 
 #Generic
 
@@ -919,7 +919,7 @@
  tun_arab_bedouins_desc: "[ShowRegionName('maghreb_region')] là nơi cư trú của vô số bộ lạc thuộc [ShowCultureGroupName('arabic_group')] và [ShowCultureGroupName('amazigh_group')]. Tuy nhiên, [ShowScriptedGeographyName('ifriqiya_geography')] là ngoại lệ, bởi phần lớn cư dân nơi đây thuộc [ShowCultureGroupNameWithNoTooltip('arabic_group')]. Những bộ lạc ấy đã tích lũy được ảnh hưởng đáng kể, qua đó càng củng cố tình trạng [ShowSocietyDirectionName('decentralization')] của các quốc gia thuộc [ShowDynastyName('hafsid_dynasty')]."
  disables_tribal_cabinet_action: "Vô hiệu hóa [cabinet_action|e] [ShowCabinetActionName('settle_tribesmen')]"
  andalusi_elite: "[ShowCultureNameWithNoTooltip('andalusi')] Elites"
- andalusi_elite_desc: "The [ShowReligionGroupAdjective('christian')] advance in [ShowFormableCountryName('ADU_f')] has led to a talent drain of skilled [ShowCultureName('andalusi')] notables from [ShowRegionName('iberia_region')]. We are but one of the states who is willing to welcome those refugees with open arms and open positions in the government."
+ andalusi_elite_desc: "Cuộc tiến quân của [ShowReligionGroupAdjective('christian')] tại [ShowFormableCountryName('ADU_f')] đã khiến nhiều nhân vật tài năng thuộc tầng lớp danh gia [ShowCultureName('andalusi')] rời bỏ [ShowRegionName('iberia_region')]. Chúng ta chỉ là một trong số những quốc gia sẵn lòng dang rộng vòng tay tiếp nhận những người lưu vong ấy và trao cho họ các chức vụ trong chính quyền."
  allows_recruitment_of_andalusis_tt: "Thỉnh thoảng, #Y $flavor_tun.18.title$#! [event|e] sẽ kích hoạt, tạo ra một\nnhân vật nội các [character|e] thuộc [ShowCultureName('andalusi')]"
 
  statutes_of_piotrkow: "Các đạo luật Piotrków"
@@ -927,8 +927,8 @@
 
  noble_private_armies_privilege: "Đạo quân tư nhân của quý tộc"
  noble_private_armies_privilege_desc: "Các gia tộc quý tộc hùng mạnh nhất đã đủ giàu để gây dựng đội cận vệ và các trung đoàn tư nhân riêng, được duy trì bằng chi phí của chính họ và cam kết bảo vệ vương quốc. Sự độc lập ấy khiến họ tự phụ và khó điều động, nhưng sự hiện diện của họ trên chiến trường có thể là yếu tố quyết định."
- cossack_private_armies_privilege: "Cossack Private Armies"
- cossack_private_armies_privilege_desc: "The [ShowEstateTypeName('cossacks_estate')] are granted the right to maintain their own cavalry detachments, mustered at their own expense and pledged to the realm's defense. Their fierce independence and skill in the saddle make them a formidable irregular force."
+ cossack_private_armies_privilege: "Các đạo quân riêng của người Cossack"
+ cossack_private_armies_privilege_desc: "[ShowEstateTypeName('cossacks_estate')] được trao quyền duy trì các đội kỵ binh riêng, tự trang bị bằng ngân khoản của mình và cam kết bảo vệ vương quốc. Tinh thần độc lập mãnh liệt cùng tài cưỡi ngựa thiện nghệ khiến họ trở thành một lực lượng quân sự không chính quy đáng gờm."
 
  ara_catalan_lingua_franca: "[ShowDialectNameWithNoTooltip('catalan_dialect')] — Ngôn ngữ chung"
  ara_catalan_lingua_franca_desc: "Vì phần lớn thương nhân của chúng ta nói [ShowDialectName('catalan_dialect')], chúng ta đã trao cho họ quyền thúc đẩy việc sử dụng ngôn ngữ này trên khắp vương quốc."
@@ -974,8 +974,8 @@
  manila_galleon_privilege: "Thuyền buồm Manila"
  manila_galleon_privilege_desc: "Bằng cách mở rộng quyền tiếp cận tuyến thương mại sinh lợi này, chúng ta sẽ khuyến khích các thương nhân và nhà tài chính dùng chính tài sản của mình để phát triển hoạt động thương mại trên Thái Bình Dương."
  cas_mercedes_enriquenas: "Mercedes Enriqueñas"
- cas_mercedes_enriquenas_desc: "Through a permanent confirmation of vast concessions of lands and titles, we shall ensure the loyalty of those who placed us on the throne."
+ cas_mercedes_enriquenas_desc: "Bằng việc vĩnh viễn xác nhận những nhượng địa và tước hiệu rộng lớn, chúng ta sẽ bảo đảm lòng trung thành của những người đã đưa chúng ta lên ngai vàng."
  lon_principado_de_asturias: "Principado de Asturias"
- lon_principado_de_asturias_desc: "The Principality of Asturias is the formal title granted to the heir apparent of the crown, binding the nobles to recognize the legitimate succession and invest the heir with the symbolic authority of the realm's oldest Christian kingdom."
+ lon_principado_de_asturias_desc: "Công quốc Asturias là tước hiệu chính thức được ban cho người thừa kế ngai vàng, buộc giới quý tộc phải công nhận quyền kế vị chính đáng và trao cho người thừa kế thẩm quyền biểu trưng của vương quốc Kitô giáo lâu đời nhất trong lãnh thổ."
 
 
