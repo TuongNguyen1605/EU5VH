@@ -199,7 +199,7 @@
  nobles_land_rights: "Quyền đất đai"
  nobles_land_rights_desc: "Đây là những đặc quyền mà [ShowEstateTypeName('nobles_estate')] của ta được hưởng trên những vùng đất họ cai quản cùng cư dân sinh sống tại đó. Trong số những quyền ấy, $nobles_estate$ thường có thể thu thuế từ [ShowEstateTypeName('peasants_estate')] cư ngụ trên đất của họ, trưng tập dân cư thành quân trưng tập hoặc tự mình xét xử. Những thái ấp này thường được truyền từ đời này sang đời khác."
  auxilium_et_consilium: "Auxilium et Consilium"
- auxilium_et_consilium_desc: "[ShowEstateTypeName('nobles_estate')] được hưởng nhiều đặc quyền, song đồng thời cũng phải thực hiện nghĩa vụ đối với lãnh chúa của mình. Họ phải cung cấp quân đội — #italic auxilium#! — và duy trì các công sự cùng cơ sở hạ tầng trên những vùng đất mình cai quản. Ngoài ra, họ còn phải đưa ra lời cố vấn — #italic consilium#! — khi được lãnh chúa yêu cầu."
+ auxilium_et_consilium_desc: "[ShowEstateTypeName('nobles_estate')] được hưởng đặc quyền, song đồng thời cũng có nghĩa vụ đối với lãnh chúa. Họ phải cung cấp binh lực — #italic auxilium#! — và duy trì công sự phòng thủ cùng cơ sở hạ tầng trên những vùng đất mình cai quản; ngoài ra, khi được yêu cầu, họ còn phải dâng lời cố vấn — #italic consilium#! — lên lãnh chúa."
  noble_serfdom_rights: "Chế độ nông nô do $nobles_estate$ kiểm soát"
  noble_serfdom_rights_desc: "Trong số những quyền mà [ShowEstateTypeName('nobles_estate')] nắm giữ đối với [ShowEstateTypeName('peasants_estate')] trên đất đai của mình, họ có thể thu thuế, trưng tập dân cư và thực thi quyền xét xử khi cần thiết. Những người nông dân sống dưới chế độ này trở thành nông nô và thường bị ràng buộc với mảnh đất mà họ canh tác."
  noble_fortification_licenses: "Giấy phép xây công sự"
