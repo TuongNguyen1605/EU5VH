@@ -272,8 +272,8 @@
  liberum_veto: "Liberum Veto"
  liberum_veto_desc: "Quy định này đòi hỏi mọi quyết định trong $country_flavor_parliament_sejm$ phải được thông qua nhất trí. Bất kỳ quý tộc nào cũng có thể ngăn cản một cuộc biểu quyết hoặc đạo luật bằng cách đứng lên hô vang #italic Sisto activitatem!#! ('Ta đình chỉ nghị sự!') bằng tiếng Latinh, hoặc #italic Nie pozwalam!#! ('Ta không chấp thuận!') bằng tiếng Ba Lan."
 
- visconti_city_states: "Visconti City States"
- visconti_city_states_desc: "The [GetCountry('MLO').GetLongName] under the Visconti family is marked by a fractured and decentralized state. Different prominent members of the Visconti house, including Azzone, Gian Galeazzo, and Bernabò, vie for supremacy through various tactics such as alliances, betrayals, and military campaigns. This constant power struggle constantly weakens the central authority of the [GetCountry('MLO').GetLongNameWithNoTooltip] and contribute to a state of instability and fragmentation in the region."
+ visconti_city_states: "Các thành bang Visconti"
+ visconti_city_states_desc: "Dưới quyền cai trị của gia tộc Visconti, [GetCountry('MLO').GetLongName] bị chia cắt và phân quyền sâu sắc. Những thành viên nổi bật khác nhau của gia tộc Visconti, trong đó có Azzone, Gian Galeazzo và Bernabò, tranh giành quyền tối thượng bằng nhiều thủ đoạn như liên minh, phản bội và các chiến dịch quân sự. Cuộc tranh đoạt quyền lực dai dẳng này không ngừng làm suy yếu chính quyền trung ương của [GetCountry('MLO').GetLongNameWithNoTooltip], khiến tình hình trong vùng thêm bất ổn và phân裂."
 
  milanese_cloth_guilds_privileges: "Các phường hội vải vóc Milan"
  milanese_cloth_guilds_privileges_desc: "Nền công nghiệp vải vóc quý giá của ta dựa vào đôi tay những thợ thủ công tài hoa bậc nhất khắp [ShowRegionName('italy_region')]. Bằng việc giao phó quy định và các khâu sản xuất cho [ShowEstateTypeName('burghers_estate')] của ta, ta sẽ đạt được lợi nhuận và năng suất cao chưa từng có, chỉ phải đánh đổi bằng việc trao cho các phường hội thương nhân một phần ảnh hưởng."
@@ -281,11 +281,11 @@
  novgorod_ivans_hundred: "Hội Ivan's Hundred"
  novgorod_ivans_hundred_desc: "Các thủ lĩnh của Hội Ivan's Hundred, phường hội thương nhân địa phương của chúng ta, là thành viên thường trực của Tòa Thương mại tại [ShowLocationName('novgorod')] và hội đồng cai trị của Cộng hòa Novgorod. Với sự hiện diện chính trị cùng những thỏa thuận họ đã đạt được với [ShowEstateTypeName('nobles_estate')], quốc gia chúng ta chắc chắn sẽ tiếp tục thịnh vượng trong hoạt động thương mại."
  
- ordinance_of_laborers: "Ordinance of Laborers"
- ordinance_of_laborers_desc: "To the great dismay of the lowborn, this ordinance has been passed to prevent the spiraling salary costs of the [ShowEstateTypeName('peasants_estate')], effectively fixing wages to pre-plague levels. Employers are also prevented from hiring excess workers, and it is mandatory that all those under the age of sixty must work."
+ ordinance_of_laborers: "Sắc lệnh về lao động"
+ ordinance_of_laborers_desc: "Sắc lệnh này được ban hành nhằm ngăn tiền công của [ShowEstateTypeName('peasants_estate')] tăng vọt sau đại dịch, khiến tầng lớp bình dân vô cùng bất mãn; theo đó, tiền công bị ấn định ở mức trước dịch bệnh. Giới chủ thuê cũng không được tuyển dụng quá số lao động cần thiết, và mọi người dưới sáu mươi tuổi đều buộc phải làm việc."
 
- masaniellos_fight: "Masaniello's Fight"
- masaniellos_fight_desc: "The demands of Masaniello the fisherman are represented in this privilege that protects the common folk from tyrannical taxes, and cushions them in case of economic disaster."
+ masaniellos_fight: "Cuộc đấu tranh của Masaniello"
+ masaniellos_fight_desc: "Đặc quyền này thể hiện những yêu sách của Masaniello, người ngư phủ, nhằm bảo vệ thường dân trước các thứ thuế khóa hà khắc và giúp họ giảm nhẹ tổn thất khi tai họa kinh tế ập đến."
 
  peasants_no_poll_tax_privilege: "Miễn trừ Thuế thân"
  peasants_no_poll_tax_privilege_desc: "Sau cuộc khởi nghĩa của Wat Tyler, thứ thuế thân mang tính trừng phạt đã bị bãi bỏ, đồng thời triều đình đưa ra cam kết rằng sắc thuế ấy sẽ không bao giờ được tái áp dụng."
@@ -307,12 +307,12 @@
  union_privilege_desc: "Bất chấp sự phản đối của [ShowEstateTypeName('crown_estate')], #italic 'Liên hiệp Aragón'#! đã buộc những thỏa thuận này được luật hóa. Các thỏa thuận ấy trao nhiều quyền lợi rộng lớn cho $ARA_ADJ$ [ShowEstateTypeName('nobles_estate')] và cư dân đô thị, đổi lại việc hạn chế những quyền lực truyền thống của người cai trị."
  justicia_de_aragon: "Justicia de Aragón"
  justicia_de_aragon_desc: "Justicia de Aragón là một chức vụ pháp lý và tư pháp đầy quyền lực tại [GetCountry('ARA').GetLongName], được thiết lập nhằm bảo vệ luật lệ địa phương, phân xử tranh chấp và bảo vệ quyền lợi của thần dân trước sự lạm quyền của quân vương."
- formalized_oath: "Formalized Oath of Loyalty"
- formalized_oath_desc: "The monarchy is bound by a formalized agreement that requires the rights and freedoms of the estates to be recognized and upheld before an oath of loyalty can be sworn."
+ formalized_oath: "Lời thề trung thành được chính thức hóa"
+ formalized_oath_desc: "Chế độ quân chủ bị ràng buộc bởi một thỏa thuận chính thức, theo đó các quyền và tự do của những đẳng cấp phải được công nhận và bảo đảm trước khi lời thề trung thành được tuyên thệ."
  
 #Ethiopia
- double_sabbath: "Both Days Sabbath"
- double_sabbath_desc: "Contrary to the mainstream doctrine, the ancient tradition of our people has been observing both the seventh-day Sabbath on Saturdays and the Lord's Day on Sundays. This privilege codifies those customs into law and protects the peasantry from persecution."
+ double_sabbath: "Sabbath hai ngày"
+ double_sabbath_desc: "Trái với giáo lý phổ biến, tập tục lâu đời của dân tộc chúng ta là giữ cả ngày Sabbath thứ Bảy lẫn Ngày của Chúa vào Chủ nhật. Đặc quyền này luật hóa những tập tục ấy và bảo vệ tầng lớp nông dân khỏi sự ngược đãi."
 
 #Florence
  signoria_council: "Hội đồng Signoria"
@@ -971,8 +971,8 @@
  jewish_kohen_restrictions: "Hạn chế Kohen"
  jewish_kohen_restrictions_desc: "Triều đình chính thức thực thi các luật lệ về sự thanh sạch của giới tăng lữ #italic Kohanim#!, dành cho họ vị thế ưu tiên trong các nghi lễ tôn giáo và chỉ cho phép họ kết hôn với những người có dòng dõi Do Thái không thể nghi ngờ. Đẳng cấp tăng lữ này trở thành hiện thân sống động của ảnh hưởng văn hóa Do Thái, củng cố uy quyền tôn giáo của lãnh địa và mở rộng tầm ảnh hưởng của bản sắc văn hóa ấy. Tuy nhiên, những hạn chế về hôn nhân và liên minh theo luật lệ Kohen gây thêm trở ngại cho các cuộc đàm phán ngoại giao với những triều đình ngoại quốc."
  
- manila_galleon_privilege: "The Manila Galleon"
- manila_galleon_privilege_desc: "By granting wider access to this lucrative trade route, merchants and financiers will invest their own wealth into expanding Pacific commerce."
+ manila_galleon_privilege: "Thuyền buồm Manila"
+ manila_galleon_privilege_desc: "Bằng cách mở rộng quyền tiếp cận tuyến thương mại sinh lợi này, chúng ta sẽ khuyến khích các thương nhân và nhà tài chính dùng chính tài sản của mình để phát triển hoạt động thương mại trên Thái Bình Dương."
  cas_mercedes_enriquenas: "Mercedes Enriqueñas"
  cas_mercedes_enriquenas_desc: "Through a permanent confirmation of vast concessions of lands and titles, we shall ensure the loyalty of those who placed us on the throne."
  lon_principado_de_asturias: "Principado de Asturias"
