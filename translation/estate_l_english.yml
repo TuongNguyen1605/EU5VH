@@ -354,8 +354,8 @@
  kbo_serfdom_economy: "Serfdom Economy"
  kbo_serfdom_economy_desc: "Our empire was built on the backs of our conquered enemies. The flow of forced labor within our nation is a cornerstone of our economy, with frequent raids and conquests further fueling our wealth and power."
 
- amenokal_salt_traders "Các thương nhân muối Amenokal"
- amenokal_salt_traders_desc "Là những người dày dạn kinh nghiệm trong hoạt động thương mại xuyên Sahara, họ tổ chức và điều hành các đoàn lữ hành chở [ShowGoodsName('salt')] băng qua những vùng sa mạc khắc nghiệt."
+ amenokal_salt_traders: Các thương nhân muối Amenokal"
+ amenokal_salt_traders_desc: Là những người dày dạn kinh nghiệm trong hoạt động thương mại xuyên Sahara, họ tổ chức và điều hành các đoàn lữ hành chở [ShowGoodsName('salt')] băng qua những vùng sa mạc khắc nghiệt."
 
  kbo_cima: "Cima Fiefs"
  kbo_cima_desc: "As a reward for their victories on the battlefield, we grant frontier territories to our military commanders. This helps to solidify their loyalty to us, and improves the influence our capital has over our distant borderlands."
@@ -415,12 +415,12 @@
  reduces_mazalim_court_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('mazalim_court_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
 
 #Tribes Privileges
- local_tribal_strongholds "Các cứ điểm bộ lạc"
- local_tribal_strongholds_desc "Nhiều bộ lạc định cư trên khắp vùng Maghreb có ảnh hưởng lớn đối với cư dân địa phương. Việc xoa dịu họ và thừa nhận quyền uy của họ sẽ giúp chúng ta dễ dàng kiểm soát lãnh địa hơn."
- desert_power "Quyền lực sa mạc"
- desert_power_desc "Vùng nông thôn Maghreb là nơi cư ngụ của vô số nhóm bộ lạc — từ người #italic bedouin#! Ả Rập thuộc Banū Hilāl, những người chăn nuôi Zenata trên các cao nguyên, đến người Sanhaja ở miền tây Sahara — mà lòng trung thành của họ đã quyết định mọi cuộc kế vị triều đại kể từ thế kỷ XI. Chúng ta cai quản họ không phải bằng nền hành chính trực tiếp, mà thông qua sự bảo trợ, liên minh hôn nhân, công lý theo tập quán và đôi khi là những cuộc viễn chinh trừng phạt nhằm nhắc nhở họ về quyền lực trung ương. Mối quan hệ bảo trợ giữa nhà nước và các bộ lạc này giúp những quốc gia Maghreb mở rộng quyền lực trên những vùng lãnh thổ rộng lớn, khó cai quản bằng bất kỳ nỗ lực hành chính kiểu châu Âu nào."
- jaysh_armies "Quân đội Jaysh"
- jaysh_armies_desc "Do chính quyền địa phương tổ chức để đảm nhiệm nhiệm vụ đồn trú và hỗ trợ quân đội, những chiến binh này được thuê nhằm dập tắt các cuộc nổi dậy tại địa phương và bảo đảm nguồn quân tiếp viện thường xuyên cho quân đội ta, đồng thời trấn áp các cuộc phản loạn ngay trên quê hương của họ."
+ local_tribal_strongholds: Các cứ điểm bộ lạc"
+ local_tribal_strongholds_desc: Nhiều bộ lạc định cư trên khắp vùng Maghreb có ảnh hưởng lớn đối với cư dân địa phương. Việc xoa dịu họ và thừa nhận quyền uy của họ sẽ giúp chúng ta dễ dàng kiểm soát lãnh địa hơn."
+ desert_power: Quyền lực sa mạc"
+ desert_power_desc: Vùng nông thôn Maghreb là nơi cư ngụ của vô số nhóm bộ lạc — từ người #italic bedouin#! Ả Rập thuộc Banū Hilāl, những người chăn nuôi Zenata trên các cao nguyên, đến người Sanhaja ở miền tây Sahara — mà lòng trung thành của họ đã quyết định mọi cuộc kế vị triều đại kể từ thế kỷ XI. Chúng ta cai quản họ không phải bằng nền hành chính trực tiếp, mà thông qua sự bảo trợ, liên minh hôn nhân, công lý theo tập quán và đôi khi là những cuộc viễn chinh trừng phạt nhằm nhắc nhở họ về quyền lực trung ương. Mối quan hệ bảo trợ giữa nhà nước và các bộ lạc này giúp những quốc gia Maghreb mở rộng quyền lực trên những vùng lãnh thổ rộng lớn, khó cai quản bằng bất kỳ nỗ lực hành chính kiểu châu Âu nào."
+ jaysh_armies: Quân đội Jaysh"
+ jaysh_armies_desc: Do chính quyền địa phương tổ chức để đảm nhiệm nhiệm vụ đồn trú và hỗ trợ quân đội, những chiến binh này được thuê nhằm dập tắt các cuộc nổi dậy tại địa phương và bảo đảm nguồn quân tiếp viện thường xuyên cho quân đội ta, đồng thời trấn áp các cuộc phản loạn ngay trên quê hương của họ."
 
  tribes_in_administration: "Nội các Bộ tộc"
  tribes_in_administration_desc: "Các cộng đồng bộ tộc của ta là một trụ cột quan trọng của quốc gia. Việc cho phép những người sẵn lòng đóng góp vào công việc hành chính của quốc gia đảm nhiệm các chức vụ cao là điều hoàn toàn chính đáng."
@@ -909,14 +909,14 @@
  guild_investments: "Guild Investments"
  guild_investments_desc: "The guilds have agreed to divert a portion of their funds toward making improvements to our production process. Though many of these ventures will likely fail, a few may yield breakthroughs that can reshape our capital economy."
 
- al_caid "Al-Qā'id"
- al_caid_desc "Bằng cách bổ nhiệm một Qā'id trung thành giám sát các tỉnh và điều tiết thương mại thay mặt nhà nước, chúng ta tăng cường thế lực cho giới thương nhân đô thị, đồng thời bảo đảm việc cai quản các tỉnh. Ngân khố trung ương thu được nguồn thuế quan ổn định từ các khu chợ do những Qā'id giám sát; các khoản thuế khoán cũng trở thành trụ cột tài chính nhà nước có thể dự liệu, thay vì tình trạng chắp vá và bất ổn trước đây. Tầng nấc quản trị thương mại cấp tỉnh này đem lại cho ngân khố các quốc gia Maghreb nguồn thu thương mại đều đặn mà những nước láng giềng không thể sánh được."
+ al_caid: Al-Qā'id"
+ al_caid_desc: Bằng cách bổ nhiệm một Qā'id trung thành giám sát các tỉnh và điều tiết thương mại thay mặt nhà nước, chúng ta tăng cường thế lực cho giới thương nhân đô thị, đồng thời bảo đảm việc cai quản các tỉnh. Ngân khố trung ương thu được nguồn thuế quan ổn định từ các khu chợ do những Qā'id giám sát; các khoản thuế khoán cũng trở thành trụ cột tài chính nhà nước có thể dự liệu, thay vì tình trạng chắp vá và bất ổn trước đây. Tầng nấc quản trị thương mại cấp tỉnh này đem lại cho ngân khố các quốc gia Maghreb nguồn thu thương mại đều đặn mà những nước láng giềng không thể sánh được."
 
- tun_ungovernable_agriculturalists "Giới nông dân khó cai quản"
- tun_ungovernable_agriculturalists_desc "Tình trạng [ShowSocietyDirectionName('decentralization')] của nhà nước khiến các quân vương thuộc [ShowDynastyName('hafsid_dynasty')] không thể thu thuế từ [ShowEstateTypeName('peasants_estate')]. Trước tình thế nan giải ấy, chúng ta không còn lựa chọn nào khác ngoài việc tiến hành những cuộc đột kích vũ trang để thu thuế từ các bộ lạc bất phục."
+ tun_ungovernable_agriculturalists: Giới nông dân khó cai quản"
+ tun_ungovernable_agriculturalists_desc: Tình trạng [ShowSocietyDirectionName('decentralization')] của nhà nước khiến các quân vương thuộc [ShowDynastyName('hafsid_dynasty')] không thể thu thuế từ [ShowEstateTypeName('peasants_estate')]. Trước tình thế nan giải ấy, chúng ta không còn lựa chọn nào khác ngoài việc tiến hành những cuộc đột kích vũ trang để thu thuế từ các bộ lạc bất phục."
  enables_tax_raids_action: "Cho phép [ShowUnitAbilityName('tun_tax_raid')] [unit_ability|e]"
- tun_arab_bedouins "Các bộ lạc Ả Rập được hưởng đặc quyền"
- tun_arab_bedouins_desc "[ShowRegionName('maghreb_region')] là nơi cư trú của vô số bộ lạc thuộc [ShowCultureGroupName('arabic_group')] và [ShowCultureGroupName('amazigh_group')]. Tuy nhiên, [ShowScriptedGeographyName('ifriqiya_geography')] là ngoại lệ, bởi phần lớn cư dân nơi đây thuộc [ShowCultureGroupNameWithNoTooltip('arabic_group')]. Những bộ lạc ấy đã tích lũy được ảnh hưởng đáng kể, qua đó càng củng cố tình trạng [ShowSocietyDirectionName('decentralization')] của các quốc gia thuộc [ShowDynastyName('hafsid_dynasty')]."
+ tun_arab_bedouins: Các bộ lạc Ả Rập được hưởng đặc quyền"
+ tun_arab_bedouins_desc: [ShowRegionName('maghreb_region')] là nơi cư trú của vô số bộ lạc thuộc [ShowCultureGroupName('arabic_group')] và [ShowCultureGroupName('amazigh_group')]. Tuy nhiên, [ShowScriptedGeographyName('ifriqiya_geography')] là ngoại lệ, bởi phần lớn cư dân nơi đây thuộc [ShowCultureGroupNameWithNoTooltip('arabic_group')]. Những bộ lạc ấy đã tích lũy được ảnh hưởng đáng kể, qua đó càng củng cố tình trạng [ShowSocietyDirectionName('decentralization')] của các quốc gia thuộc [ShowDynastyName('hafsid_dynasty')]."
  disables_tribal_cabinet_action: "Vô hiệu hóa [cabinet_action|e] [ShowCabinetActionName('settle_tribesmen')]"
  andalusi_elite: "[ShowCultureNameWithNoTooltip('andalusi')] Elites"
  andalusi_elite_desc: "The [ShowReligionGroupAdjective('christian')] advance in [ShowFormableCountryName('ADU_f')] has led to a talent drain of skilled [ShowCultureName('andalusi')] notables from [ShowRegionName('iberia_region')]. We are but one of the states who is willing to welcome those refugees with open arms and open positions in the government."
