@@ -818,7 +818,7 @@
 
 #Jurchen/Manchu/Qing:
  mch_tribal_favor: "Sự ưu đãi dành cho các bộ tộc"
- mch_tribal_favor_desc: "Giới tinh hoa [ShowCultureNameWithNoTooltip('jurchen_culture')] được dành vị thế ưu tiên trong việc quốc gia đại sự, và họ cảm kích vì chúng ta khước từ việc tiếp nhận các phong tục ngoại bang."
+ mch_tribal_favor_desc: "Giới tinh hoa [ShowCultureNameWithNoTooltip('jurchen_culture')] được dành vị thế ưu tiên trong các công việc quốc gia, và họ cảm kích vì chúng ta khước từ việc tiếp nhận các phong tục ngoại bang."
 
 #Poland
 
@@ -977,4 +977,3 @@
  cas_mercedes_enriquenas_desc: "Through a permanent confirmation of vast concessions of lands and titles, we shall ensure the loyalty of those who placed us on the throne."
  lon_principado_de_asturias: "Principado de Asturias"
  lon_principado_de_asturias_desc: "The Principality of Asturias is the formal title granted to the heir apparent of the crown, binding the nobles to recognize the legitimate succession and invest the heir with the symbolic authority of the realm's oldest Christian kingdom."
-
