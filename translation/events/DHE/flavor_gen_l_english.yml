@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_gen.1.title: "Nền cộng hòa thương mại [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_gen.1.entry: "$flavor_gen.1.title$"
- flavor_gen.1.desc: "Kể từ cuộc chính biến do Guglielmo Boccanegra tiến hành năm 1257, nhà nước [ROOT.GetCountry.GetName] luôn có một #italic Capitano del popolo#! đứng đầu quốc gia. Theo thời gian, chức vị này được phân chia trong một [ShowGovernmentReformName('diarchy_republic')], với hai gia tộc [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] cùng nhau cai trị đất nước.\\n\\nTuy nhiên, chức Capitano del popolo#! luôn gây tranh cãi, bởi nhiều người [ROOT.GetCountry.GetAdjectiveWithNoTooltip] xem chính quyền hiện tại là một chế độ chuyên quyền. Trước sự tán thành của công chúng vào năm [GetCurrentYear], nền lưỡng trị có lẽ sẽ đi đến hồi kết."
+ flavor_gen.1.desc: "Kể từ cuộc chính biến do Guglielmo Boccanegra tiến hành năm 1257, nhà nước [ROOT.GetCountry.GetName] luôn có một #italic Capitano del popolo#! đứng đầu quốc gia. Theo thời gian, chức vị này được phân chia trong một [ShowGovernmentReformName('diarchy_republic')], với hai gia tộc [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] cùng nhau cai trị đất nước.\\n\\nTuy nhiên, chức #italic Capitano del popolo#! luôn gây tranh cãi, bởi nhiều người [ROOT.GetCountry.GetAdjectiveWithNoTooltip] xem chính quyền hiện tại là một chế độ chuyên quyền. Trước sự tán thành của công chúng vào năm [GetCurrentYear], nền lưỡng trị có lẽ sẽ đi đến hồi kết."
  flavor_gen.1.a: "Nguyện cho nền cộng hòa dẫn dắt chúng ta đến thời hoàng kim mới!"
  flavor_gen.1.b: "Chúng ta không thể từ bỏ một thể chế đang vận hành tốt."
  
