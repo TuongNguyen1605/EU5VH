@@ -188,6 +188,12 @@ Với Build, điều kiện hợp lệ là `tested_sha == current_head_sha`. N�
 
 ## 7. PR Readiness Report và Issue Register
 
+Mỗi PR duy trì **một báo cáo hiện hành**, đồng thời lưu lịch sử các lần kiểm định trước để truy xuất. Báo cáo ban đầu được đăng dưới dạng comment trong PR; sau đợt thí điểm, đánh giá lại việc chuyển sang artifact hoặc hình thức lưu trữ khác.
+
+Với PR có rủi ro Major hoặc cao hơn, QA ngôn ngữ/nội dung phải có người kiểm định độc lập với người thực hiện PR. Với PR nhỏ, có thể kết hợp kiểm tra tự động và reviewer; kiểm tra tự động không thay thế phán quyết ngữ nghĩa.
+
+Checklist được rà soát lại sau nhóm PR thí điểm đầu tiên, ghi nhận điểm thiếu, cảnh báo sai và phần gây trùng lặp trước khi đề xuất phiên bản tiếp theo.
+
 Mỗi PR duy trì một báo cáo hiện hành, có lịch sử kiểm định. Báo cáo phải bao gồm:
 - Định danh PR, URL, title, state, draft.
 - Base/head branch, Base/Head SHA, danh sách file/key.
