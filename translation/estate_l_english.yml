@@ -501,8 +501,8 @@
  reduced_trade_regulations: "Giảm Quy định Thương mại"
  reduced_trade_regulations_desc: "Việc cản trở dòng lưu thông thương mại từ nước ngoài hoàn toàn không phải là điều khôn ngoan. Ta nên bảo đảm rằng mọi đối tác thương mại tiềm năng đều cảm thấy được chào đón tại lãnh thổ ta, để duy trì dòng hàng hóa giá trị của họ chảy đều vào thị trường ta."
 
- increased_trade_regulations: "Increased Trade Regulations"
- increased_trade_regulations_desc: "We must not allow foreign [ShowEstateTypeName('burghers_estate')] to dominate our markets! Increasing our regulatory oversight will curb the influence of foreign merchants and provide a competitive advantage to our own."
+ increased_trade_regulations: "Tăng Quy định Thương mại"
+ increased_trade_regulations_desc: "Ta không được để [ShowEstateTypeName('burghers_estate')] nước ngoài chi phối thị trường ta! Tăng cường giám sát việc thực thi quy định của ta sẽ kiềm chế ảnh hưởng của thương nhân nước ngoài và mang lại lợi thế cạnh tranh cho thương nhân của ta."
  
  land_of_commerce: "Land of Commerce"
  land_of_commerce_desc: "We pride ourselves on being a nation that takes great care of its [ShowEstateTypeName('burghers_estate')], assuring they have access to legal representation, can move around swiftly as needed, and have the freedom to transport their goods as they see fit."
@@ -534,8 +534,8 @@
  manorial_courts: "Manorial Courts"
  manorial_courts_desc: "The right to hold court, despite not actually being rulers, is quite a valuable privilege for the [ShowEstateTypeName('nobles_estate')]. By emulating their liege and claiming the power to arbitrate disputes, levy fines and taxes, and enforce their own laws, they can amass great wealth and command higher authority across their domain — for better or for worse…"
 
- increased_civic_engagement: "Increased Civic Engagement"
- increased_civic_engagement_desc: "Encouraging the public to engage with sociopolitical matters is an excellent way to safeguard the health of our nation. If they are more involved with the politics and administration of the country, surely they will work harder to ensure its prosperous future."
+ increased_civic_engagement: "Tăng Sự tham gia của Công dân"
+ increased_civic_engagement_desc: "Khuyến khích công chúng tham gia vào các vấn đề chính trị - xã hội là một cách tuyệt vời để bảo vệ sức khỏe của quốc gia. Nếu họ tham gia sâu hơn vào chính trị và hành chính của đất nước, chắc chắn họ sẽ nỗ lực hơn để bảo đảm tương lai thịnh vượng của đất nước."
 
  inherited_offices: "Inherited Offices"
  inherited_offices_desc: "While it is true that most other realms with administrations like ours tend to hold elections for government roles, we have come to realize that if we are to secure the loyalty of the elites, we must allow them exclusive access to hereditary offices."
