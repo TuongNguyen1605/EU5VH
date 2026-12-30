@@ -360,3 +360,12 @@ Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuậ
 | Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
 
 Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
+
+## 61. Quyết định thuật ngữ – Iran–Safavid Ghilman and aristocracy (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_ira_l_english.yml`. Hai thuật ngữ được duyệt cho ngữ cảnh tổ chức quân sự và tầng lớp quyền lực Safavid:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Aristocracy | **Giới quý tộc**; chỉ tầng lớp xã hội có địa vị và quyền lực. Phân biệt với **Nobles Estate – Đẳng cấp Quý tộc**, là một đẳng cấp trong cơ chế estate của trò chơi. |
+| Ghilman | **Ghilman**; giữ nguyên thuật ngữ lịch sử chỉ lực lượng nô binh phục vụ quân sự trong bối cảnh Safavid. Trong câu giải thích có thể dùng **nô binh Ghilman**. |
