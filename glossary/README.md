@@ -360,3 +360,24 @@ Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuậ
 | Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
 
 Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
+
+## 60. Quyết định thuật ngữ – Iran–Safavid flavor (đã Approved)
+
+Phạm vi: chuỗi sự kiện Iran–Safavid trong `source/events/DHE/flavor_ira_l_english.yml` (các lô PR #199–#206). Các mục dưới đây được phê duyệt theo ngữ cảnh lịch sử Ba Tư và triều đại Safavid. Các tên gọi lịch sử được giữ nguyên; quy tắc không mặc định áp dụng ngoài ngữ cảnh tương ứng.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Qizilbash | Giữ nguyên **Qizilbash**; tên gọi lực lượng bộ tộc – quân sự và chính trị gắn với sự hình thành quyền lực Safavid. Không phiên âm hoặc dịch nghĩa. |
+| Turkoman | Giữ nguyên **Turkoman** khi source dùng dạng này. |
+| Turkmen | Giữ nguyên **Turkmen** khi source dùng dạng này. Ghi thành mục riêng với *Turkoman*; không tự động đồng nhất hoặc thay thế hai dạng nếu chưa xác định theo ngữ cảnh source. |
+| Miniature Painting | **Tranh tiểu họa**; chỉ loại hình hội họa thu nhỏ, đặc biệt trong truyền thống nghệ thuật Ba Tư. |
+| Matchlock | **Hỏa mai**; chỉ loại súng sử dụng cơ cấu dây cháy để kích hỏa. Phân biệt với **Firearms – Hỏa khí**, thuật ngữ bao quát đã có trong glossary. |
+| Coinage | **Tiền đúc**; nhấn mạnh tiền kim loại được đúc và hệ thống phát hành tiền xu. |
+| Coinage System | **Hệ thống tiền đúc**; chỉ hệ thống tổ chức việc đúc/phát hành tiền, không đồng nhất với tiền tệ nói chung. |
+| Monetary Reform | **Cải cách tiền tệ**; chỉ quá trình cải tổ chính sách hoặc hệ thống tiền tệ. |
+| Clerical Aristocracy | **Tầng lớp quý tộc giáo sĩ**; chỉ tầng lớp kết hợp địa vị quý tộc với quyền lực/tư cách giáo sĩ, không rút gọn thành *Giới giáo sĩ* hoặc *Quý tộc*. |
+| Sufi | Giữ nguyên **Sufi** khi chỉ truyền thống hoặc thành viên thuộc dòng thần bí Hồi giáo Sufi. |
+| Sufi Order | **Dòng tu Sufi**; tổ chức tu trì thuộc truyền thống Sufi. Phân biệt với *Monastic Order – Dòng tu* theo nghĩa chung đã có trong glossary. |
+
+Ghi chú: **Musha'sha'iyyah**, **Ṣafawiyya**, **Imamzadeh Hossein**, **Qazvin**, **Ahmedabad**, **Husayni**, **Takmelat al-Akhbar** và **Shahnameh** là tên riêng/danh xưng lịch sử hoặc địa danh; giữ nguyên theo nguyên tắc xử lý tên riêng, không tạo mục glossary phổ thông.
+
