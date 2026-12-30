@@ -1,4 +1,4 @@
-﻿english	vietnamese	avoid
+english	vietnamese	avoid
 Subject	Nước phụ thuộc	chư hầu,thuộc quốc
 Vassal	Chư hầu	
 Location	Địa điểm	
@@ -155,6 +155,10 @@ Innovative (societal value)	Cách tân
 Traditionalist (societal value)	Thủ cựu	
 Imperial Authority	Uy quyền Đế chế	
 Imperial Sanction	Hoàng đế chuẩn thuận	
+Imperial Diet	Nghị viện Đế chế	
+Imperial proposal	Đề xuất tại Nghị viện Đế chế	
+Imperial Grant	Trợ cấp Đế chế	
+Imperial peace	Landfriede	
 Lieutenant (Lordship of Ireland)	Phó vương	
 Loyalist (loyal to a monarch)	Phe bảo hoàng	
 Absentee (Lordship of Ireland)	Phe vắng mặt	
@@ -451,7 +455,6 @@ Viceroy	Phó vương
 Vicereine	Nữ phó vương	
 Governor	Thống đốc	
 Governess	Nữ thống đốc	
-Governess (private tutor)	Nữ gia sư	
 Consul	Chấp chính quan	
 Consuless	Nữ Chấp chính quan	
 President	Tổng thống	
@@ -544,6 +547,82 @@ Boom	Phát đạt
 Favoring	Trọng đãi	
 Favor (granted or refused)	Ân huệ	
 Indulgence (Catholic)	Ân xá	
+Holy Inquisition	Tòa án Dị giáo	tòa thánh chức
+Scutage	Thuế thay quân dịch	thuế miễn quân dịch
+Appanage	Phiên phong	
+Bard	Thi sĩ	
+Bardic poetry	Thi ca của các thi sĩ	
+Bardic caste	Đẳng cấp thi sĩ	
+Brehon Law	Luật Brehon	
+Gallowglass	Gallowglass	
+Priestly class	Giới giáo sĩ	
+Genealogy	Phả hệ	
+Gone Native	Hòa nhập với người bản địa	
+Officiate (ceremonies)	Chủ trì	
+Outmoded	Lỗi thời
+Delphinal Statute	Quy chế Dauphiné	
+Dauphin title	Tước hiệu Dauphin	
+Lands and titles	Lãnh thổ và tước hiệu	
+Exempted from taxation	Được miễn thuế	
+Decrees (state)	Sắc lệnh	
+Bail out (financial)	Cứu nguy về tài chính	
+Familial debt	Nợ của gia tộc	
+Forfeit titles and rule	Từ bỏ tước hiệu và quyền cai trị	
+Junior partner (Personal union)	Đối tác cấp dưới	
+Personal union	Liên minh cá nhân	
+Bestowed to the heir	Trao cho người kế vị	
+Imperial Circle	Đế khu	vòng tròn hoàng gia
+Sinicization	Hán hóa	
+Sinicized	Hán hóa	
+Eunuch	Hoạn quan	
+Treasure Voyage	Hải trình Bảo thuyền	
+Retainer	Gia thần	
+Survey (prospecting or charting)	Khảo sát	
+Charted (coast or sea)	Đã lập hải đồ	
+Commoners	Thứ dân	
+Grand Vizier	Đại Tể tướng	
+Mandate of Heaven	Thiên mệnh	
+Warchief	Tù trưởng chiến tranh	
+Parlement	Pháp viện	
+Constable of France	Thống chế Tối cao nước Pháp	
+Chief Minister	Đại thần chấp chính	thủ tướng
+Metropolitan (Orthodox see)	Đô chủ giáo	
+Thalassocracy	Đế chế Biển	
+Temple Towns	Thị trấn tự viện	
+Dragoons	Long kỵ binh	
+Touring Censors	Tuần án Ngự sử
+Tatar Yoke	Ách thống trị của người Tatar	
+Tributary system	Hệ thống triều cống	
+Tributary	Nước triều cống	
+Principalities	Các công quốc	
+Ruslands	Các vùng đất Rus'	
+Tatar tax collector	Quan thu cống của người Tatar	
+Khan	Khan
+Hansa	Hansa	
+Hanseatic League	Liên minh Hanse	
+Tagfahrt	Hội nghị Hansa	
+Ratssendeboten	Sứ giả hội đồng thành thị	
+Einung	Nguyên tắc đồng thuận	
+Syndic	Quan chức pháp chế	
+Staple	Trung tâm trung chuyển hàng hóa	
+Trade port	Cảng thương mại	
+Commercial empire	Đế chế thương mại	
+Trade lanes	Tuyến thương mại	
+Morean Confrontation	Đối đầu tại Morea	
+Transfer control	Chuyển giao quyền kiểm soát	
+Return (territory)	Hoàn trả	
+Pledge (territorial)	Sự cầm cố	thế chấp
+Lusatian Pledge	Việc cầm cố Lusatia	
+Renew the Pledge	Gia hạn việc cầm cố	
+Inheritance	Thừa kế	
+Nominal ruler	Người cai trị trên danh nghĩa	
+Sell the title and lands	Bán tước hiệu và lãnh thổ	
+Return into our fold	Trở về quyền cai trị của ta	
+Vassal fees	Khoản phí chư hầu	
+March (subject type)	Phiên trấn	
+Dismounting (Moldavia founding legend)	Sự Hạ Mã	
+Voivode	Voivode	
+Governess (private tutor)	Nữ gia sư	
 Tripartite Indenture	Khế ước Tam phân	
 Lector	Giảng sư	
 Glazier	Thợ lắp kính	
@@ -733,9 +812,6 @@ King's Company	Đoàn kịch King's Company
 Royal Printer	Thợ in Hoàng gia	
 Limited edition	Ấn bản giới hạn	
 One-off circulation	Một đợt phát hành duy nhất	
-Holy Inquisition	Tòa án Dị giáo	tòa thánh chức
-Scutage	Thuế thay quân dịch	thuế miễn quân dịch
-Appanage	Phiên phong	
 Queen Mother	Thái hậu	
 Royal Touch	Phép chạm chữa bệnh của quân vương	
 Scrofula	Bệnh tràng nhạc	
@@ -926,3 +1002,84 @@ Appeal (medieval legal procedure)	Thủ tục truy tố
 Nepotism	Chủ nghĩa gia đình trị	
 Peers (Parliament)	Các quý tộc	
 Merciless Parliament	Nghị viện Tàn nhẫn	
+Heresy	Dị giáo	
+Heretic	Kẻ dị giáo	
+Enclosure (historical land movement)	Phong trào rào đất	
+Landowner	Địa chủ	chủ đất
+Tenant farmer	Tá điền	
+Poll tax	Thuế thân	
+Ordinance (historical law)	Sắc lệnh	
+Laborer	Người lao động	
+Serfdom (feudal obligation)	Chế độ nông nô	
+Justice of the Peace	Thẩm phán hòa giải	
+Admiralty	Bộ Hải quân	
+Privateer (person)	Tư nhân vũ trang được cấp phép	
+Charter (historical document)	Hiến chương	
+Prerogative (royal)	Đặc quyền quân chủ
+Manorial system	Chế độ trang viên	
+Indentured servant	Người lao động khế ước	
+Cinque Ports	Ngũ Cảng	
+Lord Warden	Quan trấn thủ Ngũ Cảng	
+Portsmen	Cư dân Ngũ Cảng	
+Allegiance (political loyalty)	Lòng trung thành	
+The Towering Apartments	Dinh thự uy nghi
+Alien Priory (English historical institution)	Tu viện phụ thuộc ngoại quốc	
+Priory	Tu viện	
+Prior (monastic office)	Tu viện trưởng	
+Religious house	Nhà dòng	
+Revenue (income)	Nguồn thu
+Speculator	Nhà đầu cơ
+Stockbroker	Nhà môi giới chứng khoán
+Stock Exchange	Sở giao dịch chứng khoán
+Bawdy Trading	Giao dịch hỗn tạp
+Petition of Right(s)	Thỉnh nguyện thư về quyền
+Navigation Act	Đạo luật Hàng hải
+Declaration of Indulgence	Tuyên bố Khoan dung
+Test Act	Đạo luật Thử thách
+National Bank	Ngân hàng quốc gia
+Government Stocks	Công trái chính phủ
+Bond	Trái phiếu
+Jacobite	Phe Jacobite / người Jacobite
+Statecraft	Nghệ thuật trị quốc
+Jenkins' Ear	Tai của thuyền trưởng Jenkins
+East India Company	Công ty Đông Ấn
+First Lord of the Treasury	Đệ nhất Đại thần Ngân khố
+Chancellor of the Exchequer	Đại thần Ngân khố
+Gunpowder Plot	Âm mưu Thuốc súng	
+Social Contract	Khế ước xã hội	
+Free Market	Thị trường tự do	
+Natural Rights	Quyền tự nhiên	
+Political Economy	Kinh tế chính trị	
+Laissez-faire Capitalism	Chủ nghĩa tư bản tự do kinh doanh	
+Invisible Hand	Bàn tay vô hình	
+Methuen Agreement	Thỏa thuận Methuen
+Playwright	Nhà viết kịch	
+Dramatist	Nhà soạn kịch	
+Actor	Diễn viên	
+Sympathizer	Người ủng hộ	
+Crack down on	Trấn áp	
+Cadet branch	Chi thứ	
+Legitimist	Người theo chính thống	
+Forme of Cury	Forme of Cury	
+Order of the Garter	Hiệp sĩ đoàn Garter	Huân chương Garter
+Brotherhood of knights	Huynh đệ đoàn hiệp sĩ	
+Retinue	Đoàn tùy tùng	
+Fieschi Letter	Thư Fieschi	Bức thư Fieschi
+Ordinance of Laborers	Sắc lệnh về người lao động	Sắc lệnh Lao động
+Wage and price control	Ấn định tiền công và kiểm soát giá cả	
+Peasants' Revolt	Khởi nghĩa Nông dân	Nổi loạn nông dân
+Sacking	Cướp phá	Tàn phá
+Paraphernalia (government)	Vật dụng và trang bị công quyền	
+Valet de chambre	Thị thần	
+Barrister	Luật sư tranh tụng	Luật gia tranh tụng
+Anchoress	Nữ ẩn tu
+Passion of Christ	Cuộc Thương khó của Chúa Kitô
+Patron saint	Thánh bảo trợ
+Feast day	Ngày lễ kính
+Master mason	Thợ cả xây nề
+Tinner	Thợ mỏ thiếc
+Chief Warden	Chánh quan giám sát
+Legal jurisdiction	Quyền tài phán
+Judiciary courts	Tòa án tư pháp
+Immunity (from other courts)	Quyền miễn trừ tài phán
+Charter of Liberties	Hiến chương về các quyền tự do	
