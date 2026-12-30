@@ -294,10 +294,10 @@
  land_owning_farmers_desc: "Nông dân [GetCountry('SWE').GetAdjective] có địa vị đặc biệt vững chắc so với những người cùng giai cấp ở phần lớn [ShowContinentName('europe')] phong kiến. Họ sở hữu đất đai trọn quyền, nộp thuế trực tiếp cho Vương thất, và thường có tiếng nói trong các hội đồng địa phương, qua đó đem lại cho họ một mức độ quyền tự trị và sự bảo hộ pháp lý. Những nông dân này không phải nông nô; nhiều người được vũ trang và phục vụ trong quân trưng tập. Quyền của họ bắt nguồn từ luật tập quán cổ xưa, và nền độc lập tương đối của họ là yếu tố nền tảng của xã hội nông thôn Thụy Điển."
  
  #Frankokratia
- lat_compromise_with_greek_populace: "Compromise with the [ShowCultureNameWithNoTooltip('greek_culture')] people"
- lat_compromise_with_greek_populace_desc: "While the ruling Crusader elite may still wield great influence, some of the remaining [ShowCultureName('greek_culture')] families still wield considerable power of their own. Finding a compromise between the ruling and formerly powerful elite would be the best way to build a stable rule in [ShowScriptedGeographyName('greece_geography')]."
- lat_latin_crusader_elite: "Crusader Elite"
- lat_latin_crusader_elite_desc: "While the fall of the Latin empire may have splintered the crusader $nobles_estate$, they still maintain a powerful force throughout [ShowScriptedGeographyName('greece_geography')] that cannot be ignored."
+ lat_compromise_with_greek_populace: "Thỏa hiệp với người [ShowCultureNameWithNoTooltip('greek_culture')]"
+ lat_compromise_with_greek_populace_desc: "Dù giới tinh hoa Thập tự đang cai trị vẫn nắm giữ ảnh hưởng lớn, một số gia tộc thuộc [ShowCultureName('greek_culture')] còn lại vẫn sở hữu thế lực đáng kể. Để thiết lập nền cai trị ổn định tại [ShowScriptedGeographyName('greece_geography')], phương án tốt nhất là đạt được thỏa hiệp giữa tầng lớp cai trị và giới tinh hoa từng nắm quyền."
+ lat_latin_crusader_elite: "Giới tinh hoa Thập tự"
+ lat_latin_crusader_elite_desc: "Dù sự sụp đổ của Đế quốc Latin có thể đã khiến $nobles_estate$ thuộc phe Thập tự phân tán, họ vẫn duy trì một thế lực đáng kể trên khắp [ShowScriptedGeographyName('greece_geography')], không thể xem nhẹ."
  
 
 #Aragon
