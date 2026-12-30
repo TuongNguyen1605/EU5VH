@@ -360,23 +360,23 @@
  kbo_cima: "Cima Fiefs"
  kbo_cima_desc: "As a reward for their victories on the battlefield, we grant frontier territories to our military commanders. This helps to solidify their loyalty to us, and improves the influence our capital has over our distant borderlands."
 
- clergy_religious_state: "Religious Administration"
- clergy_religious_state_desc: "By making matters of religion our foremost priority, we shall forge our nation into a more cohesive whole."
+ clergy_religious_state: "Bộ máy hành chính tôn giáo"
+ clergy_religious_state_desc: "Bằng việc đặt các vấn đề tôn giáo lên hàng đầu, ta sẽ gắn kết quốc gia thành một thể thống nhất chặt chẽ hơn."
  
- clergy_papal_emissary: "Papal Emissary"
- clergy_papal_emissary_desc: "The legates and other emissaries of the [GetCountry('PAP').GetGovernment.GetRulerTitle] are most welcome in our territory. Moreover, we shall also commit to obeying their judgment, and to never interfere in relations between our local [ShowEstateTypeName('clergy_estate')] and the [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+ clergy_papal_emissary: "Sứ giả Giáo hoàng"
+ clergy_papal_emissary_desc: "Các khâm sứ và những sứ giả khác của [GetCountry('PAP').GetGovernment.GetRulerTitle] luôn được hoan nghênh trên lãnh thổ ta. Hơn nữa, ta cam kết tuân theo phán quyết của họ và không can thiệp vào quan hệ giữa [ShowEstateTypeName('clergy_estate')] địa phương với [GetCountry('PAP').GetGovernment.GetRulerTitle]."
 
- freedom_of_interpretation: "Freedom of Interpretation"
- freedom_of_interpretation_desc: "The many teachings of our faith are like the cool shade underneath a great tree, where all may rest and be refreshed. Under this protective canopy of wisdom, our people are encouraged to think deeply about matters of faith, and to expand and diversify our tenets. This freedom of interpretation will allow our religion to adapt to diverse communities while yet maintaining its core principles."
+ freedom_of_interpretation: "Tự do diễn giải giáo lý"
+ freedom_of_interpretation_desc: "Muôn vàn lời giáo huấn của đức tin ta tựa bóng mát dưới một cổ thụ lớn, nơi mọi người đều có thể nghỉ chân và tìm lại sự thư thái. Dưới vòm che chở của trí tuệ ấy, dân chúng ta được khuyến khích suy ngẫm sâu xa về đức tin, đồng thời mở rộng và làm phong phú các giáo lý. Quyền tự do diễn giải này sẽ giúp tôn giáo ta thích ứng với những cộng đồng đa dạng mà vẫn giữ vững các nguyên lý cốt lõi."
 
- expansionist_zealotry: "Expansionist Zealotry"
- expansionist_zealotry_desc: "To wage war for our faith is the divine calling of all true believers!"
+ expansionist_zealotry: "Lòng cuồng tín bành trướng"
+ expansionist_zealotry_desc: "Tiến hành chiến tranh vì đức tin là thiên mệnh của mọi tín hữu chân chính!"
 
- religious_diplomats: "Religious Diplomats"
- religious_diplomats_desc: "Good diplomacy is difficult to maintain; it only takes a few simple misunderstandings for the relationship between two countries to sour completely. By sending particularly pious diplomats to our brethren in faith, we shall rely on the strength of that commonality to build fruitful, lasting political relationships."
+ religious_diplomats: "Các nhà ngoại giao tôn giáo"
+ religious_diplomats_desc: "Duy trì quan hệ ngoại giao tốt đẹp vốn chẳng dễ dàng; chỉ vài hiểu lầm nhỏ cũng đủ khiến bang giao giữa hai quốc gia hoàn toàn trở nên xấu đi. Bằng cách phái những nhà ngoại giao đặc biệt mộ đạo đến với các đồng đạo của ta, ta sẽ dựa vào mối đồng tín ngưỡng ấy để vun đắp những quan hệ chính trị hữu ích và bền lâu."
 
- promote_cultural_unity: "Promote Cultural Unity"
- promote_cultural_unity_desc: "The basis of a strong and coherent society is essentially the promotion of one culture to unite all our people and protect them from foreign influences."
+ promote_cultural_unity: "Thúc đẩy sự thống nhất văn hóa"
+ promote_cultural_unity_desc: "Nền tảng của một xã hội vững mạnh và gắn kết chính là việc đề cao một nền văn hóa chung, quy tụ toàn thể dân chúng và bảo vệ họ trước những ảnh hưởng ngoại bang."
 
  embellish_great_works_of_faith: "Embellish Great Works of Faith"
  embellish_great_works_of_faith_desc: "There is no better way to display our magnanimity and strength of faith than to erect major works or architectural splendor, dedicated to the purity of divinity."
