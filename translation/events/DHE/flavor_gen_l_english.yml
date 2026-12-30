@@ -155,7 +155,7 @@
  flavor_gen.23.b: "Chúng ta không đủ khả năng chi trả."
  flavor_gen.24.title: "Hồi đáp từ [genoese_crossbowmen_buyer.GetAdjectiveWithNoTooltip]"
  flavor_gen.24.desc.a: "Tin tức từ [genoese_crossbowmen_buyer.GetName] đã đến triều đình! Chúng ta vui mừng được báo rằng [genoese_crossbowmen_buyer.GetAdjective] đã sáng suốt chấp thuận lời đề nghị hào phóng của chúng ta.\n\n[ShowUnitDefinitionName('a_genoese_crossbowmen')] sẽ chiến đấu dưới ngọn cờ [genoese_crossbowmen_buyer.GetAdjective]."
- flavor_gen.24.desc.b: "Tin tức từ [genoese_crossbowmen_buyer.GetName] đã đến triều đình! Chúng ta lấy làm tiếc khi được báo rằng [genoese_crossbowmen_buyer.GetAdjective] либо không đủ tiềm lực kinh tế, hoặc chẳng mấy quan tâm đến lời đề nghị của chúng ta.\n\nSự khước từ ấy khiến danh tiếng của các nỏ thủ bị tổn hại."
+ flavor_gen.24.desc.b: "Tin tức từ [genoese_crossbowmen_buyer.GetName] đã đến triều đình! Chúng ta lấy làm tiếc khi được báo rằng [genoese_crossbowmen_buyer.GetAdjective] hoặc không đủ tiềm lực kinh tế, hoặc chẳng mấy quan tâm đến lời đề nghị của chúng ta.\n\nSự khước từ ấy khiến danh tiếng của các nỏ thủ bị tổn hại."
  flavor_gen.24.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.24.a.entry: "$common_string_brilliant$"
  flavor_gen.24.b: "Đám ngu xuẩn ấy chẳng biết quý trọng chiến thắng."
