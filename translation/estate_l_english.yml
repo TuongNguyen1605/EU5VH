@@ -348,17 +348,17 @@
  kbo_yerima: "Yerima"
  kbo_yerima_desc: "Yerima là chức quan cai quản các lãnh địa phía Bắc, chịu trách nhiệm tuyển mộ những người đủ sức chiến đấu để bổ sung vào các tầng lớp thấp hơn trong quân đội. Tuy không có ảnh hưởng lớn như Kaigama, chúng ta vẫn có thể cần đến uy thế của Yerima trong việc tuyển binh, bởi cuộc đấu tranh chống các thế lực thù địch cả bên trong lẫn bên ngoài vẫn chưa chấm dứt."
 
- kbo_lake_chad_trade_privilege: "Control of [ShowLocationNameWithNoTooltip('lake_chad')]"
- kbo_lake_chad_trade_privilege_desc: "Across the shores of [ShowLocationName('lake_chad')], our [ShowEstateTypeName('burghers_estate')] interact and exchange goods with a multitude of folk from faraway lands. This volume of commerce, fully under our control, is the lifeblood of our economy and the foundation of our national stability."
+ kbo_lake_chad_trade_privilege: "Kiểm soát thương mại tại [ShowLocationNameWithNoTooltip('lake_chad')]"
+ kbo_lake_chad_trade_privilege_desc: "Dọc theo bờ [ShowLocationName('lake_chad')], [ShowEstateTypeName('burghers_estate')] của chúng ta giao thương, trao đổi hàng hóa với đông đảo cư dân đến từ những vùng đất xa xôi. Hoạt động thương mại quy mô lớn này, hoàn toàn nằm dưới quyền kiểm soát của chúng ta, chính là huyết mạch của nền kinh tế và nền tảng cho sự ổn định quốc gia."
 
- kbo_serfdom_economy: "Serfdom Economy"
- kbo_serfdom_economy_desc: "Our empire was built on the backs of our conquered enemies. The flow of forced labor within our nation is a cornerstone of our economy, with frequent raids and conquests further fueling our wealth and power."
+ kbo_serfdom_economy: "Nền kinh tế nông nô"
+ kbo_serfdom_economy_desc: "Đế chế của chúng ta được dựng xây trên sức lao động của những kẻ thù đã bị chinh phục. Nguồn lao dịch cưỡng bức trong nước là nền tảng của nền kinh tế; những cuộc đột kích và chinh phục thường xuyên càng làm gia tăng của cải và quyền lực của chúng ta."
 
  amenokal_salt_traders: "Các thương nhân muối Amenokal"
  amenokal_salt_traders_desc: "Là những người dày dạn kinh nghiệm trong hoạt động thương mại xuyên Sahara, họ tổ chức và điều hành các đoàn lữ hành chở [ShowGoodsName('salt')] băng qua những vùng sa mạc khắc nghiệt."
 
- kbo_cima: "Cima Fiefs"
- kbo_cima_desc: "As a reward for their victories on the battlefield, we grant frontier territories to our military commanders. This helps to solidify their loyalty to us, and improves the influence our capital has over our distant borderlands."
+ kbo_cima: "Các lãnh địa Cima"
+ kbo_cima_desc: "Để tưởng thưởng những chiến công trên chiến trường, chúng ta ban cấp các vùng lãnh thổ biên giới cho những chỉ huy quân sự. Việc này giúp củng cố lòng trung thành của họ, đồng thời gia tăng ảnh hưởng của kinh đô đối với những vùng biên viễn xa xôi."
 
  clergy_religious_state: "Bộ máy hành chính tôn giáo"
  clergy_religious_state_desc: "Bằng việc đặt các vấn đề tôn giáo lên hàng đầu, ta sẽ gắn kết quốc gia thành một thể thống nhất chặt chẽ hơn."
