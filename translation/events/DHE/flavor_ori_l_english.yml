@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_ori.1.title: "Vị [ROOT.GetCountry.GetGovernment.GetRulerTitle] và tín ngưỡng Jagannātha"
  flavor_ori.1.entry: "$flavor_ori.1.title$"
- flavor_ori.1.desc: "Các nghi lễ tại ngôi đền lớn ở [ShowLocationName('puri')] cùng khúc gỗ nơi Jagannātha hiển hiện đôi khi bị những quân chủ ngoại bang chế giễu, nhạo báng; song tại [ShowAreaName('orissa_area')], Jagannātha, 'Chúa tể Vũ trụ', không nghi ngờ gì là vị thần được tôn kính rộng rãi nhất.\\n\\nJagannātha cùng các tư tế của Ngài cũng luôn hết lòng ủng hộ [target_character.GetName]. Nay đã đến lúc triều đại [target_character.GetDynasty.GetName] báo đáp ân tình ấy. Ta nên bảo trợ ngôi đền tại [ShowLocationNameWithNoTooltip('puri')] và nâng việc thờ phụng Jagannātha thành tín ngưỡng chủ đạo trong [ROOT.GetCountry.GetFlavorRank] của ta."
+ flavor_ori.1.desc: "Các nghi lễ tại ngôi đền lớn ở [ShowLocationName('puri')] cùng khúc gỗ nơi Jagannātha hiển hiện đôi khi bị những quân chủ ngoại bang chế giễu, nhạo báng; song tại [ShowAreaName('orissa_area')], Jagannātha, 'Chúa tể Vũ trụ', không nghi ngờ gì là vị thần được tôn kính rộng rãi nhất.\n\nJagannātha cùng các tư tế của Ngài cũng luôn hết lòng ủng hộ [target_character.GetName]. Nay đã đến lúc triều đại [target_character.GetDynasty.GetName] báo đáp ân tình ấy. Ta nên bảo trợ ngôi đền tại [ShowLocationNameWithNoTooltip('puri')] và nâng việc thờ phụng Jagannātha thành tín ngưỡng chủ đạo trong [ROOT.GetCountry.GetFlavorRank] của ta."
  flavor_ori.1.a: "Tán tụng Jagannātha!"
  flavor_ori.1.b: "Chớ nên đặt hết trứng vào cùng một giỏ."
  
