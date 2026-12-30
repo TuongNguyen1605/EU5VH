@@ -125,7 +125,7 @@
  flavor_gen.18.b.entry: "Chúng ta cần $Sambucuccio$ $dalando_dynasty$ làm tướng!"
  flavor_gen.19.title: "Việc thành lập Bastia"
  flavor_gen.19.entry: "$flavor_gen.19.title$"
- flavor_gen.19.desc: "Hòn đảo Corsica đã chứng tỏ là vùng đất chẳng mấy sinh lợi, bởi vậy nhiều thương nhân và quan chức [ROOT.GetCountry.GetAdjective] đã thôi can dự vào chính sự nội bộ nơi đây. Tuy nhiên, một số thương gia thuộc [ROOT.GetCountry.GetFlavorRank] vẫn nhìn thấy tiềm năng ở Corsica. Maona di Corsica đã thành lập tổ chức này, cho xây dựng công sự tại [ShowLocationName('bastia')] nhằm xác lập quyền kiểm soát hòn đảo. Họ cũng dự định thúc đẩy sự phát triển của một thị trấn lân cận, song việc ấy đòi hỏi thêm hỗ trợ tài chính."
+ flavor_gen.19.desc: "Hòn đảo Corsica đã chứng tỏ là vùng đất chẳng mấy sinh lợi, bởi vậy nhiều thương nhân và quan chức [ROOT.GetCountry.GetAdjective] đã thôi can dự vào chính sự nội bộ nơi đây. Tuy nhiên, một số thương gia thuộc [ROOT.GetCountry.GetFlavorRank] vẫn nhìn thấy tiềm năng ở Corsica. Maona di Corsica đã tổ chức việc xây dựng công sự tại [ShowLocationName('bastia')] nhằm xác lập quyền kiểm soát hòn đảo. Họ cũng dự định thúc đẩy sự phát triển của một thị trấn lân cận, song việc ấy đòi hỏi thêm hỗ trợ tài chính."
  flavor_gen.19.a: "Hãy cấp cho Maona khoản hỗ trợ cần thiết."
  flavor_gen.19.b: "Chỉ một tòa thành thôi cũng đã quá đủ."
  flavor_gen.20.title: "Các Condottieri của gia tộc Doria"
