@@ -295,7 +295,7 @@
  
  #Frankokratia
  lat_compromise_with_greek_populace: "Thỏa hiệp với người [ShowCultureNameWithNoTooltip('greek_culture')]"
- lat_compromise_with_greek_populace_desc: "Dù giới tinh hoa Thập tự đang cai trị vẫn nắm giữ ảnh hưởng lớn, một số gia tộc Hy Lạp còn lại vẫn sở hữu thế lực đáng kể. Để thiết lập nền cai trị ổn định tại [ShowScriptedGeographyName('greece_geography')], phương án tốt nhất là đạt được thỏa hiệp giữa tầng lớp cai trị và giới tinh hoa từng nắm quyền."
+ lat_compromise_with_greek_populace_desc: "Dù giới tinh hoa Thập tự đang cai trị vẫn nắm giữ ảnh hưởng lớn, một số gia tộc thuộc [ShowCultureName('greek_culture')] còn lại vẫn sở hữu thế lực đáng kể. Để thiết lập nền cai trị ổn định tại [ShowScriptedGeographyName('greece_geography')], phương án tốt nhất là đạt được thỏa hiệp giữa tầng lớp cai trị và giới tinh hoa từng nắm quyền."
  lat_latin_crusader_elite: "Giới tinh hoa Thập tự"
  lat_latin_crusader_elite_desc: "Dù sự sụp đổ của Đế quốc Latin có thể đã khiến $nobles_estate$ thuộc phe Thập tự phân tán, họ vẫn duy trì một thế lực đáng kể trên khắp [ShowScriptedGeographyName('greece_geography')], không thể xem nhẹ."
  
