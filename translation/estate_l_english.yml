@@ -545,14 +545,14 @@
 
 #Clergy Privileges - Republic
 
- maintain_clerical_proceedings: "Maintain Clerical Proceedings"
- maintain_clerical_proceedings_desc: "Despite our commitment to republican ideals, we permit the [ShowEstateTypeName('clergy_estate')] to retain their traditional privileges and jurisdiction over matters of faith, morality, and church law."
+ maintain_clerical_proceedings: "Duy trì quyền tài phán của Giáo hội"
+ maintain_clerical_proceedings_desc: "Dù theo đuổi lý tưởng cộng hòa, chúng ta vẫn cho phép [ShowEstateTypeName('clergy_estate')] duy trì các đặc quyền truyền thống và quyền tài phán đối với những vấn đề đức tin, đạo đức và giáo luật."
  
- state_official_oaths: "State Official Oaths"
- state_official_oaths_desc: "All government officials in our domain must swear allegiance to the one true faith under the blessing of the [ShowEstateTypeName('clergy_estate')] before they may take office."
+ state_official_oaths: "Lời thề trung thành của quan chức nhà nước"
+ state_official_oaths_desc: "Trước khi nhậm chức, mọi quan chức trong lãnh địa của ta đều phải tuyên thệ trung thành với đức tin chân chính duy nhất dưới sự chứng giám của [ShowEstateTypeName('clergy_estate')]."
  
- mandatory_clerical_donations: "Mandatory Clerical Donations"
- mandatory_clerical_donations_desc: "Our subjects are required to pay tithes to our religious institutions. These mandatory contributions are a divine responsibility, demonstrating the piety and strength of faith our people hold."
+ mandatory_clerical_donations: "Các khoản đóng góp bắt buộc cho Giáo hội"
+ mandatory_clerical_donations_desc: "Thần dân phải nộp thuế thập phân cho các thiết chế tôn giáo. Những khoản đóng góp bắt buộc này là nghĩa vụ thiêng liêng, thể hiện lòng mộ đạo và đức tin vững bền của thần dân."
 
 #Burgher Privileges - Republic
 
