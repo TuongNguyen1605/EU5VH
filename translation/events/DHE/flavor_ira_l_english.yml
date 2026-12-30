@@ -402,7 +402,7 @@
  flavor_ira.1200.a: "Đức tin sẽ thống nhất dân chúng."
  flavor_ira.1200.b: "Sự đa dạng cũng tạo nên sức mạnh."
  
- flavor_ira.1201.title: "Đức tin của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] [ShowReligionAdjectiveWithNoTooltip('sunni')]"
+ flavor_ira.1201.title: "Đức tin của [ShowReligionAdjectiveWithNoTooltip('sunni')] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
  flavor_ira.1201.desc: "Dù đông đảo cư dân [ShowReligionGroupName('muslim')] tại [ROOT.GetCountry.GetName] có thể vốn đã có thiện cảm với [ShowReligionName('shia')], [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] từ trước đến nay vẫn do những người theo đức tin [ShowReligionAdjective('sunni')] chi phối. Với một số người, quá trình chuyển đổi diễn ra hết sức suôn sẻ, đến mức gần như đáng ngờ; trong khi những người khác lại khước từ việc thích nghi với đường lối mới của nhà nước."
  flavor_ira.1201.a: "Ban thưởng cho những người cải đạo."
  flavor_ira.1201.b: "Trừng phạt những kẻ không chịu cải đạo."
@@ -411,5 +411,5 @@
  flavor_ira.1202.entry: "Làn sóng nhân tài Shia rời bỏ quê hương"
  flavor_ira.1202.desc: "Đã hàng thế kỷ trôi qua kể từ khi một nhà nước [ShowReligionAdjective('shia')] hùng mạnh cuối cùng tồn tại tại [ShowRegionName('persia_region')] hay bất kỳ nơi nào khác. Nay, cùng sự ra đời của [ROOT.GetCountry.GetFlavorRank] và việc chúng ta quy thuận [ShowReligionNameWithNoTooltip('shia')], ngày càng nhiều nhà thần học, giáo sĩ và những người có học thức thuộc [ShowReligionAdjectiveWithNoTooltip('shia')] từ khắp thế giới [ShowReligionGroupName('muslim')] đổ về biên giới nước ta.\\n\\nĐây là điều hết sức may mắn, bởi vùng đất chúng ta đang thiếu hụt luật gia, giáo sĩ và quan chức [ShowReligionAdjectiveWithNoTooltip('shia')]. Tuy nhiên, biến chuyển này đã khiến nhiều quân chủ [ShowReligionGroupNameWithNoTooltip('muslim')] cảm thấy nhà nước ta là mối đe dọa nghiêm trọng."
  flavor_ira.1202.a: "Hãy chào đón những huynh đệ của chúng ta."
- flavor_ira.1202.a.tt: "Mọi [country|e] đã được biết đến theo [ShowReligionAdjective('shia')] hoặc có [location|e] với [dominant_religion|e] [ShowReligionAdjectiveWithNoTooltip('shia')] sẽ giảm [opinion|e] đối với chúng ta theo mức [ShowBiasValue('opinion_irritated')|-=0]"
+ flavor_ira.1202.a.tt: "Mọi [country|e] đã được biết đến theo [ShowReligionAdjective('shia')] hoặc có [location|e] với [ShowReligionAdjectiveWithNoTooltip('shia')] [dominant_religion|e] sẽ giảm [ShowBiasValue('opinion_irritated')|-=0] [opinion|e] đối với chúng ta"
  flavor_ira.1202.b: "Chúng ta không thể tiếp nhận tất cả mọi người."
