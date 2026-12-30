@@ -323,10 +323,10 @@
  arte_della_lana_desc: "#italic Arte della Lana#! — Phường hội Len — là một trong bảy phường hội lớn có thế lực nhất tại [GetCountry('FLO').GetName], kiểm soát mọi công đoạn của ngành buôn bán len, từ thu mua lông cừu thô đến tiêu thụ vải vóc thành phẩm. Thành viên của phường hội gồm thương nhân, thợ nhuộm, thợ dệt và thợ hoàn thiện vải, tất cả đều phải tuân thủ những tiêu chuẩn chất lượng nghiêm ngặt do các viên chức phường hội thi hành. Việc chính thức công nhận Arte sẽ củng cố ảnh hưởng của tầng lớp thương nhân và bảo đảm danh tiếng về vải vóc thượng hạng của [GetCountry('FLO').GetNameWithNoTooltip] tiếp tục không nơi nào sánh kịp trên khắp lục địa."
 
 #Korea
- scholar_officials: "Scholar Officials"
- scholar_officials_desc: "Our elite class is composed of wise government officials and politicians who gained their enviable positions by proving their knowledge in the national examinations.\nThe families of these officials may maintain their privileged status as long as they produce at least one official every three generations."
- petty_bureaucracy: "Petty Bureaucracy"
- petty_bureaucracy_desc: "The main bureaucratic corps of our country is made up of highly educated specialists and administrators who manage the daily tasks and support the structure of the government."
+ scholar_officials: "Giới quan lại học giả"
+ scholar_officials_desc: "Tầng lớp tinh hoa của chúng ta gồm những quan chức và chính khách uyên bác, những người đạt được địa vị đáng ngưỡng mộ nhờ chứng minh tri thức của mình qua các kỳ khoa cử quốc gia.\nGia tộc của những quan chức này có thể duy trì địa vị đặc quyền, miễn là cứ mỗi ba thế hệ lại có ít nhất một người trở thành quan chức."
+ petty_bureaucracy: "Bộ máy quan liêu cấp thấp"
+ petty_bureaucracy_desc: "Bộ máy quan liêu chủ yếu của quốc gia ta gồm những chuyên viên và viên chức hành chính có học vấn cao, đảm trách các công việc thường nhật và duy trì hoạt động của chính quyền."
 
 #Papacy
 
