@@ -1,13 +1,13 @@
 ﻿l_english:
  flavor_gen.1.title: "Nền cộng hòa thương mại [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_gen.1.entry: "$flavor_gen.1.title$"
- flavor_gen.1.desc: "Kể từ cuộc chính biến do Guglielmo Boccanegra tiến hành năm 1257, nhà nước [ROOT.GetCountry.GetName] luôn có một #italic Capitano del popolo#! đứng đầu quốc gia. Theo thời gian, chức vị này được phân chia trong một [ShowGovernmentReformName('diarchy_republic')], với hai gia tộc [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] cùng nhau cai trị đất nước.\\n\\nTuy nhiên, chức #italic Capitano del popolo#! luôn gây tranh cãi, bởi nhiều người [ROOT.GetCountry.GetAdjectiveWithNoTooltip] xem chính quyền hiện tại là một chế độ chuyên quyền. Trước sự tán thành của công chúng vào năm [GetCurrentYear], nền lưỡng trị có lẽ sẽ đi đến hồi kết."
+ flavor_gen.1.desc: "Kể từ cuộc chính biến do Guglielmo Boccanegra tiến hành năm 1257, nhà nước [ROOT.GetCountry.GetName] luôn có một #italic Capitano del popolo#! đứng đầu quốc gia. Theo thời gian, chức vị này được phân chia trong một [ShowGovernmentReformName('diarchy_republic')], với hai gia tộc [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] cùng nhau cai trị đất nước.\n\nTuy nhiên, chức #italic Capitano del popolo#! luôn gây tranh cãi, bởi nhiều người [ROOT.GetCountry.GetAdjectiveWithNoTooltip] xem chính quyền hiện tại là một chế độ chuyên quyền. Trước sự tán thành của công chúng vào năm [GetCurrentYear], nền lưỡng trị có lẽ sẽ đi đến hồi kết."
  flavor_gen.1.a: "Nguyện cho nền cộng hòa dẫn dắt chúng ta đến thời hoàng kim mới!"
  flavor_gen.1.b: "Chúng ta không thể từ bỏ một thể chế đang vận hành tốt."
  
  flavor_gen.2.title: "Liber Gazerie"
  flavor_gen.2.entry: "$flavor_gen.2.title$"
- flavor_gen.2.desc: "Gazaria là tên gọi mà [ROOT.GetCountry.GetName] đặt cho các lãnh địa của mình tại Crimea, theo tên kinh đô [ShowLocationName('kaffa')]. Do nằm xa chính quốc và giáp ranh với người Mông Cổ cùng người Tatar trên thảo nguyên Pontic, Gazaria luôn đứng trước nguy cơ hứng chịu một cuộc tiến công khác của các đạo quân thảo nguyên.\\n\\nBộ máy cai trị Gazaria được tổ chức vào năm 1313, sau khi vùng đất này được đoạt lại từ tay người Mông Cổ. Tuy nhiên, những cải tổ hành chính ấy vẫn chưa được pháp điển hóa và thi hành bằng #italic Liber Gazerie#!."
+ flavor_gen.2.desc: "Gazaria là tên gọi mà [ROOT.GetCountry.GetName] đặt cho các lãnh địa của mình tại Crimea, theo tên kinh đô [ShowLocationName('kaffa')]. Do nằm xa chính quốc và giáp ranh với người Mông Cổ cùng người Tatar trên thảo nguyên Pontic, Gazaria luôn đứng trước nguy cơ hứng chịu một cuộc tiến công khác của các đạo quân thảo nguyên.\n\nBộ máy cai trị Gazaria được tổ chức vào năm 1313, sau khi vùng đất này được đoạt lại từ tay người Mông Cổ. Tuy nhiên, những cải tổ hành chính ấy vẫn chưa được pháp điển hóa và thi hành bằng #italic Liber Gazerie#!."
  flavor_gen.2.a: "Pháp điển hóa #italic Liber Gazerie#!."
  flavor_gen.2.a.tt: "Mọi [location|e] nhận [ShowNamedValue('control_radical_bonus')|+=2%] [control|e] và [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
  flavor_gen.2.b: "Chúng ta không đủ nguồn lực để ban hành những luật lệ này."
@@ -80,7 +80,7 @@
  
  flavor_gen.12.title: "Quyết định của Genova"
  flavor_gen.12.entry: "$flavor_gen.12.title$"
- flavor_gen.12.desc: "Genova là một nước cộng hòa thương mại nhỏ bên Địa Trung Hải, trong khi Pháp và Tây Ban Nha ngày càng trở thành những cường quốc hùng mạnh với lợi ích lớn tại Ý. Andrea Doria, vị chỉ huy lính đánh thuê lừng danh của Genova, từng phụng sự Pháp rồi Tây Ban Nha trong nhiều cuộc chiến.\\n\\nChúng ta nên làm gì?"
+ flavor_gen.12.desc: "Genova là một nước cộng hòa thương mại nhỏ bên Địa Trung Hải, trong khi Pháp và Tây Ban Nha ngày càng trở thành những cường quốc hùng mạnh với lợi ích lớn tại Ý. Andrea Doria, vị chỉ huy lính đánh thuê lừng danh của Genova, từng phụng sự Pháp rồi Tây Ban Nha trong nhiều cuộc chiến.\n\nChúng ta nên làm gì?"
  flavor_gen.12.a: "Đứng về phía Pháp."
  gen_andrea_doria_reform: "Di sản của Andrea Doria"
  flavor_gen.12.b: "Đứng về phía Tây Ban Nha."
@@ -92,7 +92,7 @@
  
  flavor_gen.14.title: "Số phận của Gazaria"
  flavor_gen.14.entry: "$flavor_gen.14.title$"
- flavor_gen.14.desc: "Sự thất thủ của [ShowLocationName('constantinople')] không chỉ là cú chấn động đối với thế giới Kitô giáo, mà còn báo hiệu chấm hết cho tham vọng thuộc địa của [ROOT.GetCountry.GetAdjective] tại Biển Đen. Rõ ràng Gazaria thuộc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] khó tránh khỏi việc rơi vào tay người Thổ Nhĩ Kỳ.\\n\\nKhi không còn nhiều lý do để giữ thuộc địa này, ý tưởng nhượng nó cho [target_country.GetLongName] đã được đưa ra. Dẫu số phận thuộc địa dường như đã định đoạt, nơi đây vẫn có thể tồn tại dưới quyền cai quản của ngân hàng."
+ flavor_gen.14.desc: "Sự thất thủ của [ShowLocationName('constantinople')] không chỉ là cú chấn động đối với thế giới Kitô giáo, mà còn báo hiệu chấm hết cho tham vọng thuộc địa của [ROOT.GetCountry.GetAdjective] tại Biển Đen. Rõ ràng Gazaria thuộc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] khó tránh khỏi việc rơi vào tay người Thổ Nhĩ Kỳ.\n\nKhi không còn nhiều lý do để giữ thuộc địa này, ý tưởng nhượng nó cho [target_country.GetLongName] đã được đưa ra. Dẫu số phận thuộc địa dường như đã định đoạt, nơi đây vẫn có thể tồn tại dưới quyền cai quản của ngân hàng."
  flavor_gen.14.a: "Nhượng Gazaria cho ngân hàng."
  flavor_gen.14.b: "Chúng ta có thể và sẽ tự mình bảo vệ Gazaria!"
  variable_gen_had_fall_of_constantinople_tt: "[ShowLocationName('constantinople')] đã thất thủ"
@@ -105,7 +105,7 @@
  
  flavor_gen.16.title: "Cuộc tái chinh phục miền đông biển Aegea"
  flavor_gen.16.entry: "$flavor_gen.16.title$"
- flavor_gen.16.desc: "Hòn đảo [ShowLocationName('chios')] từng là nơi tọa lạc Lãnh địa Chios, lệ thuộc [ROOT.GetCountry.GetLongName] từ năm 1304 cho đến khi thất thủ năm 1329. Đế quốc [GetCountry('BYZ').GetLongName] đang suy tàn đã tái chiếm hòn đảo vào năm 1329, sau khi gia tộc Zaccaria địa phương khiến cư dân Hy Lạp bản địa bất mãn. Kể từ đó, sự hiện diện của chúng ta tại phía đông biển Aegea suy giảm đến mức không còn gì, cho đến khi một cuộc nội chiến mới giáng xuống người Hy Lạp.\\n\\nTrong lúc chính quyền của họ mải mê tranh đấu nội bộ, các thành viên xảo quyệt của Maona tại Chios và Phocaea đã chiếm được [ShowLocationName('chios')] cùng những hòn đảo lân cận từ tay người Hy Lạp. Miền đông biển Aegea đã trở lại dưới quyền [ROOT.GetCountry.GetAdjectiveWithNoTooltip]."
+ flavor_gen.16.desc: "Hòn đảo [ShowLocationName('chios')] từng là nơi tọa lạc Lãnh địa Chios, lệ thuộc [ROOT.GetCountry.GetLongName] từ năm 1304 cho đến khi thất thủ năm 1329. Đế quốc [GetCountry('BYZ').GetLongName] đang suy tàn đã tái chiếm hòn đảo vào năm 1329, sau khi gia tộc Zaccaria địa phương khiến cư dân Hy Lạp bản địa bất mãn. Kể từ đó, sự hiện diện của chúng ta tại phía đông biển Aegea suy giảm đến mức không còn gì, cho đến khi một cuộc nội chiến mới giáng xuống người Hy Lạp.\n\nTrong lúc chính quyền của họ mải mê tranh đấu nội bộ, các thành viên xảo quyệt của Maona tại Chios và Phocaea đã chiếm được [ShowLocationName('chios')] cùng những hòn đảo lân cận từ tay người Hy Lạp. Miền đông biển Aegea đã trở lại dưới quyền [ROOT.GetCountry.GetAdjectiveWithNoTooltip]."
  flavor_gen.16.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.16.a.entry: "$common_string_brilliant$"
  gen_has_taken_chios_from_us: "Đã chiếm Chios từ tay chúng ta."
@@ -192,7 +192,7 @@
  
  flavor_gen.31.title: "Đại học Genova"
  flavor_gen.31.entry: "$flavor_gen.31.title$"
- flavor_gen.31.desc: "Thành phố [ShowLocationName('genoa')] là nơi phồn thịnh và giàu có. Dẫu phần lớn cư dân sống bằng nghề thương mại, người dân nơi đây vẫn coi trọng học vấn; thành phố có những trường đào tạo và cấp văn bằng về luật học, thần học, y học và nghệ thuật.\\n\\nTheo lời thỉnh cầu của Giáo hoàng [GetCountry('PAP').GetGovernment.GetRuler.GetName], Trường Thần học chính thức được thành lập tại Genova vào năm thánh [GetCurrentYear]."
+ flavor_gen.31.desc: "Thành phố [ShowLocationName('genoa')] là nơi phồn thịnh và giàu có. Dẫu phần lớn cư dân sống bằng nghề thương mại, người dân nơi đây vẫn coi trọng học vấn; thành phố có những trường đào tạo và cấp văn bằng về luật học, thần học, y học và nghệ thuật.\n\nTheo lời thỉnh cầu của Giáo hoàng [GetCountry('PAP').GetGovernment.GetRuler.GetName], Trường Thần học chính thức được thành lập tại Genova vào năm thánh [GetCurrentYear]."
  flavor_gen.31.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.31.a.entry: "$common_string_brilliant$"
  flavor_gen.31.b: "Hãy ủng hộ trường học ấy."
@@ -222,9 +222,9 @@
  flavor_gen.35.a: "Hòn đảo này chẳng khác nào tai họa hơn là phúc lành..."
  flavor_gen.35.b: "Hãy trao trả độc lập cho họ."
  variable_corsican_republic_tt: "Nước Cộng hòa Corsica đã được tuyên bố thành lập"
- can_sell_corsica_via_diplo_action: "Mở khóa một Hành động Ngoại giao cho phép chúng ta bán Corsica cho một cường quốc khác.\\n\\n#italic Chỉ có thể sử dụng MỘT LẦN.#!"
+ can_sell_corsica_via_diplo_action: "Mở khóa một Hành động Ngoại giao cho phép chúng ta bán Corsica cho một cường quốc khác.\n\n#italic Chỉ có thể sử dụng MỘT LẦN.#!"
  
  flavor_gen.36.title: "Những biến động tại Corsica"
  flavor_gen.36.entry: "$flavor_gen.36.title$"
- flavor_gen.36.desc: "Tình thế tại Corsica đã trở nên không thể cứu vãn đối với quốc gia chúng ta; hòn đảo này chỉ còn là gánh nặng tài nguyên cho một cuộc chiến mà chúng ta thực sự không thể giành thắng lợi. Những thành viên thực dụng nhất trong Nội các đề nghị một giải pháp dứt điểm: bán toàn bộ hòn đảo cho [corsica_buyer.GetName] để vĩnh viễn trút bỏ gánh nặng, nhờ đó [ROOT.GetCountry.GetLongName] có thể tập trung vào những vấn đề cấp thiết hơn.\\n\\nMay thay, [corsica_buyer.GetAdjectiveWithNoTooltip] chẳng hề hay biết đã thực sự mua lấy hòn đảo tai ương ấy. Giờ đây, người [ShowCultureName('corsican')] sẽ trở thành mối lo của họ."
+ flavor_gen.36.desc: "Tình thế tại Corsica đã trở nên không thể cứu vãn đối với quốc gia chúng ta; hòn đảo này chỉ còn là gánh nặng tài nguyên cho một cuộc chiến mà chúng ta thực sự không thể giành thắng lợi. Những thành viên thực dụng nhất trong Nội các đề nghị một giải pháp dứt điểm: bán toàn bộ hòn đảo cho [corsica_buyer.GetName] để vĩnh viễn trút bỏ gánh nặng, nhờ đó [ROOT.GetCountry.GetLongName] có thể tập trung vào những vấn đề cấp thiết hơn.\n\nMay thay, [corsica_buyer.GetAdjectiveWithNoTooltip] chẳng hề hay biết đã thực sự mua lấy hòn đảo tai ương ấy. Giờ đây, người [ShowCultureName('corsican')] sẽ trở thành mối lo của họ."
  flavor_gen.36.a: "Cuối cùng cũng trút được gánh nặng!"
