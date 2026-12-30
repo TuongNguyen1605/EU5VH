@@ -194,7 +194,7 @@ Với PR có rủi ro Major hoặc cao hơn, QA ngôn ngữ/nội dung phải c�
 
 Checklist được rà soát lại sau nhóm PR thí điểm đầu tiên, ghi nhận điểm thiếu, cảnh báo sai và phần gây trùng lặp trước khi đề xuất phiên bản tiếp theo.
 
-Mỗi PR duy trì một báo cáo hiện hành, có lịch sử kiểm định. Báo cáo phải bao gồm:
+Báo cáo phải bao gồm:
 - Định danh PR, URL, title, state, draft.
 - Base/head branch, Base/Head SHA, danh sách file/key.
 - Task/source và dependency.
