@@ -1,0 +1,981 @@
+﻿l_english:
+ nobles_estate: "Quý tộc"
+ nobles_estate_desc: "Đẳng cấp này đại diện cho giới quý tộc địa chủ của ta. Các đặc quyền của họ được bảo đảm bằng những truyền thống cổ xưa, phần nhiều vốn được ban tặng để đổi lấy sự phục vụ xuất sắc cho quốc gia. Theo truyền thống, họ gánh trách nhiệm bảo vệ lãnh địa trước những mối nguy bên ngoài cũng như giúp người cai trị giữ gìn hòa bình.\n$estate_common_crown_ending$"
+ clergy_estate: "Giáo sĩ"
+ clergy_estate_desc: "Đẳng cấp này đại diện cho các giáo sĩ có học của quốc giáo ta. Trách nhiệm truyền thống của họ là chăm lo phúc lợi tinh thần cho lãnh địa và dân tộc ta, nhưng họ cũng có truyền thống lâu đời phục vụ trong bộ máy hành chính đất nước. Qua nhiều thế kỷ, họ được cả những tín hữu sùng đạo lẫn các nhà cai trị cũ ban tặng tài sản và đặc quyền giá trị.\n$estate_common_crown_ending$"
+ burghers_estate: "Thị dân"
+ burghers_estate_desc: "Đẳng cấp này đại diện cho tầng lớp thương mại của đất nước ta, gồm thợ thủ công, thương nhân và thương khách. Trách nhiệm truyền thống của họ là duy trì và phát triển nền kinh tế. Vì vậy, họ thường được ban các quyền và đặc quyền đặc biệt để tạo thuận lợi cho thương mại và buôn bán.\n$estate_common_crown_ending$"
+ peasants_estate: "Thường dân"
+ peasants_estate_desc: "Đây là đẳng cấp đại diện cho phần dân chúng ở tầng lớp thấp nhất của xã hội. Thường là tầng lớp ít hoặc không có uy vọng hay quyền lực, song dân thường vẫn tạo thành nền tảng của đất nước ta, và có thể trở nên mạnh mẽ đến kinh ngạc khi đoàn kết.\n$estate_common_crown_ending$"
+ crown_estate: "Vương thất"
+ crown_estate_desc: "Đây là trái tim và nguồn gốc thẩm quyền cho toàn bộ lãnh địa và chính quyền của ta, chỉ nắm giữ bởi những người đứng đầu cao nhất và không ban cho các đẳng cấp khác.\n$estate_common_crown_ending$"
+ dhimmi_estate: "Dhimmi"
+ dhimmi_estate_desc: "Đẳng cấp này đại diện cho các thiểu số tôn giáo trong [country|e] của ta, những người được coi là 'Dân chúng Sách' trong [ShowReligionGroupName('muslim')]. Điều này thường chỉ cộng đồng [ShowReligionGroupAdjective('christian')] và [ShowReligionAdjective('judaism')], nhưng đôi khi mở rộng cho các [religions|e] khác. Địa vị và đặc quyền của họ có thể khác nhau rất lớn giữa các quốc gia, cũng như tổ chức và quân số của họ.\n$estate_common_crown_ending$"
+ tribes_estate: "Các Bộ tộc"
+ tribes_estate_desc: "Đẳng cấp này đại diện cho các bộ tộc và thị tộc khác nhau hiện diện trong [country|e] của ta. Theo truyền thống, họ được tổ chức thành các nhóm dòng dõi và thân tộc, phân bố phần lớn ở nông thôn. Các nhóm này sống và làm việc theo cách rất đa dạng, và khoảng cách cùng sự độc lập tương đối của họ khỏi các trung tâm quyền lực chính khiến họ khó cai trị. Phong tục độc đáo cũng thường khiến họ nổi tiếng là những chiến binh đáng sợ, khó lường.\n$estate_common_crown_ending$"
+ cossacks_estate: "Người Cossack"
+ cossacks_estate_desc: "Đẳng cấp này đại diện cho các nhóm người [ShowCultureName('cossack_culture')] hiện diện trong [country|e] của ta. Được tổ chức thành các nhóm bán du mục và bán quân sự, họ sống ở vùng rìa của các quốc gia khác, nhưng có thể được thuyết phục phục vụ trung thành và phát huy lớn lao nếu có đủ động lực phù hợp.\n$estate_common_crown_ending$"
+ estate_common_crown_ending: "Nói chung, tốt hơn là đẳng cấp $crown_estate$ nên có nhiều quyền lực hơn các đẳng cấp khác."
+ ESTATE_PRIVILEGE_WHY: "#T Khả dụng#!\nĐặc quyền này khả dụng vì:\n$WHY$"
+ 
+ 
+ crown_estate_holy_order: "Hội đồng Dòng tu"
+ crown_estate_republic: "Cộng hòa"
+ crown_estate_brethren: "Huynh đệ"
+ crown_estate_derbfine: "Derbfine"
+ crown_estate_clan: "Thị tộc"
+ crown_estate_kronan: "Kronan"
+ crown_estate_kruna: "Kruna"
+ crown_estate_korona: "Korona"
+ crown_estate_krona: "Krona"
+ 
+ 
+ clergy_estate_holy_order: "Fratres"
+ clergy_estate_prest: "Prästeståndet"
+ clergy_estate_maori: "Tohunga"
+ clergy_estate_prelates: "Hàng Giáo phẩm"
+ clergy_estate_clerge: "Clergé"
+ clergy_estate_chaplains: "Tuyên úy"
+ clergy_estate_pastors: "Mục sư"
+ clergy_estate_ulama: "'Ulamā'"
+ clergy_estate_kahenat: "Kahenat"
+ clergy_estate_teopixque: "Teōpixqueh"
+ clergy_estate_kler: "Kler"
+ clergy_estate_kleriki: "Kleriki"
+ clergy_estate_brahmin: "Brāhmaṇa"
+ clergy_estate_granthis: "Granthis"
+ clergy_estate_bateren: "Bateren"
+ clergy_estate_souryo: "Sōryo"
+ clergy_estate_kaminchu: "Kaminchu"
+ clergy_estate_shona: "Mhondoro"
+ clergy_estate_greek: "Klêros"
+ clergy_estate_tohunga: "Tohunga"
+ clergy_estate_dukhovenstvo: "Dukhovenstvo"
+ clergy_estate_klir: "Klir"
+ clergy_estate_clerecia: "Clerecía"
+ clergy_estate_duchowienstwo: "Duchowieństwo"
+ clergy_estate_dvasininkai: "Dvasininkai"
+ clergy_estate_geestelijken: "Geestelijken"
+ clergy_estate_ah_kinoob: "Ah K'ino'ob"
+ 
+ 
+ nobles_estate_holy_order: "Hiệp sĩ Dòng tu"
+ nobles_estate_adeln: "Đẳng cấp quý tộc"
+ nobles_estate_maori: "Rangatiras"
+ nobles_estate_chieftains: "Thủ lĩnh"
+ nobles_estate_captains: "[ROOT.GetCountry.GetCulture.Custom('character_title_prefix_captain_plural')]"
+ nobles_estate_samurai: "Samurai"
+ nobles_estate_bushi: "Bushi"
+ nobles_estate_kuge: "Kuge"
+ nobles_estate_yukatchu: "Yukatchu"
+ nobles_estate_rangatira: "Rangatira"
+ nobles_estate_noblesse: "Giới quý tộc"
+ nobles_estate_barons: "Nam tước"
+ nobles_estate_lords: "Lãnh chúa"
+ nobles_estate_lairds: "Lairds"
+ nobles_estate_uchelwyr: "Uchelwyr"
+ nobles_estate_patricians: "Quý tộc Thành thị"
+ nobles_estate_patriziato: "Giới thân hào thị dân"
+ nobles_estate_znat: "Giới quý tộc"
+ nobles_estate_boyars: "Giới Boyar"
+ nobles_estate_szlachta: "Szlachta"
+ nobles_estate_almohads: "Almohads"
+ nobles_estate_bajorai: "Bajorai"
+ nobles_estate_makuannent: "Giới quý tộc"
+ nobles_estate_pipiltin: "Pīpiltin"
+ nobles_estate_vlastela: "Giới quý tộc"
+ nobles_estate_bolyari: "Giới Boyar"
+ nobles_estate_plemstvo: "Giới quý tộc"
+ nobles_estate_yangban: "Yangban"
+ nobles_estate_amir: "'Umarā'"
+ nobles_estate_kshatriya: "Kṣatriya"
+ nobles_estate_ghazi: "Ghazi"
+ nobles_estate_mankari: "Mānkari"
+ nobles_estate_nair: "Nair"
+ nobles_estate_greek: "Dynatoí"
+ nobles_estate_hawaii: "Ali'i"
+ nobles_estate_ricahombria: "Đại quý tộc"
+ nobles_estate_adel: "Giới quý tộc"
+ nobles_estate_almehenoob: "Almeheno'ob"
+ nobles_estate_dzayya_yya: "Dzayya yya"
+ 
+ burghers_estate_borgarstanden: "Borgarståndet"
+ burghers_estate_maori: "Ringa Toi"
+ burghers_estate_commissioners: "Ủy viên"
+ burghers_estate_smugglers: "Kẻ buôn lậu"
+ burghers_estate_cittadini: "Cittadini"
+ burghers_estate_traders: "Thương nhân"
+ burghers_estate_burgesses: "Đại biểu Thành thị"
+ burghers_estate_bourgeoisie: "Giai cấp tư sản"
+ burghers_estate_wangara: "Wangara"
+ burghers_estate_naggade: "Naggade"
+ burghers_estate_pochteca: "Pōchtēcah"
+ burghers_estate_mestanstvo: "Meštanstvo"
+ burghers_estate_grazhdani: "Grazhdani"
+ burghers_estate_mescanstvo: "Meščanstvo"
+ burghers_estate_jungin: "Jungin"
+ burghers_estate_vaishya: "Vaiśya"
+ burghers_estate_chounin: "Chōnin"
+ burghers_estate_greek: "Astoí"
+ burghers_estate_kaihoko: "Kaihoko"
+ burghers_estate_horodiany: "Horodiany"
+ burghers_estate_meschanstvo: "Meschanstvo"
+ burghers_estate_burguesia: "Burguesía"
+ burghers_estate_mieszczanstwo: "Mieszczaństwo"
+ burghers_estate_miestieciai: "Miestiečiai"
+ burghers_estate_burgerij: "Burgerij"
+
+ peasants_estate_buccaneers: "Hải tặc"
+ peasants_estate_yeomanry: "Tầng lớp Tiểu nông"
+ peasants_estate_bondestandet: "Đẳng cấp nông dân"
+ peasants_estate_commons: "Thứ dân"
+ peasants_estate_gebbar: "Gebbar"
+ peasants_estate_macehualtin: "Mācēhualtin"
+ peasants_estate_sebri: "Sebri"
+ peasants_estate_selyani: "Selyani "
+ peasants_estate_sleherniki: "Sleherniki"
+ peasants_estate_sangmin: "Sangmin"
+ peasants_estate_sudra: "Śūdra"
+ peasants_estate_noumin: "Nōmin"
+ peasants_estate_greek: "Ágroikoi"
+ peasants_estate_prostoliud: "Prostoliud"
+ peasants_estate_krestyanstvo: "Krestyanstvo"
+ peasants_estate_petit_peuple: "Petit Peuple"
+ peasants_estate_comun: "Común"
+ peasants_estate_chlopstwo: "Chłopstwo"
+ peasants_estate_valstieciai: "Valstiečiai"
+ peasants_estate_boeren: "Boeren"
+ peasants_estate_tay_nuu: "Tay ñuu"
+ 
+ dhimmi_estate_arabic: "Ḏimmī"
+ dhimmi_estate_turkish: "Zimmî"
+ dhimmi_estate_persian: "Zemmī"
+ dhimmi_estate_malay: "Dzimmi"
+ dhimmi_estate_urdu: "Zimmī"
+
+ tribes_estate_gaelic: "Thị tộc"
+ tribes_estate_qizilbash: "$qizilbash$"
+ tribes_estate_barbaroi: "Bárbaroi"
+ tribes_estate_plemena: "Plemena"
+ tribes_estate_chibaloob: "Ch'ibalo'ob"
+
+ #
+ formal_guilds: "Các phường hội chính thức"
+ formal_guilds_desc: "Các liên minh và hội đoàn thương nhân đã tồn tại một cách rời rạc suốt chiều dài lịch sử đất nước ta. Tuy nhiên, ta có thể chọn thu phục những thương nhân mạnh nhất khắp các thị trường của mình bằng cách chính thức hóa sự tham gia của họ vào một tổ chức tập trung và được công nhận chính thống. Đặc quyền này chắc chắn sẽ ảnh hưởng đến cả chính sách đối ngoại và đối nội của ta."
+ trade_monopolies: "Độc quyền thương mại"
+ trade_monopolies_desc: "Trao quyền mua bán độc quyền đối với hàng hóa thương mại của ta cho những thương nhân mạnh nhất trong nước sẽ làm gia tăng đáng kể ảnh hưởng của các thương nhân lỗi lạc nhất. Chính sách này sẽ ảnh hưởng đến thái độ của quốc gia ta đối với thương nhân ngoại quốc."
+ control_over_monetary_policy: "Quyền kiểm soát chính sách tiền tệ"
+ control_over_monetary_policy_desc: "Tài chính quốc gia là vấn đề trọng đại khi ta nỗ lực cải thiện và hoàn thiện sổ sách. Có lẽ sẽ là ý hay nếu giao phó nhiệm vụ này cho những thành viên giàu có của xã hội, và đổi lại họ được giảm thuế đối với hàng hóa và tài sản của mình."
+ building_rights: "Quyền xây dựng"
+ building_rights_desc: "Phát triển các khu định cư và thành phố là một việc tốn kém. Bằng cách ban quyền xây dựng cho dân cư địa phương, cuối cùng ta sẽ giảm được tổng chi phí của việc phát triển. Tuy nhiên, trao cho dân chúng một ưu đãi như vậy sẽ làm tăng đáng kể ảnh hưởng của họ."
+ burghers_royal_burgh_commissioners: "Ủy viên Thành trấn Hoàng gia"
+ burghers_royal_burgh_commissioners_desc: "Các Ủy viên Thành trấn Hoàng gia, đại diện cho các thành trấn được [ShowEstateTypeName('crown_estate')] cấp hiến chương của [GetCountry('SCO').GetName], thường xuyên họp lại để bảo vệ đặc quyền, điều tiết thương mại và cố vấn cho người cai trị đất nước. Thông qua quyền lực tập thể của họ trong Hội nghị các Thành trấn Hoàng gia, họ đảm bảo rằng các cộng đồng thương mại của [GetCountry('SCO').GetNameWithNoTooltip] vẫn thiết yếu cho sự cai trị, kinh tế và luật pháp, đóng vai trò đối trọng với quyền lực của $nobles_estate$ và [ShowEstateTypeName('clergy_estate')]."
+ burghers_land_rights: "Quyền đất đai $burghers_estate$"
+ burghers_land_rights_desc: "Luật về sở hữu đất đai gần đây là chủ đề tranh luận nảy lửa tại triều đình. Ta sẽ mở rộng quyền sở hữu đất đai của [ShowEstateTypeName('burghers_estate')] ta, với mục đích khiến các phường hội hành chính khác nhau tuân thủ nhiều hơn để đổi lấy việc được trao nhiều quyền lực hơn."
+ commercial_advisory_council: "Hội đồng cố vấn thương mại"
+ commercial_advisory_council_desc: "Thương mại là sinh mạch của nền kinh tế ta. Vì vậy, ta phải đảm bảo rằng nguyên thủ quốc gia được hỗ trợ chỉ bởi những cá nhân tài năng và am hiểu nhất, thạo về thương mại đường biển và đường bộ. Điều này sẽ mang lại lợi ích cho năng lực thương mại của ta trong nước và ngoài nước."
+ building_roads_rights: "Quyền xây dựng đường sá"
+ building_roads_rights_desc: "Cho phép các [ShowEstateTypeName('burghers_estate')] giàu có phát triển cơ sở hạ tầng của ta bằng cách dựng nên [roads|e], mang lại lợi ích cho cả nền kinh tế đang không ngừng mở rộng của ta và cho chính các thương nhân."
+
+ clergy_literacy_rights: "Quyền học vấn tôn giáo"
+ clergy_literacy_rights_desc: "Tôn giáo ta có nhiều tác phẩm văn học liên quan chứa đựng các thực hành, đạo đức và nguyên tắc của đức tin. [ShowEstateTypeName('clergy_estate')] của ta nên được tiếp cận vô hạn với con chữ để nghiên cứu các kinh sách thánh của đức tin ta."
+ clergy_strengthen_faith: "Đức tin được củng cố"
+ clergy_strengthen_faith_desc: "Đức tin là điều giữ dân tộc ta đoàn kết, ngay cả trong những thời khắc thử thách nhất. Nhờ nỗ lực của [ShowEstateTypeName('clergy_estate')] ta, dân tộc ta đã trỗi dậy từ thử thách gần nhất đây với niềm tin không lay chuyển và lòng sùng đạo hơn trước!"
+ clergy_lecture_oaths: "Lời thề giảng dạy"
+ clergy_lecture_oaths_desc: "Các đại học cổ xưa của ta nổi tiếng đào tạo nên những trí thức có ảnh hưởng nhất trong vùng, vì vậy chúng phải được bảo vệ và kiểm soát. Các học viên tốt nghiệp được thề sẽ không bao giờ giảng dạy bên ngoài tường thành của các trung tâm học vấn này."
+ clergy_enforced_unity: "Ép buộc thống nhất tôn giáo"
+ clergy_enforced_unity_desc: "Đất nước ta là nơi cư trú của nhiều người với nhiều niềm tin khác nhau, và sự cùng tồn tại ngày càng khó khăn, kéo theo làm suy yếu chính quyền ta. Ta phải thực thi quy tắc rằng thần dân của ta chỉ được thực hành Quốc giáo của ta để dẹp bỏ sự chia rẽ này — và để củng cố quyền lực ta."
+ clergy_military_orders: "Dòng tu quân sự"
+ clergy_military_orders_desc: "Các Dòng tu quân sự được lập ra sau khi các cuộc Thập tự chinh bắt đầu, như một phương thức dung hòa kỷ luật và lòng sùng đạo của các tu sĩ với kỹ năng và kinh nghiệm chiến đấu của các hiệp sĩ. Chúng lan rộng khắp Kitô giáo, nhưng các tôn giáo khác cũng phát triển các dòng tu tương tự khi chiến tranh tôn giáo."
+ clergy_land_rights: "Quyền đất đai tôn giáo"
+ clergy_land_rights_desc: "Ta đã quyết định ban cho các tín hữu quyền sở hữu đất đai tư nhân. Điều này sẽ khiến họ mạnh mẽ và có ảnh hưởng hơn, nhưng cũng cho phép sự hiện diện thường trực hơn của các bậc thánh nhân dưới trướng ta."
+ clerical_advisory_council: "Hội đồng cố vấn tôn giáo"
+ clerical_advisory_council_desc: "Ta đã quyết định lập một hội đồng cố vấn, hoàn toàn gồm các [ShowEstateTypeName('clergy_estate')] thánh thiện. Điều này sẽ khiến họ có ảnh hưởng hơn, nhưng cũng dễ dãi hơn, vì họ có thể bày tỏ tâm tư trực tiếp với ta và thấy lợi ích của mình được thỏa mãn."
+ clergy_powerful_dioceses: "Các giáo phận mạnh mẽ"
+ clergy_powerful_dioceses_desc: "Việc cai quản lãnh thổ ta nằm trong tay nhà nước. Tuy nhiên, tổ chức của [ShowEstateTypeName('clergy_estate')] không theo hệ thống tỉnh của ta. Thay vào đó, họ tự tổ chức thành các Giáo phận, có quyền lực và ảnh hưởng đáng kể lên nội bộ đất nước ta."
+ 
+ nobles_offensive_military_doctrine: "Học thuyết quân sự tiến công"
+ nobles_offensive_military_doctrine_desc: "[ShowEstateTypeName('nobles_estate')] của ta nghiêng về chiến thuật quân sự hung hãn, tin rằng tấn công là phòng thủ tốt nhất. Các chỉ huy và binh sĩ của họ có xu hướng hành động táo bạo, dứt khoát, tìm cách nhanh chóng tiêu diệt kẻ thù ta."
+ nobles_land_rights: "Quyền đất đai"
+ nobles_land_rights_desc: "Đây là những đặc quyền mà [ShowEstateTypeName('nobles_estate')] của ta được hưởng trên những vùng đất họ cai quản cùng cư dân sinh sống tại đó. Trong số những quyền ấy, $nobles_estate$ thường có thể thu thuế từ [ShowEstateTypeName('peasants_estate')] cư ngụ trên đất của họ, trưng tập dân cư thành quân trưng tập hoặc tự mình xét xử. Những thái ấp này thường được truyền từ đời này sang đời khác."
+ auxilium_et_consilium: "Auxilium et Consilium"
+ auxilium_et_consilium_desc: "[ShowEstateTypeName('nobles_estate')] được hưởng nhiều đặc quyền, song đồng thời cũng phải thực hiện nghĩa vụ đối với lãnh chúa của mình. Họ phải cung cấp quân đội — #italic auxilium#! — và duy trì các công sự cùng cơ sở hạ tầng trên những vùng đất mình cai quản. Ngoài ra, họ còn phải đưa ra lời cố vấn — #italic consilium#! — khi được lãnh chúa yêu cầu."
+ noble_serfdom_rights: "Chế độ nông nô do $nobles_estate$ kiểm soát"
+ noble_serfdom_rights_desc: "Trong số những quyền mà [ShowEstateTypeName('nobles_estate')] nắm giữ đối với [ShowEstateTypeName('peasants_estate')] trên đất đai của mình, họ có thể thu thuế, trưng tập dân cư và thực thi quyền xét xử khi cần thiết. Những người nông dân sống dưới chế độ này trở thành nông nô và thường bị ràng buộc với mảnh đất mà họ canh tác."
+ noble_fortification_licenses: "Giấy phép xây công sự"
+ noble_fortification_licenses_desc: "Một hệ quả của chế độ phong kiến ta là sự gia tăng số lượng lâu đài và pháo đài do [ShowEstateTypeName('nobles_estate')] xây dựng như một phương thức gia tăng quyền lực và thẩm quyền của họ. Điều đó còn gây ảnh hưởng xa hơn lên xã hội ta, vì $nobles_estate$ có thể củng cố vị thế và tăng cường phòng thủ trong các lãnh địa thừa kế của họ."
+ noble_marriage_rights: "Quyền hôn phối vương thất"
+ noble_marriage_rights_desc: "[ShowEstateTypeName('nobles_estate')] của đất nước ta được coi là ngang hàng với các nhà cai trị của ta. Vì vậy, họ đủ điều kiện kết hôn với hoàng tộc, qua đó gia tăng ảnh hưởng và quyền lực của họ tại triều đình cũng như trong chính quyền."
+ noble_leaders_only: "Chỉ $nobles_estate$ làm thủ lĩnh"
+ noble_leaders_only_desc: "[ShowEstateTypeName('nobles_estate')] của ta tin rằng họ là những người duy nhất có khả năng lãnh đạo đạo quân và hạm đội ta, do các sự kiện trong quá khứ. Tuy nhiên, điều này khiến các đẳng cấp khác bất bình, những người cho rằng $nobles_estate$ là những kẻ ngạo mạn và ngu muội."
+ banal_lordship: "Quyền ban lệnh của lãnh chúa"
+ banal_lordship_desc: "Hình thức thống trị lãnh địa này phát triển dưới chế độ phong kiến và dựa trên 'ban', tức thẩm quyền của một lãnh chúa trong việc ra lệnh cho tá điền của mình, ban lệnh và trừng phạt họ. Điều này khiến [ShowEstateTypeName('nobles_estate')] có nhiều quyền lực hơn trong lãnh địa của mình, vì họ là những người thi hành công lý trong lãnh thổ mình và cũng có thể thu thuế từ [ShowEstateTypeName('peasants_estate')] đối với phần lớn hoạt động kinh tế của họ."
+ primacy_of_nobility: "Vị thế đứng đầu của $nobles_estate$"
+ primacy_of_nobility_desc: "[ShowEstateTypeName('nobles_estate')] của đất nước ta đã chứng tỏ là đồng minh chủ chốt, vì họ hỗ trợ phần lớn các chính nghiệp của ta và là xương sống cho đạo quân ta. Vì lý do đó, họ tự coi mình ngang hàng với ta, và họ đã trở nên thiết yếu đến mức chính quyền phải tham vấn họ trước khi ra các quyết định quan trọng."
+ elaborate_court_ceremonies: "Đời sống triều đình cầu kỳ"
+ elaborate_court_ceremonies_desc: "Ta đã quyết định khiến đời sống cung đình của đất nước ta trở nên trịnh trọng cầu kỳ nhất có thể. Vì mọi nhân vật quan trọng đều được trông đợi hầu cận người cai trị của ta tại kinh đô, điều này hạn chế việc $nobles_estate$ âm mưu chống lại ta, nhưng cái giá phải trả là rất đắt."
+ tysiatskii_privilege: "Chức Tysiatskii"
+ tysiatskii_privilege_desc: "Tysiatskii là các thủ lĩnh quân sự được tuyển chọn từ các Boyar. Trong khi ở các quốc gia khác trách nhiệm của họ chủ yếu là chỉ huy binh sĩ, Chức Tysiatskii của ta còn đảm nhiệm các chức năng bổ sung như đại diện của [ShowEstateTypeName('peasants_estate')], như thẩm phán trong thương đình, và như người giám sát công sự của ta."
+ the_ryad_privilege: "Khế ước Ryad"
+ the_ryad_privilege_desc: "$the_ryad_privilege$ là tên gọi của khế ước ký kết giữa các Boyar và nhà nước. Nó bảo vệ lợi ích và quyền lực của các Boyar, đồng thời xác định trách nhiệm và quyền lợi của Vương công."
+ bashtinas_and_pronijas_grants: "Baština Grants"
+ bashtinas_and_pronijas_grants_desc: "The system of land grants for our elites is inspired by the Byzantine system of #italic Pronoias#!. It grants them a grand array of privileges and obligations on behalf of their domains when it comes to administering the lands leased to them by the government."
+ zupa_districts: "Župa Districts"
+ zupa_districts_desc: "The compartmentalization and division of our society is detailed in the various legal frameworks that surround our administrative branch. The most important aspect of our society and bureaucracy is the division of our provinces into Župa districts, aimed at improving how local affairs are handled."
+ vlastele_krayishnik: "Krajiška Vlastela"
+ vlastele_krayishnik_desc: "Our borderlands must be safely guarded at all times. To that end, the system of #italic krajine#! splits our frontiers into well-administered districts under the command of local lords, known as #italic Krajiška Vlastela#!, who are in charge of maintaining and protecting the people of their provinces."
+ feudal_mercenary_contracts: "Feudal Mercenary Contracts"
+ feudal_mercenary_contracts_desc: "The armies levied by our people often leave a lot to be desired. In order to protect our people and best our rivals, we must rely on foreign mercenaries, whose contracts will be managed by the elite members of our society."
+
+ tax_exemption: "Tax Exemption"
+ tax_exemption_desc: "Our faith is served by devout men and woman who dedicate their lives to the care and the spiritual well-being of our people. It is only natural that they are not forced to pay any tithe to the government."
+
+ peasants_represented_in_parliament: "Có Đại diện trong Nghị viện"
+ peasants_represented_in_parliament_desc: "Việc trao cho thường dân của ta một ghế trong nghị viện chính sẽ mang lại tiếng nói cho [ShowEstateTypeName('peasants_estate')] của đất nước ta và bảo đảm cho họ nhiều quyền lợi hơn."
+ 
+ peasants_free_peasantry: "Thường dân được Tự do Đi lại"
+ peasants_free_peasantry_desc: "Con người là tài sản quý giá nhất của mọi quốc gia. Không có họ, nạn đói và bất hòa sẽ trở thành thông lệ. Tuy nhiên, giới tinh hoa chỉ xem họ là vật sở hữu — là của cải để tích trữ trên những vùng đất chiếm hữu bất chính của mình!\nBằng việc trao quyền tự do đi lại cho quần chúng, ta sẽ giúp họ một lần nữa nắm quyền định đoạt số phận mình, cho phép họ rời bỏ đất đai của những chủ nhân cũ và chuyển đến những cánh đồng mới màu mỡ hơn."
+ peasant_owns_their_food: "Means of Production"
+ peasant_owns_their_food_desc: "The upper classes are vultures, devouring the fruits of hard peasant labor and contributing nothing in return. By seizing the means of production, we will place the future of our nation and its people in our own hands!"
+ peasants_fewer_levies: "Giảm Quân trưng tập"
+ peasants_fewer_levies_desc: "[ShowEstateTypeName('peasants_estate')] là huyết mạch của quốc gia ta. Họ nuôi sống dân chúng, chế tạo vật liệu cho các công trình và sản xuất hàng hóa mà [ShowEstateTypeName('burghers_estate')] của ta đem buôn bán.\nMặc dù chiến tranh là thời kỳ đầy gian khổ đối với quốc gia, ta vẫn phải nỗ lực giữ [ShowEstateTypeName('peasants_estate')] tránh xa chiến cuộc nếu muốn ngăn chặn nạn đói và sự suy sụp kinh tế sau chiến tranh."
+ peasants_yeomanry: "Yeomanry"
+ peasants_yeomanry_desc: "Những điền chủ tự do sở hữu những mảnh đất nhỏ được hưởng các quyền đặc biệt, đổi lại họ phải đảm nhận một số trách nhiệm vốn thuộc về giới tiểu quý tộc, trong đó có việc đáp ứng những yêu cầu cao hơn về bảo vệ vương quốc."
+ creaghts_privilege: "Creaghts"
+ creaghts_privilege_desc: "Many of the lower classes belong to pastoral #italic creaghts#!, bands of nomadic herders. They migrate seasonally to fresh grazing lands, and are named for the temporary dwellings they build as they move from place to place. As they are not tied to specific land, they exist outside any feudal structure."
+ coign_and_livery_privilege: "Coign and Livery"
+ coign_and_livery_privilege_desc: "This system, also known as #italic bonnacht#!, requires that our lesser chieftains must billet our loyal soldiers in their own holdings at their own expense."
+ peasants_allowed_weapons_privilege: "Dân binh"
+ peasants_allowed_weapons_privilege_desc: "Thường dân được phép giữ vũ khí của mình, nhưng phải sử dụng chúng khi được triệu tập phục vụ trong quân trưng tập."
+ gradozadanje_and_gradobljudenlje_rights: "Gradozidanije and Gradobljudenije"
+ gradozadanje_and_gradobljudenlje_rights_desc: "Our domain is home to many fortifications and formidable strongholds. The maintenance expenses and garrisoning of these emplacements have been entrusted to the local population and townspeople."
+ peasants_autonomous_villages: "Làng tự trị"
+ peasants_autonomous_villages_desc: "Tại các làng quê thuộc quốc gia ta, có một câu ngạn ngữ: 'Luật lệ của quân vương chỉ có hiệu lực đến cổng làng.' Dân cư tại những khu dân cư ấy tự tổ chức và điều hành công việc của mình, độc lập với chính quyền trung ương."
+
+ clergy_protected_faith: "Đức tin được bảo hộ của giới tôn giáo"
+ clergy_protected_faith_desc: "Nam nữ thánh thiện đã nhận được Quyền Bảo hộ Tôn giáo và do đó được miễn trừ mọi nỗ lực cải đạo từ nhà nước."
+ burghers_protected_faith: "Đức tin được bảo hộ của giới giàu có"
+ burghers_protected_faith_desc: "Các thành viên giàu có của xã hội ta đã nhận được Quyền Bảo hộ Tôn giáo và do đó được miễn trừ mọi nỗ lực cải đạo từ nhà nước."
+ nobles_protected_faith: "Đức tin được bảo hộ của giới tinh hoa"
+ nobles_protected_faith_desc: "Giới tinh hoa đã nhận được Quyền Bảo hộ Tôn giáo và do đó được miễn trừ mọi nỗ lực cải đạo từ nhà nước."
+ peasants_protected_faith: "Đức tin được bảo hộ của dân thường"
+ peasants_protected_faith_desc: "Dân thường đã nhận được Quyền Bảo hộ Tôn giáo và do đó được miễn trừ mọi nỗ lực cải đạo từ nhà nước."
+ reduced_from_military_obligations: "Nghĩa vụ quân sự giảm bớt"
+ reduced_from_military_obligations_desc: "Để đổi lấy lòng trung thành của họ với chính quyền trung ương, ta có thể giảm hoặc bãi bỏ nghĩa vụ quân sự cho những người sống cuộc đời đức tin trong vòng tay thần thánh."
+
+ office_of_the_sankar_zouma_privilege: "Office of the Sankar-Zouma"
+ office_of_the_sankar_zouma_privilege_desc: "The Sankar-Zouma is a prestigious office granted to the [GetCountry('MAL').GetGovernment.GetEstateName('nobles_estate')] by the highest authority in the land. Its role, much like the Farima-Soura, revolves around exercising authority along all trade routes across the southern border."
+
+ office_of_the_farima_soura_privilege: "Office of the Farima-Soura"
+ office_of_the_farima_soura_privilege_desc: "Charged with guarding the northern border, the Farima-Soura monitors traffic across the Saharan border, and oversees the safety and swift passage of all mercantile traffic in and out of our borders."
+ 
+ liberum_veto: "Liberum Veto"
+ liberum_veto_desc: "This introduces the requirement for unanimous voting in the $country_flavor_parliament_sejm$. Any noble could stop any vote or legislation by standing up and shouting #italic Sisto activitatem!#! ('I stop the activity!') in Latin, or #italic Nie pozwalam!#! ('I do not allow!') in Polish."
+
+ visconti_city_states: "Visconti City States"
+ visconti_city_states_desc: "The [GetCountry('MLO').GetLongName] under the Visconti family is marked by a fractured and decentralized state. Different prominent members of the Visconti house, including Azzone, Gian Galeazzo, and Bernabò, vie for supremacy through various tactics such as alliances, betrayals, and military campaigns. This constant power struggle constantly weakens the central authority of the [GetCountry('MLO').GetLongNameWithNoTooltip] and contribute to a state of instability and fragmentation in the region."
+
+ milanese_cloth_guilds_privileges: "Milanese Cloth Guilds"
+ milanese_cloth_guilds_privileges_desc: "Our valuable cloth industry rests upon the shoulders of the finest craftsmen in all of [ShowRegionName('italy_region')]. By entrusting their regulations and production lines to our [ShowEstateTypeName('burghers_estate')], we will attain record profits and productivity at the minor cost of granting our merchant guilds some influence."
+
+ novgorod_ivans_hundred: "Ivan's Hundred"
+ novgorod_ivans_hundred_desc: "The heads of the Ivan's Hundred, our local merchant guild, are permanent members of the commerce court of [ShowLocationName('novgorod')] and the ruling council of the Novgorod Republic. With their political presence and the agreements they have made with the [ShowEstateTypeName('nobles_estate')], our nation will surely enjoy continued, successful trade."
+ 
+ ordinance_of_laborers: "Ordinance of Laborers"
+ ordinance_of_laborers_desc: "To the great dismay of the lowborn, this ordinance has been passed to prevent the spiraling salary costs of the [ShowEstateTypeName('peasants_estate')], effectively fixing wages to pre-plague levels. Employers are also prevented from hiring excess workers, and it is mandatory that all those under the age of sixty must work."
+
+ masaniellos_fight: "Masaniello's Fight"
+ masaniellos_fight_desc: "The demands of Masaniello the fisherman are represented in this privilege that protects the common folk from tyrannical taxes, and cushions them in case of economic disaster."
+
+ peasants_no_poll_tax_privilege: "Miễn trừ Thuế thân"
+ peasants_no_poll_tax_privilege_desc: "Sau cuộc khởi nghĩa của Wat Tyler, thứ thuế thân mang tính trừng phạt đã bị bãi bỏ, đồng thời triều đình đưa ra cam kết rằng sắc thuế ấy sẽ không bao giờ được tái áp dụng."
+
+ land_owning_farmers: "Land-Owning Peasants"
+ land_owning_farmers_desc: "[GetCountry('SWE').GetAdjective] peasants hold a uniquely strong position compared to their peers in much of feudal [ShowContinentName('europe')]. They own their land outright, pay taxes directly to the crown, and often have a voice in local assemblies, giving them a degree of autonomy and legal protection. These farmers were not serfs; many are armed and serve in levies. Their rights are rooted in ancient customary law, and their relative independence is a foundational element of Swedish rural society."
+ 
+ #Frankokratia
+ lat_compromise_with_greek_populace: "Compromise with the [ShowCultureNameWithNoTooltip('greek_culture')] people"
+ lat_compromise_with_greek_populace_desc: "While the ruling Crusader elite may still wield great influence, some of the remaining [ShowCultureName('greek_culture')] families still wield considerable power of their own. Finding a compromise between the ruling and formerly powerful elite would be the best way to build a stable rule in [ShowScriptedGeographyName('greece_geography')]."
+ lat_latin_crusader_elite: "Crusader Elite"
+ lat_latin_crusader_elite_desc: "While the fall of the Latin empire may have splintered the crusader $nobles_estate$, they still maintain a powerful force throughout [ShowScriptedGeographyName('greece_geography')] that cannot be ignored."
+ 
+
+#Aragon
+ general_privilege: "General Privilege of [GetCountry('ARA').GetNameWithNoTooltip]"
+ general_privilege_desc: "The General Privilege is a list of deals and laws that compels the monarch to guarantee traditional nobiliary rights and to ask for the parliament's permission before declaring war."
+ union_privilege: "Privilege of the Union"
+ union_privilege_desc: "Despite resistance from the [ShowEstateTypeName('crown_estate')], the #italic 'Union of Aragon'#! has forced this set of agreements into law. It provides extensive rights to the $ARA_ADJ$ [ShowEstateTypeName('nobles_estate')] and the city-dwelling people at the expense of the ruler's traditional powers."
+ justicia_de_aragon: "Justicia de Aragón"
+ justicia_de_aragon_desc: "Justicia de Aragón is a powerful legal and judicial office in the [GetCountry('ARA').GetLongName], established to uphold regional laws, mediate disputes, and protect the rights of subjects against royal overreach."
+ formalized_oath: "Formalized Oath of Loyalty"
+ formalized_oath_desc: "The monarchy is bound by a formalized agreement that requires the rights and freedoms of the estates to be recognized and upheld before an oath of loyalty can be sworn."
+ 
+#Ethiopia
+ double_sabbath: "Both Days Sabbath"
+ double_sabbath_desc: "Contrary to the mainstream doctrine, the ancient tradition of our people has been observing both the seventh-day Sabbath on Saturdays and the Lord's Day on Sundays. This privilege codifies those customs into law and protects the peasantry from persecution."
+
+#Florence
+ signoria_council: "Signoria Council"
+ signoria_council_desc: "The Signoria of [GetCountry('FLO').GetName] is the name of the council of nine that governs the city, its members taken from the different guilds. Every two months, a lottery is held to reelect the council members. This constant shuffling ensures that the interests of the Republic prevail over personal ones. The fact all its members come from the guilds, though, makes it so that the same families are always the ones in charge."
+ florence_guilds: "[GetCountry('FLO').GetNameWithNoTooltip] Guilds"
+ florence_guilds_desc: "The different artisans and merchants of [GetCountry('FLO').GetName] traditionally are associates in different guilds. This ensures not only a high standard of quality for the products, but also avoids breeding unfair competition. However, the power and influence these guilds hold as a result is undeniable.\n\nThis unlocks the [law|e] [ShowLawName('guilds_of_florence')]."
+ arte_della_lana: "Arte della Lana"
+ arte_della_lana_desc: "The #italic Arte della Lana#! — the Wool Guild — is one of the most powerful of the seven major guilds of [GetCountry('FLO').GetName], controlling every stage of the wool trade from the purchase of raw fleece to the sale of finished cloth. Its membership encompasses merchants, dyers, weavers, and finishers, all bound by strict quality standards enforced by guild inspectors. Granting formal recognition to the Arte entrenches the influence of the merchant class and ensures that [GetCountry('FLO').GetNameWithNoTooltip]'s reputation for fine cloth remains unmatched across the continent."
+
+#Korea
+ scholar_officials: "Scholar Officials"
+ scholar_officials_desc: "Our elite class is composed of wise government officials and politicians who gained their enviable positions by proving their knowledge in the national examinations.\nThe families of these officials may maintain their privileged status as long as they produce at least one official every three generations."
+ petty_bureaucracy: "Petty Bureaucracy"
+ petty_bureaucracy_desc: "The main bureaucratic corps of our country is made up of highly educated specialists and administrators who manage the daily tasks and support the structure of the government."
+
+#Papacy
+
+ powerful_italian_families: "Powerful [ShowCultureGroupNameWithNoTooltip('italian_group')] Families"
+ powerful_italian_families.tt: "Our Capital is NOT in the Region of [ShowRegionNameWithNoTooltip('italy_region')]"
+ powerful_italian_families_desc: "The anarchy and disobedience in the city of [ShowLocationName('rome')] and the other [ShowCultureGroupName('italian_group')] estates greatly increased after the [GetCountry('PAP').GetGovernment.GetRulerTitle] moved the court to [ShowLocationName('avignon')]. Now those territories are under the control of powerful Italian families such as the Colonna and [ShowDynastyName('orsini_dynasty')], who are almost completely independent of the [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+
+ french_cardinals: "[ShowCultureGroupNameWithNoTooltip('french_group')] Cardinals"
+ french_cardinals_desc: "Since the death of [GetCharacter('pap_boniface_viii').GetName] and the court's relocation to [ShowLocationName('avignon')], most of the cardinals flocking to it are [ShowCultureGroupName('french_group')] and under the influence of the [GetCountry('FRA').GetGovernment.GetRulerTitle] of [GetCountry('FRA').GetName], whose grip on the [GetCountry('PAP').GetName] will not allow a return to [ShowLocationName('rome')]."
+
+ cardinal_lead_guilds: "Cardinal-Lead Guilds"
+ cardinal_lead_guilds_desc: "Guilds and other associations of merchants and tradesmen are a necessary evil. By putting a pious cardinal in charge of them, we will ensure that no organization will stray from the path of God, and that the sin of greed will not cloud the minds of our [ShowEstateTypeName('burghers_estate')]."
+
+#Kanem Bornu 
+
+ kbo_kaigama: "Kaigama"
+ kbo_kaigama_desc: "The Kaigama is the governor of our Southern territories and the chief of the army. With power, vigor, and tremendous influence, [ShowEstateTypeName('nobles_estate')] who hold this title have at times even played the role of king-makers, as they may decide who shall rule."
+
+ kbo_yerima: "Yerima"
+ kbo_yerima_desc: "The Yerima is the governor of our Northern territories and in charge of levying able-bodied fighters to form the lower castes of our armed forces. While not enjoying as much influence as the Kaigama, we may yet come to rely on what sway the Yerima does have when recruiting soldiers, since we continue to struggle against exterior and interior foes alike."
+
+ kbo_lake_chad_trade_privilege: "Control of [ShowLocationNameWithNoTooltip('lake_chad')]"
+ kbo_lake_chad_trade_privilege_desc: "Across the shores of [ShowLocationName('lake_chad')], our [ShowEstateTypeName('burghers_estate')] interact and exchange goods with a multitude of folk from faraway lands. This volume of commerce, fully under our control, is the lifeblood of our economy and the foundation of our national stability."
+
+ kbo_serfdom_economy: "Serfdom Economy"
+ kbo_serfdom_economy_desc: "Our empire was built on the backs of our conquered enemies. The flow of forced labor within our nation is a cornerstone of our economy, with frequent raids and conquests further fueling our wealth and power."
+
+ amenokal_salt_traders: "Amenokal Salt Traders"
+ amenokal_salt_traders_desc: "Seasoned veterans of Saharan trade, these individuals oversee and drive the caravans of [ShowGoodsName('salt')] that traverse the inhospitable deserts."
+
+ kbo_cima: "Cima Fiefs"
+ kbo_cima_desc: "As a reward for their victories on the battlefield, we grant frontier territories to our military commanders. This helps to solidify their loyalty to us, and improves the influence our capital has over our distant borderlands."
+
+ clergy_religious_state: "Religious Administration"
+ clergy_religious_state_desc: "By making matters of religion our foremost priority, we shall forge our nation into a more cohesive whole."
+ 
+ clergy_papal_emissary: "Papal Emissary"
+ clergy_papal_emissary_desc: "The legates and other emissaries of the [GetCountry('PAP').GetGovernment.GetRulerTitle] are most welcome in our territory. Moreover, we shall also commit to obeying their judgment, and to never interfere in relations between our local [ShowEstateTypeName('clergy_estate')] and the [GetCountry('PAP').GetGovernment.GetRulerTitle]."
+
+ freedom_of_interpretation: "Freedom of Interpretation"
+ freedom_of_interpretation_desc: "The many teachings of our faith are like the cool shade underneath a great tree, where all may rest and be refreshed. Under this protective canopy of wisdom, our people are encouraged to think deeply about matters of faith, and to expand and diversify our tenets. This freedom of interpretation will allow our religion to adapt to diverse communities while yet maintaining its core principles."
+
+ expansionist_zealotry: "Expansionist Zealotry"
+ expansionist_zealotry_desc: "To wage war for our faith is the divine calling of all true believers!"
+
+ religious_diplomats: "Religious Diplomats"
+ religious_diplomats_desc: "Good diplomacy is difficult to maintain; it only takes a few simple misunderstandings for the relationship between two countries to sour completely. By sending particularly pious diplomats to our brethren in faith, we shall rely on the strength of that commonality to build fruitful, lasting political relationships."
+
+ promote_cultural_unity: "Promote Cultural Unity"
+ promote_cultural_unity_desc: "The basis of a strong and coherent society is essentially the promotion of one culture to unite all our people and protect them from foreign influences."
+
+ embellish_great_works_of_faith: "Embellish Great Works of Faith"
+ embellish_great_works_of_faith_desc: "There is no better way to display our magnanimity and strength of faith than to erect major works or architectural splendor, dedicated to the purity of divinity."
+
+# dhimmi privileges
+
+ dhimmi_land_rights: "Bảo đảm Quyền Đất đai Địa phương"
+ dhimmi_land_rights_desc: "Mái nhà của mỗi người là nơi trú ẩn của người ấy. Bằng việc bảo đảm quyền sở hữu tài sản cho những người ngoại đạo trong xã hội ta, ta sẽ thiết lập mối liên kết tin cậy giữa họ và chính quyền."
+
+ dhimmi_lighter_taxes: "Giảm nhẹ Thuế khóa"
+ dhimmi_lighter_taxes_desc: "Bí quyết để duy trì một xã hội đa tôn giáo ổn định nằm ở sự đối xử công bằng và lòng nhân ái — cụ thể hơn, là những ưu đãi thuế khóa. Bằng việc giảm nhẹ thuế khóa đối với các thần dân ngoại đạo dưới quyền cai trị của ta, ta sẽ bảo đảm lòng quy thuận của họ về sau."
+ 
+ dhimmi_military_service: "Cho phép Phục vụ Quân ngũ"
+ dhimmi_military_service_desc: "Những người ngoại đạo có đức tin đang định cư trên lãnh thổ ta rất sẵn lòng bảo vệ sinh kế và gia đình mình, nếu ta cho phép tuyển mộ họ."
+
+ dhimmi_promote_tolerance: "Thúc đẩy Khoan dung"
+ dhimmi_promote_tolerance_desc: "Dân chúng ta thường bày tỏ khát vọng xây dựng một xã hội đa dạng và khoan dung hơn. Thuận theo nguyện vọng ấy và noi gương họ, ta sẽ đối xử nhân từ với những người không theo đạo, nhằm kiến tạo sự ổn định và thịnh vượng."
+
+ dhimmi_administrative_posts: "Trao Chức vụ Hành chính"
+ dhimmi_administrative_posts_desc: "Biên cương của ta là nơi cư ngụ của nhiều người không theo quốc giáo. Các thủ lĩnh địa phương của họ mong muốn duy trì địa vị và đức tin của mình. Hợp tác với họ và tiếp thu trí tuệ của họ là con đường tự nhiên dẫn đến một nền hành chính vững mạnh."
+
+ dhimmi_traditions: "Bảo tồn Truyền thống Địa phương"
+ dhimmi_traditions_desc: "Thần dân ta đến từ nhiều nơi trên thế giới, bởi vậy có những tín ngưỡng và lối sống khác biệt. Từ những tá điền thấp kém đến những thành viên thuộc tầng lớp quý tộc cũ phải lưu lạc, tất cả đều có thể tự hào về lịch sử lâu đời và những truyền thống tốt đẹp của dân tộc mình. Tôn trọng và cho phép thực hành các phong tục đa dạng là dấu hiệu của một xã hội ưu việt và hài hòa."
+
+ dhimmi_legal_autonomy: "Tự chủ Pháp lý"
+ dhimmi_legal_autonomy_desc: "Trong lãnh thổ ta có nhiều công dân tốt không theo quốc giáo, song họ đã được hội nhập vào hệ thống pháp luật và hưởng những quyền bình đẳng với mọi người khác. Bất chấp những phản đối trước việc tiếp nhận họ, cho phép họ tham gia vào hệ thống tư pháp với tư cách người làm chứng, người giám hộ và đại diện pháp lý của cộng đồng mình sẽ càng củng cố sự ủng hộ của họ đối với quyền uy của ta."
+
+ dhimmi_promote_dhimmi_hierarchy: "Củng cố Tôn ti Địa phương"
+ dhimmi_promote_dhimmi_hierarchy_desc: "Khi ta nỗ lực duy trì thế cân bằng xã hội, các cố vấn của ta nhận thấy cần thiết phải phối hợp với đại diện của nhiều cộng đồng địa phương không theo đức tin quốc gia."
+
+ dhimmi_pact_of_umar: "Hiệp ước Umar"
+ dhimmi_pact_of_umar_desc: "Hiệp ước này xác định rõ địa vị, quyền lợi và nghĩa vụ của những “người được bảo hộ” trong lãnh địa ta, bao gồm người Kitô giáo, người Do Thái, người theo Bái Hỏa giáo và nhiều cộng đồng tín ngưỡng khác được công nhận."
+
+ dhimmi_mazalim_court: "Tòa án Maẓālim"
+ dhimmi_mazalim_court_desc: "Song song với thẩm quyền và hoạt động của bộ máy hành chính–tư pháp tôn giáo cùng các tòa án $sharia$, hệ thống Maẓālim thực thi chức năng xét xử thế tục đối với những người ngoại đạo. Nhờ đó, các thần dân [ShowEstateTypeName('dhimmi_estate')] của ta có quyền đưa vụ việc ra trước tòa, nơi họ có thể khiếu kiện những hành vi lạm quyền của quan lại và kháng nghị các phán quyết của qāḍī. Các phiên xét xử có thể diễn ra tại Cung điện Công lý (#italic dār al-'adl#!) hoặc một sảnh nghi lễ bên trong thành trì (#italic īwan kabīr#!)."
+ reduces_mazalim_court_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('mazalim_court_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
+
+#Tribes Privileges
+ local_tribal_strongholds: "Tribal Strongholds"
+ local_tribal_strongholds_desc: "The many settled tribes across the Maghreb exert great influence over the locals. To appease them and recognize their authority will help us exert control over our domain with greater ease."
+ desert_power: "Desert Power"
+ desert_power_desc: "The rural Maghreb is inhabited by countless tribal groups — the Arab #italic bedouin#! of the Banū Hilāl, the Zenata herders of the high plateaus, the Sanhaja of the western Sahara — whose loyalties have decided every dynastic succession since the eleventh century. We govern them not by direct administration but by patronage, marriage alliances, customary justice, and the occasional punitive expedition that reminds them of the central authority. This patron-tribe relationship gives the Maghrebi states a means of projecting power across vast and otherwise ungovernable territory that no European-style administrative effort could match."
+ jaysh_armies: "Jaysh Armies"
+ jaysh_armies_desc: "Organized by the local administration to perform garrison and auxiliary duties, these fighters were hired to suppress local revolts and ensure the constant flow of reinforcements into our army, while also suppressing rebellions in their home territories."
+
+ tribes_in_administration: "Nội các Bộ tộc"
+ tribes_in_administration_desc: "Các cộng đồng bộ tộc của ta là một trụ cột quan trọng của quốc gia. Việc cho phép những người sẵn lòng đóng góp vào công việc hành chính của quốc gia đảm nhiệm các chức vụ cao là điều hoàn toàn chính đáng."
+
+ tribes_land_rights: "Quyền Đất đai Bộ tộc"
+ tribes_land_rights_desc: "Mở rộng và tôn trọng quyền đất đai của các cộng đồng bộ tộc trong lãnh địa là một phương cách rất hữu hiệu để bảo đảm họ tiếp tục hợp tác với triều đình."
+
+ tribes_fosterage: "Fosterage"
+ tribes_fosterage_desc: "Bằng việc gửi thế hệ trẻ của các bộ tộc đến sống và trưởng thành trong những gia đình thuộc cộng đồng lân cận, tri thức đặc thù của họ sẽ được truyền lại, đồng thời các mối quan hệ thân tộc và liên minh giữa những cộng đồng sẽ thêm bền chặt."
+
+ tribes_manrent: "Manrent"
+ tribes_manrent_desc: "Bằng việc tham gia các khế ước phục vụ quân sự, nhiều thành viên trong cộng đồng bộ tộc của ta trở thành người phục vụ cho những gia tộc có thế lực nhất trong lãnh địa."
+
+ tribes_allow_gatherings: "Cho phép Tụ họp"
+ tribes_allow_gatherings_desc: "Các cuộc tụ họp thường kỳ của các cộng đồng bộ tộc của ta là diễn đàn thuận lợi để thảo luận chính sự, trao đổi tin tức và thương lượng việc làm ăn giữa nhiều khu dân cư trên khắp lãnh địa. Vì vậy, ta sẽ cho phép những cuộc tụ họp ấy."
+
+ tribes_creach: "Creach"
+ tribes_creach_desc: "Việc gây dựng và chăn nuôi [ShowGoodsName('livestock')] thu được qua chiến tranh và các cuộc đột kích là một phương cách hữu hiệu để bảo đảm sự thịnh vượng của các cộng đồng bộ tộc."
+
+ tribes_pasture_access: "Quyền Tiếp cận Đồng cỏ"
+ tribes_pasture_access_desc: "Bằng việc trao quyền tiếp cận đồng cỏ cho các cộng đồng bộ tộc của ta, ta có thể tận dụng hiểu biết sâu rộng của họ về việc trồng trọt và chăn nuôi [ShowGoodsName('livestock')]."
+
+ tribes_tribal_levies: "Cho phép Quân trưng tập Bộ tộc"
+ tribes_tribal_levies_desc: "Các chiến binh bộ tộc của ta nổi tiếng nhờ kinh nghiệm trận mạc. Việc đưa những chiến binh dày dạn này vào hàng ngũ quân đội sẽ giúp tăng cường sức mạnh lực lượng và củng cố hơn nữa quyền kiểm soát lãnh địa."
+
+ tribes_tribal_registry: "Mở rộng Sổ Đăng ký"
+ tribes_tribal_registry_desc: "Mặc dù các cộng đồng bộ tộc địa phương của ta phần lớn sống tách biệt với xã hội chính thống, ta vẫn cần bảo đảm họ được ghi nhận đầy đủ trong sổ đăng ký."
+
+ tribes_protected_faith: "Đức tin Bộ tộc được Bảo hộ"
+ tribes_protected_faith_desc: "Những người sinh sống tại những vùng xa xôi, hoang vu nhất trong lãnh địa đôi khi theo những đức tin khác biệt. Vì họ là những thần dân trung thành dưới quyền cai trị của ta, ta nên tôn trọng sự khác biệt về tín ngưỡng của họ."
+ 
+ tribes_respect_tribal_traditions: "Truyền thống Bộ tộc được Tôn trọng"
+ tribes_respect_tribal_traditions_desc: "Những truyền thống đặc sắc của các thành viên thuộc cộng đồng bộ tộc trong xã hội ta cần được tôn trọng và nhà nước phải có trách nhiệm gìn giữ, hỗ trợ."
+ 
+
+ #Cossacks Privileges
+ cossacks_land_rights: "Quyền Đất đai Cossack"
+ cossacks_land_rights_desc: "Người Cossack sinh sống trong những cộng đồng có cơ cấu tổ chức riêng. Bằng việc bảo đảm quyền tự trị trên lãnh thổ của họ, ta sẽ củng cố lòng trung thành của họ đối với triều đình."
+ 
+ cossacks_sanctioned_atamans: "Ataman được Công nhận"
+ cossacks_sanctioned_atamans_desc: "Một #italic ataman#! là thủ lĩnh của một nhóm Cossack. Bằng việc chính thức chuẩn nhận quyền lãnh đạo của họ, ta sẽ ràng buộc họ với quyền cai trị của triều đình, dù phải đánh đổi bằng việc trao cho họ thêm thẩm quyền."
+
+ cossacks_allowed_free_roaming: "Cho phép Tự do Đi lại"
+ cossacks_allowed_free_roaming_desc: "Theo truyền thống, người Cossack sống theo lối bán du mục, không định cư lâu dài tại bất kỳ địa điểm cố định nào. Việc cho phép họ duy trì tính cơ động sẽ góp phần đáng kể vào việc bảo tồn lối sống ấy... đồng thời giữ cho họ tiếp tục sẵn lòng phụng sự ta."
+ 
+ cossacks_government_positions: "Chức vụ Chính quyền Cossack"
+ cossacks_government_positions_desc: "Cuộc sống khắc nghiệt mà người Cossack trải qua đã tôi luyện nên những con người kiên cường. Thay vì để họ tự do đi lại trong lãnh địa, ta có thể tuyển chọn những người tài năng và bền bỉ nhất trong số họ để đảm nhiệm các chức vụ trong bộ máy hành chính."
+
+ cossacks_military_service: "Phục vụ Quân sự Cossack"
+ cossacks_military_service_desc: "Người Cossack sinh sống trong một xã hội có tính quân sự hóa cao. Thay vì để họ tự do đi lại nơi thôn dã, ta sẽ đưa họ vào hệ thống quân đội để tận dụng tài nghệ chiến trận của họ."
+
+ cossacks_protected_faith: "Đức tin của người Cossack được Bảo hộ"
+ cossacks_protected_faith_desc: "Người Cossack theo truyền thống có tín ngưỡng đa dạng, dù phần lớn cùng theo một đức tin. Bằng việc tôn trọng tín ngưỡng riêng của họ, ta có thể tránh làm nảy sinh những căng thẳng tôn giáo — không chỉ giữa chính họ, mà còn giữa họ và triều đình."
+
+ cossacks_respected_traditions: "Truyền thống Cossack được Tôn trọng"
+ cossacks_respected_traditions_desc: "Người Cossack có những truyền thống và cơ cấu tổ chức xã hội riêng. Nếu muốn họ thực sự cảm thấy mình là những thành viên bình đẳng trong xã hội ta, ta cần tôn trọng những nền tảng cốt yếu ấy trong văn hóa của họ."
+
+ cossacks_rada_autonomy: "Quyền tự trị Rada"
+ cossacks_rada_autonomy_desc: "Bộ máy quản trị của người Cossack xoay quanh #italic Rada#!, tức hội đồng hay đại hội, nơi họ quyết định mọi vấn đề quân sự lẫn dân sự. Bằng việc trao cho các Rada này quyền tự trị pháp lý, tách biệt khỏi bộ máy hành chính của ta, ta có thể giao quyền quản trị lãnh thổ cho chính họ, đồng thời bảo đảm họ không bất mãn với sự cai trị của ta."
+
+ cossacks_register: "Cossack Đăng ký"
+ cossacks_register_desc: "Người Cossack không chỉ phục vụ trong quân đội ta, mà còn được tổ chức theo một sổ đăng ký riêng, với hệ thống cấp bậc sĩ quan riêng biệt, để họ có thể tham chiến một cách hiệu quả nhất."
+
+ cossacks_explorers: "Cuộc Khám phá của người Cossack"
+ cossacks_explorers_desc: "Người Cossack vốn quen với lối sống nay đây mai đó, nhờ vậy họ có khả năng vượt qua và thích nghi với hầu hết mọi loại địa hình. Ta có thể tận dụng những khả năng ấy để phái họ thực hiện các cuộc thám hiểm đến những vùng đất chưa được biết đến, nơi họ sẽ khám phá những miền đất mới để ta chinh phục."
+ 
+ cossacks_colonization: "Cuộc Khai phá Lãnh thổ của người Cossack"
+ cossacks_colonization_desc: "Lối sống tự do di chuyển của người Cossack khiến họ trở thành lực lượng lý tưởng để phái đến những vùng lãnh thổ chưa có chủ, chuẩn bị cho việc thiết lập các khu dân cư lâu dài."
+
+ plc_cossack_treaty_of_hadiach: "Treaty of Hadiach"
+ plc_cossack_treaty_of_hadiach_desc: "The $plc_cossack_treaty_of_hadiach$ concedes many powers and rights to the Cossacks, the most important concession of which being the inclusion of their nation in the Commonwealth, forming the Polish-Lithuanian-Ruthenian state."
+
+ cossack_identity: "Cossack Identity"
+ cossack_identity_desc: "The Cossacks have a distinct and proud identity, with their own traditions and customs. They do not easily abandon them due to outside influences, but stand firm and follow their own way of living."
+
+#Burgher Privileges
+
+ reduced_trade_regulations: "Giảm Quy định Thương mại"
+ reduced_trade_regulations_desc: "Việc cản trở dòng lưu thông thương mại từ nước ngoài hoàn toàn không phải là điều khôn ngoan. Ta nên bảo đảm rằng mọi đối tác thương mại tiềm năng đều cảm thấy được chào đón tại lãnh thổ ta, để duy trì dòng hàng hóa giá trị của họ chảy đều vào thị trường ta."
+
+ increased_trade_regulations: "Increased Trade Regulations"
+ increased_trade_regulations_desc: "We must not allow foreign [ShowEstateTypeName('burghers_estate')] to dominate our markets! Increasing our regulatory oversight will curb the influence of foreign merchants and provide a competitive advantage to our own."
+ 
+ land_of_commerce: "Land of Commerce"
+ land_of_commerce_desc: "We pride ourselves on being a nation that takes great care of its [ShowEstateTypeName('burghers_estate')], assuring they have access to legal representation, can move around swiftly as needed, and have the freedom to transport their goods as they see fit."
+
+ treasury_rights: "Treasury Rights"
+ treasury_rights_desc: "By granting the oversight of our treasury to wealthy, powerful members of our society, we will secure their interests and increase their loyalty to us, albeit at the expense of losing some tax revenue."
+
+ urban_development_grants: "Urban Development Grants"
+ urban_development_grants_desc: "It has become clear to us that the future will dawn within city walls. To promote and usher in this new era of urbanization, city-dwellers will be given several grants to promote urbanization across our realm."
+
+ sponsor_maritime_contracts: "Sponsored Maritime Contracts"
+ sponsor_maritime_contracts_desc: "Maritime trade is a valuable source of revenue for our treasury. By granting exclusive contracts to our [ShowEstateTypeName('burghers_estate')], we can regulate commerce while ensuring consistent tax income from shipping and trade."
+
+ control_over_the_coinage: "Control over the Coinage"
+ control_over_the_coinage_desc: "Cutting and circulating new coins of adequate quality is a complicated, yet essential process for the development of a sovereign people. By taking control of the coinage, we will strengthen our economic foundations and consolidate our authority."
+
+ shipwright_contracts: "Shipwright Contracts"
+ shipwright_contracts_desc: "Granting favorable state-sponsored contracts to wealthy members of our society will allow us to adopt a more efficient grasp on our shipwright processes and cut down on the regulatory red tape around the industry."
+
+ allow_trade_center_sponsorship: "Allow Trade Center Sponsorship"
+ allow_trade_center_sponsorship_desc: "By sponsoring various trade centers across our realm, we will make sure that [ShowEstateTypeName('burghers_estate')] and people of coin have ample facilities in which to exchange wares and establish a healthy flow of trade."
+
+ market_fairs: "Market Fairs"
+ market_fairs_desc: "The financing and development of merchant centers will surely attract higher trade traffic, while simultaneously amassing great wealth, ample quantities of various exotic goods, and a reputation for security."
+
+ nobility_council: "Elite Council"
+ nobility_council_desc: "At a time where the elites are extremely influential — and can precipitate the rise and fall dynasties — it is fundamentally wise to give them certain key positions in the administrative council."
+
+ manorial_courts: "Manorial Courts"
+ manorial_courts_desc: "The right to hold court, despite not actually being rulers, is quite a valuable privilege for the [ShowEstateTypeName('nobles_estate')]. By emulating their liege and claiming the power to arbitrate disputes, levy fines and taxes, and enforce their own laws, they can amass great wealth and command higher authority across their domain — for better or for worse…"
+
+ increased_civic_engagement: "Increased Civic Engagement"
+ increased_civic_engagement_desc: "Encouraging the public to engage with sociopolitical matters is an excellent way to safeguard the health of our nation. If they are more involved with the politics and administration of the country, surely they will work harder to ensure its prosperous future."
+
+ inherited_offices: "Inherited Offices"
+ inherited_offices_desc: "While it is true that most other realms with administrations like ours tend to hold elections for government roles, we have come to realize that if we are to secure the loyalty of the elites, we must allow them exclusive access to hereditary offices."
+
+ recognized_communes: "Recognized Communes"
+ recognized_communes_desc: "Many of our settlements, both urban and rural, have become increasingly autonomous under their landholding elite. While recognizing these breakaways as legitimate entities may reduce our control over their affairs, it will nevertheless please the [ShowEstateTypeName('nobles_estate')]."
+
+#Clergy Privileges - Republic
+
+ maintain_clerical_proceedings: "Maintain Clerical Proceedings"
+ maintain_clerical_proceedings_desc: "Despite our commitment to republican ideals, we permit the [ShowEstateTypeName('clergy_estate')] to retain their traditional privileges and jurisdiction over matters of faith, morality, and church law."
+ 
+ state_official_oaths: "State Official Oaths"
+ state_official_oaths_desc: "All government officials in our domain must swear allegiance to the one true faith under the blessing of the [ShowEstateTypeName('clergy_estate')] before they may take office."
+ 
+ mandatory_clerical_donations: "Mandatory Clerical Donations"
+ mandatory_clerical_donations_desc: "Our subjects are required to pay tithes to our religious institutions. These mandatory contributions are a divine responsibility, demonstrating the piety and strength of faith our people hold."
+
+#Burgher Privileges - Republic
+
+ toll_and_tariff_exemptions: "Toll & Tariff Exemptions"
+ toll_and_tariff_exemptions_desc: "The exemption of merchant vessels from paying dues to transport their goods will certainly go a long way towards ensuring that the [ShowEstateTypeName('burghers_estate')] approve of our administration."
+
+ dedicated_merchant_courts: "Dedicated Merchant Courts"
+ dedicated_merchant_courts_desc: "These courts are dedicated to resolving disputes between our [ShowEstateTypeName('burghers_estate')]. They are a powerful branch of our government, and exert enormous influence over commercial and mercantile matters."
+
+ noble_patronage: "Sự bảo trợ tinh hoa"
+ noble_patronage_desc: "Sự hiện diện thương mại của ta không được mai một. Để đảm bảo dòng thương mại vững mạnh và liên tục, trách nhiệm ấy đặt lên vai [ShowEstateTypeName('nobles_estate')] trong việc đứng ra bảo trợ cho [ShowEstateTypeName('burghers_estate')] của ta, đồng thời đảm bảo họ có đủ tiền chuyên chở hàng hóa."
+
+#Noble Privileges - Theocracy
+
+ appoint_ecclesiastical_offices: "Appoint Ecclesiastical Offices"
+ appoint_ecclesiastical_offices_desc: "Nobility and divinity are concepts that have become increasingly interwoven within our pious society. The crown retains the right to appoint high church officials, which ensures that the beneficiaries remain loyal to the state while gaining influence of their own."
+ 
+ control_of_the_borderlands: "Control of the Borderlands"
+ control_of_the_borderlands_desc: "Protecting the faithful who live far from our capital is an arduous task. By commanding the [ShowEstateTypeName('nobles_estate')] in those lands to protect their people, we will shield our people against heathens and heretical foes."
+ sponsor_printing_of_religious_texts: "Sponsor Printing of Religious Texts"
+ sponsor_printing_of_religious_texts_desc: "Circulating printed religious texts is an excellent way to spread literacy and entrench the teachings of our faith firmly within our people's hearts. These efforts to distribute religious literature will educate our people and remind them of their religious responsibilities."
+ printing_of_religious_texts: "Religious Text Printing"
+ printing_of_religious_texts_desc: "Establishing procedures to print, commercialize, and distribute religious texts are the necessary next steps towards increasing our piety and literacy!\n\nUnlocks the [ShowEstatePrivilegeName('sponsor_printing_of_religious_texts')] privilege."
+
+ liturgical_mural_art: "Liturgical Mural Art"
+ liturgical_mural_art_desc: "Our palatial walls will be adorned with captivating religious scenes created by the nation's most gifted artists, as a way to showcase the beauty of our faith and profess our love towards the divine."
+
+#Unique Privileges#
+
+ golden_liberty: "Golden Liberty"
+ golden_liberty_desc: "The Golden Liberty, also known as #italic Złota Wolność#!, represents the significant influence and privileges currently held by our [ShowEstateTypeName('nobles_estate')], including the right to elect the ruler and shape national policy. It entailed that all [ShowEstateTypeName('nobles_estate')], regardless of rank, economic status, or ethnic background, were considered equal in power to their peers."
+
+ nieszawa_privileges: "Statutes of Nieszawa"
+ nieszawa_privileges_desc: "A series of laws which grant significant concessions to the [ShowEstateTypeName('nobles_estate')] by requiring their approval for new laws, mobilization of armed forces, and new taxes. These statutes also diminished the power of the richest families, and strengthened the position of the broader nobility."
+ 
+ pacta_conventa: "Pacta Conventa"
+ pacta_conventa_desc: "Originally conceived as a contractual agreement between the [ShowEstateTypeName('nobles_estate')] and the government, these statutes spell out the responsibilities of central authority and outline various undertakings in areas like foreign policy, taxes, military matters, and more."
+
+ polish_merchant_seal: "[GetCountry('POL').GetAdjectiveWithNoTooltip] Merchant Seal"
+ polish_merchant_seal_desc: "A seal bearing the insignia of our central authority, this document permits free, uninterrupted travel for our [ShowEstateTypeName('burghers_estate')], allowing them more expedient passage between cities for themselves and their goods in exchange for a small supplemental tax."
+
+ privateer_contracts: "Privateer Contracts"
+ privateer_contracts_desc: "In order to expand our naval capabilities without having to maintain a large standing fleet, we shall regulate and officially oversee acts of piracy that benefit the nation. Our privateers operate under official sanction, sharing their plunder with the crown in exchange for legal protection. However, the fine line between privateering and piracy requires us to be cautious if we do not wish to damage our international reputation…"
+
+ noble_armies: "Đạo quân quý tộc"
+ noble_armies_desc: "Việc cho phép [ShowEstateTypeName('nobles_estate')] duy trì đạo quân riêng là cách tuyệt vời để đảm bảo họ đóng góp khi ta lập ra các đạo quân nhà nước lớn hơn, đồng thời giúp gia tăng thêm ảnh hưởng."
+
+ chancellor_nobles: "Chancellor Nobles"
+ chancellor_nobles_desc: "Deriving from the lesser branches of the [ShowEstateTypeName('nobles_estate')], these administrators are responsible for drafting governmental decisions into legal documents, forming the basis of our administration."
+
+ ayuntamientos: "Ayuntamientos"
+ ayuntamientos_desc: "The right to establish town councils with clear legislative and executive jurisdictions is a clear and fundamental right of the [ShowEstateTypeName('peasants_estate')] within our domain."
+
+ right_to_inherit: "Right to Inherit"
+ right_to_inherit_desc: "The [ShowCultureGroupName('german_group')] [ShowEstateTypeName('nobles_estate')] maintains the long-standing tradition of dividing the lands and titles of the father between all of the sons, ensuring the peace between brothers and avoiding unnecessary wars."
+
+ fund_karimi: "Fund the Karimi Merchants"
+ fund_karimi_desc: "Funding the powerful [ShowEstateTypeName('burghers_estate')] known as the Karimi, who are responsible for the trade of spices as well as other valuable goods, is essential to our continued prosperity."
+
+ waqf_payments: "Waqf Payments"
+ waqf_payments_desc: "To demonstrate our piety and religious dedication, we will grant #italic waqf#! payments as charitable endowments, which shall be used to fund madrasas, hospitals, and mosques, as well as to aid the less fortunate."
+
+ allow_hunting: "Hunting Permits"
+ allow_hunting_desc: "Allows the [ShowEstateTypeName('peasants_estate')] to hunt and skin game within the legal and physical boundaries of their lord's or township's domain."
+
+ no_labor_sunday: "No Labor on Sunday"
+ no_labor_sunday_desc: "It would be wise to follow the teachings of the [ShowReligionGroupAdjective('christian')] Church and decree our serfs and peasants may have respite from their work on Sundays, as a sign of piety and compassion."
+
+ communal_lands: "Communal Lands"
+ communal_lands_desc: "Despite the inherently disadvantaged position of the common people, we must nevertheless dictate that all members of the [ShowEstateTypeName('peasants_estate')] have the right to establish common flocks of animals and to raise crops in shared fields."
+ 
+ partial_yield: "Partial Yield"
+ partial_yield_desc: "The lands of the wealthy are often tilled by [ShowEstateTypeName('peasants_estate')], slaves, or serfs. Thus, the least we can do is award the common people with access to a portion of that land's yield every year."
+ 
+ access_to_royal_and_ecclesiastical_courts: "Access to Royal & Ecclesiastical Courts"
+ access_to_royal_and_ecclesiastical_courts_desc: "The legal representation of the less fortunate is a vital aspect of a just and balanced society. Public and religious courts should therefore handle legal disputes between [ShowEstateTypeName('peasants_estate')] and the elites as fairly as possible."
+
+ peasants_in_administration: "Thường dân trong Bộ máy Hành chính"
+ peasants_in_administration_desc: "Bằng việc thu hút những người tài năng nhất trong giới [ShowEstateTypeName('peasants_estate')] tham gia chính quyền, ta có thể cải thiện và mở rộng phạm vi hoạt động của bộ máy hành chính đến những vùng xa xôi nhất trong lãnh thổ."
+
+ ius_teutonicum: "Ius Teutonicum"
+ ius_teutonicum_desc: "Since the times of the eastern marches of the Carolingian Empire, [ShowCultureGroupName('german_group')] peoples have been expanding and settling further east. Known as #italic Ostsiedlung#!, this influx of [ShowCultureGroupNameWithNoTooltip('german_group')] settlers is often encouraged by local rulers to fill sparsely populated areas. These settlers are subject to a special type of law, the #italic $ius_teutonicum$#!, offering them special privileges like tax exemptions and the right to establish self-governing towns."
+
+ kormlenije: "Kormlenije"
+ kormlenije_desc: "The Kormlenije System is a mechanism to address the financial and material needs of the $RUS_ADJ$ [ShowEstateTypeName('nobles_estate')], establishing a financial dependency among the elites. This dependency, in turn, plays a crucial role in securing their unwavering loyalty."
+
+ haudenosaunee_labor_division: "Haudenosaunee Labor Division"
+ haudenosaunee_labor_division_desc: "Our people have clearly defined roles within their communities. Tasks are distributed and assigned for the collective benefit of the group, with those sharing the same tasks working together. Men and women fulfill complementary roles through their respective assignments, creating a holistic division of labor."
+ manifesto_of_freedom: "Manifesto of Freedom"
+ manifesto_of_freedom_desc: "Following a period of political turmoil, the elite members of our society are granted extensive civil liberties to ensure their continued loyalty.\n\nThe manifesto remains in effect for the entirety of the current rule, and may prove challenging to revoke."
+
+#Bohemia
+ inaugural_diplomas: "Inaugural Diplomas"
+ inaugural_diplomas_desc: "In a bid to forge strong ties with the elite members of our society, we have granted them a series of benefits under the agreement of the $inaugural_diplomas$. Among the concessions are reduced levy obligations to the [ShowEstateTypeName('crown_estate')] and the right to reduced taxation."
+
+ district_paving_privilege: "District Taxation"
+ district_paving_privilege_desc: "Maintaining the pathways between the many districts of [ShowLocationName('prague')] is a contentious topic among the elites. Granting them the right to tax the paving of new roads will inevitably build more connections between our districts."
+
+ joint_assembly_decrees: "Joint Assembly Decrees"
+ joint_assembly_decrees_desc: "A series of rights granted to the elite members of our country so as to promote integration and uniformity between them and their many peers across the [GetUniqueInternationalOrganization('hre').GetName]."
+
+ commons_petition: "Commons Petition"
+ commons_petition_desc: "A list of grievances put forward following the Pilgrimage of Grace uprising."
+
+ austere_monastic_life: "Austere Monastic Life"
+ austere_monastic_life_desc: "Life in our religious orders has finally returned to its cloistered, austere ideal. The accumulation of wealth is restricted, and monastic focus is entirely set on contemplation and prayer.\n\nAdditional monasteries may be created."
+
+#Aztec Estate Privileges
+ warrior_tribunal: "Warrior Tribunal"
+ warrior_tribunal_desc: "A jurisprudent framework across our lands that is imbued with legal authority to pass judgment on a variety of crimes."
+ ceremonial_tax_exemptions: "Ceremonial Tax Exemptions"
+ ceremonial_tax_exemptions_desc: "The preparation of tributes, sacrifices, and festivals is a great honor for our [ShowEstateTypeName('burghers_estate')]. In exchange for this responsibility, they shall be exempt from regular taxation."
+
+#Incas
+ mita_system: "Mit'a System"
+ mita_system_desc: "With the implementation of the #italic mit'a#! system, all males from the ages of fifteen to fifty are required to provide one year of free labor to the government. The labor is regulated so that it does not conflict with each person's ability to provide for their family."
+
+#Teutons
+ kulm_law: "Kulm Law"
+ kulm_law_desc: "A modified version of the Magdeburg Law, the Kulm Law grants all cities in [ShowAreaName('prussia_area')] that have secured the mercantile interests of the city merchant guilds the privilege of significant autonomy from their overlords."
+ invite_german_settlers: "Invite [ShowCultureGroupNameWithNoTooltip('german_group')] Settlers"
+ invite_german_settlers_desc: "By welcoming migrants into our nation, we will build a strong country that benefits from population growth and shifting regional dynamics."
+ invite_german_settlers.tt: "Waves of German migrants will start to regularly arrive in our country"
+
+#The Knights
+ autonomous_local_commanders: "Autonomous Local Commanders"
+ autonomous_local_commanders_desc: "The local commanders that man the posts of our Order have long demanded increased autonomy, in the name of efficient self-governance and allegiance to our cause."
+ apostolic_tax_privilege: "Apostolic Tax"
+ apostolic_tax_privilege_desc: "Our servitude to the highest authority of the [ShowReligionAdjective('catholic')] faith can never be mere promises. By committing to support the [GetCountry('PAP').GetGovernment.GetRulerTitle], we are sure to win his favor."
+
+#Hungary
+ golden_bull_of_1222: "Golden Bull of 1222"
+ golden_bull_of_1222_desc: "A foundational document that enshrines the rights and privileges of the [ShowEstateTypeName('nobles_estate')]. By virtue of this treaty, they are granted exemption from direct taxation, ensuring that they suffer no financial burdens from the state's demands. Moreover, this privilege limits their obligations to provide troops, safeguarding their liberties while enhancing their influence in the kingdom."
+
+ monetary_fiefs: "Monetary Fiefs"
+ monetary_fiefs_desc: "Rather than granting permanent hereditary fiefs to [ShowEstateTypeName('nobles_estate')], the crown retains direct ownership of most lands and appoints temporary administrators to manage them. These officials enjoy the revenues and authority of their territories only while holding office; upon their death or dismissal, control reverts to the crown. This prevents powerful hereditary aristocracies from forming and bolsters administrative loyalty."
+
+#Ottomans
+ ghazi_privilege: "Ghazi Lords"
+ ghazi_privilege_desc: "Warriors for the faith, these devoted fighters campaign across distant frontiers in pursuit of plunder, honor, and divine purpose. Comprised of zealous volunteers and tribal raiders, they guard our borders through relentless raids and conquests, spreading both influence and fear in equal measure."
+ autonomous_kadiluks: "Autonomous Kadiluks"
+ autonomous_kadiluks_desc: "#italic Qāḍī#! should be given greater power within their alloted #italic Kadiluk#! jurisdictions, to better utilize their wisdom for the benefit of the state."
+ ayans_privilege: "Ayan Notables"
+ ayans_privilege_desc: "No one knows the complex power dynamics of far-flung provinces better than the elites who already reside there. Given status as Ayans, they are trusted to govern with only limited oversight from the state."
+
+# Brandenburg / Prussia
+ bra_kreditwerk: "Kreditwerk"
+ bra_kreditwerk_desc: "The #italic Kreditwerk#! controls large parts of our finances, hindering our financial capabilities."
+ bra_kreditwerk_reformed: "Reformed Kreditwerk"
+ bra_kreditwerk_reformed_desc: "The #italic Kreditwerk#!, now reformed under the direct control of the [ShowEstateTypeName('crown_estate')], will enable us to more efficiently finance our projects."
+
+#Tribal Chieftains
+
+ share_of_the_spoils: "Share of the Spoils"
+ share_of_the_spoils_desc: "Victory always tastes sweeter when our great clan hoards the spoils. However, by sharing them, we will breed goodwill with other powerful clans, which can be used to our advantage later."
+
+ tribal_host: "Tribal Host"
+ tribal_host_desc: "Breeding the strongest horses shall be the cornerstone of our powerful host. By entrusting the process to our [ShowEstateTypeName('nobles_estate')], we will ensure that we will never run out of mounts for our legendary warriors."
+
+ tribal_autonomy: "Tribal Autonomy"
+ tribal_autonomy_desc: "Our forefathers, and their fathers before them, venerated living life freely outside the walls of settlements. We would do well to follow their example, distancing ourselves from the outside influences seeking to seduce our people away from their true path..."
+
+#Venice
+ libro_d_oro: "Libro d'Oro"
+ libro_d_oro_desc: "The Great Council of [GetCountry('VEN').GetName] has many rules that determine who is worthy of being a member. One is the #italic Libro d'Oro#!, which contains a list of families that meet these requisites and can claim to belong to the [ShowEstateTypeName('nobles_estate')] of [GetCountry('VEN').GetNameWithNoTooltip]. Only through a great quantity of gold and influence can changes be made to it."
+ libro_d_argento: "Libro d'Argento"
+ libro_d_argento_desc: "Together with the #italic Libro d'Oro#! that list all the noble families of the [GetCountry('VEN').GetLongName], the #italic Libro d'Argento#! contains the names of all the #italic Originarii#! families, who despite being commoners descend from the original inhabitants of the lagoon, and have gained thus the right to trade as citizens of [GetCountry('VEN').GetNameWithNoTooltip] and take jobs in the administration of the [GetCountry('VEN').GetGovernment.GetGovernmentType.GetName]."
+ zontas: "Zonta"
+ zontas_desc: "The governing councils of the [GetCountry('VEN').GetFlavorRank] of [GetCountry('VEN').GetName] choose their members from among the [ShowEstateTypeName('nobles_estate')]. These elites come together in so-called #italic Zontas#! and have privileges and duties to safeguard the constitution against the accumulation of power by a single ruler."
+ avogadoria_de_comun: "Avogadoria de Comùn"
+ avogadoria_de_comun_desc: "The state is in the hands of the noble and wealthy families who occupy key positions in the [GetCountry('VEN').GetAdjective] government. To defend the interests of the state and, by extension, of these families, the Council created the #italic Avogadoria de Comùn#! - the #italic public prosecutors#! - who supervise accounts of high positions, investigate allegations of corruption and prosecute violations of law.\nEven the Doges themselves are not spared by their watchful eyes..."
+
+#Scotland
+ scottish_clans: "[ShowCultureGroupNameWithNoTooltip('scottish_group')] Clans"
+ scottish_clans_desc: "The people of [GetCountry('SCO').GetName] have been traditionally organized in multiple clans, each one united in both terms of kinship and geographical location, and owing allegiance to their own clan chief. Clan gatherings and interrelation among them is what drives [GetCountry('SCO').GetAdjective] politics."
+ autonomous_scottish_clans: "Autonomous $scottish_clans$"
+ autonomous_scottish_clans_desc: "$scottish_clans_desc$"
+ gaelic_clans_pop_assignment_tt: "Dân cư nói tiếng [ShowLanguageName('gaelic_language')] thuộc nhóm văn hóa [ShowCultureGroupName('celtic_group')] được xếp vào [ShowEstateTypeName('tribes_estate')]"
+ tribes_scotland_gaelic_heritage: "Di sản [ShowCultureGroupNameWithNoTooltip('scottish_group')] Thống nhất"
+ tribes_scotland_gaelic_heritage_desc: "Qua nhiều thế hệ, các thị tộc ở vùng cao nguyên phía bắc đã giữ vững bản sắc [ShowLanguageName('gaelic_language')], trong khi các thị tộc vùng thấp phần lớn đã phát triển nền văn hóa [ShowCultureGroupName('scottish_group')] riêng. Dẫu có những tập tục khác biệt, các thị tộc vùng cao và vùng thấp vẫn sẽ gác lại bất đồng để cùng chống lại những kẻ thù ngoại bang đe dọa [GetCountry('SCO').GetName]."
+ autonomous_tribes_scotland_gaelic_heritage: "Autonomous $tribes_scotland_gaelic_heritage$"
+ autonomous_tribes_scotland_gaelic_heritage_desc: "$tribes_scotland_gaelic_heritage_desc$"
+ sco_statutes_of_iona: "Statutes of Iona"
+ sco_statutes_of_iona_desc: "Through these Statutes, the clans of the rural highlands are expected to send their heirs to be educated in the schools of the lowlands. While this will bring about a more educated generation of highland [ShowEstateTypeName('nobles_estate')], it risks eroding centuries of cultural heritage."
+
+#Muscovy/Russia
+ salt_tax_exemption: "[ShowGoodsNameWithNoTooltip('salt')] Tax Exemption"
+ salt_tax_exemption_desc: "The scarcity and high price of [ShowGoodsName('salt')] has resulted in economic hardships for the [ShowEstateTypeName('peasants_estate')]. They are hereby exempt from any tax on [ShowGoodsNameWithNoTooltip('salt')] in order to quickly alleviate economic hardships and reduce social unrest."
+ charter_of_the_nobility: "Charter of the Nobility"
+ charter_of_the_nobility_desc: "Following the Pugachev uprising, a charter was issued that strengthens the privileges of the [ShowEstateTypeName('nobles_estate')] and emphasizes their role in maintaining order."
+
+# France
+ villes_franches: "Villes Franches"
+ villes_franches_desc: "Several of our market towns have experienced considerable growth in recent decades. As a result, they have become symbols of the expansion of the Crown's power throughout the kingdom, in opposition to the feudal lords who dominate the countryside."
+
+ residence_in_versailles: "Residence in Versailles"
+ residence_in_versailles_desc: "The [GetCountry('FRA').GetGovernment.GetAdjective] family has extended an offer of residence for members of the prominent [ShowEstateTypeName('nobles_estate')] dynasties to live in the palace of Versailles."
+
+ permanent_residence_in_versailles: "Permanent Residence in Versailles"
+ permanent_residence_in_versailles_desc: "Expansions have been made to Versailles allowing for members of the [GetCountry('FRA').GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] to take up permanent residence at the palace alongside the [GetCountry('FRA').GetGovernment.GetAdjective] family. While those not of the [GetCountry('FRA').GetGovernment.GetAdjective] family enjoy the luxuries of the palace, it has come at the cost of greatly diminished political influence, in order to maintain the favor of the [GetCountry('FRA').GetGovernment.GetRulerTitle]. This abandonment of their personal estates has also left less room for political intrigue and plotting, making them beholden to the rule of Versailles."
+ 
+ great_offices_of_the_crown_of_france: "Great Offices of the Crown of [GetCountry('FRA').GetNameWithNoTooltip]"
+ great_offices_of_the_crown_of_france_desc: "The most important governmental offices within our central administration are reserved for the [ShowEstateTypeName('nobles_estate')] within our realm."
+
+ fra_marcel_great_ordinance: "The Great Ordinance"
+ fra_marcel_great_ordinance_desc: "Following immense pressure from Étienne Marcel, [GetCountry('FRA').GetName] is currently governed by terms of Marcel's Great Ordinance. In return for granting him great influence, the state has the backing of the Estates-General to levy more taxes."
+ 
+ fra_leadership_of_marcel: "Leadership of Étienne Marcel"
+ fra_leadership_of_marcel_desc: "Étienne Marcel's influence has made the [ShowEstateTypeName('burghers_estate')] a powerful force in the Estates-General."
+ 
+ fra_marcel_compromise_ordinance: "Compromise Great Ordinance"
+ fra_marcel_compromise_ordinance_desc: "A compromise agreement between the [ShowEstateTypeName('crown_estate')] and Étienne Marcel, where the $crown_estate$ cedes power to Marcel. In return, the Estates-General has granted the request to levy more taxes."
+ 
+ fra_papacy_pragmatic_sanctions: "Pragmatic Sanction of [ShowLocationNameWithNoTooltip('bourges')]"
+ fra_papacy_pragmatic_sanctions_desc: "Through these sanctions, the [ShowReligionAdjective('catholic')] Church in [GetCountry('FRA').GetName] obtains greater administrative independence from [GetCountry('PAP').GetName], as it allows electoral appointment to ecclesiastical offices through the means of a general Church council. While these sanctions please the [ShowEstateTypeName('clergy_estate')], our influence and relationship with the Holy See may suffer."
+
+ #India
+ vij_tamil_trading_rights: "[ShowCultureNameWithNoTooltip('tamil')] Trading Rights"
+ vij_tamil_trading_rights_desc: "The [ShowAreaName('tamil_land_area')] is home to many great mercantile cities of the [ShowCultureName('tamil')] people. By granting them trade and autonomy privileges, we can ensure their loyalty and value to the state."
+ jain_banking_rights: "[ShowReligionAdjectiveWithNoTooltip('jain')] Banking Rights"
+ jain_banking_rights_desc: "[ShowReligionName('jain')] is no longer a dominant or politically favored faith in $india$, but the [ShowReligionAdjectiveWithNoTooltip('jain')] people are far from irrelevant. They have found a niche in moneylending and bureaucracy that makes them an asset to any state willing to offer them patronage."
+ jain_scholars: "[ShowReligionAdjectiveWithNoTooltip('jain')] Scholars"
+ jain_scholars_desc: "While [ShowReligionName('jain')] itself has lost its prominence, it is still a religion with an active minority to consider. Practitioners of this faith are educated and wise scholars who may be a boon our government if we promote them into the administration."
+ dhimmi_abrahamic_communities: "Các Cộng đồng Abraham"
+ dhimmi_abrahamic_communities_desc: "Các cộng đồng [ShowReligionGroupAdjective('christian')] và [ShowReligionGroupAdjective('israelite_group')] được gọi là #italic Ḏimmī#! trong một quốc gia [ShowReligionGroupAdjective('muslim')]. Theo truyền thống, trách nhiệm của một nhà cai trị chính nghĩa là bảo vệ những cộng đồng này, đồng thời giữ họ tách biệt khỏi đa số [ShowReligionGroupAdjectiveWithNoTooltip('muslim')]. Đổi lại, cộng đồng #italic Ḏimmī#! phải thề trung thành với quốc gia mà không đe dọa các truyền thống của [ShowReligionGroupName('muslim')]."
+ dhimmi_in_administration: "Quan lại Dhimmi"
+ dhimmi_in_administration_desc: "Một số quan lại xuất sắc nhất trong nước ta theo những đức tin khác với đức tin của ta, nhưng vẫn là những thành viên chính trực và trung thành của quốc gia. Loại trừ những người sẵn lòng phụng sự ta và quốc gia sẽ là một sai lầm nghiêm trọng, và ta cần khắc phục điều này ngay lập tức."
+ dharmic_dhimmi_communities: "Dharmic Ḏimmī Communities"
+ dharmic_dhimmi_communities_desc: "Originally a term reserved for [ShowReligionGroupAdjective('christian')] and [ShowReligionGroupAdjective('israelite_group')] communities, the #italic Ḏimmī#! refers to the [ShowReligionAdjective('hindu')] and other [ShowReligionGroupAdjective('dharmic')] believers living in the [ShowReligionGroupAdjective('muslim')] world. Traditionally, it is the responsibility of the ruler to protect them. However, this is not always as easy, as the #italic Ḏimmī#! constitute the majority of the population. But, with the support of the true faith, the #italic Ḏimmī#! shall swear loyalty to the state without threatening the tenets of [ShowReligionGroupNameWithNoTooltip('muslim')]."
+ clergy_in_administration: "$clergy_estate$ in Administration"
+ clergy_in_administration_desc: "The servants of the faith already possess many skills we look for in administrators. They are well-educated, experienced scribes who follow a higher calling. In many ways, allying ourselves with them would create an efficient and very strong cadre of administrators."
+ rajput_society: "Rajput Society"
+ rajput_society_desc: "The Rajputs are an ancient caste of honorable warriors and proud nobles. While the rugged land of [ShowAreaName('rajputana_area')] is the heart of their power, Rajput [ShowEstateTypeName('nobles_estate')] can be found throughout northern $india$, and many great Rajas claim Rajput descent.\n\n#italic Modifier scales with the percentage amount of [ShowCultureName('mewari')], [ShowCultureName('harauti')], [ShowCultureName('dhundhari')], [ShowCultureName('shekhawati')], and [ShowCultureName('mewati')] present in our country + extra 100%.#!"
+ zamindar_tax_privilege: "Zamindar Tax Privilege"
+ zamindar_tax_privilege_desc: "$mug_zamindar_system_desc$ In times of war, it is the right of the Zamindar to collect taxes to support our war efforts. Granting this privilege will greatly increase our income — but also the power of the [ShowEstateTypeName('nobles_estate')]..."
+ corruption_desc: "trên khắp lãnh địa của ta từ lâu đã bén rễ, len lỏi vào ngân khố và các tòa án, khiến những kẻ liên quan nắm giữ các chức vị ít chịu sự giám sát và tiếp tục gieo rắc tình trạng trì trệ, tham nhũng."
+ consolidated_corruption_of_the_burghers: "Tham nhũng Ăn sâu trong Giới giàu có"
+ consolidated_corruption_of_the_burghers_desc: "Tầng lớp trung lưu và thượng lưu cố hữu $corruption_desc$"
+ consolidated_corruption_of_the_peasants: "Tham nhũng Ăn sâu trong Thường dân"
+ consolidated_corruption_of_the_peasants_desc: "Dân chúng không còn kính trọng quyền uy của ta. Thực vậy, trong nhiều trường hợp, họ đã đe dọa cầm vũ khí nổi dậy nếu bị buộc phải nộp thuế..."
+ consolidated_corruption_of_the_nobles: "Tham nhũng Ăn sâu trong Giới tinh hoa"
+ consolidated_corruption_of_the_nobles_desc: "Những thành viên cố hữu của tầng lớp thượng lưu $corruption_desc$"
+ consolidated_corruption_of_the_clergy: "Tham nhũng Ăn sâu trong Đức tin"
+ consolidated_corruption_of_the_clergy_desc: "Thực tế đáng tiếc là việc các giáo sĩ có tiếng nói trong chính sự nội bộ của ta chỉ là hệ quả phụ từ những thỏa thuận tham nhũng khác mà họ đã ép buộc ta phải chấp thuận, dưới sự đe dọa áp dụng vạ tuyệt thông."
+ consolidated_corruption_low_legitimacy_tt: "Có ít hơn #Y 100.00#! [ROOT.GetCountry.GetGovernmentPowerConcept] (hiện tại: [ROOT.GetCountry.GetFixedPointCurrencyValue('government_power')|Y])"
+ noble_sponsored_navy: "Hải quân quý tộc"
+ noble_sponsored_navy_desc: "Hải quân của ta được duy trì và kiểm soát bởi [ShowEstateTypeName('nobles_estate')]. Nhờ những đóng góp tài chính của họ, ta sẽ có thể xây dựng một hạm đội hùng mạnh, dù đổi lại, ta phải cho phép $nobles_estate$ gia tăng ảnh hưởng đối với các công việc hải quân."
+ magdeburg_rights: "[ShowLocationNameWithNoTooltip('magdeburg')] Rights"
+ magdeburg_rights_desc: "A set of privileges that were originally drafted using $FLA_ADJ$ law, this legal framework was spread through central [ShowContinentName('europe')] via an influx of [ShowCultureGroupName('german_group')] immigrants. Aimed at cultivating the liberties of the individual citizen, these rights serve to guarantee and regulate the autonomy of the local administration."
+ novi_fori: "Novi Fori"
+ novi_fori_desc: "Derived from the original set of privileges given to the city of [ShowLocationName('magdeburg')], this legal framework has grown to encompass Western concepts of urban planning, as well as a set of criminal and civil laws, when it spread beyond the core [ShowCultureGroupName('german_group')] lands."
+ shooting_societies: "Shooting Societies"
+ shooting_societies_desc: "Organized militia of [ShowEstateTypeName('burghers_estate')] and craftsmen aimed at practicing drills and defending their city against all outside invaders. These associations are permitted by the [ShowEstateTypeName('crown_estate')] to don special uniforms and display emblems that are otherwise only permitted to the [ShowEstateTypeName('nobles_estate')]."
+ reduced_responsibilities_for_the_nobles: "Giảm Nghĩa vụ cho Giới tinh hoa"
+ reduced_responsibilities_for_the_nobles_desc: "Nhằm giành được ân sủng và lòng trung thành của giới thượng lưu xã hội ta, ta đã quyết định ban cho họ đặc quyền này, qua đó giảm bớt nhiều nghĩa vụ của họ."
+ reduced_taxation_for_the_nobles: "Giảm Thuế cho Giới tinh hoa"
+ reduced_taxation_for_the_nobles_desc: "Giới thượng lưu trong xã hội ta nắm giữ ảnh hưởng và quyền lực đáng kể, vì vậy ý thích và quan điểm của họ có trọng lượng rất lớn. Nếu không muốn họ làm nghiêng cán cân quyền lực về phía đẳng cấp của chính họ, ta phải dành cho họ một số ưu đãi thuế nhất định."
+ habshi_advisors_privilege: "Ḥabshī Advisors"
+ habshi_advisors_privilege_desc: "Known for their prolific and influential presence in matters of state, these slaves come from the shores of [ShowSubContinentName('east_africa')]. Educated in matters of administration and warfare, they provide a great service in exchange for political influence and, potentially, freedom after religious conversion."
+#Bavaria
+ bavarian_share_of_land: "[GetCountry('BAV').GetAdjectiveWithNoTooltip] Land Division"
+ bavarian_share_of_land_desc: "We have divided our dynastic lands justly and in accordance to the law. This will lead to further fragmentation of our lands and a heavily decentralized administration. To emerge as a powerful contender among the princes of the [GetUniqueInternationalOrganization('hre').GetName], we will have to assert our control and central authority once more."
+
+#Jurchen/Manchu/Qing:
+ mch_tribal_favor: "Tribal Favor"
+ mch_tribal_favor_desc: "The [ShowCultureNameWithNoTooltip('jurchen_culture')] elites are given primacy in state affairs, and are grateful for our refusal to adopt foreign customs."
+
+#Poland
+
+ nihil_novi: "Nihil Novi"
+ nihil_novi_desc: "The elite members of our society have secured the right to not have any laws made without their consent. Not only that, this privilege also forbids freedom of movement of the serfs and limits rights of the townsfolk."
+ privilege_of_koszyce: "Privilege of Koszyce"
+ privilege_of_koszyce_desc: "The elite members of our society have been bestowed with a wide range of rights, in exchange for allowing a foreign heir rule the state. Furthermore, they will no longer be burdened with taxes without their consent."
+ plc_empower_orthodox_nobility: "Empower [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
+ plc_empower_orthodox_nobility_desc: "This privilege grants the [ShowReligionAdjective('orthodox')] [ShowEstateTypeName('nobles_estate')] many of the privileges and assurances that have been granted exclusively to the rest of our elites."
+ 
+ #Castile
+ cas_fuero_viejo: "Fuero Viejo de Castilla"
+ cas_fuero_viejo_desc: "We have compiled the scattered laws and customs of our [ShowEstateTypeName('nobles_estate')]. This codification of their privileges shall serve as the cornerstone of their elevated status in our realm."
+
+ cas_caballeros_villanos: "Caballeros Villanos"
+ cas_caballeros_villanos_desc: "Under their own #italic fueros#!, the towns of [ShowAreaName('castile_area')] and [ShowAreaName('leon_area')] muster their own #italic hueste concejil#! whenever the town council calls it to arms, rather than answering to the crown or the great lords."
+
+ cas_regimiento: "Regimiento"
+ cas_regimiento_desc: "The Regimiento is a system implemented to govern the town and cities of [GetCountry('CAS').GetName] through certain appointed councilmen, who come from the ranks of the richest and most powerful families."
+ cas_regimiento_unlocks_cuantia_tt: "Allows us to recruit [ShowUnitDefinitionName('a_caballeria_de_cuantia')]"
+
+ royal_factories_privilege: "Royal Factories"
+ royal_factories_privilege_desc: "Royal Factories are state-sponsored, but privately owned enterprises granted royal privilege and oversight. They operate under official sanction to bolster domestic industry while retaining commercial autonomy."
+
+#Austria
+ austrian_monastery_reform_melk: "Monastery Reform of [ShowLocationNameWithNoTooltip('melk')]"
+ austrian_monastery_reform_melk_desc: "Following the advice of our best clerical advisors, we have reformed our monasteries in accordance with [ShowReligionAdjective('catholic')] principles."
+ vienna_concordat_privilege: "Concordat of [ShowLocationNameWithNoTooltip('vienna')]"
+ vienna_concordat_privilege_desc: "Our agreement with the [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] will stabilize our relations. However, we will have to cede some power to the [ShowEstateTypeName('clergy_estate')] in order to appease the [GetCountry('PAP').GetAdjective] forces."
+ hab_tractatus_incorporalibus: "Tractatus de Iuribus Incorporalibus"
+ hab_tractatus_incorporalibus_desc: "The regulated relations between landowners and [ShowEstateTypeName('peasants_estate')] will secure some legal protection for our lowest estate, although this will make expanding our farming economy more difficult."
+
+#Vijayanagar
+ kannada_literature_aid: "[ShowLanguageNameWithNoTooltip('kannada_language')] Literature Aid"
+ kannada_literature_aid_desc: "By allowing the wealthy members of our society rights over the matters of the [ShowLanguageName('kannada_language')] language, we can ensure that our literary oeuvre does not fall into obscurity."
+ 
+ vij_patronization_of_local_gods: "Patronization Rights of Minor Deities"
+ vij_patronization_of_local_gods_desc: "The [ShowReligionName('hindu')] deities are numerous, and it is better for our people if we grant them rights to worship whichever gods they prefer."
+ 
+ vij_allowance_of_religious_practices: "Allow Religious Practices"
+ vij_allowance_of_religious_practices_desc: "Instead of focusing only on the [ShowReligionNameWithNoTooltip('hindu')] aspect of our nation, we should allow our other religious minorities the right to publically practice their faith."
+
+#Songhai
+ promotion_of_muslim_scholars: "Promotion of [ShowReligiousGroupAdjectiveWithNoTooltip('muslim')] Scholars"
+ promotion_of_muslim_scholars_desc: "To further elevate [ROOT.GetCountry.GetName] as the center of [ShowReligionGroupAdjective('muslim')] learning, we must ensure more scholars enter our administration, despite the allegiances they might have."
+
+ #Persia
+ ira_iranian_art_patronage: "[ShowCultureGroupNameWithNoTooltip('iranian_group')] Art Patronage"
+ ira_iranian_art_patronage_desc: "Patronage of the arts by our [ShowCultureGroupName('iranian_group')] elites has made it possible for extraordinary new styles of art to develop and flourish."
+
+ ira_clerical_aristocracy: "Clerical Aristocracy"
+ ira_clerical_aristocracy_desc: "A union between the wealthy landowners and the [ShowEstateTypeName('clergy_estate')], wherein legal ownership of the land is transferred to the $clergy_estate$ to ensure said property can never be confiscated by the nation."
+ 
+#Latin Empire
+ lat_protector_of_the_constantinople_patriarchate: "Protector of the Patriarchate of [ShowLocationNameWithNoTooltip('constantinople')]"
+ lat_protector_of_the_constantinople_patriarchate_desc: "The return of the Crusaders to [ShowLocationName('constantinople')] has seen the Patriarchate restored once again. With a strengthened [ShowReligionAdjective('catholic')] presence in [ShowLocationNameWithNoTooltip('constantinople')], the Patriarchate will serve to become the symbol of [ShowReligionAdjectiveWithNoTooltip('catholic')] rule in [ShowScriptedGeographyName('greece_geography')] once more."
+
+#Mamluks
+ mam_muhtasibs: "Muḥtasib Inspectors"
+ mam_muhtasibs_desc: "The #italic Muḥtasib#! oversee marketplace integrity by inspecting [ShowEstateTypeName('burghers_estate')], publicly punishing financial criminals, and developing manuals to identify and prevent fraud."
+ reduces_hisba_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('hisba_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
+
+ # Delhi
+ heritable_iqta: "Heritable [ShowLawNameWithNoTooltip('iqta_law')]"
+ heritable_iqta_desc: "The post of [ShowLawName('iqta_law')] holder is not usually heritable. Transforming it into a hereditary one would be unprecedented, and would increase the loyalty of the [ShowEstateTypeName('nobles_estate')]."
+ 
+#Rise of the Ottomans
+
+ trunk_road_to_erzurum_privilege: "Trunk Road to $erzurum$"
+ trunk_road_to_erzurum_privilege_desc: "$anatolia_region$ is connected to $tabriz$ and $persia_region$ through a reliable network of trunk roads. As we directly control one of its critical junctions, our [ShowEstateTypeName('burghers_estate')] reap great benefits."
+
+ lit_integrated_ruthenian_laws: "Integrated [ShowCultureNameWithNoTooltip('ruthenian')] Laws"
+ lit_integrated_ruthenian_laws_desc: "By integrating the laws of our [ShowCultureName('ruthenian')] people, we can more effectively work towards establishing a standard code for the realm."
+
+ lit_equal_status_of_orthodox_nobility: "Protection of [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
+ lit_equal_status_of_orthodox_nobility_desc: "The numerous [ShowEstateTypeName('nobles_estate')] who follow the [ShowReligionAdjective('orthodox')] faith deserve equal status to those that do not. By guaranteeing them these rights, they will be more likely to support us going forward."
+ ukr_kholop_protection: "Kholop Protection Rights"
+ ukr_kholop_protection_desc: "Instead of allowing the lower strata from being exploited by the rich, we shall grant and guarantee basic human rights to the [ShowEstateTypeName('peasants_estate')]."
+
+ tur_banned_weaponry_for_peasants: "Banned Weapons for [GetEstateNameWithNoTooltip('peasants_estate')]"
+ tur_banned_weaponry_for_peasants_desc: "Our realm is home to a diverse population, which occasionally leads to conflict. If we permit our people to remain armed, these minor squabbles could explode into all-out war. It is for that reason our [ShowEstateTypeName('peasants_estate')] may no longer carry any weapons on their persons."
+
+#Generic
+
+ noble_patronage_of_the_arts: "Sự bảo trợ nghệ thuật của quý tộc"
+ noble_patronage_of_the_arts_desc: "Nhiều gia tộc lỗi lạc trong [ShowEstateTypeName('nobles_estate')] đã bắt đầu bảo trợ các nhà thơ, họa sĩ và học giả tại cung điện và biệt thự của họ. Mặc dù một số người có thể coi đây là sự hư vinh, sự bảo trợ ấy thường làm nảy sinh các trường phái tư tưởng và biểu đạt mới mẻ táo bạo, thường đổi lại bằng nhiều ảnh hưởng hơn với triều đình."
+
+ guild_investments: "Guild Investments"
+ guild_investments_desc: "The guilds have agreed to divert a portion of their funds toward making improvements to our production process. Though many of these ventures will likely fail, a few may yield breakthroughs that can reshape our capital economy."
+
+ al_caid: "Al-Qā'id"
+ al_caid_desc: "By appointing a loyal #italic Qā'id#! to oversee provinces and regulate trade on behalf of the state, we empower urban merchants while ensuring provincial governance. Our central treasury draws a stable customs revenue from the Qā'ids' supervised markets, and our tax-farms become a predictable cornerstone of state finance rather than the unstable patchwork they replaced. This institutional layer of provincial trade-administration gives the Maghrebi treasuries a steady commercial revenue that surrounding states cannot replicate."
+
+ tun_ungovernable_agriculturalists: "Ungovernable Agriculturalists"
+ tun_ungovernable_agriculturalists_desc: "Our state's [ShowSocietyDirectionName('decentralization')] has left the [ShowDynastyName('hafsid_dynasty')] rulers unable to enforce their taxes on the [ShowEstateTypeName('peasants_estate')]. Faced with such a dilemma, we have no choice but to launch armed tax raids against the disloyal tribes."
+ enables_tax_raids_action: "Cho phép [ShowUnitAbilityName('tun_tax_raid')] [unit_ability|e]"
+ tun_arab_bedouins: "Privileged 'Arab Tribes"
+ tun_arab_bedouins_desc: "The [ShowRegionName('maghreb_region')] is inhabited by a plethora of [ShowCultureGroupName('arabic_group')] and [ShowCultureGroupName('amazigh_group')] tribes alike. [ShowScriptedGeographyName('ifriqiya_geography')] however, is an exception to this norm, being mostly populated by [ShowCultureGroupNameWithNoTooltip('arabic_group')] people. Those tribes have accrued much influence, subsequently reinforcing the [ShowSocietyDirectionName('decentralization')] of the [ShowDynastyName('hafsid_dynasty')] states."
+ disables_tribal_cabinet_action: "Vô hiệu hóa [cabinet_action|e] [ShowCabinetActionName('settle_tribesmen')]"
+ andalusi_elite: "[ShowCultureNameWithNoTooltip('andalusi')] Elites"
+ andalusi_elite_desc: "The [ShowReligionGroupAdjective('christian')] advance in [ShowFormableCountryName('ADU_f')] has led to a talent drain of skilled [ShowCultureName('andalusi')] notables from [ShowRegionName('iberia_region')]. We are but one of the states who is willing to welcome those refugees with open arms and open positions in the government."
+ allows_recruitment_of_andalusis_tt: "Thỉnh thoảng, #Y $flavor_tun.18.title$#! [event|e] sẽ kích hoạt, tạo ra một\nnhân vật nội các [character|e] thuộc [ShowCultureName('andalusi')]"
+
+ statutes_of_piotrkow: "Statutes of Piotrkow"
+ statutes_of_piotrkow_desc: "These statutes are a symbol of the [ShowEstateTypeName('nobles_estate')]'s efforts to consolidate their privileges, and the grip that serfdom and aristocracy have on power. Through the weakening of the lower social classes and towns, the $nobles_estate$ seek to assert their influence."
+
+ noble_private_armies_privilege: "Đạo quân tư nhân của quý tộc"
+ noble_private_armies_privilege_desc: "Các gia tộc quý tộc hùng mạnh nhất đã đủ giàu để gây dựng đội cận vệ và các trung đoàn tư nhân riêng, được duy trì bằng chi phí của chính họ và cam kết bảo vệ vương quốc. Sự độc lập ấy khiến họ tự phụ và khó điều động, nhưng sự hiện diện của họ trên chiến trường có thể là yếu tố quyết định."
+ cossack_private_armies_privilege: "Cossack Private Armies"
+ cossack_private_armies_privilege_desc: "The [ShowEstateTypeName('cossacks_estate')] are granted the right to maintain their own cavalry detachments, mustered at their own expense and pledged to the realm's defense. Their fierce independence and skill in the saddle make them a formidable irregular force."
+
+ ara_catalan_lingua_franca: "[ShowDialectNameWithNoTooltip('catalan_dialect')] Lingua Franca"
+ ara_catalan_lingua_franca_desc: "As the majority of our merchants speak [ShowDialectName('catalan_dialect')], we have given them the right to empower this tongue throughout the realm."
+
+ ara_protection_from_common_language_influence: "Protection from [ShowDialectNameWithNoTooltip('catalan_dialect')] Tradition"
+ ara_protection_from_common_language_influence_desc: "In order to prevent the [ShowEstateTypeName('nobles_estate')] from adopting the traditions and customs of the [ShowEstateTypeName('burghers_estate')], several privileges have been granted to preserve their distinct identity."
+
+ ara_ius_maletractandi: "Ius Maletractandi"
+ ara_ius_maletractandi_desc: "To ensure the primacy of the [ShowEstateTypeName('nobles_estate')] over the [ShowEstateTypeName('peasants_estate')], a set of customs and privileges has been established to empower the former."
+
+#Jewish
+ jewish_letters_of_protection: "Thư bảo hộ"
+ jewish_letters_of_protection_desc: "Triều đình ban những bảo đảm trang trọng về sự che chở và địa vị pháp lý cho các cộng đồng Do Thái, đổi lại thu một khoản đóng góp thường kỳ. Thu xếp này dồn thương mại Do Thái vào ngân khố hoàng gia, nhưng chuốc lấy sự bất bình của Giáo hội và lòng ngờ vực của các nhà cai trị lân bang."
+ jewish_court_financier_charter: "Hiến chương Tài chính Cung đình"
+ jewish_court_financier_charter_desc: "Các thương nhân và chủ ngân hàng Do Thái được bổ nhiệm làm nhà tài chính chính thức cho cung đình, đảm nhiệm việc đổi tiền, tín dụng đường dài và thu mua hàng xa xỉ. Mạng lưới quốc tế của họ mở rộng hiện diện thương mại của ta, nhưng lấn át các cơ sở thương mại lâu đời và khiến giới giáo sĩ lo ngại."
+ jewish_moneylending_toleration: "Khoan dung cho vay lãi"
+ jewish_moneylending_toleration_desc: "Bất kể những lệnh cấm theo giáo luật đối với cho vay lãi, Triều đình chính thức cho phép những người cho vay lãi Do Thái hành nghề trong lãnh địa. Nguồn tín dụng rẻ hơn chảy đến người vay thuộc mọi tầng lớp — dù Giáo hội lên án thẳng thừng tập tục này, và những quý tộc mắc nợ người cho vay Do Thái chẳng lấy gì làm vui."
+ jewish_tax_farming_grant: "Hợp đồng khoán thuế"
+ jewish_tax_farming_grant_desc: "Các nhà tài chính Do Thái được cấp phép thu thuế thay cho Triều đình, nộp một khoản cố định và giữ lại phần thặng dư. Nguồn thu trở nên ổn định hơn, nhưng giới quý tộc bất bình khi nhường quyền tài chính, và sự oán giận của dân chúng đối với những người thu thuế Do Thái ngày càng sâu sắc."
+ jewish_tax_farming_grant_scale_desc: "Tỉ lệ dân cư [ShowReligionName('judaism')] ở [country] của ta"
+ jewish_physician_exemption: "Miễn trừ bác sĩ"
+ jewish_physician_exemption_desc: "Các thầy thuốc Do Thái được Triều đình cấp phép hành nghề y tại cung đình và khắp lãnh địa, đồng thời được miễn trừ những hạn chế của các phường hội và lệnh cấm theo giáo luật. Học vấn của họ góp phần thúc đẩy y học trong nước, dù giới giáo sĩ phản đối việc những người bị xem là dị giáo khám chữa bệnh cho tín đồ Kitô hữu."
+ jewish_ghetto_ordinance: "Sắc lệnh Ghetto"
+ jewish_ghetto_ordinance_desc: "Các cộng đồng Do Thái bị buộc phải cư trú trong những khu vực được luật pháp chỉ định, đồng thời chịu những hạn chế về đi lại, y phục và nghề nghiệp. Giáo hội hoan nghênh biện pháp này như sự khôi phục trật tự Kitô giáo chính đáng, nhưng việc cưỡng bức biệt cư lập tức giáng xuống các cộng đồng Do Thái những tổn thất nặng nề."
+ jewish_ghetto_ordinance_pop_satisfaction_tt: "Các cộng đồng Do Thái khắp lãnh địa bị buộc phải sống trong các khu Ghetto, khiến mức độ hài lòng suy giảm nghiêm trọng."
+ jewish_torah_as_state_law: "Torah làm Luật Nhà nước"
+ jewish_torah_as_state_law_desc: "Triều đình chính thức tôn #italic Halacha#! làm luật tối cao của lãnh địa, đặt phong tục thế tục và sắc lệnh hoàng gia dưới sự diễn giải của giới giáo sĩ Do Thái. Sự minh định của một bộ luật có nền tảng thần quyền giúp giảm chi phí hành chính khi ban hành chính sách mới và củng cố trật tự xã hội, đồng thời trao cho giới giáo sĩ thẩm quyền đáng kể với tư cách những người diễn giải luật pháp không thể thiếu. Giới quý tộc bất bình trước việc mất đi vị thế chính trị tối thượng, còn các nhà cai trị ngoại quốc càng thêm dè chừng trước một quốc gia chịu sự chi phối của những quy định tôn giáo xa lạ."
+ jewish_aliyah_principle: "Nguyên tắc Aliyah"
+ jewish_aliyah_principle_desc: "Triều đình gửi lời mời trang trọng đến các cộng đồng Do Thái trên khắp thế giới đến định cư trong lãnh địa, hứa ban sự che chở và bảo hộ pháp lý để đổi lấy sức lao động cùng hoạt động thương mại của họ. Danh tiếng của một tổ quốc Do Thái đích thực thu hút những di dân lành nghề và giàu có; giới quý tộc bảo trợ và điều hành chính sách này nhờ đó gia tăng ảnh hưởng chính trị. Các nhà cai trị có cộng đồng Do Thái bị ta thu hút đến định cư trong lãnh địa sẽ không hài lòng với các nhà ngoại giao của ta."
+ jewish_diaspora_trade_network: "Mạng lưới Thương mại Diaspora"
+ jewish_diaspora_trade_network_desc: "Triều đình mở rộng sự công nhận và bảo hộ pháp lý đối với các mạng lưới thương nhân liên vùng của cộng đồng Do Thái, tích hợp những mối liên hệ, công cụ tín dụng và tri thức thị trường của họ vào cơ sở hạ tầng thương mại quốc gia. Thương nhân Do Thái được hưởng sự bảo trợ chính thức với tư cách những tác nhân không thể thiếu trong hoạt động thương mại đường dài, đồng thời giới thị dân ngày càng gia tăng thế lực về mặt thể chế với tư cách lực lượng quản lý bộ máy thương mại này."
+ jewish_bet_din_commercial_courts: "Tòa án Thương mại Bet Din"
+ jewish_bet_din_commercial_courts_desc: "Các tòa án giáo sĩ Do Thái được trao thẩm quyền xét xử các tranh chấp thương mại, tạo ra một cơ chế giải quyết tranh tụng thương mại nhanh chóng và chuyên môn hóa hơn các tòa án hoàng gia. Hiệu quả của hệ thống giúp nâng cao năng lực thu ngân sách của quốc gia, đồng thời tầng lớp thương nhân gia tăng ảnh hưởng thể chế nhờ am hiểu luật thương mại. Các lãnh chúa quý tộc vốn quen nắm quyền xét xử tại địa phương phản đối việc thẩm quyền tư pháp của mình dần bị suy giảm."
+ jewish_kahal_self_governance: "Tự quản Kahal"
+ jewish_kahal_self_governance_desc: "Triều đình trao cho các hội đồng cộng đồng — tức #italic kehillot#! — thẩm quyền chính thức để quản lý công việc nội bộ của cộng đồng, phân xử các tranh chấp nhỏ và thu các khoản đóng góp cộng đồng. Thu xếp này phân bổ gánh nặng quản trị địa phương, giảm chi phí duy trì trật tự dân sự và đưa lãnh địa tiến gần hơn đến một trật tự xã hội phi tập trung. Các thống đốc quý tộc nhận thấy thẩm quyền của mình ngày càng bị thách thức bởi những hội đồng tuân theo truyền thống giáo sĩ Do Thái thay vì tôn ti phong kiến."
+ jewish_yeshiva_network: "Mạng lưới Yeshiva"
+ jewish_yeshiva_network_desc: "Triều đình tài trợ một mạng lưới học viện chuyên nghiên cứu Torah, Talmud và các trước tác của giới giáo sĩ Do Thái, đặt những học viện này dưới sự bảo trợ của quốc gia. Các Yeshiva đào tạo một tầng lớp học giả uyên bác, có kiến thức trải rộng từ luật pháp, y học, triết học đến toán học, góp phần mở rộng những giới hạn tri thức trên khắp lãnh địa. Giới giáo sĩ, được củng cố bởi uy vọng thể chế và sự hậu thuẫn của hoàng gia, ngày càng quyết đoán hơn trong việc đòi hỏi tiếng nói trong đời sống công cộng."
+ jewish_sabbath_economy: "Kinh tế Sabbath"
+ jewish_sabbath_economy_desc: "Triều đình bắt buộc việc tuân giữ ngày Sabbath trên toàn lãnh địa, nghiêm cấm hoạt động thương mại, lao động và công vụ từ lúc mặt trời lặn ngày thứ sáu cho đến hết ngày thứ bảy. Nhịp sinh hoạt nghỉ ngơi và tụ họp cộng đồng hằng tuần củng cố bản sắc văn hóa riêng biệt của người Do Thái, làm chậm quá trình mai một bản sắc mà sự tiếp xúc với thế giới bên ngoài có thể gây ra. Tuy nhiên, giới thương nhân và những người cho vay lãi, vốn mất đi một phần đáng kể thời gian giao dịch trong tuần, tỏ ra bất mãn hơn hẳn."
+ jewish_kohen_restrictions: "Hạn chế Kohen"
+ jewish_kohen_restrictions_desc: "Triều đình chính thức thực thi các luật lệ về sự thanh sạch của giới tăng lữ #italic Kohanim#!, dành cho họ vị thế ưu tiên trong các nghi lễ tôn giáo và chỉ cho phép họ kết hôn với những người có dòng dõi Do Thái không thể nghi ngờ. Đẳng cấp tăng lữ này trở thành hiện thân sống động của ảnh hưởng văn hóa Do Thái, củng cố uy quyền tôn giáo của lãnh địa và mở rộng tầm ảnh hưởng của bản sắc văn hóa ấy. Tuy nhiên, những hạn chế về hôn nhân và liên minh theo luật lệ Kohen gây thêm trở ngại cho các cuộc đàm phán ngoại giao với những triều đình ngoại quốc."
+ 
+ manila_galleon_privilege: "The Manila Galleon"
+ manila_galleon_privilege_desc: "By granting wider access to this lucrative trade route, merchants and financiers will invest their own wealth into expanding Pacific commerce."
+ cas_mercedes_enriquenas: "Mercedes Enriqueñas"
+ cas_mercedes_enriquenas_desc: "Through a permanent confirmation of vast concessions of lands and titles, we shall ensure the loyalty of those who placed us on the throne."
+ lon_principado_de_asturias: "Principado de Asturias"
+ lon_principado_de_asturias_desc: "The Principality of Asturias is the formal title granted to the heir apparent of the crown, binding the nobles to recognize the legitimate succession and invest the heir with the symbolic authority of the realm's oldest Christian kingdom."
+
+
