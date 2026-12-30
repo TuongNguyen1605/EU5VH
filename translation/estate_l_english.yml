@@ -678,8 +678,8 @@
  invite_german_settlers.tt: "Waves of German migrants will start to regularly arrive in our country"
 
 #The Knights
- autonomous_local_commanders: "Autonomous Local Commanders"
- autonomous_local_commanders_desc: "The local commanders that man the posts of our Order have long demanded increased autonomy, in the name of efficient self-governance and allegiance to our cause."
+ autonomous_local_commanders: "Chỉ huy Địa phương Tự trị"
+ autonomous_local_commanders_desc: "Các chỉ huy địa phương đảm nhiệm các chức vụ trong Dòng của ta từ lâu đã đòi tăng thêm quyền tự trị, nhân danh tự quản hiệu quả và lòng trung thành với sự nghiệp của ta."
  apostolic_tax_privilege: "Apostolic Tax"
  apostolic_tax_privilege_desc: "Our servitude to the highest authority of the [ShowReligionAdjective('catholic')] faith can never be mere promises. By committing to support the [GetCountry('PAP').GetGovernment.GetRulerTitle], we are sure to win his favor."
 
@@ -693,8 +693,8 @@
 #Ottomans
  ghazi_privilege: "Ghazi Lords"
  ghazi_privilege_desc: "Warriors for the faith, these devoted fighters campaign across distant frontiers in pursuit of plunder, honor, and divine purpose. Comprised of zealous volunteers and tribal raiders, they guard our borders through relentless raids and conquests, spreading both influence and fear in equal measure."
- autonomous_kadiluks: "Autonomous Kadiluks"
- autonomous_kadiluks_desc: "#italic Qāḍī#! should be given greater power within their alloted #italic Kadiluk#! jurisdictions, to better utilize their wisdom for the benefit of the state."
+ autonomous_kadiluks: "Kadiluk Tự trị"
+ autonomous_kadiluks_desc: "#italic Qāḍī#! nên được trao thêm thẩm quyền trong các địa hạt tài phán #italic Kadiluk#! được phân định cho họ, nhằm phát huy trí tuệ tốt hơn vì lợi ích quốc gia."
  ayans_privilege: "Ayan Notables"
  ayans_privilege_desc: "No one knows the complex power dynamics of far-flung provinces better than the elites who already reside there. Given status as Ayans, they are trusted to govern with only limited oversight from the state."
 
@@ -728,12 +728,12 @@
 #Scotland
  scottish_clans: "[ShowCultureGroupNameWithNoTooltip('scottish_group')] Clans"
  scottish_clans_desc: "The people of [GetCountry('SCO').GetName] have been traditionally organized in multiple clans, each one united in both terms of kinship and geographical location, and owing allegiance to their own clan chief. Clan gatherings and interrelation among them is what drives [GetCountry('SCO').GetAdjective] politics."
- autonomous_scottish_clans: "Autonomous $scottish_clans$"
+ autonomous_scottish_clans: "$scottish_clans$ Tự trị"
  autonomous_scottish_clans_desc: "$scottish_clans_desc$"
  gaelic_clans_pop_assignment_tt: "Dân cư nói tiếng [ShowLanguageName('gaelic_language')] thuộc nhóm văn hóa [ShowCultureGroupName('celtic_group')] được xếp vào [ShowEstateTypeName('tribes_estate')]"
  tribes_scotland_gaelic_heritage: "Di sản [ShowCultureGroupNameWithNoTooltip('scottish_group')] Thống nhất"
  tribes_scotland_gaelic_heritage_desc: "Qua nhiều thế hệ, các thị tộc ở vùng cao nguyên phía bắc đã giữ vững bản sắc [ShowLanguageName('gaelic_language')], trong khi các thị tộc vùng thấp phần lớn đã phát triển nền văn hóa [ShowCultureGroupName('scottish_group')] riêng. Dẫu có những tập tục khác biệt, các thị tộc vùng cao và vùng thấp vẫn sẽ gác lại bất đồng để cùng chống lại những kẻ thù ngoại bang đe dọa [GetCountry('SCO').GetName]."
- autonomous_tribes_scotland_gaelic_heritage: "Autonomous $tribes_scotland_gaelic_heritage$"
+ autonomous_tribes_scotland_gaelic_heritage: "$tribes_scotland_gaelic_heritage$ Tự trị"
  autonomous_tribes_scotland_gaelic_heritage_desc: "$tribes_scotland_gaelic_heritage_desc$"
  sco_statutes_of_iona: "Statutes of Iona"
  sco_statutes_of_iona_desc: "Through these Statutes, the clans of the rural highlands are expected to send their heirs to be educated in the schools of the lowlands. While this will bring about a more educated generation of highland [ShowEstateTypeName('nobles_estate')], it risks eroding centuries of cultural heritage."
