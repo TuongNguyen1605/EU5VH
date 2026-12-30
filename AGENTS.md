@@ -90,7 +90,7 @@ Quy trình chi tiết, mẫu bảng rà soát và quy tắc duy trì glossary n�
 2. Hoàn tất rà soát thuật ngữ đa nghĩa và xin chốt các mục Pending trước khi dịch nội dung.
 3. Dịch trong `translation/` theo glossary đã Approved và các quy tắc tại tài liệu này.
 4. Kiểm tra đủ/không thừa key, thứ tự key, token nhúng, cú pháp YAML, BOM/header và cách dùng thuật ngữ.
-5. Không đẩy thẳng lên `main`: tạo nhánh, mở PR, chỉ merge khi "Build mod" đạt.
+5. Không đẩy thẳng lên `main`: tạo nhánh, mở PR; chỉ Review/Merge theo `docs/workflows/PR_REVIEW_STANDARD.md` và `docs/workflows/PR_MERGE_POLICY.md`.
 
 Nếu chạy được lệnh, kiểm tra bằng `python3 tools/build.py`, nhưng không commit thay đổi trong `main_menu/`.
 

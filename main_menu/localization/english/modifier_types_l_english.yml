@@ -3381,7 +3381,7 @@
  MODIFIER_TYPE_DESC_landfriede_flat_cost: "Cộng thêm vào phí #Y Uy quyền Đế chế#! của [country_interaction|e] [ShowCountryInteractionName('enforce_landfriede')]."
  MODIFIER_TYPE_NAME_landfriede_cooldown: "Thời gian chờ Landfriede"
  MODIFIER_TYPE_DESC_landfriede_cooldown: "Đây là thời gian phải chờ sau khi đã dùng [country_interaction|e] [ShowCountryInteractionName('enforce_landfriede')] mới được dùng lại."
- MODIFIER_TYPE_NAME_allow_overrule_imperial_diet: "Được bác bỏ Đế nghị hội"
+ MODIFIER_TYPE_NAME_allow_overrule_imperial_diet: "Được bác bỏ Nghị viện Đế chế"
  MODIFIER_TYPE_DESC_allow_overrule_imperial_diet: "Cho phép [hre_emperor|e] dùng [action|e] [ShowGenericActionName('overrule_imperial_diet')] để áp đặt kết quả một cuộc tranh nghị của [GetInternationalOrganizationType('hre').GetName]."
  MODIFIER_TYPE_NAME_monthly_papal_authority: "Quyền lực Giáo hoàng hằng tháng"
  MODIFIER_TYPE_DESC_monthly_papal_authority: "Ảnh hưởng đến lượng [papal_authority|e] ta nhận mỗi tháng."
