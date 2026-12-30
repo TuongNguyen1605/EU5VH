@@ -426,3 +426,20 @@
  flavor_ira.1301.desc: "Công cuộc xây dựng trung tâm [ROOT.GetCountry.GetGovernment.GetAdjective] mới tại [target_location.GetName] cuối cùng đã hoàn tất, và trước mắt chúng ta giờ đây là một trong những đô thị vĩ đại nhất thế gian. Từ đại lộ Čârbâğ đến quảng trường Maidān-e Naghsh-e Jahān rộng lớn, mọi thiết chế hành chính của [ROOT.GetCountry.GetFlavorRank] chúng ta nay đã được quy tụ về một nơi.\n\nQuảng trường Maidān tại [target_location.GetNameWithNoTooltip] tựa như một tiểu vũ trụ thu nhỏ của [ROOT.GetCountry.GetFlavorRank], một quảng trường mênh mông với những quầy hàng của thương nhân từ khắp lãnh thổ, nổi bật giữa đó là thánh đường Masjid-e Šāh nguy nga, khu Chợ [ROOT.GetCountry.GetGovernment.GetAdjective] và cung điện 'Ālī Qāpū. Trong quá trình tái thiết đô thị, nhiều kỹ thuật xây dựng mới đã ra đời từ nhu cầu thực tiễn, còn một thế hệ thợ thủ công và kiến trúc sư đã phát triển tay nghề vượt xa những gì trước đây người ta từng hình dung."
  flavor_ira.1301.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_ira.1301.a.entry: "$common_string_brilliant$"
+
+ flavor_ira.1400.title: "Kẻ thù của kẻ thù"
+ flavor_ira.1400.entry: "$flavor_ira.1400.title$"
+ flavor_ira.1400.desc: "Mối kình địch giữa chúng ta và [shared_rival.GetName] đã trở nên rắc rối hơn bất kỳ ai có thể dự liệu. Vì hai bên được xem là ngang tài ngang sức, không bên nào có thể khuất phục bên kia bằng chiến tranh, nên có ý kiến cho rằng chúng ta cần tìm một phương cách khác để tránh cảnh hao tiền tốn của ấy. May thay, nhiều cố vấn đã cho chúng ta biết về những tham vọng của họ tại [ShowContinentName('europe')], khiến họ trở nên không được lòng các quân chủ nơi đó. Trong số ấy, thế lực mạnh nhất là [target_country.GetName], quốc gia cũng căm ghét những kẻ chinh phục [shared_rival.GetAdjectiveWithNoTooltip] này như chúng ta. Chúng ta nên tìm cách tiếp cận họ, cử một sứ giả cùng một vài lễ vật, rồi từ đó thiết lập một liên minh thực sự, cho phép cả hai cùng tiêu diệt kẻ thù chung này."
+ flavor_ira.1400.a: "Hãy cử một sứ bộ đến đó."
+ flavor_ira.1400.b: "Chúng ta sẽ tự mình diệt trừ kẻ thù."
+
+ flavor_ira.1401.title: "$flavor_ira.1400.title$"
+ flavor_ira.1401.desc: "Do cùng có mối kình địch với [shared_rival.GetName], một sứ bộ từ [target_country2.GetName] đã đến [target_country.GetCapital.GetName], mong muốn thiết lập quan hệ mật thiết hơn với chúng ta. Mang theo những lễ vật đặc sản của [target_country2.GetNameWithNoTooltip], họ hy vọng hai bên có thể hợp tác chặt chẽ hơn trong các cuộc xung đột với kẻ thù chung. Nếu chấp thuận, chúng ta vừa có thể kiềm chế [shared_rival.GetNameWithNoTooltip], vừa có thể tìm kiếm cơ hội mở mang bờ cõi ở nơi khác mà không phải lo đối thủ dồn quân về phía mình."
+ flavor_ira.1401.a: "Chúng ta chấp thuận mối giao hảo này."
+ flavor_ira.1401.b: "Hãy đến kinh đô của [target_country2.GetAdjectiveWithNoTooltip] để thắt chặt hơn nữa quan hệ hai bên."
+ flavor_ira.1401.b.entry: "Hãy đến kinh đô của họ để thắt chặt hơn nữa quan hệ hai bên."
+ flavor_ira.1401.c: "Chúng ta không cần một liên minh như vậy."
+
+ flavor_ira.1402.title: "$flavor_ira.1400.title$"
+ flavor_ira.1402.desc: "Sứ đoàn của chúng ta đến [target_country.GetName] đã đạt được thành công vượt ngoài mong đợi. Mong muốn củng cố bang giao, [target_character.GetName] đã phái một sứ đoàn đến [ROOT.GetCountry.GetCapital.GetName], và họ vô cùng ấn tượng trước nền văn hóa độc đáo nơi đây, khác biệt với văn hóa tại [target_country.GetCapital.GetName]. Sau những cuộc hội đàm với [target_character2.GetName], [target_country.GetName] đã sẵn sàng trợ giúp chúng ta trong mọi cuộc xung đột với [shared_rival.GetName]."
+ flavor_ira.1402.a: "Cùng nhau, chúng ta sẽ giành thắng lợi!"
