@@ -301,12 +301,12 @@
  
 
 #Aragon
- general_privilege: "General Privilege of [GetCountry('ARA').GetNameWithNoTooltip]"
- general_privilege_desc: "The General Privilege is a list of deals and laws that compels the monarch to guarantee traditional nobiliary rights and to ask for the parliament's permission before declaring war."
- union_privilege: "Privilege of the Union"
- union_privilege_desc: "Despite resistance from the [ShowEstateTypeName('crown_estate')], the #italic 'Union of Aragon'#! has forced this set of agreements into law. It provides extensive rights to the $ARA_ADJ$ [ShowEstateTypeName('nobles_estate')] and the city-dwelling people at the expense of the ruler's traditional powers."
+ general_privilege: "Đặc quyền Tổng quát của [GetCountry('ARA').GetNameWithNoTooltip]"
+ general_privilege_desc: "Bộ Đặc quyền Tổng quát là tập hợp các thỏa thuận và đạo luật buộc quân vương phải bảo đảm những quyền truyền thống của giới quý tộc, đồng thời phải xin phép nghị viện trước khi tuyên chiến."
+ union_privilege: "Đặc quyền Liên hiệp"
+ union_privilege_desc: "Bất chấp sự phản đối của [ShowEstateTypeName('crown_estate')], #italic 'Liên hiệp Aragón'#! đã buộc những thỏa thuận này được luật hóa. Các thỏa thuận ấy trao nhiều quyền lợi rộng lớn cho $ARA_ADJ$ [ShowEstateTypeName('nobles_estate')] và cư dân đô thị, đổi lại việc hạn chế những quyền lực truyền thống của người cai trị."
  justicia_de_aragon: "Justicia de Aragón"
- justicia_de_aragon_desc: "Justicia de Aragón is a powerful legal and judicial office in the [GetCountry('ARA').GetLongName], established to uphold regional laws, mediate disputes, and protect the rights of subjects against royal overreach."
+ justicia_de_aragon_desc: "Justicia de Aragón là một chức vụ pháp lý và tư pháp đầy quyền lực tại [GetCountry('ARA').GetLongName], được thiết lập nhằm bảo vệ luật lệ địa phương, phân xử tranh chấp và bảo vệ quyền lợi của thần dân trước sự lạm quyền của quân vương."
  formalized_oath: "Formalized Oath of Loyalty"
  formalized_oath_desc: "The monarchy is bound by a formalized agreement that requires the rights and freedoms of the estates to be recognized and upheld before an oath of loyalty can be sworn."
  
