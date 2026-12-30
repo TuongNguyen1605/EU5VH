@@ -893,7 +893,7 @@
  lit_integrated_ruthenian_laws: "Hợp nhất luật pháp của người [ShowCultureNameWithNoTooltip('ruthenian')]"
  lit_integrated_ruthenian_laws_desc: "Bằng cách hợp nhất luật pháp của người [ShowCultureName('ruthenian')], chúng ta có thể tiến gần hơn đến việc thiết lập một bộ luật thống nhất cho toàn vương quốc."
 
- lit_equal_status_of_orthodox_nobility: "Bảo vệ giới quý tộc [ShowReligionAdjectiveWithNoTooltip('orthodox')]"
+ lit_equal_status_of_orthodox_nobility: "Bảo vệ giới quý tộc [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
  lit_equal_status_of_orthodox_nobility_desc: "Đông đảo [ShowEstateTypeName('nobles_estate')] theo [ShowReligionAdjective('orthodox')] xứng đáng được hưởng địa vị bình đẳng với những người không theo tín ngưỡng ấy. Bằng cách bảo đảm các quyền này cho họ, chúng ta sẽ khiến họ sẵn lòng ủng hộ triều đình hơn trong thời gian tới."
  ukr_kholop_protection: "Quyền bảo hộ Kholop"
  ukr_kholop_protection_desc: "Thay vì để tầng lớp thấp kém bị giới giàu có bóc lột, chúng ta sẽ ban cấp và bảo đảm những quyền căn bản cho [ShowEstateTypeName('peasants_estate')]."
