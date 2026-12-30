@@ -5,25 +5,42 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch, tag, or commit SHA to validate (use the exact PR head SHA)"
+        required: true
+        type: string
+        default: main
 
 concurrency:
   group: build-${{ github.ref }}
 
 jobs:
   check:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.ref || github.sha }}
           fetch-depth: 0
-      - name: Kiểm tra cú pháp YAML độc lập
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      - name: Record exact checked-out commit
+        id: revision
         run: |
           set -euo pipefail
+          tested_sha="$(git rev-parse HEAD)"
+          echo "tested_sha=$tested_sha" >> "$GITHUB_OUTPUT"
+          echo "Exact tested SHA: $tested_sha"
+      - name: Kiểm tra cú pháp YAML độc lập
+        env:
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || '' }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BASE_SHA" ]]; then
+            BASE_SHA="$(git rev-parse HEAD^)"
+          fi
           changed_files="$(git diff --name-only "${BASE_SHA}...HEAD" -- translation)"
           checked=0
 
@@ -74,7 +91,7 @@ jobs:
         run: python3 tools/build.py
 
   build:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
