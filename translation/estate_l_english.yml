@@ -591,8 +591,8 @@
  pacta_conventa: "Pacta Conventa"
  pacta_conventa_desc: "Khởi đầu là một khế ước giữa [ShowEstateTypeName('nobles_estate')] và chính quyền, các điều khoản này quy định trách nhiệm của chính quyền trung ương, đồng thời xác lập những cam kết trên các phương diện như ngoại giao, thuế khóa, quân sự và nhiều lĩnh vực khác."
 
- polish_merchant_seal: "[GetCountry('POL').GetAdjectiveWithNoTooltip] Merchant Seal"
- polish_merchant_seal_desc: "A seal bearing the insignia of our central authority, this document permits free, uninterrupted travel for our [ShowEstateTypeName('burghers_estate')], allowing them more expedient passage between cities for themselves and their goods in exchange for a small supplemental tax."
+ polish_merchant_seal: "Ấn tín thương nhân [GetCountry('POL').GetAdjectiveWithNoTooltip]"
+ polish_merchant_seal_desc: "Được đóng ấn bằng huy hiệu của chính quyền trung ương, văn kiện này cho phép [ShowEstateTypeName('burghers_estate')] tự do đi lại không bị cản trở, giúp họ cùng hàng hóa lưu thông thuận tiện hơn giữa các thành thị, đổi lại một khoản thuế phụ thu nhỏ."
 
  privateer_contracts: "Privateer Contracts"
  privateer_contracts_desc: "In order to expand our naval capabilities without having to maintain a large standing fleet, we shall regulate and officially oversee acts of piracy that benefit the nation. Our privateers operate under official sanction, sharing their plunder with the crown in exchange for legal protection. However, the fine line between privateering and piracy requires us to be cautious if we do not wish to damage our international reputation…"
@@ -633,8 +633,8 @@
  peasants_in_administration: "Thường dân trong Bộ máy Hành chính"
  peasants_in_administration_desc: "Bằng việc thu hút những người tài năng nhất trong giới [ShowEstateTypeName('peasants_estate')] tham gia chính quyền, ta có thể cải thiện và mở rộng phạm vi hoạt động của bộ máy hành chính đến những vùng xa xôi nhất trong lãnh thổ."
 
- ius_teutonicum: "Ius Teutonicum"
- ius_teutonicum_desc: "Since the times of the eastern marches of the Carolingian Empire, [ShowCultureGroupName('german_group')] peoples have been expanding and settling further east. Known as #italic Ostsiedlung#!, this influx of [ShowCultureGroupNameWithNoTooltip('german_group')] settlers is often encouraged by local rulers to fill sparsely populated areas. These settlers are subject to a special type of law, the #italic $ius_teutonicum$#!, offering them special privileges like tax exemptions and the right to establish self-governing towns."
+ ius_teutonicum: "Luật Ius Teutonicum"
+ ius_teutonicum_desc: "Kể từ thời các vùng biên thùy phía đông của Đế quốc Carolingian, các dân tộc [ShowCultureGroupName('german_group')] đã không ngừng mở rộng lãnh thổ và định cư xa hơn về phía đông. Được biết đến với tên gọi #italic Ostsiedlung#!, làn sóng người định cư [ShowCultureGroupNameWithNoTooltip('german_group')] này thường được các nhà cai trị địa phương khuyến khích nhằm khai khẩn những vùng đất thưa dân. Những người định cư ấy chịu sự điều chỉnh của một loại luật đặc biệt, gọi là #italic $ius_teutonicum$#!, theo đó họ được hưởng những đặc quyền như miễn thuế và quyền thành lập các đô thị tự quản."
 
  kormlenije: "Kormlenije"
  kormlenije_desc: "The Kormlenije System is a mechanism to address the financial and material needs of the $RUS_ADJ$ [ShowEstateTypeName('nobles_estate')], establishing a financial dependency among the elites. This dependency, in turn, plays a crucial role in securing their unwavering loyalty."
@@ -648,14 +648,14 @@
  inaugural_diplomas: "Inaugural Diplomas"
  inaugural_diplomas_desc: "In a bid to forge strong ties with the elite members of our society, we have granted them a series of benefits under the agreement of the $inaugural_diplomas$. Among the concessions are reduced levy obligations to the [ShowEstateTypeName('crown_estate')] and the right to reduced taxation."
 
- district_paving_privilege: "District Taxation"
- district_paving_privilege_desc: "Maintaining the pathways between the many districts of [ShowLocationName('prague')] is a contentious topic among the elites. Granting them the right to tax the paving of new roads will inevitably build more connections between our districts."
+ district_paving_privilege: "Quyền thu thuế đường sá"
+ district_paving_privilege_desc: "Việc duy tu những con đường nối liền các khu vực của [ShowLocationName('prague')] từ lâu đã là vấn đề gây tranh luận trong giới tinh hoa. Trao cho họ quyền thu thuế đối với việc lát những con đường mới tất yếu sẽ thúc đẩy sự kết nối giữa các khu vực trong lãnh thổ của chúng ta."
 
- joint_assembly_decrees: "Joint Assembly Decrees"
- joint_assembly_decrees_desc: "A series of rights granted to the elite members of our country so as to promote integration and uniformity between them and their many peers across the [GetUniqueInternationalOrganization('hre').GetName]."
+ joint_assembly_decrees: "Các sắc lệnh của nghị hội chung"
+ joint_assembly_decrees_desc: "Một loạt quyền được ban cấp cho các thành viên ưu tú trong quốc gia nhằm thúc đẩy sự hội nhập và thống nhất giữa họ với những người đồng đẳng trên khắp [GetUniqueInternationalOrganization('hre').GetName]."
 
- commons_petition: "Commons Petition"
- commons_petition_desc: "A list of grievances put forward following the Pilgrimage of Grace uprising."
+ commons_petition: "Bản thỉnh nguyện của dân chúng"
+ commons_petition_desc: "Bản liệt kê những điều bất bình được đệ trình sau cuộc nổi dậy Pilgrimage of Grace."
 
  austere_monastic_life: "Austere Monastic Life"
  austere_monastic_life_desc: "Life in our religious orders has finally returned to its cloistered, austere ideal. The accumulation of wealth is restricted, and monastic focus is entirely set on contemplation and prayer.\n\nAdditional monasteries may be created."
@@ -671,10 +671,10 @@
  mita_system_desc: "With the implementation of the #italic mit'a#! system, all males from the ages of fifteen to fifty are required to provide one year of free labor to the government. The labor is regulated so that it does not conflict with each person's ability to provide for their family."
 
 #Teutons
- kulm_law: "Kulm Law"
- kulm_law_desc: "A modified version of the Magdeburg Law, the Kulm Law grants all cities in [ShowAreaName('prussia_area')] that have secured the mercantile interests of the city merchant guilds the privilege of significant autonomy from their overlords."
- invite_german_settlers: "Invite [ShowCultureGroupNameWithNoTooltip('german_group')] Settlers"
- invite_german_settlers_desc: "By welcoming migrants into our nation, we will build a strong country that benefits from population growth and shifting regional dynamics."
+ kulm_law: "Luật Kulm"
+ kulm_law_desc: "Là một biến thể cải biên của Luật Magdeburg, Luật Kulm ban cho mọi thành thị thuộc [ShowAreaName('prussia_area')], nơi đã bảo đảm được lợi ích thương mại của các phường hội thương nhân đô thị, quyền tự trị đáng kể trước các tông chủ."
+ invite_german_settlers: "Mời gọi người định cư [ShowCultureGroupNameWithNoTooltip('german_group')]"
+ invite_german_settlers_desc: "Bằng cách chào đón người di cư đến định cư trong quốc gia, chúng ta sẽ xây dựng được một đất nước hùng mạnh, hưởng lợi từ sự gia tăng dân số và những chuyển biến trong cục diện khu vực."
  invite_german_settlers.tt: "Waves of German migrants will start to regularly arrive in our country"
 
 #The Knights
@@ -745,8 +745,8 @@
  charter_of_the_nobility_desc: "Following the Pugachev uprising, a charter was issued that strengthens the privileges of the [ShowEstateTypeName('nobles_estate')] and emphasizes their role in maintaining order."
 
 # France
- villes_franches: "Villes Franches"
- villes_franches_desc: "Several of our market towns have experienced considerable growth in recent decades. As a result, they have become symbols of the expansion of the Crown's power throughout the kingdom, in opposition to the feudal lords who dominate the countryside."
+ villes_franches: "Các đô thị tự do"
+ villes_franches_desc: "Trong những thập niên gần đây, một số thị trấn chợ của chúng ta đã phát triển đáng kể. Vì thế, chúng trở thành biểu tượng cho sự mở rộng quyền lực của Vương quyền trên khắp vương quốc, đối trọng với các lãnh chúa phong kiến đang thống trị vùng nông thôn."
 
  residence_in_versailles: "Residence in Versailles"
  residence_in_versailles_desc: "The [GetCountry('FRA').GetGovernment.GetAdjective] family has extended an offer of residence for members of the prominent [ShowEstateTypeName('nobles_estate')] dynasties to live in the palace of Versailles."
@@ -800,12 +800,12 @@
  consolidated_corruption_low_legitimacy_tt: "Có ít hơn #Y 100.00#! [ROOT.GetCountry.GetGovernmentPowerConcept] (hiện tại: [ROOT.GetCountry.GetFixedPointCurrencyValue('government_power')|Y])"
  noble_sponsored_navy: "Hải quân quý tộc"
  noble_sponsored_navy_desc: "Hải quân của ta được duy trì và kiểm soát bởi [ShowEstateTypeName('nobles_estate')]. Nhờ những đóng góp tài chính của họ, ta sẽ có thể xây dựng một hạm đội hùng mạnh, dù đổi lại, ta phải cho phép $nobles_estate$ gia tăng ảnh hưởng đối với các công việc hải quân."
- magdeburg_rights: "[ShowLocationNameWithNoTooltip('magdeburg')] Rights"
- magdeburg_rights_desc: "A set of privileges that were originally drafted using $FLA_ADJ$ law, this legal framework was spread through central [ShowContinentName('europe')] via an influx of [ShowCultureGroupName('german_group')] immigrants. Aimed at cultivating the liberties of the individual citizen, these rights serve to guarantee and regulate the autonomy of the local administration."
+ magdeburg_rights: "Các quyền [ShowLocationNameWithNoTooltip('magdeburg')]"
+ magdeburg_rights_desc: "Bộ đặc quyền này vốn được soạn thảo dựa trên luật $FLA_ADJ$, rồi lan rộng khắp miền trung [ShowContinentName('europe')] nhờ làn sóng người nhập cư thuộc [ShowCultureGroupName('german_group')]. Nhằm vun đắp quyền tự do của từng công dân, những quyền này bảo đảm và điều chỉnh quyền tự trị của chính quyền địa phương."
  novi_fori: "Novi Fori"
- novi_fori_desc: "Derived from the original set of privileges given to the city of [ShowLocationName('magdeburg')], this legal framework has grown to encompass Western concepts of urban planning, as well as a set of criminal and civil laws, when it spread beyond the core [ShowCultureGroupName('german_group')] lands."
- shooting_societies: "Shooting Societies"
- shooting_societies_desc: "Organized militia of [ShowEstateTypeName('burghers_estate')] and craftsmen aimed at practicing drills and defending their city against all outside invaders. These associations are permitted by the [ShowEstateTypeName('crown_estate')] to don special uniforms and display emblems that are otherwise only permitted to the [ShowEstateTypeName('nobles_estate')]."
+ novi_fori_desc: "Bắt nguồn từ bộ đặc quyền ban đầu dành cho thành phố [ShowLocationName('magdeburg')], khuôn khổ pháp lý này dần bao hàm các quan niệm phương Tây về quy hoạch đô thị, cùng một hệ thống luật hình sự và dân sự, khi lan rộng ra ngoài những vùng đất cốt lõi của [ShowCultureGroupName('german_group')]."
+ shooting_societies: "Các hội xạ kích"
+ shooting_societies_desc: "Đây là những đội dân quân có tổ chức gồm [ShowEstateTypeName('burghers_estate')] và thợ thủ công, được thành lập nhằm luyện tập quân sự và bảo vệ thành phố trước mọi kẻ xâm lược từ bên ngoài. [ShowEstateTypeName('crown_estate')] cho phép các hội này mặc quân phục riêng và trưng bày huy hiệu vốn chỉ dành cho [ShowEstateTypeName('nobles_estate')]."
  reduced_responsibilities_for_the_nobles: "Giảm Nghĩa vụ cho Giới tinh hoa"
  reduced_responsibilities_for_the_nobles_desc: "Nhằm giành được ân sủng và lòng trung thành của giới thượng lưu xã hội ta, ta đã quyết định ban cho họ đặc quyền này, qua đó giảm bớt nhiều nghĩa vụ của họ."
  reduced_taxation_for_the_nobles: "Giảm Thuế cho Giới tinh hoa"
@@ -833,15 +833,15 @@
  cas_fuero_viejo: "Fuero Viejo de Castilla"
  cas_fuero_viejo_desc: "We have compiled the scattered laws and customs of our [ShowEstateTypeName('nobles_estate')]. This codification of their privileges shall serve as the cornerstone of their elevated status in our realm."
 
- cas_caballeros_villanos: "Caballeros Villanos"
- cas_caballeros_villanos_desc: "Under their own #italic fueros#!, the towns of [ShowAreaName('castile_area')] and [ShowAreaName('leon_area')] muster their own #italic hueste concejil#! whenever the town council calls it to arms, rather than answering to the crown or the great lords."
+ cas_caballeros_villanos: "Hiệp sĩ thị dân"
+ cas_caballeros_villanos_desc: "Dưới những #italic fueros#! riêng, các thị trấn thuộc [ShowAreaName('castile_area')] và [ShowAreaName('leon_area')] tự huy động #italic hueste concejil#! mỗi khi hội đồng đô thị triệu tập họ cầm vũ khí, thay vì phải đáp ứng lệnh của quân vương hay các đại lãnh chúa."
 
  cas_regimiento: "Regimiento"
- cas_regimiento_desc: "The Regimiento is a system implemented to govern the town and cities of [GetCountry('CAS').GetName] through certain appointed councilmen, who come from the ranks of the richest and most powerful families."
+ cas_regimiento_desc: "Regimiento là một thể chế được thiết lập để cai quản các thị trấn và thành thị của [GetCountry('CAS').GetName] thông qua những viên chức hội đồng được bổ nhiệm, vốn xuất thân từ các gia tộc giàu có và quyền thế nhất."
  cas_regimiento_unlocks_cuantia_tt: "Allows us to recruit [ShowUnitDefinitionName('a_caballeria_de_cuantia')]"
 
- royal_factories_privilege: "Royal Factories"
- royal_factories_privilege_desc: "Royal Factories are state-sponsored, but privately owned enterprises granted royal privilege and oversight. They operate under official sanction to bolster domestic industry while retaining commercial autonomy."
+ royal_factories_privilege: "Các công xưởng Hoàng gia"
+ royal_factories_privilege_desc: "Các công xưởng Hoàng gia là những cơ sở sản xuất do nhà nước bảo trợ nhưng thuộc sở hữu tư nhân, được ban cấp đặc quyền và đặt dưới sự giám sát của quân vương. Hoạt động dưới sự chuẩn thuận chính thức, chúng củng cố nền công nghiệp trong nước mà vẫn duy trì quyền tự chủ thương mại."
 
 #Austria
  austrian_monastery_reform_melk: "Monastery Reform of [ShowLocationNameWithNoTooltip('melk')]"
@@ -887,8 +887,8 @@
  
 #Rise of the Ottomans
 
- trunk_road_to_erzurum_privilege: "Trunk Road to $erzurum$"
- trunk_road_to_erzurum_privilege_desc: "$anatolia_region$ is connected to $tabriz$ and $persia_region$ through a reliable network of trunk roads. As we directly control one of its critical junctions, our [ShowEstateTypeName('burghers_estate')] reap great benefits."
+ trunk_road_to_erzurum_privilege: "Đường trục chính đến $erzurum$"
+ trunk_road_to_erzurum_privilege_desc: "$anatolia_region$ được kết nối với $tabriz$ và $persia_region$ thông qua một mạng lưới đường trục chính đáng tin cậy. Vì trực tiếp kiểm soát một trong những nút giao trọng yếu của mạng lưới ấy, [ShowEstateTypeName('burghers_estate')] của chúng ta được hưởng nhiều lợi ích."
 
  lit_integrated_ruthenian_laws: "Integrated [ShowCultureNameWithNoTooltip('ruthenian')] Laws"
  lit_integrated_ruthenian_laws_desc: "By integrating the laws of our [ShowCultureName('ruthenian')] people, we can more effectively work towards establishing a standard code for the realm."
@@ -930,14 +930,14 @@
  cossack_private_armies_privilege: "Cossack Private Armies"
  cossack_private_armies_privilege_desc: "The [ShowEstateTypeName('cossacks_estate')] are granted the right to maintain their own cavalry detachments, mustered at their own expense and pledged to the realm's defense. Their fierce independence and skill in the saddle make them a formidable irregular force."
 
- ara_catalan_lingua_franca: "[ShowDialectNameWithNoTooltip('catalan_dialect')] Lingua Franca"
- ara_catalan_lingua_franca_desc: "As the majority of our merchants speak [ShowDialectName('catalan_dialect')], we have given them the right to empower this tongue throughout the realm."
+ ara_catalan_lingua_franca: "[ShowDialectNameWithNoTooltip('catalan_dialect')] — Ngôn ngữ chung"
+ ara_catalan_lingua_franca_desc: "Vì phần lớn thương nhân của chúng ta nói [ShowDialectName('catalan_dialect')], chúng ta đã trao cho họ quyền thúc đẩy việc sử dụng ngôn ngữ này trên khắp vương quốc."
 
- ara_protection_from_common_language_influence: "Protection from [ShowDialectNameWithNoTooltip('catalan_dialect')] Tradition"
- ara_protection_from_common_language_influence_desc: "In order to prevent the [ShowEstateTypeName('nobles_estate')] from adopting the traditions and customs of the [ShowEstateTypeName('burghers_estate')], several privileges have been granted to preserve their distinct identity."
+ ara_protection_from_common_language_influence: "Bảo vệ bản sắc trước ảnh hưởng của [ShowDialectNameWithNoTooltip('catalan_dialect')]"
+ ara_protection_from_common_language_influence_desc: "Để ngăn [ShowEstateTypeName('nobles_estate')] tiếp nhận truyền thống và phong tục của [ShowEstateTypeName('burghers_estate')], nhiều đặc quyền đã được ban cấp nhằm gìn giữ bản sắc riêng biệt của giới quý tộc."
 
  ara_ius_maletractandi: "Ius Maletractandi"
- ara_ius_maletractandi_desc: "To ensure the primacy of the [ShowEstateTypeName('nobles_estate')] over the [ShowEstateTypeName('peasants_estate')], a set of customs and privileges has been established to empower the former."
+ ara_ius_maletractandi_desc: "Để bảo đảm vị thế tối thượng của [ShowEstateTypeName('nobles_estate')] trước [ShowEstateTypeName('peasants_estate')], một tập hợp các tập tục và đặc quyền đã được thiết lập nhằm củng cố thế lực của giới quý tộc."
 
 #Jewish
  jewish_letters_of_protection: "Thư bảo hộ"
