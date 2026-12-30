@@ -275,8 +275,8 @@
  visconti_city_states: "Visconti City States"
  visconti_city_states_desc: "The [GetCountry('MLO').GetLongName] under the Visconti family is marked by a fractured and decentralized state. Different prominent members of the Visconti house, including Azzone, Gian Galeazzo, and Bernabò, vie for supremacy through various tactics such as alliances, betrayals, and military campaigns. This constant power struggle constantly weakens the central authority of the [GetCountry('MLO').GetLongNameWithNoTooltip] and contribute to a state of instability and fragmentation in the region."
 
- milanese_cloth_guilds_privileges: "Milanese Cloth Guilds"
- milanese_cloth_guilds_privileges_desc: "Our valuable cloth industry rests upon the shoulders of the finest craftsmen in all of [ShowRegionName('italy_region')]. By entrusting their regulations and production lines to our [ShowEstateTypeName('burghers_estate')], we will attain record profits and productivity at the minor cost of granting our merchant guilds some influence."
+ milanese_cloth_guilds_privileges: "Các phường hội vải vóc Milan"
+ milanese_cloth_guilds_privileges_desc: "Nền công nghiệp vải vóc quý giá của ta dựa vào đôi tay những thợ thủ công tài hoa bậc nhất khắp [ShowRegionName('italy_region')]. Bằng việc giao phó quy định và các khâu sản xuất cho [ShowEstateTypeName('burghers_estate')] của ta, ta sẽ đạt được lợi nhuận và năng suất cao chưa từng có, chỉ phải đánh đổi bằng việc trao cho các phường hội thương nhân một phần ảnh hưởng."
 
  novgorod_ivans_hundred: "Ivan's Hundred"
  novgorod_ivans_hundred_desc: "The heads of the Ivan's Hundred, our local merchant guild, are permanent members of the commerce court of [ShowLocationName('novgorod')] and the ruling council of the Novgorod Republic. With their political presence and the agreements they have made with the [ShowEstateTypeName('nobles_estate')], our nation will surely enjoy continued, successful trade."
@@ -315,12 +315,12 @@
  double_sabbath_desc: "Contrary to the mainstream doctrine, the ancient tradition of our people has been observing both the seventh-day Sabbath on Saturdays and the Lord's Day on Sundays. This privilege codifies those customs into law and protects the peasantry from persecution."
 
 #Florence
- signoria_council: "Signoria Council"
- signoria_council_desc: "The Signoria of [GetCountry('FLO').GetName] is the name of the council of nine that governs the city, its members taken from the different guilds. Every two months, a lottery is held to reelect the council members. This constant shuffling ensures that the interests of the Republic prevail over personal ones. The fact all its members come from the guilds, though, makes it so that the same families are always the ones in charge."
- florence_guilds: "[GetCountry('FLO').GetNameWithNoTooltip] Guilds"
- florence_guilds_desc: "The different artisans and merchants of [GetCountry('FLO').GetName] traditionally are associates in different guilds. This ensures not only a high standard of quality for the products, but also avoids breeding unfair competition. However, the power and influence these guilds hold as a result is undeniable.\n\nThis unlocks the [law|e] [ShowLawName('guilds_of_florence')]."
+ signoria_council: "Hội đồng Signoria"
+ signoria_council_desc: "Signoria của [GetCountry('FLO').GetName] là tên gọi của hội đồng gồm chín thành viên cai quản thành phố, được lựa chọn từ các phường hội khác nhau. Cứ mỗi hai tháng, một cuộc rút thăm được tổ chức để bầu lại các thành viên hội đồng. Việc thay đổi nhân sự thường xuyên này bảo đảm lợi ích của nền Cộng hòa được đặt lên trên lợi ích cá nhân. Tuy nhiên, vì tất cả thành viên đều xuất thân từ các phường hội, nên những gia tộc nắm quyền vẫn luôn là các gia tộc ấy."
+ florence_guilds: "Các phường hội [GetCountry('FLO').GetNameWithNoTooltip]"
+ florence_guilds_desc: "Theo truyền thống, các thợ thủ công và thương nhân tại [GetCountry('FLO').GetName] liên kết với nhau thành những phường hội riêng biệt. Điều này không chỉ bảo đảm chất lượng sản phẩm ở mức cao, mà còn ngăn ngừa sự cạnh tranh bất chính. Tuy nhiên, không thể phủ nhận quyền lực và ảnh hưởng mà các phường hội này nắm giữ.\n\nĐiều này mở khóa [law|e] [ShowLawName('guilds_of_florence')]."
  arte_della_lana: "Arte della Lana"
- arte_della_lana_desc: "The #italic Arte della Lana#! — the Wool Guild — is one of the most powerful of the seven major guilds of [GetCountry('FLO').GetName], controlling every stage of the wool trade from the purchase of raw fleece to the sale of finished cloth. Its membership encompasses merchants, dyers, weavers, and finishers, all bound by strict quality standards enforced by guild inspectors. Granting formal recognition to the Arte entrenches the influence of the merchant class and ensures that [GetCountry('FLO').GetNameWithNoTooltip]'s reputation for fine cloth remains unmatched across the continent."
+ arte_della_lana_desc: "#italic Arte della Lana#! — Phường hội Len — là một trong bảy phường hội lớn có thế lực nhất tại [GetCountry('FLO').GetName], kiểm soát mọi công đoạn của ngành buôn bán len, từ thu mua lông cừu thô đến tiêu thụ vải vóc thành phẩm. Thành viên của phường hội gồm thương nhân, thợ nhuộm, thợ dệt và thợ hoàn thiện vải, tất cả đều phải tuân thủ những tiêu chuẩn chất lượng nghiêm ngặt do các viên chức phường hội thi hành. Việc chính thức công nhận Arte sẽ củng cố ảnh hưởng của tầng lớp thương nhân và bảo đảm danh tiếng về vải vóc thượng hạng của [GetCountry('FLO').GetNameWithNoTooltip] tiếp tục không nơi nào sánh kịp trên khắp lục địa."
 
 #Korea
  scholar_officials: "Scholar Officials"
@@ -337,8 +337,8 @@
  french_cardinals: "[ShowCultureGroupNameWithNoTooltip('french_group')] Cardinals"
  french_cardinals_desc: "Since the death of [GetCharacter('pap_boniface_viii').GetName] and the court's relocation to [ShowLocationName('avignon')], most of the cardinals flocking to it are [ShowCultureGroupName('french_group')] and under the influence of the [GetCountry('FRA').GetGovernment.GetRulerTitle] of [GetCountry('FRA').GetName], whose grip on the [GetCountry('PAP').GetName] will not allow a return to [ShowLocationName('rome')]."
 
- cardinal_lead_guilds: "Cardinal-Lead Guilds"
- cardinal_lead_guilds_desc: "Guilds and other associations of merchants and tradesmen are a necessary evil. By putting a pious cardinal in charge of them, we will ensure that no organization will stray from the path of God, and that the sin of greed will not cloud the minds of our [ShowEstateTypeName('burghers_estate')]."
+ cardinal_lead_guilds: "Các phường hội do Hồng y đứng đầu"
+ cardinal_lead_guilds_desc: "Các phường hội và những hiệp hội thương nhân, thợ buôn khác là điều khó tránh khỏi, dù chẳng mấy đáng mong muốn. Bằng việc đặt một vị Hồng y mộ đạo đứng đầu các tổ chức ấy, ta sẽ bảo đảm không tổ chức nào đi chệch con đường của Thiên Chúa, và tội tham lam không làm lu mờ tâm trí [ShowEstateTypeName('burghers_estate')] của ta."
 
 #Kanem Bornu 
 
