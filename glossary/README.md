@@ -360,3 +360,12 @@ Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuậ
 | Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
 
 Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
+
+## 61. Iran–Safavid: Aristocracy và Ghilman (Approved)
+
+Phạm vi: `source/events/DHE/flavor_ira_l_english.yml`. Bằng chứng phê duyệt: `glossary/APPROVALS.md`.
+
+| Thuật ngữ | Cách dịch và phạm vi |
+|---|---|
+| Aristocracy (social class) | **Giới quý tộc**, khi chỉ tầng lớp xã hội. Không dùng cho giá trị xã hội *Aristocracy* (**Quý tộc trị**). |
+| Ghilman | **Ghilman**, giữ nguyên như danh xưng lịch sử trong ngữ cảnh này. |
