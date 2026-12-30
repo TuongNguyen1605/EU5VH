@@ -709,11 +709,11 @@
  share_of_the_spoils: "Share of the Spoils"
  share_of_the_spoils_desc: "Victory always tastes sweeter when our great clan hoards the spoils. However, by sharing them, we will breed goodwill with other powerful clans, which can be used to our advantage later."
 
- tribal_host: "Tribal Host"
- tribal_host_desc: "Breeding the strongest horses shall be the cornerstone of our powerful host. By entrusting the process to our [ShowEstateTypeName('nobles_estate')], we will ensure that we will never run out of mounts for our legendary warriors."
+ tribal_host: "Đạo quân Bộ tộc"
+ tribal_host_desc: "Việc nhân giống những con ngựa mạnh nhất sẽ là nền tảng của đạo quân hùng mạnh của ta. Bằng việc giao phó việc này cho [ShowEstateTypeName('nobles_estate')] của ta, ta sẽ bảo đảm không bao giờ thiếu ngựa cưỡi cho những chiến binh huyền thoại."
 
- tribal_autonomy: "Tribal Autonomy"
- tribal_autonomy_desc: "Our forefathers, and their fathers before them, venerated living life freely outside the walls of settlements. We would do well to follow their example, distancing ourselves from the outside influences seeking to seduce our people away from their true path..."
+ tribal_autonomy: "Quyền tự trị Bộ tộc"
+ tribal_autonomy_desc: "Tổ tiên ta từ bao đời nay tôn vinh lối sống tự do bên ngoài tường thành các khu dân cư. Ta nên noi gương họ, giữ khoảng cách với những ảnh hưởng bên ngoài nhằm dụ dỗ dân tộc ta rời bỏ con đường chân chính..."
 
 #Venice
  libro_d_oro: "Libro d'Oro"
