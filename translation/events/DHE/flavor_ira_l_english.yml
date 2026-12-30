@@ -383,7 +383,7 @@
  flavor_ira.1021.b: "Phớt lờ mối đe dọa từ [root_country.GetAdjectiveWithNoTooltip]..."
  flavor_ira.1021.b.entry: "Phớt lờ mối đe dọa của họ..."
  flavor_ira.1021.c: "Tìm kiếm giải pháp ngoại giao."
- flavor_ira.1100.title: "Các Ghilman của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_ira.1100.title: "Các [ShowUnitDefinitionNameWithNoTooltip('a_ghilman')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ira.1100.entry: "Các Ghilman của $IRA$"
  flavor_ira.1100.desc: "Do thế lực chính trị của [ROOT.GetCountry.GetGovernment.GetEstateName('tribes_estate')] ngày càng gia tăng, đồng thời xung đột giữa họ với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ngày một leo thang, [target_character.GetName] gần đây đã thành lập một binh chủng mới trong quân đội [ROOT.GetCountry.GetName]: [ShowUnitDefinitionName('a_ghilman')]. Được trưng tuyển làm nô binh từ cư dân các vùng biên cương, họ giữ vai trò 'Lực lượng thứ ba' trong tầng lớp quý tộc cầm quyền của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ira.1100.a: "Điều này sẽ bảo đảm sự ổn định cho [ROOT.GetCountry.GetFlavorRank] của chúng ta."
