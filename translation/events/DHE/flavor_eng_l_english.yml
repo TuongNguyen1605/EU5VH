@@ -55,7 +55,7 @@
  flavor_eng.8.desc: "Công việc hành chính của Hải quân thuộc thẩm quyền của [ShowGovernmentReformName('navy_board_reform')], song hoạt động thường nhật vẫn được phân quyền, thường giao cho từng vị Đô đốc tự quyết. Hãy tập trung quyền chỉ huy bằng cách lập một hội đồng mới, chịu trách nhiệm giám sát việc chỉ huy và kiểm soát hoạt động của hạm đội oai hùng, còn công tác mua sắm và hành chính sẽ do các quan lại đảm trách."
  flavor_eng.8.a: "Định hình rồi kiến lập."
  flavor_eng.8.b: "Thay vào đó, hãy lập Hội đồng Lục quân."
- flavor_eng.8.historical_info: "Hội đồng Hải quân, thường được gọi ngắn gọn là Bộ Hải quân, được thành lập nhằm đem lại sự lãnh đạo chiến lược hữu hiệu và vững mạnh trên biển cho lực lượng hải quân ngày càng phát triển. Hội đồng giám sát mọi chiến hạm, trong khi Hội đồng Hải quân phụ trách sản xuất và sửa chữa, bảo đảm hoạt động liên tục. Ngoài ra, Bộ Hải quân còn là nơi đào luyện các nhà lãnh đạo quân sự và chính khách tại London."
+ flavor_eng.8.historical_info: "Hội đồng Hải quân, thường được gọi ngắn gọn là Bộ Hải quân, được thành lập nhằm đem lại sự lãnh đạo chiến lược hữu hiệu và vững mạnh trên biển cho lực lượng hải quân ngày càng phát triển. Hội đồng giám sát mọi chiến hạm, trong khi Nha Hải quân phụ trách sản xuất và sửa chữa, bảo đảm hoạt động liên tục. Ngoài ra, Bộ Hải quân còn là nơi đào luyện các nhà lãnh đạo quân sự và chính khách tại London."
 
  flavor_eng.9.title: "[kett_rebellion.GetNameWithNoTooltip]"
  flavor_eng.9.entry: "Cuộc nổi dậy Kett"
@@ -154,7 +154,7 @@
  flavor_eng.18.a: "Một bậc thầy của những âm mưu."
  flavor_eng.18.b: "Không thể đặt lòng tin nơi ông ta."
  flavor_eng.18.tt2: "Việc bãi nhiệm [francis_walsingham.GetNameWithNoTooltip] được các cường quốc khác xem là một cử chỉ hòa giải"
- flavor_eng.18.historical_info: "Sir Francis Walsingham là Thư ký riêng của Nữ vương Elizabeth. Thành tựu lớn nhất của ông là tổ chức hoàn hảo một cơ quan mật vụ cùng mạng lưới tình báo, hoạt động vô cùng hiệu quả trong việc phá tan mọi âm mưu ám sát Nữ vương cũng như những mưu đồ chính trị và ngoại giao khác. Vô cùng chống Tây Ban Nha, ông còn là người bảo trợ Drake và tài trợ phần lớn những chuyến viễn chinh đầu tiên của nhà tư lược lừng danh này nhằm vào thế lực Iberia."
+ flavor_eng.18.historical_info: "Sir Francis Walsingham là Thư ký riêng của Nữ vương Elizabeth. Thành tựu lớn nhất của ông là tổ chức hoàn hảo một cơ quan mật vụ cùng mạng lưới tình báo, hoạt động vô cùng hiệu quả trong việc phá tan mọi âm mưu ám sát Nữ vương cũng như những mưu đồ chính trị và ngoại giao khác. Vô cùng chống Tây Ban Nha, ông còn là người bảo trợ Drake và tài trợ phần lớn những chuyến viễn chinh đầu tiên của tư nhân vũ trang được cấp phép lừng danh này nhằm vào thế lực Iberia."
  flavor_eng.19.title: "Những cải cách tiền tệ của [thomas_gresham.GetNameWithNoTooltip]"
  flavor_eng.19.entry: "Những cải cách tiền tệ của $name_thomas$ $Gresham$"
  flavor_eng.19.desc: "Nhà chiến lược tài chính [thomas_gresham.GetName] có bề dày kinh nghiệm trong hoạt động thương mại cả trong nước lẫn ngoài nước. Ông đã cảnh báo về những hiểm họa của việc thay đổi thành phần kim loại trong tiền đúc, chẳng hạn như hạ thấp hàm lượng kim loại quý hoặc pha thêm kim loại rẻ tiền. Thay vào đó, ông chủ trương tiêu chuẩn hóa thành phần, trọng lượng và phẩm chất của tiền xu để bảo đảm độ tin cậy và tính nhất quán. Ta cần tìm một vị trí thích hợp để phát huy trọn vẹn tài năng của ông trong việc giữ gìn phẩm chất tiền đúc và thúc đẩy sự ổn định."
@@ -428,7 +428,7 @@
 
  flavor_eng.57.title: "[geoffrey_chaucer.GetNameWithNoTooltip]"
  flavor_eng.57.entry: "Geoffrey Chaucer"
- flavor_eng.57.desc: "Một tác giả đầy triển vọng, thường được tôn xưng là cha đẻ của văn học [english.GetName] nhờ nhiều tác phẩm như #italic The Book of the Duchess#! và #italic The House of Fame#!, vừa xuất hiện tại triều đình. [geoffrey_chaucer.GetName] xuất thân từ một gia đình thương nhân và đã dành phần lớn tuổi trẻ chu du khắp Tây Âu trước khi trở về [ROOT.GetCountry.GetName] để theo học luật tại Inner Temple, một hiệp hội nghề nghiệp của các luật sư tranh tụng và thẩm phán.\n\nNếu được bổ nhiệm vào một chức vụ như #italic valet de chambre#! tại triều đình [ROOT.GetCountry.GetGovernment.GetAdjective], ông sẽ có dịp thực hiện nhiều chuyến công du và gặp gỡ thêm các học giả."
+ flavor_eng.57.desc: "Một tác giả đầy triển vọng, thường được tôn xưng là cha đẻ của văn học [english.GetName] nhờ nhiều tác phẩm như #italic The Book of the Duchess#! và #italic The House of Fame#!, vừa xuất hiện tại triều đình. [geoffrey_chaucer.GetName] xuất thân từ một gia đình thương nhân và đã dành phần lớn tuổi trẻ chu du khắp Tây Âu trước khi trở về [ROOT.GetCountry.GetName] để theo học luật tại Inner Temple, một hiệp hội nghề nghiệp của các luật sư tranh tụng và thẩm phán.\n\nNếu được bổ nhiệm vào một chức vụ như #italic thị thần#! tại triều đình [ROOT.GetCountry.GetGovernment.GetAdjective], ông sẽ có dịp thực hiện nhiều chuyến công du và gặp gỡ thêm các học giả."
  flavor_eng.57.a: "Mời ông đến triều đình."
  flavor_eng.57.b: "Để ông giảng dạy tại [ShowLocationNameWithNoTooltip('oxford')]."
  flavor_eng.57.c: "Để ông giảng dạy tại [ShowLocationNameWithNoTooltip('cambridge')]."

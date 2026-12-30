@@ -1082,3 +1082,13 @@ Phạm vi: `source/events/DHE/flavor_sale_of_lusatia_l_english.yml`. Các thuậ
 | Vassal fees | **Khoản phí chư hầu** khi chỉ khoản đóng góp định kỳ của nước phụ thuộc. |
 
 Ghi chú: **Margraviate** tiếp tục dùng **Phiên hầu quốc** theo glossary hiện hành; **Financial backing** dùng **Nguồn hỗ trợ tài chính** trong văn cảnh này.
+
+## 60. Quyết định thuật ngữ – England flavor (Navy Board, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`, sự kiện 8. Phân biệt ba thiết chế trong cùng ngữ cảnh lịch sử:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Board of Admiralty | **Hội đồng Hải quân**; cơ quan lãnh đạo chiến lược và giám sát hạm đội. |
+| Admiralty | **Bộ Hải quân**; cách gọi ngắn của Board of Admiralty trong văn cảnh này. |
+| Navy Board | **Nha Hải quân**; cơ quan phụ trách sản xuất và sửa chữa chiến hạm, phân biệt với Board of Admiralty. |
