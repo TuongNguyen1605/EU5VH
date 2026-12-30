@@ -522,8 +522,8 @@
  shipwright_contracts: "Shipwright Contracts"
  shipwright_contracts_desc: "Granting favorable state-sponsored contracts to wealthy members of our society will allow us to adopt a more efficient grasp on our shipwright processes and cut down on the regulatory red tape around the industry."
 
- allow_trade_center_sponsorship: "Allow Trade Center Sponsorship"
- allow_trade_center_sponsorship_desc: "By sponsoring various trade centers across our realm, we will make sure that [ShowEstateTypeName('burghers_estate')] and people of coin have ample facilities in which to exchange wares and establish a healthy flow of trade."
+ allow_trade_center_sponsorship: "Cho phép Bảo trợ Trung tâm Thương mại"
+ allow_trade_center_sponsorship_desc: "Bằng việc bảo trợ nhiều trung tâm thương mại khắp lãnh địa của ta, ta sẽ bảo đảm rằng [ShowEstateTypeName('burghers_estate')] và giới giàu có có đầy đủ cơ sở vật chất để trao đổi hàng hóa và thiết lập dòng thương mại thông suốt."
 
  market_fairs: "Market Fairs"
  market_fairs_desc: "The financing and development of merchant centers will surely attract higher trade traffic, while simultaneously amassing great wealth, ample quantities of various exotic goods, and a reputation for security."
@@ -615,8 +615,8 @@
  waqf_payments: "Waqf Payments"
  waqf_payments_desc: "To demonstrate our piety and religious dedication, we will grant #italic waqf#! payments as charitable endowments, which shall be used to fund madrasas, hospitals, and mosques, as well as to aid the less fortunate."
 
- allow_hunting: "Hunting Permits"
- allow_hunting_desc: "Allows the [ShowEstateTypeName('peasants_estate')] to hunt and skin game within the legal and physical boundaries of their lord's or township's domain."
+ allow_hunting: "Giấy phép Săn bắn"
+ allow_hunting_desc: "Cho phép [ShowEstateTypeName('peasants_estate')] săn bắn và lột da thú săn trong phạm vi ranh giới pháp lý và địa giới thực tế thuộc lãnh địa của lãnh chúa hoặc hương xã của họ."
 
  no_labor_sunday: "No Labor on Sunday"
  no_labor_sunday_desc: "It would be wise to follow the teachings of the [ShowReligionGroupAdjective('christian')] Church and decree our serfs and peasants may have respite from their work on Sundays, as a sign of piety and compassion."
