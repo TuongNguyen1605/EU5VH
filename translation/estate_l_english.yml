@@ -567,18 +567,18 @@
 
 #Noble Privileges - Theocracy
 
- appoint_ecclesiastical_offices: "Appoint Ecclesiastical Offices"
- appoint_ecclesiastical_offices_desc: "Nobility and divinity are concepts that have become increasingly interwoven within our pious society. The crown retains the right to appoint high church officials, which ensures that the beneficiaries remain loyal to the state while gaining influence of their own."
+ appoint_ecclesiastical_offices "Bổ nhiệm các chức vụ Giáo hội"
+ appoint_ecclesiastical_offices_desc "Trong xã hội sùng đạo của chúng ta, giới quý tộc và thần quyền ngày càng gắn bó mật thiết. Vương quyền vẫn giữ quyền bổ nhiệm các chức sắc cao cấp của Giáo hội, nhờ đó bảo đảm những người được bổ nhiệm trung thành với nhà nước, đồng thời cũng có thêm ảnh hưởng riêng."
  
  control_of_the_borderlands: "Kiểm soát Vùng Biên Cương"
  control_of_the_borderlands_desc: "Bảo vệ những tín hữu sống xa kinh đô của ta là một nhiệm vụ gian khổ. Bằng việc ra lệnh cho [ShowEstateTypeName('nobles_estate')] ở những vùng đất đó bảo vệ cư dân nơi đó, ta sẽ che chở dân tộc ta trước người ngoại đạo và kẻ thù dị giáo."
  sponsor_printing_of_religious_texts: "Bảo trợ In ấn Kinh sách Tôn giáo"
  sponsor_printing_of_religious_texts_desc: "Việc lưu hành kinh sách tôn giáo in ấn là một cách tuyệt vời để phổ cập chữ nghĩa và khắc sâu giáo lý đức tin của ta vào tận trái tim dân tộc. Những nỗ lực phân phối kinh sách tôn giáo này sẽ giáo dục dân tộc ta và nhắc nhở họ về nghĩa vụ tôn giáo của mình."
- printing_of_religious_texts: "Religious Text Printing"
- printing_of_religious_texts_desc: "Establishing procedures to print, commercialize, and distribute religious texts are the necessary next steps towards increasing our piety and literacy!\n\nUnlocks the [ShowEstatePrivilegeName('sponsor_printing_of_religious_texts')] privilege."
+ printing_of_religious_texts "In ấn kinh sách tôn giáo"
+ printing_of_religious_texts_desc "Thiết lập quy trình in ấn, thương mại hóa và phổ biến kinh sách tôn giáo là những bước đi cần thiết tiếp theo nhằm củng cố lòng mộ đạo và nâng cao học thức của dân chúng!\n\nMở khóa đặc quyền [ShowEstatePrivilegeName('sponsor_printing_of_religious_texts')]."
 
- liturgical_mural_art: "Liturgical Mural Art"
- liturgical_mural_art_desc: "Our palatial walls will be adorned with captivating religious scenes created by the nation's most gifted artists, as a way to showcase the beauty of our faith and profess our love towards the divine."
+ liturgical_mural_art "Tranh tường phụng vụ"
+ liturgical_mural_art_desc "Những bức tường trong cung điện của chúng ta sẽ được tô điểm bằng các cảnh tượng tôn giáo đầy cuốn hút, do những nghệ sĩ tài hoa nhất trong nước sáng tác, qua đó phô bày vẻ đẹp đức tin và bày tỏ lòng thành kính đối với đấng thiêng liêng."
 
 #Unique Privileges#
 
@@ -600,35 +600,35 @@
  noble_armies: "Đạo quân quý tộc"
  noble_armies_desc: "Việc cho phép [ShowEstateTypeName('nobles_estate')] duy trì đạo quân riêng là cách tuyệt vời để đảm bảo họ đóng góp khi ta lập ra các đạo quân nhà nước lớn hơn, đồng thời giúp gia tăng thêm ảnh hưởng."
 
- chancellor_nobles: "Chancellor Nobles"
- chancellor_nobles_desc: "Deriving from the lesser branches of the [ShowEstateTypeName('nobles_estate')], these administrators are responsible for drafting governmental decisions into legal documents, forming the basis of our administration."
+ chancellor_nobles "Giới quý tộc giữ chức Chưởng ấn"
+ chancellor_nobles_desc "Xuất thân từ những nhánh thứ của [ShowEstateTypeName('nobles_estate')], các viên chức này chịu trách nhiệm soạn thảo những quyết định của chính quyền thành văn bản pháp lý, tạo nên nền tảng cho bộ máy hành chính của chúng ta."
 
- ayuntamientos: "Ayuntamientos"
- ayuntamientos_desc: "The right to establish town councils with clear legislative and executive jurisdictions is a clear and fundamental right of the [ShowEstateTypeName('peasants_estate')] within our domain."
+ ayuntamientos "Hội đồng đô thị Ayuntamientos"
+ ayuntamientos_desc "Quyền thành lập các hội đồng đô thị với thẩm quyền lập pháp và hành pháp rõ ràng là một quyền lợi căn bản và chính đáng của [ShowEstateTypeName('peasants_estate')] trong lãnh thổ của chúng ta."
 
- right_to_inherit: "Right to Inherit"
- right_to_inherit_desc: "The [ShowCultureGroupName('german_group')] [ShowEstateTypeName('nobles_estate')] maintains the long-standing tradition of dividing the lands and titles of the father between all of the sons, ensuring the peace between brothers and avoiding unnecessary wars."
+ right_to_inherit "Quyền thừa kế"
+ right_to_inherit_desc "[ShowCultureGroupName('german_group')] [ShowEstateTypeName('nobles_estate')] duy trì truyền thống lâu đời chia đất đai và tước vị của người cha cho tất cả các con trai, nhằm giữ hòa khí giữa anh em và tránh những cuộc chiến tranh không cần thiết."
 
- fund_karimi: "Fund the Karimi Merchants"
- fund_karimi_desc: "Funding the powerful [ShowEstateTypeName('burghers_estate')] known as the Karimi, who are responsible for the trade of spices as well as other valuable goods, is essential to our continued prosperity."
+ fund_karimi "Tài trợ các thương nhân Karimi"
+ fund_karimi_desc "Việc tài trợ cho giới [ShowEstateTypeName('burghers_estate')] quyền thế mang tên Karimi, những người nắm giữ hoạt động thương mại gia vị cùng nhiều hàng hóa quý giá khác, là điều thiết yếu đối với sự thịnh vượng lâu dài của chúng ta."
 
- waqf_payments: "Waqf Payments"
- waqf_payments_desc: "To demonstrate our piety and religious dedication, we will grant #italic waqf#! payments as charitable endowments, which shall be used to fund madrasas, hospitals, and mosques, as well as to aid the less fortunate."
+ waqf_payments "Các khoản cấp phát waqf"
+ waqf_payments_desc "Để thể hiện lòng mộ đạo và sự tận tâm với tôn giáo, chúng ta sẽ ban cấp các khoản #italic waqf#! dưới hình thức hiến tặng từ thiện, dùng để tài trợ cho các trường madrasa, bệnh viện, thánh đường Hồi giáo và trợ giúp những người khốn khó."
 
  allow_hunting: "Giấy phép Săn bắn"
  allow_hunting_desc: "Cho phép [ShowEstateTypeName('peasants_estate')] săn bắn và lột da thú săn trong phạm vi ranh giới pháp lý và địa giới thực tế thuộc lãnh địa của lãnh chúa hoặc hương xã của họ."
 
- no_labor_sunday: "No Labor on Sunday"
- no_labor_sunday_desc: "It would be wise to follow the teachings of the [ShowReligionGroupAdjective('christian')] Church and decree our serfs and peasants may have respite from their work on Sundays, as a sign of piety and compassion."
+ no_labor_sunday "Cấm lao động ngày Chủ nhật"
+ no_labor_sunday_desc "Theo lời răn của Giáo hội [ShowReligionGroupAdjective('christian')], sẽ là khôn ngoan nếu ban sắc lệnh cho phép nông nô và nông dân được nghỉ ngơi vào các ngày Chủ nhật, như một biểu hiện của lòng mộ đạo và đức khoan dung."
 
- communal_lands: "Communal Lands"
- communal_lands_desc: "Despite the inherently disadvantaged position of the common people, we must nevertheless dictate that all members of the [ShowEstateTypeName('peasants_estate')] have the right to establish common flocks of animals and to raise crops in shared fields."
+ communal_lands "Đất đai cộng đồng"
+ communal_lands_desc "Dẫu thường dân vốn ở vào thế bất lợi, chúng ta vẫn phải quy định rằng mọi thành viên thuộc [ShowEstateTypeName('peasants_estate')] đều có quyền lập đàn gia súc chung và canh tác trên những cánh đồng dùng chung."
  
- partial_yield: "Partial Yield"
- partial_yield_desc: "The lands of the wealthy are often tilled by [ShowEstateTypeName('peasants_estate')], slaves, or serfs. Thus, the least we can do is award the common people with access to a portion of that land's yield every year."
+ partial_yield "Chia một phần hoa lợi"
+ partial_yield_desc "Đất đai của giới giàu có thường do [ShowEstateTypeName('peasants_estate')], nô lệ hoặc nông nô canh tác. Vì vậy, ít nhất chúng ta cũng nên trao cho thường dân quyền được hưởng một phần hoa lợi từ những vùng đất ấy mỗi năm."
  
- access_to_royal_and_ecclesiastical_courts: "Access to Royal & Ecclesiastical Courts"
- access_to_royal_and_ecclesiastical_courts_desc: "The legal representation of the less fortunate is a vital aspect of a just and balanced society. Public and religious courts should therefore handle legal disputes between [ShowEstateTypeName('peasants_estate')] and the elites as fairly as possible."
+ access_to_royal_and_ecclesiastical_courts "Quyền tiếp cận các tòa án Hoàng gia và Giáo hội"
+ access_to_royal_and_ecclesiastical_courts_desc "Việc bảo đảm quyền đại diện pháp lý cho những người kém may mắn là khía cạnh thiết yếu của một xã hội công bằng và hài hòa. Vì vậy, các tòa án công quyền và Giáo hội cần giải quyết những tranh chấp pháp lý giữa [ShowEstateTypeName('peasants_estate')] với giới tinh hoa một cách công bằng nhất có thể."
 
  peasants_in_administration: "Thường dân trong Bộ máy Hành chính"
  peasants_in_administration_desc: "Bằng việc thu hút những người tài năng nhất trong giới [ShowEstateTypeName('peasants_estate')] tham gia chính quyền, ta có thể cải thiện và mở rộng phạm vi hoạt động của bộ máy hành chính đến những vùng xa xôi nhất trong lãnh thổ."
