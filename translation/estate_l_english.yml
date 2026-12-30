@@ -601,7 +601,7 @@
  noble_armies_desc: "Việc cho phép [ShowEstateTypeName('nobles_estate')] duy trì đạo quân riêng là cách tuyệt vời để đảm bảo họ đóng góp khi ta lập ra các đạo quân nhà nước lớn hơn, đồng thời giúp gia tăng thêm ảnh hưởng."
 
  chancellor_nobles: "Giới quý tộc giữ chức Chưởng ấn"
- chancellor_nobles_desc: "Xuất thân từ những nhánh thứ của [ShowEstateTypeName('nobles_estate')], các viên chức này chịu trách nhiệm soạn thảo những quyết định của chính quyền thành văn bản pháp lý, tạo nên nền tảng cho bộ máy hành chính của chúng ta."
+ chancellor_nobles_desc: "Xuất thân từ các chi thứ của [ShowEstateTypeName('nobles_estate')], những viên chức này chịu trách nhiệm chuyển các quyết định của chính quyền thành văn bản pháp lý, đặt nền móng cho bộ máy hành chính của chúng ta."
 
  ayuntamientos: "Hội đồng đô thị Ayuntamientos"
  ayuntamientos_desc: "Quyền thành lập các hội đồng đô thị với thẩm quyền lập pháp và hành pháp rõ ràng là một quyền lợi căn bản và chính đáng của [ShowEstateTypeName('peasants_estate')] trong lãnh thổ của chúng ta."
@@ -610,7 +610,7 @@
  right_to_inherit_desc: "[ShowCultureGroupName('german_group')] [ShowEstateTypeName('nobles_estate')] duy trì truyền thống lâu đời chia đất đai và tước vị của người cha cho tất cả các con trai, nhằm giữ hòa khí giữa anh em và tránh những cuộc chiến tranh không cần thiết."
 
  fund_karimi: "Tài trợ các thương nhân Karimi"
- fund_karimi_desc: "Việc tài trợ cho giới [ShowEstateTypeName('burghers_estate')] quyền thế mang tên Karimi, những người nắm giữ hoạt động thương mại gia vị cùng nhiều hàng hóa quý giá khác, là điều thiết yếu đối với sự thịnh vượng lâu dài của chúng ta."
+ fund_karimi_desc: "Việc tài trợ cho những thương nhân Karimi quyền thế thuộc [ShowEstateTypeName('burghers_estate')], những người nắm giữ hoạt động buôn bán gia vị cùng nhiều hàng hóa quý giá khác, là điều thiết yếu đối với sự thịnh vượng lâu dài của chúng ta."
 
  waqf_payments: "Các khoản cấp phát waqf"
  waqf_payments_desc: "Để thể hiện lòng mộ đạo và sự tận tâm với tôn giáo, chúng ta sẽ ban cấp các khoản #italic waqf#! dưới hình thức hiến tặng từ thiện, dùng để tài trợ cho các trường madrasa, bệnh viện, thánh đường Hồi giáo và trợ giúp những người khốn khó."
