@@ -85,7 +85,7 @@
  
  flavor_ori.14.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] điên loạn của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ori.14.entry: "$flavor_ori.14.title$"
- flavor_ori.14.desc: "[target_character.GetName] đã mang tiếng xấu trong mắt giới [ROOT.GetCountry.GetAdjective] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Do tính khí và sự bất tài trên cương vị [ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_character.GetHerHis] bị mọi người cho là đã hóa điên; [target_character.GetSheHe] tùy tiện ban hành luật lệ mới, khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nổi giận."
+ flavor_ori.14.desc: "[target_character.GetName] đã mang tiếng xấu trong mắt giới [ROOT.GetCountry.GetAdjective] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Do tính khí và sự bất tài của [target_character.GetHerHis] trên cương vị [ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_character.GetSheHe] bị mọi người cho là đã hóa điên; người này tùy tiện ban hành luật lệ mới, khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nổi giận."
  flavor_ori.14.a: "Kẻ nào lại để [target_character.GetNameWithNoTooltip] muốn làm gì [target_character.GetSheHe] cũng được?"
  flavor_ori.14.a.entry: "Kẻ nào lại để hắn muốn làm gì thì làm?"
  flavor_ori.14.b: "May thay, ta có thể ngăn [target_character.GetHerHim] trước khi thiệt hại trở nên quá lớn."
