@@ -661,8 +661,8 @@
  austere_monastic_life_desc: "Life in our religious orders has finally returned to its cloistered, austere ideal. The accumulation of wealth is restricted, and monastic focus is entirely set on contemplation and prayer.\n\nAdditional monasteries may be created."
 
 #Aztec Estate Privileges
- warrior_tribunal: "Warrior Tribunal"
- warrior_tribunal_desc: "A jurisprudent framework across our lands that is imbued with legal authority to pass judgment on a variety of crimes."
+ warrior_tribunal: "Tòa án của giới chiến binh"
+ warrior_tribunal_desc: "Một khuôn khổ pháp lý được áp dụng trên khắp lãnh thổ, trao thẩm quyền xét xử nhiều loại tội phạm."
  ceremonial_tax_exemptions: "Ceremonial Tax Exemptions"
  ceremonial_tax_exemptions_desc: "The preparation of tributes, sacrifices, and festivals is a great honor for our [ShowEstateTypeName('burghers_estate')]. In exchange for this responsibility, they shall be exempt from regular taxation."
 
@@ -684,8 +684,8 @@
  apostolic_tax_privilege_desc: "Our servitude to the highest authority of the [ShowReligionAdjective('catholic')] faith can never be mere promises. By committing to support the [GetCountry('PAP').GetGovernment.GetRulerTitle], we are sure to win his favor."
 
 #Hungary
- golden_bull_of_1222: "Golden Bull of 1222"
- golden_bull_of_1222_desc: "A foundational document that enshrines the rights and privileges of the [ShowEstateTypeName('nobles_estate')]. By virtue of this treaty, they are granted exemption from direct taxation, ensuring that they suffer no financial burdens from the state's demands. Moreover, this privilege limits their obligations to provide troops, safeguarding their liberties while enhancing their influence in the kingdom."
+ golden_bull_of_1222: "Kim sắc chỉ năm 1222"
+ golden_bull_of_1222_desc: "Văn kiện nền tảng này ghi nhận các quyền và đặc quyền của [ShowEstateTypeName('nobles_estate')]. Theo hiệp ước ấy, họ được miễn thuế trực thu, không phải gánh chịu bất kỳ nghĩa vụ tài chính nào từ những yêu cầu của nhà nước. Hơn nữa, đặc quyền này còn giới hạn nghĩa vụ cung cấp binh lực của họ, qua đó bảo vệ các quyền tự do và củng cố ảnh hưởng của họ trong vương quốc."
 
  monetary_fiefs: "Monetary Fiefs"
  monetary_fiefs_desc: "Rather than granting permanent hereditary fiefs to [ShowEstateTypeName('nobles_estate')], the crown retains direct ownership of most lands and appoints temporary administrators to manage them. These officials enjoy the revenues and authority of their territories only while holding office; upon their death or dismissal, control reverts to the crown. This prevents powerful hereditary aristocracies from forming and bolsters administrative loyalty."
@@ -741,8 +741,8 @@
 #Muscovy/Russia
  salt_tax_exemption: "[ShowGoodsNameWithNoTooltip('salt')] Tax Exemption"
  salt_tax_exemption_desc: "The scarcity and high price of [ShowGoodsName('salt')] has resulted in economic hardships for the [ShowEstateTypeName('peasants_estate')]. They are hereby exempt from any tax on [ShowGoodsNameWithNoTooltip('salt')] in order to quickly alleviate economic hardships and reduce social unrest."
- charter_of_the_nobility: "Charter of the Nobility"
- charter_of_the_nobility_desc: "Following the Pugachev uprising, a charter was issued that strengthens the privileges of the [ShowEstateTypeName('nobles_estate')] and emphasizes their role in maintaining order."
+ charter_of_the_nobility: "Hiến chương Quý tộc"
+ charter_of_the_nobility_desc: "Sau cuộc nổi dậy Pugachev, một bản hiến chương được ban hành nhằm củng cố các đặc quyền của [ShowEstateTypeName('nobles_estate')] và nhấn mạnh vai trò của họ trong việc duy trì trật tự."
 
 # France
  villes_franches: "Các đô thị tự do"
@@ -754,20 +754,20 @@
  permanent_residence_in_versailles: "Permanent Residence in Versailles"
  permanent_residence_in_versailles_desc: "Expansions have been made to Versailles allowing for members of the [GetCountry('FRA').GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] to take up permanent residence at the palace alongside the [GetCountry('FRA').GetGovernment.GetAdjective] family. While those not of the [GetCountry('FRA').GetGovernment.GetAdjective] family enjoy the luxuries of the palace, it has come at the cost of greatly diminished political influence, in order to maintain the favor of the [GetCountry('FRA').GetGovernment.GetRulerTitle]. This abandonment of their personal estates has also left less room for political intrigue and plotting, making them beholden to the rule of Versailles."
  
- great_offices_of_the_crown_of_france: "Great Offices of the Crown of [GetCountry('FRA').GetNameWithNoTooltip]"
- great_offices_of_the_crown_of_france_desc: "The most important governmental offices within our central administration are reserved for the [ShowEstateTypeName('nobles_estate')] within our realm."
+ great_offices_of_the_crown_of_france: "Các đại chức vụ của Vương triều [GetCountry('FRA').GetNameWithNoTooltip]"
+ great_offices_of_the_crown_of_france_desc: "Những chức vụ quan trọng nhất trong chính quyền trung ương của chúng ta được dành riêng cho [ShowEstateTypeName('nobles_estate')] trong vương quốc."
 
- fra_marcel_great_ordinance: "The Great Ordinance"
- fra_marcel_great_ordinance_desc: "Following immense pressure from Étienne Marcel, [GetCountry('FRA').GetName] is currently governed by terms of Marcel's Great Ordinance. In return for granting him great influence, the state has the backing of the Estates-General to levy more taxes."
+ fra_marcel_great_ordinance: "Đại Sắc lệnh"
+ fra_marcel_great_ordinance_desc: "Trước sức ép mạnh mẽ của Étienne Marcel, [GetCountry('FRA').GetName] hiện được cai trị theo các điều khoản trong Đại Sắc lệnh của ông. Đổi lại việc trao cho ông quyền ảnh hưởng lớn, nhà nước nhận được sự hậu thuẫn của Nghị hội các Đẳng cấp để tăng thuế."
  
  fra_leadership_of_marcel: "Leadership of Étienne Marcel"
  fra_leadership_of_marcel_desc: "Étienne Marcel's influence has made the [ShowEstateTypeName('burghers_estate')] a powerful force in the Estates-General."
  
- fra_marcel_compromise_ordinance: "Compromise Great Ordinance"
- fra_marcel_compromise_ordinance_desc: "A compromise agreement between the [ShowEstateTypeName('crown_estate')] and Étienne Marcel, where the $crown_estate$ cedes power to Marcel. In return, the Estates-General has granted the request to levy more taxes."
+ fra_marcel_compromise_ordinance: "Sắc lệnh Thỏa hiệp"
+ fra_marcel_compromise_ordinance_desc: "Đây là thỏa thuận thỏa hiệp giữa [ShowEstateTypeName('crown_estate')] và Étienne Marcel, theo đó $crown_estate$ nhượng lại một phần quyền lực cho Marcel. Đổi lại, Nghị hội các Đẳng cấp đã chấp thuận yêu cầu tăng thuế."
  
- fra_papacy_pragmatic_sanctions: "Pragmatic Sanction of [ShowLocationNameWithNoTooltip('bourges')]"
- fra_papacy_pragmatic_sanctions_desc: "Through these sanctions, the [ShowReligionAdjective('catholic')] Church in [GetCountry('FRA').GetName] obtains greater administrative independence from [GetCountry('PAP').GetName], as it allows electoral appointment to ecclesiastical offices through the means of a general Church council. While these sanctions please the [ShowEstateTypeName('clergy_estate')], our influence and relationship with the Holy See may suffer."
+ fra_papacy_pragmatic_sanctions: "Sắc lệnh Thực dụng tại [ShowLocationNameWithNoTooltip('bourges')]"
+ fra_papacy_pragmatic_sanctions_desc: "Thông qua những sắc lệnh này, Giáo hội [ShowReligionAdjective('catholic')] tại [GetCountry('FRA').GetName] giành được quyền tự chủ hành chính lớn hơn trước [GetCountry('PAP').GetName], bởi các chức vụ Giáo hội có thể được bổ nhiệm bằng hình thức bầu cử thông qua một đại công đồng. Dù những sắc lệnh này làm hài lòng [ShowEstateTypeName('clergy_estate')], ảnh hưởng và mối bang giao của chúng ta với Tòa Thánh có thể bị tổn hại."
 
  #India
  vij_tamil_trading_rights: "[ShowCultureNameWithNoTooltip('tamil')] Trading Rights"
@@ -849,7 +849,7 @@
  vienna_concordat_privilege: "Concordat of [ShowLocationNameWithNoTooltip('vienna')]"
  vienna_concordat_privilege_desc: "Our agreement with the [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] will stabilize our relations. However, we will have to cede some power to the [ShowEstateTypeName('clergy_estate')] in order to appease the [GetCountry('PAP').GetAdjective] forces."
  hab_tractatus_incorporalibus: "Tractatus de Iuribus Incorporalibus"
- hab_tractatus_incorporalibus_desc: "The regulated relations between landowners and [ShowEstateTypeName('peasants_estate')] will secure some legal protection for our lowest estate, although this will make expanding our farming economy more difficult."
+ hab_tractatus_incorporalibus_desc: "Việc quy định các mối quan hệ giữa địa chủ và [ShowEstateTypeName('peasants_estate')] sẽ đem lại một mức độ bảo hộ pháp lý nhất định cho đẳng cấp thấp nhất của chúng ta, dù điều này sẽ khiến việc mở rộng nền kinh tế nông nghiệp trở nên khó khăn hơn."
 
 #Vijayanagar
  kannada_literature_aid: "[ShowLanguageNameWithNoTooltip('kannada_language')] Literature Aid"
@@ -882,21 +882,21 @@
  reduces_hisba_bureaucracy_negative_tt: "Giảm hiệu ứng tiêu cực của [ShowBureaucracyTypeName('hisba_bureaucracy')] [bureaucracy|e] đi #G 20%#!"
 
  # Delhi
- heritable_iqta: "Heritable [ShowLawNameWithNoTooltip('iqta_law')]"
- heritable_iqta_desc: "The post of [ShowLawName('iqta_law')] holder is not usually heritable. Transforming it into a hereditary one would be unprecedented, and would increase the loyalty of the [ShowEstateTypeName('nobles_estate')]."
+ heritable_iqta: "Chế độ Iqta thế tập theo [ShowLawNameWithNoTooltip('iqta_law')]"
+ heritable_iqta_desc: "Chức vụ của người nắm giữ [ShowLawName('iqta_law')] thường không được truyền thừa. Việc biến chức vụ này thành thế tập sẽ là điều chưa từng có tiền lệ, đồng thời gia tăng lòng trung thành của [ShowEstateTypeName('nobles_estate')]."
  
 #Rise of the Ottomans
 
  trunk_road_to_erzurum_privilege: "Đường trục chính đến $erzurum$"
  trunk_road_to_erzurum_privilege_desc: "$anatolia_region$ được kết nối với $tabriz$ và $persia_region$ thông qua một mạng lưới đường trục chính đáng tin cậy. Vì trực tiếp kiểm soát một trong những nút giao trọng yếu của mạng lưới ấy, [ShowEstateTypeName('burghers_estate')] của chúng ta được hưởng nhiều lợi ích."
 
- lit_integrated_ruthenian_laws: "Integrated [ShowCultureNameWithNoTooltip('ruthenian')] Laws"
- lit_integrated_ruthenian_laws_desc: "By integrating the laws of our [ShowCultureName('ruthenian')] people, we can more effectively work towards establishing a standard code for the realm."
+ lit_integrated_ruthenian_laws: "Hợp nhất luật pháp của người [ShowCultureNameWithNoTooltip('ruthenian')]"
+ lit_integrated_ruthenian_laws_desc: "Bằng cách hợp nhất luật pháp của người [ShowCultureName('ruthenian')], chúng ta có thể tiến gần hơn đến việc thiết lập một bộ luật thống nhất cho toàn vương quốc."
 
- lit_equal_status_of_orthodox_nobility: "Protection of [ShowReligionAdjectiveWithNoTooltip('orthodox')] $nobles_estate$"
- lit_equal_status_of_orthodox_nobility_desc: "The numerous [ShowEstateTypeName('nobles_estate')] who follow the [ShowReligionAdjective('orthodox')] faith deserve equal status to those that do not. By guaranteeing them these rights, they will be more likely to support us going forward."
- ukr_kholop_protection: "Kholop Protection Rights"
- ukr_kholop_protection_desc: "Instead of allowing the lower strata from being exploited by the rich, we shall grant and guarantee basic human rights to the [ShowEstateTypeName('peasants_estate')]."
+ lit_equal_status_of_orthodox_nobility: "Bảo vệ giới quý tộc [ShowReligionAdjectiveWithNoTooltip('orthodox')]"
+ lit_equal_status_of_orthodox_nobility_desc: "Đông đảo [ShowEstateTypeName('nobles_estate')] theo [ShowReligionAdjective('orthodox')] xứng đáng được hưởng địa vị bình đẳng với những người không theo tín ngưỡng ấy. Bằng cách bảo đảm các quyền này cho họ, chúng ta sẽ khiến họ sẵn lòng ủng hộ triều đình hơn trong thời gian tới."
+ ukr_kholop_protection: "Quyền bảo hộ Kholop"
+ ukr_kholop_protection_desc: "Thay vì để tầng lớp thấp kém bị giới giàu có bóc lột, chúng ta sẽ ban cấp và bảo đảm những quyền căn bản cho [ShowEstateTypeName('peasants_estate')]."
 
  tur_banned_weaponry_for_peasants: "Banned Weapons for [GetEstateNameWithNoTooltip('peasants_estate')]"
  tur_banned_weaponry_for_peasants_desc: "Our realm is home to a diverse population, which occasionally leads to conflict. If we permit our people to remain armed, these minor squabbles could explode into all-out war. It is for that reason our [ShowEstateTypeName('peasants_estate')] may no longer carry any weapons on their persons."
