@@ -270,7 +270,7 @@
  office_of_the_farima_soura_privilege_desc: "Được giao trọng trách bảo vệ biên giới phía Bắc, Farima-Soura giám sát việc đi lại qua vùng biên giới Sahara, đồng thời bảo đảm an toàn và sự lưu thông thông suốt của mọi đoàn thương nhân ra vào lãnh thổ chúng ta."
  
  liberum_veto: "Liberum Veto"
- liberum_veto_desc: "This introduces the requirement for unanimous voting in the $country_flavor_parliament_sejm$. Any noble could stop any vote or legislation by standing up and shouting #italic Sisto activitatem!#! ('I stop the activity!') in Latin, or #italic Nie pozwalam!#! ('I do not allow!') in Polish."
+ liberum_veto_desc: "Quy định này đòi hỏi mọi quyết định trong $country_flavor_parliament_sejm$ phải được thông qua nhất trí. Bất kỳ quý tộc nào cũng có thể ngăn cản một cuộc biểu quyết hoặc đạo luật bằng cách đứng lên hô vang #italic Sisto activitatem!#! ('Ta đình chỉ phiên họp!') bằng tiếng Latinh, hoặc #italic Nie pozwalam!#! ('Ta không chấp thuận!') bằng tiếng Ba Lan."
 
  visconti_city_states: "Visconti City States"
  visconti_city_states_desc: "The [GetCountry('MLO').GetLongName] under the Visconti family is marked by a fractured and decentralized state. Different prominent members of the Visconti house, including Azzone, Gian Galeazzo, and Bernabò, vie for supremacy through various tactics such as alliances, betrayals, and military campaigns. This constant power struggle constantly weakens the central authority of the [GetCountry('MLO').GetLongNameWithNoTooltip] and contribute to a state of instability and fragmentation in the region."
@@ -582,14 +582,14 @@
 
 #Unique Privileges#
 
- golden_liberty: "Golden Liberty"
- golden_liberty_desc: "The Golden Liberty, also known as #italic Złota Wolność#!, represents the significant influence and privileges currently held by our [ShowEstateTypeName('nobles_estate')], including the right to elect the ruler and shape national policy. It entailed that all [ShowEstateTypeName('nobles_estate')], regardless of rank, economic status, or ethnic background, were considered equal in power to their peers."
+ golden_liberty: "Quyền Tự do Vàng"
+ golden_liberty_desc: "Quyền Tự do Vàng, còn được gọi là #italic Złota Wolność#!, thể hiện thế lực và những đặc quyền to lớn mà [ShowEstateTypeName('nobles_estate')] của chúng ta đang nắm giữ, trong đó có quyền tuyển chọn quân chủ và định đoạt quốc sách. Theo nguyên tắc ấy, mọi thành viên [ShowEstateTypeName('nobles_estate')], bất kể tước vị, địa vị kinh tế hay nguồn gốc sắc tộc, đều được xem là bình đẳng về quyền lực với những người đồng đẳng."
 
- nieszawa_privileges: "Statutes of Nieszawa"
- nieszawa_privileges_desc: "A series of laws which grant significant concessions to the [ShowEstateTypeName('nobles_estate')] by requiring their approval for new laws, mobilization of armed forces, and new taxes. These statutes also diminished the power of the richest families, and strengthened the position of the broader nobility."
+ nieszawa_privileges: "Các đạo luật Nieszawa"
+ nieszawa_privileges_desc: "Một loạt đạo luật ban cấp những nhượng bộ đáng kể cho [ShowEstateTypeName('nobles_estate')], theo đó mọi luật lệ mới, việc động viên quân đội và các khoản thuế mới đều phải được họ chấp thuận. Những đạo luật này đồng thời hạn chế thế lực của các gia tộc giàu có nhất, qua đó củng cố vị thế của toàn thể giới quý tộc."
  
  pacta_conventa: "Pacta Conventa"
- pacta_conventa_desc: "Originally conceived as a contractual agreement between the [ShowEstateTypeName('nobles_estate')] and the government, these statutes spell out the responsibilities of central authority and outline various undertakings in areas like foreign policy, taxes, military matters, and more."
+ pacta_conventa_desc: "Khởi đầu là một khế ước giữa [ShowEstateTypeName('nobles_estate')] và chính quyền, các điều khoản này quy định trách nhiệm của chính quyền trung ương, đồng thời xác lập những cam kết trên các phương diện như ngoại giao, thuế khóa, quân sự và nhiều lĩnh vực khác."
 
  polish_merchant_seal: "[GetCountry('POL').GetAdjectiveWithNoTooltip] Merchant Seal"
  polish_merchant_seal_desc: "A seal bearing the insignia of our central authority, this document permits free, uninterrupted travel for our [ShowEstateTypeName('burghers_estate')], allowing them more expedient passage between cities for themselves and their goods in exchange for a small supplemental tax."
