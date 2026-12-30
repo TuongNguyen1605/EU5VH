@@ -516,8 +516,8 @@
  sponsor_maritime_contracts: "Hợp đồng Hàng hải được Bảo trợ"
  sponsor_maritime_contracts_desc: "Thương mại hàng hải là nguồn thu nhập quý giá cho ngân khố của ta. Bằng việc cấp hợp đồng độc quyền cho [ShowEstateTypeName('burghers_estate')] của ta, ta có thể điều tiết thương mại đồng thời đảm bảo nguồn thu thuế đều đặn từ vận tải biển và thương mại."
 
- control_over_the_coinage: "Control over the Coinage"
- control_over_the_coinage_desc: "Cutting and circulating new coins of adequate quality is a complicated, yet essential process for the development of a sovereign people. By taking control of the coinage, we will strengthen our economic foundations and consolidate our authority."
+ control_over_the_coinage: "Kiểm soát Việc Đúc Tiền"
+ control_over_the_coinage_desc: "Việc đúc và lưu hành tiền xu mới đạt chất lượng cần thiết là một quá trình phức tạp nhưng thiết yếu cho sự phát triển của một dân tộc có chủ quyền. Bằng việc nắm quyền kiểm soát việc đúc tiền, ta sẽ tăng cường nền tảng kinh tế và củng cố thẩm quyền của mình."
 
  shipwright_contracts: "Shipwright Contracts"
  shipwright_contracts_desc: "Granting favorable state-sponsored contracts to wealthy members of our society will allow us to adopt a more efficient grasp on our shipwright processes and cut down on the regulatory red tape around the industry."
@@ -570,8 +570,8 @@
  appoint_ecclesiastical_offices: "Appoint Ecclesiastical Offices"
  appoint_ecclesiastical_offices_desc: "Nobility and divinity are concepts that have become increasingly interwoven within our pious society. The crown retains the right to appoint high church officials, which ensures that the beneficiaries remain loyal to the state while gaining influence of their own."
  
- control_of_the_borderlands: "Control of the Borderlands"
- control_of_the_borderlands_desc: "Protecting the faithful who live far from our capital is an arduous task. By commanding the [ShowEstateTypeName('nobles_estate')] in those lands to protect their people, we will shield our people against heathens and heretical foes."
+ control_of_the_borderlands: "Kiểm soát Vùng Biên Cương"
+ control_of_the_borderlands_desc: "Bảo vệ những tín hữu sống xa kinh đô của ta là một nhiệm vụ gian khổ. Bằng việc ra lệnh cho [ShowEstateTypeName('nobles_estate')] ở những vùng đất đó bảo vệ cư dân nơi đó, ta sẽ che chở dân tộc ta trước người ngoại đạo và kẻ thù dị giáo."
  sponsor_printing_of_religious_texts: "Bảo trợ In ấn Kinh sách Tôn giáo"
  sponsor_printing_of_religious_texts_desc: "Việc lưu hành kinh sách tôn giáo in ấn là một cách tuyệt vời để phổ cập chữ nghĩa và khắc sâu giáo lý đức tin của ta vào tận trái tim dân tộc. Những nỗ lực phân phối kinh sách tôn giáo này sẽ giáo dục dân tộc ta và nhắc nhở họ về nghĩa vụ tôn giáo của mình."
  printing_of_religious_texts: "Religious Text Printing"
