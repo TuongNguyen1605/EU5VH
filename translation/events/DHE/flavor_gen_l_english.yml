@@ -199,7 +199,7 @@
  
  flavor_gen.32.title: "[sampieru_corso.GetNameWithNoTooltip]"
  flavor_gen.32.entry: "Sampieru Corso"
- flavor_gen.32.desc: "Xuất thân là một thường dân, [sampieru_corso.GetName] đã lập nên sự nghiệp thành công với tư cách một chỉ huy lính đánh thuê trong các cuộc Chiến tranh Ý, nhờ đó tích lũy được một gia sản lớn. Bị trục xuất khỏi quê hương Corsica, ông bắt đầu mưu tính, dự định dùng tài sản và các mối quan hệ của mình để đẩy [ROOT.GetCountry.GetLongName] khỏi hòn đảo, với sự hậu thuẫn của một cường quốc."
+ flavor_gen.32.desc: "Xuất thân là một thường dân, [sampieru_corso.GetName] đã lập nên sự nghiệp thành công với tư cách một #italic chỉ huy lính đánh thuê#! trong các cuộc Chiến tranh Ý, nhờ đó tích lũy được một gia sản lớn. Bị trục xuất khỏi quê hương Corsica, ông bắt đầu mưu tính, dự định dùng tài sản và các mối quan hệ của mình để đẩy [ROOT.GetCountry.GetLongName] khỏi hòn đảo, với sự hậu thuẫn của một cường quốc."
  flavor_gen.32.a: "Ai mà biết được chuyện gì sẽ xảy ra..."
  flavor_gen.32.b: "Hãy để ông ta trở về; chúng ta sẽ dập tắt cuộc nổi loạn trước khi nó trở thành mối họa."
  
