@@ -302,6 +302,6 @@
  flavor_gen.48.b: "Việc này quá tốn kém."
 
  flavor_gen.49.title: "Trùng tu [target_art.GetNameWithNoTooltip]"
- flavor_gen.49.desc: "[target_art.GetName] đã được dùng làm trụ sở của chúng ta từ lâu, và thời gian bắt đầu để lại dấu ấn trên công trình. Có lẽ chúng ta nên đầu tư ngân quỹ để trùng tu nơi này, hầu tiếp tục thể hiện sự giàu sang và vinh quang của chúng ta."
+ flavor_gen.49.desc: "[target_art.GetName] đã được dùng làm trụ sở của chúng ta từ lâu, và thời gian bắt đầu khiến công trình xuống cấp. Có lẽ chúng ta nên đầu tư ngân quỹ để trùng tu nơi này, hầu tiếp tục thể hiện sự giàu sang và vinh quang của chúng ta."
  flavor_gen.49.a: "Hãy khôi phục vẻ huy hoàng vốn có của công trình."
  flavor_gen.49.b: "$flavor_gen.48.b$"
