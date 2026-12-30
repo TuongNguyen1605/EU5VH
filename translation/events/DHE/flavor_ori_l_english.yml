@@ -7,7 +7,7 @@
  
  flavor_ori.2.title: "Cái giá của chiến tranh"
  flavor_ori.2.entry: "$flavor_ori.2.title$"
- flavor_ori.2.desc: "Những cuộc chiến gần đây đã gây bất ổn trong [ROOT.GetCountry.GetName]. Các [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] dần quay lưng với ta vì những cuộc chiến tranh tốn kém, còn nhiều mùa màng thất bát càng khiến họ thêm bất mãn. Qua điều tra, ta nhận thấy lời than phiền chủ yếu của họ là thuế muối, một nguồn tài nguyên thiết yếu đối với phần đông dân chúng. [target_character.GetName] cùng [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [target_character.GetName] đề nghị giảm thứ thuế ấy để xoa dịu tình trạng bất ổn."
+ flavor_ori.2.desc: "Những cuộc chiến gần đây đã gây bất ổn trong [ROOT.GetCountry.GetName]. Các [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] dần quay lưng với ta vì những cuộc chiến tranh tốn kém, còn nhiều mùa màng thất bát càng khiến họ thêm bất mãn. Qua điều tra, ta nhận thấy lời than phiền chủ yếu của họ là thuế muối, một nguồn tài nguyên thiết yếu đối với phần đông dân chúng. [target_character.GetName] cùng [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề nghị giảm thứ thuế ấy để xoa dịu tình trạng bất ổn."
  flavor_ori.2.historical_info: "Khi Kapilendra Deva lật đổ vị vua cuối cùng của triều Đông Ganga vào năm 1434, Orissa đang ở trong tình cảnh suy yếu. Những cuộc xâm nhập của người Hồi giáo từ phương bắc và phía tây, cùng sự kình địch với các láng giềng phía nam, đã khiến vương quốc suy giảm đáng kể. Kể từ đó, Raja Kapilendra nhanh chóng đảo ngược tình thế. Qua những cuộc chiến liên tiếp với Bengal, nhà Reddy ở Andhra, các Sultan Bahmani và đế quốc Vijayanagar, Orissa đã mở rộng cả lãnh thổ lẫn thế lực dưới sự lãnh đạo của ông. Tuy nhiên, chiến tranh triền miên đã gây tổn thất nặng nề cho dân số vương quốc; cộng thêm những mùa màng thất bát, điều đó dẫn đến tình trạng bất mãn trong dân chúng."
  flavor_ori.2.a: "Ta chẳng cần thứ thuế muối ấy."
  flavor_ori.2.b: "Ta không thể khuất phục trước sức ép của dân chúng."
@@ -32,11 +32,11 @@
  flavor_ori.5.desc: "Trong khi [target_character2.GetName] vẫn đang trị vì, một nhân vật mới đã từng bước thăng tiến tại [ROOT.GetCountry.GetName]. Đó là [target_character.GetName], một nhà chiến lược đầy nhiệt huyết và sắc sảo, quyết tâm bảo vệ [ROOT.GetCountry.GetNameWithNoTooltip] trước các mối đe dọa từ bên ngoài. Tuy nhiên, những lời xì xào trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng người này có thể đang mưu tính đoạt ngai vàng, lật đổ [target_character2.GetName] và xóa bỏ những tàn dư cuối cùng của triều đại [target_character2.GetDynasty.GetName] khỏi [ShowAreaName('orissa_area')]."
  flavor_ori.5.a: "Ta chỉ cần những kẻ đầy tham vọng."
  flavor_ori.5.b: "Trục xuất hắn!"
- ori_kapilendra_may_revolt_tt: "Chừng nào [target_character.GetName] còn sống, người này có thể tiếm đoạt ngai vàng của [ROOT.GetCountry.GetName]"
+ ori_kapilendra_may_revolt_tt: "Chừng nào [target_character.GetName] còn sống, [target_character.GetSheHe] có thể tiếm đoạt ngai vàng của [ROOT.GetCountry.GetName]"
  
- flavor_ori.6.title: "Cuộc nổi loạn của [target_character.GetName]"
+ flavor_ori.6.title: "Cuộc nổi loạn của [target_character.GetNameWithNoTooltip]"
  flavor_ori.6.entry: "Cuộc nổi loạn của Kapilendra"
- flavor_ori.6.desc: "Nhờ danh tiếng ngày càng tăng của [target_character.GetName], người này đã quyết định xúi giục một bộ phận dân chúng chống lại ta. Với hàng nghìn binh sĩ được tập hợp, một cuộc nội chiến tại [ROOT.GetCountry.GetName] dường như khó tránh khỏi, trừ phi [target_character2.GetName] thoái vị và nhường ngai vàng cho [target_character.GetNameWithNoTooltip]."
+ flavor_ori.6.desc: "Nhờ danh tiếng ngày càng tăng của [target_character.GetName], [target_character.GetSheHe] đã quyết định xúi giục một bộ phận dân chúng chống lại ta. Với hàng nghìn binh sĩ được tập hợp, một cuộc nội chiến tại [ROOT.GetCountry.GetName] dường như khó tránh khỏi, trừ phi [target_character2.GetName] thoái vị và nhường ngai vàng cho [target_character.GetNameWithNoTooltip]."
  flavor_ori.6.a: "Đã đến lúc thoái vị."
  flavor_ori.6.b: "Tập hợp binh sĩ! Ta sẽ nghiền nát lũ tiếm vị này."
  kapilendra_rebels: "Phe ủng hộ $Kapilendra$"
@@ -49,9 +49,9 @@
  
  flavor_ori.8.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_ori.8.entry: "Purushottama Dasa, thi sĩ xứ Orissa"
- flavor_ori.8.desc: "Vốn là một nhân vật ít tiếng tăm tại [ROOT.GetCountry.GetName], [target_character2.GetName] gần đây đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetCourtTitle] thuộc [target_character.GetName]. Dẫu thơ ca của ông chưa được [ROOT.GetCountry.GetFlavorRank] đón nhận rộng rãi, chúng lại thể hiện chính xác điều mà ngôn ngữ [ROOT.GetCountry.GetCourtLanguage.GetName] hướng tới trong [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_ori.8.desc: "Vốn là một nhân vật ít tiếng tăm tại [ROOT.GetCountry.GetName], [target_character2.GetName] gần đây đã thu hút sự chú ý của [target_character.GetName] cùng [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Dẫu thơ ca của ông chưa được [ROOT.GetCountry.GetFlavorRank] đón nhận rộng rãi, chúng lại thể hiện chính xác điều mà ngôn ngữ [ROOT.GetCountry.GetCourtLanguage.GetName] hướng tới trong [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ori.8.a: "Hãy bảo trợ các trước tác của ông."
- flavor_ori.8.b: "Không được phép lưu hành các trước tác của [target_character.GetHerHis]."
+ flavor_ori.8.b: "[target_character.GetHerHis|U] trước tác không được phép lưu hành tại đây."
  flavor_ori.8.b.entry: "Không được phép lưu hành các trước tác của ông."
  
  flavor_ori.9.title: "Chủ nghĩa quân phiệt của [ROOT.GetCountry.GetAdjectiveWithNoTooltip] suy tàn"
@@ -63,11 +63,11 @@
  
  flavor_ori.10.title: "Cải cách quân sự của [target_character.GetNameWithNoTooltip]"
  flavor_ori.10.entry: "Cải cách quân sự của Gajapati"
- flavor_ori.10.desc: "Sau khi [target_character.GetName] vươn lên lãnh đạo [ROOT.GetCountry.GetName], người đã vạch ra kế hoạch cải tổ quân đội nhằm phục vụ tốt hơn cho những cuộc chinh phạt của mình. Bằng cách thấm nhuần tinh thần quân phiệt trong mọi mặt xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một đạo quân thường trực sẽ được thành lập để bảo vệ biên cương và có thể tiến hành xâm lược các nước láng giềng yếu thế."
+ flavor_ori.10.desc: "Sau khi [target_character.GetName] vươn lên lãnh đạo [ROOT.GetCountry.GetName], [target_character.GetSheHe] đã vạch ra kế hoạch cải tổ quân đội nhằm phục vụ tốt hơn cho những cuộc chinh phạt của [target_character.GetHerHis]. Bằng cách thấm nhuần tinh thần quân phiệt trong mọi mặt xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một đạo quân thường trực sẽ được thành lập để bảo vệ biên cương và có thể tiến hành xâm lược các nước láng giềng yếu thế."
  flavor_ori.10.a: "Hãy thực thi những cải cách này."
  flavor_ori.10.b: "Không cần thêm chủ nghĩa quân phiệt."
  variable_kapilendra_ambitions_var_tt: "Kapilendra nuôi tham vọng lớn lao"
- ori_every_location_in_orissa_with_armory_gains_2_dev: "Mọi [location|e] có [building|e] [ShowBuildingTypeName('armory')] tại [ShowAreaName('orissa_area')] sẽ được tăng [ShowNamedValue('development_weak_bonus')|+=] [development|e]"
+ ori_every_location_in_orissa_with_armory_gains_2_dev: "Mọi [ShowBuildingTypeName('armory')] [building|e] [location|e] tại [ShowAreaName('orissa_area')] sẽ được tăng [ShowNamedValue('development_weak_bonus')|+=] [development|e]"
  
  flavor_ori.11.title: "Thương mại hàng hải suy thoái"
  flavor_ori.11.entry: "$flavor_ori.11.title$"
@@ -85,12 +85,12 @@
  
  flavor_ori.14.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] điên loạn của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ori.14.entry: "$flavor_ori.14.title$"
- flavor_ori.14.desc: "[target_character.GetName] đã mang tiếng xấu trong mắt giới [ROOT.GetCountry.GetAdjective] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Do tính khí và sự bất tài trên cương vị [ROOT.GetCountry.GetGovernment.GetRulerTitle], ai nấy đều cho rằng người này có thể đã hóa điên, tùy tiện ban hành luật lệ mới, khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nổi giận."
- flavor_ori.14.a: "Kẻ nào lại để [target_character.GetNameWithNoTooltip] muốn làm gì thì làm?"
+ flavor_ori.14.desc: "[target_character.GetName] đã mang tiếng xấu trong mắt giới [ROOT.GetCountry.GetAdjective] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Do tính khí và sự bất tài trên cương vị [ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_character.GetHerHis] bị mọi người cho là đã hóa điên; [target_character.GetSheHe] tùy tiện ban hành luật lệ mới, khiến [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nổi giận."
+ flavor_ori.14.a: "Kẻ nào lại để [target_character.GetNameWithNoTooltip] muốn làm gì [target_character.GetSheHe] cũng được?"
  flavor_ori.14.a.entry: "Kẻ nào lại để hắn muốn làm gì thì làm?"
  flavor_ori.14.b: "May thay, ta có thể ngăn [target_character.GetHerHim] trước khi thiệt hại trở nên quá lớn."
  flavor_ori.14.b.entry: "May thay, ta có thể ngăn hắn trước khi thiệt hại trở nên quá lớn."
- ori_nobles_lose_20_satisfaction: "Toàn bộ [pops|e] thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
+ ori_nobles_lose_20_satisfaction: "Toàn bộ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [pops|e] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
  
  flavor_ori.15.title: "Bảo trợ kiến trúc Kalinga"
  flavor_ori.15.entry: "$flavor_ori.15.title$"
@@ -104,7 +104,7 @@
  flavor_ori.16.desc: "Tín đồ [ShowPolicyNameWithNoTooltip('vaishnavism')] đã bén rễ trên vùng đất này từ thuở quốc gia ta thành lập. Đáng tiếc, xung đột chính trị và biến động tôn giáo đã buộc ta thay đổi đường lối, khiến quốc gia rời xa tín ngưỡng ban đầu. Dẫu [ROOT.GetCountry.GetName] không nhất thiết tin rằng [ShowGodName('vishnu_god')] là đấng tối cao trong số các vị thần, quần chúng lại nghĩ khác, khẳng định tín ngưỡng Jagannātha mới là chân lý duy nhất trong [ROOT.GetCountry.GetReligion.GetName] của ta. Chính sức ép ấy đã khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] phải xem xét lại lập trường. Có lẽ chính họ rồi cũng sẽ tin rằng [ShowGodNameWithNoTooltip('vishnu_god')] là đấng tối cao và [ROOT.GetCountry.GetNameWithNoTooltip] cần thay đổi quan điểm về nhánh chính thống của [ROOT.GetCountry.GetReligion.GetNameWithNoTooltip]."
  flavor_ori.16.a: "Hãy trở về với giáo phái này!"
  flavor_ori.16.b: "Ta sẽ không khuất phục trước quần chúng."
- ori_all_hindu_clergy_pops_will_gain_20_satisfaction: "Toàn bộ [pops|e] theo [ShowReligionName('hindu')] sẽ được tăng [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]"
+ ori_all_hindu_clergy_pops_will_gain_20_satisfaction: "Toàn bộ [ShowReligionName('hindu')] [pops|e] sẽ được tăng [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]"
  
  flavor_ori.1000.title: "Tiếp xúc với [GetCountry('POR').GetNameWithNoTooltip]"
  flavor_ori.1000.entry: "Tiếp xúc với $POR$"
