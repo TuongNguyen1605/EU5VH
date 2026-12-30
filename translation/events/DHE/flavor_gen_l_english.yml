@@ -305,3 +305,46 @@
  flavor_gen.49.desc: "[target_art.GetName] đã được dùng làm trụ sở của chúng ta từ lâu, và thời gian bắt đầu để lại dấu ấn trên công trình. Có lẽ chúng ta nên đầu tư ngân quỹ để trùng tu nơi này, hầu tiếp tục thể hiện sự giàu sang và vinh quang của chúng ta."
  flavor_gen.49.a: "Hãy khôi phục vẻ huy hoàng vốn có của công trình."
  flavor_gen.49.b: "$flavor_gen.48.b$"
+ 
+ flavor_gen.50.title: "Mở rộng [target_art.GetNameWithNoTooltip]"
+ flavor_gen.50.desc: "[target_art.GetName] tiếp tục là trụ sở của chúng ta, đồng thời là biểu tượng cho sự giàu sang của chúng ta. Để công trình càng thêm nổi bật trước công chúng, người ta đã đệ trình kế hoạch xây thêm một cánh nhà mới với mặt tiền đồ sộ, trang hoàng bằng nhiều bức bích họa, trong đó có cảnh Thánh George giết chết con rồng."
+ flavor_gen.50.a: "$flavor_gen.48.a$"
+ flavor_gen.50.b: "$flavor_gen.48.b$"
+
+ flavor_gen.51.title: "Người Genova đã chiếm [ShowLocationNameWithNoTooltip('chios')]"
+ flavor_gen.51.desc: "Lợi dụng tình trạng hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ đảo [ShowLocationName('chios')]. Maona Chios và Phocaea đã giành lại những gì họ cho là thuộc về mình, và [ShowLocationName('chios')] một lần nữa nằm dưới quyền kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
+ flavor_gen.51.desc_aegean: "Lợi dụng tình trạng hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ [ShowLocationName('chios')] cùng các hòn đảo lân cận. Maona Chios và Phocaea đã giành lại những gì họ cho là thuộc về mình, và vùng đông biển Aegea một lần nữa nằm dưới quyền kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
+ flavor_gen.51.a: "Đây quả là một tổn thất nghiêm trọng."
+
+ flavor_gen.52.title: "Ngân hàng Grimaldi"
+ flavor_gen.52.entry: "$flavor_gen.52.title$"
+ flavor_gen.52.desc: "Gia tộc quý tộc [GetDynasty('grimaldi_dynasty').GetName] từ lâu đã giữ vị thế nổi bật trong chính sự [ROOT.GetCountry.GetName], với mạng lưới quan hệ trải rộng khắp các triều đình châu Âu. Nay, các thành viên trong gia tộc, đứng đầu là [target_character.GetName], mong muốn thành lập một nhà ngân hàng tư nhân chính thức tại [grimaldi_bank_hq.GetName], hợp nhất nguồn lực và tín dụng của họ để cung cấp dịch vụ tài chính cho thương nhân, giới quý tộc và quân vương."
+ flavor_gen.52.historical_info: "Gia tộc Grimaldi là một trong những #italic alberghi#! lớn mạnh của Genova — những gia tộc quý tộc đầy thế lực từng chi phối chính trị và thương mại của nước cộng hòa. Với tư cách chủ ngân hàng, họ cấp tín dụng khắp châu Âu, cho các triều đình Pháp, Castile và Giáo quyền vay mượn. Tầm vóc và ảnh hưởng của họ lớn đến nỗi tên tuổi gia tộc trở thành biểu tượng cho sức mạnh tài chính của Genova trong thế kỷ XV và XVI."
+ flavor_gen.52.a: "Của cải của họ sẽ làm quốc gia thêm cường thịnh."
+ flavor_gen.52.b: "Hãy chờ xem vận may sẽ đưa tới điều gì!"
+
+ flavor_gen.53.title: "$flavor_gen.52.title$"
+ flavor_gen.53.desc: "Nhà ngân hàng tư nhân của chúng ta nay đã khai trương ngay trung tâm [GetCountry('GEN').GetName]. Kho bạc của các nhà quý tộc, thương nhân và quân vương đang chờ được chúng ta quản lý; chúng ta sẽ chứng tỏ mình xứng đáng với lòng tin mà họ gửi gắm."
+ flavor_gen.53.a: "Sổ sách kế toán đã sẵn sàng."
+
+ flavor_gen.54.title: "Ngân hàng Spinola"
+ flavor_gen.54.entry: "$flavor_gen.54.title$"
+ flavor_gen.54.desc: "Gia tộc [GetDynasty('spinola_dynasty').GetName], một trong những gia tộc quý tộc quyền thế nhất [ROOT.GetCountry.GetName], từ lâu đã gây ảnh hưởng sâu rộng đến cả thương mại lẫn chính sự của [ROOT.GetCountry.GetFlavorRank]. Nay, đại diện gia tộc đề nghị quy tụ các hoạt động tài chính của họ vào một nhà ngân hàng tư nhân chính thức tại [spinola_bank_hq.GetName], cung cấp tín dụng và dịch vụ ngân hàng đủ sức cạnh tranh với những ngân hàng lớn trên lục địa."
+ flavor_gen.54.historical_info: "Gia tộc Spinola là một trong những gia tộc danh giá nhất thuộc các #italic alberghi#! của Genova, những gia tộc quý tộc đầy thế lực đã định hình vận mệnh nước cộng hòa. Với tư cách chủ ngân hàng, họ tài trợ rộng rãi cho dòng Habsburg Tây Ban Nha, giúp triều đình này tiến hành các chiến dịch quân sự khắp châu Âu. Ambrogio Spinola, người con lừng danh nhất của gia tộc, trở thành một vị tướng nổi tiếng phụng sự Tây Ban Nha — sự nghiệp ấy có được nhờ nguồn lực tài chính và các mối quan hệ rộng lớn của gia tộc."
+ flavor_gen.54.a: "Mạng lưới quan hệ của họ sẽ đem lại phú quý cho chúng ta."
+ flavor_gen.54.b: "Hãy để kho bạc của họ lớn mạnh cùng kho bạc của chúng ta!"
+
+ flavor_gen.55.title: "$flavor_gen.54.title$"
+ flavor_gen.55.desc: "Nhà ngân hàng tư nhân của [ROOT.GetCountry.GetName] nay đã được thiết lập tại [GetCountry('GEN').GetName]. Với những mối liên hệ sâu rộng tại các triều đình châu Âu và các thương hội lớn ở Địa Trung Hải, chúng ta có đủ thế lực để trở thành chỗ dựa không thể thiếu cho bất kỳ ai cần được hỗ trợ tài chính."
+ flavor_gen.55.a: "Của cải thuộc về kẻ dám tiến bước."
+
+ flavor_gen.56.title: "Ngân hàng Pallavicino"
+ flavor_gen.56.entry: "$flavor_gen.56.title$"
+ flavor_gen.56.desc: "Gia tộc [GetDynasty('pallavicini_dynasty').GetName], một trong những gia tộc quý tộc danh giá khác của [ROOT.GetCountry.GetName], đã gây dựng cơ nghiệp bằng thương mại và ngoại giao. Nay, họ muốn chính thức hóa các hoạt động tài chính bằng cách thành lập một nhà ngân hàng tư nhân tại [pallavicino_bank_hq.GetName], nơi có thể huy động nguồn lực và các mối quan hệ của gia tộc vào những thương vụ sinh lợi cho cả họ lẫn [ROOT.GetCountry.GetFlavorRank]."
+ flavor_gen.56.historical_info: "Gia tộc Pallavicino là một gia tộc quý tộc nổi danh của Genova, đồng thời là một trong những #italic alberghi#! có ảnh hưởng trong nước cộng hòa. Họ hoạt động trong lĩnh vực ngân hàng và thương mại khắp Địa Trung Hải cũng như Bắc Âu, cấp tín dụng cho vương thất Tây Ban Nha và nhiều quân vương khác. Hoạt động ngân hàng của gia tộc góp phần duy trì dòng vốn, đưa Genova trở thành một trong những trung tâm tài chính của châu Âu thời Cận đại."
+ flavor_gen.56.a: "Của cải của chúng ta tăng thêm theo mỗi ngân hàng mới."
+ flavor_gen.56.b: "Vận may luôn đứng về phía người quả cảm!"
+
+ flavor_gen.57.title: "$flavor_gen.56.title$"
+ flavor_gen.57.desc: "Nhà ngân hàng tư nhân của chúng ta nay đã khai trương tại [GetCountry('GEN').GetName]. Tên tuổi [GetDynasty('pallavicini_dynasty').GetName] từ lâu đã gắn liền với sự đáng tin cậy và xuất sắc; chúng ta sẽ bảo đảm [ROOT.GetCountry.GetFlavorRank] của mình xứng đáng với thanh danh ấy."
+ flavor_gen.57.a: "Thịnh vượng nằm trong tầm tay chúng ta."
