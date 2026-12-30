@@ -20,8 +20,12 @@ Bằng chứng phê duyệt của Founder cho từng thuật ngữ. Mô tả PR 
 | #140 | Vassal fees | Khoản phí chư hầu | Founder | 2026-12-30 |
 | #146 | Dismounting (Moldavia founding legend) | Sự Hạ Mã | Founder | 2026-12-30 |
 | #146 | Voivode | Voivode | Founder | 2026-12-30 |
+| #221 | Aristocracy (social class) | Giới quý tộc | Founder | 2026-12-30 |
+| #221 | Ghilman (historical title) | Ghilman | Founder | 2026-12-30 |
 
 Quyết định 7 mục thêm sau (Pledge, Lusatian Pledge, Renew the Pledge, Return into our fold, Vassal fees, Dismounting, Voivode): Issue #217.
+
+Phạm vi 2 mục của #221 (Issue #217, comment 8212242498): chỉ áp dụng trong ngữ cảnh các chuỗi Iran–Safavid. **Aristocracy (social class)** là tầng lớp xã hội, khác với *Aristocracy (societal value)* → Quý tộc trị. **Ghilman** giữ nguyên như danh xưng lịch sử, không phải quy tắc chung cho thuật ngữ ngoại ngữ.
 
 ## Pending
 
