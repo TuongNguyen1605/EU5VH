@@ -270,7 +270,7 @@
  office_of_the_farima_soura_privilege_desc: "Được giao trọng trách bảo vệ biên giới phía Bắc, Farima-Soura giám sát việc đi lại qua vùng biên giới Sahara, đồng thời bảo đảm an toàn và sự lưu thông thông suốt của mọi đoàn thương nhân ra vào lãnh thổ chúng ta."
  
  liberum_veto: "Liberum Veto"
- liberum_veto_desc: "Quy định này đòi hỏi mọi quyết định trong $country_flavor_parliament_sejm$ phải được thông qua nhất trí. Bất kỳ quý tộc nào cũng có thể ngăn cản một cuộc biểu quyết hoặc đạo luật bằng cách đứng lên hô vang #italic Sisto activitatem!#! ('Ta đình chỉ phiên họp!') bằng tiếng Latinh, hoặc #italic Nie pozwalam!#! ('Ta không chấp thuận!') bằng tiếng Ba Lan."
+ liberum_veto_desc: "Quy định này đòi hỏi mọi quyết định trong $country_flavor_parliament_sejm$ phải được thông qua nhất trí. Bất kỳ quý tộc nào cũng có thể ngăn cản một cuộc biểu quyết hoặc đạo luật bằng cách đứng lên hô vang #italic Sisto activitatem!#! ('Ta đình chỉ nghị sự!') bằng tiếng Latinh, hoặc #italic Nie pozwalam!#! ('Ta không chấp thuận!') bằng tiếng Ba Lan."
 
  visconti_city_states: "Visconti City States"
  visconti_city_states_desc: "The [GetCountry('MLO').GetLongName] under the Visconti family is marked by a fractured and decentralized state. Different prominent members of the Visconti house, including Azzone, Gian Galeazzo, and Bernabò, vie for supremacy through various tactics such as alliances, betrayals, and military campaigns. This constant power struggle constantly weakens the central authority of the [GetCountry('MLO').GetLongNameWithNoTooltip] and contribute to a state of instability and fragmentation in the region."
