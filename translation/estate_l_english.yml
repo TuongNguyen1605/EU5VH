@@ -343,10 +343,10 @@
 #Kanem Bornu 
 
  kbo_kaigama: "Kaigama"
- kbo_kaigama_desc: "The Kaigama is the governor of our Southern territories and the chief of the army. With power, vigor, and tremendous influence, [ShowEstateTypeName('nobles_estate')] who hold this title have at times even played the role of king-makers, as they may decide who shall rule."
+ kbo_kaigama_desc: "Kaigama là chức quan cai quản các lãnh địa phía Nam, đồng thời giữ chức tổng chỉ huy quân đội. Với quyền thế và ảnh hưởng lớn lao, những thành viên thuộc [ShowEstateTypeName('nobles_estate')] nắm giữ chức vị này đôi khi còn đóng vai trò định đoạt người sẽ trị vì."
 
  kbo_yerima: "Yerima"
- kbo_yerima_desc: "The Yerima is the governor of our Northern territories and in charge of levying able-bodied fighters to form the lower castes of our armed forces. While not enjoying as much influence as the Kaigama, we may yet come to rely on what sway the Yerima does have when recruiting soldiers, since we continue to struggle against exterior and interior foes alike."
+ kbo_yerima_desc: "Yerima là chức quan cai quản các lãnh địa phía Bắc, chịu trách nhiệm tuyển mộ những người đủ sức chiến đấu để bổ sung vào các tầng lớp thấp hơn trong quân đội. Tuy không có ảnh hưởng lớn như Kaigama, chúng ta vẫn có thể cần đến uy thế của Yerima trong việc tuyển binh, bởi cuộc đấu tranh chống các thế lực thù địch cả bên trong lẫn bên ngoài vẫn chưa chấm dứt."
 
  kbo_lake_chad_trade_privilege: "Control of [ShowLocationNameWithNoTooltip('lake_chad')]"
  kbo_lake_chad_trade_privilege_desc: "Across the shores of [ShowLocationName('lake_chad')], our [ShowEstateTypeName('burghers_estate')] interact and exchange goods with a multitude of folk from faraway lands. This volume of commerce, fully under our control, is the lifeblood of our economy and the foundation of our national stability."
