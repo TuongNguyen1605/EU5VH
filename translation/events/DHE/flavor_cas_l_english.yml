@@ -17,7 +17,7 @@
  flavor_cas.3.title: "Một kinh đô mới của Tây Ban Nha"
  flavor_cas.3.entry: "$flavor_cas.3.title$"
  flavor_cas.3.desc: "[ROOT.GetCountry.GetLongName] là một vương quốc hợp thành từ nhiều cựu vương quốc, khiến các quân chủ có vô số dinh thất để lựa chọn làm nơi ngự trị. Tuy nhiên, các cố vấn đề nghị lập một kinh đô mới nhằm cải thiện việc cai quản.\n\n[ShowLocationName('madrid')], vốn thường được các quân chủ lui tới để săn bắn, là địa điểm đặc biệt thích hợp nhờ vị trí trung tâm. Nơi đây sẽ tạo điều kiện cho các nhà quy hoạch đô thị kiến thiết một đô thị mới xứng đáng làm kinh đô, đồng thời biến Alcázar địa phương thành một cung điện thực thụ."
- flavor_cas.3.a: "¡Sólo Madrid es corte!"
+ flavor_cas.3.a: "Chỉ Madrid mới là nơi đặt triều đình!"
  flavor_cas.3.b: "[ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] sẽ tiếp tục là kinh đô của vương triều chúng ta."
  flavor_cas.3.b.entry: "Kinh đô sẽ tiếp tục là kinh đô của vương triều chúng ta."
  
@@ -158,7 +158,7 @@
  flavor_cas.23.b: "Chúng ta không cần đến việc ấy."
  flavor_cas.23.historical_info: "#italic Fuero Viejo de Castilla#! là bộ sưu tập pháp luật nhằm tập hợp những luật lệ và tập quán rời rạc của Castile thời Trung đại, đặc biệt là những quy định liên quan đến giới quý tộc. Việc biên soạn phản ánh nỗ lực hệ thống hóa các đặc quyền của họ, để những đặc quyền ấy trở thành nền tảng địa vị của giới quý tộc trong vương quốc."
  
- flavor_cas.24.title: "Ordenamiento de Alcalá"
+ flavor_cas.24.title: "Sắc lệnh Alcalá"
  flavor_cas.24.entry: "$flavor_cas.24.title$"
  flavor_cas.24.desc: "Các truyền thống pháp lý của [ROOT.GetCountry.GetFlavorRank] chúng ta vẫn còn phân mảnh, khi tập quán địa phương, đặc quyền quý tộc và những văn thư cũ thường xung đột với thẩm quyền [ROOT.GetCountry.GetGovernment.GetAdjective]. Có lẽ đã đến lúc soạn thảo một bộ luật thống nhất nhằm tinh giản việc cai trị và làm sáng tỏ luật lệ áp dụng cho toàn thể thần dân dưới quyền [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]."
  flavor_cas.24.a: "Soạn thảo bộ luật mới."
@@ -337,14 +337,14 @@
  flavor_cas.47.historical_info: "Trường phái Salamanca xuất hiện trong thế kỷ XVI và đóng vai trò then chốt trong việc định hình tư tưởng hiện đại. Trường phái đặt nền móng cho luật pháp quốc tế, chất vấn đạo lý của chủ nghĩa thực dân và phát triển những lý thuyết kinh tế sơ khai."
  
  flavor_cas.48.title: "[ShowPolicyNameWithNoTooltip('leyes_de_toro_policy')]"
- flavor_cas.48.entry: "Leyes de Toro"
+ flavor_cas.48.entry: "Các đạo luật Toro"
  flavor_cas.48.desc: "[ROOT.GetCountry.GetName|U] từ lâu vẫn nhận được sự ủng hộ của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], song do nội bộ giới này đã chia rẽ, nay là lúc chúng ta bắt đầu nâng đỡ một số dòng họ. Được đề xuất bởi [target_location.GetRank.GetName] tại [target_location.GetName], [ShowPolicyName('leyes_de_toro_policy')] sẽ giúp [target_character.GetName] thực hiện mục tiêu ấy, ưu ái những gia tộc vẫn trung thành với [ROOT.GetCountry.GetFlavorRank], qua đó bảo đảm lòng trung thành của những người nắm giữ quyền lực."
  flavor_cas.48.historical_info: "Hậu quả của cuộc Chiến tranh Kế vị Castile năm 1479 khiến phần lớn giới quý tộc chia rẽ. Tuy nhiên, chiến thắng của Isabella trước Joanna trong cuộc xung đột đã tạo điều kiện để bà thiết lập một hệ thống luật lệ nhằm củng cố hơn nữa quyền thế của những quý tộc từng ủng hộ mình. Những luật lệ này trở thành Leyes de Toro; dù chưa được thực thi đầy đủ dưới triều đại của bà, chúng đã được pháp điển hóa dưới triều người kế vị là Joanna I."
  flavor_cas.48.a: "Hãy ban hành những luật lệ này."
  flavor_cas.48.b: "Có lẽ hiện chưa phải thời điểm thích hợp."
  
  flavor_cas.49.title: "[ShowPolicyNameWithNoTooltip('nueva_recopilacion_policy')]"
- flavor_cas.49.entry: "Nueva Recopilación"
+ flavor_cas.49.entry: "Bộ tổng tập luật mới"
  flavor_cas.49.desc: "Do [ROOT.GetCountry.GetName] chiếm hữu nhiều vùng lãnh thổ khác nhau, mỗi vùng lại có hệ thống luật lệ riêng, độc lập với luật lệ của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Điều này gây ra nhiều vấn đề pháp lý, chẳng hạn việc [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] bị [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ngược đãi. [target_character.GetName] mong muốn khắc phục tình trạng ấy bằng cách tập hợp toàn bộ luật lệ vào một bộ duy nhất, mang tên [ShowPolicyName('nueva_recopilacion_policy')]."
  flavor_cas.49.historical_info: "Do lịch sử chính trị đầy biến động của Vương thất Castile trong hậu kỳ Trung đại, vương quốc thiếu một bộ pháp điển thống nhất. Vì lẽ đó, Hội nghị Cortes tổ chức tại Madrid năm 1534 đã xác định nhu cầu rà soát và tái cấu trúc hệ thống luật pháp. Mãi đến năm 1567, bộ pháp điển này mới được Vua Philip II phê chuẩn và ban hành, cho phép mọi tòa án trong Vương thất Castile cùng các phó vương tại châu Mỹ áp dụng hệ thống luật pháp có tính quy củ hơn; bộ luật tiếp tục có hiệu lực trong hơn hai thế kỷ."
  flavor_cas.49.a: "Hãy tập hợp chúng ngay."
@@ -627,7 +627,7 @@
  flavor_cas.88.b: "Rủi ro này không đáng để mạo hiểm."
  flavor_cas.88.historical_info: "Andrés de Urdaneta là một nhà hàng hải và tu sĩ người Tây Ban Nha, nổi tiếng với việc tìm ra hải trình trở về phía đông qua Thái Bình Dương, được gọi là Tuyến đường Urdaneta hay #italic Tornaviaje#!. Phát hiện của ông giữ vai trò thiết yếu trong việc thiết lập tuyến thương mại thuyền buồm Manila, kết nối châu Á với châu Mỹ rồi tới Tây Ban Nha."
  
- flavor_cas.89.title: "El Divino"
+ flavor_cas.89.title: "Bậc thần diệu"
  flavor_cas.89.entry: "$flavor_cas.89.title$"
  flavor_cas.89.desc: "[target_character.GetName], một thi sĩ uyên bác được biết đến tại [ShowLocationName('sevilla')] với biệt hiệu #italic El Divino#!, đã nổi lên như nhân vật hàng đầu trong giới văn chương địa phương. Tài nghệ sử dụng thể thơ Petrarca, những bài chú giải học thuật và các khúc tụng ca yêu nước tôn vinh chiến thắng của chúng ta đã đem lại cho ông cả sự ngưỡng mộ lẫn lòng đố kỵ trong giới tinh hoa văn học. Một số người tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thúc giục chúng ta chính thức ghi nhận tài năng của ông bằng cách đứng ra bảo trợ."
  flavor_cas.89.a: "Ban sự bảo trợ cho ông."
@@ -884,7 +884,7 @@
  flavor_cas.126.title: "Ẩm thực phục hưng"
  flavor_cas.126.entry: "$flavor_cas.126.title$"
  flavor_cas.126.desc: "Việc du nhập chậm rãi nhưng đều đặn những giống cây ngoại lai từ bên kia đại dương đang dần biến đổi bàn ăn của chúng ta. Những nông sản như [ShowGoodsName('potato')] và [ShowGoodsName('maize')] từng bị xem thường, chỉ dành cho [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], nay đã được toàn thể quốc gia đón nhận. Tại [ShowAreaName('castile_area')] và [ShowAreaName('leon_area')], [ShowGoodsNameWithNoTooltip('potato')] được luộc, chiên và hầm trong những món ăn từ bình dân đến cao sang. Tại [ShowAreaName('valencia_area')] và [ShowAreaName('aragon_area')], [ShowGoodsName('rice')] đã trở thành nguyên liệu nền tảng cho những công thức mới đầy phong vị, được chia sẻ tại các quảng trường nhộn nhịp. Những nguyên liệu sinh ra từ các miền đất xa xôi nay đã tìm thấy quê hương mới trong nồi bếp và khẩu vị của chúng ta."
- flavor_cas.126.a: "Buen Provecho!"
+ flavor_cas.126.a: "Chúc ngon miệng!"
  flavor_cas.126.historical_info: "Việc du nhập những loại cây trồng như khoai tây, ngô và lúa gạo vào Tây Ban Nha sau cuộc Trao đổi Colombo đã làm biến đổi nền nông nghiệp và chế độ ăn uống tại bán đảo Iberia. Những nông sản này trở thành thành phần chủ đạo của một số món ăn Tây Ban Nha tiêu biểu như #italic paella#! tại Valencia; trong khi khoai tây nhập từ vùng Andes cuối cùng trở thành nguyên liệu nền tảng cho những món như #italic tortilla de patatas#! và #italic patatas bravas#!."
  
  flavor_cas.127.title: "Người bênh vực nữ giới Khai sáng"
@@ -939,7 +939,7 @@
  flavor_cas.133.historical_info: "Bạo loạn Esquilache năm 1766 bùng phát từ những cải cách được ban hành dưới triều Vua Charles III. Một trong những sắc lệnh gây tranh cãi nhất của nhà vua nhằm cấm áo choàng dài và mũ rộng vành — những trang phục tiêu biểu của truyền thống Tây Ban Nha, nhưng cũng bị quy là phương tiện che giấu vũ khí và tạo điều kiện cho tội phạm. Dù các biện pháp này nhằm làm sạch và bảo đảm an ninh đô thị, chúng đã vấp phải phản ứng dữ dội từ tầng lớp lao động, vốn xem đó là hành động công kích bản sắc Tây Ban Nha."
  
  flavor_cas.134.title: "[ShowAdvanceNameWithNoTooltip('spa_siglo_de_oro')]"
- flavor_cas.134.entry: "Siglo de Oro"
+ flavor_cas.134.entry: "Thời kỳ Hoàng kim"
  flavor_cas.134.desc: "[ROOT.GetCountry.GetFlavorRank] của chúng ta đang từng bước vươn tới đỉnh cao ảnh hưởng. Những trí tuệ kiệt xuất nở rộ trong các thành phố, nghệ sĩ và văn sĩ được ca tụng khắp các châu lục, còn ngôn ngữ cùng đức tin của chúng ta định hình những vùng đất xa ngoài biên giới. Khoảnh khắc này có thể được hậu thế ghi nhớ như chính thời kỳ hoàng kim của [ROOT.GetCountry.GetName]."
  flavor_cas.134.a: "Quả là một thời kỳ hoàng kim!"
  flavor_cas.134.historical_info: "#italic Siglo de Oro#!, hay Thế kỷ Vàng, chỉ một giai đoạn trong lịch sử Tây Ban Nha kéo dài khoảng từ cuối thế kỷ XV đến cuối thế kỷ XVII. Đây là thời kỳ đạt được những thành tựu phi thường trong văn học, nghệ thuật và bành trướng toàn cầu. Tây Ban Nha đạt tới đỉnh cao lãnh thổ, còn ảnh hưởng của nước này trong chính trị và Giáo hội đã đưa nó lên vị thế siêu cường toàn cầu đầu tiên."
