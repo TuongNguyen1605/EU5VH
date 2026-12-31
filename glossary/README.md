@@ -268,6 +268,140 @@ Phạm vi: `source/government_names_l_english.yml` (PR #114, #117). Các hạng 
 
 Ghi chú bổ sung: giữ endonym (không ghi glossary) cho Landgrave/Landgraviate, Hetman/Hetmanate, Despot/Despotate, Signoria/Signore/Signora, Potestaat, Fogde, Ältermann, Tanist, Ballei, Hochmeister/Landkomtur/Landmeister, Schultheiß, Canton, 'Amīr, Bey/Begum, Hajib, Sultan/Sultana và các tước hiệu bản địa khác, cùng toàn bộ tên nghị viện riêng (Sanhedrin, Reichstag, Sejm, Cortes…). Archduchy trùng "Đại Công quốc" với Grand Duchy, Archduke trùng "Đại Công tước" với Grand Duke, Magistrate trùng "Thẩm phán" với Judge — chấp nhận trùng theo quyết định rà soát B11.
 
+## 18. Quyết định thuật ngữ – England flavor: bổ sung (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các cách dịch và phân biệt dưới đây được phê duyệt để áp dụng trong toàn bộ tệp:
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Heresy / Heretic | **Dị giáo / kẻ dị giáo** khi chỉ giáo lý hoặc người bị xem là đi ngược giáo lý chính thống của Giáo hội. |
+| Enclosure | **Phong trào rào đất** khi chỉ phong trào lịch sử; **rào đất** khi chỉ hành động rào kín đất công hoặc đất canh tác. |
+| Landowner | **Địa chủ** khi chỉ tầng lớp hoặc cá nhân sở hữu đất đai trong quan hệ kinh tế – xã hội nông thôn; tránh dùng **chủ đất** làm cách dịch mặc định. |
+| Tenant farmer | **Tá điền** khi chỉ người canh tác đất thuộc quyền sở hữu của người khác. |
+| Poll tax | **Thuế thân** khi chỉ sắc thuế đánh trực tiếp trên đầu người. |
+| Ordinance | **Sắc lệnh** khi chỉ văn bản quy phạm do nhà vua hoặc chính quyền ban hành; trong *Ordinance of Laborers* dùng **Sắc lệnh về Người lao động**. |
+| Laborer | **Người lao động** khi chỉ tầng lớp lao động trong bối cảnh luật lệ tiền công và thiếu hụt nhân lực. |
+| Serfdom | **Chế độ nông nô** khi chỉ chế độ lệ thuộc thân phận và nghĩa vụ của nông dân trong trật tự phong kiến; phân biệt với **Nông nô** là giá trị xã hội trong glossary. |
+| Justice of the Peace | **Thẩm phán hòa giải** khi chỉ chức vụ tư pháp địa phương có nhiệm vụ duy trì trật tự và giải quyết khiếu kiện nhỏ. |
+| Admiralty | **Bộ Hải quân** khi chỉ thiết chế chỉ huy và quản lý hải quân; *Board of Admiralty* dịch là **Hội đồng Hải quân**. |
+| Privateer | **Tàu tư lược** khi chỉ con tàu theo thuật ngữ hiện có; **tư nhân vũ trang được cấp phép** khi chỉ cá nhân được nhà nước cấp phép đánh phá tàu thuyền đối phương. |
+| Charter | **Hiến chương** khi chỉ văn kiện ban cấp quyền và quy định địa vị pháp lý; động từ *to charter* trong ngữ cảnh thuê tàu/phương tiện dịch theo hành động **thuê**. |
+| Prerogative | **Đặc quyền quân chủ** khi chỉ quyền riêng thuộc quân chủ, đặc biệt là quyền được thực thi theo vương quyền. |
+
+| Manorial system | **Chế độ trang viên** khi chỉ hệ thống kinh tế – xã hội nông thôn xoay quanh trang viên; không đồng nhất hoàn toàn với chế độ phong kiến nói chung. |
+| Indentured servant | **Người lao động khế ước** khi chỉ người phải lao động trong một thời hạn theo khế ước để hoàn thành nghĩa vụ; phân biệt với nô lệ. |
+| Cinque Ports | **Ngũ Cảng** là tên gọi lịch sử của liên minh các cảng ở miền Đông Nam nước Anh. |
+| Lord Warden | **Quan trấn thủ Ngũ Cảng** là chức vụ lịch sử gắn với việc đứng đầu và đại diện cho Ngũ Cảng; không mặc định dịch là thống đốc. |
+| Portsmen | **Cư dân Ngũ Cảng** khi chỉ cộng đồng gắn với các cảng thuộc liên minh này. |
+| Allegiance | **Lòng trung thành** khi chỉ sự trung thành về chính trị đối với quân chủ hoặc quốc gia; phân biệt với quan hệ phiên thuộc. |
+| The Towering Apartments | **Dinh thự uy nghi** trong tên sự kiện này, chỉ nơi ở quy mô lớn của quân chủ tại khu vực Tháp London; không dịch máy móc là căn hộ cao tầng. |
+
+## 19. Quyết định thuật ngữ – England flavor: tu viện phụ thuộc ngoại quốc (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`, sự kiện 14. Các thuật ngữ dưới đây phản ánh cơ cấu tu trì tại Anh thời Trung đại và Cận đại, đặc biệt là những cơ sở có quan hệ lệ thuộc với nhà dòng ở nước ngoài.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Alien Priory / Alien Priories | **Tu viện phụ thuộc ngoại quốc**: tu viện nằm trên lãnh thổ Anh nhưng chịu quyền kiểm soát hoặc lệ thuộc vào một nhà dòng ở nước ngoài; không dịch đơn giản thành “tu viện ngoại quốc”. |
+| Priory | **Tu viện** khi chỉ cơ sở tu trì. |
+| Prior | **Tu viện trưởng** khi chỉ người đứng đầu một priory. |
+| Religious house | **Nhà dòng** khi chỉ thiết chế hoặc cộng đồng tu trì; phân biệt với công trình tu viện. |
+| Revenue / Revenues | **Nguồn thu** khi chỉ khoản thu tài chính từ cơ sở tu trì hoặc tài sản. |
+
+
+## 20. Quyết định thuật ngữ – England flavor (sự kiện 21–27, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ được duyệt cho nội dung về thị trường chứng khoán, độc quyền thương mại, quyền của Nghị viện, hàng hải và chính sách tôn giáo.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Speculator | **Nhà đầu cơ** khi chỉ người tham gia đầu cơ hàng hóa hoặc tài sản. |
+| Stockbroker | **Nhà môi giới chứng khoán** khi chỉ người môi giới giao dịch chứng khoán. |
+| Stock Exchange | **Sở giao dịch chứng khoán** khi chỉ thiết chế/thị trường có tổ chức để giao dịch chứng khoán. |
+| Bawdy Trading | **Giao dịch hỗn tạp**: tên modifier chỉ hoạt động giao dịch ồn ào, lộn xộn, thiếu quy củ tại các cơ sở công cộng. |
+| Petition of Right(s) | **Thỉnh nguyện thư về quyền**: văn kiện đệ trình lên quân chủ nhằm xác lập và bảo vệ các quyền, giới hạn quyền lực hoàng gia. |
+| Navigation Act | **Đạo luật Hàng hải**: đạo luật điều tiết vận tải và thương mại đường biển, đặc biệt là quy định tàu thuyền được phép chuyên chở hàng hóa. |
+| Declaration of Indulgence | **Tuyên bố Khoan dung**: tuyên bố của quân chủ nhằm nới lỏng các hạn chế tôn giáo. |
+| Test Act | **Đạo luật Thử thách**: đạo luật buộc người giữ chức vụ công phải đáp ứng điều kiện tuyên thệ/tín ngưỡng; trong bối cảnh Anh thế kỷ XVII, dùng để loại người Công giáo và những người không theo Anh giáo khỏi chức vụ công. |
+
+## 21. Quyết định thuật ngữ – England flavor (sự kiện 28–34, đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ dưới đây thuộc chủ đề tài chính công, phong trào Jacobite, chính trị Anh thế kỷ XVIII, sự kiện Jenkins và thương mại Đông Ấn.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| National Bank | **Ngân hàng quốc gia** khi chỉ thiết chế ngân hàng được thành lập để phục vụ tài chính của quốc gia. |
+| Government Stocks | **Công trái chính phủ** khi chỉ chứng khoán nợ do chính phủ phát hành để huy động vốn. |
+| Bond | **Trái phiếu** khi chỉ công cụ nợ, đặc biệt là công cụ nợ dài hạn có thể được bán cho nhà đầu tư. |
+| Jacobite | **Phe Jacobite** khi chỉ phong trào hoặc lực lượng chính trị ủng hộ dòng Stuart; **người Jacobite** khi chỉ cá nhân tham gia phong trào. |
+| Statecraft | **Nghệ thuật trị quốc** khi chỉ năng lực và phương thức điều hành quốc gia, kết hợp ngoại giao và quyền lực chính trị. |
+| Jenkins' Ear | **Tai của thuyền trưởng Jenkins** trong tên sự kiện lịch sử năm 1731, gắn với vụ việc được viện dẫn làm cớ cho Chiến tranh Jenkins' Ear. |
+| East India Company | **Công ty Đông Ấn** khi chỉ công ty thương mại Anh hoạt động tại châu Á. |
+| First Lord of the Treasury | **Đệ nhất Đại thần Ngân khố** khi chỉ chức vụ đứng đầu Ngân khố Anh. |
+| Chancellor of the Exchequer | **Đại thần Ngân khố** khi chỉ chức vụ phụ trách tài chính công và ngân sách quốc gia; phân biệt với Đệ nhất Đại thần Ngân khố. |
+
+## 22. England flavor – sự kiện 35–42
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Methuen Agreement | **Thỏa thuận Methuen** trong tên sự kiện; khi mô tả văn kiện lịch sử năm 1703 có thể dùng **Hiệp ước Methuen**. |
+| Gunpowder Plot | **Âm mưu Thuốc súng**, âm mưu năm 1605 nhằm ám sát James I và phá hủy Nghị viện. |
+| Social Contract | **Khế ước xã hội**, thuật ngữ triết học chính trị gắn với Hobbes và Locke. |
+| Free Market | **Thị trường tự do**, chỉ cơ chế trao đổi ít bị can thiệp bởi nhà nước. |
+| Natural Rights | **Quyền tự nhiên**, những quyền vốn có của con người, không phải quyền do nhà nước ban cấp. |
+| Political Economy | **Kinh tế chính trị**, lĩnh vực nghiên cứu quan hệ giữa kinh tế và tổ chức chính trị. |
+| Laissez-faire Capitalism | **Chủ nghĩa tư bản tự do kinh doanh**, có thể giữ nguyên *laissez-faire* khi cần nhấn mạnh thuật ngữ học thuật. |
+| Invisible Hand | **Bàn tay vô hình**, khái niệm kinh tế học gắn với Adam Smith. |
+
+## 23. England flavor – sự kiện 43–49
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Playwright | **Nhà viết kịch** khi chỉ người sáng tác kịch sân khấu. |
+| Dramatist | **Nhà soạn kịch** khi chỉ người sáng tác tác phẩm kịch; trong văn cảnh giới thiệu Shakespeare, phân biệt với *playwright* để phản ánh sắc thái rộng hơn của cách gọi nghề nghiệp/văn chương. |
+| Actor | **Diễn viên** khi chỉ người biểu diễn trên sân khấu. |
+| Sympathizer | **Người ủng hộ** khi chỉ người có cảm tình và hậu thuẫn một phong trào hoặc tư tưởng. |
+| Crack down on | **Trấn áp** khi chỉ hành động của chính quyền nhằm mạnh tay ngăn chặn một nhóm hoặc hoạt động bị xem là đe dọa trật tự. |
+| Cadet branch | **Chi thứ** khi chỉ nhánh thứ cấp của một dòng tộc, phát sinh từ một nhánh hoặc tổ tiên chung nhưng không thuộc dòng chính kế thừa. |
+| Legitimist | **Người theo chính thống** khi chỉ người ủng hộ quyền kế vị được xem là hợp pháp theo nguyên tắc huyết thống/chính thống của một vương triều. |
+
+
+## 24. Quyết định thuật ngữ – England flavor, events 50–57 (đã Approved)
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Forme of Cury | Giữ nguyên tên riêng của tuyển tập công thức nấu ăn thời Richard II: **Forme of Cury**. |
+| Order of the Garter | **Hiệp sĩ đoàn Garter**; đây là thiết chế hiệp sĩ, không phải một huân chương thông thường. |
+| Brotherhood of knights | **Huynh đệ đoàn hiệp sĩ** khi chỉ cộng đồng hiệp sĩ được tổ chức thành đoàn. |
+| Retinue | **Đoàn tùy tùng** khi chỉ nhóm người thân cận phục vụ quân chủ hoặc một nhân vật quyền quý. |
+| Fieschi Letter | **Thư Fieschi**; giữ tên riêng của văn kiện lịch sử. |
+| Ordinance of Laborers | **Sắc lệnh về người lao động**; văn bản pháp luật năm 1349. |
+| Wage and price control | **Ấn định tiền công và kiểm soát giá cả** trong ngữ cảnh biện pháp quản lý kinh tế bằng sắc lệnh. |
+| Peasants' Revolt | **Khởi nghĩa Nông dân** khi chỉ cuộc khởi nghĩa lịch sử tại Anh năm 1381. |
+| Sacking | **Cướp phá** khi chỉ hành động chiếm đoạt và phá hoại sau khi đột nhập một địa điểm. |
+| Paraphernalia (government) | **Vật dụng và trang bị công quyền** khi chỉ đồ dùng, trang bị và biểu trưng thuộc chính quyền. |
+| Valet de chambre | **Thị thần** trong ngữ cảnh chức vụ phục dịch thân cận tại triều đình. |
+| Barrister | **Luật sư tranh tụng**; phân biệt với cách gọi chung cho mọi người hành nghề luật. |
+
+## 25. Quyết định thuật ngữ – England flavor, events 58–65 (đã Approved)
+
+Phạm vi: `source/events/DHE/flavor_eng_l_english.yml`. Các thuật ngữ thuộc văn học Trung đại, Kitô giáo, kiến trúc và quy chế pháp lý của thợ mỏ thiếc tại Cornwall và Devon.
+
+| Thuật ngữ | Cách dịch đã duyệt / quy tắc phân biệt |
+|---|---|
+| Anchoress | **Nữ ẩn tu** khi chỉ nữ tu sống biệt lập, chuyên tâm cầu nguyện trong một không gian tu hành khép kín. |
+| Passion of Christ | **Cuộc Thương khó của Chúa Kitô** khi chỉ những đau khổ và sự chịu nạn của Chúa Kitô. |
+| Patron saint | **Thánh bảo trợ** khi chỉ vị thánh được tôn làm người bảo trợ cho một quốc gia hoặc cộng đồng. |
+| Feast day | **Ngày lễ kính** khi chỉ ngày phụng vụ dành để tưởng niệm một vị thánh; phân biệt với lễ hội dân gian. |
+| Master mason | **Thợ cả xây nề** khi chỉ người thợ bậc cao phụ trách hoặc giám sát công việc xây dựng bằng đá. |
+| Stannary Law | **Luật Stannary**; giữ tên riêng của hệ thống luật và quy chế áp dụng cho thợ mỏ thiếc tại Cornwall và Devon. |
+| Tinner | **Thợ mỏ thiếc** khi chỉ người khai thác thiếc thuộc cộng đồng chịu quy chế Stannary. |
+| Chief Warden | **Chánh quan giám sát** khi chỉ chức quan đứng đầu cơ chế giám sát và tài phán đối với thợ mỏ thiếc. |
+| Legal jurisdiction | **Quyền tài phán** khi chỉ thẩm quyền xét xử một cá nhân hoặc vụ việc. |
+| Judiciary courts | **Tòa án tư pháp** khi chỉ các cơ quan xét xử được thiết lập trong hệ thống Stannary. |
+| Immunity (from other courts) | **Quyền miễn trừ tài phán** khi chỉ việc một nhóm người không thuộc thẩm quyền xét xử của các tòa án thông thường khác. |
+| Charter of Liberties | **Hiến chương về các quyền tự do** khi chỉ văn kiện ban cấp các quyền và đặc miễn pháp lý cho một cộng đồng; *Charter* vẫn dịch là **Hiến chương** trong ngữ cảnh văn kiện ban cấp quyền. |
+
 ## 56. Quyết định thuật ngữ – Ireland flavor (đã Approved)
 
 Phạm vi: `source/events/DHE/flavor_ire_l_english.yml`. Các thuật ngữ dưới đây được phê duyệt cho ngữ cảnh lịch sử Ireland trong tệp này.
