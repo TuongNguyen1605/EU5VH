@@ -1,0 +1,7 @@
+﻿l_english:
+ artist_events.1.title: "Những tác phẩm thần học của [target_character.GetNameWithNoTooltip]"
+ artist_events.1.desc: "Vốn nổi danh nhờ tài kể chuyện của [target_character.GetHerHis], [target_character.GetName] gần đây đã thử sức với các tác phẩm phụng tự và thần học, đan xen chuyện thần thánh với hài kịch và châm biếm. Dẫu những tác phẩm ấy đả kích địa vị của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] trong xã hội ta, chúng lại khơi dậy niềm hứng thú với văn hóa và văn chương trong đông đảo [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Trước sức ép ngày một gia tăng từ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] bị xúc phạm, triều đình bị thúc giục phải trục xuất [target_character.GetNameWithNoTooltip] khỏi [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta, bằng không e sẽ chuốc lấy cơn thịnh nộ của [ROOT.GetCountry.GetReligion.GetGodName]."
+ artist_events.1.a: "Trong nghệ thuật và sáng tạo, mọi điều đều có chỗ đứng."
+ artist_events.1.b: "Trao cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] quyền kiểm duyệt các trước tác của [target_character.GetHerHis]."
+ artist_events.1.c: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] của ta nói phải, hãy xử tử [target_character.GetHerHis]!"
+ artist_events.1.d: "Ta sẽ không để những kẻ phóng túng uy hiếp, dù là [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] hay bất kỳ ai khác!"
