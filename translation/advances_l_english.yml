@@ -9,7 +9,7 @@
  INSTITUTION_SPREAD_IMPORTS: "Từ [import|e] tại các [locations|e] có [INSTITUTION.GetNameWithNoTooltip]: $VAL|+=2$"
  INSTITUTION_SPREAD_EXPORTS: "Từ [exports|e] đến các [locations|e] có [INSTITUTION.GetNameWithNoTooltip]: $VAL|+=2$"
  INSTITUTION_SPREAD_OWNER_CONTROL: "[control|e] tại [location|e] khi [COUNTRY.GetNameWithNoTooltip] đã [embraced|e] [INSTITUTION.GetNameWithNoTooltip]: $VAL|+=2$"
- INSTITUTION_SPREAD_EMBRACED_TO_CAPITAL: "Sự hiện diện tại [capital|e] của [country|e]: $VAL|+=2$"
+ INSTITUTION_SPREAD_EMBRACED_TO_CAPITAL: "Sự hiện diện tại [country|e], ở [capital|e]: $VAL|+=2$"
  INSTITUTION_SPREAD_FROM_MARKET_CENTER: "Hiện diện tại [market_center|e]: $VAL|+=2$"
  INSTITUTION_SPREAD_TO_MARKET_CENTER: "[LOCATION.GetName] thuộc [market|e]: $VAL|+=2$"
  INSTITUTION_SPREAD_SIZE: "Quy mô của [location|e]: $VAL|+=%2$"
