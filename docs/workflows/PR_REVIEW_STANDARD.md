@@ -2,16 +2,16 @@
 
 ## 1. Mục đích và phạm vi
 
-Tài liệu này quy định cách OpenCode thực hiện Independent Review đối với PR localization và các thay đổi tài liệu/quy trình trong EU5VH. Review phải dựa trên source, Commission, Glossary, chính sách dự án và diff thực tế; không dựa đơn thuần vào kết luận của phiên Implement.
+Tài liệu này quy định cách ChatGPT thực hiện Independent Review đối với PR localization và các thay đổi tài liệu/quy trình trong EU5VH. Review phải dựa trên source, Commission, Glossary, chính sách dự án và diff thực tế; không dựa đơn thuần vào kết luận của lượt Implement.
 
 ## 2. Phân quyền
 
 - Founder phê duyệt thuật ngữ, bản dịch, Commission, Glossary, kiến trúc và ngoại lệ chính sách.
-- ChatGPT định hướng localization, thiết kế/duy trì tiêu chuẩn và đánh giá ngoại lệ được chuyển cấp.
-- OpenCode thực hiện Implement, QA, Independent Review và chỉ Merge khi được ủy quyền ở giai đoạn tương ứng.
+- ChatGPT định hướng localization, thiết kế/duy trì tiêu chuẩn, thực hiện Independent Review và thực hiện Merge theo ủy quyền của Founder.
+- OpenCode có thể thực hiện Implement và QA theo Commission; không còn là tác nhân được ủy quyền Merge.
 - Claude không còn là tác nhân bắt buộc trong chu trình Review/Merge.
 
-OpenCode không được tự Approved thuật ngữ Pending, thay đổi nội dung Founder đã Approved ngoài Commission, hoặc tự mở rộng phạm vi công việc.
+ChatGPT không được tự Approved thuật ngữ Pending, thay đổi nội dung Founder đã Approved ngoài Commission, hoặc tự mở rộng phạm vi công việc.
 
 ## 3. Điều kiện đầu vào
 
@@ -36,7 +36,7 @@ Kiểm tra toàn bộ khóa bị thay đổi:
 - Văn phong trang trọng, phù hợp bối cảnh lịch sử; biến được đặt tự nhiên trong câu tiếng Việt.
 - Nội dung nhất quán với các nhóm đã dịch có liên quan.
 
-Review không phải quyền viết lại tùy ý. Nếu phát hiện lỗi rõ ràng trong phạm vi Commission, OpenCode có thể sửa và phải Review/QA lại. Nếu cần đổi thuật ngữ Approved, ý nghĩa đã duyệt hoặc phạm vi Commission, phải dừng và chuyển Founder.
+Review không phải quyền viết lại tùy ý. Nếu phát hiện lỗi rõ ràng trong phạm vi Commission, có thể yêu cầu Implement sửa; sau đó phải Review/QA lại. Nếu cần đổi thuật ngữ Approved, ý nghĩa đã duyệt hoặc phạm vi Commission, phải dừng và chuyển Founder.
 
 ## 5. Review kỹ thuật
 
@@ -56,10 +56,11 @@ Build thành công không thay thế Review nội dung.
 
 ## 6. Tính độc lập của Review
 
-- Thực hiện Review trong phiên làm việc riêng với phiên Implement.
+- Thực hiện Review trong lượt/phiên riêng với lượt Implement; không sử dụng kết luận của lượt Implement làm bằng chứng thay thế.
 - Tự đọc Commission, source, Glossary, diff và kết quả kiểm tra.
 - Không chấp nhận kết luận “đã QA” nếu chưa kiểm tra bằng chứng.
 - Ghi nhận head SHA được Review; nếu head thay đổi sau Review, Review và QA liên quan phải chạy lại.
+- Review phải thể hiện lập luận, phát hiện và bằng chứng có thể kiểm tra lại; không được tự cấp APPROVE nếu còn điểm chưa xác minh.
 - Nếu có reviewer agent/model khác, có thể dùng làm lớp kiểm tra bổ sung; không thay thế tiêu chuẩn bắt buộc.
 
 ## 7. Kết quả Review
@@ -67,6 +68,10 @@ Build thành công không thay thế Review nội dung.
 Chỉ có ba kết quả:
 - **APPROVE**: tất cả tiêu chí đạt, không còn vấn đề cần xử lý.
 - **REQUEST_CHANGES**: có lỗi xác định, có thể mô tả rõ cách sửa.
-- **ESCALATE**: thiếu căn cứ hoặc cần quyết định của Founder/ChatGPT.
+- **ESCALATE**: thiếu căn cứ hoặc cần quyết định của Founder.
 
 Không dùng APPROVE để biểu thị “cơ bản ổn” hoặc bỏ qua lỗi chưa giải quyết.
+
+## 8. Lịch sử sửa đổi
+
+- 2026-12-31 — Draft revision: cập nhật vai trò ChatGPT làm Independent Reviewer và Merge Operator theo ủy quyền của Founder; giữ yêu cầu Review riêng biệt với lượt Implement và giữ nguyên tiêu chuẩn kỹ thuật.
