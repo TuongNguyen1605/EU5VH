@@ -16,6 +16,113 @@ concurrency:
   group: build-${{ github.ref }}
 
 jobs:
+  check-head:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Select expected tested SHA (no fallback)
+        id: select
+        run: |
+          set -euo pipefail
+          event="${{ github.event_name }}"
+          expected=""
+          if [ "$event" = "workflow_dispatch" ]; then
+            expected="${{ inputs.ref }}"
+          elif [ "$event" = "pull_request" ]; then
+            expected="${{ github.event.pull_request.head.sha }}"
+          fi
+          if [ -z "$expected" ]; then
+            echo "::error::check-head: no expected SHA provided for event '$event'. Refusing to fall back to branch name, merge-ref or any other SHA (CM-WF 2.1)."
+            exit 1
+          fi
+          echo "expected_sha=$expected" >> "$GITHUB_OUTPUT"
+          echo "Expected tested SHA: $expected"
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ steps.select.outputs.expected_sha }}
+          fetch-depth: 0
+      - name: Hard assert tested SHA + pin base + scope contribution diff
+        id: scope
+        run: |
+          set -euo pipefail
+          expected="${{ steps.select.outputs.expected_sha }}"
+          tested="$(git rev-parse HEAD)"
+          echo "=== TIER 1: PR-HEAD VALIDATION (check-head) ==="
+          echo "event=${{ github.event_name }}"
+          echo "Expected tested SHA: $expected"
+          echo "Exact tested SHA: $tested"
+          if [ "$tested" != "$expected" ]; then
+            echo "::error::check-head HEAD assertion failed: expected $expected, got $tested"
+            exit 1
+          fi
+          echo "HEAD assertion passed: checked out exactly the expected SHA."
+          base="${{ github.event.pull_request.base.sha }}"
+          head="${{ github.event.pull_request.head.sha }}"
+          if [ "${{ github.event_name }}" = "pull_request" ] && [ -n "$base" ]; then
+            mb="$(git merge-base "$base" "$head")"
+            echo "base_sha_pinned=$base"
+            echo "pr_head_sha=$head"
+            echo "merge_base(base,head)=$mb"
+          else
+            mb="$(git rev-parse HEAD^)"
+            echo "No PR base provided by this event; scope anchored at HEAD^ per current design (no synthetic base assumed)."
+          fi
+          echo "mb=$mb" >> "$GITHUB_OUTPUT"
+      - name: Validate YAML syntax (Tier 1 head scope)
+        env:
+          MB: ${{ steps.scope.outputs.mb }}
+        run: |
+          set -euo pipefail
+          changed_files="$(git diff --name-only "${MB}...HEAD" -- translation)"
+          checked=0
+
+          # Paradox localization uses a YAML-like version marker (key:0 "value").
+          # Normalize only that marker in parser input; never rewrite source files.
+          ruby - <<'RUBY'
+          require "yaml"
+
+          def parse_localization(text)
+            normalized = text.gsub(/^([ \t]*[^#\s][^:]*):(\d+)([ \t]+)/, "\\1:\\3")
+            YAML.parse_stream(normalized)
+          end
+
+          parse_localization("l_english:\n key_name:0 \"Valid text\"\n")
+          begin
+            parse_localization("l_english:\n key_name:0 \"Unclosed text\n")
+            abort "Parser self-test failed: malformed Paradox scalar was accepted"
+          rescue Psych::SyntaxError
+            puts "Parser self-test: malformed Paradox scalar rejected."
+          end
+          puts "Parser self-test: valid Paradox localization accepted."
+          RUBY
+
+          while IFS= read -r file; do
+            [[ -n "$file" ]] || continue
+            [[ "$file" == *.yml || "$file" == *.yaml ]] || continue
+            ruby - "$file" <<'RUBY'
+          require "yaml"
+          path = ARGV.fetch(0)
+          text = File.read(path, encoding: "bom|utf-8")
+          normalized = text.gsub(/^([ \t]*[^#\s][^:]*):(\d+)([ \t]+)/, "\\1:\\3")
+          begin
+            YAML.parse_stream(normalized)
+          rescue Psych::SyntaxError => error
+            abort "YAML syntax error in #{path}: #{error.message}"
+          end
+          puts "YAML syntax OK: #{path}"
+          RUBY
+            checked=$((checked + 1))
+          done <<< "$changed_files"
+
+          if [ "$checked" -eq 0 ]; then
+            echo "No changed translation YAML files; parser self-test completed."
+          else
+            echo "Independently parsed $checked changed translation YAML file(s)."
+          fi
+      - name: Run build and token validation (Tier 1 head scope)
+        run: python3 tools/build.py
   check:
     if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -30,6 +137,11 @@ jobs:
         id: revision
         run: |
           set -euo pipefail
+          echo "=== TIER 2: INTEGRATION VALIDATION (job check) ==="
+          echo "This job validates the integration tree (synthetic merge commit for pull_request events; inputs.ref for workflow_dispatch). It is NOT PR-head validation; do not cite this job as proof that the PR head SHA was tested."
+          echo "event=${{ github.event_name }}"
+          echo "PR head SHA (context, not tested here): ${{ github.event.pull_request.head.sha }}"
+          echo "PR base SHA (context): ${{ github.event.pull_request.base.sha }}"
           tested_sha="$(git rev-parse HEAD)"
           echo "tested_sha=$tested_sha" >> "$GITHUB_OUTPUT"
           echo "Exact tested SHA: $tested_sha"
