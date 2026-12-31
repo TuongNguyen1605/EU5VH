@@ -23,6 +23,9 @@ Bằng chứng phê duyệt của Founder cho từng thuật ngữ. Mô tả PR 
 
 Quyết định 7 mục thêm sau (Pledge, Lusatian Pledge, Renew the Pledge, Return into our fold, Vassal fees, Dismounting, Voivode): Issue #217.
 
+| #141 | Loyalist (succession crisis) | Phe trung thành | Founder | 2026-12-30 |
+| #141 | Dynasty (ruling house) | Triều đại | Founder | 2026-12-30 |
+
 ## Pending
 
 Hiện không có mục nào trong sổ này.
