@@ -1,6 +1,6 @@
-# Checklist Independent Review dành cho OpenCode
+# Checklist Independent Review dành cho ChatGPT
 
-Dùng checklist này trong phiên Review riêng, không dùng kết luận của phiên Implement thay cho bằng chứng.
+Dùng checklist này trong lượt Review riêng, không dùng kết luận của lượt Implement thay cho bằng chứng.
 
 ## A. Định danh PR
 
@@ -43,16 +43,16 @@ Dùng checklist này trong phiên Review riêng, không dùng kết luận của
 
 - [ ] APPROVE — tất cả tiêu chí đạt.
 - [ ] REQUEST_CHANGES — liệt kê lỗi, vị trí và hướng sửa.
-- [ ] ESCALATE — nêu câu hỏi cần Founder/ChatGPT quyết định.
+- [ ] ESCALATE — nêu câu hỏi cần Founder quyết định.
 
-## F. Merge Gate (chỉ khi đã được ủy quyền Giai đoạn 3)
+## F. Merge Gate
 
 - [ ] Đúng head SHA đã Review/QA.
 - [ ] Không còn thread hoặc yêu cầu thay đổi chưa xử lý.
 - [ ] Không conflict; dependency cha đã Merge.
 - [ ] Base branch và diff sau cập nhật đã được kiểm tra.
 - [ ] Không có quyết định Founder đang chờ.
-- [ ] Chính sách Merge cho phép OpenCode thực hiện ở giai đoạn hiện tại.
+- [ ] ChatGPT có ủy quyền Merge hợp lệ theo chính sách hiện hành.
 - [ ] Merge xong xác minh `merged=true` và ghi nhận SHA.
 
 Nếu bất kỳ ô bắt buộc nào chưa đánh dấu được bằng bằng chứng, dừng. Không suy đoán để hoàn thành checklist.
