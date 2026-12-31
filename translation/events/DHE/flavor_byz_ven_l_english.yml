@@ -1,7 +1,7 @@
 ﻿l_english:
  flavor_byz_ven.1.title: "Lâm vào bước đường cùng"
  flavor_byz_ven.1.entry: "$flavor_byz_ven.1.title$"
- flavor_byz_ven.1.desc: "Khi [ShowDisasterName('byzantine_succession_crisis')] vẫn đang hoành hành, ngân khố của ta ngày một cạn kiệt, khiến tình thế càng thêm nguy ngập khi xung đột tiếp diễn. Nếu nội loạn kéo dài, sự tồn tại của [origin_country.GetLongName] sẽ lâm nguy.\\n\\nTrong hoàn cảnh khốn cùng ấy, một ý tưởng vốn không ai dám nghĩ tới nay được đem ra bàn luận — đem [target_woa.GetName] cầm cố để vay tiền từ một trong các nước cộng hòa thương nhân."
+ flavor_byz_ven.1.desc: "Khi [ShowDisasterName('byzantine_succession_crisis')] vẫn đang hoành hành, ngân khố của ta ngày một cạn kiệt, khiến tình thế càng thêm nguy ngập khi xung đột tiếp diễn. Nếu nội loạn kéo dài, sự tồn tại của [origin_country.GetLongName] sẽ lâm nguy.\n\nTrong hoàn cảnh khốn cùng ấy, một ý tưởng vốn không ai dám nghĩ tới nay được đem ra bàn luận — đem [target_woa.GetName] cầm cố để vay tiền từ một trong các nước cộng hòa thương nhân."
  flavor_byz_ven.1.a: "Đã đến bước đường cùng thì phải dùng đến những biện pháp cùng cực."
  flavor_byz_ven.1.b: "Thật là chuyện hoang đường."
  
@@ -24,17 +24,17 @@
  
  flavor_byz_ven.3.title: "Khoản vay đã được hoàn trả"
  flavor_byz_ven.3.entry: "$flavor_byz_ven.3.title$"
- flavor_byz_ven.3.desc: "[origin_country.GetLongName] vừa hoàn trả khoản vay mà ta đã cấp, nay yêu cầu trao trả [target_woa.GetName] về quyền sở hữu của họ. Theo đúng thỏa thuận, ta buộc phải chấp thuận — nhưng làm vậy đồng nghĩa với việc đánh mất đòn bẩy duy nhất còn có thể dùng để gây sức ép lên họ.\\n\\nẮt hẳn nếu ta không trao trả bảo vật, cũng chẳng có chuyện gì đáng kể xảy ra..."
+ flavor_byz_ven.3.desc: "[origin_country.GetLongName] vừa hoàn trả khoản vay mà ta đã cấp, nay yêu cầu trao trả [target_woa.GetName] về quyền sở hữu của họ. Theo đúng thỏa thuận, ta buộc phải chấp thuận — nhưng làm vậy đồng nghĩa với việc đánh mất đòn bẩy duy nhất còn có thể dùng để gây sức ép lên họ.\n\nẮt hẳn nếu ta không trao trả bảo vật, cũng chẳng có chuyện gì đáng kể xảy ra..."
  flavor_byz_ven.3.a: "Ta không thể để danh tiếng bị hoen ố bởi chuyện này."
  flavor_byz_ven.3.b: "Sau cùng, tại sao lại không? Cớ sao ta phải trao trả nó?"
  
  flavor_byz_ven.4.title: "Bảo vật vương thất được hoàn trả"
- flavor_byz_ven.4.desc: "Theo đúng thỏa thuận, ta đã hoàn trả khoản vay cho [target_country.GetLongName], và [target_woa.GetName] sau đó được trao trả, khôi phục quyền sở hữu của [origin_country.GetAdjective] tại [target_location.GetName].\\n\\nThật vinh dự khi được giao dịch với nước [ShowGovernmentReformName('merchant_republic')] tôn quý bậc nhất."
+ flavor_byz_ven.4.desc: "Theo đúng thỏa thuận, ta đã hoàn trả khoản vay cho [target_country.GetLongName], và [target_woa.GetName] sau đó được trao trả, khôi phục quyền sở hữu của [origin_country.GetAdjective] tại [target_location.GetName].\n\nThật vinh dự khi được giao dịch với nước [ShowGovernmentReformName('merchant_republic')] tôn quý bậc nhất."
  flavor_byz_ven.4.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_byz_ven.4.a.entry: "$common_string_brilliant$"
  
  flavor_byz_ven.5.title: "Thỏa thuận bị bội ước"
- flavor_byz_ven.5.desc: "Dù đã hoàn trả khoản vay đúng như thỏa thuận, phía [target_country.GetAdjective] vẫn phớt lờ yêu cầu trao trả [target_woa.GetName]. Chỉ có thể hiểu hành động này theo một cách — đó là vụ cướp trắng trợn!\\n\\nChúng sẽ phải hứng chịu cơn thịnh nộ của [origin_country.GetLongName]..."
+ flavor_byz_ven.5.desc: "Dù đã hoàn trả khoản vay đúng như thỏa thuận, phía [target_country.GetAdjective] vẫn phớt lờ yêu cầu trao trả [target_woa.GetName]. Chỉ có thể hiểu hành động này theo một cách — đó là vụ cướp trắng trợn!\n\nChúng sẽ phải hứng chịu cơn thịnh nộ của [origin_country.GetLongName]..."
  flavor_byz_ven.5.a: "Lẽ ra ta không nên giao thiệp với quỷ dữ."
  
  flavor_byz_ven.6.title: "$flavor_byz_ven.4.title$"
@@ -87,12 +87,12 @@
  
  flavor_byz_ven.15.title: "Cơ hội đối phó mối đe dọa từ [GetCountry('GEN').GetAdjectiveWithNoTooltip]"
  flavor_byz_ven.15.entry: "Cơ hội đối phó mối đe dọa từ người Genoa"
- flavor_byz_ven.15.desc: "Việc [GetCountry('GEN').GetAdjective] chiếm đoạt [ShowLocationName('chios')] cùng các đảo lân cận từ [GetCountry('BYZ').GetLongName] đã khiến giới thương nhân vùng đầm phá hết sức lo ngại. [ROOT.GetCountry.GetFlavorRank] của ta không thể dung thứ thế thượng phong của [GetCountry('GEN').GetAdjectiveWithNoTooltip] tại [ShowAreaName('aegean_sea_area')], và nhà nước [GetCountry('BYZ').GetAdjectiveWithNoTooltip] đang suy yếu chính là đồng minh tự nhiên nhất.\\n\\nTa có nên chìa tay hữu nghị với [GetCountry('BYZ').GetGovernment.GetCourtTitle] [GetCountry('BYZ').GetAdjectiveWithNoTooltip] hay không?"
+ flavor_byz_ven.15.desc: "Việc [GetCountry('GEN').GetAdjective] chiếm đoạt [ShowLocationName('chios')] cùng các đảo lân cận từ [GetCountry('BYZ').GetLongName] đã khiến giới thương nhân vùng đầm phá hết sức lo ngại. [ROOT.GetCountry.GetFlavorRank] của ta không thể dung thứ thế thượng phong của [GetCountry('GEN').GetAdjectiveWithNoTooltip] tại [ShowAreaName('aegean_sea_area')], và nhà nước [GetCountry('BYZ').GetAdjectiveWithNoTooltip] đang suy yếu chính là đồng minh tự nhiên nhất.\n\nTa có nên chìa tay hữu nghị với [GetCountry('BYZ').GetGovernment.GetCourtTitle] [GetCountry('BYZ').GetAdjectiveWithNoTooltip] hay không?"
  flavor_byz_ven.15.a: "Phái sứ thần đề xuất một hiệp ước chung."
  flavor_byz_ven.15.b: "Ta sẽ tự mình theo đuổi lợi ích."
  
  flavor_byz_ven.16.title: "Lời đề nghị từ [GetCountry('VEN').GetAdjectiveWithNoTooltip]"
  flavor_byz_ven.16.entry: "Lời đề nghị từ người Venice"
- flavor_byz_ven.16.desc: "Sứ thần của [GetCountry('VEN').GetLongName] đã đến yết kiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta, mang theo một đề nghị hết sức đáng hoan nghênh: cùng phối hợp đối phó [GetCountry('GEN').GetLongName], thế lực có các hạm đội thương mại ngày càng lộng hành tại [ShowAreaName('aegean_sea_area')] kể từ khi chiếm đoạt [ShowLocationName('chios')].\\n\\nDù những giao thiệp gần đây với [GetCountry('VEN').GetNameWithNoTooltip] không phải lúc nào cũng hữu hảo, việc cùng phản đối tham vọng [GetCountry('GEN').GetAdjectiveWithNoTooltip] đã tạo nên một sự đồng thuận lợi ích hiếm thấy."
+ flavor_byz_ven.16.desc: "Sứ thần của [GetCountry('VEN').GetLongName] đã đến yết kiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của ta, mang theo một đề nghị hết sức đáng hoan nghênh: cùng phối hợp đối phó [GetCountry('GEN').GetLongName], thế lực có các hạm đội thương mại ngày càng lộng hành tại [ShowAreaName('aegean_sea_area')] kể từ khi chiếm đoạt [ShowLocationName('chios')].\n\nDù những giao thiệp gần đây với [GetCountry('VEN').GetNameWithNoTooltip] không phải lúc nào cũng hữu hảo, việc cùng phản đối tham vọng [GetCountry('GEN').GetAdjectiveWithNoTooltip] đã tạo nên một sự đồng thuận lợi ích hiếm thấy."
  flavor_byz_ven.16.a: "Kẻ thù cũ nay trở thành đồng minh hữu ích trước mối họa lớn hơn."
  flavor_byz_ven.16.b: "Không thể tin tưởng bất cứ kẻ Latin nào trong số chúng."

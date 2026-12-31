@@ -41,7 +41,7 @@
  
  flavor_chi.5.title: "Sứ đoàn Dòng Tên đến Trung Hoa"
  flavor_chi.5.entry: "$flavor_chi.5.title$"
- flavor_chi.5.desc: "Người ngoại quốc từ [target_country.GetName] đã hiện diện trên lãnh thổ chúng ta từ lâu. Dẫu tín ngưỡng xa lạ mà họ gọi là [target_country.GetReligion.GetName] có thể làm suy đồi giáo lý [ROOT.GetCountry.GetReligion.GetAdjective] nếu được truyền bá khắp nơi, không thể phủ nhận rằng tri thức họ mang đến có thể đem lại lợi ích lớn lao.\\n\\nMột số đại thần trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng chúng ta nên tận dụng mọi lợi thế có thể thu được từ họ, dù điều đó khiến một bộ phận dân chúng bị mê hoặc bởi tôn giáo ngoại lai. Tuy nhiên, những người khác lo ngại nền tảng các định chế sẽ bị tổn hại nếu để tư tưởng man di ấy thâm nhập xã hội."
+ flavor_chi.5.desc: "Người ngoại quốc từ [target_country.GetName] đã hiện diện trên lãnh thổ chúng ta từ lâu. Dẫu tín ngưỡng xa lạ mà họ gọi là [target_country.GetReligion.GetName] có thể làm suy đồi giáo lý [ROOT.GetCountry.GetReligion.GetAdjective] nếu được truyền bá khắp nơi, không thể phủ nhận rằng tri thức họ mang đến có thể đem lại lợi ích lớn lao.\n\nMột số đại thần trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng chúng ta nên tận dụng mọi lợi thế có thể thu được từ họ, dù điều đó khiến một bộ phận dân chúng bị mê hoặc bởi tôn giáo ngoại lai. Tuy nhiên, những người khác lo ngại nền tảng các định chế sẽ bị tổn hại nếu để tư tưởng man di ấy thâm nhập xã hội."
  flavor_chi.5.historical_info: "Năm 1581, những nhà truyền giáo Dòng Tên đầu tiên đến Trung Hoa, mang lễ vật dâng hoàng đế và trưng bày nhiều phát minh cơ khí từ châu Âu. Họ còn phô bày học thức uyên bác qua việc lập một tấm bản đồ thế giới khổng lồ và đề xuất những ý tưởng xác đáng nhằm cải cách lịch pháp. Song họ cũng đem theo những tư tưởng tôn giáo và triết học xa lạ, bắt đầu làm xáo trộn trật tự truyền thống của Trung Hoa."
  flavor_chi.5.a: "Chúng ta có thể thu lợi từ tri thức của họ."
  flavor_chi.5.a.tt: "Nhiều [pops|e] của chúng ta sẽ [convert|e] sang [ShowReligionName('catholic')]"
@@ -85,7 +85,7 @@
  
  flavor_chi.11.title: "Học viện Thánh Phaolô"
  flavor_chi.11.entry: "$flavor_chi.11.title$"
- flavor_chi.11.desc: "Một nhà truyền giáo Dòng Tên đã lập học viện trong khu cư trú của họ tại [target_location.GetName], nhằm đào tạo các tu sĩ đồng đạo về ngôn ngữ và phong tục [ShowCultureGroupName('chinese_group')], cùng nhiều mục đích khác. Các tu sĩ Dòng Tên tin rằng muốn tiếp cận người [ShowCultureGroupNameWithNoTooltip('chinese_group')], trước hết phải học cách ứng xử và hòa nhập với họ.\\n\\nViệc những người ngoại quốc này muốn noi theo chúng ta chẳng có gì đáng ngạc nhiên; song điều đó có thể giúp lời giảng của họ tiếp cận một bộ phận dân chúng rộng lớn hơn."
+ flavor_chi.11.desc: "Một nhà truyền giáo Dòng Tên đã lập học viện trong khu cư trú của họ tại [target_location.GetName], nhằm đào tạo các tu sĩ đồng đạo về ngôn ngữ và phong tục [ShowCultureGroupName('chinese_group')], cùng nhiều mục đích khác. Các tu sĩ Dòng Tên tin rằng muốn tiếp cận người [ShowCultureGroupNameWithNoTooltip('chinese_group')], trước hết phải học cách ứng xử và hòa nhập với họ.\n\nViệc những người ngoại quốc này muốn noi theo chúng ta chẳng có gì đáng ngạc nhiên; song điều đó có thể giúp lời giảng của họ tiếp cận một bộ phận dân chúng rộng lớn hơn."
  flavor_chi.11.a: "Đó là điều chúng ta mong muốn."
  flavor_chi.11.b: "Gây sức ép buộc học viện phải đóng cửa."
  
@@ -802,7 +802,7 @@
 
  flavor_chi.121.title: "Tác phẩm [target_work_of_art.GetNameWithNoTooltip]"
  flavor_chi.121.entry: "Binh thư $huolongjing$"
- flavor_chi.121.desc: "Một trong những vị tướng tài ba nhất của chúng ta, [target_character.GetName], đã quyết định biên soạn một [ShowWorkOfArtTypeName('treatise')] về cách sử dụng nhiều loại vũ khí thuốc súng. Tác phẩm mang tên [target_work_of_art.GetName], mô tả nhiều cách vận dụng mới đã được áp dụng trong những cuộc chiến gần đây.\\n\\n[target_work_of_art.GetNameWithNoTooltip] đề cập đến việc dùng thuốc súng chế tạo vũ khí chứa hóa chất độc, trình bày cách sử dụng hỏa thương và hỏa tiễn, sau cùng mô tả việc vận dụng pháo binh."
+ flavor_chi.121.desc: "Một trong những vị tướng tài ba nhất của chúng ta, [target_character.GetName], đã quyết định biên soạn một [ShowWorkOfArtTypeName('treatise')] về cách sử dụng nhiều loại vũ khí thuốc súng. Tác phẩm mang tên [target_work_of_art.GetName], mô tả nhiều cách vận dụng mới đã được áp dụng trong những cuộc chiến gần đây.\n\n[target_work_of_art.GetNameWithNoTooltip] đề cập đến việc dùng thuốc súng chế tạo vũ khí chứa hóa chất độc, trình bày cách sử dụng hỏa thương và hỏa tiễn, sau cùng mô tả việc vận dụng pháo binh."
  flavor_chi.121.a: "Chúng ta sẽ bảo đảm tác phẩm này không bao giờ bị lãng quên."
 
  flavor_chi.122.title: "Trị thủy"
@@ -812,7 +812,7 @@
  until_yellow_river_works_are_complete: "cho đến khi công trình trị thủy Hoàng Hà hoàn tất"
 
  flavor_chi.123.title: "Công trình trị thủy Hoàng Hà bị phá hoại"
- flavor_chi.123.desc: "Một kẻ kích động đê hèn đang gieo rắc lời tuyên truyền độc địa trong đám nhân công thi công việc đổi dòng Hoàng Hà. Theo hồ sơ của chúng ta, kẻ đó là [target_character.GetName], một tín đồ cuồng tín của Bạch Liên giáo, kẻ rao giảng rằng Phật Di Lặc sắp giáng thế. Chúng ta tin rằng hắn đã sai môn đồ chôn một pho tượng đá một mắt trên tuyến công trình để công nhân đào lên. Trên pho tượng khắc lời tiên tri về ngày tận số của triều đại [ROOT.GetCountry.GetName].\\n\\nDẫu quân ta đã cố hết sức ngăn tên cuồng đồ này lôi kéo nhân công rời bỏ công việc, nhiều người vẫn đào ngũ. Đến nay, chúng ta vẫn chưa rõ tung tích thủ lĩnh Bạch Liên giáo."
+ flavor_chi.123.desc: "Một kẻ kích động đê hèn đang gieo rắc lời tuyên truyền độc địa trong đám nhân công thi công việc đổi dòng Hoàng Hà. Theo hồ sơ của chúng ta, kẻ đó là [target_character.GetName], một tín đồ cuồng tín của Bạch Liên giáo, kẻ rao giảng rằng Phật Di Lặc sắp giáng thế. Chúng ta tin rằng hắn đã sai môn đồ chôn một pho tượng đá một mắt trên tuyến công trình để công nhân đào lên. Trên pho tượng khắc lời tiên tri về ngày tận số của triều đại [ROOT.GetCountry.GetName].\n\nDẫu quân ta đã cố hết sức ngăn tên cuồng đồ này lôi kéo nhân công rời bỏ công việc, nhiều người vẫn đào ngũ. Đến nay, chúng ta vẫn chưa rõ tung tích thủ lĩnh Bạch Liên giáo."
  flavor_chi.123.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_chi.123.a.entry: "$common_string_curses$"
 
@@ -823,7 +823,7 @@
 
  flavor_chi.125.title: "Vụ án [target_character.GetNameWithNoTooltip]"
  flavor_chi.125.entry: "Vụ án $name_han2.mandarin_language$ $name_shan.mandarin_language$ $name_tong2.mandarin_language$"
- flavor_chi.125.desc: "[target_character.GetName] là một phần tử chống đối hung hãn hoạt động tại vùng [ShowAreaName('shandong_area')]. [target_character.GetHeShe|U] tự nhận mình là hậu duệ triều Tống và là kẻ kích động cuồng nhiệt đại diện cho Bạch Liên giáo. Trong quá trình đổi dòng Hoàng Hà, [target_character.GetHeShe] đã lôi kéo được nhiều người ủng hộ trong đám nhân công, đồng thời phá hoại tiến độ công trình.\\n\\nGần đây, chúng ta nhận được tin tình báo về nơi ẩn náu chính xác của [target_character.GetNameWithNoTooltip], nhờ đó có thể bắt giữ tên công địch này. Tuy nhiên, hành động ấy có thể châm ngòi phản ứng dữ dội từ những kẻ ủng hộ đội khăn đỏ cuồng tín của [target_character.GetHerHis]."
+ flavor_chi.125.desc: "[target_character.GetName] là một phần tử chống đối hung hãn hoạt động tại vùng [ShowAreaName('shandong_area')]. [target_character.GetHeShe|U] tự nhận mình là hậu duệ triều Tống và là kẻ kích động cuồng nhiệt đại diện cho Bạch Liên giáo. Trong quá trình đổi dòng Hoàng Hà, [target_character.GetHeShe] đã lôi kéo được nhiều người ủng hộ trong đám nhân công, đồng thời phá hoại tiến độ công trình.\n\nGần đây, chúng ta nhận được tin tình báo về nơi ẩn náu chính xác của [target_character.GetNameWithNoTooltip], nhờ đó có thể bắt giữ tên công địch này. Tuy nhiên, hành động ấy có thể châm ngòi phản ứng dữ dội từ những kẻ ủng hộ đội khăn đỏ cuồng tín của [target_character.GetHerHis]."
  flavor_chi.125.a: "Chúng ta nhất định phải bắt giữ hắn."
  flavor_chi.125.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
  flavor_chi.125.b.entry: "$common_string_nothing_we_can_do_about_it$"
@@ -838,7 +838,7 @@
 
  flavor_chi.127.title: "Tương lai của [target_location.GetNameWithNoTooltip]"
  flavor_chi.127.entry: "$xian$"
- flavor_chi.127.desc: "[target_location.GetName] là một [target_location.GetRank.GetName] có bề dày lịch sử. Vùng đất này từng là trung tâm của triều đại Chu cổ đại, rồi trở nên lừng danh với vai trò kinh đô đế quốc dưới các triều Hán và đặc biệt là Đường. Dẫu vai trò kinh đô chấm dứt sau đó, tầm quan trọng về văn hóa và truyền thống của nơi này vẫn được duy trì.\\n\\nGiờ đây, tương lai của cổ thành vĩ đại ấy nằm trong tay chúng ta. Chúng ta có thể một lần nữa biến nơi đây thành ngọn hải đăng của văn hóa và phồn vinh, như thuở các triều đại cổ xưa từng làm."
+ flavor_chi.127.desc: "[target_location.GetName] là một [target_location.GetRank.GetName] có bề dày lịch sử. Vùng đất này từng là trung tâm của triều đại Chu cổ đại, rồi trở nên lừng danh với vai trò kinh đô đế quốc dưới các triều Hán và đặc biệt là Đường. Dẫu vai trò kinh đô chấm dứt sau đó, tầm quan trọng về văn hóa và truyền thống của nơi này vẫn được duy trì.\n\nGiờ đây, tương lai của cổ thành vĩ đại ấy nằm trong tay chúng ta. Chúng ta có thể một lần nữa biến nơi đây thành ngọn hải đăng của văn hóa và phồn vinh, như thuở các triều đại cổ xưa từng làm."
  flavor_chi.127.a: "Một danh xưng mới sẽ mở ra tương lai mới."
  flavor_chi.127.b: "Nơi đây sẽ khôi phục vẻ huy hoàng thuở trước."
  flavor_chi.127.c: "Thời hoàng kim của nơi này đáng tiếc đã qua."
@@ -852,7 +852,7 @@
 
  flavor_chi.1000.title: "Đóng cửa [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_chi.1000.entry: "$flavor_chi.1000.title$"
- flavor_chi.1000.desc: "Thương nhân phương Tây từ [ShowContinentName('europe')] dường như có mặt khắp nơi trên [ROOT.GetCountry.GetName]. Họ lấy đi lợi nhuận của thương nhân bản quốc, đẩy những người này đến phá sản, khiến nguồn thu thuế và quan thuế của chúng ta suy giảm nghiêm trọng. Có lẽ nên cấm hẳn họ hoặc giới hạn nơi cư trú vào một địa điểm duy nhất, để dễ kiểm soát và áp đặt thuế thương mại hơn.\\n\\nCác chuyên gia cho rằng trao [target_location.GetName] cho [target_foreign_country.GetName] và chỉ cho phép họ buôn bán tại đó có thể là giải pháp tốt nhất. Việc này cũng giúp mở rộng thương mại tại các vùng phía nam [ShowAreaName('guangdong_area')]. Mặt khác, chúng ta có thể hoàn toàn khước từ ngoại thương, hoặc mở cửa bờ biển cho mọi hoạt động buôn bán tự do, không hạn chế."
+ flavor_chi.1000.desc: "Thương nhân phương Tây từ [ShowContinentName('europe')] dường như có mặt khắp nơi trên [ROOT.GetCountry.GetName]. Họ lấy đi lợi nhuận của thương nhân bản quốc, đẩy những người này đến phá sản, khiến nguồn thu thuế và quan thuế của chúng ta suy giảm nghiêm trọng. Có lẽ nên cấm hẳn họ hoặc giới hạn nơi cư trú vào một địa điểm duy nhất, để dễ kiểm soát và áp đặt thuế thương mại hơn.\n\nCác chuyên gia cho rằng trao [target_location.GetName] cho [target_foreign_country.GetName] và chỉ cho phép họ buôn bán tại đó có thể là giải pháp tốt nhất. Việc này cũng giúp mở rộng thương mại tại các vùng phía nam [ShowAreaName('guangdong_area')]. Mặt khác, chúng ta có thể hoàn toàn khước từ ngoại thương, hoặc mở cửa bờ biển cho mọi hoạt động buôn bán tự do, không hạn chế."
  flavor_chi.1000.a: "Đóng cửa [ROOT.GetCountry.GetNameWithNoTooltip] với thế giới bên ngoài."
  flavor_chi.1000.a.entry: "Đóng cửa nước ta với thế giới bên ngoài."
  flavor_chi.1000.b: "Duy trì thương mại tự do cho tất cả."
@@ -878,7 +878,7 @@
 
  flavor_chi.1100.title: "Tranh luận về nghi lễ của [ShowCultureGroupNameWithNoTooltip('chinese_group')]"
  flavor_chi.1100.entry: "Tranh luận về nghi lễ Trung Hoa"
- flavor_chi.1100.desc: "Cho đến nay, mọi tiếp xúc giữa Giáo hội của chúng ta và cư dân [target_chinese_country.GetName] đều do các tu sĩ Dòng Tên độc quyền đảm trách. Để tiếp cận [ShowCultureGroupName('chinese_group')], dòng tu này đã học hỏi phong tục và ngôn ngữ của họ, nhìn chung cố gắng hòa nhập vào xã hội [target_chinese_country.GetAdjectiveWithNoTooltip].\\n\\nTuy nhiên, kể từ khi các tu sĩ Dòng Đa Minh và Dòng Phanxicô đến $china$, những báo cáo đáng lo ngại đã bắt đầu truyền về. Dường như các tu sĩ Dòng Tên đang dung thứ cho rất nhiều nghi lễ phi-[ROOT.GetReligion.GetAdjective] trong cộng đồng người [target_chinese_country.GetAdjectiveWithNoTooltip] được cho là đã cải đạo. Các dòng tu khác căm phẫn hành vi của Dòng Tên cũng như những tín đồ cải đạo mang danh [ROOT.GetReligion.GetAdjectiveWithNoTooltip], và yêu cầu chúng ta tuyên bố rõ rằng nghi lễ thờ cúng tổ tiên của người [target_chinese_country.GetAdjectiveWithNoTooltip] không được phép tồn tại trong cộng đồng tín hữu [target_chinese_country.GetAdjectiveWithNoTooltip]; bất cứ ai muốn gia nhập Giáo hội đều phải từ bỏ những tập tục ấy."
+ flavor_chi.1100.desc: "Cho đến nay, mọi tiếp xúc giữa Giáo hội của chúng ta và cư dân [target_chinese_country.GetName] đều do các tu sĩ Dòng Tên độc quyền đảm trách. Để tiếp cận [ShowCultureGroupName('chinese_group')], dòng tu này đã học hỏi phong tục và ngôn ngữ của họ, nhìn chung cố gắng hòa nhập vào xã hội [target_chinese_country.GetAdjectiveWithNoTooltip].\n\nTuy nhiên, kể từ khi các tu sĩ Dòng Đa Minh và Dòng Phanxicô đến $china$, những báo cáo đáng lo ngại đã bắt đầu truyền về. Dường như các tu sĩ Dòng Tên đang dung thứ cho rất nhiều nghi lễ phi-[ROOT.GetReligion.GetAdjective] trong cộng đồng người [target_chinese_country.GetAdjectiveWithNoTooltip] được cho là đã cải đạo. Các dòng tu khác căm phẫn hành vi của Dòng Tên cũng như những tín đồ cải đạo mang danh [ROOT.GetReligion.GetAdjectiveWithNoTooltip], và yêu cầu chúng ta tuyên bố rõ rằng nghi lễ thờ cúng tổ tiên của người [target_chinese_country.GetAdjectiveWithNoTooltip] không được phép tồn tại trong cộng đồng tín hữu [target_chinese_country.GetAdjectiveWithNoTooltip]; bất cứ ai muốn gia nhập Giáo hội đều phải từ bỏ những tập tục ấy."
  flavor_chi.1100.a: "Phán quyết có lợi cho Dòng Tên."
  flavor_chi.1100.b: "Phán quyết có lợi cho Dòng Đa Minh."
  mng_chinese_rites_denounced: "$flavor_chi.1100.title$"
@@ -898,12 +898,12 @@
 
  flavor_chi_pap.1.title: "Phái đoàn từ [target_country.GetNameWithNoTooltip]"
  flavor_chi_pap.1.entry: "Phái đoàn từ La Mã"
- flavor_chi_pap.1.desc: "Một sứ thần từ xứ sở xa xôi [target_country.GetName] vừa đến [ROOT.GetCountry.GetCapital.GetName]. Họ thông báo về tình cảnh của [target_pop_cath.GetName], những người đang không có vị lãnh đạo tinh thần tại Cathay xa xôi. Vì vậy, họ khẩn khoản xin chúng ta cử các linh mục đến [target_location.GetName] để phụng sự cộng đồng ấy.\\n\\nĐó chính là điều [target_building.GetName] đang cần."
+ flavor_chi_pap.1.desc: "Một sứ thần từ xứ sở xa xôi [target_country.GetName] vừa đến [ROOT.GetCountry.GetCapital.GetName]. Họ thông báo về tình cảnh của [target_pop_cath.GetName], những người đang không có vị lãnh đạo tinh thần tại Cathay xa xôi. Vì vậy, họ khẩn khoản xin chúng ta cử các linh mục đến [target_location.GetName] để phụng sự cộng đồng ấy.\n\nĐó chính là điều [target_building.GetName] đang cần."
  flavor_chi_pap.1.a: "Được thôi, hãy cử linh mục đến đó!"
  flavor_chi_pap.1.b: "Chúng ta cần họ ở đây."
 
  flavor_chi_pap.2.title: "Đoàn viễn chinh từ [ShowContinentNameWithNoTooltip('europe')] trở về"
- flavor_chi_pap.2.desc: "Nhiều năm trước, [target_country.GetName] đã cử sứ thần đến [papal_state.GetLongName], thỉnh cầu phái linh mục đến phụng sự cộng đồng [target_pop_cath.GetName]. Hôm nay, sứ thần ấy đã trở về, mang theo tin vui trọng đại.\\n\\nLời thỉnh cầu của chúng ta đã được đón nhận nồng hậu, và [papal_state.GetGovernment.GetRulerTitle] đã hồi đáp thuận tình, phái hàng chục linh mục do [target_character.GetName] dẫn đầu. Tương lai của [target_building.GetName] tại [target_location.GetName] vô cùng xán lạn."
+ flavor_chi_pap.2.desc: "Nhiều năm trước, [target_country.GetName] đã cử sứ thần đến [papal_state.GetLongName], thỉnh cầu phái linh mục đến phụng sự cộng đồng [target_pop_cath.GetName]. Hôm nay, sứ thần ấy đã trở về, mang theo tin vui trọng đại.\n\nLời thỉnh cầu của chúng ta đã được đón nhận nồng hậu, và [papal_state.GetGovernment.GetRulerTitle] đã hồi đáp thuận tình, phái hàng chục linh mục do [target_character.GetName] dẫn đầu. Tương lai của [target_building.GetName] tại [target_location.GetName] vô cùng xán lạn."
  flavor_chi_pap.2.a: "Hãy trọng thể nghênh đón họ!"
  flavor_chi_pap.2.b: "Thời thế quả đã đổi thay."
  
